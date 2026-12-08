@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　残篇（原作 9 个脚本块中的 3 块：脚本2_2／脚本4／脚本5_1）"
+   "text": "第一部　残篇（原作 9 个脚本块中的 3 块：脚本2_2／脚本4／脚本5_1）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1幕　脚本1　（archive 第 1/9 块；前接 （本篇开头）、后接 脚本2）"
+   "text": "【第1幕　脚本1　（archive 第 1/9 块；前接 （本篇开头）、后接 脚本2）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3571,7 +3574,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2幕　脚本2　（archive 第 2/9 块；前接 脚本1、后接 脚本2_2）"
+   "text": "【第2幕　脚本2　（archive 第 2/9 块；前接 脚本1、后接 脚本2_2）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6156,7 +6160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3幕　脚本2_2　（archive 第 3/9 块；前接 脚本2、后接 脚本3）"
+   "text": "【第3幕　脚本2_2　（archive 第 3/9 块；前接 脚本2、后接 脚本3）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8806,7 +8811,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4幕　脚本3　（archive 第 4/9 块；前接 脚本2_2、后接 脚本4）"
+   "text": "【第4幕　脚本3　（archive 第 4/9 块；前接 脚本2_2、后接 脚本4）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12281,7 +12287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5幕　脚本4　（archive 第 5/9 块；前接 脚本3、后接 脚本4_2）"
+   "text": "【第5幕　脚本4　（archive 第 5/9 块；前接 脚本3、后接 脚本4_2）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14506,7 +14513,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6幕　脚本4_2　（archive 第 6/9 块；前接 脚本4、后接 脚本5_1）"
+   "text": "【第6幕　脚本4_2　（archive 第 6/9 块；前接 脚本4、后接 脚本5_1）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18171,7 +18179,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7幕　脚本5_1　（archive 第 7/9 块；前接 脚本4_2、后接 脚本5_2）"
+   "text": "【第7幕　脚本5_1　（archive 第 7/9 块；前接 脚本4_2、后接 脚本5_2）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19731,7 +19740,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8幕　脚本5_2　（archive 第 8/9 块；前接 脚本5_1、后接 脚本6）"
+   "text": "【第8幕　脚本5_2　（archive 第 8/9 块；前接 脚本5_1、后接 脚本6）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23221,7 +23231,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9幕　脚本6　（archive 第 9/9 块；前接 脚本5_2、后接 （本篇结尾））"
+   "text": "【第9幕　脚本6　（archive 第 9/9 块；前接 脚本5_2、后接 （本篇结尾））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27329,26 +27340,2875 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　残缺清单（本书缺 脚本1・2・3・4_2・5_2・6 六块）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　残缺清单（本书缺 脚本1・2・3・4_2・5_2・6 六块）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　残缺清单（本书缺 脚本1・2・3・4_2・5_2・6 六块）"
+   "text": "附录　残缺清单（本书缺 脚本1・2・3・4_2・5_2・6 六块）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "九块清单：1.脚本1=58420字原始・已收（707 段 / 15193 字）；2.脚本2=54438字原始・已收（515 段 / 12731 字）；3.脚本2_2=45807字原始・已收（528 段 / 12001 字）；4.脚本3=82037字原始・已收（693 段 / 17515 字）；5.脚本4=51990字原始・已收（443 段 / 10549 字）；6.脚本4_2=72818字原始・已收（731 段 / 20001 字）；7.脚本5_1=31353字原始・已收（310 段 / 7489 字）；8.脚本5_2=70667字原始・已收（696 段 / 16109 字）；9.脚本6=84381字原始・已收（820 段 / 21738 字）"
+   "text": "【九块清单：1.脚本1=58420字原始・已收（707 段 / 15193 字）；2.脚本2=54438字原始・已收（515 段 / 12731 字）；3.脚本2_2=45807字原始・已收（528 段 / 12001 字）；4.脚本3=82037字原始・已收（693 段 / 17515 字）；5.脚本4=51990字原始・已收（443 段 / 10549 字）；6.脚本4_2=72818字原始・已收（731 段 / 20001 字）；7.脚本5_1=31353字原始・已收（310 段 / 7489 字）；8.脚本5_2=70667字原始・已收（696 段 / 16109 字）；9.脚本6=84381字原始・已收（820 段 / 21738 字）】",
+   "anchor": "node-n_00011",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "说明：平铺本由 engine_nitroplus._walk_records 的「猜测式定界」产生，只命中 10 个记录中的 4 个（BOX 配置 + 3 个脚本块），因此本书缺 脚本1／脚本2／脚本3／脚本4_2／脚本5_2／脚本6 六块。按 INDX 的 offset+size 逐块解压即可补齐，入口见 tools/build_kikokugai_probe.py；补齐会改变字数，故本次未做。"
+   "text": "【说明：平铺本由 engine_nitroplus._walk_records 的「猜测式定界」产生，只命中 10 个记录中的 4 个（BOX 配置 + 3 个脚本块），因此本书缺 脚本1／脚本2／脚本3／脚本4_2／脚本5_2／脚本6 六块。按 INDX 的 offset+size 逐块解压即可补齐，入口见 tools/build_kikokugai_probe.py；补齐会改变字数，故本次未做。】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：cg_library】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_library",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/cg_library.jpg",
+   "asset_id": "cg_library",
+   "group_id": "cg_library",
+   "caption": "cg_library"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：ev_b01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_b01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_b01.jpg",
+   "asset_id": "ev_b01",
+   "group_id": "ev_b01",
+   "caption": "ev_b01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：ev_b02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_b02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_b02.jpg",
+   "asset_id": "ev_b02",
+   "group_id": "ev_b02",
+   "caption": "ev_b02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：ev_b03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_b03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_b03.jpg",
+   "asset_id": "ev_b03",
+   "group_id": "ev_b03",
+   "caption": "ev_b03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：ev_b04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_b04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_b04.jpg",
+   "asset_id": "ev_b04",
+   "group_id": "ev_b04",
+   "caption": "ev_b04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：ev_c01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_c01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_c01.jpg",
+   "asset_id": "ev_c01",
+   "group_id": "ev_c01",
+   "caption": "ev_c01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：ev_c02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_c02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_c02.jpg",
+   "asset_id": "ev_c02",
+   "group_id": "ev_c02",
+   "caption": "ev_c02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：ev_c03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_c03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_c03.jpg",
+   "asset_id": "ev_c03",
+   "group_id": "ev_c03",
+   "caption": "ev_c03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：ev_c04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_c04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_c04.jpg",
+   "asset_id": "ev_c04",
+   "group_id": "ev_c04",
+   "caption": "ev_c04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：ev_c05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_c05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_c05.jpg",
+   "asset_id": "ev_c05",
+   "group_id": "ev_c05",
+   "caption": "ev_c05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：ev_c06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_c06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_c06.jpg",
+   "asset_id": "ev_c06",
+   "group_id": "ev_c06",
+   "caption": "ev_c06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：ev_c07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_c07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_c07.jpg",
+   "asset_id": "ev_c07",
+   "group_id": "ev_c07",
+   "caption": "ev_c07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：ev_j01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_j01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_j01.jpg",
+   "asset_id": "ev_j01",
+   "group_id": "ev_j01",
+   "caption": "ev_j01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：ev_j02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_j02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_j02.jpg",
+   "asset_id": "ev_j02",
+   "group_id": "ev_j02",
+   "caption": "ev_j02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：ev_j03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_j03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_j03.jpg",
+   "asset_id": "ev_j03",
+   "group_id": "ev_j03",
+   "caption": "ev_j03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：ev_n01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_n01.jpg",
+   "asset_id": "ev_n01",
+   "group_id": "ev_n01",
+   "caption": "ev_n01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：ev_n02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_n02.jpg",
+   "asset_id": "ev_n02",
+   "group_id": "ev_n02",
+   "caption": "ev_n02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：ev_n03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_n03.jpg",
+   "asset_id": "ev_n03",
+   "group_id": "ev_n03",
+   "caption": "ev_n03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：ev_n04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_n04.jpg",
+   "asset_id": "ev_n04",
+   "group_id": "ev_n04",
+   "caption": "ev_n04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：ev_n05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_n05.jpg",
+   "asset_id": "ev_n05",
+   "group_id": "ev_n05",
+   "caption": "ev_n05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：ev_n06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_n06.jpg",
+   "asset_id": "ev_n06",
+   "group_id": "ev_n06",
+   "caption": "ev_n06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：ev_n07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_n07.jpg",
+   "asset_id": "ev_n07",
+   "group_id": "ev_n07",
+   "caption": "ev_n07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：ev_p01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_p01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_p01.jpg",
+   "asset_id": "ev_p01",
+   "group_id": "ev_p01",
+   "caption": "ev_p01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：ev_p02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_p02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_p02.jpg",
+   "asset_id": "ev_p02",
+   "group_id": "ev_p02",
+   "caption": "ev_p02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：ev_p03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_p03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_p03.jpg",
+   "asset_id": "ev_p03",
+   "group_id": "ev_p03",
+   "caption": "ev_p03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：ev_p04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_p04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_p04.jpg",
+   "asset_id": "ev_p04",
+   "group_id": "ev_p04",
+   "caption": "ev_p04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：ev_p05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_p05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_p05.jpg",
+   "asset_id": "ev_p05",
+   "group_id": "ev_p05",
+   "caption": "ev_p05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：ev_r01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r01.jpg",
+   "asset_id": "ev_r01",
+   "group_id": "ev_r01",
+   "caption": "ev_r01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：ev_r02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r02.jpg",
+   "asset_id": "ev_r02",
+   "group_id": "ev_r02",
+   "caption": "ev_r02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：ev_r03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r03.jpg",
+   "asset_id": "ev_r03",
+   "group_id": "ev_r03",
+   "caption": "ev_r03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：ev_r04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r04.jpg",
+   "asset_id": "ev_r04",
+   "group_id": "ev_r04",
+   "caption": "ev_r04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：ev_r05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r05.jpg",
+   "asset_id": "ev_r05",
+   "group_id": "ev_r05",
+   "caption": "ev_r05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：ev_r06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r06.jpg",
+   "asset_id": "ev_r06",
+   "group_id": "ev_r06",
+   "caption": "ev_r06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：ev_r07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r07.jpg",
+   "asset_id": "ev_r07",
+   "group_id": "ev_r07",
+   "caption": "ev_r07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：ev_r08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r08.jpg",
+   "asset_id": "ev_r08",
+   "group_id": "ev_r08",
+   "caption": "ev_r08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：ev_r09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r09.jpg",
+   "asset_id": "ev_r09",
+   "group_id": "ev_r09",
+   "caption": "ev_r09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：ev_r10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r10.jpg",
+   "asset_id": "ev_r10",
+   "group_id": "ev_r10",
+   "caption": "ev_r10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：ev_r11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r11.jpg",
+   "asset_id": "ev_r11",
+   "group_id": "ev_r11",
+   "caption": "ev_r11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：ev_r12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r12.jpg",
+   "asset_id": "ev_r12",
+   "group_id": "ev_r12",
+   "caption": "ev_r12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：ev_r13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r13.jpg",
+   "asset_id": "ev_r13",
+   "group_id": "ev_r13",
+   "caption": "ev_r13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：ev_r14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r14.jpg",
+   "asset_id": "ev_r14",
+   "group_id": "ev_r14",
+   "caption": "ev_r14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：ev_r15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r15.jpg",
+   "asset_id": "ev_r15",
+   "group_id": "ev_r15",
+   "caption": "ev_r15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：ev_r16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r16.jpg",
+   "asset_id": "ev_r16",
+   "group_id": "ev_r16",
+   "caption": "ev_r16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：ev_r17】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r17.jpg",
+   "asset_id": "ev_r17",
+   "group_id": "ev_r17",
+   "caption": "ev_r17"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：ev_r18】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r18.jpg",
+   "asset_id": "ev_r18",
+   "group_id": "ev_r18",
+   "caption": "ev_r18"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：ev_r19】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r19.jpg",
+   "asset_id": "ev_r19",
+   "group_id": "ev_r19",
+   "caption": "ev_r19"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：ev_r20】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r20.jpg",
+   "asset_id": "ev_r20",
+   "group_id": "ev_r20",
+   "caption": "ev_r20"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：ev_r21】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r21.jpg",
+   "asset_id": "ev_r21",
+   "group_id": "ev_r21",
+   "caption": "ev_r21"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：ev_r22】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r22.jpg",
+   "asset_id": "ev_r22",
+   "group_id": "ev_r22",
+   "caption": "ev_r22"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：ev_r23】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r23.jpg",
+   "asset_id": "ev_r23",
+   "group_id": "ev_r23",
+   "caption": "ev_r23"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：ev_r24】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r24.jpg",
+   "asset_id": "ev_r24",
+   "group_id": "ev_r24",
+   "caption": "ev_r24"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：ev_r25】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r25",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r25.jpg",
+   "asset_id": "ev_r25",
+   "group_id": "ev_r25",
+   "caption": "ev_r25"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：ev_r26】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_r26",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_r26.jpg",
+   "asset_id": "ev_r26",
+   "group_id": "ev_r26",
+   "caption": "ev_r26"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：ev_ry01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_ry01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_ry01.jpg",
+   "asset_id": "ev_ry01",
+   "group_id": "ev_ry01",
+   "caption": "ev_ry01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：ev_ry02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_ry02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_ry02.jpg",
+   "asset_id": "ev_ry02",
+   "group_id": "ev_ry02",
+   "caption": "ev_ry02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：ev_ry03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_ry03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_ry03.jpg",
+   "asset_id": "ev_ry03",
+   "group_id": "ev_ry03",
+   "caption": "ev_ry03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：ev_ry04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_ry04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_ry04.jpg",
+   "asset_id": "ev_ry04",
+   "group_id": "ev_ry04",
+   "caption": "ev_ry04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：ev_ry05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_ry05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_ry05.jpg",
+   "asset_id": "ev_ry05",
+   "group_id": "ev_ry05",
+   "caption": "ev_ry05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：ev_ry06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_ry06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_ry06.jpg",
+   "asset_id": "ev_ry06",
+   "group_id": "ev_ry06",
+   "caption": "ev_ry06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：ev_ry07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_ry07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_ry07.jpg",
+   "asset_id": "ev_ry07",
+   "group_id": "ev_ry07",
+   "caption": "ev_ry07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：ev_ry08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_ry08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_ry08.jpg",
+   "asset_id": "ev_ry08",
+   "group_id": "ev_ry08",
+   "caption": "ev_ry08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：ev_svコクピット視点01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_svコクピット視点01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_01.jpg",
+   "asset_id": "ev_sv_01",
+   "group_id": "ev_svコクピット視点01",
+   "caption": "ev_svコクピット視点01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：ev_svコクピット視点02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_svコクピット視点02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_02.jpg",
+   "asset_id": "ev_sv_02",
+   "group_id": "ev_svコクピット視点02",
+   "caption": "ev_svコクピット視点02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：ev_svコクピット視点03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_svコクピット視点03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_03.jpg",
+   "asset_id": "ev_sv_03",
+   "group_id": "ev_svコクピット視点03",
+   "caption": "ev_svコクピット視点03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：ev_svコンテナハッチ閉】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_svコンテナハッチ閉",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv.jpg",
+   "asset_id": "ev_sv",
+   "group_id": "ev_svコンテナハッチ閉",
+   "caption": "ev_svコンテナハッチ閉"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：ev_svコンテナハッチ開】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_svコンテナハッチ開",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_0120.jpg",
+   "asset_id": "ev_sv_0120",
+   "group_id": "ev_svコンテナハッチ開",
+   "caption": "ev_svコンテナハッチ開"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：ev_sv室内】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv室内",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_0122.jpg",
+   "asset_id": "ev_sv_0122",
+   "group_id": "ev_sv室内",
+   "caption": "ev_sv室内"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：ev_sv室内02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv室内02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_02_0123.jpg",
+   "asset_id": "ev_sv_02_0123",
+   "group_id": "ev_sv室内02",
+   "caption": "ev_sv室内02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：ev_sv摩天楼飛ぶ01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv摩天楼飛ぶ01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_01_0125.jpg",
+   "asset_id": "ev_sv_01_0125",
+   "group_id": "ev_sv摩天楼飛ぶ01",
+   "caption": "ev_sv摩天楼飛ぶ01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：ev_sv摩天楼飛ぶ02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv摩天楼飛ぶ02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_02_0127.jpg",
+   "asset_id": "ev_sv_02_0127",
+   "group_id": "ev_sv摩天楼飛ぶ02",
+   "caption": "ev_sv摩天楼飛ぶ02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：ev_sv摩天楼飛ぶ03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv摩天楼飛ぶ03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_03_0128.jpg",
+   "asset_id": "ev_sv_03_0128",
+   "group_id": "ev_sv摩天楼飛ぶ03",
+   "caption": "ev_sv摩天楼飛ぶ03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：ev_sv本社ビル旋回01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv本社ビル旋回01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_01_0130.jpg",
+   "asset_id": "ev_sv_01_0130",
+   "group_id": "ev_sv本社ビル旋回01",
+   "caption": "ev_sv本社ビル旋回01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：ev_sv本社ビル旋回02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv本社ビル旋回02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_02_0132.jpg",
+   "asset_id": "ev_sv_02_0132",
+   "group_id": "ev_sv本社ビル旋回02",
+   "caption": "ev_sv本社ビル旋回02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：ev_sv本社ビル旋回03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv本社ビル旋回03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_03_0134.jpg",
+   "asset_id": "ev_sv_03_0134",
+   "group_id": "ev_sv本社ビル旋回03",
+   "caption": "ev_sv本社ビル旋回03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：ev_sv本社ビル旋回04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv本社ビル旋回04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_04.jpg",
+   "asset_id": "ev_sv_04",
+   "group_id": "ev_sv本社ビル旋回04",
+   "caption": "ev_sv本社ビル旋回04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：ev_sv突進02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv突進02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_02_0137.jpg",
+   "asset_id": "ev_sv_02_0137",
+   "group_id": "ev_sv突進02",
+   "caption": "ev_sv突進02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：ev_sv突進駐車場01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv突進駐車場01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_01_0139.jpg",
+   "asset_id": "ev_sv_01_0139",
+   "group_id": "ev_sv突進駐車場01",
+   "caption": "ev_sv突進駐車場01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：ev_sv銃撃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sv銃撃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_sv_0140.jpg",
+   "asset_id": "ev_sv_0140",
+   "group_id": "ev_sv銃撃",
+   "caption": "ev_sv銃撃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：ev_t01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t01.jpg",
+   "asset_id": "ev_t01",
+   "group_id": "ev_t01",
+   "caption": "ev_t01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：ev_t02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t02.jpg",
+   "asset_id": "ev_t02",
+   "group_id": "ev_t02",
+   "caption": "ev_t02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：ev_t03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t03.jpg",
+   "asset_id": "ev_t03",
+   "group_id": "ev_t03",
+   "caption": "ev_t03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：ev_t04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t04.jpg",
+   "asset_id": "ev_t04",
+   "group_id": "ev_t04",
+   "caption": "ev_t04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：ev_t05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t05.jpg",
+   "asset_id": "ev_t05",
+   "group_id": "ev_t05",
+   "caption": "ev_t05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：ev_t06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t06.jpg",
+   "asset_id": "ev_t06",
+   "group_id": "ev_t06",
+   "caption": "ev_t06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：ev_t07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t07.jpg",
+   "asset_id": "ev_t07",
+   "group_id": "ev_t07",
+   "caption": "ev_t07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：ev_t08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t08.jpg",
+   "asset_id": "ev_t08",
+   "group_id": "ev_t08",
+   "caption": "ev_t08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：ev_t09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t09.jpg",
+   "asset_id": "ev_t09",
+   "group_id": "ev_t09",
+   "caption": "ev_t09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：ev_t10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t10.jpg",
+   "asset_id": "ev_t10",
+   "group_id": "ev_t10",
+   "caption": "ev_t10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：ev_t11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t11.jpg",
+   "asset_id": "ev_t11",
+   "group_id": "ev_t11",
+   "caption": "ev_t11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：ev_t12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t12.jpg",
+   "asset_id": "ev_t12",
+   "group_id": "ev_t12",
+   "caption": "ev_t12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：ev_t13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t13.jpg",
+   "asset_id": "ev_t13",
+   "group_id": "ev_t13",
+   "caption": "ev_t13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：ev_t14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t14.jpg",
+   "asset_id": "ev_t14",
+   "group_id": "ev_t14",
+   "caption": "ev_t14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：ev_t15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t15.jpg",
+   "asset_id": "ev_t15",
+   "group_id": "ev_t15",
+   "caption": "ev_t15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：ev_t16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t16.jpg",
+   "asset_id": "ev_t16",
+   "group_id": "ev_t16",
+   "caption": "ev_t16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：ev_t17】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t17.jpg",
+   "asset_id": "ev_t17",
+   "group_id": "ev_t17",
+   "caption": "ev_t17"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：ev_t18】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t18.jpg",
+   "asset_id": "ev_t18",
+   "group_id": "ev_t18",
+   "caption": "ev_t18"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：ev_t19】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t19.jpg",
+   "asset_id": "ev_t19",
+   "group_id": "ev_t19",
+   "caption": "ev_t19"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：ev_t20】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t20.jpg",
+   "asset_id": "ev_t20",
+   "group_id": "ev_t20",
+   "caption": "ev_t20"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：ev_t21】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t21.jpg",
+   "asset_id": "ev_t21",
+   "group_id": "ev_t21",
+   "caption": "ev_t21"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：ev_t22】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t22.jpg",
+   "asset_id": "ev_t22",
+   "group_id": "ev_t22",
+   "caption": "ev_t22"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：ev_t23】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t23.jpg",
+   "asset_id": "ev_t23",
+   "group_id": "ev_t23",
+   "caption": "ev_t23"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：ev_t24】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t24.jpg",
+   "asset_id": "ev_t24",
+   "group_id": "ev_t24",
+   "caption": "ev_t24"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：ev_t25】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t25",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t25.jpg",
+   "asset_id": "ev_t25",
+   "group_id": "ev_t25",
+   "caption": "ev_t25"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：ev_t26】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t26",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t26.jpg",
+   "asset_id": "ev_t26",
+   "group_id": "ev_t26",
+   "caption": "ev_t26"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：ev_t27】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_t27",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_t27.jpg",
+   "asset_id": "ev_t27",
+   "group_id": "ev_t27",
+   "caption": "ev_t27"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：ev_tw01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw01.jpg",
+   "asset_id": "ev_tw01",
+   "group_id": "ev_tw01",
+   "caption": "ev_tw01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：ev_tw02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw02.jpg",
+   "asset_id": "ev_tw02",
+   "group_id": "ev_tw02",
+   "caption": "ev_tw02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：ev_tw03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw03.jpg",
+   "asset_id": "ev_tw03",
+   "group_id": "ev_tw03",
+   "caption": "ev_tw03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：ev_tw04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw04.jpg",
+   "asset_id": "ev_tw04",
+   "group_id": "ev_tw04",
+   "caption": "ev_tw04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：ev_tw05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw05.jpg",
+   "asset_id": "ev_tw05",
+   "group_id": "ev_tw05",
+   "caption": "ev_tw05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：ev_tw06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw06.jpg",
+   "asset_id": "ev_tw06",
+   "group_id": "ev_tw06",
+   "caption": "ev_tw06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：ev_tw07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw07.jpg",
+   "asset_id": "ev_tw07",
+   "group_id": "ev_tw07",
+   "caption": "ev_tw07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：ev_tw08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw08.jpg",
+   "asset_id": "ev_tw08",
+   "group_id": "ev_tw08",
+   "caption": "ev_tw08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：ev_tw09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_tw09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_tw09.jpg",
+   "asset_id": "ev_tw09",
+   "group_id": "ev_tw09",
+   "caption": "ev_tw09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：ev_x01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x01.jpg",
+   "asset_id": "ev_x01",
+   "group_id": "ev_x01",
+   "caption": "ev_x01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：ev_x02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x02.jpg",
+   "asset_id": "ev_x02",
+   "group_id": "ev_x02",
+   "caption": "ev_x02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：ev_x03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x03.jpg",
+   "asset_id": "ev_x03",
+   "group_id": "ev_x03",
+   "caption": "ev_x03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：ev_x04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x04.jpg",
+   "asset_id": "ev_x04",
+   "group_id": "ev_x04",
+   "caption": "ev_x04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：ev_x05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x05.jpg",
+   "asset_id": "ev_x05",
+   "group_id": "ev_x05",
+   "caption": "ev_x05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：ev_x06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x06.jpg",
+   "asset_id": "ev_x06",
+   "group_id": "ev_x06",
+   "caption": "ev_x06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：ev_x07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x07.jpg",
+   "asset_id": "ev_x07",
+   "group_id": "ev_x07",
+   "caption": "ev_x07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：ev_x08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x08.jpg",
+   "asset_id": "ev_x08",
+   "group_id": "ev_x08",
+   "caption": "ev_x08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：ev_x09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x09.jpg",
+   "asset_id": "ev_x09",
+   "group_id": "ev_x09",
+   "caption": "ev_x09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：ev_x10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x10.jpg",
+   "asset_id": "ev_x10",
+   "group_id": "ev_x10",
+   "caption": "ev_x10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：ev_x11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x11.jpg",
+   "asset_id": "ev_x11",
+   "group_id": "ev_x11",
+   "caption": "ev_x11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：ev_x12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_x12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/063-Kikokugai/ev_x12.jpg",
+   "asset_id": "ev_x12",
+   "group_id": "ev_x12",
+   "caption": "ev_x12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "鬼哭街 The Cyber Slayer（残篇・章别编）"
+ "title": "鬼哭街 The Cyber Slayer（残篇・章别编）",
+ "cover": "data/cg_assets/063-Kikokugai/cover.jpg"
 }

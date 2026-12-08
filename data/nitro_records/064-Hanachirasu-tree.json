@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　序章（プロローグ・标题选单・操作说明）"
+   "text": "第一部　序章（プロローグ・标题选单・操作说明）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "序章　プロローグ（时值战国…不死军现身旧帝都；含「野望」模式入口与操作说明）"
+   "text": "【序章　プロローグ（时值战国…不死军现身旧帝都；含「野望」模式入口与操作说明）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -639,14 +642,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　本篇　五章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　本篇　五章」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　本篇　五章"
+   "text": "第二部　本篇　五章",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第一章　花の刻　（第一章　花の刻・cn_刃鸣_01.nps）"
+   "text": "【第一章　花の刻　（第一章　花の刻・cn_刃鸣_01.nps）】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4691,7 +4709,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第二章　火炎陣　（第二章　火炎陣・cn_刃鸣_02.nps）"
+   "text": "【第二章　火炎陣　（第二章　火炎陣・cn_刃鸣_02.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12066,7 +12085,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第三章　昼の月　（第三章　昼の月・cn_刃鸣_03.nps）"
+   "text": "【第三章　昼の月　（第三章　昼の月・cn_刃鸣_03.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19996,7 +20016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第四章　鬼哭街　（第四章　鬼哭街・cn_刃鸣_04.nps）"
+   "text": "【第四章　鬼哭街　（第四章　鬼哭街・cn_刃鸣_04.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24286,7 +24307,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "終章　風の塔　（終章　風の塔・cn_刃鸣_05.nps）"
+   "text": "【終章　風の塔　（終章　風の塔・cn_刃鸣_05.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28739,14 +28761,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　各结局（ED02–ED06）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　各结局（ED02–ED06）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　各结局（ED02–ED06）"
+   "text": "第三部　各结局（ED02–ED06）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＥＤ02　（cn_刃鸣_ed02.nps）"
+   "text": "【ＥＤ02　（cn_刃鸣_ed02.nps）】",
+   "anchor": "node-n_00009",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28971,7 +29008,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＥＤ03　（cn_刃鸣_ed03.nps）"
+   "text": "【ＥＤ03　（cn_刃鸣_ed03.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29166,7 +29204,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＥＤ04　（cn_刃鸣_ed04.nps）"
+   "text": "【ＥＤ04　（cn_刃鸣_ed04.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29321,7 +29360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＥＤ05　（cn_刃鸣_ed05.nps）"
+   "text": "【ＥＤ05　（cn_刃鸣_ed05.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29461,7 +29501,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＥＤ06（真・结局）　（cn_刃鸣_ed06.nps）"
+   "text": "【ＥＤ06（真・结局）　（cn_刃鸣_ed06.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30464,14 +30505,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　戦略層「尼子野望」模式」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　戦略層「尼子野望」模式」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　戦略層「尼子野望」模式"
+   "text": "第四部　戦略層「尼子野望」模式",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "势力选择・行动国决定（含 内政／行动选择 指令行）　（cn_决定行动国.nps）"
+   "text": "【势力选择・行动国决定（含 内政／行动选择 指令行）　（cn_决定行动国.nps）】",
+   "anchor": "node-n_00015",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30486,7 +30542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "回合头（各势力收支）　（cn_回头.nps）"
+   "text": "【回合头（各势力收支）　（cn_回头.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32211,7 +32268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "地图视图（支配状况）　（cn_地图视图.nps）"
+   "text": "【地图视图（支配状况）　（cn_地图视图.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32766,7 +32824,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "外交　（cn_外交.nps）"
+   "text": "【外交　（cn_外交.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33206,7 +33265,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "情报　（cn_情报.nps）"
+   "text": "【情报　（cn_情报.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33241,7 +33301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "谋略　（cn_谋略.nps）"
+   "text": "【谋略　（cn_谋略.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34356,7 +34417,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "战争（侵略）　（cn_战争.nps）"
+   "text": "【战争（侵略）　（cn_战争.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35476,7 +35538,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "迎击　（cn_迎击.nps）"
+   "text": "【迎击　（cn_迎击.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36561,7 +36624,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "战斗前事件　（cn_战斗前ev.nps）"
+   "text": "【战斗前事件　（cn_战斗前ev.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36961,7 +37025,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＣＰＵ：府厅　（cn_CPU府厅.nps）"
+   "text": "【ＣＰＵ：府厅　（cn_CPU府厅.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37026,7 +37091,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＣＰＵ：戒严　（cn_CPU戒严.nps）"
+   "text": "【ＣＰＵ：戒严　（cn_CPU戒严.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37096,7 +37162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＣＰＵ：泷川　（cn_CPU泷川.nps）"
+   "text": "【ＣＰＵ：泷川　（cn_CPU泷川.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37166,7 +37233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＣＰＵ：矛　（cn_CPU矛.nps）"
+   "text": "【ＣＰＵ：矛　（cn_CPU矛.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37229,14 +37297,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　鉴赏模式与菜单」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　鉴赏模式与菜单」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　鉴赏模式与菜单"
+   "text": "附录　鉴赏模式与菜单",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "主菜单　（cn_h_menu.nps）"
+   "text": "【主菜单　（cn_h_menu.nps）】",
+   "anchor": "node-n_00029",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37252,8 +37335,2783 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：ed01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ed01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ed01.jpg",
+   "asset_id": "ed01",
+   "group_id": "ed01",
+   "caption": "ed01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：ed02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ed02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ed02.jpg",
+   "asset_id": "ed02",
+   "group_id": "ed02",
+   "caption": "ed02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：end01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-end01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/end01.jpg",
+   "asset_id": "end01",
+   "group_id": "end01",
+   "caption": "end01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：ev01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev01.jpg",
+   "asset_id": "ev01",
+   "group_id": "ev01",
+   "caption": "ev01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：ev02（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev02.jpg",
+   "asset_id": "ev02",
+   "group_id": "ev02",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev02a.jpg",
+   "asset_id": "ev02a",
+   "group_id": "ev02",
+   "caption": "差分 2/3：ev02a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev02b.jpg",
+   "asset_id": "ev02b",
+   "group_id": "ev02",
+   "caption": "差分 3/3：ev02b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：ev03（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev03.jpg",
+   "asset_id": "ev03",
+   "group_id": "ev03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev03a.jpg",
+   "asset_id": "ev03a",
+   "group_id": "ev03",
+   "caption": "差分 2/2：ev03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：ev04（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev04.jpg",
+   "asset_id": "ev04",
+   "group_id": "ev04",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev04a.jpg",
+   "asset_id": "ev04a",
+   "group_id": "ev04",
+   "caption": "差分 2/3：ev04a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev04b.jpg",
+   "asset_id": "ev04b",
+   "group_id": "ev04",
+   "caption": "差分 3/3：ev04b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：ev05（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev05.jpg",
+   "asset_id": "ev05",
+   "group_id": "ev05",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev05a.jpg",
+   "asset_id": "ev05a",
+   "group_id": "ev05",
+   "caption": "差分 2/4：ev05a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev05b.jpg",
+   "asset_id": "ev05b",
+   "group_id": "ev05",
+   "caption": "差分 3/4：ev05b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev05c.jpg",
+   "asset_id": "ev05c",
+   "group_id": "ev05",
+   "caption": "差分 4/4：ev05c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：ev06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev06.jpg",
+   "asset_id": "ev06",
+   "group_id": "ev06",
+   "caption": "ev06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：ev07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev07.jpg",
+   "asset_id": "ev07",
+   "group_id": "ev07",
+   "caption": "ev07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：ev08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev08.jpg",
+   "asset_id": "ev08",
+   "group_id": "ev08",
+   "caption": "ev08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：ev09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev09.jpg",
+   "asset_id": "ev09",
+   "group_id": "ev09",
+   "caption": "ev09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：ev10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev10.jpg",
+   "asset_id": "ev10",
+   "group_id": "ev10",
+   "caption": "ev10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：ev100（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev100",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev100.jpg",
+   "asset_id": "ev100",
+   "group_id": "ev100",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev100a.jpg",
+   "asset_id": "ev100a",
+   "group_id": "ev100",
+   "caption": "差分 2/2：ev100a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：ev101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev101.jpg",
+   "asset_id": "ev101",
+   "group_id": "ev101",
+   "caption": "ev101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：ev102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev102.jpg",
+   "asset_id": "ev102",
+   "group_id": "ev102",
+   "caption": "ev102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：ev11（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev11.jpg",
+   "asset_id": "ev11",
+   "group_id": "ev11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev11a.jpg",
+   "asset_id": "ev11a",
+   "group_id": "ev11",
+   "caption": "差分 2/2：ev11a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：ev12（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev12.jpg",
+   "asset_id": "ev12",
+   "group_id": "ev12",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev12a.jpg",
+   "asset_id": "ev12a",
+   "group_id": "ev12",
+   "caption": "差分 2/2：ev12a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：ev13（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev13.jpg",
+   "asset_id": "ev13",
+   "group_id": "ev13",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev13a.jpg",
+   "asset_id": "ev13a",
+   "group_id": "ev13",
+   "caption": "差分 2/3：ev13a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev13b.jpg",
+   "asset_id": "ev13b",
+   "group_id": "ev13",
+   "caption": "差分 3/3：ev13b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：ev14（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev14.jpg",
+   "asset_id": "ev14",
+   "group_id": "ev14",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev14a.jpg",
+   "asset_id": "ev14a",
+   "group_id": "ev14",
+   "caption": "差分 2/2：ev14a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：ev15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev15.jpg",
+   "asset_id": "ev15",
+   "group_id": "ev15",
+   "caption": "ev15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：ev16（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev16.jpg",
+   "asset_id": "ev16",
+   "group_id": "ev16",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev16a.jpg",
+   "asset_id": "ev16a",
+   "group_id": "ev16",
+   "caption": "差分 2/2：ev16a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：ev20（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev20.jpg",
+   "asset_id": "ev20",
+   "group_id": "ev20",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev20a.jpg",
+   "asset_id": "ev20a",
+   "group_id": "ev20",
+   "caption": "差分 2/3：ev20a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev20b.jpg",
+   "asset_id": "ev20b",
+   "group_id": "ev20",
+   "caption": "差分 3/3：ev20b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：ev21】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev21.jpg",
+   "asset_id": "ev21",
+   "group_id": "ev21",
+   "caption": "ev21"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：ev22】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev22.jpg",
+   "asset_id": "ev22",
+   "group_id": "ev22",
+   "caption": "ev22"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：ev23（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev23.jpg",
+   "asset_id": "ev23",
+   "group_id": "ev23",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev23_up.jpg",
+   "asset_id": "ev23_up",
+   "group_id": "ev23",
+   "caption": "差分 2/2：ev23_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：ev24（共 6 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24.jpg",
+   "asset_id": "ev24",
+   "group_id": "ev24",
+   "caption": "差分 1/6"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24_up.jpg",
+   "asset_id": "ev24_up",
+   "group_id": "ev24",
+   "caption": "差分 2/6：ev24_up"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24a.jpg",
+   "asset_id": "ev24a",
+   "group_id": "ev24",
+   "caption": "差分 3/6：ev24a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24b.jpg",
+   "asset_id": "ev24b",
+   "group_id": "ev24",
+   "caption": "差分 4/6：ev24b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24c.jpg",
+   "asset_id": "ev24c",
+   "group_id": "ev24",
+   "caption": "差分 5/6：ev24c"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24d.jpg",
+   "asset_id": "ev24d",
+   "group_id": "ev24",
+   "caption": "差分 6/6：ev24d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：ev24a_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev24a_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24a_up.jpg",
+   "asset_id": "ev24a_up",
+   "group_id": "ev24a_up",
+   "caption": "ev24a_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：ev24b_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev24b_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24b_up.jpg",
+   "asset_id": "ev24b_up",
+   "group_id": "ev24b_up",
+   "caption": "ev24b_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：ev24c_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev24c_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24c_up.jpg",
+   "asset_id": "ev24c_up",
+   "group_id": "ev24c_up",
+   "caption": "ev24c_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：ev24d_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev24d_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev24d_up.jpg",
+   "asset_id": "ev24d_up",
+   "group_id": "ev24d_up",
+   "caption": "ev24d_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：ev25】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev25",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev25.jpg",
+   "asset_id": "ev25",
+   "group_id": "ev25",
+   "caption": "ev25"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：ev26】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev26",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev26.jpg",
+   "asset_id": "ev26",
+   "group_id": "ev26",
+   "caption": "ev26"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：ev27】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev27",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev27.jpg",
+   "asset_id": "ev27",
+   "group_id": "ev27",
+   "caption": "ev27"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：ev30（共 5 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev30",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev30.jpg",
+   "asset_id": "ev30",
+   "group_id": "ev30",
+   "caption": "差分 1/5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev30_2.jpg",
+   "asset_id": "ev30_2",
+   "group_id": "ev30",
+   "caption": "差分 2/5：ev30_2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev30a.jpg",
+   "asset_id": "ev30a",
+   "group_id": "ev30",
+   "caption": "差分 3/5：ev30a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev30b.jpg",
+   "asset_id": "ev30b",
+   "group_id": "ev30",
+   "caption": "差分 4/5：ev30b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev30c.jpg",
+   "asset_id": "ev30c",
+   "group_id": "ev30",
+   "caption": "差分 5/5：ev30c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：ev30a_2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev30a_2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev30a_2.jpg",
+   "asset_id": "ev30a_2",
+   "group_id": "ev30a_2",
+   "caption": "ev30a_2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：ev30c_2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev30c_2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev30c_2.jpg",
+   "asset_id": "ev30c_2",
+   "group_id": "ev30c_2",
+   "caption": "ev30c_2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：ev31】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev31",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev31.jpg",
+   "asset_id": "ev31",
+   "group_id": "ev31",
+   "caption": "ev31"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：ev32】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev32",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev32.jpg",
+   "asset_id": "ev32",
+   "group_id": "ev32",
+   "caption": "ev32"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：ev33】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev33",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev33.jpg",
+   "asset_id": "ev33",
+   "group_id": "ev33",
+   "caption": "ev33"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：ev34】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev34",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev34.jpg",
+   "asset_id": "ev34",
+   "group_id": "ev34",
+   "caption": "ev34"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：ev35（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev35",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev35.jpg",
+   "asset_id": "ev35",
+   "group_id": "ev35",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev35a.jpg",
+   "asset_id": "ev35a",
+   "group_id": "ev35",
+   "caption": "差分 2/2：ev35a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：ev36】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev36",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev36.jpg",
+   "asset_id": "ev36",
+   "group_id": "ev36",
+   "caption": "ev36"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：ev37】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev37",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev37.jpg",
+   "asset_id": "ev37",
+   "group_id": "ev37",
+   "caption": "ev37"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：ev38（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev38",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev38.jpg",
+   "asset_id": "ev38",
+   "group_id": "ev38",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev38a.jpg",
+   "asset_id": "ev38a",
+   "group_id": "ev38",
+   "caption": "差分 2/2：ev38a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：ev39（共 5 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev39",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39.jpg",
+   "asset_id": "ev39",
+   "group_id": "ev39",
+   "caption": "差分 1/5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39_up.jpg",
+   "asset_id": "ev39_up",
+   "group_id": "ev39",
+   "caption": "差分 2/5：ev39_up"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39_up2.jpg",
+   "asset_id": "ev39_up2",
+   "group_id": "ev39",
+   "caption": "差分 3/5：ev39_up2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39a.jpg",
+   "asset_id": "ev39a",
+   "group_id": "ev39",
+   "caption": "差分 4/5：ev39a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39b.jpg",
+   "asset_id": "ev39b",
+   "group_id": "ev39",
+   "caption": "差分 5/5：ev39b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：ev39a_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev39a_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39a_up.jpg",
+   "asset_id": "ev39a_up",
+   "group_id": "ev39a_up",
+   "caption": "ev39a_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：ev39a_up2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev39a_up2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39a_up2.jpg",
+   "asset_id": "ev39a_up2",
+   "group_id": "ev39a_up2",
+   "caption": "ev39a_up2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：ev39b_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev39b_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39b_up.jpg",
+   "asset_id": "ev39b_up",
+   "group_id": "ev39b_up",
+   "caption": "ev39b_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：ev39b_up2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev39b_up2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev39b_up2.jpg",
+   "asset_id": "ev39b_up2",
+   "group_id": "ev39b_up2",
+   "caption": "ev39b_up2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：ev40（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev40",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev40.jpg",
+   "asset_id": "ev40",
+   "group_id": "ev40",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev40a.jpg",
+   "asset_id": "ev40a",
+   "group_id": "ev40",
+   "caption": "差分 2/2：ev40a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：ev50】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev50",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev50.jpg",
+   "asset_id": "ev50",
+   "group_id": "ev50",
+   "caption": "ev50"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：ev51】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev51",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev51.jpg",
+   "asset_id": "ev51",
+   "group_id": "ev51",
+   "caption": "ev51"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：ev52（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev52",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev52.jpg",
+   "asset_id": "ev52",
+   "group_id": "ev52",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev52a.jpg",
+   "asset_id": "ev52a",
+   "group_id": "ev52",
+   "caption": "差分 2/2：ev52a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：ev53】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev53",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev53.jpg",
+   "asset_id": "ev53",
+   "group_id": "ev53",
+   "caption": "ev53"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：ev54（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev54",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev54.jpg",
+   "asset_id": "ev54",
+   "group_id": "ev54",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev54_up.jpg",
+   "asset_id": "ev54_up",
+   "group_id": "ev54",
+   "caption": "差分 2/4：ev54_up"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev54a.jpg",
+   "asset_id": "ev54a",
+   "group_id": "ev54",
+   "caption": "差分 3/4：ev54a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev54b.jpg",
+   "asset_id": "ev54b",
+   "group_id": "ev54",
+   "caption": "差分 4/4：ev54b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：ev54a_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev54a_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev54a_up.jpg",
+   "asset_id": "ev54a_up",
+   "group_id": "ev54a_up",
+   "caption": "ev54a_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：ev54b_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev54b_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev54b_up.jpg",
+   "asset_id": "ev54b_up",
+   "group_id": "ev54b_up",
+   "caption": "ev54b_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：ev55】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev55",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev55.jpg",
+   "asset_id": "ev55",
+   "group_id": "ev55",
+   "caption": "ev55"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：ev56（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev56",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev56.jpg",
+   "asset_id": "ev56",
+   "group_id": "ev56",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev56a.jpg",
+   "asset_id": "ev56a",
+   "group_id": "ev56",
+   "caption": "差分 2/2：ev56a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：ev57】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev57",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev57.jpg",
+   "asset_id": "ev57",
+   "group_id": "ev57",
+   "caption": "ev57"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：ev58（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev58",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev58.jpg",
+   "asset_id": "ev58",
+   "group_id": "ev58",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev58a.jpg",
+   "asset_id": "ev58a",
+   "group_id": "ev58",
+   "caption": "差分 2/2：ev58a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：ev59（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev59",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev59.jpg",
+   "asset_id": "ev59",
+   "group_id": "ev59",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev59a.jpg",
+   "asset_id": "ev59a",
+   "group_id": "ev59",
+   "caption": "差分 2/3：ev59a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev59b.jpg",
+   "asset_id": "ev59b",
+   "group_id": "ev59",
+   "caption": "差分 3/3：ev59b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：ev60（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev60",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev60.jpg",
+   "asset_id": "ev60",
+   "group_id": "ev60",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev60a.jpg",
+   "asset_id": "ev60a",
+   "group_id": "ev60",
+   "caption": "差分 2/2：ev60a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：ev70（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev70",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev70.jpg",
+   "asset_id": "ev70",
+   "group_id": "ev70",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev70a.jpg",
+   "asset_id": "ev70a",
+   "group_id": "ev70",
+   "caption": "差分 2/2：ev70a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：ev71（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev71",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev71.jpg",
+   "asset_id": "ev71",
+   "group_id": "ev71",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev71_up.jpg",
+   "asset_id": "ev71_up",
+   "group_id": "ev71",
+   "caption": "差分 2/3：ev71_up"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev71a.jpg",
+   "asset_id": "ev71a",
+   "group_id": "ev71",
+   "caption": "差分 3/3：ev71a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：ev72】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev72",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev72.jpg",
+   "asset_id": "ev72",
+   "group_id": "ev72",
+   "caption": "ev72"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：ev73（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev73",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev73.jpg",
+   "asset_id": "ev73",
+   "group_id": "ev73",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev73a.jpg",
+   "asset_id": "ev73a",
+   "group_id": "ev73",
+   "caption": "差分 2/3：ev73a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev73b.jpg",
+   "asset_id": "ev73b",
+   "group_id": "ev73",
+   "caption": "差分 3/3：ev73b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：ev74（共 7 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev74",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74.jpg",
+   "asset_id": "ev74",
+   "group_id": "ev74",
+   "caption": "差分 1/7"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74_1.jpg",
+   "asset_id": "ev74_1",
+   "group_id": "ev74",
+   "caption": "差分 2/7：ev74_1"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74_2.jpg",
+   "asset_id": "ev74_2",
+   "group_id": "ev74",
+   "caption": "差分 3/7：ev74_2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74_3.jpg",
+   "asset_id": "ev74_3",
+   "group_id": "ev74",
+   "caption": "差分 4/7：ev74_3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74a.jpg",
+   "asset_id": "ev74a",
+   "group_id": "ev74",
+   "caption": "差分 5/7：ev74a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74b.jpg",
+   "asset_id": "ev74b",
+   "group_id": "ev74",
+   "caption": "差分 6/7：ev74b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74c.jpg",
+   "asset_id": "ev74c",
+   "group_id": "ev74",
+   "caption": "差分 7/7：ev74c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：ev74a_1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev74a_1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74a_1.jpg",
+   "asset_id": "ev74a_1",
+   "group_id": "ev74a_1",
+   "caption": "ev74a_1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：ev74a_2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev74a_2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74a_2.jpg",
+   "asset_id": "ev74a_2",
+   "group_id": "ev74a_2",
+   "caption": "ev74a_2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：ev74b_1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev74b_1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74b_1.jpg",
+   "asset_id": "ev74b_1",
+   "group_id": "ev74b_1",
+   "caption": "ev74b_1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：ev74b_2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev74b_2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74b_2.jpg",
+   "asset_id": "ev74b_2",
+   "group_id": "ev74b_2",
+   "caption": "ev74b_2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：ev74b_3】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev74b_3",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74b_3.jpg",
+   "asset_id": "ev74b_3",
+   "group_id": "ev74b_3",
+   "caption": "ev74b_3"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：ev74b_4】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev74b_4",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74b_4.jpg",
+   "asset_id": "ev74b_4",
+   "group_id": "ev74b_4",
+   "caption": "ev74b_4"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：ev74b_5】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev74b_5",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev74b_5.jpg",
+   "asset_id": "ev74b_5",
+   "group_id": "ev74b_5",
+   "caption": "ev74b_5"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：ev75（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev75",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev75.jpg",
+   "asset_id": "ev75",
+   "group_id": "ev75",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev75_up.jpg",
+   "asset_id": "ev75_up",
+   "group_id": "ev75",
+   "caption": "差分 2/2：ev75_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：ev76（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev76",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev76.jpg",
+   "asset_id": "ev76",
+   "group_id": "ev76",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev76a.jpg",
+   "asset_id": "ev76a",
+   "group_id": "ev76",
+   "caption": "差分 2/2：ev76a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：ev80】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev80",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev80.jpg",
+   "asset_id": "ev80",
+   "group_id": "ev80",
+   "caption": "ev80"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：ev81】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev81",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev81.jpg",
+   "asset_id": "ev81",
+   "group_id": "ev81",
+   "caption": "ev81"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：ev82】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev82",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev82.jpg",
+   "asset_id": "ev82",
+   "group_id": "ev82",
+   "caption": "ev82"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：ev83（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev83",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev83.jpg",
+   "asset_id": "ev83",
+   "group_id": "ev83",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev83a.jpg",
+   "asset_id": "ev83a",
+   "group_id": "ev83",
+   "caption": "差分 2/3：ev83a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev83b.jpg",
+   "asset_id": "ev83b",
+   "group_id": "ev83",
+   "caption": "差分 3/3：ev83b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：ev84（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev84",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev84.jpg",
+   "asset_id": "ev84",
+   "group_id": "ev84",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev84a.jpg",
+   "asset_id": "ev84a",
+   "group_id": "ev84",
+   "caption": "差分 2/3：ev84a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev84b.jpg",
+   "asset_id": "ev84b",
+   "group_id": "ev84",
+   "caption": "差分 3/3：ev84b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：ev84a_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev84a_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev84a_up.jpg",
+   "asset_id": "ev84a_up",
+   "group_id": "ev84a_up",
+   "caption": "ev84a_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：ev84b_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev84b_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev84b_up.jpg",
+   "asset_id": "ev84b_up",
+   "group_id": "ev84b_up",
+   "caption": "ev84b_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：ev85】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev85",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev85.jpg",
+   "asset_id": "ev85",
+   "group_id": "ev85",
+   "caption": "ev85"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：ev86（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev86",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev86.jpg",
+   "asset_id": "ev86",
+   "group_id": "ev86",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev86a.jpg",
+   "asset_id": "ev86a",
+   "group_id": "ev86",
+   "caption": "差分 2/4：ev86a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev86b.jpg",
+   "asset_id": "ev86b",
+   "group_id": "ev86",
+   "caption": "差分 3/4：ev86b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev86c.jpg",
+   "asset_id": "ev86c",
+   "group_id": "ev86",
+   "caption": "差分 4/4：ev86c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：ev87】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev87",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev87.jpg",
+   "asset_id": "ev87",
+   "group_id": "ev87",
+   "caption": "ev87"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：ev88】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev88",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev88.jpg",
+   "asset_id": "ev88",
+   "group_id": "ev88",
+   "caption": "ev88"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：ev88a_up】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev88a_up",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev88a_up.jpg",
+   "asset_id": "ev88a_up",
+   "group_id": "ev88a_up",
+   "caption": "ev88a_up"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：ev90（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev90",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev90.jpg",
+   "asset_id": "ev90",
+   "group_id": "ev90",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev90a.jpg",
+   "asset_id": "ev90a",
+   "group_id": "ev90",
+   "caption": "差分 2/2：ev90a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：ev91（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev91",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev91.jpg",
+   "asset_id": "ev91",
+   "group_id": "ev91",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev91a.jpg",
+   "asset_id": "ev91a",
+   "group_id": "ev91",
+   "caption": "差分 2/4：ev91a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev91b.jpg",
+   "asset_id": "ev91b",
+   "group_id": "ev91",
+   "caption": "差分 3/4：ev91b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev91c.jpg",
+   "asset_id": "ev91c",
+   "group_id": "ev91",
+   "caption": "差分 4/4：ev91c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：ev92（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev92",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev92.jpg",
+   "asset_id": "ev92",
+   "group_id": "ev92",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev92a.jpg",
+   "asset_id": "ev92a",
+   "group_id": "ev92",
+   "caption": "差分 2/2：ev92a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：ev93】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev93",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev93.jpg",
+   "asset_id": "ev93",
+   "group_id": "ev93",
+   "caption": "ev93"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：ev94】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev94",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/064-Hanachirasu/ev94.jpg",
+   "asset_id": "ev94",
+   "group_id": "ev94",
+   "caption": "ev94"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "刃鳴散らす（花散る）　章别编"
+ "title": "刃鳴散らす（花散る）　章别编",
+ "cover": "data/cg_assets/064-Hanachirasu/cover.jpg"
 }

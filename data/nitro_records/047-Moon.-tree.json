@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　序幕（PROLOGUE）　1 幕 / 19 段 / 473 字"
+   "text": "第一部　序幕（PROLOGUE）　1 幕 / 19 段 / 473 字",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PROLOGUE　序幕（19 段 / 473 字）"
+   "text": "【▸ PROLOGUE　序幕（19 段 / 473 字）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124,14 +127,29 @@
    "text": "こんな思いに駆り立てられることもなかっただろうから。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　共用段（每日都会经过的场景）　2 幕 / 806 段 / 10987 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　共用段（每日都会经过的场景）　2 幕 / 806 段 / 10987 字」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　共用段（每日都会经过的场景）　2 幕 / 806 段 / 10987 字"
+   "text": "第二部　共用段（每日都会经过的场景）　2 幕 / 806 段 / 10987 字",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MINMES　ミンメスの部屋（各日共通の探索パート）（755 段 / 10202 字）　每一天都会回来的机械室探索，各日共用同一套文本"
+   "text": "【▸ MINMES　ミンメスの部屋（各日共通の探索パート）（755 段 / 10202 字）　每一天都会回来的机械室探索，各日共用同一套文本】",
+   "anchor": "node-n_00002",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3911,7 +3929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DEAD1　死亡（バッドエンド）（51 段 / 785 字）　Ｂ／Ｃ 两条地下支线共用的死亡结局（`DEAD1 → Init`）"
+   "text": "【▸ DEAD1　死亡（バッドエンド）（51 段 / 785 字）　Ｂ／Ｃ 两条地下支线共用的死亡结局（`DEAD1 → Init`）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4171,17 +4190,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 共用段在游戏里每天都会重放，按《树状编书规范》只印一次（不是删减：这几幕在平铺本里也只出现一次，正文一条未动）。"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第三部　第１日　1 幕 / 990 段 / 15986 字"
+   "text": "【▸ 共用段在游戏里每天都会重放，按《树状编书规范》只印一次（不是删减：这几幕在平铺本里也只出现一次，正文一条未动）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY01　第一日・本編（990 段 / 15986 字）"
+   "text": "→ 进入「第三部　第１日　1 幕 / 990 段 / 15986 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　第１日　1 幕 / 990 段 / 15986 字」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第三部　第１日　1 幕 / 990 段 / 15986 字",
+   "anchor": "part-part_003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【▸ DAY01　第一日・本編（990 段 / 15986 字）】",
+   "anchor": "node-n_00005",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9134,14 +9169,29 @@
    "text": "声 「起きろぉ、朝だぞっ」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　第２日　1 幕 / 1342 段 / 19237 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　第２日　1 幕 / 1342 段 / 19237 字」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　第２日　1 幕 / 1342 段 / 19237 字"
+   "text": "第四部　第２日　1 幕 / 1342 段 / 19237 字",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY02　第二日・本編（1342 段 / 19237 字）"
+   "text": "【▸ DAY02　第二日・本編（1342 段 / 19237 字）】",
+   "anchor": "node-n_00006",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15854,14 +15904,29 @@
    "text": "声 「郁未っ、朝だよっ」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　第３日　6 幕 / 2012 段 / 29693 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　第３日　6 幕 / 2012 段 / 29693 字」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　第３日　6 幕 / 2012 段 / 29693 字"
+   "text": "第五部　第３日　6 幕 / 2012 段 / 29693 字",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY03　第三日・本編（1212 段 / 18357 字）"
+   "text": "【▸ DAY03　第三日・本編（1212 段 / 18357 字）】",
+   "anchor": "node-n_00007",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21926,7 +21991,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D2（40 段 / 374 字）"
+   "text": "【▸ UG_D2（40 段 / 374 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22131,7 +22197,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EL1（317 段 / 4103 字）"
+   "text": "【▸ EL1（317 段 / 4103 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23721,12 +23788,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D2）的出口 —— A_D2（回到枢纽，接下一日）；B_D2／C_D2（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D2）的出口 —— A_D2（回到枢纽，接下一日）；B_D2／C_D2（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D2（159 段 / 2552 字）"
+   "text": "【▸ A_D2（159 段 / 2552 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24526,7 +24595,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D2（220 段 / 3290 字）"
+   "text": "【▸ B_D2（220 段 / 3290 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25631,7 +25701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D2（64 段 / 1017 字）"
+   "text": "【▸ C_D2（64 段 / 1017 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25954,14 +26025,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　第４日　6 幕 / 1532 段 / 24767 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　第４日　6 幕 / 1532 段 / 24767 字」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　第４日　6 幕 / 1532 段 / 24767 字"
+   "text": "第六部　第４日　6 幕 / 1532 段 / 24767 字",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Day04　第四日・本編（525 段 / 7204 字）"
+   "text": "【▸ Day04　第四日・本編（525 段 / 7204 字）】",
+   "anchor": "node-n_00013",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28591,7 +28677,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D4（96 段 / 1815 字）"
+   "text": "【▸ UG_D4（96 段 / 1815 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29076,7 +29163,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EL2（365 段 / 6809 字）"
+   "text": "【▸ EL2（365 段 / 6809 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30906,12 +30994,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D4）的出口 —— A_D4（回到枢纽，接下一日）；B_D4／C_D4（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D4）的出口 —— A_D4（回到枢纽，接下一日）；B_D4／C_D4（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D4（250 段 / 4325 字）"
+   "text": "【▸ A_D4（250 段 / 4325 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32166,7 +32256,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D4（222 段 / 3421 字）"
+   "text": "【▸ B_D4（222 段 / 3421 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33281,7 +33372,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D4（74 段 / 1193 字）"
+   "text": "【▸ C_D4（74 段 / 1193 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33654,14 +33746,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　第５日　5 幕 / 1192 段 / 17246 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　第５日　5 幕 / 1192 段 / 17246 字」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　第５日　5 幕 / 1192 段 / 17246 字"
+   "text": "第七部　第５日　5 幕 / 1192 段 / 17246 字",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY05　第五日・本編（649 段 / 9024 字）"
+   "text": "【▸ DAY05　第五日・本編（649 段 / 9024 字）】",
+   "anchor": "node-n_00019",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36911,7 +37018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D5（53 段 / 615 字）"
+   "text": "【▸ UG_D5（53 段 / 615 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37181,12 +37289,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D5）的出口 —— A_D5（回到枢纽，接下一日）；B_D5／C_D5（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D5）的出口 —— A_D5（回到枢纽，接下一日）；B_D5／C_D5（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D5（179 段 / 2699 字）"
+   "text": "【▸ A_D5（179 段 / 2699 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38086,7 +38196,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D5（131 段 / 2252 字）"
+   "text": "【▸ B_D5（131 段 / 2252 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38746,7 +38857,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D5（180 段 / 2656 字）"
+   "text": "【▸ C_D5（180 段 / 2656 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39649,14 +39761,29 @@
    "text": "戻るわけにはいかない…。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　第６日　7 幕 / 1333 段 / 19193 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　第６日　7 幕 / 1333 段 / 19193 字」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　第６日　7 幕 / 1333 段 / 19193 字"
+   "text": "第八部　第６日　7 幕 / 1333 段 / 19193 字",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY06　第六日・本編（389 段 / 5140 字）"
+   "text": "【▸ DAY06　第六日・本編（389 段 / 5140 字）】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41606,7 +41733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D6（26 段 / 359 字）"
+   "text": "【▸ UG_D6（26 段 / 359 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41741,7 +41869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EL3（186 段 / 2754 字）"
+   "text": "【▸ EL3（186 段 / 2754 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42676,12 +42805,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D6）的出口 —— A_D6／C_D6Em（回到枢纽，接下一日）；B_D6／C_D6（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D6）的出口 —— A_D6／C_D6Em（回到枢纽，接下一日）；B_D6／C_D6（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D6（252 段 / 3800 字）"
+   "text": "【▸ A_D6（252 段 / 3800 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43946,7 +44077,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D6（84 段 / 1264 字）"
+   "text": "【▸ B_D6（84 段 / 1264 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44371,7 +44503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D6（76 段 / 1247 字）"
+   "text": "【▸ C_D6（76 段 / 1247 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44756,7 +44889,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D6Em（320 段 / 4629 字）"
+   "text": "【▸ C_D6Em（320 段 / 4629 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46359,14 +46493,29 @@
    "text": "この辺りも、まだ変化は見て取れない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　第７日　11 幕 / 2160 段 / 31579 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　第７日　11 幕 / 2160 段 / 31579 字」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　第７日　11 幕 / 2160 段 / 31579 字"
+   "text": "第九部　第７日　11 幕 / 2160 段 / 31579 字",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY07　第七日・本編（371 段 / 4659 字）"
+   "text": "【▸ DAY07　第七日・本編（371 段 / 4659 字）】",
+   "anchor": "node-n_00031",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48226,7 +48375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY07T　第七日・別版（Ｔ）（803 段 / 11762 字）"
+   "text": "【▸ DAY07T　第七日・別版（Ｔ）（803 段 / 11762 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52246,7 +52396,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D7（24 段 / 231 字）"
+   "text": "【▸ UG_D7（24 段 / 231 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52371,7 +52522,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D7T（24 段 / 231 字）"
+   "text": "【▸ UG_D7T（24 段 / 231 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52496,7 +52648,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EL4（221 段 / 3831 字）"
+   "text": "【▸ EL4（221 段 / 3831 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53606,12 +53759,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D7／UG_D7T）的出口 —— A_D7／A_D7T（回到枢纽，接下一日）；B_D7／C_D7／B_D7T／C_d7t（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D7／UG_D7T）的出口 —— A_D7／A_D7T（回到枢纽，接下一日）；B_D7／C_D7／B_D7T／C_d7t（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D7（179 段 / 2643 字）"
+   "text": "【▸ A_D7（179 段 / 2643 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54511,7 +54666,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D7（84 段 / 1264 字）"
+   "text": "【▸ B_D7（84 段 / 1264 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54936,7 +55092,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D7（68 段 / 1062 字）"
+   "text": "【▸ C_D7（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55281,7 +55438,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D7T（200 段 / 3055 字）"
+   "text": "【▸ A_D7T（200 段 / 3055 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56286,7 +56444,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D7T（118 段 / 1779 字）"
+   "text": "【▸ B_D7T（118 段 / 1779 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56881,7 +57040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_d7t（68 段 / 1062 字）"
+   "text": "【▸ C_d7t（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57224,14 +57384,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　第８日　5 幕 / 1147 段 / 17358 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　第８日　5 幕 / 1147 段 / 17358 字」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　第８日　5 幕 / 1147 段 / 17358 字"
+   "text": "第十部　第８日　5 幕 / 1147 段 / 17358 字",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY08　第八日・本編（762 段 / 11656 字）"
+   "text": "【▸ DAY08　第八日・本編（762 段 / 11656 字）】",
+   "anchor": "node-n_00042",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61046,7 +61221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D8（14 段 / 129 字）"
+   "text": "【▸ UG_D8（14 段 / 129 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61121,12 +61297,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D8）的出口 —— A_D8（回到枢纽，接下一日）；B_D8／C_D8（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D8）的出口 —— A_D8（回到枢纽，接下一日）；B_D8／C_D8（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D8（219 段 / 3247 字）"
+   "text": "【▸ A_D8（219 段 / 3247 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62226,7 +62404,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D8（84 段 / 1264 字）"
+   "text": "【▸ B_D8（84 段 / 1264 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62651,7 +62830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D8（68 段 / 1062 字）"
+   "text": "【▸ C_D8（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62994,14 +63174,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一部　第９日　6 幕 / 1515 段 / 23657 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一部　第９日　6 幕 / 1515 段 / 23657 字」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一部　第９日　6 幕 / 1515 段 / 23657 字"
+   "text": "第十一部　第９日　6 幕 / 1515 段 / 23657 字",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY09　第九日・本編（549 段 / 8072 字）"
+   "text": "【▸ DAY09　第九日・本編（549 段 / 8072 字）】",
+   "anchor": "node-n_00047",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -65751,7 +65946,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D9（41 段 / 451 字）"
+   "text": "【▸ UG_D9（41 段 / 451 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65961,7 +66157,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EL5（504 段 / 9108 字）"
+   "text": "【▸ EL5（504 段 / 9108 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68486,12 +68683,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D9）的出口 —— A_D9（回到枢纽，接下一日）；B_D9／C_D9（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D9）的出口 —— A_D9（回到枢纽，接下一日）；B_D9／C_D9（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D9（182 段 / 2731 字）"
+   "text": "【▸ A_D9（182 段 / 2731 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -69406,7 +69605,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D9（171 段 / 2233 字）"
+   "text": "【▸ B_D9（171 段 / 2233 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -70266,7 +70466,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D9（68 段 / 1062 字）"
+   "text": "【▸ C_D9（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70609,14 +70810,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二部　第１０日　6 幕 / 1166 段 / 16566 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二部　第１０日　6 幕 / 1166 段 / 16566 字」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二部　第１０日　6 幕 / 1166 段 / 16566 字"
+   "text": "第十二部　第１０日　6 幕 / 1166 段 / 16566 字",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY10　第十日・本編（267 段 / 3225 字）"
+   "text": "【▸ DAY10　第十日・本編（267 段 / 3225 字）】",
+   "anchor": "node-n_00053",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71956,7 +72172,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D10（14 段 / 129 字）"
+   "text": "【▸ UG_D10（14 段 / 129 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72031,7 +72248,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EL6（530 段 / 7792 字）"
+   "text": "【▸ EL6（530 段 / 7792 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74686,12 +74904,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D10）的出口 —— A_D10（回到枢纽，接下一日）；B_D10／C_D10（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D10）的出口 —— A_D10（回到枢纽，接下一日）；B_D10／C_D10（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D10（203 段 / 3094 字）"
+   "text": "【▸ A_D10（203 段 / 3094 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75711,7 +75931,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D10（84 段 / 1264 字）"
+   "text": "【▸ B_D10（84 段 / 1264 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76136,7 +76357,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D10（68 段 / 1062 字）"
+   "text": "【▸ C_D10（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76479,14 +76701,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十三部　第１１日　5 幕 / 1022 段 / 15472 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十三部　第１１日　5 幕 / 1022 段 / 15472 字」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十三部　第１１日　5 幕 / 1022 段 / 15472 字"
+   "text": "第十三部　第１１日　5 幕 / 1022 段 / 15472 字",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY11　第十一日・本編（568 段 / 8693 字）"
+   "text": "【▸ DAY11　第十一日・本編（568 段 / 8693 字）】",
+   "anchor": "node-n_00059",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79331,7 +79568,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D11（13 段 / 111 字）"
+   "text": "【▸ UG_D11（13 段 / 111 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79401,12 +79639,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D11）的出口 —— A_D11（回到枢纽，接下一日）；B_D11／C_D11（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D11）的出口 —— A_D11（回到枢纽，接下一日）；B_D11／C_D11（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D11（258 段 / 3939 字）"
+   "text": "【▸ A_D11（258 段 / 3939 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -80701,7 +80941,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D11（115 段 / 1667 字）"
+   "text": "【▸ B_D11（115 段 / 1667 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81281,7 +81522,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D11（68 段 / 1062 字）"
+   "text": "【▸ C_D11（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -81624,14 +81866,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十四部　第１２日　7 幕 / 956 段 / 13946 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十四部　第１２日　7 幕 / 956 段 / 13946 字」",
+     "target": "part-part_014"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十四部　第１２日　7 幕 / 956 段 / 13946 字"
+   "text": "第十四部　第１２日　7 幕 / 956 段 / 13946 字",
+   "anchor": "part-part_014"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY12　第十二日・本編（119 段 / 1418 字）"
+   "text": "【▸ DAY12　第十二日・本編（119 段 / 1418 字）】",
+   "anchor": "node-n_00064",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -82231,7 +82488,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D12（13 段 / 111 字）"
+   "text": "【▸ UG_D12（13 段 / 111 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82301,7 +82559,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EL7（463 段 / 7191 字）"
+   "text": "【▸ EL7（463 段 / 7191 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84621,12 +84880,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D12）的出口 —— A_D12／X_D12（回到枢纽，接下一日）；B_D12／C_D12（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D12）的出口 —— A_D12／X_D12（回到枢纽，接下一日）；B_D12／C_D12（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D12（147 段 / 2133 字）"
+   "text": "【▸ A_D12（147 段 / 2133 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85366,7 +85627,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ X_D12（44 段 / 583 字）"
+   "text": "【▸ X_D12（44 段 / 583 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85591,7 +85853,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D12（102 段 / 1448 字）"
+   "text": "【▸ B_D12（102 段 / 1448 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86106,7 +86369,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D12（68 段 / 1062 字）"
+   "text": "【▸ C_D12（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86449,14 +86713,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十五部　第１３日　7 幕 / 1072 段 / 15250 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十五部　第１３日　7 幕 / 1072 段 / 15250 字」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十五部　第１３日　7 幕 / 1072 段 / 15250 字"
+   "text": "第十五部　第１３日　7 幕 / 1072 段 / 15250 字",
+   "anchor": "part-part_015"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY13　第十三日・本編（220 段 / 3190 字）"
+   "text": "【▸ DAY13　第十三日・本編（220 段 / 3190 字）】",
+   "anchor": "node-n_00071",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -87561,7 +87840,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D13（13 段 / 111 字）"
+   "text": "【▸ UG_D13（13 段 / 111 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87631,7 +87911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EL8（487 段 / 7037 字）"
+   "text": "【▸ EL8（487 段 / 7037 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90071,12 +90352,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D13）的出口 —— A_D13／X_D13（回到枢纽，接下一日）；B_D13／C_D13（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D13）的出口 —— A_D13／X_D13（回到枢纽，接下一日）；B_D13／C_D13（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D13（145 段 / 1903 字）"
+   "text": "【▸ A_D13（145 段 / 1903 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90806,7 +91089,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ X_D13（37 段 / 499 字）"
+   "text": "【▸ X_D13（37 段 / 499 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90996,7 +91280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D13（102 段 / 1448 字）"
+   "text": "【▸ B_D13（102 段 / 1448 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -91511,7 +91796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D13（68 段 / 1062 字）"
+   "text": "【▸ C_D13（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91854,14 +92140,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十六部　第１４日　7 幕 / 1100 段 / 15969 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十六部　第１４日　7 幕 / 1100 段 / 15969 字」",
+     "target": "part-part_016"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十六部　第１４日　7 幕 / 1100 段 / 15969 字"
+   "text": "第十六部　第１４日　7 幕 / 1100 段 / 15969 字",
+   "anchor": "part-part_016"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY14　第十四日・本編（532 段 / 7503 字）"
+   "text": "【▸ DAY14　第十四日・本編（532 段 / 7503 字）】",
+   "anchor": "node-n_00078",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94526,7 +94827,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EM14　第十四日・エマの場面（202 段 / 3334 字）"
+   "text": "【▸ EM14　第十四日・エマの場面（202 段 / 3334 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -95541,7 +95843,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D14（13 段 / 111 字）"
+   "text": "【▸ UG_D14（13 段 / 111 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95611,12 +95914,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D14）的出口 —— A_D14／X_D14（回到枢纽，接下一日）；B_D14／C_D14（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D14）的出口 —— A_D14／X_D14（回到枢纽，接下一日）；B_D14／C_D14（跳 DEAD1＝死亡结局）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D14（147 段 / 2023 字）"
+   "text": "【▸ A_D14（147 段 / 2023 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96356,7 +96661,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ X_D14（36 段 / 487 字）"
+   "text": "【▸ X_D14（36 段 / 487 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96541,7 +96847,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D14（102 段 / 1449 字）"
+   "text": "【▸ B_D14（102 段 / 1449 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97056,7 +97363,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D14（68 段 / 1062 字）"
+   "text": "【▸ C_D14（68 段 / 1062 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97399,14 +97707,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十七部　第１５日　3 幕 / 504 段 / 6934 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十七部　第１５日　3 幕 / 504 段 / 6934 字」",
+     "target": "part-part_017"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十七部　第１５日　3 幕 / 504 段 / 6934 字"
+   "text": "第十七部　第１５日　3 幕 / 504 段 / 6934 字",
+   "anchor": "part-part_017"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY15　第十五日・本編（188 段 / 2630 字）"
+   "text": "【▸ DAY15　第十五日・本編（188 段 / 2630 字）】",
+   "anchor": "node-n_00085",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98351,7 +98674,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY15T　第十五日・別版（Ｔ）（198 段 / 2701 字）"
+   "text": "【▸ DAY15T　第十五日・別版（Ｔ）（198 段 / 2701 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99346,12 +99670,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同日支线 —— A_D15（回到枢纽，接下一日）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 同日支线 —— A_D15（回到枢纽，接下一日）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D15（118 段 / 1603 字）"
+   "text": "【▸ A_D15（118 段 / 1603 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99944,14 +100270,29 @@
    "text": "もう別棟にも用などない…。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十八部　第１６日　14 幕 / 844 段 / 12393 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十八部　第１６日　14 幕 / 844 段 / 12393 字」",
+     "target": "part-part_018"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十八部　第１６日　14 幕 / 844 段 / 12393 字"
+   "text": "第十八部　第１６日　14 幕 / 844 段 / 12393 字",
+   "anchor": "part-part_018"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY16　第十六日・本編（337 段 / 5437 字）"
+   "text": "【▸ DAY16　第十六日・本編（337 段 / 5437 字）】",
+   "anchor": "node-n_00088",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101641,7 +101982,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ WC_D16（18 段 / 232 字）"
+   "text": "【▸ WC_D16（18 段 / 232 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101736,7 +102078,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UG_D16（19 段 / 247 字）"
+   "text": "【▸ UG_D16（19 段 / 247 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101836,7 +102179,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ JO_D16　第十六日・ジョー（21 段 / 395 字）"
+   "text": "【▸ JO_D16　第十六日・ジョー（21 段 / 395 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101946,7 +102290,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B01（28 段 / 369 字）"
+   "text": "【▸ B01（28 段 / 369 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102091,7 +102436,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B02（17 段 / 165 字）"
+   "text": "【▸ B02（17 段 / 165 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102181,7 +102527,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B03（17 段 / 160 字）"
+   "text": "【▸ B03（17 段 / 160 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102271,7 +102618,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B04（19 段 / 204 字）"
+   "text": "【▸ B04（19 段 / 204 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102371,7 +102719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B20（8 段 / 43 字）"
+   "text": "【▸ B20（8 段 / 43 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102416,7 +102765,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PR_D16　第十六日・プロ（26 段 / 417 字）"
+   "text": "【▸ PR_D16　第十六日・プロ（26 段 / 417 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102551,12 +102901,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（UG_D16）的出口 —— A_D16／X_D16／B_D16／C_D16（回到枢纽，接下一日）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（UG_D16）的出口 —— A_D16／X_D16／B_D16／C_D16（回到枢纽，接下一日）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D16（88 段 / 1268 字）"
+   "text": "【▸ A_D16（88 段 / 1268 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103001,7 +103353,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ X_D16（28 段 / 325 字）"
+   "text": "【▸ X_D16（28 段 / 325 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103146,7 +103499,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_D16（123 段 / 1734 字）"
+   "text": "【▸ B_D16（123 段 / 1734 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103766,7 +104120,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C_D16（95 段 / 1397 字）"
+   "text": "【▸ C_D16（95 段 / 1397 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104244,14 +104599,29 @@
    "text": "なにもない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十九部　第１７日　1 幕 / 14 段 / 233 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十九部　第１７日　1 幕 / 14 段 / 233 字」",
+     "target": "part-part_019"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十九部　第１７日　1 幕 / 14 段 / 233 字"
+   "text": "第十九部　第１７日　1 幕 / 14 段 / 233 字",
+   "anchor": "part-part_019"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY17　第十七日・本編（14 段 / 233 字）"
+   "text": "【▸ DAY17　第十七日・本編（14 段 / 233 字）】",
+   "anchor": "node-n_00102",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104324,64 +104694,94 @@
    "text": "そして、自分の頑張る意味を見失ってしまうんだ…。"
   },
   {
-   "kind": "part",
-   "speaker": "",
-   "text": "第二十部　第１８日　1 幕 / 8 段 / 52 字"
-  },
-  {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY18　第十八日・本編（8 段 / 52 字）"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "郁未（………）"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "郁未（……）"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "郁未（………）"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "郁未（……）"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "郁未（………）"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "郁未（……）"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "郁未（………）"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "郁未（……）"
+   "text": "→ 进入「第二十部　第１８日　1 幕 / 8 段 / 52 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十部　第１８日　1 幕 / 8 段 / 52 字」",
+     "target": "part-part_020"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第二十一部　第１９日　1 幕 / 35 段 / 499 字"
+   "text": "第二十部　第１８日　1 幕 / 8 段 / 52 字",
+   "anchor": "part-part_020"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY19　第十九日・本編（35 段 / 499 字）"
+   "text": "【▸ DAY18　第十八日・本編（8 段 / 52 字）】",
+   "anchor": "node-n_00103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "郁未（………）"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "郁未（……）"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "郁未（………）"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "郁未（……）"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "郁未（………）"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "郁未（……）"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "郁未（………）"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "郁未（……）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十一部　第１９日　1 幕 / 35 段 / 499 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十一部　第１９日　1 幕 / 35 段 / 499 字」",
+     "target": "part-part_021"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第二十一部　第１９日　1 幕 / 35 段 / 499 字",
+   "anchor": "part-part_021"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【▸ DAY19　第十九日・本編（35 段 / 499 字）】",
+   "anchor": "node-n_00104",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104559,14 +104959,29 @@
    "text": "永遠に…。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十二部　第２０日　5 幕 / 1543 段 / 23528 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十二部　第２０日　5 幕 / 1543 段 / 23528 字」",
+     "target": "part-part_022"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十二部　第２０日　5 幕 / 1543 段 / 23528 字"
+   "text": "第二十二部　第２０日　5 幕 / 1543 段 / 23528 字",
+   "anchor": "part-part_022"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAY20　第二十日・本編（1410 段 / 21741 字）"
+   "text": "【▸ DAY20　第二十日・本編（1410 段 / 21741 字）】",
+   "anchor": "node-n_00105",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111621,7 +112036,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ WC_D20（8 段 / 53 字）"
+   "text": "【▸ WC_D20（8 段 / 53 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111666,7 +112082,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ug_d20（19 段 / 236 字）"
+   "text": "【▸ Ug_d20（19 段 / 236 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111766,7 +112183,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BOSS　ボス戦（7 段 / 46 字）"
+   "text": "【▸ BOSS　ボス戦（7 段 / 46 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111806,12 +112224,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：地下（Ug_d20）的出口 —— A_D20（回到枢纽，接下一日）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。"
+   "text": "【▸ 分歧：地下（Ug_d20）的出口 —— A_D20（回到枢纽，接下一日）。游戏里一次只能走一条，本合订本全印、不删（规范第 4.5 条）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ A_D20（99 段 / 1452 字）"
+   "text": "【▸ A_D20（99 段 / 1452 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112309,14 +112729,29 @@
    "text": "左右にドアがある。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十三部　标题与初始化　2 幕 / 57 段 / 1203 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十三部　标题与初始化　2 幕 / 57 段 / 1203 字」",
+     "target": "part-part_023"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十三部　标题与初始化　2 幕 / 57 段 / 1203 字"
+   "text": "第二十三部　标题与初始化　2 幕 / 57 段 / 1203 字",
+   "anchor": "part-part_023"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ INIT　初期化（17 段 / 699 字）"
+   "text": "【▸ INIT　初期化（17 段 / 699 字）】",
+   "anchor": "node-n_00110",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112406,7 +112841,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ T_START　标题画面（40 段 / 504 字）"
+   "text": "【▸ T_START　标题画面（40 段 / 504 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112609,14 +113045,29 @@
    "text": "私たちはとりあえず探索してみることにした。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十四部　地图与据点（MAP_A／MAP_B／MAP_C／MAP_T／UNGRO）　6 幕 / 829 段 / 15603 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十四部　地图与据点（MAP_A／MAP_B／MAP_C／MAP_T／UNGRO）　6 幕 / 829 段 / 15603 字」",
+     "target": "part-part_024"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十四部　地图与据点（MAP_A／MAP_B／MAP_C／MAP_T／UNGRO）　6 幕 / 829 段 / 15603 字"
+   "text": "第二十四部　地图与据点（MAP_A／MAP_B／MAP_C／MAP_T／UNGRO）　6 幕 / 829 段 / 15603 字",
+   "anchor": "part-part_024"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MAP_A　Ａ棟マップ（267 段 / 4599 字）"
+   "text": "【▸ MAP_A　Ａ棟マップ（267 段 / 4599 字）】",
+   "anchor": "node-n_00112",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -113956,7 +114407,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MAP_B　Ｂ棟マップ（38 段 / 682 字）"
+   "text": "【▸ MAP_B　Ｂ棟マップ（38 段 / 682 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114151,7 +114603,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MAP_C　Ｃ棟マップ（35 段 / 458 字）"
+   "text": "【▸ MAP_C　Ｃ棟マップ（35 段 / 458 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114331,7 +114784,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MAP_T　拠点マップ（Ｔ棟）（434 段 / 9100 字）"
+   "text": "【▸ MAP_T　拠点マップ（Ｔ棟）（434 段 / 9100 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116506,7 +116960,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MAP_T2　拠点マップ（Ｔ棟・第２面）（10 段 / 84 字）"
+   "text": "【▸ MAP_T2　拠点マップ（Ｔ棟・第２面）（10 段 / 84 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116561,7 +117016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UNGRO　地下迷宮（45 段 / 680 字）"
+   "text": "【▸ UNGRO　地下迷宮（45 段 / 680 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116789,14 +117245,29 @@
    "text": "梯子がある。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十五部　战斗（BATTLE／BAT_*／B_STATES）　15 幕 / 2171 段 / 27660 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十五部　战斗（BATTLE／BAT_*／B_STATES）　15 幕 / 2171 段 / 27660 字」",
+     "target": "part-part_025"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十五部　战斗（BATTLE／BAT_*／B_STATES）　15 幕 / 2171 段 / 27660 字"
+   "text": "第二十五部　战斗（BATTLE／BAT_*／B_STATES）　15 幕 / 2171 段 / 27660 字",
+   "anchor": "part-part_025"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BATTLE　戦闘システム（544 段 / 7779 字）"
+   "text": "【▸ BATTLE　戦闘システム（544 段 / 7779 字）】",
+   "anchor": "node-n_00118",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119521,7 +119992,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BATFEELD　戦闘フィールド（4 段 / 60 字）"
+   "text": "【▸ BATFEELD　戦闘フィールド（4 段 / 60 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119546,7 +120018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT0　戦闘初期化（27 段 / 311 字）"
+   "text": "【▸ BAT0　戦闘初期化（27 段 / 311 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119686,7 +120159,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_ENE（543 段 / 7696 字）"
+   "text": "【▸ BAT_ENE（543 段 / 7696 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122406,7 +122880,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_RG（619 段 / 5782 字）"
+   "text": "【▸ BAT_RG（619 段 / 5782 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125506,7 +125981,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_HA（128 段 / 1925 字）"
+   "text": "【▸ BAT_HA（128 段 / 1925 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126151,7 +126627,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_HAM（17 段 / 198 字）"
+   "text": "【▸ BAT_HAM（17 段 / 198 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126241,7 +126718,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Bat_IK（99 段 / 1077 字）"
+   "text": "【▸ Bat_IK（99 段 / 1077 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126741,7 +127219,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_YU（88 段 / 1043 字）"
+   "text": "【▸ BAT_YU（88 段 / 1043 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127186,7 +127665,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_YUI（9 段 / 193 字）"
+   "text": "【▸ BAT_YUI（9 段 / 193 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127236,7 +127716,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_ECT（26 段 / 299 字）"
+   "text": "【▸ BAT_ECT（26 段 / 299 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127371,7 +127852,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_MODE（38 段 / 797 字）"
+   "text": "【▸ BAT_MODE（38 段 / 797 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127566,7 +128048,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_BWIN（7 段 / 141 字）"
+   "text": "【▸ BAT_BWIN（7 段 / 141 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127606,7 +128089,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BAT_END（15 段 / 220 字）"
+   "text": "【▸ BAT_END（15 段 / 220 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127686,7 +128170,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ B_STATES　戦闘ステータス表（7 段 / 139 字）"
+   "text": "【▸ B_STATES　戦闘ステータス表（7 段 / 139 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127724,14 +128209,29 @@
    "text": "体力０からは、回復ドリンコでは回復できない！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十六部　音乐与 CG 鉴赏（cg_*／Ongaku）　24 幕 / 2636 段 / 35584 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十六部　音乐与 CG 鉴赏（cg_*／Ongaku）　24 幕 / 2636 段 / 35584 字」",
+     "target": "part-part_026"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十六部　音乐与 CG 鉴赏（cg_*／Ongaku）　24 幕 / 2636 段 / 35584 字"
+   "text": "第二十六部　音乐与 CG 鉴赏（cg_*／Ongaku）　24 幕 / 2636 段 / 35584 字",
+   "anchor": "part-part_026"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg（73 段 / 834 字）"
+   "text": "【▸ cg（73 段 / 834 字）】",
+   "anchor": "node-n_00133",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -128101,7 +128601,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_EL（550 段 / 6698 字）"
+   "text": "【▸ cg_EL（550 段 / 6698 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -130856,7 +131357,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_HARU（350 段 / 4553 字）"
+   "text": "【▸ cg_HARU（350 段 / 4553 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132611,7 +133113,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_HARU2（410 段 / 5217 字）"
+   "text": "【▸ cg_HARU2（410 段 / 5217 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -134666,7 +135169,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_IKUMI（144 段 / 1981 字）"
+   "text": "【▸ cg_IKUMI（144 段 / 1981 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -135391,7 +135895,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_MIN（97 段 / 1258 字）"
+   "text": "【▸ cg_MIN（97 段 / 1258 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -135881,7 +136386,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_SHO（60 段 / 839 字）"
+   "text": "【▸ cg_SHO（60 段 / 839 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -136186,7 +136692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_TAKA（48 段 / 704 字）"
+   "text": "【▸ cg_TAKA（48 段 / 704 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -136431,7 +136938,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_YOKO（71 段 / 953 字）"
+   "text": "【▸ cg_YOKO（71 段 / 953 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -136791,7 +137299,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_YUI（236 段 / 3045 字）"
+   "text": "【▸ cg_YUI（236 段 / 3045 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137976,7 +138485,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_YURI（86 段 / 1074 字）"
+   "text": "【▸ cg_YURI（86 段 / 1074 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138411,7 +138921,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s（56 段 / 749 字）"
+   "text": "【▸ cg_s（56 段 / 749 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138696,7 +139207,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s01（9 段 / 75 字）"
+   "text": "【▸ cg_s01（9 段 / 75 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138746,7 +139258,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s02（9 段 / 89 字）"
+   "text": "【▸ cg_s02（9 段 / 89 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138796,7 +139309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CG_S03（9 段 / 94 字）"
+   "text": "【▸ CG_S03（9 段 / 94 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138846,7 +139360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s04（9 段 / 79 字）"
+   "text": "【▸ cg_s04（9 段 / 79 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138896,7 +139411,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s05（37 段 / 668 字）"
+   "text": "【▸ cg_s05（37 段 / 668 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139086,7 +139602,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s06（43 段 / 750 字）"
+   "text": "【▸ cg_s06（43 段 / 750 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139306,7 +139823,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s07（52 段 / 781 字）"
+   "text": "【▸ cg_s07（52 段 / 781 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139571,7 +140089,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s08（40 段 / 666 字）"
+   "text": "【▸ cg_s08（40 段 / 666 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139776,7 +140295,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s09（31 段 / 550 字）"
+   "text": "【▸ cg_s09（31 段 / 550 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139936,7 +140456,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s10（34 段 / 541 字）"
+   "text": "【▸ cg_s10（34 段 / 541 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140111,7 +140632,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cg_s11（36 段 / 509 字）"
+   "text": "【▸ cg_s11（36 段 / 509 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140296,7 +140818,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ongaku　音楽鑑賞（146 段 / 2877 字）"
+   "text": "【▸ Ongaku　音楽鑑賞（146 段 / 2877 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -141029,14 +141552,29 @@
    "text": "しかし後半を作る前にタイムアップ。バグとりしないとやばくなってきたんで、がんまんに託しました。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十七部　搞笑小剧场（UNKO／UNGRO）　1 幕 / 556 段 / 10901 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十七部　搞笑小剧场（UNKO／UNGRO）　1 幕 / 556 段 / 10901 字」",
+     "target": "part-part_027"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十七部　搞笑小剧场（UNKO／UNGRO）　1 幕 / 556 段 / 10901 字"
+   "text": "第二十七部　搞笑小剧场（UNKO／UNGRO）　1 幕 / 556 段 / 10901 字",
+   "anchor": "part-part_027"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UNKO　うんこ（おまけ・ギャグ脚本）（556 段 / 10901 字）"
+   "text": "【▸ UNKO　うんこ（おまけ・ギャグ脚本）（556 段 / 10901 字）】",
+   "anchor": "node-n_00157",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143819,26 +144357,4633 @@
    "text": "－－ おしまい －－"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附録　脚本层证据」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附録　脚本层证据」",
+     "target": "part-part_028"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附録　脚本层证据"
+   "text": "附録　脚本层证据",
+   "anchor": "part-part_028"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本书的章节来自磁盘上的场景表，不是按正文顺序切的：`/MOON/SNX` 里 163 个 `.SNX` 脚本，`0x6b 0x32 <scene>` / `0x3f 0x28 <scene>` 指令把场景串成 「日 → 地下（UG_Dn）枢纽 → Ａ／Ｂ／Ｃ 三选一 → 下一日」的树；`EL1`–`EL8` 由第 3、4、6、7、9、10、12、13 日调用；`MINMES` 是每一天都会回到的机械室探索。平铺本是按光盘字节顺序（脚本的 LBA 顺序）排的，所以原来 A_D11 排在最前面；本书改按日、按场景表重排，正文一条未动。"
+   "text": "【本书的章节来自磁盘上的场景表，不是按正文顺序切的：`/MOON/SNX` 里 163 个 `.SNX` 脚本，`0x6b 0x32 <scene>` / `0x3f 0x28 <scene>` 指令把场景串成 「日 → 地下（UG_Dn）枢纽 → Ａ／Ｂ／Ｃ 三选一 → 下一日」的树；`EL1`–`EL8` 由第 3、4、6、7、9、10、12、13 日调用；`MINMES` 是每一天都会回到的机械室探索。平铺本是按光盘字节顺序（脚本的 LBA 顺序）排的，所以原来 A_D11 排在最前面；本书改按日、按场景表重排，正文一条未动。】",
+   "anchor": "node-n_00158",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景表（每个脚本引用的下一个场景）：UG_D7T→A_D7T/B_D7T/C_D7T；A_D11→UG_D11；A_D12→UG_D12/X_D12；A_D13→UG_D13/X_D13；A_D14→UG_D14/X_D14；A_D16→UG_D16/X_D16；A_D2→UG_D2；A_D20→BOSS/UG_D20；A_D4→UG_D4；A_D5→UG_D5；A_D6→UG_D6；A_D7→UG_D7；A_D7T→UG_D7T；A_D8→UG_D8；A_D9→UG_D9；B_D10→DEAD1/UG_D10；B_D11→DEAD1/UG_D11；B_D12→DEAD1/UG_D12；B_D13→DEAD1/UG_D13；B_D14→DEAD1/UG_D14；B_D16→Init/UG_D16；B_D2→DEAD1/UG_D2；B_D4→DEAD1/UG_D4；B_D5→DEAD1/UG_D5；B_D6→DEAD1/UG_D6；B_D7→DEAD1/UG_D7；B_D7T→DEAD1/UG_D7T；B_D8→DEAD1/UG_D8；B_D9→DEAD1/UG_D7；B01→B02/B04/JO_D16；B02→B01/B03；B03→B02/B04/B20；B04→B01/B03；B20→B03；BAT_ECT→BAT_CG；BAT_ENE→BATFEELD/BAT_CG/BAT_DAM2/BAT_NAME；BAT_HA→BATFEELD/BAT_CURE/BAT_DAM；Bat_IK→BATFEELD/BAT_CURE/BAT_DAM；BAT_YU→BATFEELD/BAT_CURE/BAT_DAM；BAT_YUI→BAT_DAM/BAT_DMCR；BAT0→BATTLE/BAT_ECT；BATFEELD→BAT0/BAT_CURE/BAT_RG/B_STATES/MAP_T；BATTLE→BAT0/BATFEELD/BAT_BWIN/BAT_CG/BAT_DAM/BAT_DMCR/BAT_END/BAT_ENE/BAT_FRAG/BAT_HA/BAT_HAM/BAT_IK/BAT_NAME/BAT_YU/BAT_YUI/Init；BOSS→A_D20/BOSS；C_D10→DEAD1/UG_D10；C_D11→DEAD1/UG_D11；C_D12→DEAD1/UG_D12；C_D13→DEAD1/UG_D13；C_D14→DEAD1/UG_D14；C_D16→Init/UG_D16；C_D2→DEAD1/UG_D2；C_D4→DEAD1/UG_D4；C_D5→DEAD1/UG_D5；C_D6→DEAD1/UG_D6；C_D6Em→UG_D6；C_D7→DEAD1/UG_D7；C_d7t→DEAD1/UG_D7t；C_D8→DEAD1/UG_D8；C_D9→DEAD1/UG_D7；cg→CG_EL/CG_HARU/CG_IKUMI/CG_MIN/CG_SHO/CG_TAKA/CG_YOKO/CG_YUI/CG_YURI；cg_HARU→CG_HARU2；cg_s→CG_S01/CG_S02/CG_S03/CG_S04/CG_S05/CG_S06/CG_S07/CG_S08/CG_S09/CG_S10/CG_S11；DAY01→DAY02；DAY02→DAY03/MAP_A/MAP_C/MINMES；DAY03→A_D2/B_D2/DAY04/EL1/MINMES/UG_D2；Day04→A_D4/DAY05/EL2/MINMES/UG_D4；DAY05→A_D5/C_D5/DAY06/MINMES/UG_D5；DAY06→A_D6/DAY07/DAY07T/EL3/MINMES/UG_D6；DAY07→A_D7/DAY08/EL4/MINMES/UG_D7；DAY07T→A_D7T/B_D7T/DAY08/EL4/MINMES/UG_D7T；DAY08→A_D8/DAY09/MINMES/UG_D8；DAY09→A_D9/B_D9/DAY10/EL5/MINMES/UG_D9；DAY10→A_D10/DAY11/EL6/MINMES/UG_D10；DAY11→A_D11/DAY12/MINMES/UG_D11；DAY12→A_D12/DAY13/EL7/MINMES；DAY13→A_D13/DAY14/EL8/MINMES；DAY14→A_D14/DAY15/DAY15T/EM14/Init/MINMES；DAY15→DAY16；DAY15T→A_D15/DAY16；DAY16→DAY17/WC_D16；DAY17→DAY18；DAY18→DAY19；DAY19→DAY20；DAY20→A_D20/Init/WC_D20；DEAD1→Init；EM14→UG_D14；INIT→PROLOGUE/T_START；JO_D16→B01/PR_D16/X_D16；MAP_A→UNGRO；MAP_B→UNGRO；MAP_C→UNGRO；MAP_T→BAT0/BATFEELD/B_STATES/Init/MAP_T2/ONGAKU/UNKO；MAP_T2→BOSS/CG_S/MAP_T；MINMES→Init；PR_D16→JO_D16；PROLOGUE→DAY01；T_START→MAP_T；UG_D10→A_D10/B_D10/C_D10；UG_D11→A_D11/B_D11/C_D11；UG_D12→A_D12/B_D12/C_D12；UG_D13→A_D13/B_D13/C_D13；UG_D14→A_D14/B_D14/C_D14；UG_D16→A_D16/B_D16/C_D16/WC_D16；UG_D2→A_D2/B_D2/C_D2；Ug_d20→A_D20/WC_D20；UG_D4→A_D4/B_D4/C_D4；UG_D5→A_D5/B_D5/C_D5；UG_D6→A_D6/B_D6/C_D6/C_D6Em；UG_D7→A_D7/B_D7/C_D7；A_D10→UG_D10；UG_D8→A_D8/B_D8/C_D8；UG_D9→A_D9/B_D9/C_D9；UNGRO→MAP_A/MAP_B/MAP_C；WC_D16→UG_D16；WC_D20→UG_D20；X_D12→A_D12；X_D13→A_D13；X_D14→A_D14；X_D16→A_D16/JO_D16"
+   "text": "【▸ 场景表（每个脚本引用的下一个场景）：UG_D7T→A_D7T/B_D7T/C_D7T；A_D11→UG_D11；A_D12→UG_D12/X_D12；A_D13→UG_D13/X_D13；A_D14→UG_D14/X_D14；A_D16→UG_D16/X_D16；A_D2→UG_D2；A_D20→BOSS/UG_D20；A_D4→UG_D4；A_D5→UG_D5；A_D6→UG_D6；A_D7→UG_D7；A_D7T→UG_D7T；A_D8→UG_D8；A_D9→UG_D9；B_D10→DEAD1/UG_D10；B_D11→DEAD1/UG_D11；B_D12→DEAD1/UG_D12；B_D13→DEAD1/UG_D13；B_D14→DEAD1/UG_D14；B_D16→Init/UG_D16；B_D2→DEAD1/UG_D2；B_D4→DEAD1/UG_D4；B_D5→DEAD1/UG_D5；B_D6→DEAD1/UG_D6；B_D7→DEAD1/UG_D7；B_D7T→DEAD1/UG_D7T；B_D8→DEAD1/UG_D8；B_D9→DEAD1/UG_D7；B01→B02/B04/JO_D16；B02→B01/B03；B03→B02/B04/B20；B04→B01/B03；B20→B03；BAT_ECT→BAT_CG；BAT_ENE→BATFEELD/BAT_CG/BAT_DAM2/BAT_NAME；BAT_HA→BATFEELD/BAT_CURE/BAT_DAM；Bat_IK→BATFEELD/BAT_CURE/BAT_DAM；BAT_YU→BATFEELD/BAT_CURE/BAT_DAM；BAT_YUI→BAT_DAM/BAT_DMCR；BAT0→BATTLE/BAT_ECT；BATFEELD→BAT0/BAT_CURE/BAT_RG/B_STATES/MAP_T；BATTLE→BAT0/BATFEELD/BAT_BWIN/BAT_CG/BAT_DAM/BAT_DMCR/BAT_END/BAT_ENE/BAT_FRAG/BAT_HA/BAT_HAM/BAT_IK/BAT_NAME/BAT_YU/BAT_YUI/Init；BOSS→A_D20/BOSS；C_D10→DEAD1/UG_D10；C_D11→DEAD1/UG_D11；C_D12→DEAD1/UG_D12；C_D13→DEAD1/UG_D13；C_D14→DEAD1/UG_D14；C_D16→Init/UG_D16；C_D2→DEAD1/UG_D2；C_D4→DEAD1/UG_D4；C_D5→DEAD1/UG_D5；C_D6→DEAD1/UG_D6；C_D6Em→UG_D6；C_D7→DEAD1/UG_D7；C_d7t→DEAD1/UG_D7t；C_D8→DEAD1/UG_D8；C_D9→DEAD1/UG_D7；cg→CG_EL/CG_HARU/CG_IKUMI/CG_MIN/CG_SHO/CG_TAKA/CG_YOKO/CG_YUI/CG_YURI；cg_HARU→CG_HARU2；cg_s→CG_S01/CG_S02/CG_S03/CG_S04/CG_S05/CG_S06/CG_S07/CG_S08/CG_S09/CG_S10/CG_S11；DAY01→DAY02；DAY02→DAY03/MAP_A/MAP_C/MINMES；DAY03→A_D2/B_D2/DAY04/EL1/MINMES/UG_D2；Day04→A_D4/DAY05/EL2/MINMES/UG_D4；DAY05→A_D5/C_D5/DAY06/MINMES/UG_D5；DAY06→A_D6/DAY07/DAY07T/EL3/MINMES/UG_D6；DAY07→A_D7/DAY08/EL4/MINMES/UG_D7；DAY07T→A_D7T/B_D7T/DAY08/EL4/MINMES/UG_D7T；DAY08→A_D8/DAY09/MINMES/UG_D8；DAY09→A_D9/B_D9/DAY10/EL5/MINMES/UG_D9；DAY10→A_D10/DAY11/EL6/MINMES/UG_D10；DAY11→A_D11/DAY12/MINMES/UG_D11；DAY12→A_D12/DAY13/EL7/MINMES；DAY13→A_D13/DAY14/EL8/MINMES；DAY14→A_D14/DAY15/DAY15T/EM14/Init/MINMES；DAY15→DAY16；DAY15T→A_D15/DAY16；DAY16→DAY17/WC_D16；DAY17→DAY18；DAY18→DAY19；DAY19→DAY20；DAY20→A_D20/Init/WC_D20；DEAD1→Init；EM14→UG_D14；INIT→PROLOGUE/T_START；JO_D16→B01/PR_D16/X_D16；MAP_A→UNGRO；MAP_B→UNGRO；MAP_C→UNGRO；MAP_T→BAT0/BATFEELD/B_STATES/Init/MAP_T2/ONGAKU/UNKO；MAP_T2→BOSS/CG_S/MAP_T；MINMES→Init；PR_D16→JO_D16；PROLOGUE→DAY01；T_START→MAP_T；UG_D10→A_D10/B_D10/C_D10；UG_D11→A_D11/B_D11/C_D11；UG_D12→A_D12/B_D12/C_D12；UG_D13→A_D13/B_D13/C_D13；UG_D14→A_D14/B_D14/C_D14；UG_D16→A_D16/B_D16/C_D16/WC_D16；UG_D2→A_D2/B_D2/C_D2；Ug_d20→A_D20/WC_D20；UG_D4→A_D4/B_D4/C_D4；UG_D5→A_D5/B_D5/C_D5；UG_D6→A_D6/B_D6/C_D6/C_D6Em；UG_D7→A_D7/B_D7/C_D7；A_D10→UG_D10；UG_D8→A_D8/B_D8/C_D8；UG_D9→A_D9/B_D9/C_D9；UNGRO→MAP_A/MAP_B/MAP_C；WC_D16→UG_D16；WC_D20→UG_D20；X_D12→A_D12；X_D13→A_D13；X_D14→A_D14；X_D16→A_D16/JO_D16】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 没有正文的脚本（交给引擎的纯逻辑／演出脚本）：BAT_CG、BAT_CURE、BAT_DAM、BAT_DAM2、BAT_DMCR、BAT_FRAG、BAT_NAME。它们不产生任何记录。"
+   "text": "【▸ 没有正文的脚本（交给引擎的纯逻辑／演出脚本）：BAT_CG、BAT_CURE、BAT_DAM、BAT_DAM2、BAT_DMCR、BAT_FRAG、BAT_NAME。它们不产生任何记录。】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：FG001（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG001.jpg",
+   "asset_id": "FG001",
+   "group_id": "fg001",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG001X.jpg",
+   "asset_id": "FG001X",
+   "group_id": "fg001",
+   "caption": "差分 2/2：FG001X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：fg002（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./fg002.jpg",
+   "asset_id": "fg002",
+   "group_id": "fg002",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG002X.jpg",
+   "asset_id": "FG002X",
+   "group_id": "fg002",
+   "caption": "差分 2/2：FG002X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：FG003（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG003.jpg",
+   "asset_id": "FG003",
+   "group_id": "fg003",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG003X.jpg",
+   "asset_id": "FG003X",
+   "group_id": "fg003",
+   "caption": "差分 2/2：FG003X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：FG004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG004.jpg",
+   "asset_id": "FG004",
+   "group_id": "fg004",
+   "caption": "FG004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：FG005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG005.jpg",
+   "asset_id": "FG005",
+   "group_id": "fg005",
+   "caption": "FG005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：fg007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./fg007.jpg",
+   "asset_id": "fg007",
+   "group_id": "fg007",
+   "caption": "fg007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：FG009】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG009.jpg",
+   "asset_id": "FG009",
+   "group_id": "fg009",
+   "caption": "FG009"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：FG010】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG010.jpg",
+   "asset_id": "FG010",
+   "group_id": "fg010",
+   "caption": "FG010"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：FG014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG014.jpg",
+   "asset_id": "FG014",
+   "group_id": "fg014",
+   "caption": "FG014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：FG015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG015.jpg",
+   "asset_id": "FG015",
+   "group_id": "fg015",
+   "caption": "FG015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：Fg017（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg017",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg017.jpg",
+   "asset_id": "Fg017",
+   "group_id": "fg017",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG017X.jpg",
+   "asset_id": "FG017X",
+   "group_id": "fg017",
+   "caption": "差分 2/2：FG017X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：FG018】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg018",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG018.jpg",
+   "asset_id": "FG018",
+   "group_id": "fg018",
+   "caption": "FG018"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：FG019】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg019",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG019.jpg",
+   "asset_id": "FG019",
+   "group_id": "fg019",
+   "caption": "FG019"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：FG020】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg020",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG020.jpg",
+   "asset_id": "FG020",
+   "group_id": "fg020",
+   "caption": "FG020"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：FG021】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG021.jpg",
+   "asset_id": "FG021",
+   "group_id": "fg021",
+   "caption": "FG021"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：FG022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG022.jpg",
+   "asset_id": "FG022",
+   "group_id": "fg022",
+   "caption": "FG022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：FG023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG023.jpg",
+   "asset_id": "FG023",
+   "group_id": "fg023",
+   "caption": "FG023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：Fg026（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg026",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg026.jpg",
+   "asset_id": "Fg026",
+   "group_id": "fg026",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG026X.jpg",
+   "asset_id": "FG026X",
+   "group_id": "fg026",
+   "caption": "差分 2/2：FG026X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：FG029】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg029",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG029.jpg",
+   "asset_id": "FG029",
+   "group_id": "fg029",
+   "caption": "FG029"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：FG031（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg031",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG031.jpg",
+   "asset_id": "FG031",
+   "group_id": "fg031",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG031X.jpg",
+   "asset_id": "FG031X",
+   "group_id": "fg031",
+   "caption": "差分 2/2：FG031X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：Fg032（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg032",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg032.jpg",
+   "asset_id": "Fg032",
+   "group_id": "fg032",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG032X.jpg",
+   "asset_id": "FG032X",
+   "group_id": "fg032",
+   "caption": "差分 2/2：FG032X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：Fg033（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg033",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg033.jpg",
+   "asset_id": "Fg033",
+   "group_id": "fg033",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG033X.jpg",
+   "asset_id": "FG033X",
+   "group_id": "fg033",
+   "caption": "差分 2/2：FG033X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：Fg035（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg035",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg035.jpg",
+   "asset_id": "Fg035",
+   "group_id": "fg035",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG035X.jpg",
+   "asset_id": "FG035X",
+   "group_id": "fg035",
+   "caption": "差分 2/2：FG035X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：FG036】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg036",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG036.jpg",
+   "asset_id": "FG036",
+   "group_id": "fg036",
+   "caption": "FG036"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：FG037（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg037",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG037.jpg",
+   "asset_id": "FG037",
+   "group_id": "fg037",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG037B.jpg",
+   "asset_id": "FG037B",
+   "group_id": "fg037",
+   "caption": "差分 2/2：FG037B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：FG040（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg040",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG040.jpg",
+   "asset_id": "FG040",
+   "group_id": "fg040",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg040b.jpg",
+   "asset_id": "Fg040b",
+   "group_id": "fg040",
+   "caption": "差分 2/2：Fg040b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：FG041A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg041",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG041A.jpg",
+   "asset_id": "FG041A",
+   "group_id": "fg041",
+   "caption": "FG041A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：FG043】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg043",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG043.jpg",
+   "asset_id": "FG043",
+   "group_id": "fg043",
+   "caption": "FG043"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：FG045】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg045",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG045.jpg",
+   "asset_id": "FG045",
+   "group_id": "fg045",
+   "caption": "FG045"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：FG046】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg046",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG046.jpg",
+   "asset_id": "FG046",
+   "group_id": "fg046",
+   "caption": "FG046"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：FG047】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg047",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG047.jpg",
+   "asset_id": "FG047",
+   "group_id": "fg047",
+   "caption": "FG047"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：FG048】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg048",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG048.jpg",
+   "asset_id": "FG048",
+   "group_id": "fg048",
+   "caption": "FG048"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：FG049】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg049",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG049.jpg",
+   "asset_id": "FG049",
+   "group_id": "fg049",
+   "caption": "FG049"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：FG050】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg050",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG050.jpg",
+   "asset_id": "FG050",
+   "group_id": "fg050",
+   "caption": "FG050"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：FG051】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg051",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG051.jpg",
+   "asset_id": "FG051",
+   "group_id": "fg051",
+   "caption": "FG051"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：FG052】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg052",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG052.jpg",
+   "asset_id": "FG052",
+   "group_id": "fg052",
+   "caption": "FG052"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：FG054（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg054",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG054.jpg",
+   "asset_id": "FG054",
+   "group_id": "fg054",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg054b.jpg",
+   "asset_id": "Fg054b",
+   "group_id": "fg054",
+   "caption": "差分 2/2：Fg054b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：FG055】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg055",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG055.jpg",
+   "asset_id": "FG055",
+   "group_id": "fg055",
+   "caption": "FG055"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：FG056】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg056",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG056.jpg",
+   "asset_id": "FG056",
+   "group_id": "fg056",
+   "caption": "FG056"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：FG059】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg059",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG059.jpg",
+   "asset_id": "FG059",
+   "group_id": "fg059",
+   "caption": "FG059"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：Fg064a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg064",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg064a.jpg",
+   "asset_id": "Fg064a",
+   "group_id": "fg064",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg064ax.jpg",
+   "asset_id": "Fg064ax",
+   "group_id": "fg064",
+   "caption": "差分 2/2：Fg064ax"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：FG066】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg066",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG066.jpg",
+   "asset_id": "FG066",
+   "group_id": "fg066",
+   "caption": "FG066"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：FG067（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg067",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG067.jpg",
+   "asset_id": "FG067",
+   "group_id": "fg067",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG067X.jpg",
+   "asset_id": "FG067X",
+   "group_id": "fg067",
+   "caption": "差分 2/2：FG067X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：FG068】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg068",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG068.jpg",
+   "asset_id": "FG068",
+   "group_id": "fg068",
+   "caption": "FG068"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：Fg070（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg070",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg070.jpg",
+   "asset_id": "Fg070",
+   "group_id": "fg070",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG070X.jpg",
+   "asset_id": "FG070X",
+   "group_id": "fg070",
+   "caption": "差分 2/2：FG070X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：FG073】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg073",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG073.jpg",
+   "asset_id": "FG073",
+   "group_id": "fg073",
+   "caption": "FG073"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：FG074】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg074",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG074.jpg",
+   "asset_id": "FG074",
+   "group_id": "fg074",
+   "caption": "FG074"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：FG077】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg077",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG077.jpg",
+   "asset_id": "FG077",
+   "group_id": "fg077",
+   "caption": "FG077"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：FG078】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg078",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG078.jpg",
+   "asset_id": "FG078",
+   "group_id": "fg078",
+   "caption": "FG078"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：FG079（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg079",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG079.jpg",
+   "asset_id": "FG079",
+   "group_id": "fg079",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG079X.jpg",
+   "asset_id": "FG079X",
+   "group_id": "fg079",
+   "caption": "差分 2/2：FG079X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：FG080】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg080",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG080.jpg",
+   "asset_id": "FG080",
+   "group_id": "fg080",
+   "caption": "FG080"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：FG081】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg081",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG081.jpg",
+   "asset_id": "FG081",
+   "group_id": "fg081",
+   "caption": "FG081"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：FG082】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg082",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG082.jpg",
+   "asset_id": "FG082",
+   "group_id": "fg082",
+   "caption": "FG082"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：FG083（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg083",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG083.jpg",
+   "asset_id": "FG083",
+   "group_id": "fg083",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG083X.jpg",
+   "asset_id": "FG083X",
+   "group_id": "fg083",
+   "caption": "差分 2/2：FG083X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：FG086】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg086",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG086.jpg",
+   "asset_id": "FG086",
+   "group_id": "fg086",
+   "caption": "FG086"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：Fg087（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg087",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg087.jpg",
+   "asset_id": "Fg087",
+   "group_id": "fg087",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG087X.jpg",
+   "asset_id": "FG087X",
+   "group_id": "fg087",
+   "caption": "差分 2/2：FG087X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：Fg088（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg088",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg088.jpg",
+   "asset_id": "Fg088",
+   "group_id": "fg088",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG088X.jpg",
+   "asset_id": "FG088X",
+   "group_id": "fg088",
+   "caption": "差分 2/2：FG088X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：Fg089（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg089",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg089.jpg",
+   "asset_id": "Fg089",
+   "group_id": "fg089",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG089X.jpg",
+   "asset_id": "FG089X",
+   "group_id": "fg089",
+   "caption": "差分 2/2：FG089X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：FG092】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg092",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG092.jpg",
+   "asset_id": "FG092",
+   "group_id": "fg092",
+   "caption": "FG092"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：FG093（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg093",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG093.jpg",
+   "asset_id": "FG093",
+   "group_id": "fg093",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./fg093B.jpg",
+   "asset_id": "fg093B",
+   "group_id": "fg093",
+   "caption": "差分 2/2：fg093B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：FG094】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg094",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG094.jpg",
+   "asset_id": "FG094",
+   "group_id": "fg094",
+   "caption": "FG094"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：Fg099】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg099",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg099.jpg",
+   "asset_id": "Fg099",
+   "group_id": "fg099",
+   "caption": "Fg099"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：FG101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG101.jpg",
+   "asset_id": "FG101",
+   "group_id": "fg101",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG101A1.jpg",
+   "asset_id": "FG101A1",
+   "group_id": "fg101",
+   "caption": "差分 2/2：FG101A1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：FG102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG102.jpg",
+   "asset_id": "FG102",
+   "group_id": "fg102",
+   "caption": "FG102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：FG103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG103.jpg",
+   "asset_id": "FG103",
+   "group_id": "fg103",
+   "caption": "FG103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：FG104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG104.jpg",
+   "asset_id": "FG104",
+   "group_id": "fg104",
+   "caption": "FG104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：FG105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG105.jpg",
+   "asset_id": "FG105",
+   "group_id": "fg105",
+   "caption": "FG105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：FG106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg106",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG106.jpg",
+   "asset_id": "FG106",
+   "group_id": "fg106",
+   "caption": "FG106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：FG107】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg107",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG107.jpg",
+   "asset_id": "FG107",
+   "group_id": "fg107",
+   "caption": "FG107"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：FG108】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg108",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG108.jpg",
+   "asset_id": "FG108",
+   "group_id": "fg108",
+   "caption": "FG108"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：FG109】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg109",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG109.jpg",
+   "asset_id": "FG109",
+   "group_id": "fg109",
+   "caption": "FG109"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：FG110】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg110",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG110.jpg",
+   "asset_id": "FG110",
+   "group_id": "fg110",
+   "caption": "FG110"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：FG111】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg111",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG111.jpg",
+   "asset_id": "FG111",
+   "group_id": "fg111",
+   "caption": "FG111"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：FG112】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg112",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG112.jpg",
+   "asset_id": "FG112",
+   "group_id": "fg112",
+   "caption": "FG112"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：FG113】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg113",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG113.jpg",
+   "asset_id": "FG113",
+   "group_id": "fg113",
+   "caption": "FG113"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：FG114】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg114",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG114.jpg",
+   "asset_id": "FG114",
+   "group_id": "fg114",
+   "caption": "FG114"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：FG115】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg115",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG115.jpg",
+   "asset_id": "FG115",
+   "group_id": "fg115",
+   "caption": "FG115"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：FG119（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg119",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG119.jpg",
+   "asset_id": "FG119",
+   "group_id": "fg119",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg119x.jpg",
+   "asset_id": "Fg119x",
+   "group_id": "fg119",
+   "caption": "差分 2/2：Fg119x"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：Fg120（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg120",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg120.jpg",
+   "asset_id": "Fg120",
+   "group_id": "fg120",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG120X.jpg",
+   "asset_id": "FG120X",
+   "group_id": "fg120",
+   "caption": "差分 2/2：FG120X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：FG121（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg121",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG121.jpg",
+   "asset_id": "FG121",
+   "group_id": "fg121",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG121X.jpg",
+   "asset_id": "FG121X",
+   "group_id": "fg121",
+   "caption": "差分 2/2：FG121X"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：Fg122】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg122",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg122.jpg",
+   "asset_id": "Fg122",
+   "group_id": "fg122",
+   "caption": "Fg122"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：Fg123】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg123",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg123.jpg",
+   "asset_id": "Fg123",
+   "group_id": "fg123",
+   "caption": "Fg123"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：Fg124】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg124",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg124.jpg",
+   "asset_id": "Fg124",
+   "group_id": "fg124",
+   "caption": "Fg124"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：FG126】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg126",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG126.jpg",
+   "asset_id": "FG126",
+   "group_id": "fg126",
+   "caption": "FG126"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：FG127】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg127",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG127.jpg",
+   "asset_id": "FG127",
+   "group_id": "fg127",
+   "caption": "FG127"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：Fg128】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg128",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg128.jpg",
+   "asset_id": "Fg128",
+   "group_id": "fg128",
+   "caption": "Fg128"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：FG130】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg130",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG130.jpg",
+   "asset_id": "FG130",
+   "group_id": "fg130",
+   "caption": "FG130"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：FG131】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg131",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG131.jpg",
+   "asset_id": "FG131",
+   "group_id": "fg131",
+   "caption": "FG131"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：Fg132】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg132",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./Fg132.jpg",
+   "asset_id": "Fg132",
+   "group_id": "fg132",
+   "caption": "Fg132"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：FG133a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg133",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG133a.jpg",
+   "asset_id": "FG133a",
+   "group_id": "fg133",
+   "caption": "FG133a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：FG134】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg134",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG134.jpg",
+   "asset_id": "FG134",
+   "group_id": "fg134",
+   "caption": "FG134"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：FG135】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg135",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG135.jpg",
+   "asset_id": "FG135",
+   "group_id": "fg135",
+   "caption": "FG135"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：FG136】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg136",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG136.jpg",
+   "asset_id": "FG136",
+   "group_id": "fg136",
+   "caption": "FG136"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：FG137】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg137",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG137.jpg",
+   "asset_id": "FG137",
+   "group_id": "fg137",
+   "caption": "FG137"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：FG139】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg139",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG139.jpg",
+   "asset_id": "FG139",
+   "group_id": "fg139",
+   "caption": "FG139"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：FG140】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg140",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG140.jpg",
+   "asset_id": "FG140",
+   "group_id": "fg140",
+   "caption": "FG140"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：FG141】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg141",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG141.jpg",
+   "asset_id": "FG141",
+   "group_id": "fg141",
+   "caption": "FG141"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：fg142】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg142",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./fg142.jpg",
+   "asset_id": "fg142",
+   "group_id": "fg142",
+   "caption": "fg142"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：FG150】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg150",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG150.jpg",
+   "asset_id": "FG150",
+   "group_id": "fg150",
+   "caption": "FG150"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：FG151】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg151",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG151.jpg",
+   "asset_id": "FG151",
+   "group_id": "fg151",
+   "caption": "FG151"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：FG160】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg160",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG160.jpg",
+   "asset_id": "FG160",
+   "group_id": "fg160",
+   "caption": "FG160"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：FG162】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg162",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG162.jpg",
+   "asset_id": "FG162",
+   "group_id": "fg162",
+   "caption": "FG162"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：FG163】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg163",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG163.jpg",
+   "asset_id": "FG163",
+   "group_id": "fg163",
+   "caption": "FG163"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：fg164】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg164",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./fg164.jpg",
+   "asset_id": "fg164",
+   "group_id": "fg164",
+   "caption": "fg164"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：FG166】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg166",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG166.jpg",
+   "asset_id": "FG166",
+   "group_id": "fg166",
+   "caption": "FG166"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：FG167】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg167",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG167.jpg",
+   "asset_id": "FG167",
+   "group_id": "fg167",
+   "caption": "FG167"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：FG168】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg168",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG168.jpg",
+   "asset_id": "FG168",
+   "group_id": "fg168",
+   "caption": "FG168"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：FG169】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg169",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG169.jpg",
+   "asset_id": "FG169",
+   "group_id": "fg169",
+   "caption": "FG169"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：FG170】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg170",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG170.jpg",
+   "asset_id": "FG170",
+   "group_id": "fg170",
+   "caption": "FG170"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：FG171】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg171",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG171.jpg",
+   "asset_id": "FG171",
+   "group_id": "fg171",
+   "caption": "FG171"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：FG172】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg172",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG172.jpg",
+   "asset_id": "FG172",
+   "group_id": "fg172",
+   "caption": "FG172"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：FG200】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg200",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG200.jpg",
+   "asset_id": "FG200",
+   "group_id": "fg200",
+   "caption": "FG200"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：FG201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG201.jpg",
+   "asset_id": "FG201",
+   "group_id": "fg201",
+   "caption": "FG201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：FG202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG202.jpg",
+   "asset_id": "FG202",
+   "group_id": "fg202",
+   "caption": "FG202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：FG203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG203.jpg",
+   "asset_id": "FG203",
+   "group_id": "fg203",
+   "caption": "FG203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：FG204】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg204",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG204.jpg",
+   "asset_id": "FG204",
+   "group_id": "fg204",
+   "caption": "FG204"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：FG205】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg205",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG205.jpg",
+   "asset_id": "FG205",
+   "group_id": "fg205",
+   "caption": "FG205"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：FG206】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg206",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG206.jpg",
+   "asset_id": "FG206",
+   "group_id": "fg206",
+   "caption": "FG206"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：FG207】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg207",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG207.jpg",
+   "asset_id": "FG207",
+   "group_id": "fg207",
+   "caption": "FG207"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：FG208】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg208",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG208.jpg",
+   "asset_id": "FG208",
+   "group_id": "fg208",
+   "caption": "FG208"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：FG209】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg209",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG209.jpg",
+   "asset_id": "FG209",
+   "group_id": "fg209",
+   "caption": "FG209"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：FG210】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg210",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG210.jpg",
+   "asset_id": "FG210",
+   "group_id": "fg210",
+   "caption": "FG210"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：FG211】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg211",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG211.jpg",
+   "asset_id": "FG211",
+   "group_id": "fg211",
+   "caption": "FG211"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：FG212】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg212",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG212.jpg",
+   "asset_id": "FG212",
+   "group_id": "fg212",
+   "caption": "FG212"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：FG213】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg213",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG213.jpg",
+   "asset_id": "FG213",
+   "group_id": "fg213",
+   "caption": "FG213"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：FG214】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg214",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG214.jpg",
+   "asset_id": "FG214",
+   "group_id": "fg214",
+   "caption": "FG214"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：FG215】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg215",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG215.jpg",
+   "asset_id": "FG215",
+   "group_id": "fg215",
+   "caption": "FG215"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：FG216】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg216",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG216.jpg",
+   "asset_id": "FG216",
+   "group_id": "fg216",
+   "caption": "FG216"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：FG217】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg217",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG217.jpg",
+   "asset_id": "FG217",
+   "group_id": "fg217",
+   "caption": "FG217"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：FG218】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg218",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG218.jpg",
+   "asset_id": "FG218",
+   "group_id": "fg218",
+   "caption": "FG218"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：FG219】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg219",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG219.jpg",
+   "asset_id": "FG219",
+   "group_id": "fg219",
+   "caption": "FG219"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：FG221】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg221",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG221.jpg",
+   "asset_id": "FG221",
+   "group_id": "fg221",
+   "caption": "FG221"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：FG222】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg222",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG222.jpg",
+   "asset_id": "FG222",
+   "group_id": "fg222",
+   "caption": "FG222"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：FG223】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg223",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG223.jpg",
+   "asset_id": "FG223",
+   "group_id": "fg223",
+   "caption": "FG223"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：FG224】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg224",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG224.jpg",
+   "asset_id": "FG224",
+   "group_id": "fg224",
+   "caption": "FG224"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：FG225】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg225",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG225.jpg",
+   "asset_id": "FG225",
+   "group_id": "fg225",
+   "caption": "FG225"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：FG226】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg226",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG226.jpg",
+   "asset_id": "FG226",
+   "group_id": "fg226",
+   "caption": "FG226"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：FG301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG301.jpg",
+   "asset_id": "FG301",
+   "group_id": "fg301",
+   "caption": "FG301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：FG350】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg350",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG350.jpg",
+   "asset_id": "FG350",
+   "group_id": "fg350",
+   "caption": "FG350"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：FG401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG401.jpg",
+   "asset_id": "FG401",
+   "group_id": "fg401",
+   "caption": "FG401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：FG402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG402.jpg",
+   "asset_id": "FG402",
+   "group_id": "fg402",
+   "caption": "FG402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：FG403】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg403",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG403.jpg",
+   "asset_id": "FG403",
+   "group_id": "fg403",
+   "caption": "FG403"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：FG404】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg404",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG404.jpg",
+   "asset_id": "FG404",
+   "group_id": "fg404",
+   "caption": "FG404"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：FG405】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg405",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG405.jpg",
+   "asset_id": "FG405",
+   "group_id": "fg405",
+   "caption": "FG405"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：FG406】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg406",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG406.jpg",
+   "asset_id": "FG406",
+   "group_id": "fg406",
+   "caption": "FG406"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：FG407】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg407",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG407.jpg",
+   "asset_id": "FG407",
+   "group_id": "fg407",
+   "caption": "FG407"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：FG408】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg408",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG408.jpg",
+   "asset_id": "FG408",
+   "group_id": "fg408",
+   "caption": "FG408"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：FG409】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg409",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG409.jpg",
+   "asset_id": "FG409",
+   "group_id": "fg409",
+   "caption": "FG409"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：FG410】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg410",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG410.jpg",
+   "asset_id": "FG410",
+   "group_id": "fg410",
+   "caption": "FG410"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：FG411】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg411",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG411.jpg",
+   "asset_id": "FG411",
+   "group_id": "fg411",
+   "caption": "FG411"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：FG413】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg413",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG413.jpg",
+   "asset_id": "FG413",
+   "group_id": "fg413",
+   "caption": "FG413"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：FG414】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg414",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG414.jpg",
+   "asset_id": "FG414",
+   "group_id": "fg414",
+   "caption": "FG414"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：FG417】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg417",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG417.jpg",
+   "asset_id": "FG417",
+   "group_id": "fg417",
+   "caption": "FG417"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：FG418A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg418",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG418A.jpg",
+   "asset_id": "FG418A",
+   "group_id": "fg418",
+   "caption": "FG418A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：FG420】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg420",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG420.jpg",
+   "asset_id": "FG420",
+   "group_id": "fg420",
+   "caption": "FG420"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：FG421】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg421",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG421.jpg",
+   "asset_id": "FG421",
+   "group_id": "fg421",
+   "caption": "FG421"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：FG430】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg430",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG430.jpg",
+   "asset_id": "FG430",
+   "group_id": "fg430",
+   "caption": "FG430"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：FG431】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg431",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG431.jpg",
+   "asset_id": "FG431",
+   "group_id": "fg431",
+   "caption": "FG431"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：FG432】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg432",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG432.jpg",
+   "asset_id": "FG432",
+   "group_id": "fg432",
+   "caption": "FG432"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：FG433】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg433",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG433.jpg",
+   "asset_id": "FG433",
+   "group_id": "fg433",
+   "caption": "FG433"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：FG434】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg434",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG434.jpg",
+   "asset_id": "FG434",
+   "group_id": "fg434",
+   "caption": "FG434"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：FG435】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg435",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG435.jpg",
+   "asset_id": "FG435",
+   "group_id": "fg435",
+   "caption": "FG435"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：FG436】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg436",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG436.jpg",
+   "asset_id": "FG436",
+   "group_id": "fg436",
+   "caption": "FG436"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：FG437】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg437",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG437.jpg",
+   "asset_id": "FG437",
+   "group_id": "fg437",
+   "caption": "FG437"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：FG440】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg440",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG440.jpg",
+   "asset_id": "FG440",
+   "group_id": "fg440",
+   "caption": "FG440"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：FG441】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg441",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG441.jpg",
+   "asset_id": "FG441",
+   "group_id": "fg441",
+   "caption": "FG441"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：FG442】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg442",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG442.jpg",
+   "asset_id": "FG442",
+   "group_id": "fg442",
+   "caption": "FG442"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：FG603】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg603",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG603.jpg",
+   "asset_id": "FG603",
+   "group_id": "fg603",
+   "caption": "FG603"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：FG607】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg607",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG607.jpg",
+   "asset_id": "FG607",
+   "group_id": "fg607",
+   "caption": "FG607"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：FG608】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg608",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG608.jpg",
+   "asset_id": "FG608",
+   "group_id": "fg608",
+   "caption": "FG608"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：FG610】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg610",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG610.jpg",
+   "asset_id": "FG610",
+   "group_id": "fg610",
+   "caption": "FG610"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：fg616】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg616",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./fg616.jpg",
+   "asset_id": "fg616",
+   "group_id": "fg616",
+   "caption": "fg616"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：fg620】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg620",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./fg620.jpg",
+   "asset_id": "fg620",
+   "group_id": "fg620",
+   "caption": "fg620"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：FG623】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg623",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG623.jpg",
+   "asset_id": "FG623",
+   "group_id": "fg623",
+   "caption": "FG623"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：FG628】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg628",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG628.jpg",
+   "asset_id": "FG628",
+   "group_id": "fg628",
+   "caption": "FG628"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：FG629】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg629",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG629.jpg",
+   "asset_id": "FG629",
+   "group_id": "fg629",
+   "caption": "FG629"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：FG701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG701.jpg",
+   "asset_id": "FG701",
+   "group_id": "fg701",
+   "caption": "FG701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：FG702】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg702",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG702.jpg",
+   "asset_id": "FG702",
+   "group_id": "fg702",
+   "caption": "FG702"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 179：FG703】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg703",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG703.jpg",
+   "asset_id": "FG703",
+   "group_id": "fg703",
+   "caption": "FG703"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 180：FG704】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg704",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG704.jpg",
+   "asset_id": "FG704",
+   "group_id": "fg704",
+   "caption": "FG704"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 181：FG705】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg705",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG705.jpg",
+   "asset_id": "FG705",
+   "group_id": "fg705",
+   "caption": "FG705"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 182：FG706】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg706",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG706.jpg",
+   "asset_id": "FG706",
+   "group_id": "fg706",
+   "caption": "FG706"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 183：FG707】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg707",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG707.jpg",
+   "asset_id": "FG707",
+   "group_id": "fg707",
+   "caption": "FG707"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 184：FG708】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg708",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG708.jpg",
+   "asset_id": "FG708",
+   "group_id": "fg708",
+   "caption": "FG708"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 185：FG709】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg709",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG709.jpg",
+   "asset_id": "FG709",
+   "group_id": "fg709",
+   "caption": "FG709"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 186：FG710】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg710",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG710.jpg",
+   "asset_id": "FG710",
+   "group_id": "fg710",
+   "caption": "FG710"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 15 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 187：FG711】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg711",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG711.jpg",
+   "asset_id": "FG711",
+   "group_id": "fg711",
+   "caption": "FG711"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 188：FG712】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg712",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG712.jpg",
+   "asset_id": "FG712",
+   "group_id": "fg712",
+   "caption": "FG712"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 189：FG713】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg713",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG713.jpg",
+   "asset_id": "FG713",
+   "group_id": "fg713",
+   "caption": "FG713"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 190：FG721】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg721",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG721.jpg",
+   "asset_id": "FG721",
+   "group_id": "fg721",
+   "caption": "FG721"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 191：FG722】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg722",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG722.jpg",
+   "asset_id": "FG722",
+   "group_id": "fg722",
+   "caption": "FG722"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 192：FG723】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg723",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG723.jpg",
+   "asset_id": "FG723",
+   "group_id": "fg723",
+   "caption": "FG723"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 193：FG724】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg724",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG724.jpg",
+   "asset_id": "FG724",
+   "group_id": "fg724",
+   "caption": "FG724"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 194：FG730】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fg730",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/047-Moon./FG730.jpg",
+   "asset_id": "FG730",
+   "group_id": "fg730",
+   "caption": "FG730"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "Moon.（树状合订本）"
+ "title": "Moon.（树状合订本）",
+ "cover": "data/cg_assets/047-Moon./cover.jpg"
 }

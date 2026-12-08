@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　本編（Agreement）　47 场景・Episode.00–14"
+   "text": "第一部　本編（Agreement）　47 场景・Episode.00–14",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.00　agreement_000"
+   "text": "【Episode.00　agreement_000】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -271,12 +274,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.01　agreement_010／agreement_011"
+   "text": "【Episode.01　agreement_010／agreement_011】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_010"
+   "text": "【・agreement_010】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -741,7 +746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_011"
+   "text": "【・agreement_011】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2656,12 +2662,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.02　agreement_020／agreement_021"
+   "text": "【Episode.02　agreement_020／agreement_021】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_020"
+   "text": "【・agreement_020】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5026,7 +5034,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_021"
+   "text": "【・agreement_021】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7636,7 +7645,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.03　agreement_030"
+   "text": "【Episode.03　agreement_030】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10021,12 +10031,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.04　agreement_040／agreement_041／agreement_042"
+   "text": "【Episode.04　agreement_040／agreement_041／agreement_042】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_040"
+   "text": "【・agreement_040】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12006,7 +12018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_041"
+   "text": "【・agreement_041】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13231,7 +13244,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_042"
+   "text": "【・agreement_042】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14781,12 +14795,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.05　agreement_050／agreement_051／agreement_052"
+   "text": "【Episode.05　agreement_050／agreement_051／agreement_052】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_050"
+   "text": "【・agreement_050】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16141,7 +16157,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_051"
+   "text": "【・agreement_051】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18756,7 +18773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_052"
+   "text": "【・agreement_052】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19666,12 +19684,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.06　agreement_060／agreement_061／agreement_062／agreement_063／agreement_064／agreement_065"
+   "text": "【Episode.06　agreement_060／agreement_061／agreement_062／agreement_063／agreement_064／agreement_065】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_060"
+   "text": "【・agreement_060】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20111,7 +20131,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_061"
+   "text": "【・agreement_061】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21511,7 +21532,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_062"
+   "text": "【・agreement_062】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22931,7 +22953,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_063"
+   "text": "【・agreement_063】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24286,7 +24309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_064"
+   "text": "【・agreement_064】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25546,7 +25570,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_065"
+   "text": "【・agreement_065】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26271,12 +26296,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.07　agreement_070／agreement_071"
+   "text": "【Episode.07　agreement_070／agreement_071】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_070"
+   "text": "【・agreement_070】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27691,7 +27718,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_071"
+   "text": "【・agreement_071】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29286,7 +29314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.08　agreement_080"
+   "text": "【Episode.08　agreement_080】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31296,12 +31325,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.09　agreement_090／agreement_091／agreement_092"
+   "text": "【Episode.09　agreement_090／agreement_091／agreement_092】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_090"
+   "text": "【・agreement_090】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31481,7 +31512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_091"
+   "text": "【・agreement_091】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33371,7 +33403,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_092"
+   "text": "【・agreement_092】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34916,12 +34949,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.10　agreement_100／agreement_101／agreement_102／agreement_103／agreement_104"
+   "text": "【Episode.10　agreement_100／agreement_101／agreement_102／agreement_103／agreement_104】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_100"
+   "text": "【・agreement_100】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36151,7 +36186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_101"
+   "text": "【・agreement_101】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37016,7 +37052,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_102"
+   "text": "【・agreement_102】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38166,7 +38203,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_103"
+   "text": "【・agreement_103】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39046,7 +39084,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_104"
+   "text": "【・agreement_104】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39266,12 +39305,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.11　agreement_110／agreement_111／agreement_112／agreement_113／agreement_114／agreement_115／agreement_116"
+   "text": "【Episode.11　agreement_110／agreement_111／agreement_112／agreement_113／agreement_114／agreement_115／agreement_116】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_110"
+   "text": "【・agreement_110】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39851,7 +39892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_111"
+   "text": "【・agreement_111】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40386,7 +40428,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_112"
+   "text": "【・agreement_112】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41321,7 +41364,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_113"
+   "text": "【・agreement_113】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42131,7 +42175,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_114"
+   "text": "【・agreement_114】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42961,7 +43006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_115"
+   "text": "【・agreement_115】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43966,7 +44012,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_116"
+   "text": "【・agreement_116】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45261,12 +45308,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.12　agreement_120／agreement_121／agreement_122／agreement_123"
+   "text": "【Episode.12　agreement_120／agreement_121／agreement_122／agreement_123】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_120"
+   "text": "【・agreement_120】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45556,7 +45605,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_121"
+   "text": "【・agreement_121】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47101,7 +47151,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_122"
+   "text": "【・agreement_122】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48626,7 +48677,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_123"
+   "text": "【・agreement_123】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50651,12 +50703,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.13　agreement_130／agreement_131／agreement_132"
+   "text": "【Episode.13　agreement_130／agreement_131／agreement_132】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_130"
+   "text": "【・agreement_130】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51861,7 +51915,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_131"
+   "text": "【・agreement_131】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53976,7 +54031,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_132"
+   "text": "【・agreement_132】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55306,12 +55362,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Episode.14　agreement_140／agreement_141／agreement_142／agreement_143"
+   "text": "【Episode.14　agreement_140／agreement_141／agreement_142／agreement_143】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_140"
+   "text": "【・agreement_140】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56966,7 +57024,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_141"
+   "text": "【・agreement_141】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57441,7 +57500,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_142"
+   "text": "【・agreement_142】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57986,7 +58046,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "・agreement_143"
+   "text": "【・agreement_143】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60219,14 +60280,29 @@
    "text": "飛びついてくる二人の顔が見えたときにわたしは……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　ジェシカ編（Jessica）　12 场景」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　ジェシカ編（Jessica）　12 场景」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　ジェシカ編（Jessica）　12 场景"
+   "text": "第二部　ジェシカ編（Jessica）　12 场景",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_000　（Episode.Jessica）"
+   "text": "【jessica_000　（Episode.Jessica）】",
+   "anchor": "node-n_00048",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61056,7 +61132,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_010　（Episode.Jessica）"
+   "text": "【jessica_010　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61436,7 +61513,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_020　（Episode.Jessica）"
+   "text": "【jessica_020　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61651,7 +61729,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_030　（Episode.Jessica）"
+   "text": "【jessica_030　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62261,7 +62340,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_040　（Episode.Jessica）"
+   "text": "【jessica_040　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62511,7 +62591,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_050　（Episode.Jessica）"
+   "text": "【jessica_050　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63151,7 +63232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_060　（Episode.Jessica）"
+   "text": "【jessica_060　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64426,7 +64508,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_070　（Episode.Jessica）"
+   "text": "【jessica_070　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64791,7 +64874,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_080　（Episode.Jessica）"
+   "text": "【jessica_080　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65251,7 +65335,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_090　（Episode.Jessica）"
+   "text": "【jessica_090　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65671,7 +65756,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_100　（Episode.Jessica）"
+   "text": "【jessica_100　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66091,7 +66177,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "jessica_110　（Episode.Jessica）"
+   "text": "【jessica_110　（Episode.Jessica）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66599,14 +66686,29 @@
    "text": "あたし達の姿は……\n\n永遠の人形となる。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　光奈編（Mina）　13 场景・含补录 mina-sub 与 光奈・永遠編」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　光奈編（Mina）　13 场景・含补录 mina-sub 与 光奈・永遠編」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　光奈編（Mina）　13 场景・含补录 mina-sub 与 光奈・永遠編"
+   "text": "第三部　光奈編（Mina）　13 场景・含补录 mina-sub 与 光奈・永遠編",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina-sub"
+   "text": "【mina-sub】",
+   "anchor": "node-n_00060",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66746,7 +66848,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_000　（Episode.Mina）"
+   "text": "【mina_000　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67341,7 +67444,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_010　（Episode.Mina）"
+   "text": "【mina_010　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68406,7 +68510,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_020　（Episode.Mina）"
+   "text": "【mina_020　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69171,7 +69276,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_030　（Episode.Mina）"
+   "text": "【mina_030　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69911,7 +70017,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_040　（Episode.Mina）"
+   "text": "【mina_040　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70756,7 +70863,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_050　（Episode.Mina）"
+   "text": "【mina_050　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71561,7 +71669,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_060　（Episode.Mina）"
+   "text": "【mina_060　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72341,7 +72450,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_070　（Episode.Mina）"
+   "text": "【mina_070　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73026,7 +73136,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_080　（Episode.Mina）"
+   "text": "【mina_080　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73531,7 +73642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_090　（Episode.Mina）"
+   "text": "【mina_090　（Episode.Mina）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74061,7 +74173,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "mina_100"
+   "text": "【mina_100】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74541,7 +74654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "minawa-toko"
+   "text": "【minawa-toko】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77769,14 +77883,29 @@
    "text": "消えゆく意識の中。\n唇に温かいものが触れた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　ライラ編（Raira）　单场景・头部自带「麗羅ルート／共闘の裏側」」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　ライラ編（Raira）　单场景・头部自带「麗羅ルート／共闘の裏側」」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　ライラ編（Raira）　单场景・头部自带「麗羅ルート／共闘の裏側」"
+   "text": "第四部　ライラ編（Raira）　单场景・头部自带「麗羅ルート／共闘の裏側」",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "raira　（Episode.Raira）"
+   "text": "【raira　（Episode.Raira）】",
+   "anchor": "node-n_00073",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78914,14 +79043,29 @@
    "text": "レイカさん……あたし、幸せでした"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　璃子編（Riko）　5 场景」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　璃子編（Riko）　5 场景」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　璃子編（Riko）　5 场景"
+   "text": "第五部　璃子編（Riko）　5 场景",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "riko_000　（Episode.Riko）"
+   "text": "【riko_000　（Episode.Riko）】",
+   "anchor": "node-n_00074",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79446,7 +79590,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "riko_010　（Episode.Riko）"
+   "text": "【riko_010　（Episode.Riko）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -80066,7 +80211,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "riko_020　（Episode.Riko）"
+   "text": "【riko_020　（Episode.Riko）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80826,7 +80972,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "riko_030　（Episode.Riko）"
+   "text": "【riko_030　（Episode.Riko）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -81941,7 +82088,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "riko_040　（Episode.Riko）"
+   "text": "【riko_040　（Episode.Riko）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82259,14 +82407,29 @@
    "text": "……大好きです！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　ヤン編（Yang）　12 场景」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　ヤン編（Yang）　12 场景」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　ヤン編（Yang）　12 场景"
+   "text": "第六部　ヤン編（Yang）　12 场景",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_000　（Episode.Yang）"
+   "text": "【yan_000　（Episode.Yang）】",
+   "anchor": "node-n_00079",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82706,7 +82869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_010　（Episode.Yang）"
+   "text": "【yan_010　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83651,7 +83815,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_020　（Episode.Yang）"
+   "text": "【yan_020　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84096,7 +84261,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_030　（Episode.Yang）"
+   "text": "【yan_030　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84476,7 +84642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_040　（Episode.Yang）"
+   "text": "【yan_040　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85476,7 +85643,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_050　（Episode.Yang）"
+   "text": "【yan_050　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86046,7 +86214,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_060　（Episode.Yang）"
+   "text": "【yan_060　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86361,7 +86530,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_070　（Episode.Yang）"
+   "text": "【yan_070　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87026,7 +87196,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_080　（Episode.Yang）"
+   "text": "【yan_080　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87586,7 +87757,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_090　（Episode.Yang）"
+   "text": "【yan_090　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88016,7 +88188,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_100　（Episode.Yang）"
+   "text": "【yan_100　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88516,7 +88689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "yan_110　（Episode.Yang）"
+   "text": "【yan_110　（Episode.Yang）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88830,5 +89004,6 @@
   }
  ],
  "status": [],
- "title": "願いの欠片と白銀の契約者（路線樹）"
+ "title": "願いの欠片と白銀の契約者（路線樹）",
+ "cover": "data/cg_assets/076-Pygmalion of Overlapping Shadows/cover.jpg"
 }

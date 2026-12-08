@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "卷首　容器残余记录"
+   "text": "卷首　容器残余记录",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "容器头 42 字节残余 ＋ NANAIRO_01.MES 首行（抽取时按句读合流）"
+   "text": "【容器头 42 字节残余 ＋ NANAIRO_01.MES 首行（抽取时按句读合流）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34,14 +37,29 @@
    "text": "頙兲錊j1頙兲錊j1頙兲錊鸍兲錊◆鸍兲錊◆鸍兲錊歅齁兲錊歅齁兲錊歅齁兲錊兲錊巚RK兲錊巚RK兲錊凨兲錊b,凨兲錊b,凨兲錊岾兲錊{'岾兲錊{'岾兲錊廗兲錊侾廗兲錊侾廗兲錊蚡燢兲錊蚡燢兲錊蚡燢兲錊牌↘兲錊牌↘兲錊牌↘兲錊兪狵兲錊盒狵兲錊盒狵兲錊苰疜兲錊苰疜兲錊苰疜兲錊盞兲錊s^盞兲錊s^盞兲錊倨睰兲錊倨睰兲錊倨睰兲錊阩禟兲錊阩禟兲錊阩禟兲錊窴兲錊;b窴兲錊;b窴兲錊騀縆兲錊騀縆兲錊騀縆兲錊百薑兲錊百薑兲錊百薑兲錊蘳蚄兲錊蘳蚄兲錊蘳蚄兲錊猚蠯兲錊猚蠯兲錊猚蠯兲錊住誎兲錊住誎兲錊住誎兲錊躬霮兲錊锇霮兲錊锇霮兲錊餕兲錊揌餕兲錊揌餕兲錊腠鱇兲錊腠鱇兲錊腠鱇兲錊磍鸎兲錊磍鸎兲錊磍鸎兲錊兲錊蒯$L兲錊蒯$L兲錊体@戒蜦兲錊戒蜦兲錊一时怀念起童年，那最令我难忘的要数每年暑假在这个家中的回忆。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第一部　共通线（第一章～第九章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第一部　共通线（第一章～第九章）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通线（第一章～第九章）"
+   "text": "第一部　共通线（第一章～第九章）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　NANAIRO_01.MES"
+   "text": "【第1章　NANAIRO_01.MES】",
+   "anchor": "node-n_00002",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2621,7 +2639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　NANAIRO_02.MES"
+   "text": "【第2章　NANAIRO_02.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6716,7 +6735,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　NANAIRO_03.MES"
+   "text": "【第3章　NANAIRO_03.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10391,7 +10411,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　NANAIRO_04.MES"
+   "text": "【第4章　NANAIRO_04.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10731,7 +10752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　NANAIRO_05.MES"
+   "text": "【第5章　NANAIRO_05.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14061,7 +14083,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　NANAIRO_06.MES"
+   "text": "【第6章　NANAIRO_06.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18876,7 +18899,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　NANAIRO_07.MES"
+   "text": "【第7章　NANAIRO_07.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23241,7 +23265,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　NANAIRO_08.MES"
+   "text": "【第8章　NANAIRO_08.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27076,7 +27101,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　NANAIRO_09.MES"
+   "text": "【第9章　NANAIRO_09.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32629,14 +32655,29 @@
    "text": "和谁交往什么的真是想得太美了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　分卷章（第十章～第十三章，每章拆 2–3 个脚本）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　分卷章（第十章～第十三章，每章拆 2–3 个脚本）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　分卷章（第十章～第十三章，每章拆 2–3 个脚本）"
+   "text": "第二部　分卷章（第十章～第十三章，每章拆 2–3 个脚本）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10章·1　NANAIRO_10_1.MES"
+   "text": "【第10章·1　NANAIRO_10_1.MES】",
+   "anchor": "node-n_00011",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36091,7 +36132,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10章·2　NANAIRO_10_2.MES"
+   "text": "【第10章·2　NANAIRO_10_2.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37046,7 +37088,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10章·3　NANAIRO_10_3.MES"
+   "text": "【第10章·3　NANAIRO_10_3.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38221,7 +38264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11章·1　NANAIRO_11_1.MES"
+   "text": "【第11章·1　NANAIRO_11_1.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43031,7 +43075,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11章·2　NANAIRO_11_2.MES"
+   "text": "【第11章·2　NANAIRO_11_2.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45596,7 +45641,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11章·3　NANAIRO_11_3.MES"
+   "text": "【第11章·3　NANAIRO_11_3.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48366,7 +48412,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第12章·1　NANAIRO_12_1.MES"
+   "text": "【第12章·1　NANAIRO_12_1.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49366,7 +49413,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第12章·2　NANAIRO_12_2.MES"
+   "text": "【第12章·2　NANAIRO_12_2.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50771,7 +50819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第12章·3　NANAIRO_12_3.MES"
+   "text": "【第12章·3　NANAIRO_12_3.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52601,7 +52650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第13章·1　NANAIRO_13_1.MES"
+   "text": "【第13章·1　NANAIRO_13_1.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53661,7 +53711,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第13章·2　NANAIRO_13_2.MES"
+   "text": "【第13章·2　NANAIRO_13_2.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56376,7 +56427,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第13章·3　NANAIRO_13_3.MES"
+   "text": "【第13章·3　NANAIRO_13_3.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58164,14 +58216,29 @@
    "text": "「真的假的……！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　终章（第十四章～第二十二章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　终章（第十四章～第二十二章）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　终章（第十四章～第二十二章）"
+   "text": "第三部　终章（第十四章～第二十二章）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第14章　NANAIRO_14.MES"
+   "text": "【第14章　NANAIRO_14.MES】",
+   "anchor": "node-n_00023",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61141,7 +61208,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第15章　NANAIRO_15.MES"
+   "text": "【第15章　NANAIRO_15.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65551,7 +65619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第16章·1　NANAIRO_16_1.MES"
+   "text": "【第16章·1　NANAIRO_16_1.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66746,7 +66815,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第16章·2　NANAIRO_16_2.MES"
+   "text": "【第16章·2　NANAIRO_16_2.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67361,7 +67431,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第17章　NANAIRO_17.MES"
+   "text": "【第17章　NANAIRO_17.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69061,7 +69132,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第18章　NANAIRO_18.MES"
+   "text": "【第18章　NANAIRO_18.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70636,7 +70708,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第19章　NANAIRO_19.MES"
+   "text": "【第19章　NANAIRO_19.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72041,7 +72114,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第20章　NANAIRO_20.MES"
+   "text": "【第20章　NANAIRO_20.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75896,7 +75970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第21章　NANAIRO_21.MES"
+   "text": "【第21章　NANAIRO_21.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79371,7 +79446,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第22章　NANAIRO_22.MES"
+   "text": "【第22章　NANAIRO_22.MES】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86219,14 +86295,29 @@
    "text": "为了保证由美的绝对安全，警察的协助也是必须的。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　结局带（第二十三～二十五章，八段互斥归宿）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　结局带（第二十三～二十五章，八段互斥归宿）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　结局带（第二十三～二十五章，八段互斥归宿）"
+   "text": "第四部　结局带（第二十三～二十五章，八段互斥归宿）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第23章·1　NANAIRO_23_1.MES　终「紧紧地，紧紧地。」"
+   "text": "【第23章·1　NANAIRO_23_1.MES　终「紧紧地，紧紧地。」】",
+   "anchor": "node-n_00033",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93506,7 +93597,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第23章·2　NANAIRO_23_2.MES　终「洗、洗个澡睡觉吧！」」"
+   "text": "【第23章·2　NANAIRO_23_2.MES　终「洗、洗个澡睡觉吧！」」】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97796,7 +97888,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第23章·3　NANAIRO_23_3.MES　终「「……我们一定要好好的幸福下」"
+   "text": "【第23章·3　NANAIRO_23_3.MES　终「「……我们一定要好好的幸福下」】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101031,7 +101124,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第24章·1　NANAIRO_24_1.MES　终「要丢下你了～！」」"
+   "text": "【第24章·1　NANAIRO_24_1.MES　终「要丢下你了～！」」】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106281,7 +106375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第24章·2　NANAIRO_24_2.MES　终「千万要平安无事啊……虽然不能」"
+   "text": "【第24章·2　NANAIRO_24_2.MES　终「千万要平安无事啊……虽然不能」】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110001,7 +110096,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第24章·3　NANAIRO_24_3.MES　终「我先走了……」」"
+   "text": "【第24章·3　NANAIRO_24_3.MES　终「我先走了……」」】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110916,7 +111012,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第25章·1　NANAIRO_25_1.MES　终「「嗯，要一直在一起啊」」"
+   "text": "【第25章·1　NANAIRO_25_1.MES　终「「嗯，要一直在一起啊」」】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111911,7 +112008,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第25章·2　NANAIRO_25_2.MES　终「「诶嘿嘿，嗯！」」"
+   "text": "【第25章·2　NANAIRO_25_2.MES　终「「诶嘿嘿，嗯！」」】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116909,14 +117007,29 @@
    "text": "「诶嘿嘿，嗯！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　场景再演（NANAIRO_SCENE000～077）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　场景再演（NANAIRO_SCENE000～077）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　场景再演（NANAIRO_SCENE000～077）"
+   "text": "第五部　场景再演（NANAIRO_SCENE000～077）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 00.　↔ NANAIRO_01.MES（228/240 行同文）"
+   "text": "【场景 00.　↔ NANAIRO_01.MES（228/240 行同文）】",
+   "anchor": "node-n_00041",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118121,7 +118234,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 01.　↔ NANAIRO_02.MES（71/85 行同文）"
+   "text": "【场景 01.　↔ NANAIRO_02.MES（71/85 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118551,7 +118665,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 02.　↔ NANAIRO_02.MES（158/277 行同文）"
+   "text": "【场景 02.　↔ NANAIRO_02.MES（158/277 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119941,7 +120056,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 03.　↔ NANAIRO_03.MES（177/182 行同文）"
+   "text": "【场景 03.　↔ NANAIRO_03.MES（177/182 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120856,7 +120972,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 04.　↔ NANAIRO_03.MES（119/131 行同文）"
+   "text": "【场景 04.　↔ NANAIRO_03.MES（119/131 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121516,7 +121633,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 05.　↔ NANAIRO_03.MES（114/168 行同文）"
+   "text": "【场景 05.　↔ NANAIRO_03.MES（114/168 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122361,7 +122479,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 06.　↔ NANAIRO_03.MES（102/115 行同文）"
+   "text": "【场景 06.　↔ NANAIRO_03.MES（102/115 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122941,7 +123060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 07.　↔ NANAIRO_03.MES（82/106 行同文）"
+   "text": "【场景 07.　↔ NANAIRO_03.MES（82/106 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123476,7 +123596,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 08.　↔ NANAIRO_04.MES（67/67 行同文）"
+   "text": "【场景 08.　↔ NANAIRO_04.MES（67/67 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123816,7 +123937,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 09.　↔ NANAIRO_05.MES（88/97 行同文）"
+   "text": "【场景 09.　↔ NANAIRO_05.MES（88/97 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124311,7 +124433,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 10.　↔ NANAIRO_05.MES（237/293 行同文）"
+   "text": "【场景 10.　↔ NANAIRO_05.MES（237/293 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125781,7 +125904,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 11.　↔ NANAIRO_06.MES（171/171 行同文）"
+   "text": "【场景 11.　↔ NANAIRO_06.MES（171/171 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126641,7 +126765,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 12.　↔ NANAIRO_06.MES（165/185 行同文）"
+   "text": "【场景 12.　↔ NANAIRO_06.MES（165/185 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -127611,7 +127736,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 13.　↔ NANAIRO_06.MES（157/165 行同文）"
+   "text": "【场景 13.　↔ NANAIRO_06.MES（157/165 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128441,7 +128567,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 14.　↔ NANAIRO_07.MES（111/128 行同文）"
+   "text": "【场景 14.　↔ NANAIRO_07.MES（111/128 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129086,7 +129213,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 15.　↔ NANAIRO_07.MES（279/342 行同文）"
+   "text": "【场景 15.　↔ NANAIRO_07.MES（279/342 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130801,7 +130929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 16.　↔ NANAIRO_08.MES（250/250 行同文）"
+   "text": "【场景 16.　↔ NANAIRO_08.MES（250/250 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132056,7 +132185,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 17.　↔ NANAIRO_08.MES（254/271 行同文）"
+   "text": "【场景 17.　↔ NANAIRO_08.MES（254/271 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133416,7 +133546,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 18.　↔ NANAIRO_08.MES（71/78 行同文）"
+   "text": "【场景 18.　↔ NANAIRO_08.MES（71/78 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133811,7 +133942,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 19.　↔ NANAIRO_09.MES（206/207 行同文）"
+   "text": "【场景 19.　↔ NANAIRO_09.MES（206/207 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134861,7 +134993,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 20.　↔ NANAIRO_09.MES（94/99 行同文）"
+   "text": "【场景 20.　↔ NANAIRO_09.MES（94/99 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135361,7 +135494,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 21.　↔ NANAIRO_09.MES（179/204 行同文）"
+   "text": "【场景 21.　↔ NANAIRO_09.MES（179/204 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136386,7 +136520,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 22.　↔ NANAIRO_10_1.MES（78/89 行同文）"
+   "text": "【场景 22.　↔ NANAIRO_10_1.MES（78/89 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136836,7 +136971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 23.　↔ NANAIRO_10_1.MES（137/277 行同文）"
+   "text": "【场景 23.　↔ NANAIRO_10_1.MES（137/277 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138226,7 +138362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 24.　↔ NANAIRO_10_3.MES（81/117 行同文）"
+   "text": "【场景 24.　↔ NANAIRO_10_3.MES（81/117 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138816,7 +138953,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 25.　↔ NANAIRO_11_1.MES（194/209 行同文）"
+   "text": "【场景 25.　↔ NANAIRO_11_1.MES（194/209 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139866,7 +140004,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 26.　↔ NANAIRO_11_1.MES（386/465 行同文）"
+   "text": "【场景 26.　↔ NANAIRO_11_1.MES（386/465 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142196,7 +142335,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 27.　↔ NANAIRO_11_2.MES（177/177 行同文）"
+   "text": "【场景 27.　↔ NANAIRO_11_2.MES（177/177 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143086,7 +143226,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 28.　↔ NANAIRO_11_2.MES（284/290 行同文）"
+   "text": "【场景 28.　↔ NANAIRO_11_2.MES（284/290 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144541,7 +144682,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 29.　↔ NANAIRO_11_3.MES（37/45 行同文）"
+   "text": "【场景 29.　↔ NANAIRO_11_3.MES（37/45 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144771,7 +144913,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 30.　↔ NANAIRO_11_3.MES（128/129 行同文）"
+   "text": "【场景 30.　↔ NANAIRO_11_3.MES（128/129 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145426,7 +145569,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 31.　↔ NANAIRO_11_3.MES（169/207 行同文）"
+   "text": "【场景 31.　↔ NANAIRO_11_3.MES（169/207 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146466,7 +146610,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 32.　↔ NANAIRO_12_3.MES（317/317 行同文）"
+   "text": "【场景 32.　↔ NANAIRO_12_3.MES（317/317 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148056,7 +148201,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 33.　↔ NANAIRO_12_2.MES（196/197 行同文）"
+   "text": "【场景 33.　↔ NANAIRO_12_2.MES（196/197 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149046,7 +149192,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 34.　↔ NANAIRO_12_2.MES（46/52 行同文）"
+   "text": "【场景 34.　↔ NANAIRO_12_2.MES（46/52 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149311,7 +149458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 35.　↔ NANAIRO_13_3.MES（144/159 行同文）"
+   "text": "【场景 35.　↔ NANAIRO_13_3.MES（144/159 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150116,7 +150264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 36.　↔ NANAIRO_13_3.MES（182/187 行同文）"
+   "text": "【场景 36.　↔ NANAIRO_13_3.MES（182/187 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151056,7 +151205,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 37.　↔ NANAIRO_13_2.MES（50/50 行同文）"
+   "text": "【场景 37.　↔ NANAIRO_13_2.MES（50/50 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151311,7 +151461,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 38.　↔ NANAIRO_13_2.MES（114/128 行同文）"
+   "text": "【场景 38.　↔ NANAIRO_13_2.MES（114/128 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151956,7 +152107,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 39.　↔ NANAIRO_13_2.MES（132/156 行同文）"
+   "text": "【场景 39.　↔ NANAIRO_13_2.MES（132/156 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152741,7 +152893,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 40.　↔ NANAIRO_14.MES（209/211 行同文）"
+   "text": "【场景 40.　↔ NANAIRO_14.MES（209/211 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153836,7 +153989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 41.　↔ NANAIRO_15.MES（99/142 行同文）"
+   "text": "【场景 41.　↔ NANAIRO_15.MES（99/142 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154551,7 +154705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 42.　↔ NANAIRO_16_1.MES（188/196 行同文）"
+   "text": "【场景 42.　↔ NANAIRO_16_1.MES（188/196 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155546,7 +155701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 43.　↔ NANAIRO_17.MES（176/188 行同文）"
+   "text": "【场景 43.　↔ NANAIRO_17.MES（176/188 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -156491,7 +156647,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 44.　↔ NANAIRO_19.MES（90/118 行同文）"
+   "text": "【场景 44.　↔ NANAIRO_19.MES（90/118 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157086,7 +157243,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 45.　↔ NANAIRO_20.MES（92/112 行同文）"
+   "text": "【场景 45.　↔ NANAIRO_20.MES（92/112 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157651,7 +157809,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 46.　↔ NANAIRO_20.MES（50/64 行同文）"
+   "text": "【场景 46.　↔ NANAIRO_20.MES（50/64 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -157976,7 +158135,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 47.　↔ NANAIRO_21.MES（303/378 行同文）"
+   "text": "【场景 47.　↔ NANAIRO_21.MES（303/378 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159876,7 +160036,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 48.　↔ NANAIRO_22.MES（208/237 行同文）"
+   "text": "【场景 48.　↔ NANAIRO_22.MES（208/237 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161181,7 +161342,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 49.　↔ NANAIRO_22.MES（158/218 行同文）"
+   "text": "【场景 49.　↔ NANAIRO_22.MES（158/218 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162281,7 +162443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 50.　↔ NANAIRO_23_1.MES（156/164 行同文）"
+   "text": "【场景 50.　↔ NANAIRO_23_1.MES（156/164 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163106,7 +163269,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 51.　↔ NANAIRO_23_1.MES（377/412 行同文）"
+   "text": "【场景 51.　↔ NANAIRO_23_1.MES（377/412 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -165196,7 +165360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 52.　↔ NANAIRO_23_1.MES（120/124 行同文）"
+   "text": "【场景 52.　↔ NANAIRO_23_1.MES（120/124 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -165826,7 +165991,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 53.　↔ NANAIRO_23_1.MES（16/16 行同文）"
+   "text": "【场景 53.　↔ NANAIRO_23_1.MES（16/16 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -165911,7 +166077,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 54.　↔ NANAIRO_23_1.MES（62/79 行同文）"
+   "text": "【场景 54.　↔ NANAIRO_23_1.MES（62/79 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -166311,7 +166478,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 55.　↔ NANAIRO_23_1.MES（462/467 行同文）"
+   "text": "【场景 55.　↔ NANAIRO_23_1.MES（462/467 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -168651,7 +168819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 56.　↔ NANAIRO_23_1.MES（62/66 行同文）"
+   "text": "【场景 56.　↔ NANAIRO_23_1.MES（62/66 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -168986,7 +169155,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 57.　↔ NANAIRO_24_1.MES（131/131 行同文）"
+   "text": "【场景 57.　↔ NANAIRO_24_1.MES（131/131 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169646,7 +169816,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 58.　↔ NANAIRO_24_1.MES（195/223 行同文）"
+   "text": "【场景 58.　↔ NANAIRO_24_1.MES（195/223 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -170766,7 +170937,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 59.　↔ NANAIRO_24_1.MES（127/175 行同文）"
+   "text": "【场景 59.　↔ NANAIRO_24_1.MES（127/175 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171661,7 +171833,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 60.　↔ NANAIRO_25_1.MES（174/182 行同文）"
+   "text": "【场景 60.　↔ NANAIRO_25_1.MES（174/182 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -172581,7 +172754,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 61.　↔ NANAIRO_25_1.MES（16/16 行同文）"
+   "text": "【场景 61.　↔ NANAIRO_25_1.MES（16/16 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -172666,7 +172840,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 62.　↔ NANAIRO_24_1.MES（142/187 行同文）"
+   "text": "【场景 62.　↔ NANAIRO_24_1.MES（142/187 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -173611,7 +173786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 63.　↔ NANAIRO_24_1.MES（54/59 行同文）"
+   "text": "【场景 63.　↔ NANAIRO_24_1.MES（54/59 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -173911,7 +174087,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 64.　↔ NANAIRO_24_1.MES（170/214 行同文）"
+   "text": "【场景 64.　↔ NANAIRO_24_1.MES（170/214 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -174986,7 +175163,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 65.　↔ NANAIRO_24_1.MES（85/90 行同文）"
+   "text": "【场景 65.　↔ NANAIRO_24_1.MES（85/90 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -175441,7 +175619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 66.　↔ NANAIRO_24_1.MES（52/52 行同文）"
+   "text": "【场景 66.　↔ NANAIRO_24_1.MES（52/52 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -175706,7 +175885,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 67.　↔ NANAIRO_23_2.MES（291/308 行同文）"
+   "text": "【场景 67.　↔ NANAIRO_23_2.MES（291/308 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -177251,7 +177431,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 68.　↔ NANAIRO_23_2.MES（98/98 行同文）"
+   "text": "【场景 68.　↔ NANAIRO_23_2.MES（98/98 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -177746,7 +177927,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 69.　↔ NANAIRO_25_2.MES（378/467 行同文）"
+   "text": "【场景 69.　↔ NANAIRO_25_2.MES（378/467 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -180086,7 +180268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 70.　↔ NANAIRO_25_2.MES（118/131 行同文）"
+   "text": "【场景 70.　↔ NANAIRO_25_2.MES（118/131 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -180746,7 +180929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 71.　↔ NANAIRO_25_2.MES（29/33 行同文）"
+   "text": "【场景 71.　↔ NANAIRO_25_2.MES（29/33 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -180916,7 +181100,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 72.　↔ NANAIRO_22.MES（230/240 行同文）"
+   "text": "【场景 72.　↔ NANAIRO_22.MES（230/240 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -182121,7 +182306,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 73.　↔ NANAIRO_23_3.MES（50/60 行同文）"
+   "text": "【场景 73.　↔ NANAIRO_23_3.MES（50/60 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -182426,7 +182612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 74.　↔ NANAIRO_23_3.MES（103/103 行同文）"
+   "text": "【场景 74.　↔ NANAIRO_23_3.MES（103/103 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -182946,7 +183133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 75.　↔ NANAIRO_23_3.MES（242/295 行同文）"
+   "text": "【场景 75.　↔ NANAIRO_23_3.MES（242/295 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -184426,7 +184614,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 76.　↔ NANAIRO_24_3.MES（165/166 行同文）"
+   "text": "【场景 76.　↔ NANAIRO_24_3.MES（165/166 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -185261,7 +185450,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "场景 77.　↔ NANAIRO_24_3.MES（17/17 行同文）"
+   "text": "【场景 77.　↔ NANAIRO_24_3.MES（17/17 行同文）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -185350,5 +185540,6 @@
   }
  ],
  "status": [],
- "title": "七色轮回 Nanairo Reincarnation（结构重排本）"
+ "title": "七色轮回 Nanairo Reincarnation（结构重排本）",
+ "cover": "data/cg_assets/090-Nanairo Reincarnation/cover.jpg"
 }

@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　序章・第一世界（現代編：美月・絵里子）"
+   "text": "第一部　序章・第一世界（現代編：美月・絵里子）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 開幕（OPEN）　母と父と赤ん坊"
+   "text": "【▸ 開幕（OPEN）　母と父と赤ん坊】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2366,7 +2369,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 01 自室"
+   "text": "【▸ 01 自室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11091,7 +11095,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 02 リビング"
+   "text": "【▸ 02 リビング】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18546,7 +18551,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03 亜由美の部屋"
+   "text": "【▸ 03 亜由美の部屋】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20336,7 +20342,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 04 自宅前"
+   "text": "【▸ 04 自宅前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22911,7 +22918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 05 学校前"
+   "text": "【▸ 05 学校前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27346,7 +27354,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 06 1階ホール"
+   "text": "【▸ 06 1階ホール】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31326,7 +31335,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 07 2階廊下"
+   "text": "【▸ 07 2階廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37021,7 +37031,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 08 研究室"
+   "text": "【▸ 08 研究室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46011,7 +46022,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 09 保健室"
+   "text": "【▸ 09 保健室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52046,7 +52058,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 10 屋上"
+   "text": "【▸ 10 屋上】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55141,7 +55154,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 12"
+   "text": "【▸ 12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55286,7 +55300,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 13"
+   "text": "【▸ 13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55471,7 +55486,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 14"
+   "text": "【▸ 14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55626,7 +55642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 15"
+   "text": "【▸ 15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55801,7 +55818,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 16 龍蔵寺の屋敷前"
+   "text": "【▸ 16 龍蔵寺の屋敷前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58856,7 +58874,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 17"
+   "text": "【▸ 17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61236,7 +61255,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 18 海岸"
+   "text": "【▸ 18 海岸】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65126,7 +65146,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 19 シティホテル前"
+   "text": "【▸ 19 シティホテル前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65676,7 +65697,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 20 1101号室"
+   "text": "【▸ 20 1101号室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65851,7 +65873,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 21 セントラル街"
+   "text": "【▸ 21 セントラル街】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67186,7 +67209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 22 三角山"
+   "text": "【▸ 22 三角山】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70891,7 +70915,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 23"
+   "text": "【▸ 23】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71076,7 +71101,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 24 ジオ・テクニクス前"
+   "text": "【▸ 24 ジオ・テクニクス前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73886,7 +73912,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 25 喫茶店EVENING"
+   "text": "【▸ 25 喫茶店EVENING】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76566,7 +76593,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 26"
+   "text": "【▸ 26】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77031,7 +77059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 27 高台"
+   "text": "【▸ 27 高台】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77731,7 +77760,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 28 公園"
+   "text": "【▸ 28 公園】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78186,7 +78216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 29 中庭"
+   "text": "【▸ 29 中庭】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79396,7 +79427,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 30 枯れ井戸"
+   "text": "【▸ 30 枯れ井戸】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84176,7 +84208,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 31 土蔵前"
+   "text": "【▸ 31 土蔵前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87386,7 +87419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 32"
+   "text": "【▸ 32】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91621,7 +91655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 33 書斎のドアの前"
+   "text": "【▸ 33 書斎のドアの前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92541,7 +92576,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 34"
+   "text": "【▸ 34】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92691,7 +92727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 35 書斎"
+   "text": "【▸ 35 書斎】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93636,7 +93673,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 36 有馬のオフィス"
+   "text": "【▸ 36 有馬のオフィス】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94191,7 +94229,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 人物別・物品応答（B01I–B16I）"
+   "text": "【▸ 人物別・物品応答（B01I–B16I）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96756,7 +96795,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ バッドエンド　龍蔵寺の屋敷（B2END／B2END2）"
+   "text": "【▸ バッドエンド　龍蔵寺の屋敷（B2END／B2END2）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97121,7 +97161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ その他の脚本"
+   "text": "【▸ その他の脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97509,14 +97550,29 @@
    "text": "今はそんなのを出さないでちょうだい。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　亜由美線（C 世界）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　亜由美線（C 世界）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　亜由美線（C 世界）"
+   "text": "第二部　亜由美線（C 世界）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C01 自室"
+   "text": "【▸ C01 自室】",
+   "anchor": "node-n_00040",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -100166,7 +100222,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C02 リビング"
+   "text": "【▸ C02 リビング】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116781,7 +116838,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C03 亜由美の部屋"
+   "text": "【▸ C03 亜由美の部屋】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118666,7 +118724,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C04 自宅前"
+   "text": "【▸ C04 自宅前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120631,7 +120690,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C05 学校前"
+   "text": "【▸ C05 学校前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123736,7 +123796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C06 1階ホール"
+   "text": "【▸ C06 1階ホール】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126326,7 +126387,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C07 2階廊下"
+   "text": "【▸ C07 2階廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129166,7 +129228,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C08 研究室"
+   "text": "【▸ C08 研究室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130631,7 +130694,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C09 保健室"
+   "text": "【▸ C09 保健室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133951,7 +134015,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C10 屋上"
+   "text": "【▸ C10 屋上】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135821,7 +135886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C18 海岸"
+   "text": "【▸ C18 海岸】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138956,7 +139022,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C19 シティホテル前"
+   "text": "【▸ C19 シティホテル前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139286,7 +139353,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C20 1101号室"
+   "text": "【▸ C20 1101号室】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140396,7 +140464,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C21 セントラル街"
+   "text": "【▸ C21 セントラル街】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141896,7 +141965,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C22 三角山"
+   "text": "【▸ C22 三角山】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144066,7 +144136,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C24 ジオ・テクニクス前"
+   "text": "【▸ C24 ジオ・テクニクス前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151976,7 +152047,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C25 喫茶店EVENING"
+   "text": "【▸ C25 喫茶店EVENING】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154421,7 +154493,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C26"
+   "text": "【▸ C26】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -155831,7 +155904,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C27 高台"
+   "text": "【▸ C27 高台】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158466,7 +158540,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C28 公園"
+   "text": "【▸ C28 公園】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162456,7 +162531,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C33 書斎のドアの前"
+   "text": "【▸ C33 書斎のドアの前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162666,7 +162742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C35 書斎"
+   "text": "【▸ C35 書斎】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163471,7 +163548,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ C36 有馬のオフィス"
+   "text": "【▸ C36 有馬のオフィス】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -167576,7 +167654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 結末　亜由美線の三つの幕切れ（C_END／C2_END／C3_END）"
+   "text": "【▸ 結末　亜由美線の三つの幕切れ（C_END／C2_END／C3_END）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -170139,14 +170218,29 @@
    "text": "（亜由美さんと、ゆっくり話をするときだ‥‥。）"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　澪線（D 世界・洞窟）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　澪線（D 世界・洞窟）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　澪線（D 世界・洞窟）"
+   "text": "第三部　澪線（D 世界・洞窟）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D01 自室"
+   "text": "【▸ D01 自室】",
+   "anchor": "node-n_00064",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171021,7 +171115,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D02 リビング"
+   "text": "【▸ D02 リビング】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -172056,7 +172151,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D03 亜由美の部屋"
+   "text": "【▸ D03 亜由美の部屋】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -173171,7 +173267,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D04 自宅前"
+   "text": "【▸ D04 自宅前】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -174316,7 +174413,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D05 学校前"
+   "text": "【▸ D05 学校前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -175521,7 +175619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D06 1階ホール"
+   "text": "【▸ D06 1階ホール】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -177831,7 +177930,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D07 2階廊下"
+   "text": "【▸ D07 2階廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179811,7 +179911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D08 研究室"
+   "text": "【▸ D08 研究室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -183411,7 +183512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D09 保健室"
+   "text": "【▸ D09 保健室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190196,7 +190298,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D10 屋上"
+   "text": "【▸ D10 屋上】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -191126,7 +191229,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D12"
+   "text": "【▸ D12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -192651,7 +192755,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D13"
+   "text": "【▸ D13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -195136,7 +195241,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D16 龍蔵寺の屋敷前"
+   "text": "【▸ D16 龍蔵寺の屋敷前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -195826,7 +195932,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D17"
+   "text": "【▸ D17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -197381,7 +197488,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D18 海岸"
+   "text": "【▸ D18 海岸】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -200726,7 +200834,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D21 セントラル街"
+   "text": "【▸ D21 セントラル街】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -202176,7 +202285,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D22 三角山"
+   "text": "【▸ D22 三角山】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -207366,7 +207476,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D24 ジオ・テクニクス前"
+   "text": "【▸ D24 ジオ・テクニクス前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -209376,7 +209487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D25 喫茶店EVENING"
+   "text": "【▸ D25 喫茶店EVENING】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -211346,7 +211458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D27 高台"
+   "text": "【▸ D27 高台】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -211966,7 +212079,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D29 中庭"
+   "text": "【▸ D29 中庭】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -212436,7 +212550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D30 枯れ井戸"
+   "text": "【▸ D30 枯れ井戸】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -213171,7 +213286,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D31 土蔵前"
+   "text": "【▸ D31 土蔵前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -213626,7 +213742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D32"
+   "text": "【▸ D32】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -214031,7 +214148,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D33 書斎のドアの前"
+   "text": "【▸ D33 書斎のドアの前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -214146,7 +214264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ D35 書斎"
+   "text": "【▸ D35 書斎】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -214376,7 +214495,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 D_A（分岐入口）"
+   "text": "【▸ 洞窟 D_A（分岐入口）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -214516,7 +214636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 00 封鎖された出口　（D_A）"
+   "text": "【▸ 洞窟 00 封鎖された出口　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -215061,7 +215182,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 01 奧へ進む　（D_A）"
+   "text": "【▸ 洞窟 01 奧へ進む　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -215541,7 +215663,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 02 静かな通路　（D_A）"
+   "text": "【▸ 洞窟 02 静かな通路　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -215696,7 +215819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 03 同じに見える道　（D_A）"
+   "text": "【▸ 洞窟 03 同じに見える道　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -215831,7 +215955,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 04 一本道　（D_A）"
+   "text": "【▸ 洞窟 04 一本道　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -216256,7 +216381,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 05 続く道　（D_A）"
+   "text": "【▸ 洞窟 05 続く道　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -216411,7 +216537,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 06 二股　（D_A）"
+   "text": "【▸ 洞窟 06 二股　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -216606,7 +216733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 07 じめじめした場所　（D_A）"
+   "text": "【▸ 洞窟 07 じめじめした場所　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -216811,7 +216939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 08 プレート　（D_A）"
+   "text": "【▸ 洞窟 08 プレート　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217386,7 +217515,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 09 じめじめした場所　（D_A）"
+   "text": "【▸ 洞窟 09 じめじめした場所　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217586,7 +217716,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 10 二股　（D_A）"
+   "text": "【▸ 洞窟 10 二股　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217766,7 +217897,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 11 じめじめした場所　（D_A）"
+   "text": "【▸ 洞窟 11 じめじめした場所　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217886,7 +218018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 12 一人　（D_A）"
+   "text": "【▸ 洞窟 12 一人　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -220581,7 +220714,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 14 行き止まり　（D_A）"
+   "text": "【▸ 洞窟 14 行き止まり　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -220691,7 +220825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 15 石の小部屋　（D_A）"
+   "text": "【▸ 洞窟 15 石の小部屋　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -221611,7 +221746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 16 暗闇　（D_A）"
+   "text": "【▸ 洞窟 16 暗闇　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -224606,7 +224742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 17 棺の下の階段　（D_A）"
+   "text": "【▸ 洞窟 17 棺の下の階段　（D_A）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -237661,7 +237798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 D_B（分岐入口）"
+   "text": "【▸ 洞窟 D_B（分岐入口）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -237801,7 +237939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 00 封鎖された出口　（D_B）"
+   "text": "【▸ 洞窟 00 封鎖された出口　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -238386,7 +238525,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 01 奧へ進む　（D_B）"
+   "text": "【▸ 洞窟 01 奧へ進む　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -238891,7 +239031,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 02 静かな通路　（D_B）"
+   "text": "【▸ 洞窟 02 静かな通路　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -239066,7 +239207,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 03 同じに見える道　（D_B）"
+   "text": "【▸ 洞窟 03 同じに見える道　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -239211,7 +239353,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 04 一本道　（D_B）"
+   "text": "【▸ 洞窟 04 一本道　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -239986,7 +240129,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 05 続く道　（D_B）"
+   "text": "【▸ 洞窟 05 続く道　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -240161,7 +240305,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 06 二股　（D_B）"
+   "text": "【▸ 洞窟 06 二股　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -240376,7 +240521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 07 じめじめした場所　（D_B）"
+   "text": "【▸ 洞窟 07 じめじめした場所　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -240566,7 +240712,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 08 プレート　（D_B）"
+   "text": "【▸ 洞窟 08 プレート　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -241161,7 +241308,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 09 じめじめした場所　（D_B）"
+   "text": "【▸ 洞窟 09 じめじめした場所　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -241351,7 +241499,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 10 二股　（D_B）"
+   "text": "【▸ 洞窟 10 二股　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -241521,7 +241670,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 11 じめじめした場所　（D_B）"
+   "text": "【▸ 洞窟 11 じめじめした場所　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -241656,7 +241806,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 12 一人　（D_B）"
+   "text": "【▸ 洞窟 12 一人　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -244841,7 +244992,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 14 行き止まり　（D_B）"
+   "text": "【▸ 洞窟 14 行き止まり　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -244951,7 +245103,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 15 石の小部屋　（D_B）"
+   "text": "【▸ 洞窟 15 石の小部屋　（D_B）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -245861,7 +246014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 15 石の小部屋　（D_C）"
+   "text": "【▸ 洞窟 15 石の小部屋　（D_C）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -246496,7 +246650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 16 暗闇　（D_C）"
+   "text": "【▸ 洞窟 16 暗闇　（D_C）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -249051,7 +249206,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 洞窟 17 棺の下の階段　（D_C）"
+   "text": "【▸ 洞窟 17 棺の下の階段　（D_C）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -253196,7 +253352,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 結末　澪との日々（D3_END）"
+   "text": "【▸ 結末　澪との日々（D3_END）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -253699,14 +253856,29 @@
    "text": "澪ＥＮＤ"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　神奈線（E 世界）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　神奈線（E 世界）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　神奈線（E 世界）"
+   "text": "第四部　神奈線（E 世界）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E01 自室"
+   "text": "【▸ E01 自室】",
+   "anchor": "node-n_00128",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -254541,7 +254713,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E02 リビング"
+   "text": "【▸ E02 リビング】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -256296,7 +256469,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E03 亜由美の部屋"
+   "text": "【▸ E03 亜由美の部屋】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -257201,7 +257375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E04 自宅前"
+   "text": "【▸ E04 自宅前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -258266,7 +258441,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E05 学校前"
+   "text": "【▸ E05 学校前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -260631,7 +260807,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E06 1階ホール"
+   "text": "【▸ E06 1階ホール】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -262136,7 +262313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E07 2階廊下"
+   "text": "【▸ E07 2階廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -262776,7 +262954,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E08 研究室"
+   "text": "【▸ E08 研究室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -263271,7 +263450,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E09 保健室"
+   "text": "【▸ E09 保健室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -268161,7 +268341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E10 屋上"
+   "text": "【▸ E10 屋上】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -269266,7 +269447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E14"
+   "text": "【▸ E14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -270571,7 +270753,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E15"
+   "text": "【▸ E15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -276446,7 +276629,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E18 海岸"
+   "text": "【▸ E18 海岸】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -277646,7 +277830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E21 セントラル街"
+   "text": "【▸ E21 セントラル街】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -278916,7 +279101,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E22 三角山"
+   "text": "【▸ E22 三角山】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -280961,7 +281147,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E23"
+   "text": "【▸ E23】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -284201,7 +284388,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E24 ジオ・テクニクス前"
+   "text": "【▸ E24 ジオ・テクニクス前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -286536,7 +286724,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E25 喫茶店EVENING"
+   "text": "【▸ E25 喫茶店EVENING】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -289786,7 +289975,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E27 高台"
+   "text": "【▸ E27 高台】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -290481,7 +290671,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E28 公園"
+   "text": "【▸ E28 公園】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -298296,7 +298487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E33 書斎のドアの前"
+   "text": "【▸ E33 書斎のドアの前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -298411,7 +298603,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ E35 書斎"
+   "text": "【▸ E35 書斎】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -298641,7 +298834,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 結末　神奈との日々（E3_END）"
+   "text": "【▸ 結末　神奈との日々（E3_END）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -298989,14 +299183,29 @@
    "text": "神奈ＥＮＤ"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　香織線（F 世界）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　香織線（F 世界）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　香織線（F 世界）"
+   "text": "第五部　香織線（F 世界）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F01 自室"
+   "text": "【▸ F01 自室】",
+   "anchor": "node-n_00151",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -300331,7 +300540,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F02 リビング"
+   "text": "【▸ F02 リビング】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -302041,7 +302251,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F03 亜由美の部屋"
+   "text": "【▸ F03 亜由美の部屋】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -302946,7 +303157,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F04 自宅前"
+   "text": "【▸ F04 自宅前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -304026,7 +304238,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F05 学校前"
+   "text": "【▸ F05 学校前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -305501,7 +305714,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F06 1階ホール"
+   "text": "【▸ F06 1階ホール】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -306941,7 +307155,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F07 2階廊下"
+   "text": "【▸ F07 2階廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -307591,7 +307806,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F08 研究室"
+   "text": "【▸ F08 研究室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -308086,7 +308302,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F09 保健室"
+   "text": "【▸ F09 保健室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -312916,7 +313133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F10 屋上"
+   "text": "【▸ F10 屋上】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -314001,7 +314219,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F14"
+   "text": "【▸ F14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -315151,7 +315370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F15"
+   "text": "【▸ F15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -320931,7 +321151,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F18 海岸"
+   "text": "【▸ F18 海岸】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -322761,7 +322982,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F19 シティホテル前"
+   "text": "【▸ F19 シティホテル前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -323111,7 +323333,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F20 1101号室"
+   "text": "【▸ F20 1101号室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -325041,7 +325264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F21 セントラル街"
+   "text": "【▸ F21 セントラル街】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -326431,7 +326655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F22 三角山"
+   "text": "【▸ F22 三角山】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -328476,7 +328701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F23"
+   "text": "【▸ F23】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -331581,7 +331807,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F24 ジオ・テクニクス前"
+   "text": "【▸ F24 ジオ・テクニクス前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -334381,7 +334608,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F25 喫茶店EVENING"
+   "text": "【▸ F25 喫茶店EVENING】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -338086,7 +338314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F26"
+   "text": "【▸ F26】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -339281,7 +339510,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F27 高台"
+   "text": "【▸ F27 高台】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -341261,7 +341491,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F28 公園"
+   "text": "【▸ F28 公園】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -349071,7 +349302,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F33 書斎のドアの前"
+   "text": "【▸ F33 書斎のドアの前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -349186,7 +349418,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F35 書斎"
+   "text": "【▸ F35 書斎】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -349416,7 +349649,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F36 有馬のオフィス"
+   "text": "【▸ F36 有馬のオフィス】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -352191,7 +352425,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ F37"
+   "text": "【▸ F37】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -354849,14 +355084,29 @@
    "text": "どうする‥‥どこへ行く？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　世界跳躍・異世界編（A／Z 世界・ユーノ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　世界跳躍・異世界編（A／Z 世界・ユーノ）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　世界跳躍・異世界編（A／Z 世界・ユーノ）"
+   "text": "第六部　世界跳躍・異世界編（A／Z 世界・ユーノ）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 世界跳躍（A.D.M.S.）"
+   "text": "【▸ 世界跳躍（A.D.M.S.）】",
+   "anchor": "node-n_00178",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358181,7 +358431,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_01"
+   "text": "【▸ 宝玉の洞窟 A_01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358366,7 +358617,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_02"
+   "text": "【▸ 宝玉の洞窟 A_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358446,7 +358698,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_03"
+   "text": "【▸ 宝玉の洞窟 A_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358526,7 +358779,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_04"
+   "text": "【▸ 宝玉の洞窟 A_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358636,7 +358890,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_05"
+   "text": "【▸ 宝玉の洞窟 A_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358736,7 +358991,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_06"
+   "text": "【▸ 宝玉の洞窟 A_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358816,7 +359072,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_07"
+   "text": "【▸ 宝玉の洞窟 A_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358906,7 +359163,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_08"
+   "text": "【▸ 宝玉の洞窟 A_08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -358976,7 +359234,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_09"
+   "text": "【▸ 宝玉の洞窟 A_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -359066,7 +359325,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_10"
+   "text": "【▸ 宝玉の洞窟 A_10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -359146,7 +359406,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_11"
+   "text": "【▸ 宝玉の洞窟 A_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -359236,7 +359497,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_12"
+   "text": "【▸ 宝玉の洞窟 A_12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -359311,7 +359573,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_13"
+   "text": "【▸ 宝玉の洞窟 A_13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -360891,7 +361154,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宝玉の洞窟 A_14"
+   "text": "【▸ 宝玉の洞窟 A_14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -360941,7 +361205,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 並行世界 02 リビング"
+   "text": "【▸ 並行世界 02 リビング】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -361516,7 +361781,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 並行世界 04 自宅前"
+   "text": "【▸ 並行世界 04 自宅前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -361791,7 +362057,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 並行世界 05 学校前"
+   "text": "【▸ 並行世界 05 学校前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -362051,7 +362318,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 並行世界 18 海岸"
+   "text": "【▸ 並行世界 18 海岸】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -362301,7 +362569,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 並行世界 22 三角山"
+   "text": "【▸ 並行世界 22 三角山】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -362626,7 +362895,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 並行世界 33 書斎のドアの前"
+   "text": "【▸ 並行世界 33 書斎のドアの前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -362746,7 +363016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 並行世界 34"
+   "text": "【▸ 並行世界 34】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -364436,7 +364707,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z00"
+   "text": "【▸ Z00】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -372621,7 +372893,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z50 森"
+   "text": "【▸ Z50 森】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -377171,7 +377444,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z51 ボーダー"
+   "text": "【▸ Z51 ボーダー】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -378721,7 +378995,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z52"
+   "text": "【▸ Z52】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -381566,7 +381841,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z53 家の前"
+   "text": "【▸ Z53 家の前】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -383556,7 +383832,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z54"
+   "text": "【▸ Z54】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -387841,7 +388118,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z55"
+   "text": "【▸ Z55】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -390691,7 +390969,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z56 砂漠"
+   "text": "【▸ Z56 砂漠】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -393146,7 +393425,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z57"
+   "text": "【▸ Z57】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -397966,7 +398246,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z58 砂漠"
+   "text": "【▸ Z58 砂漠】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -398826,7 +399107,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z59"
+   "text": "【▸ Z59】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -399581,7 +399863,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z60"
+   "text": "【▸ Z60】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -401101,7 +401384,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z61"
+   "text": "【▸ Z61】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -405821,7 +406105,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z64"
+   "text": "【▸ Z64】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -409641,7 +409926,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z67"
+   "text": "【▸ Z67】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -413831,7 +414117,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z68 帝都"
+   "text": "【▸ Z68 帝都】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -415691,7 +415978,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z71"
+   "text": "【▸ Z71】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -416146,7 +416434,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z71B"
+   "text": "【▸ Z71B】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -416801,7 +417090,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z71C"
+   "text": "【▸ Z71C】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -417141,7 +417431,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z71D"
+   "text": "【▸ Z71D】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -417436,7 +417727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z71E"
+   "text": "【▸ Z71E】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -417776,7 +418068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z71F"
+   "text": "【▸ Z71F】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -417956,7 +418249,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z71G"
+   "text": "【▸ Z71G】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -418321,7 +418615,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z72"
+   "text": "【▸ Z72】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -421361,7 +421656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z73 庭園"
+   "text": "【▸ Z73 庭園】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -429221,7 +429517,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z74"
+   "text": "【▸ Z74】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -430751,7 +431048,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z75"
+   "text": "【▸ Z75】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -434471,7 +434769,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Z77"
+   "text": "【▸ Z77】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -438336,7 +438635,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 真エンディング（END）"
+   "text": "【▸ 真エンディング（END）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -439359,14 +439659,29 @@
    "text": "まだ見ていないルートがあります。１００パーセントになったとき、音楽室の扉が開きます。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　附録（おまけ・コマンド表・システム）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　附録（おまけ・コマンド表・システム）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　附録（おまけ・コマンド表・システム）"
+   "text": "第七部　附録（おまけ・コマンド表・システム）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ おまけ　スペシャル（SP00–SP56）"
+   "text": "【▸ おまけ　スペシャル（SP00–SP56）】",
+   "anchor": "node-n_00229",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -448671,7 +448986,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ おまけ　OMA"
+   "text": "【▸ おまけ　OMA】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -449411,7 +449727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 番外　絵里子先生の追試（CROG）"
+   "text": "【▸ 番外　絵里子先生の追試（CROG）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -450256,7 +450573,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ コマンド表（DEMO：使う・移動・調べる）"
+   "text": "【▸ コマンド表（DEMO：使う・移動・調べる）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -454116,7 +454434,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ヒント機能（神奈）"
+   "text": "【▸ ヒント機能（神奈）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -454551,7 +454870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 音楽モード（ONGAKU）"
+   "text": "【▸ 音楽モード（ONGAKU）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -454996,7 +455316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ おまけ　CG モード解説（SP_CG）"
+   "text": "【▸ おまけ　CG モード解説（SP_CG）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -455741,7 +456062,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ システムテキスト"
+   "text": "【▸ システムテキスト】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -457830,5 +458152,6 @@
   }
  ],
  "status": [],
- "title": "この世の果てで恋を唄う少女YU-NO"
+ "title": "この世の果てで恋を唄う少女YU-NO",
+ "cover": "data/cg_assets/014-YU-NO/cover.jpg"
 }

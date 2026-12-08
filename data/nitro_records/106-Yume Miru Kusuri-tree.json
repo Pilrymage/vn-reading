@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通線"
+   "text": "第一部　共通線",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章"
+   "text": "【第1章】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1991,7 +1994,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章"
+   "text": "【第2章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -5386,7 +5390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章"
+   "text": "【第3章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -7606,7 +7611,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章"
+   "text": "【第4章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -10226,7 +10232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章"
+   "text": "【第5章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -13331,7 +13338,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章"
+   "text": "【第6章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -15631,7 +15639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章"
+   "text": "【第7章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -21286,7 +21295,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章"
+   "text": "【第8章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -25726,7 +25736,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章"
+   "text": "【第9章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -28301,7 +28312,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10章"
+   "text": "【第10章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -30626,7 +30638,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11章"
+   "text": "【第11章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -36301,7 +36314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第12章"
+   "text": "【第12章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -40321,12 +40335,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：無作為（T001_13）／喵子線／亞繪香線／彌津紀線"
+   "text": "【▸ 分歧点：無作為（T001_13）／喵子線／亞繪香線／彌津紀線】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 結局・無作為　第13章：只聽得見鐵軌聲（BAD END）"
+   "text": "【◆ 結局・無作為　第13章：只聽得見鐵軌聲（BAD END）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -40779,14 +40795,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　喵子線」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　喵子線」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　喵子線"
+   "text": "第二部　喵子線",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章"
+   "text": "【第1章】",
+   "anchor": "node-n_00067",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42731,7 +42762,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章"
+   "text": "【第2章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -45136,7 +45168,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章"
+   "text": "【第3章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -45301,7 +45334,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章"
+   "text": "【第4章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -47891,7 +47925,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章"
+   "text": "【第5章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -48181,7 +48216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章"
+   "text": "【第6章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -49866,7 +49902,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章"
+   "text": "【第7章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -50481,7 +50518,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章"
+   "text": "【第8章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -53036,7 +53074,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章"
+   "text": "【第9章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -54216,7 +54255,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10章"
+   "text": "【第10章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -54786,7 +54826,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11章"
+   "text": "【第11章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -55131,7 +55172,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第12章"
+   "text": "【第12章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -55611,7 +55653,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第13章"
+   "text": "【第13章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -56931,7 +56974,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第14章"
+   "text": "【第14章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -58016,7 +58060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第15章　妖精鄉前的最後對話（15A・兩結局共用）"
+   "text": "【◆ 第15章　妖精鄉前的最後對話（15A・兩結局共用）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -59626,12 +59671,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：妖精鄉（15B）／地上に残る（15C）"
+   "text": "【▸ 分歧点：妖精鄉（15B）／地上に残る（15C）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 結局・別離　15C：她獨自走上階梯（地上に残る）"
+   "text": "【◆ 結局・別離　15C：她獨自走上階梯（地上に残る）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -59911,7 +59958,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 結局・妖精鄉　15B：歡迎來到妖精鄉（TRUE END）"
+   "text": "【◆ 結局・妖精鄉　15B：歡迎來到妖精鄉（TRUE END）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -63164,14 +63212,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　亞繪香線」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　亞繪香線」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　亞繪香線"
+   "text": "第三部　亞繪香線",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章"
+   "text": "【第1章】",
+   "anchor": "node-n_00090",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65766,7 +65829,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章"
+   "text": "【第2章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -66946,7 +67010,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章"
+   "text": "【第3章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -68671,7 +68736,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章"
+   "text": "【第4章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -69926,7 +69992,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章"
+   "text": "【第5章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -73701,7 +73768,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章"
+   "text": "【第6章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -74296,7 +74364,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章"
+   "text": "【第7章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -75836,7 +75905,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章"
+   "text": "【第8章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -76376,7 +76446,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章"
+   "text": "【第9章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -76836,7 +76907,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10章"
+   "text": "【第10章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -78711,7 +78783,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11章"
+   "text": "【第11章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -80161,7 +80234,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第12章"
+   "text": "【第12章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -83816,12 +83890,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：BAD END 其一（13）／其二（14）／TRUE END（15）"
+   "text": "【▸ 分歧点：BAD END 其一（13）／其二（14）／TRUE END（15）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 結局・BAD END 其一　第13章：在漢堡店等人（亞繪香跳樓）"
+   "text": "【◆ 結局・BAD END 其一　第13章：在漢堡店等人（亞繪香跳樓）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -84116,7 +84192,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 結局・BAD END 其二　第14章：在校舍裡找她（太遲）"
+   "text": "【◆ 結局・BAD END 其二　第14章：在校舍裡找她（太遲）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -84356,7 +84433,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 結局・TRUE END　第15章：幾個月後（休學・家族和解）"
+   "text": "【◆ 結局・TRUE END　第15章：幾個月後（休學・家族和解）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -85399,14 +85477,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　彌津紀線」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　彌津紀線」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　彌津紀線"
+   "text": "第四部　彌津紀線",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章"
+   "text": "【第1章】",
+   "anchor": "node-n_00107",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87301,7 +87394,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章"
+   "text": "【第2章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -88931,7 +89025,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章"
+   "text": "【第3章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -91111,7 +91206,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章"
+   "text": "【第4章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -92401,7 +92497,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章"
+   "text": "【第5章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -94036,7 +94133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章"
+   "text": "【第6章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -96696,7 +96794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章"
+   "text": "【第7章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -98851,7 +98950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章"
+   "text": "【第8章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -101741,7 +101841,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章"
+   "text": "【第9章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -103436,7 +103537,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10章"
+   "text": "【第10章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -106981,7 +107083,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11章"
+   "text": "【第11章】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -107621,12 +107724,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：BAD END（12）／TRUE END（13）"
+   "text": "【▸ 分歧点：BAD END（12）／TRUE END（13）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 結局・BAD END　第12章：妊娠中毒死（幻聽吞沒）"
+   "text": "【◆ 結局・BAD END　第12章：妊娠中毒死（幻聽吞沒）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -108046,7 +108151,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 結局・TRUE END　第13章：她挺著肚子回來（結婚・出產）"
+   "text": "【◆ 結局・TRUE END　第13章：她挺著肚子回來（結婚・出產）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -111509,5 +111615,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/106-Yume Miru Kusuri/cover.jpg"
 }

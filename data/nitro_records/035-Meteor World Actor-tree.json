@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通线（序章～第4章）"
+   "text": "第一部　共通线（序章～第4章）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "序章　太陽に嫌われた国"
+   "text": "【序章　太陽に嫌われた国】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -886,7 +889,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　冷酷なる無法者"
+   "text": "【第1章　冷酷なる無法者】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34171,7 +34175,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　雨の日の辻斬り"
+   "text": "【第2章　雨の日の辻斬り】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63696,7 +63701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　姿なき盗人"
+   "text": "【第3章　姿なき盗人】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93356,7 +93362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　狡猾性犯罪者"
+   "text": "【第4章　狡猾性犯罪者】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122461,17 +122468,32 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：小町线（第8章） ／ 梅露线（第7章） ／ 席冯线（第6章） ／ 克拉丽丝线（第5章，三条线通关后开放）。路线由第3-4章的 flag 选项累积决定：0303 去る／再闲聊、0309 观察／帮助、0310 话题、0413 亲她一口／离开；本版按随书《日文攻略》的攻略顺序（小町→メル→シフォン→クラリス→EPILOGUE）排列"
+   "text": "【▸ 分歧点：小町线（第8章） ／ 梅露线（第7章） ／ 席冯线（第6章） ／ 克拉丽丝线（第5章，三条线通关后开放）。路线由第3-4章的 flag 选项累积决定：0303 去る／再闲聊、0309 观察／帮助、0310 话题、0413 亲她一口／离开；本版按随书《日文攻略》的攻略顺序（小町→メル→シフォン→クラリス→EPILOGUE）排列】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　小町线（第8章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　小町线（第8章）」",
+     "target": "part-part_002"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　小町线（第8章）"
+   "text": "第二部　小町线（第8章）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "narration",
    "speaker": "",
-   "text": "一天早晨。"
+   "text": "一天早晨。",
+   "anchor": "node-n_00007"
   },
   {
    "kind": "narration",
@@ -162141,17 +162163,32 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 小町线：第4章 0413「小町にキスをする」进入；第8章含 小町 END"
+   "text": "【▸ 小町线：第4章 0413「小町にキスをする」进入；第8章含 小町 END】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　梅露线（第7章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　梅露线（第7章）」",
+     "target": "part-part_003"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　梅露线（第7章）"
+   "text": "第三部　梅露线（第7章）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "narration",
    "speaker": "",
-   "text": "距离第七共和国数千公里之远，在荒芜之地建国的格诺姆国。"
+   "text": "距离第七共和国数千公里之远，在荒芜之地建国的格诺姆国。",
+   "anchor": "node-n_00009"
   },
   {
    "kind": "narration",
@@ -194661,17 +194698,32 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 梅露线：第4章 0413 选「オレは小町から離れた」后转入；第7章含 メル END ／ メル BAD END"
+   "text": "【▸ 梅露线：第4章 0413 选「オレは小町から離れた」后转入；第7章含 メル END ／ メル BAD END】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　席冯线（第6章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　席冯线（第6章）」",
+     "target": "part-part_004"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　席冯线（第6章）"
+   "text": "第四部　席冯线（第6章）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "speech",
    "speaker": "罗普托斯兵",
-   "text": "「德鲁迦10只，马上就要孵化完成了」"
+   "text": "「德鲁迦10只，马上就要孵化完成了」",
+   "anchor": "node-n_00011"
   },
   {
    "kind": "speech",
@@ -220826,17 +220878,32 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 席冯线：第3章 0303「もう少し雑談する」、0309「助ける」等选项后转入第6章"
+   "text": "【▸ 席冯线：第3章 0303「もう少し雑談する」、0309「助ける」等选项后转入第6章】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　克拉丽丝线（第5章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　克拉丽丝线（第5章）」",
+     "target": "part-part_005"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　克拉丽丝线（第5章）"
+   "text": "第五部　克拉丽丝线（第5章）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "speech",
    "speaker": "ルカ",
-   "text": "「喂，你要花多长时间准备啊！」"
+   "text": "「喂，你要花多长时间准备啊！」",
+   "anchor": "node-n_00013"
   },
   {
    "kind": "speech",
@@ -262181,17 +262248,32 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 克拉丽丝线：其余三条线通关后开放，第3章 0310 的追加选项（☆）后转入第5章"
+   "text": "【▸ 克拉丽丝线：其余三条线通关后开放，第3章 0310 的追加选项（☆）后转入第5章】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　EPILOGUE（第9章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　EPILOGUE（第9章）」",
+     "target": "part-part_006"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　EPILOGUE（第9章）"
+   "text": "第六部　EPILOGUE（第9章）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "narration",
    "speaker": "",
-   "text": "自从和克拉里斯成为搭档后，已经过去了几个月。"
+   "text": "自从和克拉里斯成为搭档后，已经过去了几个月。",
+   "anchor": "node-n_00015"
   },
   {
    "kind": "narration",
@@ -264386,11 +264468,4845 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EPILOGUE：克拉丽丝线通关后开放（第9章，439 段，7,051 字）"
+   "text": "【▸ EPILOGUE：克拉丽丝线通关后开放（第9章，439 段，7,051 字）】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：ev_kom_h01a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h01a.jpg",
+   "asset_id": "ev_kom_h01a",
+   "group_id": "ev_kom_h01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h01b.jpg",
+   "asset_id": "ev_kom_h01b",
+   "group_id": "ev_kom_h01",
+   "caption": "差分 2/2：ev_kom_h01b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：ev_kom_h02a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h02a.jpg",
+   "asset_id": "ev_kom_h02a",
+   "group_id": "ev_kom_h02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h02b.jpg",
+   "asset_id": "ev_kom_h02b",
+   "group_id": "ev_kom_h02",
+   "caption": "差分 2/2：ev_kom_h02b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：ev_kom_h03a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h03a.jpg",
+   "asset_id": "ev_kom_h03a",
+   "group_id": "ev_kom_h03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h03b.jpg",
+   "asset_id": "ev_kom_h03b",
+   "group_id": "ev_kom_h03",
+   "caption": "差分 2/2：ev_kom_h03b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：ev_kom_h04a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h04a.jpg",
+   "asset_id": "ev_kom_h04a",
+   "group_id": "ev_kom_h04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h04b.jpg",
+   "asset_id": "ev_kom_h04b",
+   "group_id": "ev_kom_h04",
+   "caption": "差分 2/2：ev_kom_h04b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：ev_kom_h05a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h05a.jpg",
+   "asset_id": "ev_kom_h05a",
+   "group_id": "ev_kom_h05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h05b.jpg",
+   "asset_id": "ev_kom_h05b",
+   "group_id": "ev_kom_h05",
+   "caption": "差分 2/2：ev_kom_h05b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：ev_kom_h06a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h06a.jpg",
+   "asset_id": "ev_kom_h06a",
+   "group_id": "ev_kom_h06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h06b.jpg",
+   "asset_id": "ev_kom_h06b",
+   "group_id": "ev_kom_h06",
+   "caption": "差分 2/2：ev_kom_h06b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：ev_kom_h07a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h07a.jpg",
+   "asset_id": "ev_kom_h07a",
+   "group_id": "ev_kom_h07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h07b.jpg",
+   "asset_id": "ev_kom_h07b",
+   "group_id": "ev_kom_h07",
+   "caption": "差分 2/2：ev_kom_h07b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：ev_kom_h08a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h08a.jpg",
+   "asset_id": "ev_kom_h08a",
+   "group_id": "ev_kom_h08",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h08b.jpg",
+   "asset_id": "ev_kom_h08b",
+   "group_id": "ev_kom_h08",
+   "caption": "差分 2/2：ev_kom_h08b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：ev_kom_h09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h09a.jpg",
+   "asset_id": "ev_kom_h09a",
+   "group_id": "ev_kom_h09",
+   "caption": "ev_kom_h09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：ev_kom_h10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_h10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_h10a.jpg",
+   "asset_id": "ev_kom_h10a",
+   "group_id": "ev_kom_h10",
+   "caption": "ev_kom_h10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：ev_kom_n01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_n01a.jpg",
+   "asset_id": "ev_kom_n01a",
+   "group_id": "ev_kom_n01",
+   "caption": "ev_kom_n01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：ev_kom_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_n02a.jpg",
+   "asset_id": "ev_kom_n02a",
+   "group_id": "ev_kom_n02",
+   "caption": "ev_kom_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：ev_kom_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_n03a.jpg",
+   "asset_id": "ev_kom_n03a",
+   "group_id": "ev_kom_n03",
+   "caption": "ev_kom_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：ev_kom_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_n04a.jpg",
+   "asset_id": "ev_kom_n04a",
+   "group_id": "ev_kom_n04",
+   "caption": "ev_kom_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：ev_kom_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_n05a.jpg",
+   "asset_id": "ev_kom_n05a",
+   "group_id": "ev_kom_n05",
+   "caption": "ev_kom_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：ev_kom_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_n06a.jpg",
+   "asset_id": "ev_kom_n06a",
+   "group_id": "ev_kom_n06",
+   "caption": "ev_kom_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：ev_kom_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kom_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kom_n07a.jpg",
+   "asset_id": "ev_kom_n07a",
+   "group_id": "ev_kom_n07",
+   "caption": "ev_kom_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：ev_kur_h01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h01a.jpg",
+   "asset_id": "ev_kur_h01a",
+   "group_id": "ev_kur_h01",
+   "caption": "ev_kur_h01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：ev_kur_h02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h02a.jpg",
+   "asset_id": "ev_kur_h02a",
+   "group_id": "ev_kur_h02",
+   "caption": "ev_kur_h02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：ev_kur_h03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h03a.jpg",
+   "asset_id": "ev_kur_h03a",
+   "group_id": "ev_kur_h03",
+   "caption": "ev_kur_h03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：ev_kur_h04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h04a.jpg",
+   "asset_id": "ev_kur_h04a",
+   "group_id": "ev_kur_h04",
+   "caption": "ev_kur_h04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：ev_kur_h05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h05a.jpg",
+   "asset_id": "ev_kur_h05a",
+   "group_id": "ev_kur_h05",
+   "caption": "ev_kur_h05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：ev_kur_h06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h06a.jpg",
+   "asset_id": "ev_kur_h06a",
+   "group_id": "ev_kur_h06",
+   "caption": "ev_kur_h06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：ev_kur_h07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h07a.jpg",
+   "asset_id": "ev_kur_h07a",
+   "group_id": "ev_kur_h07",
+   "caption": "ev_kur_h07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：ev_kur_h08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h08a.jpg",
+   "asset_id": "ev_kur_h08a",
+   "group_id": "ev_kur_h08",
+   "caption": "ev_kur_h08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：ev_kur_h09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h09a.jpg",
+   "asset_id": "ev_kur_h09a",
+   "group_id": "ev_kur_h09",
+   "caption": "ev_kur_h09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：ev_kur_h10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_h10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_h10a.jpg",
+   "asset_id": "ev_kur_h10a",
+   "group_id": "ev_kur_h10",
+   "caption": "ev_kur_h10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：ev_kur_n01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_n01a.jpg",
+   "asset_id": "ev_kur_n01a",
+   "group_id": "ev_kur_n01",
+   "caption": "ev_kur_n01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：ev_kur_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_n02a.jpg",
+   "asset_id": "ev_kur_n02a",
+   "group_id": "ev_kur_n02",
+   "caption": "ev_kur_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：ev_kur_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_n03a.jpg",
+   "asset_id": "ev_kur_n03a",
+   "group_id": "ev_kur_n03",
+   "caption": "ev_kur_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：ev_kur_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_n04a.jpg",
+   "asset_id": "ev_kur_n04a",
+   "group_id": "ev_kur_n04",
+   "caption": "ev_kur_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：ev_kur_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_n05a.jpg",
+   "asset_id": "ev_kur_n05a",
+   "group_id": "ev_kur_n05",
+   "caption": "ev_kur_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：ev_kur_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_n06a.jpg",
+   "asset_id": "ev_kur_n06a",
+   "group_id": "ev_kur_n06",
+   "caption": "ev_kur_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：ev_kur_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kur_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kur_n07a.jpg",
+   "asset_id": "ev_kur_n07a",
+   "group_id": "ev_kur_n07",
+   "caption": "ev_kur_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：ev_kyo_n01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n01a.jpg",
+   "asset_id": "ev_kyo_n01a",
+   "group_id": "ev_kyo_n01",
+   "caption": "ev_kyo_n01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：ev_kyo_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n02a.jpg",
+   "asset_id": "ev_kyo_n02a",
+   "group_id": "ev_kyo_n02",
+   "caption": "ev_kyo_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：ev_kyo_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n03a.jpg",
+   "asset_id": "ev_kyo_n03a",
+   "group_id": "ev_kyo_n03",
+   "caption": "ev_kyo_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：ev_kyo_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n04a.jpg",
+   "asset_id": "ev_kyo_n04a",
+   "group_id": "ev_kyo_n04",
+   "caption": "ev_kyo_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：ev_kyo_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n05a.jpg",
+   "asset_id": "ev_kyo_n05a",
+   "group_id": "ev_kyo_n05",
+   "caption": "ev_kyo_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：ev_kyo_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n06a.jpg",
+   "asset_id": "ev_kyo_n06a",
+   "group_id": "ev_kyo_n06",
+   "caption": "ev_kyo_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：ev_kyo_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n07a.jpg",
+   "asset_id": "ev_kyo_n07a",
+   "group_id": "ev_kyo_n07",
+   "caption": "ev_kyo_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：ev_kyo_n08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n08a.jpg",
+   "asset_id": "ev_kyo_n08a",
+   "group_id": "ev_kyo_n08",
+   "caption": "ev_kyo_n08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：ev_kyo_n09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n09a.jpg",
+   "asset_id": "ev_kyo_n09a",
+   "group_id": "ev_kyo_n09",
+   "caption": "ev_kyo_n09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：ev_kyo_n10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n10a.jpg",
+   "asset_id": "ev_kyo_n10a",
+   "group_id": "ev_kyo_n10",
+   "caption": "ev_kyo_n10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：ev_kyo_n11a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n11a.jpg",
+   "asset_id": "ev_kyo_n11a",
+   "group_id": "ev_kyo_n11",
+   "caption": "ev_kyo_n11a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：ev_kyo_n12a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n12a.jpg",
+   "asset_id": "ev_kyo_n12a",
+   "group_id": "ev_kyo_n12",
+   "caption": "ev_kyo_n12a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：ev_kyo_n13a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n13a.jpg",
+   "asset_id": "ev_kyo_n13a",
+   "group_id": "ev_kyo_n13",
+   "caption": "ev_kyo_n13a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：ev_kyo_n14a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n14a.jpg",
+   "asset_id": "ev_kyo_n14a",
+   "group_id": "ev_kyo_n14",
+   "caption": "ev_kyo_n14a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：ev_kyo_n15a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n15a.jpg",
+   "asset_id": "ev_kyo_n15a",
+   "group_id": "ev_kyo_n15",
+   "caption": "ev_kyo_n15a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：ev_kyo_n16a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n16a.jpg",
+   "asset_id": "ev_kyo_n16a",
+   "group_id": "ev_kyo_n16",
+   "caption": "ev_kyo_n16a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：ev_kyo_n17a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n17a.jpg",
+   "asset_id": "ev_kyo_n17a",
+   "group_id": "ev_kyo_n17",
+   "caption": "ev_kyo_n17a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：ev_kyo_n18a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n18a.jpg",
+   "asset_id": "ev_kyo_n18a",
+   "group_id": "ev_kyo_n18",
+   "caption": "ev_kyo_n18a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：ev_kyo_n19a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n19a.jpg",
+   "asset_id": "ev_kyo_n19a",
+   "group_id": "ev_kyo_n19",
+   "caption": "ev_kyo_n19a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：ev_kyo_n20a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n20a.jpg",
+   "asset_id": "ev_kyo_n20a",
+   "group_id": "ev_kyo_n20",
+   "caption": "ev_kyo_n20a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：ev_kyo_n21a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n21a.jpg",
+   "asset_id": "ev_kyo_n21a",
+   "group_id": "ev_kyo_n21",
+   "caption": "ev_kyo_n21a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：ev_kyo_n22a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n22a.jpg",
+   "asset_id": "ev_kyo_n22a",
+   "group_id": "ev_kyo_n22",
+   "caption": "ev_kyo_n22a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：ev_kyo_n23a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n23a.jpg",
+   "asset_id": "ev_kyo_n23a",
+   "group_id": "ev_kyo_n23",
+   "caption": "ev_kyo_n23a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：ev_kyo_n24a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n24a.jpg",
+   "asset_id": "ev_kyo_n24a",
+   "group_id": "ev_kyo_n24",
+   "caption": "ev_kyo_n24a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：ev_kyo_n25a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n25",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n25a.jpg",
+   "asset_id": "ev_kyo_n25a",
+   "group_id": "ev_kyo_n25",
+   "caption": "ev_kyo_n25a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：ev_kyo_n26a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n26",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n26a.jpg",
+   "asset_id": "ev_kyo_n26a",
+   "group_id": "ev_kyo_n26",
+   "caption": "ev_kyo_n26a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：ev_kyo_n27a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n27",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n27a.jpg",
+   "asset_id": "ev_kyo_n27a",
+   "group_id": "ev_kyo_n27",
+   "caption": "ev_kyo_n27a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：ev_kyo_n28a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n28",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n28a.jpg",
+   "asset_id": "ev_kyo_n28a",
+   "group_id": "ev_kyo_n28",
+   "caption": "ev_kyo_n28a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：ev_kyo_n29a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n29",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n29a.jpg",
+   "asset_id": "ev_kyo_n29a",
+   "group_id": "ev_kyo_n29",
+   "caption": "ev_kyo_n29a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：ev_kyo_n30a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n30",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n30a.jpg",
+   "asset_id": "ev_kyo_n30a",
+   "group_id": "ev_kyo_n30",
+   "caption": "ev_kyo_n30a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：ev_kyo_n31a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n31",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n31a.jpg",
+   "asset_id": "ev_kyo_n31a",
+   "group_id": "ev_kyo_n31",
+   "caption": "ev_kyo_n31a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：ev_kyo_n32a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n32",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n32a.jpg",
+   "asset_id": "ev_kyo_n32a",
+   "group_id": "ev_kyo_n32",
+   "caption": "ev_kyo_n32a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：ev_kyo_n33a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n33",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n33a.jpg",
+   "asset_id": "ev_kyo_n33a",
+   "group_id": "ev_kyo_n33",
+   "caption": "ev_kyo_n33a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：ev_kyo_n34a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n34",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n34a.jpg",
+   "asset_id": "ev_kyo_n34a",
+   "group_id": "ev_kyo_n34",
+   "caption": "ev_kyo_n34a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：ev_kyo_n35a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n35",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n35a.jpg",
+   "asset_id": "ev_kyo_n35a",
+   "group_id": "ev_kyo_n35",
+   "caption": "ev_kyo_n35a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：ev_kyo_n36a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n36",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n36a.jpg",
+   "asset_id": "ev_kyo_n36a",
+   "group_id": "ev_kyo_n36",
+   "caption": "ev_kyo_n36a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：ev_kyo_n37a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n37",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n37a.jpg",
+   "asset_id": "ev_kyo_n37a",
+   "group_id": "ev_kyo_n37",
+   "caption": "ev_kyo_n37a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：ev_kyo_n38a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n38",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n38a.jpg",
+   "asset_id": "ev_kyo_n38a",
+   "group_id": "ev_kyo_n38",
+   "caption": "ev_kyo_n38a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：ev_kyo_n39a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n39",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n39a.jpg",
+   "asset_id": "ev_kyo_n39a",
+   "group_id": "ev_kyo_n39",
+   "caption": "ev_kyo_n39a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：ev_kyo_n40a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n40",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n40a.jpg",
+   "asset_id": "ev_kyo_n40a",
+   "group_id": "ev_kyo_n40",
+   "caption": "ev_kyo_n40a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：ev_kyo_n41a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n41",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n41a.jpg",
+   "asset_id": "ev_kyo_n41a",
+   "group_id": "ev_kyo_n41",
+   "caption": "ev_kyo_n41a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：ev_kyo_n42a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_kyo_n42",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_kyo_n42a.jpg",
+   "asset_id": "ev_kyo_n42a",
+   "group_id": "ev_kyo_n42",
+   "caption": "ev_kyo_n42a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：ev_mer_h01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h01a.jpg",
+   "asset_id": "ev_mer_h01a",
+   "group_id": "ev_mer_h01",
+   "caption": "ev_mer_h01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：ev_mer_h02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h02a.jpg",
+   "asset_id": "ev_mer_h02a",
+   "group_id": "ev_mer_h02",
+   "caption": "ev_mer_h02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：ev_mer_h03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h03a.jpg",
+   "asset_id": "ev_mer_h03a",
+   "group_id": "ev_mer_h03",
+   "caption": "ev_mer_h03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：ev_mer_h04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h04a.jpg",
+   "asset_id": "ev_mer_h04a",
+   "group_id": "ev_mer_h04",
+   "caption": "ev_mer_h04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：ev_mer_h05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h05a.jpg",
+   "asset_id": "ev_mer_h05a",
+   "group_id": "ev_mer_h05",
+   "caption": "ev_mer_h05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：ev_mer_h06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h06a.jpg",
+   "asset_id": "ev_mer_h06a",
+   "group_id": "ev_mer_h06",
+   "caption": "ev_mer_h06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：ev_mer_h07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h07a.jpg",
+   "asset_id": "ev_mer_h07a",
+   "group_id": "ev_mer_h07",
+   "caption": "ev_mer_h07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：ev_mer_h08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h08a.jpg",
+   "asset_id": "ev_mer_h08a",
+   "group_id": "ev_mer_h08",
+   "caption": "ev_mer_h08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：ev_mer_h09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h09a.jpg",
+   "asset_id": "ev_mer_h09a",
+   "group_id": "ev_mer_h09",
+   "caption": "ev_mer_h09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：ev_mer_h10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_h10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_h10a.jpg",
+   "asset_id": "ev_mer_h10a",
+   "group_id": "ev_mer_h10",
+   "caption": "ev_mer_h10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：ev_mer_n01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_n01a.jpg",
+   "asset_id": "ev_mer_n01a",
+   "group_id": "ev_mer_n01",
+   "caption": "ev_mer_n01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：ev_mer_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_n02a.jpg",
+   "asset_id": "ev_mer_n02a",
+   "group_id": "ev_mer_n02",
+   "caption": "ev_mer_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：ev_mer_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_n03a.jpg",
+   "asset_id": "ev_mer_n03a",
+   "group_id": "ev_mer_n03",
+   "caption": "ev_mer_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：ev_mer_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_n04a.jpg",
+   "asset_id": "ev_mer_n04a",
+   "group_id": "ev_mer_n04",
+   "caption": "ev_mer_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：ev_mer_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_n05a.jpg",
+   "asset_id": "ev_mer_n05a",
+   "group_id": "ev_mer_n05",
+   "caption": "ev_mer_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：ev_mer_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_n06a.jpg",
+   "asset_id": "ev_mer_n06a",
+   "group_id": "ev_mer_n06",
+   "caption": "ev_mer_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：ev_mer_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_mer_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_mer_n07a.jpg",
+   "asset_id": "ev_mer_n07a",
+   "group_id": "ev_mer_n07",
+   "caption": "ev_mer_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：ev_sif_h01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h01a.jpg",
+   "asset_id": "ev_sif_h01a",
+   "group_id": "ev_sif_h01",
+   "caption": "ev_sif_h01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：ev_sif_h02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h02a.jpg",
+   "asset_id": "ev_sif_h02a",
+   "group_id": "ev_sif_h02",
+   "caption": "ev_sif_h02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：ev_sif_h03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h03a.jpg",
+   "asset_id": "ev_sif_h03a",
+   "group_id": "ev_sif_h03",
+   "caption": "ev_sif_h03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：ev_sif_h04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h04a.jpg",
+   "asset_id": "ev_sif_h04a",
+   "group_id": "ev_sif_h04",
+   "caption": "ev_sif_h04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：ev_sif_h05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h05a.jpg",
+   "asset_id": "ev_sif_h05a",
+   "group_id": "ev_sif_h05",
+   "caption": "ev_sif_h05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：ev_sif_h06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h06a.jpg",
+   "asset_id": "ev_sif_h06a",
+   "group_id": "ev_sif_h06",
+   "caption": "ev_sif_h06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：ev_sif_h07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h07a.jpg",
+   "asset_id": "ev_sif_h07a",
+   "group_id": "ev_sif_h07",
+   "caption": "ev_sif_h07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：ev_sif_h08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h08a.jpg",
+   "asset_id": "ev_sif_h08a",
+   "group_id": "ev_sif_h08",
+   "caption": "ev_sif_h08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：ev_sif_h09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h09a.jpg",
+   "asset_id": "ev_sif_h09a",
+   "group_id": "ev_sif_h09",
+   "caption": "ev_sif_h09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：ev_sif_h10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_h10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_h10a.jpg",
+   "asset_id": "ev_sif_h10a",
+   "group_id": "ev_sif_h10",
+   "caption": "ev_sif_h10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：ev_sif_n01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_n01a.jpg",
+   "asset_id": "ev_sif_n01a",
+   "group_id": "ev_sif_n01",
+   "caption": "ev_sif_n01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：ev_sif_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_n02a.jpg",
+   "asset_id": "ev_sif_n02a",
+   "group_id": "ev_sif_n02",
+   "caption": "ev_sif_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：ev_sif_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_n03a.jpg",
+   "asset_id": "ev_sif_n03a",
+   "group_id": "ev_sif_n03",
+   "caption": "ev_sif_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：ev_sif_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_n04a.jpg",
+   "asset_id": "ev_sif_n04a",
+   "group_id": "ev_sif_n04",
+   "caption": "ev_sif_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：ev_sif_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_n05a.jpg",
+   "asset_id": "ev_sif_n05a",
+   "group_id": "ev_sif_n05",
+   "caption": "ev_sif_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：ev_sif_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_n06a.jpg",
+   "asset_id": "ev_sif_n06a",
+   "group_id": "ev_sif_n06",
+   "caption": "ev_sif_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：ev_sif_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_sif_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/ev_sif_n07a.jpg",
+   "asset_id": "ev_sif_n07a",
+   "group_id": "ev_sif_n07",
+   "caption": "ev_sif_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：zev_kom_h01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h01a.jpg",
+   "asset_id": "zev_kom_h01a",
+   "group_id": "zev_kom_h01",
+   "caption": "zev_kom_h01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：zev_kom_h02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h02a.jpg",
+   "asset_id": "zev_kom_h02a",
+   "group_id": "zev_kom_h02",
+   "caption": "zev_kom_h02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：zev_kom_h03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h03a.jpg",
+   "asset_id": "zev_kom_h03a",
+   "group_id": "zev_kom_h03",
+   "caption": "zev_kom_h03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：zev_kom_h04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h04a.jpg",
+   "asset_id": "zev_kom_h04a",
+   "group_id": "zev_kom_h04",
+   "caption": "zev_kom_h04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：zev_kom_h05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h05a.jpg",
+   "asset_id": "zev_kom_h05a",
+   "group_id": "zev_kom_h05",
+   "caption": "zev_kom_h05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：zev_kom_h06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h06a.jpg",
+   "asset_id": "zev_kom_h06a",
+   "group_id": "zev_kom_h06",
+   "caption": "zev_kom_h06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：zev_kom_h07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h07a.jpg",
+   "asset_id": "zev_kom_h07a",
+   "group_id": "zev_kom_h07",
+   "caption": "zev_kom_h07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：zev_kom_h08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h08a.jpg",
+   "asset_id": "zev_kom_h08a",
+   "group_id": "zev_kom_h08",
+   "caption": "zev_kom_h08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：zev_kom_h09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h09a.jpg",
+   "asset_id": "zev_kom_h09a",
+   "group_id": "zev_kom_h09",
+   "caption": "zev_kom_h09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：zev_kom_h10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_h10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_h10a.jpg",
+   "asset_id": "zev_kom_h10a",
+   "group_id": "zev_kom_h10",
+   "caption": "zev_kom_h10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：zev_kom_n01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_n01a.jpg",
+   "asset_id": "zev_kom_n01a",
+   "group_id": "zev_kom_n01",
+   "caption": "zev_kom_n01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：zev_kom_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_n02a.jpg",
+   "asset_id": "zev_kom_n02a",
+   "group_id": "zev_kom_n02",
+   "caption": "zev_kom_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：zev_kom_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_n03a.jpg",
+   "asset_id": "zev_kom_n03a",
+   "group_id": "zev_kom_n03",
+   "caption": "zev_kom_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：zev_kom_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_n04a.jpg",
+   "asset_id": "zev_kom_n04a",
+   "group_id": "zev_kom_n04",
+   "caption": "zev_kom_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：zev_kom_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_n05a.jpg",
+   "asset_id": "zev_kom_n05a",
+   "group_id": "zev_kom_n05",
+   "caption": "zev_kom_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：zev_kom_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_n06a.jpg",
+   "asset_id": "zev_kom_n06a",
+   "group_id": "zev_kom_n06",
+   "caption": "zev_kom_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：zev_kom_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kom_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kom_n07a.jpg",
+   "asset_id": "zev_kom_n07a",
+   "group_id": "zev_kom_n07",
+   "caption": "zev_kom_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：zev_kur_h01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h01a.jpg",
+   "asset_id": "zev_kur_h01a",
+   "group_id": "zev_kur_h01",
+   "caption": "zev_kur_h01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：zev_kur_h02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h02a.jpg",
+   "asset_id": "zev_kur_h02a",
+   "group_id": "zev_kur_h02",
+   "caption": "zev_kur_h02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：zev_kur_h03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h03a.jpg",
+   "asset_id": "zev_kur_h03a",
+   "group_id": "zev_kur_h03",
+   "caption": "zev_kur_h03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：zev_kur_h04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h04a.jpg",
+   "asset_id": "zev_kur_h04a",
+   "group_id": "zev_kur_h04",
+   "caption": "zev_kur_h04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：zev_kur_h05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h05a.jpg",
+   "asset_id": "zev_kur_h05a",
+   "group_id": "zev_kur_h05",
+   "caption": "zev_kur_h05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：zev_kur_h06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h06a.jpg",
+   "asset_id": "zev_kur_h06a",
+   "group_id": "zev_kur_h06",
+   "caption": "zev_kur_h06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：zev_kur_h07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h07a.jpg",
+   "asset_id": "zev_kur_h07a",
+   "group_id": "zev_kur_h07",
+   "caption": "zev_kur_h07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：zev_kur_h08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h08a.jpg",
+   "asset_id": "zev_kur_h08a",
+   "group_id": "zev_kur_h08",
+   "caption": "zev_kur_h08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：zev_kur_h09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h09a.jpg",
+   "asset_id": "zev_kur_h09a",
+   "group_id": "zev_kur_h09",
+   "caption": "zev_kur_h09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：zev_kur_h10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_h10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_h10a.jpg",
+   "asset_id": "zev_kur_h10a",
+   "group_id": "zev_kur_h10",
+   "caption": "zev_kur_h10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：zev_kur_n01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_n01a.jpg",
+   "asset_id": "zev_kur_n01a",
+   "group_id": "zev_kur_n01",
+   "caption": "zev_kur_n01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：zev_kur_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_n02a.jpg",
+   "asset_id": "zev_kur_n02a",
+   "group_id": "zev_kur_n02",
+   "caption": "zev_kur_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：zev_kur_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_n03a.jpg",
+   "asset_id": "zev_kur_n03a",
+   "group_id": "zev_kur_n03",
+   "caption": "zev_kur_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：zev_kur_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_n04a.jpg",
+   "asset_id": "zev_kur_n04a",
+   "group_id": "zev_kur_n04",
+   "caption": "zev_kur_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：zev_kur_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_n05a.jpg",
+   "asset_id": "zev_kur_n05a",
+   "group_id": "zev_kur_n05",
+   "caption": "zev_kur_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：zev_kur_n06b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_n06b.jpg",
+   "asset_id": "zev_kur_n06b",
+   "group_id": "zev_kur_n06",
+   "caption": "zev_kur_n06b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：zev_kur_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kur_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kur_n07a.jpg",
+   "asset_id": "zev_kur_n07a",
+   "group_id": "zev_kur_n07",
+   "caption": "zev_kur_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：zev_kyo_n01b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n01b.jpg",
+   "asset_id": "zev_kyo_n01b",
+   "group_id": "zev_kyo_n01",
+   "caption": "zev_kyo_n01b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：zev_kyo_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n02a.jpg",
+   "asset_id": "zev_kyo_n02a",
+   "group_id": "zev_kyo_n02",
+   "caption": "zev_kyo_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：zev_kyo_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n03a.jpg",
+   "asset_id": "zev_kyo_n03a",
+   "group_id": "zev_kyo_n03",
+   "caption": "zev_kyo_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：zev_kyo_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n04a.jpg",
+   "asset_id": "zev_kyo_n04a",
+   "group_id": "zev_kyo_n04",
+   "caption": "zev_kyo_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：zev_kyo_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n05a.jpg",
+   "asset_id": "zev_kyo_n05a",
+   "group_id": "zev_kyo_n05",
+   "caption": "zev_kyo_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：zev_kyo_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n06a.jpg",
+   "asset_id": "zev_kyo_n06a",
+   "group_id": "zev_kyo_n06",
+   "caption": "zev_kyo_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：zev_kyo_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n07a.jpg",
+   "asset_id": "zev_kyo_n07a",
+   "group_id": "zev_kyo_n07",
+   "caption": "zev_kyo_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：zev_kyo_n08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n08a.jpg",
+   "asset_id": "zev_kyo_n08a",
+   "group_id": "zev_kyo_n08",
+   "caption": "zev_kyo_n08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：zev_kyo_n09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n09a.jpg",
+   "asset_id": "zev_kyo_n09a",
+   "group_id": "zev_kyo_n09",
+   "caption": "zev_kyo_n09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：zev_kyo_n10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n10a.jpg",
+   "asset_id": "zev_kyo_n10a",
+   "group_id": "zev_kyo_n10",
+   "caption": "zev_kyo_n10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：zev_kyo_n11a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n11a.jpg",
+   "asset_id": "zev_kyo_n11a",
+   "group_id": "zev_kyo_n11",
+   "caption": "zev_kyo_n11a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：zev_kyo_n12a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n12a.jpg",
+   "asset_id": "zev_kyo_n12a",
+   "group_id": "zev_kyo_n12",
+   "caption": "zev_kyo_n12a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：zev_kyo_n13a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n13a.jpg",
+   "asset_id": "zev_kyo_n13a",
+   "group_id": "zev_kyo_n13",
+   "caption": "zev_kyo_n13a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：zev_kyo_n14a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n14a.jpg",
+   "asset_id": "zev_kyo_n14a",
+   "group_id": "zev_kyo_n14",
+   "caption": "zev_kyo_n14a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：zev_kyo_n15b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n15b.jpg",
+   "asset_id": "zev_kyo_n15b",
+   "group_id": "zev_kyo_n15",
+   "caption": "zev_kyo_n15b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：zev_kyo_n16a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n16a.jpg",
+   "asset_id": "zev_kyo_n16a",
+   "group_id": "zev_kyo_n16",
+   "caption": "zev_kyo_n16a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：zev_kyo_n17a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n17a.jpg",
+   "asset_id": "zev_kyo_n17a",
+   "group_id": "zev_kyo_n17",
+   "caption": "zev_kyo_n17a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：zev_kyo_n18a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n18a.jpg",
+   "asset_id": "zev_kyo_n18a",
+   "group_id": "zev_kyo_n18",
+   "caption": "zev_kyo_n18a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：zev_kyo_n19a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n19a.jpg",
+   "asset_id": "zev_kyo_n19a",
+   "group_id": "zev_kyo_n19",
+   "caption": "zev_kyo_n19a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：zev_kyo_n20a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n20a.jpg",
+   "asset_id": "zev_kyo_n20a",
+   "group_id": "zev_kyo_n20",
+   "caption": "zev_kyo_n20a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：zev_kyo_n21a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n21a.jpg",
+   "asset_id": "zev_kyo_n21a",
+   "group_id": "zev_kyo_n21",
+   "caption": "zev_kyo_n21a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：zev_kyo_n22a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n22a.jpg",
+   "asset_id": "zev_kyo_n22a",
+   "group_id": "zev_kyo_n22",
+   "caption": "zev_kyo_n22a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：zev_kyo_n23a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n23a.jpg",
+   "asset_id": "zev_kyo_n23a",
+   "group_id": "zev_kyo_n23",
+   "caption": "zev_kyo_n23a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：zev_kyo_n24a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n24a.jpg",
+   "asset_id": "zev_kyo_n24a",
+   "group_id": "zev_kyo_n24",
+   "caption": "zev_kyo_n24a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：zev_kyo_n25a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n25",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n25a.jpg",
+   "asset_id": "zev_kyo_n25a",
+   "group_id": "zev_kyo_n25",
+   "caption": "zev_kyo_n25a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：zev_kyo_n26a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n26",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n26a.jpg",
+   "asset_id": "zev_kyo_n26a",
+   "group_id": "zev_kyo_n26",
+   "caption": "zev_kyo_n26a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：zev_kyo_n27a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n27",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n27a.jpg",
+   "asset_id": "zev_kyo_n27a",
+   "group_id": "zev_kyo_n27",
+   "caption": "zev_kyo_n27a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：zev_kyo_n28a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n28",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n28a.jpg",
+   "asset_id": "zev_kyo_n28a",
+   "group_id": "zev_kyo_n28",
+   "caption": "zev_kyo_n28a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：zev_kyo_n29a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n29",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n29a.jpg",
+   "asset_id": "zev_kyo_n29a",
+   "group_id": "zev_kyo_n29",
+   "caption": "zev_kyo_n29a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：zev_kyo_n30a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n30",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n30a.jpg",
+   "asset_id": "zev_kyo_n30a",
+   "group_id": "zev_kyo_n30",
+   "caption": "zev_kyo_n30a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：zev_kyo_n31a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n31",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n31a.jpg",
+   "asset_id": "zev_kyo_n31a",
+   "group_id": "zev_kyo_n31",
+   "caption": "zev_kyo_n31a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：zev_kyo_n32a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n32",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n32a.jpg",
+   "asset_id": "zev_kyo_n32a",
+   "group_id": "zev_kyo_n32",
+   "caption": "zev_kyo_n32a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：zev_kyo_n33a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n33",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n33a.jpg",
+   "asset_id": "zev_kyo_n33a",
+   "group_id": "zev_kyo_n33",
+   "caption": "zev_kyo_n33a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：zev_kyo_n34a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_kyo_n34",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_kyo_n34a.jpg",
+   "asset_id": "zev_kyo_n34a",
+   "group_id": "zev_kyo_n34",
+   "caption": "zev_kyo_n34a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 179：zev_mer_h01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h01a.jpg",
+   "asset_id": "zev_mer_h01a",
+   "group_id": "zev_mer_h01",
+   "caption": "zev_mer_h01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 180：zev_mer_h02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h02a.jpg",
+   "asset_id": "zev_mer_h02a",
+   "group_id": "zev_mer_h02",
+   "caption": "zev_mer_h02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 181：zev_mer_h03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h03a.jpg",
+   "asset_id": "zev_mer_h03a",
+   "group_id": "zev_mer_h03",
+   "caption": "zev_mer_h03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 182：zev_mer_h04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h04a.jpg",
+   "asset_id": "zev_mer_h04a",
+   "group_id": "zev_mer_h04",
+   "caption": "zev_mer_h04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 183：zev_mer_h05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h05a.jpg",
+   "asset_id": "zev_mer_h05a",
+   "group_id": "zev_mer_h05",
+   "caption": "zev_mer_h05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 184：zev_mer_h06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h06a.jpg",
+   "asset_id": "zev_mer_h06a",
+   "group_id": "zev_mer_h06",
+   "caption": "zev_mer_h06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 185：zev_mer_h07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h07a.jpg",
+   "asset_id": "zev_mer_h07a",
+   "group_id": "zev_mer_h07",
+   "caption": "zev_mer_h07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 186：zev_mer_h08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h08a.jpg",
+   "asset_id": "zev_mer_h08a",
+   "group_id": "zev_mer_h08",
+   "caption": "zev_mer_h08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 187：zev_mer_h09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h09a.jpg",
+   "asset_id": "zev_mer_h09a",
+   "group_id": "zev_mer_h09",
+   "caption": "zev_mer_h09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 188：zev_mer_h10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_h10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_h10a.jpg",
+   "asset_id": "zev_mer_h10a",
+   "group_id": "zev_mer_h10",
+   "caption": "zev_mer_h10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 189：zev_mer_n01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_n01a.jpg",
+   "asset_id": "zev_mer_n01a",
+   "group_id": "zev_mer_n01",
+   "caption": "zev_mer_n01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 190：zev_mer_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_n02a.jpg",
+   "asset_id": "zev_mer_n02a",
+   "group_id": "zev_mer_n02",
+   "caption": "zev_mer_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 191：zev_mer_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_n03a.jpg",
+   "asset_id": "zev_mer_n03a",
+   "group_id": "zev_mer_n03",
+   "caption": "zev_mer_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 192：zev_mer_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_n04a.jpg",
+   "asset_id": "zev_mer_n04a",
+   "group_id": "zev_mer_n04",
+   "caption": "zev_mer_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 193：zev_mer_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_n05a.jpg",
+   "asset_id": "zev_mer_n05a",
+   "group_id": "zev_mer_n05",
+   "caption": "zev_mer_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 194：zev_mer_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_n06a.jpg",
+   "asset_id": "zev_mer_n06a",
+   "group_id": "zev_mer_n06",
+   "caption": "zev_mer_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 195：zev_mer_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_mer_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_mer_n07a.jpg",
+   "asset_id": "zev_mer_n07a",
+   "group_id": "zev_mer_n07",
+   "caption": "zev_mer_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 196：zev_sif_h01a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h01a.jpg",
+   "asset_id": "zev_sif_h01a",
+   "group_id": "zev_sif_h01",
+   "caption": "zev_sif_h01a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 197：zev_sif_h02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h02a.jpg",
+   "asset_id": "zev_sif_h02a",
+   "group_id": "zev_sif_h02",
+   "caption": "zev_sif_h02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 198：zev_sif_h03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h03a.jpg",
+   "asset_id": "zev_sif_h03a",
+   "group_id": "zev_sif_h03",
+   "caption": "zev_sif_h03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 199：zev_sif_h04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h04a.jpg",
+   "asset_id": "zev_sif_h04a",
+   "group_id": "zev_sif_h04",
+   "caption": "zev_sif_h04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 200：zev_sif_h05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h05a.jpg",
+   "asset_id": "zev_sif_h05a",
+   "group_id": "zev_sif_h05",
+   "caption": "zev_sif_h05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 201：zev_sif_h06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h06a.jpg",
+   "asset_id": "zev_sif_h06a",
+   "group_id": "zev_sif_h06",
+   "caption": "zev_sif_h06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 202：zev_sif_h07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h07a.jpg",
+   "asset_id": "zev_sif_h07a",
+   "group_id": "zev_sif_h07",
+   "caption": "zev_sif_h07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 203：zev_sif_h08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h08a.jpg",
+   "asset_id": "zev_sif_h08a",
+   "group_id": "zev_sif_h08",
+   "caption": "zev_sif_h08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 15 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 204：zev_sif_h09a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h09a.jpg",
+   "asset_id": "zev_sif_h09a",
+   "group_id": "zev_sif_h09",
+   "caption": "zev_sif_h09a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 205：zev_sif_h10a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_h10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_h10a.jpg",
+   "asset_id": "zev_sif_h10a",
+   "group_id": "zev_sif_h10",
+   "caption": "zev_sif_h10a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 206：zev_sif_n01b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_n01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_n01b.jpg",
+   "asset_id": "zev_sif_n01b",
+   "group_id": "zev_sif_n01",
+   "caption": "zev_sif_n01b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 207：zev_sif_n02a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_n02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_n02a.jpg",
+   "asset_id": "zev_sif_n02a",
+   "group_id": "zev_sif_n02",
+   "caption": "zev_sif_n02a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 208：zev_sif_n03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_n03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_n03a.jpg",
+   "asset_id": "zev_sif_n03a",
+   "group_id": "zev_sif_n03",
+   "caption": "zev_sif_n03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 209：zev_sif_n04a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_n04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_n04a.jpg",
+   "asset_id": "zev_sif_n04a",
+   "group_id": "zev_sif_n04",
+   "caption": "zev_sif_n04a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 210：zev_sif_n05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_n05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_n05a.jpg",
+   "asset_id": "zev_sif_n05a",
+   "group_id": "zev_sif_n05",
+   "caption": "zev_sif_n05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 211：zev_sif_n06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_n06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_n06a.jpg",
+   "asset_id": "zev_sif_n06a",
+   "group_id": "zev_sif_n06",
+   "caption": "zev_sif_n06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 212：zev_sif_n07a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-zev_sif_n07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/035-Meteor World Actor/zev_sif_n07a.jpg",
+   "asset_id": "zev_sif_n07a",
+   "group_id": "zev_sif_n07",
+   "caption": "zev_sif_n07a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
  "title": "Meteor World Actor（路线树合订本）",
+ "cover": "data/cg_assets/035-Meteor World Actor/cover.jpg",
  "parts": [
   {
    "part": "第一部　共通线（序章～第4章）",
@@ -264463,8 +269379,6 @@
    "chars": 7051
   }
  ],
- "source_records": 52857,
- "source_chars": 836947,
  "tree": {
   "trunk": [
    "0100",
@@ -264520,5 +269434,7 @@
    "0412",
    "0413"
   ]
- }
+ },
+ "source_records": 52857,
+ "source_chars": 836947
 }

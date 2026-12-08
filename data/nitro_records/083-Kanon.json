@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "系统画面与序章（SEEN001–098）"
+   "text": "系统画面与序章（SEEN001–098）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN002.TXT"
+   "text": "【SEEN002.TXT】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46,7 +49,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN003.TXT"
+   "text": "【SEEN003.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66,7 +70,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN050.TXT"
+   "text": "【SEEN050.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -441,7 +446,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN070.TXT"
+   "text": "【SEEN070.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6151,7 +6157,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN080.TXT"
+   "text": "【SEEN080.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13296,7 +13303,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN090.TXT"
+   "text": "【SEEN090.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18069,14 +18077,29 @@
    "text": "我一爬進被窩之後，馬上就這麼失去意識了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「共通线 1xx；主要说话人 祐一／名雪／真琴」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「共通线 1xx；主要说话人 祐一／名雪／真琴」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "共通线 1xx；主要说话人 祐一／名雪／真琴"
+   "text": "共通线 1xx；主要说话人 祐一／名雪／真琴",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN100.TXT"
+   "text": "【SEEN100.TXT】",
+   "anchor": "node-n_00007",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21836,7 +21859,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN110.TXT"
+   "text": "【SEEN110.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28651,7 +28675,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN120.TXT"
+   "text": "【SEEN120.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36931,7 +36956,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN130.TXT"
+   "text": "【SEEN130.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44146,7 +44172,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN140.TXT"
+   "text": "【SEEN140.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50016,7 +50043,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN150.TXT"
+   "text": "【SEEN150.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54786,7 +54814,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN160.TXT"
+   "text": "【SEEN160.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60931,7 +60960,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN166.TXT"
+   "text": "【SEEN166.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61896,7 +61926,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN170.TXT"
+   "text": "【SEEN170.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64981,7 +65012,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN176.TXT"
+   "text": "【SEEN176.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66266,7 +66298,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN180.TXT"
+   "text": "【SEEN180.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70466,7 +70499,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN186.TXT"
+   "text": "【SEEN186.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73161,7 +73195,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN190.TXT"
+   "text": "【SEEN190.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75556,7 +75591,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN196.TXT"
+   "text": "【SEEN196.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77306,7 +77342,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN198.TXT"
+   "text": "【SEEN198.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79259,14 +79296,29 @@
    "text": "因為一連的事件感到疲勞的我，連忙擦乾頭髮回到自己房間，然後閉上了眼睛。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「共通线 2xx；主要说话人 祐一／舞／佐祐理」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「共通线 2xx；主要说话人 祐一／舞／佐祐理」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "共通线 2xx；主要说话人 祐一／舞／佐祐理"
+   "text": "共通线 2xx；主要说话人 祐一／舞／佐祐理",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN206.TXT"
+   "text": "【SEEN206.TXT】",
+   "anchor": "node-n_00022",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -81076,7 +81128,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN208.TXT"
+   "text": "【SEEN208.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83896,7 +83949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN216.TXT"
+   "text": "【SEEN216.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85506,7 +85560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN218.TXT"
+   "text": "【SEEN218.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86186,7 +86241,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN226.TXT"
+   "text": "【SEEN226.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87411,7 +87467,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN228.TXT"
+   "text": "【SEEN228.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89471,7 +89528,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN236.TXT"
+   "text": "【SEEN236.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91421,7 +91479,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN238.TXT"
+   "text": "【SEEN238.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93771,7 +93830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN246.TXT"
+   "text": "【SEEN246.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94871,7 +94931,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN248.TXT"
+   "text": "【SEEN248.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95776,7 +95837,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN256.TXT"
+   "text": "【SEEN256.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97266,7 +97328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN258.TXT"
+   "text": "【SEEN258.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99736,7 +99799,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN259.TXT"
+   "text": "【SEEN259.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -100036,7 +100100,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN266.TXT"
+   "text": "【SEEN266.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101941,7 +102006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN268.TXT"
+   "text": "【SEEN268.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103991,7 +104057,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN269.TXT"
+   "text": "【SEEN269.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -106211,7 +106278,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN276.TXT"
+   "text": "【SEEN276.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106741,7 +106809,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN278.TXT"
+   "text": "【SEEN278.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -108976,7 +109045,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN286.TXT"
+   "text": "【SEEN286.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110256,7 +110326,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN288.TXT"
+   "text": "【SEEN288.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112996,7 +113067,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN296.TXT"
+   "text": "【SEEN296.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113756,7 +113828,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN298.TXT"
+   "text": "【SEEN298.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115089,14 +115162,29 @@
    "text": "一直都是兩個人在一起。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「共通线 3xx；主要说话人 祐一／舞／真琴」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「共通线 3xx；主要说话人 祐一／舞／真琴」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "共通线 3xx；主要说话人 祐一／舞／真琴"
+   "text": "共通线 3xx；主要说话人 祐一／舞／真琴",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN306.TXT"
+   "text": "【SEEN306.TXT】",
+   "anchor": "node-n_00044",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115321,7 +115409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN308.TXT"
+   "text": "【SEEN308.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124721,7 +124810,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN316.TXT"
+   "text": "【SEEN316.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124776,7 +124866,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN326.TXT"
+   "text": "【SEEN326.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126764,14 +126855,29 @@
    "text": "這種事情，當然就不用說了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「「名雪」线（SEEN400–409）；主要说话人 名雪／祐一／雅」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「「名雪」线（SEEN400–409）；主要说话人 名雪／祐一／雅」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "「名雪」线（SEEN400–409）；主要说话人 名雪／祐一／雅"
+   "text": "「名雪」线（SEEN400–409）；主要说话人 名雪／祐一／雅",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN400.TXT"
+   "text": "【SEEN400.TXT】",
+   "anchor": "node-n_00048",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127991,7 +128097,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN401.TXT"
+   "text": "【SEEN401.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134146,7 +134253,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN402.TXT"
+   "text": "【SEEN402.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137221,7 +137329,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN403.TXT"
+   "text": "【SEEN403.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138421,7 +138530,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN404.TXT"
+   "text": "【SEEN404.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139699,14 +139809,29 @@
    "text": "遲來的春天，如今已經就在眼前了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「「雅」线（SEEN410–419）；主要说话人 雅／祐一／名雪」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「「雅」线（SEEN410–419）；主要说话人 雅／祐一／名雪」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "「雅」线（SEEN410–419）；主要说话人 雅／祐一／名雪"
+   "text": "「雅」线（SEEN410–419）；主要说话人 雅／祐一／名雪",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN410.TXT"
+   "text": "【SEEN410.TXT】",
+   "anchor": "node-n_00053",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -145276,7 +145401,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN411.TXT"
+   "text": "【SEEN411.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152706,7 +152832,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN412.TXT"
+   "text": "【SEEN412.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157986,7 +158113,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN413.TXT"
+   "text": "【SEEN413.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161411,7 +161539,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN414.TXT"
+   "text": "【SEEN414.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163491,7 +163620,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN419.TXT"
+   "text": "【SEEN419.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163739,14 +163869,29 @@
    "text": "而且從來都沒有停止過…"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「「汐里」线（SEEN420–429）；主要说话人 汐里／祐一／名雪」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「「汐里」线（SEEN420–429）；主要说话人 汐里／祐一／名雪」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "「汐里」线（SEEN420–429）；主要说话人 汐里／祐一／名雪"
+   "text": "「汐里」线（SEEN420–429）；主要说话人 汐里／祐一／名雪",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN420.TXT"
+   "text": "【SEEN420.TXT】",
+   "anchor": "node-n_00059",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -168701,7 +168846,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN421.TXT"
+   "text": "【SEEN421.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -173686,7 +173832,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN422.TXT"
+   "text": "【SEEN422.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -177896,7 +178043,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN423.TXT"
+   "text": "【SEEN423.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -182751,7 +182899,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN424.TXT"
+   "text": "【SEEN424.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -186306,7 +186455,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN429.TXT"
+   "text": "【SEEN429.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -186659,14 +186809,29 @@
    "text": "「不過，現在還…」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「「雅」线（SEEN500–509）；主要说话人 祐一／雅／女孩」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「「雅」线（SEEN500–509）；主要说话人 祐一／雅／女孩」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "「雅」线（SEEN500–509）；主要说话人 祐一／雅／女孩"
+   "text": "「雅」线（SEEN500–509）；主要说话人 祐一／雅／女孩",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN500.TXT"
+   "text": "【SEEN500.TXT】",
+   "anchor": "node-n_00065",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190571,7 +190736,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN501.TXT"
+   "text": "【SEEN501.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190586,7 +190752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN503.TXT"
+   "text": "【SEEN503.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190631,7 +190798,59 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN509.TXT"
+   "text": "【SEEN509.TXT】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "需指定正確的檔案名。"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "需指定正確的行數。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「终盘（SEEN510–519）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「终盘（SEEN510–519）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "终盘（SEEN510–519）",
+   "anchor": "part-part_009"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【SEEN511.TXT】",
+   "anchor": "node-n_00069",
+   "role": "branch_item"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "需指定正確的檔案名。"
+  },
+  {
+   "kind": "narration",
+   "speaker": "",
+   "text": "需指定正確的行數。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【SEEN513.TXT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190646,39 +190865,3118 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "终盘（SEEN510–519）"
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN511.TXT"
+   "text": "【CG 001：AYU_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ayu_01",
+   "role": "branch_item"
   },
   {
-   "kind": "narration",
+   "kind": "image",
    "speaker": "",
-   "text": "需指定正確的檔案名。"
-  },
-  {
-   "kind": "narration",
-   "speaker": "",
-   "text": "需指定正確的行數。"
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/AYU_01.jpg",
+   "asset_id": "AYU_01",
+   "group_id": "ayu_01",
+   "caption": "AYU_01"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN513.TXT"
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   },
   {
-   "kind": "narration",
+   "kind": "section",
    "speaker": "",
-   "text": "需指定正確的檔案名。"
+   "text": "【CG 002：AYU_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ayu_02",
+   "role": "branch_item"
   },
   {
-   "kind": "narration",
+   "kind": "image",
    "speaker": "",
-   "text": "需指定正確的行數。"
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/AYU_02.jpg",
+   "asset_id": "AYU_02",
+   "group_id": "ayu_02",
+   "caption": "AYU_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：AYU_05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ayu_05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/AYU_05.jpg",
+   "asset_id": "AYU_05",
+   "group_id": "ayu_05",
+   "caption": "AYU_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：DEMO_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-demo_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/DEMO_01.jpg",
+   "asset_id": "DEMO_01",
+   "group_id": "demo_01",
+   "caption": "DEMO_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：DEMO_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-demo_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/DEMO_02.jpg",
+   "asset_id": "DEMO_02",
+   "group_id": "demo_02",
+   "caption": "DEMO_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：DEMO_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-demo_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/DEMO_03.jpg",
+   "asset_id": "DEMO_03",
+   "group_id": "demo_03",
+   "caption": "DEMO_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：DEMO_04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-demo_04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/DEMO_04.jpg",
+   "asset_id": "DEMO_04",
+   "group_id": "demo_04",
+   "caption": "DEMO_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：DEMO_05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-demo_05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/DEMO_05.jpg",
+   "asset_id": "DEMO_05",
+   "group_id": "demo_05",
+   "caption": "DEMO_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：FGAY01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY01.jpg",
+   "asset_id": "FGAY01",
+   "group_id": "fgay01",
+   "caption": "FGAY01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：FGAY02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY02A.jpg",
+   "asset_id": "FGAY02A",
+   "group_id": "fgay02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY02B.jpg",
+   "asset_id": "FGAY02B",
+   "group_id": "fgay02",
+   "caption": "差分 2/2：FGAY02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：FGAY03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY03.jpg",
+   "asset_id": "FGAY03",
+   "group_id": "fgay03",
+   "caption": "FGAY03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：FGAY04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY04.jpg",
+   "asset_id": "FGAY04",
+   "group_id": "fgay04",
+   "caption": "FGAY04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：FGAY05A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY05A.jpg",
+   "asset_id": "FGAY05A",
+   "group_id": "fgay05",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY05B.jpg",
+   "asset_id": "FGAY05B",
+   "group_id": "fgay05",
+   "caption": "差分 2/3：FGAY05B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY05C.jpg",
+   "asset_id": "FGAY05C",
+   "group_id": "fgay05",
+   "caption": "差分 3/3：FGAY05C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：FGAY06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY06.jpg",
+   "asset_id": "FGAY06",
+   "group_id": "fgay06",
+   "caption": "FGAY06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：FGAY07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY07A.jpg",
+   "asset_id": "FGAY07A",
+   "group_id": "fgay07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY07B.jpg",
+   "asset_id": "FGAY07B",
+   "group_id": "fgay07",
+   "caption": "差分 2/2：FGAY07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：FGAY08A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY08A.jpg",
+   "asset_id": "FGAY08A",
+   "group_id": "fgay08",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY08B.jpg",
+   "asset_id": "FGAY08B",
+   "group_id": "fgay08",
+   "caption": "差分 2/3：FGAY08B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY08C.jpg",
+   "asset_id": "FGAY08C",
+   "group_id": "fgay08",
+   "caption": "差分 3/3：FGAY08C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：FGAY09A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY09A.jpg",
+   "asset_id": "FGAY09A",
+   "group_id": "fgay09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY09B.jpg",
+   "asset_id": "FGAY09B",
+   "group_id": "fgay09",
+   "caption": "差分 2/2：FGAY09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：FGAY10A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY10A.jpg",
+   "asset_id": "FGAY10A",
+   "group_id": "fgay10",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY10B.jpg",
+   "asset_id": "FGAY10B",
+   "group_id": "fgay10",
+   "caption": "差分 2/2：FGAY10B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：FGAY11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY11.jpg",
+   "asset_id": "FGAY11",
+   "group_id": "fgay11",
+   "caption": "FGAY11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：FGAY16A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY16A.jpg",
+   "asset_id": "FGAY16A",
+   "group_id": "fgay16",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY16B.jpg",
+   "asset_id": "FGAY16B",
+   "group_id": "fgay16",
+   "caption": "差分 2/3：FGAY16B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY16C.jpg",
+   "asset_id": "FGAY16C",
+   "group_id": "fgay16",
+   "caption": "差分 3/3：FGAY16C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：FGAY17】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY17.jpg",
+   "asset_id": "FGAY17",
+   "group_id": "fgay17",
+   "caption": "FGAY17"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：FGAY18】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY18.jpg",
+   "asset_id": "FGAY18",
+   "group_id": "fgay18",
+   "caption": "FGAY18"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：FGAY19】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY19.jpg",
+   "asset_id": "FGAY19",
+   "group_id": "fgay19",
+   "caption": "FGAY19"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：FGAY20A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY20A.jpg",
+   "asset_id": "FGAY20A",
+   "group_id": "fgay20",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY20B.jpg",
+   "asset_id": "FGAY20B",
+   "group_id": "fgay20",
+   "caption": "差分 2/2：FGAY20B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：FGAY21A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY21A.jpg",
+   "asset_id": "FGAY21A",
+   "group_id": "fgay21",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY21B.jpg",
+   "asset_id": "FGAY21B",
+   "group_id": "fgay21",
+   "caption": "差分 2/3：FGAY21B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY21C.jpg",
+   "asset_id": "FGAY21C",
+   "group_id": "fgay21",
+   "caption": "差分 3/3：FGAY21C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：FGAY22A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY22A.jpg",
+   "asset_id": "FGAY22A",
+   "group_id": "fgay22",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY22B.jpg",
+   "asset_id": "FGAY22B",
+   "group_id": "fgay22",
+   "caption": "差分 2/3：FGAY22B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY22C.jpg",
+   "asset_id": "FGAY22C",
+   "group_id": "fgay22",
+   "caption": "差分 3/3：FGAY22C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：FGAY23】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY23.jpg",
+   "asset_id": "FGAY23",
+   "group_id": "fgay23",
+   "caption": "FGAY23"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：FGAY24】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgay24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGAY24.jpg",
+   "asset_id": "FGAY24",
+   "group_id": "fgay24",
+   "caption": "FGAY24"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：FGMI01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI01.jpg",
+   "asset_id": "FGMI01",
+   "group_id": "fgmi01",
+   "caption": "FGMI01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：FGMI02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI02.jpg",
+   "asset_id": "FGMI02",
+   "group_id": "fgmi02",
+   "caption": "FGMI02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：FGMI03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI03.jpg",
+   "asset_id": "FGMI03",
+   "group_id": "fgmi03",
+   "caption": "FGMI03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：FGMI04A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI04A.jpg",
+   "asset_id": "FGMI04A",
+   "group_id": "fgmi04",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI04B.jpg",
+   "asset_id": "FGMI04B",
+   "group_id": "fgmi04",
+   "caption": "差分 2/3：FGMI04B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI04C.jpg",
+   "asset_id": "FGMI04C",
+   "group_id": "fgmi04",
+   "caption": "差分 3/3：FGMI04C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：FGMI05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI05.jpg",
+   "asset_id": "FGMI05",
+   "group_id": "fgmi05",
+   "caption": "FGMI05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：FGMI06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI06.jpg",
+   "asset_id": "FGMI06",
+   "group_id": "fgmi06",
+   "caption": "FGMI06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：FGMI07A（共 5 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI07A.jpg",
+   "asset_id": "FGMI07A",
+   "group_id": "fgmi07",
+   "caption": "差分 1/5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI07B.jpg",
+   "asset_id": "FGMI07B",
+   "group_id": "fgmi07",
+   "caption": "差分 2/5：FGMI07B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI07C.jpg",
+   "asset_id": "FGMI07C",
+   "group_id": "fgmi07",
+   "caption": "差分 3/5：FGMI07C"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI07D.jpg",
+   "asset_id": "FGMI07D",
+   "group_id": "fgmi07",
+   "caption": "差分 4/5：FGMI07D"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI07E.jpg",
+   "asset_id": "FGMI07E",
+   "group_id": "fgmi07",
+   "caption": "差分 5/5：FGMI07E"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：FGMI08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI08.jpg",
+   "asset_id": "FGMI08",
+   "group_id": "fgmi08",
+   "caption": "FGMI08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：FGMI09A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI09A.jpg",
+   "asset_id": "FGMI09A",
+   "group_id": "fgmi09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI09B.jpg",
+   "asset_id": "FGMI09B",
+   "group_id": "fgmi09",
+   "caption": "差分 2/2：FGMI09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：FGMI10A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI10A.jpg",
+   "asset_id": "FGMI10A",
+   "group_id": "fgmi10",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI10B.jpg",
+   "asset_id": "FGMI10B",
+   "group_id": "fgmi10",
+   "caption": "差分 2/3：FGMI10B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI10C.jpg",
+   "asset_id": "FGMI10C",
+   "group_id": "fgmi10",
+   "caption": "差分 3/3：FGMI10C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：FGMI15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI15.jpg",
+   "asset_id": "FGMI15",
+   "group_id": "fgmi15",
+   "caption": "FGMI15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：FGMI16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI16.jpg",
+   "asset_id": "FGMI16",
+   "group_id": "fgmi16",
+   "caption": "FGMI16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：FGMI17A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI17A.jpg",
+   "asset_id": "FGMI17A",
+   "group_id": "fgmi17",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI17B.jpg",
+   "asset_id": "FGMI17B",
+   "group_id": "fgmi17",
+   "caption": "差分 2/2：FGMI17B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：FGMI18】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI18.jpg",
+   "asset_id": "FGMI18",
+   "group_id": "fgmi18",
+   "caption": "FGMI18"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：FGMI19】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI19.jpg",
+   "asset_id": "FGMI19",
+   "group_id": "fgmi19",
+   "caption": "FGMI19"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：FGMI20】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI20.jpg",
+   "asset_id": "FGMI20",
+   "group_id": "fgmi20",
+   "caption": "FGMI20"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：FGMI21A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI21A.jpg",
+   "asset_id": "FGMI21A",
+   "group_id": "fgmi21",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI21B.jpg",
+   "asset_id": "FGMI21B",
+   "group_id": "fgmi21",
+   "caption": "差分 2/2：FGMI21B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：FGMI22】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMI22.jpg",
+   "asset_id": "FGMI22",
+   "group_id": "fgmi22",
+   "caption": "FGMI22"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：FGMK01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK01.jpg",
+   "asset_id": "FGMK01",
+   "group_id": "fgmk01",
+   "caption": "FGMK01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：FGMK02A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK02A.jpg",
+   "asset_id": "FGMK02A",
+   "group_id": "fgmk02",
+   "caption": "FGMK02A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：FGMK03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK03A.jpg",
+   "asset_id": "FGMK03A",
+   "group_id": "fgmk03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK03B.jpg",
+   "asset_id": "FGMK03B",
+   "group_id": "fgmk03",
+   "caption": "差分 2/2：FGMK03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：FGMK05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK05.jpg",
+   "asset_id": "FGMK05",
+   "group_id": "fgmk05",
+   "caption": "FGMK05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：FGMK06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK06.jpg",
+   "asset_id": "FGMK06",
+   "group_id": "fgmk06",
+   "caption": "FGMK06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：FGMK07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK07.jpg",
+   "asset_id": "FGMK07",
+   "group_id": "fgmk07",
+   "caption": "FGMK07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：FGMK08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK08.jpg",
+   "asset_id": "FGMK08",
+   "group_id": "fgmk08",
+   "caption": "FGMK08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：FGMK10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK10.jpg",
+   "asset_id": "FGMK10",
+   "group_id": "fgmk10",
+   "caption": "FGMK10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：FGMK11A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK11A.jpg",
+   "asset_id": "FGMK11A",
+   "group_id": "fgmk11",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK11B.jpg",
+   "asset_id": "FGMK11B",
+   "group_id": "fgmk11",
+   "caption": "差分 2/3：FGMK11B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK11C.jpg",
+   "asset_id": "FGMK11C",
+   "group_id": "fgmk11",
+   "caption": "差分 3/3：FGMK11C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：FGMK15A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK15A.jpg",
+   "asset_id": "FGMK15A",
+   "group_id": "fgmk15",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK15B.jpg",
+   "asset_id": "FGMK15B",
+   "group_id": "fgmk15",
+   "caption": "差分 2/2：FGMK15B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：FGMK16A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK16A.jpg",
+   "asset_id": "FGMK16A",
+   "group_id": "fgmk16",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK16B.jpg",
+   "asset_id": "FGMK16B",
+   "group_id": "fgmk16",
+   "caption": "差分 2/2：FGMK16B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：FGMK18A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK18A.jpg",
+   "asset_id": "FGMK18A",
+   "group_id": "fgmk18",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK18B.jpg",
+   "asset_id": "FGMK18B",
+   "group_id": "fgmk18",
+   "caption": "差分 2/3：FGMK18B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK18C.jpg",
+   "asset_id": "FGMK18C",
+   "group_id": "fgmk18",
+   "caption": "差分 3/3：FGMK18C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：FGMK19】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK19.jpg",
+   "asset_id": "FGMK19",
+   "group_id": "fgmk19",
+   "caption": "FGMK19"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：FGMK20】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK20.jpg",
+   "asset_id": "FGMK20",
+   "group_id": "fgmk20",
+   "caption": "FGMK20"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：FGMK21A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmk21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK21A.jpg",
+   "asset_id": "FGMK21A",
+   "group_id": "fgmk21",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGMK21B.jpg",
+   "asset_id": "FGMK21B",
+   "group_id": "fgmk21",
+   "caption": "差分 2/2：FGMK21B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：FGNY01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY01.jpg",
+   "asset_id": "FGNY01",
+   "group_id": "fgny01",
+   "caption": "FGNY01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：FGNY02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY02A.jpg",
+   "asset_id": "FGNY02A",
+   "group_id": "fgny02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY02B.jpg",
+   "asset_id": "FGNY02B",
+   "group_id": "fgny02",
+   "caption": "差分 2/2：FGNY02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：FGNY031A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny031",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY031A.jpg",
+   "asset_id": "FGNY031A",
+   "group_id": "fgny031",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY031B.jpg",
+   "asset_id": "FGNY031B",
+   "group_id": "fgny031",
+   "caption": "差分 2/3：FGNY031B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY031C.jpg",
+   "asset_id": "FGNY031C",
+   "group_id": "fgny031",
+   "caption": "差分 3/3：FGNY031C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：FGNY032A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny032",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY032A.jpg",
+   "asset_id": "FGNY032A",
+   "group_id": "fgny032",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY032B.jpg",
+   "asset_id": "FGNY032B",
+   "group_id": "fgny032",
+   "caption": "差分 2/2：FGNY032B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：FGNY04A（共 5 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY04A.jpg",
+   "asset_id": "FGNY04A",
+   "group_id": "fgny04",
+   "caption": "差分 1/5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY04B.jpg",
+   "asset_id": "FGNY04B",
+   "group_id": "fgny04",
+   "caption": "差分 2/5：FGNY04B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY04C.jpg",
+   "asset_id": "FGNY04C",
+   "group_id": "fgny04",
+   "caption": "差分 3/5：FGNY04C"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY04D.jpg",
+   "asset_id": "FGNY04D",
+   "group_id": "fgny04",
+   "caption": "差分 4/5：FGNY04D"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY04E.jpg",
+   "asset_id": "FGNY04E",
+   "group_id": "fgny04",
+   "caption": "差分 5/5：FGNY04E"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：FGNY05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY05.jpg",
+   "asset_id": "FGNY05",
+   "group_id": "fgny05",
+   "caption": "FGNY05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：FGNY06A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY06A.jpg",
+   "asset_id": "FGNY06A",
+   "group_id": "fgny06",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY06B.jpg",
+   "asset_id": "FGNY06B",
+   "group_id": "fgny06",
+   "caption": "差分 2/3：FGNY06B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY06C.jpg",
+   "asset_id": "FGNY06C",
+   "group_id": "fgny06",
+   "caption": "差分 3/3：FGNY06C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：FGNY07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY07A.jpg",
+   "asset_id": "FGNY07A",
+   "group_id": "fgny07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY07B.jpg",
+   "asset_id": "FGNY07B",
+   "group_id": "fgny07",
+   "caption": "差分 2/2：FGNY07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：FGNY08A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY08A.jpg",
+   "asset_id": "FGNY08A",
+   "group_id": "fgny08",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY08B.jpg",
+   "asset_id": "FGNY08B",
+   "group_id": "fgny08",
+   "caption": "差分 2/3：FGNY08B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY08C.jpg",
+   "asset_id": "FGNY08C",
+   "group_id": "fgny08",
+   "caption": "差分 3/3：FGNY08C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：FGNY09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY09.jpg",
+   "asset_id": "FGNY09",
+   "group_id": "fgny09",
+   "caption": "FGNY09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：FGNY10A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY10A.jpg",
+   "asset_id": "FGNY10A",
+   "group_id": "fgny10",
+   "caption": "FGNY10A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：FGNY11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY11.jpg",
+   "asset_id": "FGNY11",
+   "group_id": "fgny11",
+   "caption": "FGNY11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：FGNY15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY15.jpg",
+   "asset_id": "FGNY15",
+   "group_id": "fgny15",
+   "caption": "FGNY15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：FGNY21】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY21.jpg",
+   "asset_id": "FGNY21",
+   "group_id": "fgny21",
+   "caption": "FGNY21"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：FGNY22】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY22.jpg",
+   "asset_id": "FGNY22",
+   "group_id": "fgny22",
+   "caption": "FGNY22"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：FGNY23】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY23.jpg",
+   "asset_id": "FGNY23",
+   "group_id": "fgny23",
+   "caption": "FGNY23"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：FGNY24】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgny24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGNY24.jpg",
+   "asset_id": "FGNY24",
+   "group_id": "fgny24",
+   "caption": "FGNY24"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：FGSR01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR01A.jpg",
+   "asset_id": "FGSR01A",
+   "group_id": "fgsr01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR01B.jpg",
+   "asset_id": "FGSR01B",
+   "group_id": "fgsr01",
+   "caption": "差分 2/2：FGSR01B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：FGSR02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR02A.jpg",
+   "asset_id": "FGSR02A",
+   "group_id": "fgsr02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR02B.jpg",
+   "asset_id": "FGSR02B",
+   "group_id": "fgsr02",
+   "caption": "差分 2/2：FGSR02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：FGSR031B】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr031",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR031B.jpg",
+   "asset_id": "FGSR031B",
+   "group_id": "fgsr031",
+   "caption": "FGSR031B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：FGSR032A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr032",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR032A.jpg",
+   "asset_id": "FGSR032A",
+   "group_id": "fgsr032",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR032B.jpg",
+   "asset_id": "FGSR032B",
+   "group_id": "fgsr032",
+   "caption": "差分 2/3：FGSR032B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR032C.jpg",
+   "asset_id": "FGSR032C",
+   "group_id": "fgsr032",
+   "caption": "差分 3/3：FGSR032C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：FGSR04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR04.jpg",
+   "asset_id": "FGSR04",
+   "group_id": "fgsr04",
+   "caption": "FGSR04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：FGSR05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR05A.jpg",
+   "asset_id": "FGSR05A",
+   "group_id": "fgsr05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR05B.jpg",
+   "asset_id": "FGSR05B",
+   "group_id": "fgsr05",
+   "caption": "差分 2/2：FGSR05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：FGSR06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR06.jpg",
+   "asset_id": "FGSR06",
+   "group_id": "fgsr06",
+   "caption": "FGSR06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：FGSR07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR07A.jpg",
+   "asset_id": "FGSR07A",
+   "group_id": "fgsr07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR07B.jpg",
+   "asset_id": "FGSR07B",
+   "group_id": "fgsr07",
+   "caption": "差分 2/2：FGSR07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：FGSR08A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR08A.jpg",
+   "asset_id": "FGSR08A",
+   "group_id": "fgsr08",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR08B.jpg",
+   "asset_id": "FGSR08B",
+   "group_id": "fgsr08",
+   "caption": "差分 2/2：FGSR08B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：FGSR09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR09.jpg",
+   "asset_id": "FGSR09",
+   "group_id": "fgsr09",
+   "caption": "FGSR09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：FGSR10A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR10A.jpg",
+   "asset_id": "FGSR10A",
+   "group_id": "fgsr10",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR10B.jpg",
+   "asset_id": "FGSR10B",
+   "group_id": "fgsr10",
+   "caption": "差分 2/3：FGSR10B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR10C.jpg",
+   "asset_id": "FGSR10C",
+   "group_id": "fgsr10",
+   "caption": "差分 3/3：FGSR10C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：FGSR11A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR11A.jpg",
+   "asset_id": "FGSR11A",
+   "group_id": "fgsr11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR11B.jpg",
+   "asset_id": "FGSR11B",
+   "group_id": "fgsr11",
+   "caption": "差分 2/2：FGSR11B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：FGSR16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR16.jpg",
+   "asset_id": "FGSR16",
+   "group_id": "fgsr16",
+   "caption": "FGSR16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：FGSR21】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR21.jpg",
+   "asset_id": "FGSR21",
+   "group_id": "fgsr21",
+   "caption": "FGSR21"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：FGSR22】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr22",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR22.jpg",
+   "asset_id": "FGSR22",
+   "group_id": "fgsr22",
+   "caption": "FGSR22"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：FGSR23A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR23A.jpg",
+   "asset_id": "FGSR23A",
+   "group_id": "fgsr23",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR23B.jpg",
+   "asset_id": "FGSR23B",
+   "group_id": "fgsr23",
+   "caption": "差分 2/3：FGSR23B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR23C.jpg",
+   "asset_id": "FGSR23C",
+   "group_id": "fgsr23",
+   "caption": "差分 3/3：FGSR23C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：FGSR24A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsr24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR24A.jpg",
+   "asset_id": "FGSR24A",
+   "group_id": "fgsr24",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR24B.jpg",
+   "asset_id": "FGSR24B",
+   "group_id": "fgsr24",
+   "caption": "差分 2/3：FGSR24B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/FGSR24C.jpg",
+   "asset_id": "FGSR24C",
+   "group_id": "fgsr24",
+   "caption": "差分 3/3：FGSR24C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：HANE_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hane_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/HANE_01.jpg",
+   "asset_id": "HANE_01",
+   "group_id": "hane_01",
+   "caption": "HANE_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：HANE_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hane_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/HANE_02.jpg",
+   "asset_id": "HANE_02",
+   "group_id": "hane_02",
+   "caption": "HANE_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：HANE_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hane_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/HANE_03.jpg",
+   "asset_id": "HANE_03",
+   "group_id": "hane_03",
+   "caption": "HANE_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：MAI_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-mai_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MAI_01.jpg",
+   "asset_id": "MAI_01",
+   "group_id": "mai_01",
+   "caption": "MAI_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：MAI_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-mai_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MAI_02.jpg",
+   "asset_id": "MAI_02",
+   "group_id": "mai_02",
+   "caption": "MAI_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：MAI_05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-mai_05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MAI_05.jpg",
+   "asset_id": "MAI_05",
+   "group_id": "mai_05",
+   "caption": "MAI_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：MAK_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-mak_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MAK_01.jpg",
+   "asset_id": "MAK_01",
+   "group_id": "mak_01",
+   "caption": "MAK_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：MAK_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-mak_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MAK_02.jpg",
+   "asset_id": "MAK_02",
+   "group_id": "mak_02",
+   "caption": "MAK_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：MAK_05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-mak_05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MAK_05.jpg",
+   "asset_id": "MAK_05",
+   "group_id": "mak_05",
+   "caption": "MAK_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：MSM_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-msm_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MSM_01.jpg",
+   "asset_id": "MSM_01",
+   "group_id": "msm_01",
+   "caption": "MSM_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：MSM_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-msm_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MSM_02.jpg",
+   "asset_id": "MSM_02",
+   "group_id": "msm_02",
+   "caption": "MSM_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：MSM_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-msm_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/MSM_03.jpg",
+   "asset_id": "MSM_03",
+   "group_id": "msm_03",
+   "caption": "MSM_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：NAY_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-nay_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/NAY_01.jpg",
+   "asset_id": "NAY_01",
+   "group_id": "nay_01",
+   "caption": "NAY_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：NAY_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-nay_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/NAY_02.jpg",
+   "asset_id": "NAY_02",
+   "group_id": "nay_02",
+   "caption": "NAY_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：WAKI_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-waki_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/WAKI_01.jpg",
+   "asset_id": "WAKI_01",
+   "group_id": "waki_01",
+   "caption": "WAKI_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：WAKI_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-waki_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/WAKI_02.jpg",
+   "asset_id": "WAKI_02",
+   "group_id": "waki_02",
+   "caption": "WAKI_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：WAKI_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-waki_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/WAKI_03.jpg",
+   "asset_id": "WAKI_03",
+   "group_id": "waki_03",
+   "caption": "WAKI_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：WAKI_04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-waki_04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/083-Kanon/WAKI_04.jpg",
+   "asset_id": "WAKI_04",
+   "group_id": "waki_04",
+   "caption": "WAKI_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "Kanon"
+ "title": "Kanon",
+ "cover": "data/cg_assets/083-Kanon/cover.jpg"
 }

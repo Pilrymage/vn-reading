@@ -21,22 +21,27 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　序章"
+   "text": "第一部　序章",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "序章　SCENE 018–028　11 幕 / 229 段 / 3372 字"
+   "text": "【序章　SCENE 018–028　11 幕 / 229 段 / 3372 字】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "序章 11 幕：018 是开场独白（「起初，听到了一丝声响」→「将CD贴在胯部，我踏出了第一步」），019 是游戏第一个选择（走右／走左，走右即 001 幕的『蝴蝶效应』BAD END），025–028 被镇长追到海边、遇见凛音、「为什么，会知道我的名字」，「————我，是谁？」，029 才报出名字「……切那」。说话人仍是「？」「声音」「少女」，尚未具名。"
+   "text": "【序章 11 幕：018 是开场独白（「起初，听到了一丝声响」→「将CD贴在胯部，我踏出了第一步」），019 是游戏第一个选择（走右／走左，走右即 001 幕的『蝴蝶效应』BAD END），025–028 被镇长追到海边、遇见凛音、「为什么，会知道我的名字」，「————我，是谁？」，029 才报出名字「……切那」。说话人仍是「？」「声音」「少女」，尚未具名。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ iVW01.cLJ（SCENE 018）　122 段 / 1765 字　主名：？ 11／熊孩子A 5／熊孩子C 5"
+   "text": "【▸ iVW01.cLJ（SCENE 018）　122 段 / 1765 字　主名：？ 11／熊孩子A 5／熊孩子C 5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -651,7 +656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ mZa01I.fOM（SCENE 019）　13 段 / 286 字　主名：镇长 1"
+   "text": "【▸ mZa01I.fOM（SCENE 019）　13 段 / 286 字　主名：镇长 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -721,7 +727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Huv01_yrneZ.vec（SCENE 020）　3 段 / 39 字　主名：—"
+   "text": "【▸ Huv01_yrneZ.vec（SCENE 020）　3 段 / 39 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -741,7 +748,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Lyz01_Cvrid_1.xge（SCENE 021）　1 段 / 5 字　主名：—"
+   "text": "【▸ Lyz01_Cvrid_1.xge（SCENE 021）　1 段 / 5 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -751,7 +759,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ vij01_mfbSN_2.hQO（SCENE 022）　1 段 / 7 字　主名：—"
+   "text": "【▸ vij01_mfbSN_2.hQO（SCENE 022）　1 段 / 7 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -761,7 +770,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MzA01_Dwsjd_1.yhf（SCENE 023）　1 段 / 20 字　主名：—"
+   "text": "【▸ MzA01_Dwsjd_1.yhf（SCENE 023）　1 段 / 20 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -771,7 +781,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ eRS01_VOKBv_2.Qzx（SCENE 024）　1 段 / 19 字　主名：—"
+   "text": "【▸ eRS01_VOKBv_2.Qzx（SCENE 024）　1 段 / 19 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -781,7 +792,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Lyz01_pCue_1.yhf（SCENE 025）　23 段 / 298 字　主名：镇长 1"
+   "text": "【▸ Lyz01_pCue_1.yhf（SCENE 025）　23 段 / 298 字　主名：镇长 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -901,7 +913,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ kXY01_ObTC_1.XGE（SCENE 026）　52 段 / 767 字　主名：声音 4／镇长 4／少女 2"
+   "text": "【▸ kXY01_ObTC_1.XGE（SCENE 026）　52 段 / 767 字　主名：声音 4／镇长 4／少女 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1166,7 +1179,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ SFG01_wJBj_1.Fom（SCENE 027）　6 段 / 89 字　主名：—"
+   "text": "【▸ SFG01_wJBj_1.Fom（SCENE 027）　6 段 / 89 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1201,7 +1215,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cPQ01_GTLt_2.Pyw（SCENE 028）　6 段 / 77 字　主名：少女 1"
+   "text": "【▸ cPQ01_GTLt_2.Pyw（SCENE 028）　6 段 / 77 字　主名：少女 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1234,24 +1249,41 @@
    "text": "现在要逃离如今的处境，这才是最优先的事项。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　夏编　共通路线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　夏编　共通路线」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　夏编　共通路线"
+   "text": "第二部　夏编　共通路线",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "夏编　共通路线　SCENE 029–065　37 幕 / 6928 段 / 118021 字"
+   "text": "【夏编　共通路线　SCENE 029–065　37 幕 / 6928 段 / 118021 字】",
+   "anchor": "node-n_00012",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "夏編共通線：御原家（凛音／玖音）、伽藍堂紗羅、枢都夏蓮三条线共用的一段，攻略的■夏編ルート。37 幕，SEVE01–06 的选择全落在这一段里。"
+   "text": "【夏編共通線：御原家（凛音／玖音）、伽藍堂紗羅、枢都夏蓮三条线共用的一段，攻略的■夏編ルート。37 幕，SEVE01–06 的选择全落在这一段里。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ano01_erjR_3.nWU（SCENE 029）　252 段 / 4095 字　主名：凛音 52／切那 35／少女 12"
+   "text": "【▸ Ano01_erjR_3.nWU（SCENE 029）　252 段 / 4095 字　主名：凛音 52／切那 35／少女 12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2516,7 +2548,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ zmn01_dqiP_1.mVT（SCENE 030）　11 段 / 165 字　主名：切那 2"
+   "text": "【▸ zmn01_dqiP_1.mVT（SCENE 030）　11 段 / 165 字　主名：切那 2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2576,7 +2609,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ eRS01_IVNu_2.RAy（SCENE 031）　22 段 / 219 字　主名：切那 1"
+   "text": "【▸ eRS01_IVNu_2.RAy（SCENE 031）　22 段 / 219 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2691,7 +2725,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ sfg01_WjbI_3.fOM（SCENE 032）　11 段 / 160 字　主名：切那 1"
+   "text": "【▸ sfg01_WjbI_3.fOM（SCENE 032）　11 段 / 160 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2751,7 +2786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ REF01_vIAh_rDn.Clj（SCENE 033）　171 段 / 2852 字　主名：切那 37／凛音 31"
+   "text": "【▸ REF01_vIAh_rDn.Clj（SCENE 033）　171 段 / 2852 字　主名：切那 37／凛音 31】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3611,7 +3647,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Gtu02.Ajh（SCENE 034）　74 段 / 1048 字　主名：切那 18／凛音 9／男 3"
+   "text": "【▸ Gtu02.Ajh（SCENE 034）　74 段 / 1048 字　主名：切那 18／凛音 9／男 3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3986,7 +4023,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ kXY02G.dMK（SCENE 035）　234 段 / 3826 字　主名：凛音 41／切那 38／夏蓮 1"
+   "text": "【▸ kXY02G.dMK（SCENE 035）　234 段 / 3826 字　主名：凛音 41／切那 38／夏蓮 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5161,7 +5199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ xkl02_kYfb.mVT（SCENE 036）　118 段 / 2003 字　主名：切那 25／凛音 12"
+   "text": "【▸ xkl02_kYfb.mVT（SCENE 036）　118 段 / 2003 字　主名：切那 25／凛音 12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5756,7 +5795,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Fst02_jwoY_1.sbZ（SCENE 037）　399 段 / 6607 字　主名：切那 77／凛音 59／纱罗 54"
+   "text": "【▸ Fst02_jwoY_1.sbZ（SCENE 037）　399 段 / 6607 字　主名：切那 77／凛音 59／纱罗 54】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7756,7 +7796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UHI02_yLDm_1.Hqo（SCENE 038）　5 段 / 62 字　主名：—"
+   "text": "【▸ UHI02_yLDm_1.Hqo（SCENE 038）　5 段 / 62 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7786,7 +7827,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ SFG02_wJBk_2.Fom（SCENE 039）　5 段 / 52 字　主名：—"
+   "text": "【▸ SFG02_wJBk_2.Fom（SCENE 039）　5 段 / 52 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7816,7 +7858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ VIJ02_zMEn_3.Irp（SCENE 040）　5 段 / 53 字　主名：—"
+   "text": "【▸ VIJ02_zMEn_3.Irp（SCENE 040）　5 段 / 53 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7846,7 +7889,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ nab02_ReWF_NZJ.YHF（SCENE 041）　345 段 / 6100 字　主名：切那 74／夏莲 74／凛音 36"
+   "text": "【▸ nab02_ReWF_NZJ.YHF（SCENE 041）　345 段 / 6100 字　主名：切那 74／夏莲 74／凛音 36】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9576,7 +9620,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ REF02_vIAi_1.Enl（SCENE 042）　25 段 / 411 字　主名：切那 4"
+   "text": "【▸ REF02_vIAi_1.Enl（SCENE 042）　25 段 / 411 字　主名：切那 4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9706,7 +9751,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ jWX03.dMK（SCENE 043）　61 段 / 998 字　主名：切那 7"
+   "text": "【▸ jWX03.dMK（SCENE 043）　61 段 / 998 字　主名：切那 7】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10016,7 +10062,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Dqr03Z.wfd（SCENE 044）　547 段 / 10287 字　主名：切那 123／玖音 105／巡警 19"
+   "text": "【▸ Dqr03Z.wfd（SCENE 044）　547 段 / 10287 字　主名：切那 123／玖音 105／巡警 19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12756,7 +12803,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ SFG03_FtAw.Hqo（SCENE 045）　357 段 / 6060 字　主名：切那 68／夏莲 67／纱罗 52"
+   "text": "【▸ SFG03_FtAw.Hqo（SCENE 045）　357 段 / 6060 字　主名：切那 68／夏莲 67／纱罗 52】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14546,7 +14594,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ fST03_JWOy_1.SBz（SCENE 046）　11 段 / 169 字　主名：切那 5"
+   "text": "【▸ fST03_JWOy_1.SBz（SCENE 046）　11 段 / 169 字　主名：切那 5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14606,7 +14655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ivw03_mzrb_2.vec（SCENE 047）　8 段 / 158 字　主名：切那 3"
+   "text": "【▸ Ivw03_mzrb_2.vec（SCENE 047）　8 段 / 158 字　主名：切那 3】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14651,7 +14701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ fST03_JWOy_FRB.Qzx（SCENE 048）　228 段 / 4339 字　主名：切那 37／纱罗 19／凛音 9"
+   "text": "【▸ fST03_JWOy_FRB.Qzx（SCENE 048）　228 段 / 4339 字　主名：切那 37／纱罗 19／凛音 9】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15796,7 +15847,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Fst03_jwoX_frb.qZX（SCENE 049）　373 段 / 6604 字　主名：夏莲 102／切那 97／凛音 19"
+   "text": "【▸ Fst03_jwoX_frb.qZX（SCENE 049）　373 段 / 6604 字　主名：夏莲 102／切那 97／凛音 19】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17666,7 +17718,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ uhi03_YldL_1.hQO（SCENE 050）　8 段 / 129 字　主名：玖音 2／切那 1"
+   "text": "【▸ uhi03_YldL_1.hQO（SCENE 050）　8 段 / 129 字　主名：玖音 2／切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17711,7 +17764,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Cpq03_gtlT_2.pYW（SCENE 051）　9 段 / 184 字　主名：玖音 3／切那 2"
+   "text": "【▸ Cpq03_gtlT_2.pYW（SCENE 051）　9 段 / 184 字　主名：玖音 3／切那 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17761,7 +17815,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Dqr03_humU_dpZ.oXV（SCENE 052）　279 段 / 4572 字　主名：切那 60／凛音 51／玖音 27"
+   "text": "【▸ Dqr03_humU_dpZ.oXV（SCENE 052）　279 段 / 4572 字　主名：切那 60／凛音 51／玖音 27】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19161,7 +19216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ zmn04.tca（SCENE 053）　422 段 / 6870 字　主名：切那 83／纱罗 74／夏莲 56"
+   "text": "【▸ zmn04.tca（SCENE 053）　422 段 / 6870 字　主名：切那 83／纱罗 74／夏莲 56】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21276,7 +21332,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ gTU04C.ZIG（SCENE 054）　506 段 / 9393 字　主名：纱罗 99／切那 91／夏莲 68"
+   "text": "【▸ gTU04C.ZIG（SCENE 054）　506 段 / 9393 字　主名：纱罗 99／切那 91／夏莲 68】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23811,7 +23868,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Kxy04_oBtd_1.xge（SCENE 055）　195 段 / 3285 字　主名：切那 52／凛音 30／玖音 15"
+   "text": "【▸ Kxy04_oBtd_1.xge（SCENE 055）　195 段 / 3285 字　主名：切那 52／凛音 30／玖音 15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24791,7 +24849,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ YLM05.SBz（SCENE 056）　325 段 / 5009 字　主名：切那 68／夏莲 46／纱罗 27"
+   "text": "【▸ YLM05.SBz（SCENE 056）　325 段 / 5009 字　主名：切那 68／夏莲 46／纱罗 27】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26421,7 +26480,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ers05_ivnX_1.raY（SCENE 057）　212 段 / 3210 字　主名：切那 43／纱罗 24／夏莲 17"
+   "text": "【▸ Ers05_ivnX_1.raY（SCENE 057）　212 段 / 3210 字　主名：切那 43／纱罗 24／夏莲 17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27486,7 +27546,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ooebTfi2_fVeWfN.Ajh（SCENE 058）　246 段 / 4009 字　主名：切那 52／夏莲 37／桃香 24"
+   "text": "【▸ ooebTfi2_fVeWfN.Ajh（SCENE 058）　246 段 / 4009 字　主名：切那 52／夏莲 37／桃香 24】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28721,7 +28782,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ooebTfi2_fVeVXR.Ajh（SCENE 059）　350 段 / 7480 字　主名：切那 68／凛音 41／玖音 29"
+   "text": "【▸ ooebTfi2_fVeVXR.Ajh（SCENE 059）　350 段 / 7480 字　主名：切那 68／凛音 41／玖音 29】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30476,7 +30538,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UUKHzLO2_LBKuLt.gPN（SCENE 060）　128 段 / 2183 字　主名：切那 26／纱罗 23／声音 1"
+   "text": "【▸ UUKHzLO2_LBKuLt.gPN（SCENE 060）　128 段 / 2183 字　主名：切那 26／纱罗 23／声音 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31121,7 +31184,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ eeURJVY3_VLU.tca（SCENE 061）　50 段 / 533 字　主名：切那 11／女孩 2"
+   "text": "【▸ eeURJVY3_VLU.tca（SCENE 061）　50 段 / 533 字　主名：切那 11／女孩 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31376,7 +31440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ffVSKWZ_XNWOXF.sbZ（SCENE 062）　436 段 / 7405 字　主名：夏莲 88／切那 74／桃香 35"
+   "text": "【▸ ffVSKWZ_XNWOXF.sbZ（SCENE 062）　436 段 / 7405 字　主名：夏莲 88／切那 74／桃香 35】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33561,7 +33626,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ XXNKCOR_PFOFHB.kTR（SCENE 063）　441 段 / 6588 字　主名：凛音 127／切那 88"
+   "text": "【▸ XXNKCOR_PFOFHB.kTR（SCENE 063）　441 段 / 6588 字　主名：凛音 127／切那 88】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35771,7 +35837,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ wwmjbnq_oenTga.Jsq（SCENE 064）　46 段 / 673 字　主名：Setsuna 8／女孩 1／凛音 1"
+   "text": "【▸ wwmjbnq_oenTga.Jsq（SCENE 064）　46 段 / 673 字　主名：Setsuna 8／女孩 1／凛音 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36006,7 +36073,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ zIq01.Bki（SCENE 065）　13 段 / 230 字　主名：切那 2／夏莲 1"
+   "text": "【▸ zIq01.Bki（SCENE 065）　13 段 / 230 字　主名：切那 2／夏莲 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36074,24 +36142,41 @@
    "text": "我——能否定『现在』吗？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　夏莲线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　夏莲线」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　夏莲线"
+   "text": "第三部　夏莲线",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "夏莲线　SCENE 066–107　42 幕 / 5876 段 / 101112 字"
+   "text": "【夏莲线　SCENE 066–107　42 幕 / 5876 段 / 101112 字】",
+   "anchor": "node-n_00049",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "■夏蓮ルート（END『夏蓮』）。42 幕：夏蓮为第一说话人（每幕 86–141 句），含 074–104 那批 1–7 句的选择微场景（「——因为我喜欢你／迷上你了／爱上你了」），以及 072 巡警 173 句的镇上骚动段。"
+   "text": "【■夏蓮ルート（END『夏蓮』）。42 幕：夏蓮为第一说话人（每幕 86–141 句），含 074–104 那批 1–7 句的选择微场景（「——因为我喜欢你／迷上你了／爱上你了」），以及 072 巡警 173 句的镇上骚动段。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ zIq01_lyqa_1.udb（SCENE 066）　688 段 / 11894 字　主名：切那 168／夏莲 138／纱罗 19"
+   "text": "【▸ zIq01_lyqa_1.udb（SCENE 066）　688 段 / 11894 字　主名：切那 168／夏莲 138／纱罗 19】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39536,7 +39621,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ luc02.nWU（SCENE 067）　440 段 / 7684 字　主名：切那 110／夏莲 87／玖音 28"
+   "text": "【▸ luc02.nWU（SCENE 067）　440 段 / 7684 字　主名：切那 110／夏莲 87／玖音 28】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41741,7 +41827,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ tCk02X.udb（SCENE 068）　721 段 / 14120 字　主名：切那 202／夏莲 141／纱罗 47"
+   "text": "【▸ tCk02X.udb（SCENE 068）　721 段 / 14120 字　主名：切那 202／夏莲 141／纱罗 47】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45351,7 +45438,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PYG03.RAy（SCENE 069）　369 段 / 6765 字　主名：切那 115／夏莲 94／？ 2"
+   "text": "【▸ PYG03.RAy（SCENE 069）　369 段 / 6765 字　主名：切那 115／夏莲 94／？ 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47201,7 +47289,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ VeM03z.WFD（SCENE 070）　579 段 / 9297 字　主名：夏莲 130／切那 130／纱罗 85"
+   "text": "【▸ VeM03z.WFD（SCENE 070）　579 段 / 9297 字　主名：夏莲 130／切那 130／纱罗 85】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50101,7 +50190,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ sBj04.udb（SCENE 071）　340 段 / 5387 字　主名：切那 60／凛音 47／夏莲 43"
+   "text": "【▸ sBj04.udb（SCENE 071）　340 段 / 5387 字　主名：切那 60／凛音 47／夏莲 43】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51806,7 +51896,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ foW04J.gPN（SCENE 072）　685 段 / 11838 字　主名：巡警 173／切那 163／凛音 27"
+   "text": "【▸ foW04J.gPN（SCENE 072）　685 段 / 11838 字　主名：巡警 173／切那 163／凛音 27】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55236,7 +55327,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ OXF05.Qzx（SCENE 073）　173 段 / 2630 字　主名：切那 32／凛音 11／夏莲 4"
+   "text": "【▸ OXF05.Qzx（SCENE 073）　173 段 / 2630 字　主名：切那 32／凛音 11／夏莲 4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56106,7 +56198,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BKs05_nAsc_1.wfd（SCENE 074）　1 段 / 5 字　主名：切那 1"
+   "text": "【▸ BKs05_nAsc_1.wfd（SCENE 074）　1 段 / 5 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56116,7 +56209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ rAi05_dqiS_2.mVT（SCENE 075）　1 段 / 6 字　主名：切那 1"
+   "text": "【▸ rAi05_dqiS_2.mVT（SCENE 075）　1 段 / 6 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56126,7 +56220,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ FOw05_rEwg_3.Ajh（SCENE 076）　1 段 / 6 字　主名：切那 1"
+   "text": "【▸ FOw05_rEwg_3.Ajh（SCENE 076）　1 段 / 6 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56136,7 +56231,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ nwe05_ZmeO_VhR.gPN（SCENE 077）　1 段 / 7 字　主名：夏莲 1"
+   "text": "【▸ nwe05_ZmeO_VhR.gPN（SCENE 077）　1 段 / 7 字　主名：夏莲 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56146,7 +56242,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CLt05_oBtcc_1.wfd（SCENE 078）　1 段 / 11 字　主名：切那 1"
+   "text": "【▸ CLt05_oBtcc_1.wfd（SCENE 078）　1 段 / 11 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56156,7 +56253,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ vEm05_humVV_2.pYW（SCENE 079）　1 段 / 11 字　主名：切那 1"
+   "text": "【▸ vEm05_humVV_2.pYW（SCENE 079）　1 段 / 11 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56166,7 +56264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ bkS05_NaSBB_3.VEC（SCENE 080）　1 段 / 11 字　主名：切那 1"
+   "text": "【▸ bkS05_NaSBB_3.VEC（SCENE 080）　1 段 / 11 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56176,7 +56275,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ hqY05_TgYHH_OaK.ZIG（SCENE 081）　12 段 / 202 字　主名：切那 5／夏莲 1"
+   "text": "【▸ hqY05_TgYHH_OaK.ZIG（SCENE 081）　12 段 / 202 字　主名：切那 5／夏莲 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56241,7 +56341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ jsa05_ViaJI_1.dMK（SCENE 082）　1 段 / 12 字　主名：切那 1"
+   "text": "【▸ jsa05_ViaJI_1.dMK（SCENE 082）　1 段 / 12 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56251,7 +56352,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ YhP05_KXPyx_2.SBz（SCENE 083）　1 段 / 11 字　主名：切那 1"
+   "text": "【▸ YhP05_KXPyx_2.SBz（SCENE 083）　1 段 / 11 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56261,7 +56363,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ENv05_qDved_3.yhf（SCENE 084）　1 段 / 11 字　主名：切那 1"
+   "text": "【▸ ENv05_qDved_3.yhf（SCENE 084）　1 段 / 11 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56271,7 +56374,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ mvd05_YldML_TfP.eNL（SCENE 085）　14 段 / 224 字　主名：切那 5／夏莲 1"
+   "text": "【▸ mvd05_YldML_TfP.eNL（SCENE 085）　14 段 / 224 字　主名：切那 5／夏莲 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56346,7 +56450,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ rAi05_dqiRP_1.lUS（SCENE 086）　1 段 / 12 字　主名：切那 1"
+   "text": "【▸ rAi05_dqiRP_1.lUS（SCENE 086）　1 段 / 12 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56356,7 +56461,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ rAi05_dqiRP_2.lUS（SCENE 087）　1 段 / 11 字　主名：切那 1"
+   "text": "【▸ rAi05_dqiRP_2.lUS（SCENE 087）　1 段 / 11 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56366,7 +56472,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CLt05_oBtca_3.wfd（SCENE 088）　1 段 / 11 字　主名：切那 1"
+   "text": "【▸ CLt05_oBtca_3.wfd（SCENE 088）　1 段 / 11 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56376,7 +56483,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UdL05_GTLus_BNx.Mvt（SCENE 089）　10 段 / 176 字　主名：切那 3／夏莲 1"
+   "text": "【▸ UdL05_GTLus_BNx.Mvt（SCENE 089）　10 段 / 176 字　主名：切那 3／夏莲 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56431,7 +56539,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ QZH05_CPHq_p.Lus（SCENE 090）　17 段 / 264 字　主名：夏莲 7／切那 4"
+   "text": "【▸ QZH05_CPHq_p.Lus（SCENE 090）　17 段 / 264 字　主名：夏莲 7／切那 4】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56521,7 +56630,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ktb05_WjbK_I.fOM（SCENE 091）　30 段 / 467 字　主名：夏莲 10／切那 6"
+   "text": "【▸ ktb05_WjbK_I.fOM（SCENE 091）　30 段 / 467 字　主名：夏莲 10／切那 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56676,7 +56786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ foW05_ReWF_C.aJH（SCENE 092）　31 段 / 473 字　主名：切那 9／夏莲 6"
+   "text": "【▸ foW05_ReWF_C.aJH（SCENE 092）　31 段 / 473 字　主名：切那 9／夏莲 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56836,7 +56947,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ tCk05_fskST_1.nWU（SCENE 093）　5 段 / 77 字　主名：切那 1"
+   "text": "【▸ tCk05_fskST_1.nWU（SCENE 093）　5 段 / 77 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56866,7 +56978,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ IRz05_uHzhi_2.Clj（SCENE 094）　6 段 / 108 字　主名：切那 1"
+   "text": "【▸ IRz05_uHzhi_2.Clj（SCENE 094）　6 段 / 108 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56901,7 +57014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ clT05_ObTBC_3.WFD（SCENE 095）　6 段 / 126 字　主名：切那 1"
+   "text": "【▸ clT05_ObTBC_3.WFD（SCENE 095）　6 段 / 126 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56936,7 +57050,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ LUC05_xKCkk_1.Fom（SCENE 096）　7 段 / 111 字　主名：切那 1"
+   "text": "【▸ LUC05_xKCkk_1.Fom（SCENE 096）　7 段 / 111 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56976,7 +57091,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ vEm05_humUU_2.pYW（SCENE 097）　7 段 / 119 字　主名：切那 1"
+   "text": "【▸ vEm05_humUU_2.pYW（SCENE 097）　7 段 / 119 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57016,7 +57132,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ clT05_ObTBB_3.WFD（SCENE 098）　6 段 / 126 字　主名：切那 1"
+   "text": "【▸ clT05_ObTBB_3.WFD（SCENE 098）　6 段 / 126 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57051,7 +57168,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ uDl05_gtlTS_1.oXV（SCENE 099）　7 段 / 92 字　主名：切那 1"
+   "text": "【▸ uDl05_gtlTS_1.oXV（SCENE 099）　7 段 / 92 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57091,7 +57209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ TcK05_FSKsr_2.Nwu（SCENE 100）　7 段 / 123 字　主名：切那 1"
+   "text": "【▸ TcK05_FSKsr_2.Nwu（SCENE 100）　7 段 / 123 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57131,7 +57250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ JSA05_vIAih_3.Dmk（SCENE 101）　6 段 / 102 字　主名：切那 1"
+   "text": "【▸ JSA05_vIAih_3.Dmk（SCENE 101）　6 段 / 102 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57166,7 +57286,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ pyg05_bogO_XjT.iRP（SCENE 102）　53 段 / 856 字　主名：夏莲 10／切那 5"
+   "text": "【▸ pyg05_bogO_XjT.iRP（SCENE 102）　53 段 / 856 字　主名：夏莲 10／切那 5】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57436,7 +57557,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ xGo05_jwoV_1.sbZ（SCENE 103）　41 段 / 559 字　主名：切那 7／夏莲 6"
+   "text": "【▸ xGo05_jwoV_1.sbZ（SCENE 103）　41 段 / 559 字　主名：切那 7／夏莲 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57646,7 +57768,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ KTB05_wJBi_sEo.Dmk（SCENE 104）　18 段 / 371 字　主名：镇长 6／夏莲 5"
+   "text": "【▸ KTB05_wJBi_sEo.Dmk（SCENE 104）　18 段 / 371 字　主名：镇长 6／夏莲 5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57741,7 +57864,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ENv05_qDvc_myi2.wfd（SCENE 105）　523 段 / 9006 字　主名：切那 123／夏莲 58／凛音 58"
+   "text": "【▸ ENv05_qDvc_myi2.wfd（SCENE 105）　523 段 / 9006 字　主名：切那 123／夏莲 58／凛音 58】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60361,7 +60485,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ktb06.mVT（SCENE 106）　681 段 / 11332 字　主名：切那 148／夏莲 96／巡警 41"
+   "text": "【▸ ktb06.mVT（SCENE 106）　681 段 / 11332 字　主名：切那 148／夏莲 96／巡警 41】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63771,7 +63896,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ NWE07.Pyw（SCENE 107）　381 段 / 6458 字　主名：切那 67／巡警 52／夏莲 49"
+   "text": "【▸ NWE07.Pyw（SCENE 107）　381 段 / 6458 字　主名：切那 67／巡警 52／夏莲 49】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65679,24 +65805,41 @@
    "text": "——曾几何时，两人共同宣誓的未来。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　纱罗线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　纱罗线」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　纱罗线"
+   "text": "第四部　纱罗线",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "纱罗线　SCENE 146–163　18 幕 / 6338 段 / 98343 字"
+   "text": "【纱罗线　SCENE 146–163　18 幕 / 6338 段 / 98343 字】",
+   "anchor": "node-n_00091",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "■紗羅ルート（END『紗羅』）。18 幕：紗羅 47–172 句/幕，末段与 万里爱（＝雨兰）在 162 幕交叉，收在 163 幕「因为相信着——所以我们才在这里」。"
+   "text": "【■紗羅ルート（END『紗羅』）。18 幕：紗羅 47–172 句/幕，末段与 万里爱（＝雨兰）在 162 幕交叉，收在 163 幕「因为相信着——所以我们才在这里」。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ kBj01.udb（SCENE 146）　631 段 / 9635 字　主名：切那 140／纱罗 107／夏莲 81"
+   "text": "【▸ kBj01.udb（SCENE 146）　631 段 / 9635 字　主名：切那 140／纱罗 107／夏莲 81】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68856,7 +68999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ tKs01f.Clj（SCENE 147）　631 段 / 9017 字　主名：纱罗 172／切那 147／凛音 12"
+   "text": "【▸ tKs01f.Clj（SCENE 147）　631 段 / 9017 字　主名：纱罗 172／切那 147／凛音 12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72016,7 +72160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ hyg02.raY（SCENE 148）　740 段 / 11340 字　主名：切那 152／纱罗 125／巡警 44"
+   "text": "【▸ hyg02.raY（SCENE 148）　740 段 / 11340 字　主名：切那 152／纱罗 125／巡警 44】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75721,7 +75866,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ZqY02_TgYI_1.cLJ（SCENE 149）　155 段 / 2270 字　主名：凛音 34／切那 28／纱罗 11"
+   "text": "【▸ ZqY02_TgYI_1.cLJ（SCENE 149）　155 段 / 2270 字　主名：凛音 34／切那 28／纱罗 11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76501,7 +76647,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ arZ03.kTR（SCENE 150）　586 段 / 9203 字　主名：纱罗 130／切那 126／夏莲 41"
+   "text": "【▸ arZ03.kTR（SCENE 150）　586 段 / 9203 字　主名：纱罗 130／切那 126／夏莲 41】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79436,7 +79583,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ qHp03c.zig（SCENE 151）　426 段 / 6453 字　主名：纱罗 100／切那 90／鱼屋 1"
+   "text": "【▸ qHp03c.zig（SCENE 151）　426 段 / 6453 字　主名：纱罗 100／切那 90／鱼屋 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81571,7 +81719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CTB03_wJBl_1.Fom（SCENE 152）　281 段 / 5030 字　主名：纱罗 51／切那 37"
+   "text": "【▸ CTB03_wJBl_1.Fom（SCENE 152）　281 段 / 5030 字　主名：纱罗 51／切那 37】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -82981,7 +83130,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ XoW03_ReWF_1.aJH（SCENE 153）　281 段 / 4488 字　主名：切那 58／纱罗 47／森须 28"
+   "text": "【▸ XoW03_ReWF_1.aJH（SCENE 153）　281 段 / 4488 字　主名：切那 58／纱罗 47／森须 28】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84391,7 +84541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UlT04.eNL（SCENE 154）　590 段 / 9872 字　主名：夏莲 125／切那 94／纱罗 80"
+   "text": "【▸ UlT04.eNL（SCENE 154）　590 段 / 9872 字　主名：夏莲 125／切那 94／纱罗 80】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87346,7 +87497,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ arZ05.kTR（SCENE 155）　177 段 / 2850 字　主名：巡警 42／切那 40／凛音 13"
+   "text": "【▸ arZ05.kTR（SCENE 155）　177 段 / 2850 字　主名：巡警 42／切那 40／凛音 13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88236,7 +88388,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ qHp05_kxpZ_1.tca（SCENE 156）　103 段 / 1780 字　主名：巡警 28／切那 20／纱罗 6"
+   "text": "【▸ qHp05_kxpZ_1.tca（SCENE 156）　103 段 / 1780 字　主名：巡警 28／切那 20／纱罗 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88756,7 +88909,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ GXF05_ANFp_wIs.Hqo（SCENE 157）　86 段 / 1179 字　主名：纱罗 26／切那 16"
+   "text": "【▸ GXF05_ANFp_wIs.Hqo（SCENE 157）　86 段 / 1179 字　主名：纱罗 26／切那 16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89191,7 +89345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ zQy05_tGyi_pBl2.zig（SCENE 158）　453 段 / 7047 字　主名：纱罗 123／切那 87／巡警 5"
+   "text": "【▸ zQy05_tGyi_pBl2.zig（SCENE 158）　453 段 / 7047 字　主名：纱罗 123／切那 87／巡警 5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91461,7 +91616,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BSA05_vIAj_1.Enl（SCENE 159）　284 段 / 4008 字　主名：切那 57／纱罗 29／夏莲 17"
+   "text": "【▸ BSA05_vIAj_1.Enl（SCENE 159）　284 段 / 4008 字　主名：切那 57／纱罗 29／夏莲 17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92886,7 +93042,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ WnV05_QdVD_MYI.XGE（SCENE 160）　64 段 / 950 字　主名：纱罗 24／切那 4"
+   "text": "【▸ WnV05_QdVD_MYI.XGE（SCENE 160）　64 段 / 950 字　主名：纱罗 24／切那 4】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93211,7 +93368,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ qHp05_kxpW_1.tca（SCENE 161）　173 段 / 2315 字　主名：切那 45／纱罗 25／切那＆纱罗 1"
+   "text": "【▸ qHp05_kxpW_1.tca（SCENE 161）　173 段 / 2315 字　主名：切那 45／纱罗 25／切那＆纱罗 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94081,7 +94239,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ lCk06.vec（SCENE 162）　587 段 / 9476 字　主名：切那 124／雨兰 117／万里爱 43"
+   "text": "【▸ lCk06.vec（SCENE 162）　587 段 / 9476 字　主名：切那 124／雨兰 117／万里爱 43】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97021,7 +97180,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DUC06_xKCm_1.Gpn（SCENE 163）　90 段 / 1430 字　主名：切那 23／纱罗 23"
+   "text": "【▸ DUC06_xKCm_1.Gpn（SCENE 163）　90 段 / 1430 字　主名：切那 23／纱罗 23】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97474,24 +97634,41 @@
    "text": "因为相信着——所以我们才在这里。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　凛音线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　凛音线」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　凛音线"
+   "text": "第五部　凛音线",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "凛音线　SCENE 108–142　35 幕 / 7044 段 / 118306 字"
+   "text": "【凛音线　SCENE 108–142　35 幕 / 7044 段 / 118306 字】",
+   "anchor": "node-n_00109",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "■凛音ルート（攻略要求先通关夏蓮／紗羅）。35 幕：凛音 122–294 句/幕，140 幕为收束；141–142 是巡警视角的尾声（「我被发现已经是两天后的事情了」→「纯白所覆盖」）。该线通关后标题画面变为 NEVER ISLAND。"
+   "text": "【■凛音ルート（攻略要求先通关夏蓮／紗羅）。35 幕：凛音 122–294 句/幕，140 幕为收束；141–142 是巡警视角的尾声（「我被发现已经是两天后的事情了」→「纯白所覆盖」）。该线通关后标题画面变为 NEVER ISLAND。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ FHB01.Irp（SCENE 108）　371 段 / 6123 字　主名：切那 49／凛音 43／纱罗 41"
+   "text": "【▸ FHB01.Irp（SCENE 108）　371 段 / 6123 字　主名：切那 49／凛音 43／纱罗 41】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99351,7 +99528,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ prl01U.raY（SCENE 109）　517 段 / 9078 字　主名：凛音 164／切那 55／巡警 54"
+   "text": "【▸ prl01U.raY（SCENE 109）　517 段 / 9078 字　主名：凛音 164／切那 55／巡警 54】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101941,7 +102119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ wys01_jwoY_1.sbZ（SCENE 110）　22 段 / 378 字　主名：凛音 5／切那 1"
+   "text": "【▸ wys01_jwoY_1.sbZ（SCENE 110）　22 段 / 378 字　主名：凛音 5／切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102056,7 +102235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ qsm01_dqiS_2.mVT（SCENE 111）　22 段 / 257 字　主名：凛音 6／切那 1"
+   "text": "【▸ qsm01_dqiS_2.mVT（SCENE 111）　22 段 / 257 字　主名：凛音 6／切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102171,7 +102351,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ QSM01_DQIs_zLv.Ktr（SCENE 112）　50 段 / 805 字　主名：切那 8／凛音 6"
+   "text": "【▸ QSM01_DQIs_zLv.Ktr（SCENE 112）　50 段 / 805 字　主名：切那 8／凛音 6】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102426,7 +102607,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ oqk02.raY（SCENE 113）　187 段 / 3169 字　主名：切那 45／凛音 39／？ 1"
+   "text": "【▸ oqk02.raY（SCENE 113）　187 段 / 3169 字　主名：切那 45／凛音 39／？ 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103366,7 +103548,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ tvp02Y.vec（SCENE 114）　730 段 / 12400 字　主名：凛音 294／切那 73／夏莲 1"
+   "text": "【▸ tvp02Y.vec（SCENE 114）　730 段 / 12400 字　主名：凛音 294／切那 73／夏莲 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107021,7 +107204,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ zBv02_zsofa_1.udb（SCENE 115）　1 段 / 12 字　主名：凛音 1"
+   "text": "【▸ zBv02_zsofa_1.udb（SCENE 115）　1 段 / 12 字　主名：凛音 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -107031,7 +107215,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ yAu02_yrneZ_2.tca（SCENE 116）　1 段 / 15 字　主名：凛音 1"
+   "text": "【▸ yAu02_yrneZ_2.tca（SCENE 116）　1 段 / 15 字　主名：凛音 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -107041,7 +107226,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MOI02_MFBsn_uGq.Fom（SCENE 117）　80 段 / 1264 字　主名：夏莲 23／切那 21"
+   "text": "【▸ MOI02_MFBsn_uGq.Fom（SCENE 117）　80 段 / 1264 字　主名：夏莲 23／切那 21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107446,7 +107632,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ yAu02_lyqa_1.udb（SCENE 118）　2 段 / 34 字　主名：—"
+   "text": "【▸ yAu02_lyqa_1.udb（SCENE 118）　2 段 / 34 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107461,7 +107648,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ acW02_NaSC_2.WFD（SCENE 119）　3 段 / 45 字　主名：—"
+   "text": "【▸ acW02_NaSC_2.WFD（SCENE 119）　3 段 / 45 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107481,7 +107669,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ kmg02_XkcM_3.gPN（SCENE 120）　3 段 / 47 字　主名：—"
+   "text": "【▸ kmg02_XkcM_3.gPN（SCENE 120）　3 段 / 47 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107501,7 +107690,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ suo02_fskU_bnX.mVT（SCENE 121）　256 段 / 4633 字　主名：切那 57／纱罗 50／夏莲 44"
+   "text": "【▸ suo02_fskU_bnX.mVT（SCENE 121）　256 段 / 4633 字　主名：切那 57／纱罗 50／夏莲 44】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108786,7 +108976,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ kmg03.nWU（SCENE 122）　554 段 / 8721 字　主名：切那 130／凛音 118／夏莲 74"
+   "text": "【▸ kmg03.nWU（SCENE 122）　554 段 / 8721 字　主名：切那 130／凛音 118／夏莲 74】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111561,7 +111752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ tvp03_gtlV_1.pYW（SCENE 123）　20 段 / 296 字　主名：凛音 7／切那 6／老婆 1"
+   "text": "【▸ tvp03_gtlV_1.pYW（SCENE 123）　20 段 / 296 字　主名：凛音 7／切那 6／老婆 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111666,7 +111858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ npj03_anfP_2.jSQ（SCENE 124）　14 段 / 182 字　主名：切那 5／老婆婆 3"
+   "text": "【▸ npj03_anfP_2.jSQ（SCENE 124）　14 段 / 182 字　主名：切那 5／老婆婆 3】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111741,7 +111934,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ LNH03_yLDn_3.Hqo（SCENE 125）　7 段 / 98 字　主名：切那 3／凛音 2"
+   "text": "【▸ LNH03_yLDn_3.Hqo（SCENE 125）　7 段 / 98 字　主名：切那 3／凛音 2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111781,7 +111975,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ wys03_jwoY_frb.qZX（SCENE 126）　232 段 / 4150 字　主名：切那 55／巡警 44／凛音 32"
+   "text": "【▸ wys03_jwoY_frb.qZX（SCENE 126）　232 段 / 4150 字　主名：切那 55／巡警 44／凛音 32】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112946,7 +113141,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ uwq03_humV_1.qZX（SCENE 127）　9 段 / 168 字　主名：切那 2／巡警 1"
+   "text": "【▸ uwq03_humV_1.qZX（SCENE 127）　9 段 / 168 字　主名：切那 2／巡警 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112996,7 +113192,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ zBv03_mzra_2.vec（SCENE 128）　11 段 / 220 字　主名：切那 3／巡警 3"
+   "text": "【▸ zBv03_mzra_2.vec（SCENE 128）　11 段 / 220 字　主名：切那 3／巡警 3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113056,7 +113253,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ VXR03_IVNw_EQA.Pyw（SCENE 129）　92 段 / 1520 字　主名：巡警 18／切那 17／凛音 4"
+   "text": "【▸ VXR03_IVNw_EQA.Pyw（SCENE 129）　92 段 / 1520 字　主名：巡警 18／切那 17／凛音 4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113521,7 +113719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ lnh03_YldL_UgQ.fOM（SCENE 130）　622 段 / 10485 字　主名：切那 138／凛音 109／纱罗 78"
+   "text": "【▸ lnh03_YldL_UgQ.fOM（SCENE 130）　622 段 / 10485 字　主名：切那 138／凛音 109／纱罗 78】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116636,7 +116835,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ xzt04.Ajh（SCENE 131）　288 段 / 4819 字　主名：切那 65／纱罗 53／凛音 31"
+   "text": "【▸ xzt04.Ajh（SCENE 131）　288 段 / 4819 字　主名：切那 65／纱罗 53／凛音 31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118081,7 +118281,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ rtn04W.tca（SCENE 132）　648 段 / 10600 字　主名：切那 133／夏莲 53／雨兰 49"
+   "text": "【▸ rtn04W.tca（SCENE 132）　648 段 / 10600 字　主名：切那 133／夏莲 53／雨兰 49】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121326,7 +121527,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ FHB04_sFxh_1.Bki（SCENE 133）　3 段 / 41 字　主名：—"
+   "text": "【▸ FHB04_sFxh_1.Bki（SCENE 133）　3 段 / 41 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121346,7 +121548,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ tvp04_gtlV_2.pYW（SCENE 134）　3 段 / 77 字　主名：—"
+   "text": "【▸ tvp04_gtlV_2.pYW（SCENE 134）　3 段 / 77 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121366,7 +121569,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ uwq04_humW_3.qZX（SCENE 135）　3 段 / 62 字　主名：—"
+   "text": "【▸ uwq04_humW_3.qZX（SCENE 135）　3 段 / 62 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121386,7 +121590,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ BDx04_oBtd_kwg.vec（SCENE 136）　62 段 / 1162 字　主名：纱罗 24／切那 12"
+   "text": "【▸ BDx04_oBtd_kwg.vec（SCENE 136）　62 段 / 1162 字　主名：纱罗 24／切那 12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121701,7 +121906,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ gic04_TgYH_1.cLJ（SCENE 137）　5 段 / 124 字　主名：切那 3／纱罗 2"
+   "text": "【▸ gic04_TgYH_1.cLJ（SCENE 137）　5 段 / 124 字　主名：切那 3／纱罗 2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121731,7 +121937,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ OQK04_BOGp_2.Ktr（SCENE 138）　4 段 / 57 字　主名：切那 2／纱罗 2"
+   "text": "【▸ OQK04_BOGp_2.Ktr（SCENE 138）　4 段 / 57 字　主名：切那 2／纱罗 2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121756,7 +121963,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DFz04_qDve_myi.xge（SCENE 139）　271 段 / 5204 字　主名：纱罗 67／凛音 51／切那 28"
+   "text": "【▸ DFz04_qDve_myi.xge（SCENE 139）　271 段 / 5204 字　主名：纱罗 67／凛音 51／切那 28】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123116,7 +123324,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ rtn05.udb（SCENE 140）　1010 段 / 15054 字　主名：凛音 254／切那 192／？ 11"
+   "text": "【▸ rtn05.udb（SCENE 140）　1010 段 / 15054 字　主名：凛音 254／切那 192／？ 11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128171,7 +128380,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ wys06.zig（SCENE 141）　424 段 / 7646 字　主名：桃香 73／切那 41／玖音 39"
+   "text": "【▸ wys06.zig（SCENE 141）　424 段 / 7646 字　主名：桃香 73／切那 41／玖音 39】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130296,7 +130506,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ gic06L.iRP（SCENE 142）　517 段 / 9360 字　主名：桃香 93／玖音 91／切那 75"
+   "text": "【▸ gic06L.iRP（SCENE 142）　517 段 / 9360 字　主名：桃香 93／玖音 91／切那 75】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132884,24 +133095,41 @@
    "text": "充满噪音的世界，慢慢被纯白所覆盖——"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　真夏编（1999 年・真相）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　真夏编（1999 年・真相）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　真夏编（1999 年・真相）"
+   "text": "第六部　真夏编（1999 年・真相）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "真夏编（1999 年・真相）　SCENE 164–198　35 幕 / 4725 段 / 85933 字"
+   "text": "【真夏编（1999 年・真相）　SCENE 164–198　35 幕 / 4725 段 / 85933 字】",
+   "anchor": "node-n_00144",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "■真夏編ルート。35 幕：165 幕给出「１９９９年８月１６日」，187–189 幕推证凛音并非御原家之女（御原典正／煤纹病／X 染色体），191–192 幕切那向玖音低头、玖音问「……回答，决定好了吗？」。197–198 幕为转入冬编的桥（万里爱＝雨兰、梦、Rinne「跟我一起来」）。"
+   "text": "【■真夏編ルート。35 幕：165 幕给出「１９９９年８月１６日」，187–189 幕推证凛音并非御原家之女（御原典正／煤纹病／X 染色体），191–192 幕切那向玖音低头、玖音问「……回答，决定好了吗？」。197–198 幕为转入冬编的桥（万里爱＝雨兰、梦、Rinne「跟我一起来」）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AxE01.Ktr（SCENE 164）　445 段 / 7267 字　主名：凛音 122／切那 96／巡警 1"
+   "text": "【▸ AxE01.Ktr（SCENE 164）　445 段 / 7267 字　主名：凛音 122／切那 96／巡警 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135131,7 +135359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ aXe02.kTR（SCENE 165）　273 段 / 4598 字　主名：切那 68／凛音 47／纱罗 37"
+   "text": "【▸ aXe02.kTR（SCENE 165）　273 段 / 4598 字　主名：切那 68／凛音 47／纱罗 37】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136501,7 +136730,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EBI02q.Nwu（SCENE 166）　490 段 / 8958 字　主名：切那 146／雨兰 57／凛音 47"
+   "text": "【▸ EBI02q.Nwu（SCENE 166）　490 段 / 8958 字　主名：切那 146／雨兰 57／凛音 47】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138956,7 +139186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ FCJ02q.Oxv（SCENE 167）　302 段 / 5544 字　主名：切那 71／夏莲 44／纱罗 36"
+   "text": "【▸ FCJ02q.Oxv（SCENE 167）　302 段 / 5544 字　主名：切那 71／夏莲 44／纱罗 36】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140471,7 +140702,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ HEL02r.Qzx（SCENE 168）　390 段 / 6820 字　主名：切那 71／雨兰 44／凛音 42"
+   "text": "【▸ HEL02r.Qzx（SCENE 168）　390 段 / 6820 字　主名：切那 71／雨兰 44／凛音 42】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142426,7 +142658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAH03.Nwu（SCENE 169）　470 段 / 9269 字　主名：切那 93／雨兰 67／凛音 57"
+   "text": "【▸ DAH03.Nwu（SCENE 169）　470 段 / 9269 字　主名：切那 93／雨兰 67／凛音 57】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144781,7 +145014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ GDK03s.Pyw（SCENE 170）　53 段 / 831 字　主名：凛音 10／切那 7／？？？ 2"
+   "text": "【▸ GDK03s.Pyw（SCENE 170）　53 段 / 831 字　主名：凛音 10／切那 7／？？？ 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145051,7 +145285,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ zwD03_tGyi_1.Clj（SCENE 171）　3 段 / 68 字　主名：—"
+   "text": "【▸ zwD03_tGyi_1.Clj（SCENE 171）　3 段 / 68 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145071,7 +145306,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ nkr03_humW_2.qZX（SCENE 172）　3 段 / 56 字　主名：—"
+   "text": "【▸ nkr03_humW_2.qZX（SCENE 172）　3 段 / 56 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145091,7 +145327,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ hel03_bogQ_3.kTR（SCENE 173）　5 段 / 87 字　主名：—"
+   "text": "【▸ hel03_bogQ_3.kTR（SCENE 173）　5 段 / 87 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145121,7 +145358,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ HEL03_BOGq_xJt.Irp（SCENE 174）　18 段 / 357 字　主名：凛音 8／切那 1"
+   "text": "【▸ HEL03_BOGq_xJt.Irp（SCENE 174）　18 段 / 357 字　主名：凛音 8／切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -145216,7 +145454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ nkr03_humV_1.qZX（SCENE 175）　6 段 / 104 字　主名：—"
+   "text": "【▸ nkr03_humV_1.qZX（SCENE 175）　6 段 / 104 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145251,7 +145490,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ OLS03_IVNw_2.RAy（SCENE 176）　5 段 / 73 字　主名：—"
+   "text": "【▸ OLS03_IVNw_2.RAy（SCENE 176）　5 段 / 73 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145281,7 +145521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CzG03_wJBk_3.Fom（SCENE 177）　3 段 / 58 字　主名：—"
+   "text": "【▸ CzG03_wJBk_3.Fom（SCENE 177）　3 段 / 58 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145301,7 +145542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ FCJ03_zMEn_vHr.Gpn（SCENE 178）　15 段 / 371 字　主名：凛音 5"
+   "text": "【▸ FCJ03_zMEn_vHr.Gpn（SCENE 178）　15 段 / 371 字　主名：凛音 5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145381,7 +145623,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ TQX03_NaSA_1.WFD（SCENE 179）　3 段 / 78 字　主名：—"
+   "text": "【▸ TQX03_NaSA_1.WFD（SCENE 179）　3 段 / 78 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145401,7 +145644,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ IFM03_CPHp_2.Lus（SCENE 180）　5 段 / 64 字　主名：—"
+   "text": "【▸ IFM03_CPHp_2.Lus（SCENE 180）　5 段 / 64 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145431,7 +145675,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ pmt03_jwoW_3.sbZ（SCENE 181）　4 段 / 82 字　主名：—"
+   "text": "【▸ pmt03_jwoW_3.sbZ（SCENE 181）　4 段 / 82 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145456,7 +145701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ gdk03_anfN_WiS.hQO（SCENE 182）　4 段 / 88 字　主名：凛音 1"
+   "text": "【▸ gdk03_anfN_WiS.hQO（SCENE 182）　4 段 / 88 字　主名：凛音 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -145481,7 +145727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ GDK03_ANFm_1.Jsq（SCENE 183）　8 段 / 120 字　主名：切那 1"
+   "text": "【▸ GDK03_ANFm_1.Jsq（SCENE 183）　8 段 / 120 字　主名：切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145526,7 +145773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ YVc03_SfXE_2.bKI（SCENE 184）　6 段 / 135 字　主名：—"
+   "text": "【▸ YVc03_SfXE_2.bKI（SCENE 184）　6 段 / 135 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145561,7 +145809,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ByF03_vIAh_3.Enl（SCENE 185）　3 段 / 50 字　主名：—"
+   "text": "【▸ ByF03_vIAh_3.Enl（SCENE 185）　3 段 / 50 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145581,7 +145830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EBI03_yLDk_uGq.Fom（SCENE 186）　19 段 / 440 字　主名：凛音 9"
+   "text": "【▸ EBI03_yLDk_uGq.Fom（SCENE 186）　19 段 / 440 字　主名：凛音 9】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145681,7 +145931,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ebi03_YldJ_1.hQO（SCENE 187）　6 段 / 112 字　主名：—"
+   "text": "【▸ ebi03_YldJ_1.hQO（SCENE 187）　6 段 / 112 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145716,7 +145967,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ rov03_lyqW_2.udb（SCENE 188）　4 段 / 98 字　主名：—"
+   "text": "【▸ rov03_lyqW_2.udb（SCENE 188）　4 段 / 98 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145741,7 +145993,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ bYf03_ViaG_3.eNL（SCENE 189）　7 段 / 162 字　主名：—"
+   "text": "【▸ bYf03_ViaG_3.eNL（SCENE 189）　7 段 / 162 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145781,7 +146034,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ jgn03_dqiO_ZlV.kTR（SCENE 190）　75 段 / 1296 字　主名：凛音 21／切那 15"
+   "text": "【▸ jgn03_dqiO_ZlV.kTR（SCENE 190）　75 段 / 1296 字　主名：凛音 21／切那 15】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -146161,7 +146415,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ mjq03_gtlQ_coY.nWU（SCENE 191）　170 段 / 3076 字　主名：切那 42／凛音 34／纱罗 20"
+   "text": "【▸ mjq03_gtlQ_coY.nWU（SCENE 191）　170 段 / 3076 字　主名：切那 42／凛音 34／纱罗 20】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147016,7 +147271,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ GDK04.Qzx（SCENE 192）　84 段 / 1425 字　主名：玖音 26／切那 20"
+   "text": "【▸ GDK04.Qzx（SCENE 192）　84 段 / 1425 字　主名：玖音 26／切那 20】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147441,7 +147697,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ QNU04C.ZIG（SCENE 193）　348 段 / 5863 字　主名：Rinne 43／切那 40／玖音 34"
+   "text": "【▸ QNU04C.ZIG（SCENE 193）　348 段 / 5863 字　主名：Rinne 43／切那 40／玖音 34】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149186,7 +149443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PMT04A.YHF（SCENE 194）　529 段 / 9618 字　主名：切那 96／桃香 63／凛音 47"
+   "text": "【▸ PMT04A.YHF（SCENE 194）　529 段 / 9618 字　主名：切那 96／桃香 63／凛音 47】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151836,7 +152094,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ YVc04_SfXH_1.bKI（SCENE 195）　1 段 / 14 字　主名：—"
+   "text": "【▸ YVc04_SfXH_1.bKI（SCENE 195）　1 段 / 14 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151846,7 +152105,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DAH04_xKCl_1.Gpn（SCENE 196）　1 段 / 19 字　主名：—"
+   "text": "【▸ DAH04_xKCl_1.Gpn（SCENE 196）　1 段 / 19 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151856,7 +152116,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ bYf04_ViaI_1.eNL（SCENE 197）　636 段 / 13506 字　主名：万里爱 155／桃香 129／切那 77"
+   "text": "【▸ bYf04_ViaI_1.eNL（SCENE 197）　636 段 / 13506 字　主名：万里爱 155／桃香 129／切那 77】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155041,7 +155302,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ JWQ01.XGE（SCENE 198）　331 段 / 5226 字　主名：女孩 43／Rinne 35／涅槃 11"
+   "text": "【▸ JWQ01.XGE（SCENE 198）　331 段 / 5226 字　主名：女孩 43／Rinne 35／涅槃 11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156699,24 +156961,41 @@
    "text": "这就是，我新旅途的开端——"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　幕间（纯白世界序幕・短篇与台词集）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　幕间（纯白世界序幕・短篇与台词集）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　幕间（纯白世界序幕・短篇与台词集）"
+   "text": "第七部　幕间（纯白世界序幕・短篇与台词集）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "幕间（纯白世界序幕・短篇与台词集）　SCENE 143–145　3 幕 / 404 段 / 6274 字"
+   "text": "【幕间（纯白世界序幕・短篇与台词集）　SCENE 143–145　3 幕 / 404 段 / 6274 字】",
+   "anchor": "node-n_00179",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "三幕插页，不属于任何一条线的正篇：143 是「纯白的世界」冷开场（与 061 幕同一意象），144 是夏蓮在镇上被巡警追的喜剧短篇（「呀呼，我自由了！」），145 是 20 句的人物台词集（Rinne／Karen／Sarah／Setsuna 各 4–5 句）。"
+   "text": "【三幕插页，不属于任何一条线的正篇：143 是「纯白的世界」冷开场（与 061 幕同一意象），144 是夏蓮在镇上被巡警追的喜剧短篇（「呀呼，我自由了！」），145 是 20 句的人物台词集（Rinne／Karen／Sarah／Setsuna 各 4–5 句）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ GIC06k.Irp（SCENE 143）　50 段 / 583 字　主名：少女 2"
+   "text": "【▸ GIC06k.Irp（SCENE 143）　50 段 / 583 字　主名：少女 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156971,7 +157250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ WUWTLXa_YOX.wfd（SCENE 144）　334 段 / 5293 字　主名：巡警 36／镇长 31／女子 16"
+   "text": "【▸ WUWTLXa_YOX.wfd（SCENE 144）　334 段 / 5293 字　主名：巡警 36／镇长 31／女子 16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158646,7 +158926,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ MKMJBNQ_OENtGA.jSQ（SCENE 145）　20 段 / 398 字　主名：Rinne 7／Karen 5／Sarah 5"
+   "text": "【▸ MKMJBNQ_OENtGA.jSQ（SCENE 145）　20 段 / 398 字　主名：Rinne 7／Karen 5／Sarah 5】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -158749,24 +159030,41 @@
    "text": "「时光机器——一定要完成。」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　冬编「NEVER ISLAND」」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　冬编「NEVER ISLAND」」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　冬编「NEVER ISLAND」"
+   "text": "第八部　冬编「NEVER ISLAND」",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "冬编「NEVER ISLAND」　SCENE 199–220　22 幕 / 11010 段 / 197602 字"
+   "text": "【冬编「NEVER ISLAND」　SCENE 199–220　22 幕 / 11010 段 / 197602 字】",
+   "anchor": "node-n_00182",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "■冬編ルート（一本道、无分支）。22 幕：地下都市「西１区」「第四层——原居民区」、雪与暴动；说话人整体切换为 Setsuna／Rinne／Sarah／Karen／涅槃（拉丁名），220 幕收在「去往，那个夏天——————」。"
+   "text": "【■冬編ルート（一本道、无分支）。22 幕：地下都市「西１区」「第四层——原居民区」、雪与暴动；说话人整体切换为 Setsuna／Rinne／Sarah／Karen／涅槃（拉丁名），220 幕收在「去往，那个夏天——————」。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ JWQ01z.WFD（SCENE 199）　603 段 / 10691 字　主名：Rinne 134／Setsuna 72／Sarah 43"
+   "text": "【▸ JWQ01z.WFD（SCENE 199）　603 段 / 10691 字　主名：Rinne 134／Setsuna 72／Sarah 43】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -161786,7 +162084,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DQK01s.Qzx（SCENE 200）　591 段 / 10027 字　主名：Rinne 120／Setsuna 109／涅槃 57"
+   "text": "【▸ DQK01s.Qzx（SCENE 200）　591 段 / 10027 字　主名：Rinne 120／Setsuna 109／涅槃 57】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -164746,7 +165045,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ rEy01f.Enl（SCENE 201）　459 段 / 7695 字　主名：Rinne 109／Setsuna 87／头盖骨？ 2"
+   "text": "【▸ rEy01f.Enl（SCENE 201）　459 段 / 7695 字　主名：Rinne 109／Setsuna 87／头盖骨？ 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167046,7 +167346,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Vic02.jSQ（SCENE 202）　557 段 / 11031 字　主名：Setsuna 125／Sarah 125／Rinne 44"
+   "text": "【▸ Vic02.jSQ（SCENE 202）　557 段 / 11031 字　主名：Setsuna 125／Sarah 125／Rinne 44】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169836,7 +170137,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ oBv02e.Bki（SCENE 203）　382 段 / 7863 字　主名：Sarah 98／Setsuna 70／男孩子 6"
+   "text": "【▸ oBv02e.Bki（SCENE 203）　382 段 / 7863 字　主名：Sarah 98／Setsuna 70／男孩子 6】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171751,7 +172053,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ jwq02Y.wfd（SCENE 204）　479 段 / 9096 字　主名：Setsuna 104／Karen 72／涅槃 49"
+   "text": "【▸ jwq02Y.wfd（SCENE 204）　479 段 / 9096 字　主名：Setsuna 104／Karen 72／涅槃 49】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -174151,7 +174454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ IVP02w.VEC（SCENE 205）　558 段 / 9501 字　主名：Rinne 157／Setsuna 115／—— 9"
+   "text": "【▸ IVP02w.VEC（SCENE 205）　558 段 / 9501 字　主名：Rinne 157／Setsuna 115／—— 9】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -176946,7 +177250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ kxr03.yhf（SCENE 206）　448 段 / 8285 字　主名：Setsuna 90／Sarah 75／Rinne 34"
+   "text": "【▸ kxr03.yhf（SCENE 206）　448 段 / 8285 字　主名：Setsuna 90／Sarah 75／Rinne 34】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179191,7 +179496,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ylf03O.lUS（SCENE 207）　557 段 / 9766 字　主名：Karen 165／Setsuna 114／Sarah 26"
+   "text": "【▸ Ylf03O.lUS（SCENE 207）　557 段 / 9766 字　主名：Karen 165／Setsuna 114／Sarah 26】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -181981,7 +182287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Tga03I.gPN（SCENE 208）　443 段 / 7461 字　主名：Setsuna 92／Rinne 78／Sarah 25"
+   "text": "【▸ Tga03I.gPN（SCENE 208）　443 段 / 7461 字　主名：Setsuna 92／Rinne 78／Sarah 25】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -184201,7 +184508,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ cpj03Q.pYW（SCENE 209）　620 段 / 11381 字　主名：Setsuna 151／Rinne 128／Karen 93"
+   "text": "【▸ cpj03Q.pYW（SCENE 209）　620 段 / 11381 字　主名：Setsuna 151／Rinne 128／Karen 93】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -187306,7 +187614,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ qDx03d.Dmk（SCENE 210）　168 段 / 2736 字　主名：Setsuna 49／Rinne 42／—— 2"
+   "text": "【▸ qDx03d.Dmk（SCENE 210）　168 段 / 2736 字　主名：Setsuna 49／Rinne 42／—— 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -188151,7 +188460,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ wJD04.Ktr（SCENE 211）　401 段 / 8286 字　主名：Setsuna 75／Sarah 57／Rinne 38"
+   "text": "【▸ wJD04.Ktr（SCENE 211）　401 段 / 8286 字　主名：Setsuna 75／Sarah 57／Rinne 38】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190161,7 +190471,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ KXR04A.XGE（SCENE 212）　674 段 / 13035 字　主名：Sarah 201／Setsuna 134／涅槃 45"
+   "text": "【▸ KXR04A.XGE（SCENE 212）　674 段 / 13035 字　主名：Sarah 201／Setsuna 134／涅槃 45】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -193536,7 +193847,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ qDx04f.Dmk（SCENE 213）　485 段 / 8741 字　主名：Setsuna 110／Rinne 77／Karen 54"
+   "text": "【▸ qDx04f.Dmk（SCENE 213）　485 段 / 8741 字　主名：Setsuna 110／Rinne 77／Karen 54】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -195966,7 +196278,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ LYS05.ZIG（SCENE 214）　661 段 / 12659 字　主名：Setsuna 105／Rinne 84／Sarah 60"
+   "text": "【▸ LYS05.ZIG（SCENE 214）　661 段 / 12659 字　主名：Setsuna 105／Rinne 84／Sarah 60】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -199276,7 +199589,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DQK05t.Qzx（SCENE 215）　411 段 / 7391 字　主名：Rinne 76／Karen 65／Setsuna 56"
+   "text": "【▸ DQK05t.Qzx（SCENE 215）　411 段 / 7391 字　主名：Rinne 76／Karen 65／Setsuna 56】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -201336,7 +201650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ rEy05g.Enl（SCENE 216）　652 段 / 11581 字　主名：Setsuna 138／Sarah 55／Karen 41"
+   "text": "【▸ rEy05g.Enl（SCENE 216）　652 段 / 11581 字　主名：Setsuna 138／Sarah 55／Karen 41】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -204601,7 +204916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ xKE06.Lus（SCENE 217）　608 段 / 10113 字　主名：Setsuna 124／Rinne 110／Karen 25"
+   "text": "【▸ xKE06.Lus（SCENE 217）　608 段 / 10113 字　主名：Setsuna 124／Rinne 110／Karen 25】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -207646,7 +207962,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ERL06u.RAy（SCENE 218）　271 段 / 4379 字　主名：Setsuna 62／涅槃 57／？ 1"
+   "text": "【▸ ERL06u.RAy（SCENE 218）　271 段 / 4379 字　主名：Setsuna 62／涅槃 57／？ 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -209006,7 +209323,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ vIC06k.Irp（SCENE 219）　425 段 / 6873 字　主名：Rinne 137／Setsuna 108／？ 5"
+   "text": "【▸ vIC06k.Irp（SCENE 219）　425 段 / 6873 字　主名：Rinne 137／Setsuna 108／？ 5】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -211136,7 +211454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ERL06s.RAy（SCENE 220）　557 段 / 9011 字　主名：Rinne 153／Setsuna 114"
+   "text": "【▸ ERL06s.RAy（SCENE 220）　557 段 / 9011 字　主名：Rinne 153／Setsuna 114】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -213924,24 +214243,41 @@
    "text": "去往，那个夏天——————"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　BAD END 回收短篇」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　BAD END 回收短篇」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　BAD END 回收短篇"
+   "text": "附录　BAD END 回收短篇",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "BAD END 回收短篇　SCENE 001–017　17 幕 / 903 段 / 13903 字"
+   "text": "【BAD END 回收短篇　SCENE 001–017　17 幕 / 903 段 / 13903 字】",
+   "anchor": "node-n_00204",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "17 幕，其中 13 幕末尾自带「ＥＮＤ『…』」题名，与攻略的 13 个 BAD END 逐一对应：蝴蝶效应／轮回的终结／第二位时间旅行者／新的世界，真正的自己／未来预想图／让梦一直延续／继承人／第三位时间旅行者／妥协的终点／被蛇缠住的男人／她是哪里的孩子／Think about her／谢谢你，再见。001 幕同时是游戏第一个选择（序章 019 幕「走右」）的分支终点。其余 4 幕（007/008/012/014）是同一批回收里的过渡片段。"
+   "text": "【17 幕，其中 13 幕末尾自带「ＥＮＤ『…』」题名，与攻略的 13 个 BAD END 逐一对应：蝴蝶效应／轮回的终结／第二位时间旅行者／新的世界，真正的自己／未来预想图／让梦一直延续／继承人／第三位时间旅行者／妥协的终点／被蛇缠住的男人／她是哪里的孩子／Think about her／谢谢你，再见。001 幕同时是游戏第一个选择（序章 019 幕「走右」）的分支终点。其余 4 幕（007/008/012/014）是同一批回收里的过渡片段。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ UUQ_01.mVT（SCENE 001）　72 段 / 1131 字　主名：少女 7／莉恩 6／镇长 5"
+   "text": "【▸ UUQ_01.mVT（SCENE 001）　72 段 / 1131 字　主名：少女 7／莉恩 6／镇长 5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -214306,7 +214642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ HHD_02.ZIG（SCENE 002）　38 段 / 512 字　主名：少女 6"
+   "text": "【▸ HHD_02.ZIG（SCENE 002）　38 段 / 512 字　主名：少女 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -214501,7 +214838,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ KKG_03.cLJ（SCENE 003）　21 段 / 304 字　主名：切那 3／？ 3"
+   "text": "【▸ KKG_03.cLJ（SCENE 003）　21 段 / 304 字　主名：切那 3／？ 3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -214611,7 +214949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ yyu_04.Qzx（SCENE 004）　36 段 / 700 字　主名：切那 4"
+   "text": "【▸ yyu_04.Qzx（SCENE 004）　36 段 / 700 字　主名：切那 4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -214796,7 +215135,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ wws_05.Oxv（SCENE 005）　99 段 / 1653 字　主名：切那 27／女孩 17／玖音 3"
+   "text": "【▸ wws_05.Oxv（SCENE 005）　99 段 / 1653 字　主名：切那 27／女孩 17／玖音 3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -215296,7 +215636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ DDz_06.VEC（SCENE 006）　80 段 / 1310 字　主名：切那 19／纱罗 13／夏莲 6"
+   "text": "【▸ DDz_06.VEC（SCENE 006）　80 段 / 1310 字　主名：切那 19／纱罗 13／夏莲 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -215701,7 +216042,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ KKG_07.cLJ（SCENE 007）　30 段 / 388 字　主名：切那 8／夏莲 2"
+   "text": "【▸ KKG_07.cLJ（SCENE 007）　30 段 / 388 字　主名：切那 8／夏莲 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -215856,7 +216198,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EEA_07y.VEC（SCENE 008）　6 段 / 74 字　主名：切那 2／夏莲 2"
+   "text": "【▸ EEA_07y.VEC（SCENE 008）　6 段 / 74 字　主名：切那 2／夏莲 2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -215891,7 +216234,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AAw_07t.RAy（SCENE 009）　78 段 / 1401 字　主名：镇长 19／夏莲 12／切那 7"
+   "text": "【▸ AAw_07t.RAy（SCENE 009）　78 段 / 1401 字　主名：镇长 19／夏莲 12／切那 7】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -216286,7 +216630,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ jjf_08.Bki（SCENE 010）　199 段 / 3056 字　主名：纱罗 64／切那 26"
+   "text": "【▸ jjf_08.Bki（SCENE 010）　199 段 / 3056 字　主名：纱罗 64／切那 26】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217286,7 +217631,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ IIE_09.aJH（SCENE 011）　66 段 / 1008 字　主名：切那 17／纱罗 15"
+   "text": "【▸ IIE_09.aJH（SCENE 011）　66 段 / 1008 字　主名：切那 17／纱罗 15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217621,7 +217967,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ qqm_10.Irp（SCENE 012）　18 段 / 291 字　主名：纱罗 5"
+   "text": "【▸ qqm_10.Irp（SCENE 012）　18 段 / 291 字　主名：纱罗 5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217716,7 +218063,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ RRN_10L.iRP（SCENE 013）　33 段 / 380 字　主名：切那 9／纱罗 2"
+   "text": "【▸ RRN_10L.iRP（SCENE 013）　33 段 / 380 字　主名：切那 9／纱罗 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217886,7 +218234,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ kkg_11.Clj（SCENE 014）　9 段 / 142 字　主名：切那 2／巡警 2"
+   "text": "【▸ kkg_11.Clj（SCENE 014）　9 段 / 142 字　主名：切那 2／巡警 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217936,7 +218285,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ XXT_11R.oXV（SCENE 015）　44 段 / 608 字　主名：切那 14／纱罗 9"
+   "text": "【▸ XXT_11R.oXV（SCENE 015）　44 段 / 608 字　主名：切那 14／纱罗 9】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -218161,7 +218511,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ IIE_12.aJH（SCENE 016）　42 段 / 557 字　主名：纱罗 7／切那 1"
+   "text": "【▸ IIE_12.aJH（SCENE 016）　42 段 / 557 字　主名：纱罗 7／切那 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -218376,7 +218727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ nnj_13.Fom（SCENE 017）　32 段 / 388 字　主名：切那 7／纱罗 2"
+   "text": "【▸ nnj_13.Fom（SCENE 017）　32 段 / 388 字　主名：切那 7／纱罗 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -218540,5 +218892,6 @@
   }
  ],
  "status": [],
- "title": "ISLAND（树状重排）"
+ "title": "ISLAND（树状重排）",
+ "cover": "data/cg_assets/025-Island/cover.jpg"
 }

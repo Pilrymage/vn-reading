@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通线"
+   "text": "第一部　共通线",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "共通线 140 幕 / 283110 字：序章至 d0705 分线点之前的全部场景，加上后期三条路线都会再次经过的共用段（File08 之后的分岔合流段在这里只印一次）。三条线各自独占的 345 幕（アル 105／レイカ 117／瑠璃 123）见第二～四部。"
+   "text": "【共通线 140 幕 / 283110 字：序章至 d0705 分线点之前的全部场景，加上后期三条路线都会再次经过的共用段（File08 之后的分岔合流段在这里只印一次）。三条线各自独占的 345 幕（アル 105／レイカ 117／瑠璃 123）见第二～四部。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0010：① 从序章开始 → d0100_01　② 跳过序章 → d0101"
+   "text": "【▸ 分歧点 d0010：① 从序章开始 → d0100_01　② 跳过序章 → d0101】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3651,7 +3655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0105_10：① 趴下来 → d0105_31　② 庇护少女 → d0105_21"
+   "text": "【▸ 分歧点 d0105_10：① 趴下来 → d0105_31　② 庇护少女 → d0105_21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9911,7 +9916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File01:I AM PROVIDENCE"
+   "text": "【File01:I AM PROVIDENCE】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12481,7 +12487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0204_10：① 抱起艾尔逃走 → d0204_21　② 丢下艾尔逃走 → d0204_31"
+   "text": "【▸ 分歧点 d0204_10：① 抱起艾尔逃走 → d0204_21　② 丢下艾尔逃走 → d0204_31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14361,7 +14368,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0205_10：① 挡在少年面前 → d0206_01　② 赶到莱卡身边 → d0206_11"
+   "text": "【▸ 分歧点 d0205_10：① 挡在少年面前 → d0206_01　② 赶到莱卡身边 → d0206_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17656,7 +17664,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File02:THE OMEN"
+   "text": "【File02:THE OMEN】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17741,7 +17750,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0301_10：① 将莱卡背到寝室 → d0301_21　② 扶起莱卡 → d0301_31"
+   "text": "【▸ 分歧点 d0301_10：① 将莱卡背到寝室 → d0301_21　② 扶起莱卡 → d0301_31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22546,7 +22556,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0308_10：① 我必须战斗。 → d0308_21　② 梅塔特隆或许是正确的。 → d0308_31"
+   "text": "【▸ 分歧点 d0308_10：① 我必须战斗。 → d0308_21　② 梅塔特隆或许是正确的。 → d0308_31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24396,7 +24407,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0310_10：① 忍不住射精 → d0312_01　② 忍耐 → d0311_01"
+   "text": "【▸ 分歧点 d0310_10：① 忍不住射精 → d0312_01　② 忍耐 → d0311_01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29471,7 +29483,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File03:TAKE ME HIGHER"
+   "text": "【File03:TAKE ME HIGHER】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33056,7 +33069,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0403_10：① 叱责小鬼们 → d0403_21　② 不叱责 → d0403_31"
+   "text": "【▸ 分歧点 d0403_10：① 叱责小鬼们 → d0403_21　② 不叱责 → d0403_31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34156,7 +34170,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0405_10：① 向艾莉森搭话 → d0405_21　② 还是算了吧 → d0405_31"
+   "text": "【▸ 分歧点 d0405_10：① 向艾莉森搭话 → d0405_21　② 还是算了吧 → d0405_31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36056,7 +36071,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0407_10：① 叱责二人 → d0407_21　② 不叱责 → d0407_31"
+   "text": "【▸ 分歧点 d0407_10：① 叱责二人 → d0407_21　② 不叱责 → d0407_31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42351,7 +42367,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File04:CHILD'S PLAY"
+   "text": "【File04:CHILD'S PLAY】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48256,7 +48273,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File05:I, ROBOT（横幅原文内嵌 <PRE> 标签，抽取时被拆断；正文残留片段原样保留）"
+   "text": "【File05:I, ROBOT（横幅原文内嵌 <PRE> 标签，抽取时被拆断；正文残留片段原样保留）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56181,7 +56199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File06:THE INVADERS"
+   "text": "【File06:THE INVADERS】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64171,7 +64190,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0713_10：① 以亚特兰蒂斯飞踢一口气收拾掉 → d0713_21　② 以阿特拉克·纳克亚封住其行动 → d0713_31"
+   "text": "【▸ 分歧点 d0713_10：① 以亚特兰蒂斯飞踢一口气收拾掉 → d0713_21　② 以阿特拉克·纳克亚封住其行动 → d0713_31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66996,7 +67016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File08:THE THING THAT WALKED ON THE WIND"
+   "text": "【File08:THE THING THAT WALKED ON THE WIND】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73236,7 +73257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File08:THE THING THAT WALKED ON THE WIND"
+   "text": "【File08:THE THING THAT WALKED ON THE WIND】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75316,17 +75338,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分线点 d0705：此幕没有 SetChoice 菜单，脚本按好感计数 $アル／$ライカ／$瑠璃 自动选出下一幕——d0706al／d0706le／d0706ru 三选一；这三幕分别把 $ヒロイン 写成 1／2／3，路线自此固定。阿尔线从第二部、雷卡线从第三部、瑠璃线从第四部接着读。"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第二部　アル・アジフ线"
+   "text": "【▸ 分线点 d0705：此幕没有 SetChoice 菜单，脚本按好感计数 $アル／$ライカ／$瑠璃 自动选出下一幕——d0706al／d0706le／d0706ru 三选一；这三幕分别把 $ヒロイン 写成 1／2／3，路线自此固定。阿尔线从第二部、雷卡线从第三部、瑠璃线从第四部接着读。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "アル・アジフ线 110 幕 / 280920 字（本线独占 105 幕 + 归入本线的双线共用 5 幕）。与另一条线共用的场景只印一次：若它归那条线印刷，此处以「▸ 接…」标出接续，读到那里请翻到所指的部按序读，读完回到本处继续；共通段见第一部。"
+   "text": "→ 进入「第二部　アル・アジフ线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　アル・アジフ线」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第二部　アル・アジフ线",
+   "anchor": "part-part_002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【アル・アジフ线 110 幕 / 280920 字（本线独占 105 幕 + 归入本线的双线共用 5 幕）。与另一条线共用的场景只印一次：若它归那条线印刷，此处以「▸ 接…」标出接续，读到那里请翻到所指的部按序读，读完回到本处继续；共通段见第一部。】",
+   "anchor": "node-n_00021",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77651,7 +77689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0711al_10：① 射精 → d0711al_21　② 还没有享受够 → d0711al_31"
+   "text": "【▸ 分歧点 d0711al_10：① 射精 → d0711al_21　② 还没有享受够 → d0711al_31】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -80921,7 +80960,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File07:THE SHADOW OVER INSMOUTH"
+   "text": "【File07:THE SHADOW OVER INSMOUTH】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93836,7 +93876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File09:QUO VADIS"
+   "text": "【File09:QUO VADIS】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102091,7 +102132,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第三部　レイカ线：d1001le_02 → d1002le（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第三部，此处只标接续）"
+   "text": "【▸ 接第三部　レイカ线：d1001le_02 → d1002le（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第三部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103286,7 +103328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1005ru（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1005ru（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104656,7 +104699,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File10:BIG\"C\""
+   "text": "【File10:BIG\"C\"】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109441,7 +109485,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File11:THE CROW"
+   "text": "【File11:THE CROW】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111486,7 +111531,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1204ru_21（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1204ru_21（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112426,7 +112472,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1207ru（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1207ru（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114811,7 +114858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File12:THE HUNT"
+   "text": "【File12:THE HUNT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124731,7 +124779,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File13:BLADE RUNNER"
+   "text": "【File13:BLADE RUNNER】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127761,17 +127810,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1407ru（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1407ru（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第三部　レイカ线：d1408le_11 → d1408le_31（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第三部，此处只标接续）"
+   "text": "【▸ 接第三部　レイカ线：d1408le_11 → d1408le_31（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第三部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1408ru_01 → d1408ru_21（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1408ru_01 → d1408ru_21（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128096,12 +128148,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第三部　レイカ线：d1409le → d1410le（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第三部，此处只标接续）"
+   "text": "【▸ 接第三部　レイカ线：d1409le → d1410le（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第三部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1410ru_11 → d1411ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1410ru_11 → d1411ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137961,7 +138015,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d1505al_10：① 抱艾尔 → d1506_01　② 不抱 → d1507ru_11"
+   "text": "【▸ 分歧点 d1505al_10：① 抱艾尔 → d1506_01　② 不抱 → d1507ru_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142656,7 +142711,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1507ru_21 → d1507ru_41（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1507ru_21 → d1507ru_41（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142691,7 +142747,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1507ru_71 → d1508ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1507ru_71 → d1508ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142706,7 +142763,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1508ru_31（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1508ru_31（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142756,7 +142814,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1508ru_61（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1508ru_61（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142776,7 +142835,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1508ru_91 → d1509ru → d1510ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1508ru_91 → d1509ru → d1510ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142806,7 +142866,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1510ru_31 → d1511ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1510ru_31 → d1511ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142911,7 +142972,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1511ru_31（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1511ru_31（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142966,7 +143028,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1511ru_61（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1511ru_61（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142976,7 +143039,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1511ru_91（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1511ru_91（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143671,7 +143735,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第四部　瑠璃线：d1513ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）"
+   "text": "【▸ 接第四部　瑠璃线：d1513ru_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第四部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144706,7 +144771,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d1514al_10：① 攻击闪耀之偏方三八面体。 → d1515　② 不攻击。 → d1515"
+   "text": "【▸ 分歧点 d1514al_10：① 攻击闪耀之偏方三八面体。 → d1515　② 不攻击。 → d1515】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149766,7 +149832,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d1518al_10：① 唯有此事不可原谅。 → d1519al_01　② 即便如此也想与你在一起。 → d1519al_11"
+   "text": "【▸ 分歧点 d1518al_10：① 唯有此事不可原谅。 → d1519al_01　② 即便如此也想与你在一起。 → d1519al_11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -154661,7 +154728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 ep_nya01_10：① 甚至连绝望都会腐朽至尽 → ep_nya01_11　② 我依赖着这恶梦而生 → ep_nya01_02"
+   "text": "【▸ 分歧点 ep_nya01_10：① 甚至连绝望都会腐朽至尽 → ep_nya01_11　② 我依赖着这恶梦而生 → ep_nya01_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155914,14 +155982,29 @@
    "text": "——我曾在找寻着书本。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　レイカ线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　レイカ线」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　レイカ线"
+   "text": "第三部　レイカ线",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "レイカ线 123 幕 / 317238 字（本线独占 117 幕 + 归入本线的双线共用 6 幕）。与另一条线共用的场景只印一次：若它归那条线印刷，此处以「▸ 接…」标出接续，读到那里请翻到所指的部按序读，读完回到本处继续；共通段见第一部。"
+   "text": "【レイカ线 123 幕 / 317238 字（本线独占 117 幕 + 归入本线的双线共用 6 幕）。与另一条线共用的场景只印一次：若它归那条线印刷，此处以「▸ 接…」标出接续，读到那里请翻到所指的部按序读，读完回到本处继续；共通段见第一部。】",
+   "anchor": "node-n_00049",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161516,7 +161599,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File07:THE SHADOW OVER INSMOUTH"
+   "text": "【File07:THE SHADOW OVER INSMOUTH】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -174396,7 +174480,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File09:QUO VADIS"
+   "text": "【File09:QUO VADIS】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179876,7 +179961,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第二部　アル・アジフ线：d0908al_01（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第二部，此处只标接续）"
+   "text": "【▸ 接第二部　アル・アジフ线：d0908al_01（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第二部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179886,7 +179972,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第二部　アル・アジフ线：d0908al_31（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第二部，此处只标接续）"
+   "text": "【▸ 接第二部　アル・アジフ线：d0908al_31（アル・アジフ线、レイカ线共用段，本线也经过；正文印在第二部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -184751,7 +184838,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File10:BIG\"C\""
+   "text": "【File10:BIG\"C\"】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -191676,7 +191764,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d1106le_10：① 夹着射到胸部上 → d1106le_21　② 射到脸上 → d1106le_31"
+   "text": "【▸ 分歧点 d1106le_10：① 夹着射到胸部上 → d1106le_21　② 射到脸上 → d1106le_31】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -198901,7 +198990,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File11:JOAN OF ARC"
+   "text": "【File11:JOAN OF ARC】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -210206,7 +210296,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File12:THE HUNT"
+   "text": "【File12:THE HUNT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217936,7 +218027,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File13:BLADE RUNNER"
+   "text": "【File13:BLADE RUNNER】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -245244,14 +245336,29 @@
    "text": "——纵使，伏于地面，跌跌撞撞。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　瑠璃线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　瑠璃线」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　瑠璃线"
+   "text": "第四部　瑠璃线",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "瑠璃线 146 幕 / 297646 字（本线独占 123 幕 + 归入本线的双线共用 23 幕）。与另一条线共用的场景只印一次：若它归那条线印刷，此处以「▸ 接…」标出接续，读到那里请翻到所指的部按序读，读完回到本处继续；共通段见第一部。"
+   "text": "【瑠璃线 146 幕 / 297646 字（本线独占 123 幕 + 归入本线的双线共用 23 幕）。与另一条线共用的场景只印一次：若它归那条线印刷，此处以「▸ 接…」标出接续，读到那里请翻到所指的部按序读，读完回到本处继续；共通段见第一部。】",
+   "anchor": "node-n_00059",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246136,7 +246243,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0710ru_10：① 寻找 → d0711ru_01　② 等待 → d0710ru_21"
+   "text": "【▸ 分歧点 d0710ru_10：① 寻找 → d0711ru_01　② 等待 → d0710ru_21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246161,7 +246269,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0710ru_30：① 寻找 → d0711ru_01　② 等待 → d0710ru_41"
+   "text": "【▸ 分歧点 d0710ru_30：① 寻找 → d0711ru_01　② 等待 → d0710ru_41】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246191,7 +246300,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0710ru_50：① 寻找 → d0711ru_01　② 等待 → d0711ru_bad_01"
+   "text": "【▸ 分歧点 d0710ru_50：① 寻找 → d0711ru_01　② 等待 → d0711ru_bad_01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -252301,7 +252411,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File07:THE SHADOW OVER INSMOUTH"
+   "text": "【File07:THE SHADOW OVER INSMOUTH】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -255436,7 +255547,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d0805ru_10：① 恐怖电影 → d0805ru_21　② 动作电影 → d0805ru_31　③ 恋爱电影 → d0805ru_41"
+   "text": "【▸ 分歧点 d0805ru_10：① 恐怖电影 → d0805ru_21　② 动作电影 → d0805ru_31　③ 恋爱电影 → d0805ru_41】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -260496,7 +260608,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File09:QUO VADIS"
+   "text": "【File09:QUO VADIS】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -273901,7 +274014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File10:BIG\"C\""
+   "text": "【File10:BIG\"C\"】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -281016,7 +281130,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File11:SHINING"
+   "text": "【File11:SHINING】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -287521,7 +287636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File12:THE HUNT"
+   "text": "【File12:THE HUNT】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -299811,7 +299927,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "File13:The Haunter of the Dark"
+   "text": "【File13:The Haunter of the Dark】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -311341,7 +311458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第二部　アル・アジフ线：d1502al_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第二部，此处只标接续）"
+   "text": "【▸ 接第二部　アル・アジフ线：d1502al_01（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第二部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -311351,7 +311469,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 接第二部　アル・アジフ线：d1502al_31 → d1502al_51（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第二部，此处只标接续）"
+   "text": "【▸ 接第二部　アル・アジフ线：d1502al_31 → d1502al_51（アル・アジフ线、瑠璃线共用段，本线也经过；正文印在第二部，此处只标接续）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -312931,7 +313050,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d1505ru_10：① 两人的嘴唇重叠 → d1505ru_21　② 她说「请抱我」 → d1505ru_31"
+   "text": "【▸ 分歧点 d1505ru_10：① 两人的嘴唇重叠 → d1505ru_21　② 她说「请抱我」 → d1505ru_31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -315326,7 +315446,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 d1506ru_10：① 在口中射精 → d1506ru_21　② 慌忙拔出来 → d1506ru_31"
+   "text": "【▸ 分歧点 d1506ru_10：① 在口中射精 → d1506ru_21　② 慌忙拔出来 → d1506ru_31】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -327666,7 +327787,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 ep_ruri01_10：① 向九郎传达那话语 → ep_ruri01_21　② 不……还不能放弃！ → ep_ruri02a"
+   "text": "【▸ 分歧点 ep_ruri01_10：① 向九郎传达那话语 → ep_ruri01_21　② 不……还不能放弃！ → ep_ruri02a】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -330194,14 +330316,29 @@
    "text": "——能够对明天笃信不移。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　附录　系统与菜单脚本」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　附录　系统与菜单脚本」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　附录　系统与菜单脚本"
+   "text": "第五部　附录　系统与菜单脚本",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "非剧情脚本：配置界面文本与引擎失败提示，保留不删。"
+   "text": "【非剧情脚本：配置界面文本与引擎失败提示，保留不删。】",
+   "anchor": "node-n_00075",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -330212,6 +330349,4942 @@
    "kind": "narration",
    "speaker": "",
    "text": "SCRIPT VERSION -------- \"+#SCRIPT_VERSION+\""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：ev1205b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev1205",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/ev1205b.jpg",
+   "asset_id": "ev1205b",
+   "group_id": "ev1205",
+   "caption": "ev1205b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：ev480ｄアトランティスｓ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev480_アトランティス",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/ev480.jpg",
+   "asset_id": "ev480",
+   "group_id": "ev480_アトランティス",
+   "caption": "ev480ｄアトランティスｓ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：evｄｖｓリベル】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev_リベル",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/ev.jpg",
+   "asset_id": "ev",
+   "group_id": "ev_リベル",
+   "caption": "evｄｖｓリベル"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：evall_end】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evall_end",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evall_end.jpg",
+   "asset_id": "evall_end",
+   "group_id": "evall_end",
+   "caption": "evall_end"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：evcom12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcom12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evcom12.jpg",
+   "asset_id": "evcom12",
+   "group_id": "evcom12",
+   "caption": "evcom12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：evd0000xダゴン軍団】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000xダゴン軍団",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000x.jpg",
+   "asset_id": "evd0000x",
+   "group_id": "evd0000xダゴン軍団",
+   "caption": "evd0000xダゴン軍団"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：evd0000xトラペゾ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000xトラペゾ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000x_0007.jpg",
+   "asset_id": "evd0000x_0007",
+   "group_id": "evd0000xトラペゾ",
+   "caption": "evd0000xトラペゾ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：evd0000xトラペゾ2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000xトラペゾ2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000x_2.jpg",
+   "asset_id": "evd0000x_2",
+   "group_id": "evd0000xトラペゾ2",
+   "caption": "evd0000xトラペゾ2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：evd0000xルルイエ巨柱】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000xルルイエ巨柱",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000x_0009.jpg",
+   "asset_id": "evd0000x_0009",
+   "group_id": "evd0000xルルイエ巨柱",
+   "caption": "evd0000xルルイエ巨柱"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：evd0000x汎用_デモン26】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000x汎用_デモン26",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000x___26.jpg",
+   "asset_id": "evd0000x___26",
+   "group_id": "evd0000x汎用_デモン26",
+   "caption": "evd0000x汎用_デモン26"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：evd0000x結晶体】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000x結晶体",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000x_0011.jpg",
+   "asset_id": "evd0000x_0011",
+   "group_id": "evd0000x結晶体",
+   "caption": "evd0000x結晶体"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：evd0000x超音波ダメージ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000x超音波ダメージ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000x_0012.jpg",
+   "asset_id": "evd0000x_0012",
+   "group_id": "evd0000x超音波ダメージ",
+   "caption": "evd0000x超音波ダメージ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：evd0000クトゥグア召喚】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000クトゥグア召喚",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000.jpg",
+   "asset_id": "evd0000",
+   "group_id": "evd0000クトゥグア召喚",
+   "caption": "evd0000クトゥグア召喚"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：evd0000ダゴン逃げ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000ダゴン逃げ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000_0014.jpg",
+   "asset_id": "evd0000_0014",
+   "group_id": "evd0000ダゴン逃げ",
+   "caption": "evd0000ダゴン逃げ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：evd0000ダゴン魚影】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000ダゴン魚影",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000_0015.jpg",
+   "asset_id": "evd0000_0015",
+   "group_id": "evd0000ダゴン魚影",
+   "caption": "evd0000ダゴン魚影"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：evd0000ハーレー】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000ハーレー",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000_0016.jpg",
+   "asset_id": "evd0000_0016",
+   "group_id": "evd0000ハーレー",
+   "caption": "evd0000ハーレー"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：evd0000ミサイルのシャワー】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000ミサイルのシャワー",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000_0017.jpg",
+   "asset_id": "evd0000_0017",
+   "group_id": "evd0000ミサイルのシャワー",
+   "caption": "evd0000ミサイルのシャワー"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：evd0000帰りのバス車窓】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000帰りのバス車窓",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000_0018.jpg",
+   "asset_id": "evd0000_0018",
+   "group_id": "evd0000帰りのバス車窓",
+   "caption": "evd0000帰りのバス車窓"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：evd0000海岸に落下】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000海岸に落下",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000_0019.jpg",
+   "asset_id": "evd0000_0019",
+   "group_id": "evd0000海岸に落下",
+   "caption": "evd0000海岸に落下"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：evd0000空のサイクラ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0000空のサイクラ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0000_0020.jpg",
+   "asset_id": "evd0000_0020",
+   "group_id": "evd0000空のサイクラ",
+   "caption": "evd0000空のサイクラ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：evd0001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0001.jpg",
+   "asset_id": "evd0001",
+   "group_id": "evd0001",
+   "caption": "evd0001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：evd0002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0002.jpg",
+   "asset_id": "evd0002",
+   "group_id": "evd0002",
+   "caption": "evd0002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：evd0003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0003.jpg",
+   "asset_id": "evd0003",
+   "group_id": "evd0003",
+   "caption": "evd0003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：evd0004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0004.jpg",
+   "asset_id": "evd0004",
+   "group_id": "evd0004",
+   "caption": "evd0004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：evd0005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0005.jpg",
+   "asset_id": "evd0005",
+   "group_id": "evd0005",
+   "caption": "evd0005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：evd0006】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0006.jpg",
+   "asset_id": "evd0006",
+   "group_id": "evd0006",
+   "caption": "evd0006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：evd0007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0007.jpg",
+   "asset_id": "evd0007",
+   "group_id": "evd0007",
+   "caption": "evd0007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：evd0008】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0008.jpg",
+   "asset_id": "evd0008",
+   "group_id": "evd0008",
+   "caption": "evd0008"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：evd0009】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0009.jpg",
+   "asset_id": "evd0009",
+   "group_id": "evd0009",
+   "caption": "evd0009"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：evd000最終決戦】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd000最終決戦",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd000.jpg",
+   "asset_id": "evd000",
+   "group_id": "evd000最終決戦",
+   "caption": "evd000最終決戦"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：evd000最終決戦a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd000最終決戦a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd000_a.jpg",
+   "asset_id": "evd000_a",
+   "group_id": "evd000最終決戦a",
+   "caption": "evd000最終決戦a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：evd000最終決戦b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd000最終決戦b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd000_b.jpg",
+   "asset_id": "evd000_b",
+   "group_id": "evd000最終決戦b",
+   "caption": "evd000最終決戦b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：evd000最終決戦c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd000最終決戦c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd000_c.jpg",
+   "asset_id": "evd000_c",
+   "group_id": "evd000最終決戦c",
+   "caption": "evd000最終決戦c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：evd000異空間飛ばされ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd000異空間飛ばされ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd000_0034.jpg",
+   "asset_id": "evd000_0034",
+   "group_id": "evd000異空間飛ばされ",
+   "caption": "evd000異空間飛ばされ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：evd0010】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0010.jpg",
+   "asset_id": "evd0010",
+   "group_id": "evd0010",
+   "caption": "evd0010"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：evd0011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0011.jpg",
+   "asset_id": "evd0011",
+   "group_id": "evd0011",
+   "caption": "evd0011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：evd0012a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0012a.jpg",
+   "asset_id": "evd0012a",
+   "group_id": "evd0012",
+   "caption": "evd0012a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：evd0013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0013.jpg",
+   "asset_id": "evd0013",
+   "group_id": "evd0013",
+   "caption": "evd0013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：evd0014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0014.jpg",
+   "asset_id": "evd0014",
+   "group_id": "evd0014",
+   "caption": "evd0014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：evd0015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0015.jpg",
+   "asset_id": "evd0015",
+   "group_id": "evd0015",
+   "caption": "evd0015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：evd0016】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0016",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0016.jpg",
+   "asset_id": "evd0016",
+   "group_id": "evd0016",
+   "caption": "evd0016"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：evd0017】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0017",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0017.jpg",
+   "asset_id": "evd0017",
+   "group_id": "evd0017",
+   "caption": "evd0017"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：evd0018】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0018",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0018.jpg",
+   "asset_id": "evd0018",
+   "group_id": "evd0018",
+   "caption": "evd0018"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：evd0019】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0019",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0019.jpg",
+   "asset_id": "evd0019",
+   "group_id": "evd0019",
+   "caption": "evd0019"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：evd0020】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0020",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0020.jpg",
+   "asset_id": "evd0020",
+   "group_id": "evd0020",
+   "caption": "evd0020"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：evd0022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0022.jpg",
+   "asset_id": "evd0022",
+   "group_id": "evd0022",
+   "caption": "evd0022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：evd0023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0023.jpg",
+   "asset_id": "evd0023",
+   "group_id": "evd0023",
+   "caption": "evd0023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：evd0024】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0024",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0024.jpg",
+   "asset_id": "evd0024",
+   "group_id": "evd0024",
+   "caption": "evd0024"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：evd0025】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0025",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0025.jpg",
+   "asset_id": "evd0025",
+   "group_id": "evd0025",
+   "caption": "evd0025"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：evd0026】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0026",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0026.jpg",
+   "asset_id": "evd0026",
+   "group_id": "evd0026",
+   "caption": "evd0026"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：evd0027】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0027",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0027.jpg",
+   "asset_id": "evd0027",
+   "group_id": "evd0027",
+   "caption": "evd0027"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：evd0028】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0028",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0028.jpg",
+   "asset_id": "evd0028",
+   "group_id": "evd0028",
+   "caption": "evd0028"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：evd0029】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0029",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0029.jpg",
+   "asset_id": "evd0029",
+   "group_id": "evd0029",
+   "caption": "evd0029"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：evd0030】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd0030",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd0030.jpg",
+   "asset_id": "evd0030",
+   "group_id": "evd0030",
+   "caption": "evd0030"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：evd007001aゴンドラ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd007001aゴンドラ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd007001a.jpg",
+   "asset_id": "evd007001a",
+   "group_id": "evd007001aゴンドラ",
+   "caption": "evd007001aゴンドラ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：evd007001ゴンドラ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd007001ゴンドラ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd007001.jpg",
+   "asset_id": "evd007001",
+   "group_id": "evd007001ゴンドラ",
+   "caption": "evd007001ゴンドラ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：evd007002d倒れる】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd007002d倒れる",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd007002d.jpg",
+   "asset_id": "evd007002d",
+   "group_id": "evd007002d倒れる",
+   "caption": "evd007002d倒れる"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：evd007クトゥグア召喚a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd007クトゥグア召喚a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd007_a.jpg",
+   "asset_id": "evd007_a",
+   "group_id": "evd007クトゥグア召喚a",
+   "caption": "evd007クトゥグア召喚a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：evd007帰りのバス】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd007帰りのバス",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd007.jpg",
+   "asset_id": "evd007",
+   "group_id": "evd007帰りのバス",
+   "caption": "evd007帰りのバス"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：evd010宇宙】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd010宇宙",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd010.jpg",
+   "asset_id": "evd010",
+   "group_id": "evd010宇宙",
+   "caption": "evd010宇宙"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：evd011宇宙】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd011宇宙",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd011.jpg",
+   "asset_id": "evd011",
+   "group_id": "evd011宇宙",
+   "caption": "evd011宇宙"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：evd012b宇宙】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd012b宇宙",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd012b.jpg",
+   "asset_id": "evd012b",
+   "group_id": "evd012b宇宙",
+   "caption": "evd012b宇宙"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：evd013宇宙】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd013宇宙",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd013.jpg",
+   "asset_id": "evd013",
+   "group_id": "evd013宇宙",
+   "caption": "evd013宇宙"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：evd014宇宙】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd014宇宙",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd014.jpg",
+   "asset_id": "evd014",
+   "group_id": "evd014宇宙",
+   "caption": "evd014宇宙"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：evd015宇宙】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd015宇宙",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd015.jpg",
+   "asset_id": "evd015",
+   "group_id": "evd015宇宙",
+   "caption": "evd015宇宙"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：evd020ｄ宇宙登場】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd020_宇宙登場",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd020.jpg",
+   "asset_id": "evd020",
+   "group_id": "evd020_宇宙登場",
+   "caption": "evd020ｄ宇宙登場"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：evd021ｄ宇宙銃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd021_宇宙銃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd021.jpg",
+   "asset_id": "evd021",
+   "group_id": "evd021_宇宙銃",
+   "caption": "evd021ｄ宇宙銃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：evd022ｄ宇宙射撃イメージ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd022_宇宙射撃イメージ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd022.jpg",
+   "asset_id": "evd022",
+   "group_id": "evd022_宇宙射撃イメージ",
+   "caption": "evd022ｄ宇宙射撃イメージ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：evd024ｄ宇宙突進】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd024_宇宙突進",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd024.jpg",
+   "asset_id": "evd024",
+   "group_id": "evd024_宇宙突進",
+   "caption": "evd024ｄ宇宙突進"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：evd030宇宙リベル登場】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd030宇宙リベル登場",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd030.jpg",
+   "asset_id": "evd030",
+   "group_id": "evd030宇宙リベル登場",
+   "caption": "evd030宇宙リベル登場"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：evd031宇宙リベル攻撃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd031宇宙リベル攻撃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd031.jpg",
+   "asset_id": "evd031",
+   "group_id": "evd031宇宙リベル攻撃",
+   "caption": "evd031宇宙リベル攻撃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：evd032宇宙リベル攻撃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd032宇宙リベル攻撃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd032.jpg",
+   "asset_id": "evd032",
+   "group_id": "evd032宇宙リベル攻撃",
+   "caption": "evd032宇宙リベル攻撃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：evd033宇宙リベル攻撃ンカズイ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd033宇宙リベル攻撃ンカズイ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd033.jpg",
+   "asset_id": "evd033",
+   "group_id": "evd033宇宙リベル攻撃ンカズイ",
+   "caption": "evd033宇宙リベル攻撃ンカズイ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：evd040宇宙２機落ちる】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd040宇宙_機落ちる",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd040.jpg",
+   "asset_id": "evd040",
+   "group_id": "evd040宇宙_機落ちる",
+   "caption": "evd040宇宙２機落ちる"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：evd041宇宙２機落ちる】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd041宇宙_機落ちる",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd041.jpg",
+   "asset_id": "evd041",
+   "group_id": "evd041宇宙_機落ちる",
+   "caption": "evd041宇宙２機落ちる"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：evd060宇宙十字架】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd060宇宙十字架",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd060.jpg",
+   "asset_id": "evd060",
+   "group_id": "evd060宇宙十字架",
+   "caption": "evd060宇宙十字架"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：evd070_リベル見下ろしb】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd070_リベル見下ろしb",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd070__b.jpg",
+   "asset_id": "evd070__b",
+   "group_id": "evd070_リベル見下ろしb",
+   "caption": "evd070_リベル見下ろしb"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：evd070宇宙リベル見下ろし】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd070宇宙リベル見下ろし",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd070.jpg",
+   "asset_id": "evd070",
+   "group_id": "evd070宇宙リベル見下ろし",
+   "caption": "evd070宇宙リベル見下ろし"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：evd071見下ろし】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd071見下ろし",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd071.jpg",
+   "asset_id": "evd071",
+   "group_id": "evd071見下ろし",
+   "caption": "evd071見下ろし"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：evd080アーカム遠景】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd080アーカム遠景",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd080.jpg",
+   "asset_id": "evd080",
+   "group_id": "evd080アーカム遠景",
+   "caption": "evd080アーカム遠景"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：evd081アーカム遠景】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd081アーカム遠景",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd081.jpg",
+   "asset_id": "evd081",
+   "group_id": "evd081アーカム遠景",
+   "caption": "evd081アーカム遠景"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：evd090ｄハンガー】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd090_ハンガー",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd090.jpg",
+   "asset_id": "evd090",
+   "group_id": "evd090_ハンガー",
+   "caption": "evd090ｄハンガー"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：evd1000ｄ回し蹴り】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1000_回し蹴り",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1000.jpg",
+   "asset_id": "evd1000",
+   "group_id": "evd1000_回し蹴り",
+   "caption": "evd1000ｄ回し蹴り"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：evd100_ｄアップ腕】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd100__アップ腕",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd100.jpg",
+   "asset_id": "evd100",
+   "group_id": "evd100__アップ腕",
+   "caption": "evd100_ｄアップ腕"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：evd101-足】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd101-足",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd101-.jpg",
+   "asset_id": "evd101-",
+   "group_id": "evd101-足",
+   "caption": "evd101-足"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：evd101_ｄアップ脚】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd101__アップ脚",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd101.jpg",
+   "asset_id": "evd101",
+   "group_id": "evd101__アップ脚",
+   "caption": "evd101_ｄアップ脚"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：evd102_ｄアップ胴体】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd102__アップ胴体",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd102.jpg",
+   "asset_id": "evd102",
+   "group_id": "evd102__アップ胴体",
+   "caption": "evd102_ｄアップ胴体"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：evd1030リベル降下】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1030リベル降下",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1030.jpg",
+   "asset_id": "evd1030",
+   "group_id": "evd1030リベル降下",
+   "caption": "evd1030リベル降下"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：evd1031リベルアップ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1031リベルアップ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1031.jpg",
+   "asset_id": "evd1031",
+   "group_id": "evd1031リベルアップ",
+   "caption": "evd1031リベルアップ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：evd1033ｄ十字架】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1033_十字架",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1033.jpg",
+   "asset_id": "evd1033",
+   "group_id": "evd1033_十字架",
+   "caption": "evd1033ｄ十字架"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：evd1034リベル光る】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1034リベル光る",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1034.jpg",
+   "asset_id": "evd1034",
+   "group_id": "evd1034リベル光る",
+   "caption": "evd1034リベル光る"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：evd1035リベル手光】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1035リベル手光",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1035.jpg",
+   "asset_id": "evd1035",
+   "group_id": "evd1035リベル手光",
+   "caption": "evd1035リベル手光"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：evd1036ｄ復活】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1036_復活",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1036.jpg",
+   "asset_id": "evd1036",
+   "group_id": "evd1036_復活",
+   "caption": "evd1036ｄ復活"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：evd1036a光の柱】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1036a光の柱",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1036a.jpg",
+   "asset_id": "evd1036a",
+   "group_id": "evd1036a光の柱",
+   "caption": "evd1036a光の柱"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：evd1037クトゥルー術式】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1037クトゥルー術式",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1037.jpg",
+   "asset_id": "evd1037",
+   "group_id": "evd1037クトゥルー術式",
+   "caption": "evd1037クトゥルー術式"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：evd1039ｄ立ち】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1039_立ち",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1039.jpg",
+   "asset_id": "evd1039",
+   "group_id": "evd1039_立ち",
+   "caption": "evd1039ｄ立ち"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：evd103_ｄアップ顔】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd103__アップ顔",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd103.jpg",
+   "asset_id": "evd103",
+   "group_id": "evd103__アップ顔",
+   "caption": "evd103_ｄアップ顔"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：evd1041肉発生】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1041肉発生",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1041.jpg",
+   "asset_id": "evd1041",
+   "group_id": "evd1041肉発生",
+   "caption": "evd1041肉発生"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：evd1042肉玉座】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1042肉玉座",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1042.jpg",
+   "asset_id": "evd1042",
+   "group_id": "evd1042肉玉座",
+   "caption": "evd1042肉玉座"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：evd1042肉玉座a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1042肉玉座a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1042_a.jpg",
+   "asset_id": "evd1042_a",
+   "group_id": "evd1042肉玉座a",
+   "caption": "evd1042肉玉座a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：evd104ｄアップ_顔】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd104_アップ_顔",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd104.jpg",
+   "asset_id": "evd104",
+   "group_id": "evd104_アップ_顔",
+   "caption": "evd104ｄアップ_顔"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：evd1050aペンタゴン】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1050aペンタゴン",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1050a.jpg",
+   "asset_id": "evd1050a",
+   "group_id": "evd1050aペンタゴン",
+   "caption": "evd1050aペンタゴン"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：evd1050ペンタゴン】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1050ペンタゴン",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1050.jpg",
+   "asset_id": "evd1050",
+   "group_id": "evd1050ペンタゴン",
+   "caption": "evd1050ペンタゴン"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：evd1051ミサイル発射】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1051ミサイル発射",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1051.jpg",
+   "asset_id": "evd1051",
+   "group_id": "evd1051ミサイル発射",
+   "caption": "evd1051ミサイル発射"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：evd1052ミサイル接近】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1052ミサイル接近",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1052.jpg",
+   "asset_id": "evd1052",
+   "group_id": "evd1052ミサイル接近",
+   "caption": "evd1052ミサイル接近"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：evd1053ミサイル接近】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1053ミサイル接近",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1053.jpg",
+   "asset_id": "evd1053",
+   "group_id": "evd1053ミサイル接近",
+   "caption": "evd1053ミサイル接近"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：evd1061ｄ二丁拳銃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1061_二丁拳銃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1061.jpg",
+   "asset_id": "evd1061",
+   "group_id": "evd1061_二丁拳銃",
+   "caption": "evd1061ｄ二丁拳銃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：evd1061aｄ二丁拳銃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1061a_二丁拳銃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1061a.jpg",
+   "asset_id": "evd1061a",
+   "group_id": "evd1061a_二丁拳銃",
+   "caption": "evd1061aｄ二丁拳銃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：evd1061bｄ二丁拳銃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1061b_二丁拳銃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1061b.jpg",
+   "asset_id": "evd1061b",
+   "group_id": "evd1061b_二丁拳銃",
+   "caption": "evd1061bｄ二丁拳銃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：evd1062神獣】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1062神獣",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1062.jpg",
+   "asset_id": "evd1062",
+   "group_id": "evd1062神獣",
+   "caption": "evd1062神獣"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：evd1065リベル歌】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1065リベル歌",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1065.jpg",
+   "asset_id": "evd1065",
+   "group_id": "evd1065リベル歌",
+   "caption": "evd1065リベル歌"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：evd1067ｄｖｓリベル】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1067_リベル",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1067.jpg",
+   "asset_id": "evd1067",
+   "group_id": "evd1067_リベル",
+   "caption": "evd1067ｄｖｓリベル"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：evd1071aベルゼ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1071aベルゼ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1071a.jpg",
+   "asset_id": "evd1071a",
+   "group_id": "evd1071aベルゼ",
+   "caption": "evd1071aベルゼ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：evd1071ベルゼ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1071ベルゼ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1071.jpg",
+   "asset_id": "evd1071",
+   "group_id": "evd1071ベルゼ",
+   "caption": "evd1071ベルゼ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：evd1072クラーケン】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1072クラーケン",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1072.jpg",
+   "asset_id": "evd1072",
+   "group_id": "evd1072クラーケン",
+   "caption": "evd1072クラーケン"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：evd1073ビヤーキ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1073ビヤーキ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1073.jpg",
+   "asset_id": "evd1073",
+   "group_id": "evd1073ビヤーキ",
+   "caption": "evd1073ビヤーキ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：evd1074皇牙】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1074皇牙",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1074.jpg",
+   "asset_id": "evd1074",
+   "group_id": "evd1074皇牙",
+   "caption": "evd1074皇牙"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：evd1075サイクラ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1075サイクラ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1075.jpg",
+   "asset_id": "evd1075",
+   "group_id": "evd1075サイクラ",
+   "caption": "evd1075サイクラ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：evd1076レガシー】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1076レガシー",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1076.jpg",
+   "asset_id": "evd1076",
+   "group_id": "evd1076レガシー",
+   "caption": "evd1076レガシー"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：evd1077アンチクロス】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1077アンチクロス",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1077.jpg",
+   "asset_id": "evd1077",
+   "group_id": "evd1077アンチクロス",
+   "caption": "evd1077アンチクロス"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：evd1080オーガ袈裟切り】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1080オーガ袈裟切り",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1080.jpg",
+   "asset_id": "evd1080",
+   "group_id": "evd1080オーガ袈裟切り",
+   "caption": "evd1080オーガ袈裟切り"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：evd1082リベル袈裟切り】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1082リベル袈裟切り",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1082.jpg",
+   "asset_id": "evd1082",
+   "group_id": "evd1082リベル袈裟切り",
+   "caption": "evd1082リベル袈裟切り"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：evd1090レガシーアップ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1090レガシーアップ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1090.jpg",
+   "asset_id": "evd1090",
+   "group_id": "evd1090レガシーアップ",
+   "caption": "evd1090レガシーアップ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：evd1091サイクラ三角】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1091サイクラ三角",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1091.jpg",
+   "asset_id": "evd1091",
+   "group_id": "evd1091サイクラ三角",
+   "caption": "evd1091サイクラ三角"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：evd1092レガシー攻撃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1092レガシー攻撃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1092.jpg",
+   "asset_id": "evd1092",
+   "group_id": "evd1092レガシー攻撃",
+   "caption": "evd1092レガシー攻撃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：evd1093aレガシー攻撃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1093aレガシー攻撃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1093a.jpg",
+   "asset_id": "evd1093a",
+   "group_id": "evd1093aレガシー攻撃",
+   "caption": "evd1093aレガシー攻撃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：evd1093レガシー攻撃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1093レガシー攻撃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1093.jpg",
+   "asset_id": "evd1093",
+   "group_id": "evd1093レガシー攻撃",
+   "caption": "evd1093レガシー攻撃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：evd110ｄ跳び蹴り】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd110_跳び蹴り",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd110.jpg",
+   "asset_id": "evd110",
+   "group_id": "evd110_跳び蹴り",
+   "caption": "evd110ｄ跳び蹴り"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：evd1111ｄ顔爆発】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1111_顔爆発",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1111.jpg",
+   "asset_id": "evd1111",
+   "group_id": "evd1111_顔爆発",
+   "caption": "evd1111ｄ顔爆発"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：evd1121ｄ爆発】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1121_爆発",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1121.jpg",
+   "asset_id": "evd1121",
+   "group_id": "evd1121_爆発",
+   "caption": "evd1121ｄ爆発"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：evd1140大学】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1140大学",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1140.jpg",
+   "asset_id": "evd1140",
+   "group_id": "evd1140大学",
+   "caption": "evd1140大学"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：evd1170破壊ロボモノアイ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1170破壊ロボモノアイ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1170.jpg",
+   "asset_id": "evd1170",
+   "group_id": "evd1170破壊ロボモノアイ",
+   "caption": "evd1170破壊ロボモノアイ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：evd1172破壊ロボ急降下】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1172破壊ロボ急降下",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1172.jpg",
+   "asset_id": "evd1172",
+   "group_id": "evd1172破壊ロボ急降下",
+   "caption": "evd1172破壊ロボ急降下"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：evd1180ｄ円月刀】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1180_円月刀",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1180.jpg",
+   "asset_id": "evd1180",
+   "group_id": "evd1180_円月刀",
+   "caption": "evd1180ｄ円月刀"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：evd1190水】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1190水",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1190.jpg",
+   "asset_id": "evd1190",
+   "group_id": "evd1190水",
+   "caption": "evd1190水"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：evd120ｄ着地】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd120_着地",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd120.jpg",
+   "asset_id": "evd120",
+   "group_id": "evd120_着地",
+   "caption": "evd120ｄ着地"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：evd1210ｄレムリア】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1210_レムリア",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1210.jpg",
+   "asset_id": "evd1210",
+   "group_id": "evd1210_レムリア",
+   "caption": "evd1210ｄレムリア"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：evd1230クトゥグア発射】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1230クトゥグア発射",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1230.jpg",
+   "asset_id": "evd1230",
+   "group_id": "evd1230クトゥグア発射",
+   "caption": "evd1230クトゥグア発射"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：evd1240図書館走る】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1240図書館走る",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1240.jpg",
+   "asset_id": "evd1240",
+   "group_id": "evd1240図書館走る",
+   "caption": "evd1240図書館走る"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：evd1250aネクロノミコン】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1250aネクロノミコン",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1250a.jpg",
+   "asset_id": "evd1250a",
+   "group_id": "evd1250aネクロノミコン",
+   "caption": "evd1250aネクロノミコン"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：evd1250bネクロノミコン】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1250bネクロノミコン",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1250b.jpg",
+   "asset_id": "evd1250b",
+   "group_id": "evd1250bネクロノミコン",
+   "caption": "evd1250bネクロノミコン"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：evd1250ネクロノミコン】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1250ネクロノミコン",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1250.jpg",
+   "asset_id": "evd1250",
+   "group_id": "evd1250ネクロノミコン",
+   "caption": "evd1250ネクロノミコン"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：evd1260ビヤーキ召還】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1260ビヤーキ召還",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1260.jpg",
+   "asset_id": "evd1260",
+   "group_id": "evd1260ビヤーキ召還",
+   "caption": "evd1260ビヤーキ召還"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：evd1270褐色球体】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1270褐色球体",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1270.jpg",
+   "asset_id": "evd1270",
+   "group_id": "evd1270褐色球体",
+   "caption": "evd1270褐色球体"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：evd1281デモンベイン止まる】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1281デモンベイン止まる",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1281.jpg",
+   "asset_id": "evd1281",
+   "group_id": "evd1281デモンベイン止まる",
+   "caption": "evd1281デモンベイン止まる"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：evd1282aシャンタク】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1282aシャンタク",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1282a.jpg",
+   "asset_id": "evd1282a",
+   "group_id": "evd1282aシャンタク",
+   "caption": "evd1282aシャンタク"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：evd1282シャンタク】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1282シャンタク",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1282.jpg",
+   "asset_id": "evd1282",
+   "group_id": "evd1282シャンタク",
+   "caption": "evd1282シャンタク"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：evd1283ｄ発進】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1283_発進",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1283.jpg",
+   "asset_id": "evd1283",
+   "group_id": "evd1283_発進",
+   "caption": "evd1283ｄ発進"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：evd1284ｄｖｓビヤーキ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1284_ビヤーキ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1284.jpg",
+   "asset_id": "evd1284",
+   "group_id": "evd1284_ビヤーキ",
+   "caption": "evd1284ｄｖｓビヤーキ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：evd1285ｄ回避】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1285_回避",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1285.jpg",
+   "asset_id": "evd1285",
+   "group_id": "evd1285_回避",
+   "caption": "evd1285ｄ回避"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：evd1286ｄ円月刀】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1286_円月刀",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1286.jpg",
+   "asset_id": "evd1286",
+   "group_id": "evd1286_円月刀",
+   "caption": "evd1286ｄ円月刀"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：evd1286aｄ円月刀】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1286a_円月刀",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1286a.jpg",
+   "asset_id": "evd1286a",
+   "group_id": "evd1286a_円月刀",
+   "caption": "evd1286aｄ円月刀"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：evd1287ｄイタクァ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1287_イタクァ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1287.jpg",
+   "asset_id": "evd1287",
+   "group_id": "evd1287_イタクァ",
+   "caption": "evd1287ｄイタクァ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：evd1287aｄイタクァ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1287a_イタクァ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1287a.jpg",
+   "asset_id": "evd1287a",
+   "group_id": "evd1287a_イタクァ",
+   "caption": "evd1287aｄイタクァ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：evd1291膝つき】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1291膝つき",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1291.jpg",
+   "asset_id": "evd1291",
+   "group_id": "evd1291膝つき",
+   "caption": "evd1291膝つき"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：evd1292ビヤーキ突進】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1292ビヤーキ突進",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1292.jpg",
+   "asset_id": "evd1292",
+   "group_id": "evd1292ビヤーキ突進",
+   "caption": "evd1292ビヤーキ突進"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：evd1293ｄ斬】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1293_斬",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1293.jpg",
+   "asset_id": "evd1293",
+   "group_id": "evd1293_斬",
+   "caption": "evd1293ｄ斬"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：evd1293aｄ斬】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1293a_斬",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1293a.jpg",
+   "asset_id": "evd1293a",
+   "group_id": "evd1293a_斬",
+   "caption": "evd1293aｄ斬"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：evd1294ｄ刀向け】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1294_刀向け",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1294.jpg",
+   "asset_id": "evd1294",
+   "group_id": "evd1294_刀向け",
+   "caption": "evd1294ｄ刀向け"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：evd1294aｄ刀向け】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1294a_刀向け",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1294a.jpg",
+   "asset_id": "evd1294a",
+   "group_id": "evd1294a_刀向け",
+   "caption": "evd1294aｄ刀向け"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：evd1294bｄ刀向け】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1294b_刀向け",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1294b.jpg",
+   "asset_id": "evd1294b",
+   "group_id": "evd1294b_刀向け",
+   "caption": "evd1294bｄ刀向け"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：evd1294cｄ刀向け】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1294c_刀向け",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1294c.jpg",
+   "asset_id": "evd1294c",
+   "group_id": "evd1294c_刀向け",
+   "caption": "evd1294cｄ刀向け"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：evd1296ハエ人間】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1296ハエ人間",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1296.jpg",
+   "asset_id": "evd1296",
+   "group_id": "evd1296ハエ人間",
+   "caption": "evd1296ハエ人間"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：evd1300クトゥルー】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1300クトゥルー",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1300.jpg",
+   "asset_id": "evd1300",
+   "group_id": "evd1300クトゥルー",
+   "caption": "evd1300クトゥルー"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：evd130ｄ見上げ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd130_見上げ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd130.jpg",
+   "asset_id": "evd130",
+   "group_id": "evd130_見上げ",
+   "caption": "evd130ｄ見上げ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：evd1310ｄ飛翔】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1310_飛翔",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1310.jpg",
+   "asset_id": "evd1310",
+   "group_id": "evd1310_飛翔",
+   "caption": "evd1310ｄ飛翔"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：evd1320クトゥルー鉄槌】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1320クトゥルー鉄槌",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1320.jpg",
+   "asset_id": "evd1320",
+   "group_id": "evd1320クトゥルー鉄槌",
+   "caption": "evd1320クトゥルー鉄槌"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：evd1321クレーター】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1321クレーター",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1321.jpg",
+   "asset_id": "evd1321",
+   "group_id": "evd1321クレーター",
+   "caption": "evd1321クレーター"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：evd1322クトゥルー接近】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1322クトゥルー接近",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1322.jpg",
+   "asset_id": "evd1322",
+   "group_id": "evd1322クトゥルー接近",
+   "caption": "evd1322クトゥルー接近"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：evd1323クトゥルー消滅】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1323クトゥルー消滅",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1323.jpg",
+   "asset_id": "evd1323",
+   "group_id": "evd1323クトゥルー消滅",
+   "caption": "evd1323クトゥルー消滅"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：evd1330地下線路】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1330地下線路",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1330.jpg",
+   "asset_id": "evd1330",
+   "group_id": "evd1330地下線路",
+   "caption": "evd1330地下線路"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：evd1331a廃墟】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1331a廃墟",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1331a.jpg",
+   "asset_id": "evd1331a",
+   "group_id": "evd1331a廃墟",
+   "caption": "evd1331a廃墟"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：evd1331廃墟】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1331廃墟",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1331.jpg",
+   "asset_id": "evd1331",
+   "group_id": "evd1331廃墟",
+   "caption": "evd1331廃墟"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：evd1340太平洋】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1340太平洋",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1340.jpg",
+   "asset_id": "evd1340",
+   "group_id": "evd1340太平洋",
+   "caption": "evd1340太平洋"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：evd1341a太平洋】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1341a太平洋",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1341a.jpg",
+   "asset_id": "evd1341a",
+   "group_id": "evd1341a太平洋",
+   "caption": "evd1341a太平洋"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：evd1341b太平洋】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1341b太平洋",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1341b.jpg",
+   "asset_id": "evd1341b",
+   "group_id": "evd1341b太平洋",
+   "caption": "evd1341b太平洋"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：evd1341c太平洋】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1341c太平洋",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1341c.jpg",
+   "asset_id": "evd1341c",
+   "group_id": "evd1341c太平洋",
+   "caption": "evd1341c太平洋"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：evd1341太平洋】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1341太平洋",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1341.jpg",
+   "asset_id": "evd1341",
+   "group_id": "evd1341太平洋",
+   "caption": "evd1341太平洋"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 179：evd1342クトゥルー】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1342クトゥルー",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1342.jpg",
+   "asset_id": "evd1342",
+   "group_id": "evd1342クトゥルー",
+   "caption": "evd1342クトゥルー"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 180：evd1343a破壊ロボ軍団】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1343a破壊ロボ軍団",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1343a.jpg",
+   "asset_id": "evd1343a",
+   "group_id": "evd1343a破壊ロボ軍団",
+   "caption": "evd1343a破壊ロボ軍団"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 181：evd1343破壊ロボ軍団】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1343破壊ロボ軍団",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1343.jpg",
+   "asset_id": "evd1343",
+   "group_id": "evd1343破壊ロボ軍団",
+   "caption": "evd1343破壊ロボ軍団"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 182：evd1344ダゴン軍団】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1344ダゴン軍団",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1344.jpg",
+   "asset_id": "evd1344",
+   "group_id": "evd1344ダゴン軍団",
+   "caption": "evd1344ダゴン軍団"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 183：evd1345ｄa飛行】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1345_a飛行",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1345_a.jpg",
+   "asset_id": "evd1345_a",
+   "group_id": "evd1345_a飛行",
+   "caption": "evd1345ｄa飛行"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 184：evd1345ｄ飛行】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1345_飛行",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1345.jpg",
+   "asset_id": "evd1345",
+   "group_id": "evd1345_飛行",
+   "caption": "evd1345ｄ飛行"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 185：evd1345aｄ飛行】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1345a_飛行",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1345a.jpg",
+   "asset_id": "evd1345a",
+   "group_id": "evd1345a_飛行",
+   "caption": "evd1345aｄ飛行"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 186：evd1350クトゥグア】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1350クトゥグア",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1350.jpg",
+   "asset_id": "evd1350",
+   "group_id": "evd1350クトゥグア",
+   "caption": "evd1350クトゥグア"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 187：evd1351a円月刀】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1351a円月刀",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1351a.jpg",
+   "asset_id": "evd1351a",
+   "group_id": "evd1351a円月刀",
+   "caption": "evd1351a円月刀"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 188：evd1351円月刀】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1351円月刀",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1351.jpg",
+   "asset_id": "evd1351",
+   "group_id": "evd1351円月刀",
+   "caption": "evd1351円月刀"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 189：evd1352イタクァ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1352イタクァ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1352.jpg",
+   "asset_id": "evd1352",
+   "group_id": "evd1352イタクァ",
+   "caption": "evd1352イタクァ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 190：evd1352イタクァa】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1352イタクァa",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1352_a.jpg",
+   "asset_id": "evd1352_a",
+   "group_id": "evd1352イタクァa",
+   "caption": "evd1352イタクァa"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 191：evd1360波しぶき】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1360波しぶき",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1360.jpg",
+   "asset_id": "evd1360",
+   "group_id": "evd1360波しぶき",
+   "caption": "evd1360波しぶき"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 192：evd1370皇牙】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1370皇牙",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1370.jpg",
+   "asset_id": "evd1370",
+   "group_id": "evd1370皇牙",
+   "caption": "evd1370皇牙"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 193：evd1371皇牙アップ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1371皇牙アップ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1371.jpg",
+   "asset_id": "evd1371",
+   "group_id": "evd1371皇牙アップ",
+   "caption": "evd1371皇牙アップ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 194：evd1380海暗雲】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1380海暗雲",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1380.jpg",
+   "asset_id": "evd1380",
+   "group_id": "evd1380海暗雲",
+   "caption": "evd1380海暗雲"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 195：evd1381a連合艦隊】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1381a連合艦隊",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1381a.jpg",
+   "asset_id": "evd1381a",
+   "group_id": "evd1381a連合艦隊",
+   "caption": "evd1381a連合艦隊"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 196：evd1381b連合艦隊】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1381b連合艦隊",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1381b.jpg",
+   "asset_id": "evd1381b",
+   "group_id": "evd1381b連合艦隊",
+   "caption": "evd1381b連合艦隊"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 197：evd1381c連合艦隊】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1381c連合艦隊",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1381c.jpg",
+   "asset_id": "evd1381c",
+   "group_id": "evd1381c連合艦隊",
+   "caption": "evd1381c連合艦隊"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 198：evd1381連合艦隊】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1381連合艦隊",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1381.jpg",
+   "asset_id": "evd1381",
+   "group_id": "evd1381連合艦隊",
+   "caption": "evd1381連合艦隊"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 199：evd1382連合艦隊】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1382連合艦隊",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1382.jpg",
+   "asset_id": "evd1382",
+   "group_id": "evd1382連合艦隊",
+   "caption": "evd1382連合艦隊"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 200：evd1383連合艦隊】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1383連合艦隊",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1383.jpg",
+   "asset_id": "evd1383",
+   "group_id": "evd1383連合艦隊",
+   "caption": "evd1383連合艦隊"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 201：evd1390肉金属】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1390肉金属",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1390.jpg",
+   "asset_id": "evd1390",
+   "group_id": "evd1390肉金属",
+   "caption": "evd1390肉金属"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 202：evd1400サイクラ巨人】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1400サイクラ巨人",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1400.jpg",
+   "asset_id": "evd1400",
+   "group_id": "evd1400サイクラ巨人",
+   "caption": "evd1400サイクラ巨人"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 203：evd1401サイクラ巨人】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1401サイクラ巨人",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1401.jpg",
+   "asset_id": "evd1401",
+   "group_id": "evd1401サイクラ巨人",
+   "caption": "evd1401サイクラ巨人"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 204：evd140爆発汎用】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd140爆発汎用",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd140.jpg",
+   "asset_id": "evd140",
+   "group_id": "evd140爆発汎用",
+   "caption": "evd140爆発汎用"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 205：evd1410血の海】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1410血の海",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1410.jpg",
+   "asset_id": "evd1410",
+   "group_id": "evd1410血の海",
+   "caption": "evd1410血の海"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 206：evd1411血の海】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1411血の海",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1411.jpg",
+   "asset_id": "evd1411",
+   "group_id": "evd1411血の海",
+   "caption": "evd1411血の海"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 207：evd1412ｄｖｓレガシー】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1412_レガシー",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1412.jpg",
+   "asset_id": "evd1412",
+   "group_id": "evd1412_レガシー",
+   "caption": "evd1412ｄｖｓレガシー"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 208：evd1413レガシー無敵】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1413レガシー無敵",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1413.jpg",
+   "asset_id": "evd1413",
+   "group_id": "evd1413レガシー無敵",
+   "caption": "evd1413レガシー無敵"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 209：evd1414レガシー攻撃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1414レガシー攻撃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1414.jpg",
+   "asset_id": "evd1414",
+   "group_id": "evd1414レガシー攻撃",
+   "caption": "evd1414レガシー攻撃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 210：evd1415aクトゥグア】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1415aクトゥグア",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1415a.jpg",
+   "asset_id": "evd1415a",
+   "group_id": "evd1415aクトゥグア",
+   "caption": "evd1415aクトゥグア"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 15 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 211：evd1415クトゥグア】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1415クトゥグア",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1415.jpg",
+   "asset_id": "evd1415",
+   "group_id": "evd1415クトゥグア",
+   "caption": "evd1415クトゥグア"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 212：evd1416レガシー被弾】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1416レガシー被弾",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1416.jpg",
+   "asset_id": "evd1416",
+   "group_id": "evd1416レガシー被弾",
+   "caption": "evd1416レガシー被弾"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 213：evd1417レガシー攻撃】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1417レガシー攻撃",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1417.jpg",
+   "asset_id": "evd1417",
+   "group_id": "evd1417レガシー攻撃",
+   "caption": "evd1417レガシー攻撃"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 214：evd1418レガシー燃える】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1418レガシー燃える",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1418.jpg",
+   "asset_id": "evd1418",
+   "group_id": "evd1418レガシー燃える",
+   "caption": "evd1418レガシー燃える"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 215：evd141爆発汎用】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd141爆発汎用",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd141.jpg",
+   "asset_id": "evd141",
+   "group_id": "evd141爆発汎用",
+   "caption": "evd141爆発汎用"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 216：evd142爆発汎用】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd142爆発汎用",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd142.jpg",
+   "asset_id": "evd142",
+   "group_id": "evd142爆発汎用",
+   "caption": "evd142爆発汎用"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 217：evd1430サイクラ登場】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1430サイクラ登場",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1430.jpg",
+   "asset_id": "evd1430",
+   "group_id": "evd1430サイクラ登場",
+   "caption": "evd1430サイクラ登場"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 218：evd143空中爆発汎用】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd143空中爆発汎用",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd143.jpg",
+   "asset_id": "evd143",
+   "group_id": "evd143空中爆発汎用",
+   "caption": "evd143空中爆発汎用"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 219：evd1440ネームレス登場】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1440ネームレス登場",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1440.jpg",
+   "asset_id": "evd1440",
+   "group_id": "evd1440ネームレス登場",
+   "caption": "evd1440ネームレス登場"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 220：evd1441ネームレス】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd1441ネームレス",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/058-Demonbane/evd1441.jpg",
+   "asset_id": "evd1441",
+   "group_id": "evd1441ネームレス",
+   "caption": "evd1441ネームレス"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [
@@ -330221,5 +335294,6 @@
    "text": "【DEAD END】"
   }
  ],
- "title": "斩魔大圣 Demonbane（树状合订本）"
+ "title": "斩魔大圣 Demonbane（树状合订本）",
+ "cover": "data/cg_assets/058-Demonbane/cover.jpg"
 }

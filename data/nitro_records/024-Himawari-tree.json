@@ -21,22 +21,27 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通线「1st Episode」"
+   "text": "第一部　共通线「1st Episode」",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "共通线「1st Episode」　CO_01.cst–CO_16.cst　16 章 / 14821 段 / 206257 字"
+   "text": "【共通线「1st Episode」　CO_01.cst–CO_16.cst　16 章 / 14821 段 / 206257 字】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "1st Episode 共通线，16 个章节文件（CO_01–CO_16）。依据：CO_01 内含 `CO_01_OP00_END/OP00_SKIPOK`（开场动画及其后续脚本），CO_15 开头即「２０５０年，初夏」；本段含全部女主与配角（阳一 2721／Aries 1515／银河 960／Aqua 946／明香 914 句），是唯一所有人都会经过的一段。CO_16 无正文。"
+   "text": "【1st Episode 共通线，16 个章节文件（CO_01–CO_16）。依据：CO_01 内含 `CO_01_OP00_END/OP00_SKIPOK`（开场动画及其后续脚本），CO_15 开头即「２０５０年，初夏」；本段含全部女主与配角（阳一 2721／Aries 1515／银河 960／Aqua 946／明香 914 句），是唯一所有人都会经过的一段。CO_16 无正文。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_01　605 段 / 8733 字　主名：阳一 101／银河 72／明香 38　文件：7"
+   "text": "【▸ CO_01　605 段 / 8733 字　主名：阳一 101／银河 72／明香 38　文件：7】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3066,7 +3071,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_02　1229 段 / 17065 字　主名：阳一 203／Aries 125／明香 115　文件：7"
+   "text": "【▸ CO_02　1229 段 / 17065 字　主名：阳一 203／Aries 125／明香 115　文件：7】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9216,7 +9222,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_03　997 段 / 13839 字　主名：阳一 158／Aries 90／明香 72　文件：5"
+   "text": "【▸ CO_03　997 段 / 13839 字　主名：阳一 158／Aries 90／明香 72　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14206,7 +14213,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_04　1144 段 / 14991 字　主名：阳一 191／Aries 150／银河 140　文件：5"
+   "text": "【▸ CO_04　1144 段 / 14991 字　主名：阳一 191／Aries 150／银河 140　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19931,7 +19939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_05　1150 段 / 14592 字　主名：阳一 211／明香 144／Aries 133　文件：5"
+   "text": "【▸ CO_05　1150 段 / 14592 字　主名：阳一 211／明香 144／Aries 133　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25686,7 +25695,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_06　1014 段 / 12884 字　主名：阳一 173／Aqua 128／银河 119　文件：17"
+   "text": "【▸ CO_06　1014 段 / 12884 字　主名：阳一 173／Aqua 128／银河 119　文件：17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30761,7 +30771,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_07　717 段 / 9944 字　主名：阳一 157／Aqua 152／Aries 103　文件：9"
+   "text": "【▸ CO_07　717 段 / 9944 字　主名：阳一 157／Aqua 152／Aries 103　文件：9】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34351,7 +34362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_08　1078 段 / 15990 字　主名：阳一 244／Aqua 153／Aries 146　文件：10"
+   "text": "【▸ CO_08　1078 段 / 15990 字　主名：阳一 244／Aqua 153／Aries 146　文件：10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39746,7 +39758,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_09　1671 段 / 24302 字　主名：阳一 346／Aries 202／明香 190　文件：15"
+   "text": "【▸ CO_09　1671 段 / 24302 字　主名：阳一 346／Aries 202／明香 190　文件：15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48106,7 +48119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_10　2052 段 / 29843 字　主名：阳一 342／Aries 214／Aqua 165　文件：10"
+   "text": "【▸ CO_10　2052 段 / 29843 字　主名：阳一 342／Aries 214／Aqua 165　文件：10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58371,7 +58385,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_11　575 段 / 8094 字　主名：阳一 133／Aries 93／银河 40　文件：5"
+   "text": "【▸ CO_11　575 段 / 8094 字　主名：阳一 133／Aries 93／银河 40　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61251,7 +61266,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_12　1525 段 / 21389 字　主名：阳一 250／Aries 149／Aqua 106　文件：21"
+   "text": "【▸ CO_12　1525 段 / 21389 字　主名：阳一 250／Aries 149／Aqua 106　文件：21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68881,7 +68897,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_13　591 段 / 8105 字　主名：阳一 140／Aqua 41／Aries 35　文件：3"
+   "text": "【▸ CO_13　591 段 / 8105 字　主名：阳一 140／Aqua 41／Aries 35　文件：3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71841,7 +71858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_14　353 段 / 4795 字　主名：银河 61／阳一 60／Aries 11　文件：2"
+   "text": "【▸ CO_14　353 段 / 4795 字　主名：银河 61／阳一 60／Aries 11　文件：2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73611,7 +73629,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_15　120 段 / 1691 字　主名：阳一 12／Aqua 3　文件：5"
+   "text": "【▸ CO_15　120 段 / 1691 字　主名：阳一 12／Aqua 3　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74216,27 +74235,45 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ CO_16　0 段 / 0 字　主名：—"
+   "text": "【▸ CO_16　0 段 / 0 字　主名：—】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　大吾篇（Restart／2nd Episode）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　大吾篇（Restart／2nd Episode）」",
+     "target": "part-part_002"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　大吾篇（Restart／2nd Episode）"
+   "text": "第二部　大吾篇（Restart／2nd Episode）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "大吾篇（Restart／2nd Episode）　PA_00.cst–PA_17_NOSRSET.cst　18 章 / 15827 段 / 225343 字"
+   "text": "【大吾篇（Restart／2nd Episode）　PA_00.cst–PA_17_NOSRSET.cst　18 章 / 15827 段 / 225343 字】",
+   "anchor": "node-n_00017",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "标题画面『Restart』进入的 2nd Episode，主角换成大吾，18 章（PA_00–PA_17）。依据：大吾 2040 句为全篇第一说话人、PA_17「我是星乃明香里」为该线收束；攻略把此线结末记作≪星乃明香里≫END。"
+   "text": "【标题画面『Restart』进入的 2nd Episode，主角换成大吾，18 章（PA_00–PA_17）。依据：大吾 2040 句为全篇第一说话人、PA_17「我是星乃明香里」为该线收束；攻略把此线结末记作≪星乃明香里≫END。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_00　77 段 / 1118 字　主名：Aqua 16／Aries 12"
+   "text": "【▸ PA_00　77 段 / 1118 字　主名：Aqua 16／Aries 12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74626,7 +74663,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_01　986 段 / 14659 字　主名：Aqua 187／Aoi 133／宗一郎 71"
+   "text": "【▸ PA_01　986 段 / 14659 字　主名：Aqua 187／Aoi 133／宗一郎 71】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79561,7 +79599,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_02　1220 段 / 16984 字　主名：Aqua 278／大吾 203／Aoi 59"
+   "text": "【▸ PA_02　1220 段 / 16984 字　主名：Aqua 278／大吾 203／Aoi 59】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85666,7 +85705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_03　1318 段 / 17817 字　主名：Aqua 279／大吾 136／Aoi 114"
+   "text": "【▸ PA_03　1318 段 / 17817 字　主名：Aqua 279／大吾 136／Aoi 114】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92261,7 +92301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_04　1262 段 / 18872 字　主名：大吾 249／Aqua 217／Aries 86"
+   "text": "【▸ PA_04　1262 段 / 18872 字　主名：大吾 249／Aqua 217／Aries 86】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98576,7 +98617,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_05　1066 段 / 15215 字　主名：Aqua 181／大吾 118／Aoi 91"
+   "text": "【▸ PA_05　1066 段 / 15215 字　主名：Aqua 181／大吾 118／Aoi 91】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103911,7 +103953,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_06　1206 段 / 17624 字　主名：Aqua 200／宗一郎 151／Aries 76"
+   "text": "【▸ PA_06　1206 段 / 17624 字　主名：Aqua 200／宗一郎 151／Aries 76】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109946,7 +109989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_07　1009 段 / 15631 字　主名：男人 155／宗一郎 130／Aqua 121"
+   "text": "【▸ PA_07　1009 段 / 15631 字　主名：男人 155／宗一郎 130／Aqua 121】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114996,7 +115040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_08　823 段 / 11953 字　主名：Aqua 131／明 129／Aries 59"
+   "text": "【▸ PA_08　823 段 / 11953 字　主名：Aqua 131／明 129／Aries 59】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119116,7 +119161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_09　651 段 / 9271 字　主名：Aqua 136／大吾 85／Aries 46"
+   "text": "【▸ PA_09　651 段 / 9271 字　主名：Aqua 136／大吾 85／Aries 46】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122376,7 +122422,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_10　112 段 / 1552 字　主名：明 33／明香里 23／Aqua 1"
+   "text": "【▸ PA_10　112 段 / 1552 字　主名：明 33／明香里 23／Aqua 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122941,7 +122988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_11　539 段 / 7290 字　主名：大吾 134／Aqua 63／明香里 16"
+   "text": "【▸ PA_11　539 段 / 7290 字　主名：大吾 134／Aqua 63／明香里 16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125641,7 +125689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_12　454 段 / 7365 字　主名：大吾 142／Aqua 72／明香里 29"
+   "text": "【▸ PA_12　454 段 / 7365 字　主名：大吾 142／Aqua 72／明香里 29】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127916,7 +127965,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_13　603 段 / 9557 字　主名：Aqua 111／大吾 75／Aries 48"
+   "text": "【▸ PA_13　603 段 / 9557 字　主名：Aqua 111／大吾 75／Aries 48】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130936,7 +130986,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_14　558 段 / 8929 字　主名：Aqua 101／大吾 86／明香里 22"
+   "text": "【▸ PA_14　558 段 / 8929 字　主名：Aqua 101／大吾 86／明香里 22】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133731,7 +133782,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_15　1040 段 / 13661 字　主名：Aqua 212／大吾 101／明香里 77　文件：5"
+   "text": "【▸ PA_15　1040 段 / 13661 字　主名：Aqua 212／大吾 101／明香里 77　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138936,7 +138988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_16　1142 段 / 14804 字　主名：Aqua 188／大吾 187／明 160　文件：2"
+   "text": "【▸ PA_16　1142 段 / 14804 字　主名：Aqua 188／大吾 187／明 160　文件：2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144651,7 +144704,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ PA_17　1761 段 / 23041 字　主名：大吾 398／Aqua 341／Aries 42　文件：3"
+   "text": "【▸ PA_17　1761 段 / 23041 字　主名：大吾 398／Aqua 341／Aries 42　文件：3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153459,24 +153513,41 @@
    "text": "――――晚安，大吾。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　アクア线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　アクア线」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　アクア线"
+   "text": "第三部　アクア线",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "アクア线　AQ_01.cst–AQ_08_NOSRSET.cst　8 章 / 9501 段 / 139619 字"
+   "text": "【アクア线　AQ_01.cst–AQ_08_NOSRSET.cst　8 章 / 9501 段 / 139619 字】",
+   "anchor": "node-n_00035",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "アクア线，8 章（AQ_01–AQ_08）。依据：说话人以 Aqua 2105／阳一 1900 为主，攻略第三条线≪アクア≫END；AQ_07_STAFF_END 说明它是独立收尾的线。"
+   "text": "【アクア线，8 章（AQ_01–AQ_08）。依据：说话人以 Aqua 2105／阳一 1900 为主，攻略第三条线≪アクア≫END；AQ_07_STAFF_END 说明它是独立收尾的线。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AQ_01　497 段 / 7662 字　主名：Aqua 152／阳一 114／Aries 28"
+   "text": "【▸ AQ_01　497 段 / 7662 字　主名：Aqua 152／阳一 114／Aries 28】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -155966,7 +156037,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AQ_02　1283 段 / 19679 字　主名：Aqua 282／阳一 234／银河 173　文件：8"
+   "text": "【▸ AQ_02　1283 段 / 19679 字　主名：Aqua 282／阳一 234／银河 173　文件：8】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162386,7 +162458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AQ_03　1187 段 / 17006 字　主名：阳一 257／Aqua 243／Aries 94　文件：5"
+   "text": "【▸ AQ_03　1187 段 / 17006 字　主名：阳一 257／Aqua 243／Aries 94　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -168326,7 +168399,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AQ_04　1511 段 / 20324 字　主名：阳一 328／Aqua 313／明香 91　文件：8"
+   "text": "【▸ AQ_04　1511 段 / 20324 字　主名：阳一 328／Aqua 313／明香 91　文件：8】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -175886,7 +175960,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AQ_05　2210 段 / 31452 字　主名：Aqua 451／阳一 420／银河 150　文件：5"
+   "text": "【▸ AQ_05　2210 段 / 31452 字　主名：Aqua 451／阳一 420／银河 150　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -186941,7 +187016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AQ_06　1872 段 / 28569 字　主名：Aqua 417／阳一 335／Aries 188　文件：13"
+   "text": "【▸ AQ_06　1872 段 / 28569 字　主名：Aqua 417／阳一 335／Aries 188　文件：13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -196306,7 +196382,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AQ_07　704 段 / 11017 字　主名：Aqua 179／阳一 155／明 113　文件：2"
+   "text": "【▸ AQ_07　704 段 / 11017 字　主名：Aqua 179／阳一 155／明 113　文件：2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -199831,7 +199908,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AQ_08　237 段 / 3910 字　主名：Aqua 68／阳一 57／Aries 18　文件：3"
+   "text": "【▸ AQ_08　237 段 / 3910 字　主名：Aqua 68／阳一 57／Aries 18　文件：3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -201019,24 +201097,41 @@
    "text": "——紧紧地牵着，这双手——。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　アリエス结末「摘出」」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　アリエス结末「摘出」」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　アリエス结末「摘出」"
+   "text": "第四部　アリエス结末「摘出」",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "アリエス结末「摘出」　AR_01.cst–AR_01_L_S01.cst　1 章 / 633 段 / 9411 字"
+   "text": "【アリエス结末「摘出」　AR_01.cst–AR_01_L_S01.cst　1 章 / 633 段 / 9411 字】",
+   "anchor": "node-n_00043",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "アリエス线的分支结末，仅 1 章（AR_01）。依据：正文末尾自带「ＥＮＤ『摘出』」，与攻略「從SAVE 19 开始 → 放开Aries → ≪摘出≫END」逐字对应；说话人 Aries 184／阳一 104。"
+   "text": "【アリエス线的分支结末，仅 1 章（AR_01）。依据：正文末尾自带「ＥＮＤ『摘出』」，与攻略「從SAVE 19 开始 → 放开Aries → ≪摘出≫END」逐字对应；说话人 Aries 184／阳一 104。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AR_01　633 段 / 9411 字　主名：Aries 184／阳一 104／？ 19　文件：5"
+   "text": "【▸ AR_01　633 段 / 9411 字　主名：Aries 184／阳一 104／？ 19　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -204204,24 +204299,41 @@
    "text": "………………。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　明香线」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　明香线」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　明香线"
+   "text": "第五部　明香线",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "明香线　AK_01.cst–AK_08_NOSRSET.cst　8 章 / 6967 段 / 99360 字"
+   "text": "【明香线　AK_01.cst–AK_08_NOSRSET.cst　8 章 / 6967 段 / 99360 字】",
+   "anchor": "node-n_00044",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "西園寺明香线，8 章（AK_01–AK_08，AK_01 无正文）。依据：明香 853 句、「明」468 句；攻略最后一条女主线≪西園寺明香≫END。AK_08 是另一女孩「秋樱」与「向日葵」的短 epilogue（「——我不会输给你的，阳哥哥」），本线收束后的一段预告。"
+   "text": "【西園寺明香线，8 章（AK_01–AK_08，AK_01 无正文）。依据：明香 853 句、「明」468 句；攻略最后一条女主线≪西園寺明香≫END。AK_08 是另一女孩「秋樱」与「向日葵」的短 epilogue（「——我不会输给你的，阳哥哥」），本线收束后的一段预告。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AK_01　229 段 / 3165 字　主名：阳一 45／明香 19／Aries 19　文件：2"
+   "text": "【▸ AK_01　229 段 / 3165 字　主名：阳一 45／明香 19／Aries 19　文件：2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -205371,7 +205483,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AK_02　915 段 / 13685 字　主名：阳一 201／银河 124／明香 98　文件：4"
+   "text": "【▸ AK_02　915 段 / 13685 字　主名：阳一 201／银河 124／明香 98　文件：4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -209951,7 +210064,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AK_03　1075 段 / 15702 字　主名：阳一 262／明香 118／乔尼 69　文件：5"
+   "text": "【▸ AK_03　1075 段 / 15702 字　主名：阳一 262／明香 118／乔尼 69　文件：5】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -215331,7 +215445,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AK_04　1339 段 / 18702 字　主名：阳一 237／Aqua 157／明 106"
+   "text": "【▸ AK_04　1339 段 / 18702 字　主名：阳一 237／Aqua 157／明 106】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -222031,7 +222146,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AK_05　1882 段 / 25252 字　主名：阳一 372／明香 319／明 142　文件：8"
+   "text": "【▸ AK_05　1882 段 / 25252 字　主名：阳一 372／明香 319／明 142　文件：8】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -231446,7 +231562,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AK_06　1274 段 / 19182 字　主名：阳一 273／明 187／明香 175　文件：13"
+   "text": "【▸ AK_06　1274 段 / 19182 字　主名：阳一 273／明 187／明香 175　文件：13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -237821,7 +237938,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AK_07　182 段 / 2633 字　主名：阳一 41／明香 39／乔尼 7　文件：3"
+   "text": "【▸ AK_07　182 段 / 2633 字　主名：阳一 41／明香 39／乔尼 7　文件：3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -238736,7 +238854,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AK_08　71 段 / 1039 字　主名：秋樱 40／向日葵 12／？ 5　文件：3"
+   "text": "【▸ AK_08　71 段 / 1039 字　主名：秋樱 40／向日葵 12／？ 5　文件：3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -239094,24 +239213,41 @@
    "text": "「——我不会输给你的，阳哥哥。」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　葵篇（36 话短篇）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　葵篇（36 话短篇）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　葵篇（36 话短篇）"
+   "text": "第六部　葵篇（36 话短篇）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "葵篇（36 话短篇）　AO_01.cst–AO_36.cst　36 章 / 828 段 / 10592 字"
+   "text": "【葵篇（36 话短篇）　AO_01.cst–AO_36.cst　36 章 / 828 段 / 10592 字】",
+   "anchor": "node-n_00052",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "葵（Aoi）的 36 个短篇（AO_01–AO_36），每话仅 3–53 句，说话人 阳一 367／葵 280。依据：36 之数与攻略「一鳴〜三十六鳴」全部看完才解锁第三十七鸣一致；AO_36 收在「――离开了向日葵盛开的山丘――」，即攻略所指的解锁篇。"
+   "text": "【葵（Aoi）的 36 个短篇（AO_01–AO_36），每话仅 3–53 句，说话人 阳一 367／葵 280。依据：36 之数与攻略「一鳴〜三十六鳴」全部看完才解锁第三十七鸣一致；AO_36 收在「――离开了向日葵盛开的山丘――」，即攻略所指的解锁篇。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_01　14 段 / 176 字　主名：葵 7／阳一 4／宗一郎 2"
+   "text": "【▸ AO_01　14 段 / 176 字　主名：葵 7／阳一 4／宗一郎 2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -239186,7 +239322,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_02　16 段 / 203 字　主名：葵 8／阳一 4／桐子 3"
+   "text": "【▸ AO_02　16 段 / 203 字　主名：葵 8／阳一 4／桐子 3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -239271,7 +239408,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_03　13 段 / 166 字　主名：葵 7／阳一 5"
+   "text": "【▸ AO_03　13 段 / 166 字　主名：葵 7／阳一 5】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -239341,7 +239479,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_04　20 段 / 262 字　主名：葵 10／阳一 7"
+   "text": "【▸ AO_04　20 段 / 262 字　主名：葵 10／阳一 7】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -239446,7 +239585,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_05　13 段 / 140 字　主名：阳一 7／葵 6"
+   "text": "【▸ AO_05　13 段 / 140 字　主名：阳一 7／葵 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -239516,7 +239656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_06　10 段 / 186 字　主名：阳一 6／葵 4"
+   "text": "【▸ AO_06　10 段 / 186 字　主名：阳一 6／葵 4】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -239571,7 +239712,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_07　14 段 / 259 字　主名：葵 8／阳一 6"
+   "text": "【▸ AO_07　14 段 / 259 字　主名：葵 8／阳一 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -239646,7 +239788,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_08　20 段 / 199 字　主名：葵 12／阳一 7"
+   "text": "【▸ AO_08　20 段 / 199 字　主名：葵 12／阳一 7】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -239751,7 +239894,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_09　15 段 / 210 字　主名：葵 7／阳一 7"
+   "text": "【▸ AO_09　15 段 / 210 字　主名：葵 7／阳一 7】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -239831,7 +239975,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_10　24 段 / 299 字　主名：阳一 16／葵 7"
+   "text": "【▸ AO_10　24 段 / 299 字　主名：阳一 16／葵 7】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -239956,7 +240101,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_11　18 段 / 222 字　主名：葵 8／阳一 7／女孩子 2"
+   "text": "【▸ AO_11　18 段 / 222 字　主名：葵 8／阳一 7／女孩子 2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240051,7 +240197,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_12　5 段 / 38 字　主名：葵 3／阳一 2"
+   "text": "【▸ AO_12　5 段 / 38 字　主名：葵 3／阳一 2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240081,7 +240228,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_13　21 段 / 234 字　主名：葵 13／阳一 8"
+   "text": "【▸ AO_13　21 段 / 234 字　主名：葵 13／阳一 8】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240191,7 +240339,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_14　7 段 / 69 字　主名：阳一 4／葵 3"
+   "text": "【▸ AO_14　7 段 / 69 字　主名：阳一 4／葵 3】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240231,7 +240380,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_15　13 段 / 133 字　主名：葵 10"
+   "text": "【▸ AO_15　13 段 / 133 字　主名：葵 10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240301,7 +240451,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_16　15 段 / 216 字　主名：阳一 15"
+   "text": "【▸ AO_16　15 段 / 216 字　主名：阳一 15】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240381,7 +240532,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_17　18 段 / 249 字　主名：葵 9／阳一 9"
+   "text": "【▸ AO_17　18 段 / 249 字　主名：葵 9／阳一 9】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240476,7 +240628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_18　21 段 / 245 字　主名：阳一 12／葵 9"
+   "text": "【▸ AO_18　21 段 / 245 字　主名：阳一 12／葵 9】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240586,7 +240739,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_19　17 段 / 218 字　主名：阳一 7／葵 7"
+   "text": "【▸ AO_19　17 段 / 218 字　主名：阳一 7／葵 7】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240676,7 +240830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_20　29 段 / 369 字　主名：阳一 14／葵 12"
+   "text": "【▸ AO_20　29 段 / 369 字　主名：阳一 14／葵 12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -240826,7 +240981,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_21　43 段 / 552 字　主名：葵 23／阳一 19"
+   "text": "【▸ AO_21　43 段 / 552 字　主名：葵 23／阳一 19】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -241046,7 +241202,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_22　3 段 / 21 字　主名：葵 1／阳一 1"
+   "text": "【▸ AO_22　3 段 / 21 字　主名：葵 1／阳一 1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -241066,7 +241223,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_23　27 段 / 308 字　主名：阳一 11／葵 8／小猫 4"
+   "text": "【▸ AO_23　27 段 / 308 字　主名：阳一 11／葵 8／小猫 4】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -241206,7 +241364,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_24　36 段 / 509 字　主名：葵 20／阳一 15／葵子 1"
+   "text": "【▸ AO_24　36 段 / 509 字　主名：葵 20／阳一 15／葵子 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -241391,7 +241550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_25　19 段 / 307 字　主名：阳一 10／葵 9"
+   "text": "【▸ AO_25　19 段 / 307 字　主名：阳一 10／葵 9】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -241491,7 +241651,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_26　27 段 / 423 字　主名：阳一 15／葵 10"
+   "text": "【▸ AO_26　27 段 / 423 字　主名：阳一 15／葵 10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -241631,7 +241792,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_27　53 段 / 390 字　主名：阳一 34／葵】 19"
+   "text": "【▸ AO_27　53 段 / 390 字　主名：阳一 34／葵】 19】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -241901,7 +242063,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_28　16 段 / 211 字　主名：阳一 8／宗一郎 8"
+   "text": "【▸ AO_28　16 段 / 211 字　主名：阳一 8／宗一郎 8】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -241986,7 +242149,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_29　29 段 / 326 字　主名：葵 13／阳一 13"
+   "text": "【▸ AO_29　29 段 / 326 字　主名：葵 13／阳一 13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -242136,7 +242300,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_30　10 段 / 103 字　主名：葵 5／阳一 5"
+   "text": "【▸ AO_30　10 段 / 103 字　主名：葵 5／阳一 5】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -242191,7 +242356,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_31　17 段 / 159 字　主名：葵 7／阳一 5"
+   "text": "【▸ AO_31　17 段 / 159 字　主名：葵 7／阳一 5】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -242281,7 +242447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_32　24 段 / 264 字　主名：阳一 9／葵 8"
+   "text": "【▸ AO_32　24 段 / 264 字　主名：阳一 9／葵 8】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -242406,7 +242573,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_33　29 段 / 453 字　主名：宗一郎 16／葵 8／阳一 4"
+   "text": "【▸ AO_33　29 段 / 453 字　主名：宗一郎 16／葵 8／阳一 4】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -242556,7 +242724,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_34　17 段 / 158 字　主名：阳一 10／葵 6"
+   "text": "【▸ AO_34　17 段 / 158 字　主名：阳一 10／葵 6】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -242646,7 +242815,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_35　17 段 / 172 字　主名：葵 8／阳一 7"
+   "text": "【▸ AO_35　17 段 / 172 字　主名：葵 8／阳一 7】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -242736,7 +242906,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ AO_36　138 段 / 2143 字　主名：阳一 54／Aries 27／葵 4"
+   "text": "【▸ AO_36　138 段 / 2143 字　主名：阳一 54／Aries 27／葵 4】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -243429,24 +243600,41 @@
    "text": "――离开了向日葵盛开的山丘――。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　附赠剧本（STORY 菜单）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　附赠剧本（STORY 菜单）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　附赠剧本（STORY 菜单）"
+   "text": "第七部　附赠剧本（STORY 菜单）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "附赠剧本（STORY 菜单）　EX_99.cst–EX_CM_STAFF_END.cst　1 组 / 5232 段 / 130886 字"
+   "text": "【附赠剧本（STORY 菜单）　EX_99.cst–EX_CM_STAFF_END.cst　1 组 / 5232 段 / 130886 字】",
+   "anchor": "node-n_00088",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "主菜单『STORY』下的追加剧本，50 个文件、43 个有正文，内部再分三组：EX_A*（島崎与红叶，宫浦/天文部，收在「to be continued to himawari．．．」）、EX_B*（岩鞠岛密室，島崎道之）、EX_C*（「１５７，６８０，０００」倒数的 13 段短篇）。对应攻略的 Another Side（こもれび／かげろう）与 2048-2050、Tips。**本组正文几乎没有说话人**（5232 段里只有 5 段带名字），见存疑。"
+   "text": "【主菜单『STORY』下的追加剧本，50 个文件、43 个有正文，内部再分三组：EX_A*（島崎与红叶，宫浦/天文部，收在「to be continued to himawari．．．」）、EX_B*（岩鞠岛密室，島崎道之）、EX_C*（「１５７，６８０，０００」倒数的 13 段短篇）。对应攻略的 Another Side（こもれび／かげろう）与 2048-2050、Tips。**本组正文几乎没有说话人**（5232 段里只有 5 段带名字），见存疑。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 序　完成报告（EX_99）　5 段 / 66 字　主名：大吾 2／明 1／Aqua 1"
+   "text": "【▸ 序　完成报告（EX_99）　5 段 / 66 字　主名：大吾 2／明 1／Aqua 1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -243476,7 +243664,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ａ组　島崎与红叶（こもれび／天文部）（EX_A0.cst、EX_A1.cst、EX_A1A.cst、EX_A1B.cst、EX_A2.cst、EX_A2A.cst、EX_A2B.cst、EX_A2C.cst、EX_A3.cst、EX_A3A.cst、EX_A4.cst、EX_A4_STAFF_END.cst、EX_A5.cst、EX_A5_NO_KAISOU_END.cst、EX_A5_XX_TITLE_NOCHANGE.cst）　2166 段 / 56164 字　主名：—"
+   "text": "【▸ Ａ组　島崎与红叶（こもれび／天文部）（EX_A0.cst、EX_A1.cst、EX_A1A.cst、EX_A1B.cst、EX_A2.cst、EX_A2A.cst、EX_A2B.cst、EX_A2C.cst、EX_A3.cst、EX_A3A.cst、EX_A4.cst、EX_A4_STAFF_END.cst、EX_A5.cst、EX_A5_NO_KAISOU_END.cst、EX_A5_XX_TITLE_NOCHANGE.cst）　2166 段 / 56164 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -254311,7 +254500,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｂ组　岩鞠岛（かげろう／密室）（EX_B0.cst、EX_B1.cst、EX_B1A.cst、EX_B2.cst、EX_B2A.cst、EX_B2B.cst、EX_B3.cst、EX_B3A.cst、EX_B3B.cst、EX_B4.cst、EX_B4A.cst、EX_B4B.cst、EX_B5.cst、EX_B5A.cst、EX_B5B.cst、EX_B6.cst、EX_B6_NO_KAISOU_END.cst、EX_B6_STAFF_END.cst、EX_B6_XX_HISTROY_NOCHANGE.cst）　2703 段 / 68532 字　主名：—"
+   "text": "【▸ Ｂ组　岩鞠岛（かげろう／密室）（EX_B0.cst、EX_B1.cst、EX_B1A.cst、EX_B2.cst、EX_B2A.cst、EX_B2B.cst、EX_B3.cst、EX_B3A.cst、EX_B3B.cst、EX_B4.cst、EX_B4A.cst、EX_B4B.cst、EX_B5.cst、EX_B5A.cst、EX_B5B.cst、EX_B6.cst、EX_B6_NO_KAISOU_END.cst、EX_B6_STAFF_END.cst、EX_B6_XX_HISTROY_NOCHANGE.cst）　2703 段 / 68532 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -267831,7 +268021,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｃ组　１５７，６８０，０００（倒数短篇）（EX_CA.cst、EX_CB.cst、EX_CC.cst、EX_CD.cst、EX_CE.cst、EX_CF.cst、EX_CG.cst、EX_CH.cst、EX_CI.cst、EX_CJ.cst、EX_CK.cst、EX_CL.cst、EX_CM.cst、EX_CM_NO_KAISOU_END.cst、EX_CM_STAFF_END.cst）　358 段 / 6124 字　主名：—"
+   "text": "【▸ Ｃ组　１５７，６８０，０００（倒数短篇）（EX_CA.cst、EX_CB.cst、EX_CC.cst、EX_CD.cst、EX_CE.cst、EX_CF.cst、EX_CG.cst、EX_CH.cst、EX_CI.cst、EX_CJ.cst、EX_CK.cst、EX_CL.cst、EX_CM.cst、EX_CM_NO_KAISOU_END.cst、EX_CM_STAFF_END.cst）　358 段 / 6124 字　主名：—】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -269625,5 +269816,6 @@
   }
  ],
  "status": [],
- "title": "向日葵：天空鹅卵石 Himawari -Pebble in the sky-（树状重排）"
+ "title": "向日葵：天空鹅卵石 Himawari -Pebble in the sky-（树状重排）",
+ "cover": "data/cg_assets/024-Himawari/cover.jpg"
 }

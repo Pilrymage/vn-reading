@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　11xx　四月・入学与雷電王"
+   "text": "第一部　11xx　四月・入学与雷電王",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 9 幕 / 2658 段 / 61551 字，脚本号 1101-1109。　分章依据（全篇通用）：`scr.xfl` 里的 `1000.gsc` 是总控脚本，里面 92 条 `0f 00 <u32 脚本号>` 指令（Liar-soft 的「执行脚本 N」，与 042 同一形状）把 1101-2212 每一幕按序号升序列了一次，且每章末尾插一条指向 2999（GAME OVER）的跳转；序号首两位（11xx-22xx）就是章号，本章即其中一族。逐条读首尾行可复核下表内容。"
+   "text": "【本章 9 幕 / 2658 段 / 61551 字，脚本号 1101-1109。　分章依据（全篇通用）：`scr.xfl` 里的 `1000.gsc` 是总控脚本，里面 92 条 `0f 00 <u32 脚本号>` 指令（Liar-soft 的「执行脚本 N」，与 042 同一形状）把 1101-2212 每一幕按序号升序列了一次，且每章末尾插一条指向 2999（GAME OVER）的跳转；序号首两位（11xx-22xx）就是章号，本章即其中一族。逐条读首尾行可复核下表内容。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1101 号脚本"
+   "text": "【第 1101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -596,7 +600,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1102 号脚本"
+   "text": "【第 1102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2311,7 +2316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1103 号脚本"
+   "text": "【第 1103 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3186,7 +3192,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1104 号脚本"
+   "text": "【第 1104 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4491,7 +4498,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1105 号脚本"
+   "text": "【第 1105 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5696,7 +5704,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1106 号脚本"
+   "text": "【第 1106 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8346,7 +8355,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1107 号脚本"
+   "text": "【第 1107 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9121,7 +9131,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1108 号脚本"
+   "text": "【第 1108 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11446,7 +11457,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1109 号脚本"
+   "text": "【第 1109 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13364,19 +13376,35 @@
    "text": "今も、どこかの世界の果てで──"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　12xx　犬与学园导览」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　12xx　犬与学园导览」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　12xx　犬与学园导览"
+   "text": "第二部　12xx　犬与学园导览",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 5 幕 / 1484 段 / 33701 字，脚本号 1201-1205。1201「おいで、ブランカ！」；1202「案内って……。 本当に案内でいいんです？ 学園を？」；1203 是围绕这条狗的「例題」，1205 收在「家族、じゃ。ないですよね。──マスター・テスラ」。"
+   "text": "【本章 5 幕 / 1484 段 / 33701 字，脚本号 1201-1205。1201「おいで、ブランカ！」；1202「案内って……。 本当に案内でいいんです？ 学園を？」；1203 是围绕这条狗的「例題」，1205 收在「家族、じゃ。ないですよね。──マスター・テスラ」。】",
+   "anchor": "node-n_00010",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1201 号脚本"
+   "text": "【第 1201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14291,7 +14319,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1202 号脚本"
+   "text": "【第 1202 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17056,7 +17085,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1203 号脚本"
+   "text": "【第 1203 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18821,7 +18851,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1204 号脚本"
+   "text": "【第 1204 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19411,7 +19442,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1205 号脚本"
+   "text": "【第 1205 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20819,19 +20851,35 @@
    "text": "──家族、じゃ。ないですよね。──マスター・テスラ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　13xx　大机关二号机的地下」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　13xx　大机关二号机的地下」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　13xx　大机关二号机的地下"
+   "text": "第三部　13xx　大机关二号机的地下",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 5 幕 / 1315 段 / 31252 字，脚本号 1301-1305。1301「地下数百フィート。学園中央地下区画、最奥部」；1303／1304 是火与少年的两篇「例題」；1305 在地下见到「線の細い男子」，收在「あたしが、もう、擦り切れそうになっていた頃──」。"
+   "text": "【本章 5 幕 / 1315 段 / 31252 字，脚本号 1301-1305。1301「地下数百フィート。学園中央地下区画、最奥部」；1303／1304 是火与少年的两篇「例題」；1305 在地下见到「線の細い男子」，收在「あたしが、もう、擦り切れそうになっていた頃──」。】",
+   "anchor": "node-n_00015",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1301 号脚本"
+   "text": "【第 1301 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21136,7 +21184,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1302 号脚本"
+   "text": "【第 1302 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22346,7 +22395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1303 号脚本"
+   "text": "【第 1303 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24211,7 +24261,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1304 号脚本"
+   "text": "【第 1304 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25701,7 +25752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1305 号脚本"
+   "text": "【第 1305 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27429,19 +27481,35 @@
    "text": "あたしが、もう、擦り切れそうになっていた頃──"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　14xx　姐弟与小提琴」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　14xx　姐弟与小提琴」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　14xx　姐弟与小提琴"
+   "text": "第四部　14xx　姐弟与小提琴",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 7 幕 / 1578 段 / 37926 字，脚本号 1401-1407。1401 是潮騒通り飘来的弦音；1404「例題です。ここに、一組の姉弟がいました」；1407「回答です。弟は、姉さんからは離れませんでした」。1406 让情报屋动起来。"
+   "text": "【本章 7 幕 / 1578 段 / 37926 字，脚本号 1401-1407。1401 是潮騒通り飘来的弦音；1404「例題です。ここに、一組の姉弟がいました」；1407「回答です。弟は、姉さんからは離れませんでした」。1406 让情报屋动起来。】",
+   "anchor": "node-n_00020",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1401 号脚本"
+   "text": "【第 1401 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27811,7 +27879,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1402 号脚本"
+   "text": "【第 1402 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28936,7 +29005,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1403 号脚本"
+   "text": "【第 1403 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30061,7 +30131,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1404 号脚本"
+   "text": "【第 1404 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31716,7 +31787,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1405 号脚本"
+   "text": "【第 1405 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32706,7 +32778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1406 号脚本"
+   "text": "【第 1406 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35081,7 +35154,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1407 号脚本"
+   "text": "【第 1407 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35364,19 +35438,35 @@
    "text": "そう、思いたい──"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　15xx　临海公邸的二泊三日」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　15xx　临海公邸的二泊三日」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　15xx　临海公邸的二泊三日"
+   "text": "第五部　15xx　临海公邸的二泊三日",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 14 幕 / 2921 段 / 70188 字，脚本号 1501-1514。全书最长的一章（14 幕）。1505「人工海浜区には駅がひとつしかなくて」；1506 白い彼听见「かつての夏の浜辺を思い出す波の音」；1512-1513 数式領域の战闘；1514 回到「夏休み、２週間目の朝」。"
+   "text": "【本章 14 幕 / 2921 段 / 70188 字，脚本号 1501-1514。全书最长的一章（14 幕）。1505「人工海浜区には駅がひとつしかなくて」；1506 白い彼听见「かつての夏の浜辺を思い出す波の音」；1512-1513 数式領域の战闘；1514 回到「夏休み、２週間目の朝」。】",
+   "anchor": "node-n_00027",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1501 号脚本"
+   "text": "【第 1501 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35826,7 +35916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1502 号脚本"
+   "text": "【第 1502 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36566,7 +36657,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1503 号脚本"
+   "text": "【第 1503 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37081,7 +37173,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1504 号脚本"
+   "text": "【第 1504 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38111,7 +38204,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1505 号脚本"
+   "text": "【第 1505 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39701,7 +39795,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1506 号脚本"
+   "text": "【第 1506 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40976,7 +41071,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1507 号脚本"
+   "text": "【第 1507 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41786,7 +41882,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1508 号脚本"
+   "text": "【第 1508 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42456,7 +42553,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1509 号脚本"
+   "text": "【第 1509 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43586,7 +43684,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1510 号脚本"
+   "text": "【第 1510 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44451,7 +44550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1511 号脚本"
+   "text": "【第 1511 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45781,7 +45881,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1512 号脚本"
+   "text": "【第 1512 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47441,7 +47542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1513 号脚本"
+   "text": "【第 1513 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49386,7 +49488,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1514 号脚本"
+   "text": "【第 1514 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50049,19 +50152,35 @@
    "text": "白い、曇り空──"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　16xx　九月・杀人道化师」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　16xx　九月・杀人道化师」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　16xx　九月・杀人道化师"
+   "text": "第六部　16xx　九月・杀人道化师",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 6 幕 / 1759 段 / 41186 字，脚本号 1601-1606。1601「９月１５日──時刻、午後１１時半ば」；1603「道化師の噂。年前の噂」；1605-1606 打到風紀警察本部棟，收在「（怖いものは、怖いの！）」。"
+   "text": "【本章 6 幕 / 1759 段 / 41186 字，脚本号 1601-1606。1601「９月１５日──時刻、午後１１時半ば」；1603「道化師の噂。年前の噂」；1605-1606 打到風紀警察本部棟，收在「（怖いものは、怖いの！）」。】",
+   "anchor": "node-n_00041",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1601 号脚本"
+   "text": "【第 1601 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50656,7 +50775,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1602 号脚本"
+   "text": "【第 1602 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51461,7 +51581,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1603 号脚本"
+   "text": "【第 1603 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53126,7 +53247,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1604 号脚本"
+   "text": "【第 1604 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55681,7 +55803,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1605 号脚本"
+   "text": "【第 1605 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57891,7 +58014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1606 号脚本"
+   "text": "【第 1606 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58884,19 +59008,35 @@
    "text": "（怖いものは、怖いの！）"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　17xx　学园祭的三天」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　17xx　学园祭的三天」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　17xx　学园祭的三天"
+   "text": "第七部　17xx　学园祭的三天",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 10 幕 / 2438 段 / 57376 字，脚本号 1701-1710。1703「……３０分後。迷子に、なっていた」＝学园祭第一天；1706「金曜日。１０月９日。時刻は、深夜３時１３分」；1708-1709 祭典背后的决斗；1710 收在「あった、ような──」。"
+   "text": "【本章 10 幕 / 2438 段 / 57376 字，脚本号 1701-1710。1703「……３０分後。迷子に、なっていた」＝学园祭第一天；1706「金曜日。１０月９日。時刻は、深夜３時１３分」；1708-1709 祭典背后的决斗；1710 收在「あった、ような──」。】",
+   "anchor": "node-n_00047",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1701 号脚本"
+   "text": "【第 1701 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59206,7 +59346,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1702 号脚本"
+   "text": "【第 1702 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59776,7 +59917,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1703 号脚本"
+   "text": "【第 1703 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60851,7 +60993,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1704 号脚本"
+   "text": "【第 1704 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63346,7 +63489,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1705 号脚本"
+   "text": "【第 1705 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64226,7 +64370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1706 号脚本"
+   "text": "【第 1706 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64651,7 +64796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1707 号脚本"
+   "text": "【第 1707 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67261,7 +67407,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1708 号脚本"
+   "text": "【第 1708 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68356,7 +68503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1709 号脚本"
+   "text": "【第 1709 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69636,7 +69784,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1710 号脚本"
+   "text": "【第 1710 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71134,19 +71283,35 @@
    "text": "あった、ような──"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　18xx　十一月・统治会的影子」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　18xx　十一月・统治会的影子」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　18xx　十一月・统治会的影子"
+   "text": "第八部　18xx　十一月・统治会的影子",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 4 幕 / 670 段 / 14944 字，脚本号 1801-1804。1801「１１月１９日。木曜日」；1802 回溯「１１月１８日。水曜」的統治塔；1803 是教室日常；1804 白い彼从「秘密の小部屋」脱身，末尾接通了一通电话。"
+   "text": "【本章 4 幕 / 670 段 / 14944 字，脚本号 1801-1804。1801「１１月１９日。木曜日」；1802 回溯「１１月１８日。水曜」的統治塔；1803 是教室日常；1804 白い彼从「秘密の小部屋」脱身，末尾接通了一通电话。】",
+   "anchor": "node-n_00057",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1801 号脚本"
+   "text": "【第 1801 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72151,7 +72316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1802 号脚本"
+   "text": "【第 1802 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72976,7 +73142,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1803 号脚本"
+   "text": "【第 1803 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73751,7 +73918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1804 号脚本"
+   "text": "【第 1804 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74514,19 +74682,35 @@
    "text": "掛ける──"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　19xx　巨人的门与圣诞节」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　19xx　巨人的门与圣诞节」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　19xx　巨人的门与圣诞节"
+   "text": "第九部　19xx　巨人的门与圣诞节",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 6 幕 / 879 段 / 20530 字，脚本号 1901-1906。1901-1906 是巨人ロダン的「例題／回答」六篇（造门的少年与小鸟）；1904「１２月１１日、金曜夜」；1906 收在「……メリー・クリスマス」。"
+   "text": "【本章 6 幕 / 879 段 / 20530 字，脚本号 1901-1906。1901-1906 是巨人ロダン的「例題／回答」六篇（造门的少年与小鸟）；1904「１２月１１日、金曜夜」；1906 收在「……メリー・クリスマス」。】",
+   "anchor": "node-n_00061",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1901 号脚本"
+   "text": "【第 1901 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75051,7 +75235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1902 号脚本"
+   "text": "【第 1902 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75396,7 +75581,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1903 号脚本"
+   "text": "【第 1903 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76191,7 +76377,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1904 号脚本"
+   "text": "【第 1904 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77371,7 +77558,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1905 号脚本"
+   "text": "【第 1905 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78486,7 +78674,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1906 号脚本"
+   "text": "【第 1906 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78949,19 +79138,35 @@
    "text": "こうして、降り注ぐ──"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　20xx　一月・姐妹」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　20xx　一月・姐妹」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　20xx　一月・姐妹"
+   "text": "第十部　20xx　一月・姐妹",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 9 幕 / 2705 段 / 59441 字，脚本号 2001-2009。2001 是留守电「えっと、あたし。ジョウ」；2002「９年、１月１０日の日曜日」；2005「お姉ちゃんを、殺してほしいの」；2009 姐姐的「回答」，末尾拨出电话。"
+   "text": "【本章 9 幕 / 2705 段 / 59441 字，脚本号 2001-2009。2001 是留守电「えっと、あたし。ジョウ」；2002「９年、１月１０日の日曜日」；2005「お姉ちゃんを、殺してほしいの」；2009 姐姐的「回答」，末尾拨出电话。】",
+   "anchor": "node-n_00067",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2001 号脚本"
+   "text": "【第 2001 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79116,7 +79321,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2002 号脚本"
+   "text": "【第 2002 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80106,7 +80312,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2003 号脚本"
+   "text": "【第 2003 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82571,7 +82778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2004 号脚本"
+   "text": "【第 2004 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83706,7 +83914,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2005 号脚本"
+   "text": "【第 2005 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84661,7 +84870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2006 号脚本"
+   "text": "【第 2006 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87101,7 +87311,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2007 号脚本"
+   "text": "【第 2007 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87731,7 +87942,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2008 号脚本"
+   "text": "【第 2008 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90001,7 +90213,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2009 号脚本"
+   "text": "【第 2009 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92529,19 +92742,35 @@
    "text": "「もしもし──」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一部　21xx　二月十六日、二十二小时前」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一部　21xx　二月十六日、二十二小时前」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一部　21xx　二月十六日、二十二小时前"
+   "text": "第十一部　21xx　二月十六日、二十二小时前",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 5 幕 / 892 段 / 18556 字，脚本号 2101-2105。2101 是独自一人的房间；2102「──２２時間前。日付、２月１６日」→2103「１５時間前」→2104「７時間前」的倒叙；2105 收在「……ニコラ・テスラ。」"
+   "text": "【本章 5 幕 / 892 段 / 18556 字，脚本号 2101-2105。2101 是独自一人的房间；2102「──２２時間前。日付、２月１６日」→2103「１５時間前」→2104「７時間前」的倒叙；2105 收在「……ニコラ・テスラ。」】",
+   "anchor": "node-n_00076",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2101 号脚本"
+   "text": "【第 2101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93176,7 +93405,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2102 号脚本"
+   "text": "【第 2102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94366,7 +94596,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2103 号脚本"
+   "text": "【第 2103 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94996,7 +95227,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2104 号脚本"
+   "text": "【第 2104 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95656,7 +95888,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2105 号脚本"
+   "text": "【第 2105 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97024,19 +97257,35 @@
    "text": "……ニコラ・テスラ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二部　22xx　三月・最终决战与尾声」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二部　22xx　三月・最终决战与尾声」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二部　22xx　三月・最终决战与尾声"
+   "text": "第十二部　22xx　三月・最终决战与尾声",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章 12 幕 / 3716 段 / 79849 字，脚本号 2201-2212。2203「数式領域展開」起的最终战；2208 学园都市被「異形の空」覆盖；2210「３月２１日、日曜」；2211 统治会重编；2212「３月２２日──時刻、午後１２時２０分過ぎ」收幕。"
+   "text": "【本章 12 幕 / 3716 段 / 79849 字，脚本号 2201-2212。2203「数式領域展開」起的最终战；2208 学园都市被「異形の空」覆盖；2210「３月２１日、日曜」；2211 统治会重编；2212「３月２２日──時刻、午後１２時２０分過ぎ」收幕。】",
+   "anchor": "node-n_00081",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2201 号脚本"
+   "text": "【第 2201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -98066,7 +98315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2202 号脚本"
+   "text": "【第 2202 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99636,7 +99886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2203 号脚本"
+   "text": "【第 2203 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -100916,7 +101167,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2204 号脚本"
+   "text": "【第 2204 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102266,7 +102518,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2205 号脚本"
+   "text": "【第 2205 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104306,7 +104559,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2206 号脚本"
+   "text": "【第 2206 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105396,7 +105650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2207 号脚本"
+   "text": "【第 2207 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106616,7 +106871,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2208 号脚本"
+   "text": "【第 2208 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109056,7 +109312,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2209 号脚本"
+   "text": "【第 2209 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110756,7 +111013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2210 号脚本"
+   "text": "【第 2210 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111341,7 +111599,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2211 号脚本"
+   "text": "【第 2211 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114656,7 +114915,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2212 号脚本"
+   "text": "【第 2212 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115674,19 +115934,35 @@
    "text": "……続きの話？ええ。それはまた、どこかで！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十三部　番外　23xx・24xx　本编之间的十八篇」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十三部　番外　23xx・24xx　本编之间的十八篇」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十三部　番外　23xx・24xx　本编之间的十八篇"
+   "text": "第十三部　番外　23xx・24xx　本编之间的十八篇",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "番外 18 幕 / 1272 段 / 30867 字，脚本号 2311-2402。依据：这些脚本**不在** `1000.gsc` 的 92 条主线指令里（主线只到 2212），而且每一幕都是自带起承转合的短篇、彼此不接续；其中 2351 自己在开头写明「臨海公邸における休戦調停。最終日──是は、白い彼がサムライと決闘を行う少し前のこと」，即发生在第五章期间，说明它们是被安插在主线各章之间的插话，而不是主线第十三章。逐幕的「▸ 位置」按该幕自身的台词与人物给出。"
+   "text": "【番外 18 幕 / 1272 段 / 30867 字，脚本号 2311-2402。依据：这些脚本**不在** `1000.gsc` 的 92 条主线指令里（主线只到 2212），而且每一幕都是自带起承转合的短篇、彼此不接续；其中 2351 自己在开头写明「臨海公邸における休戦調停。最終日──是は、白い彼がサムライと決闘を行う少し前のこと」，即发生在第五章期间，说明它们是被安插在主线各章之间的插话，而不是主线第十三章。逐幕的「▸ 位置」按该幕自身的台词与人物给出。】",
+   "anchor": "node-n_00093",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2311 号脚本"
+   "text": "【第 2311 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116266,12 +116542,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：学友たちの噂話（「……テスラ君って変だよね」）。時系列は転校生が来た直後＝第一章の裏。"
+   "text": "【▸ 位置：学友たちの噂話（「……テスラ君って変だよね」）。時系列は転校生が来た直後＝第一章の裏。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2312 号脚本"
+   "text": "【第 2312 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116936,12 +117214,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：情報屋と主任衛視（「情報屋と言って欲しいな」「ミスターＪＪ」）。落第街の大捕物の裏側。"
+   "text": "【▸ 位置：情報屋と主任衛視（「情報屋と言って欲しいな」「ミスターＪＪ」）。落第街の大捕物の裏側。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2321 号脚本"
+   "text": "【第 2321 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -117136,12 +117416,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：アナベス先輩との電話（「わふ。」）。ロボ（犬）がベッドに乗る話。"
+   "text": "【▸ 位置：アナベス先輩との電話（「わふ。」）。ロボ（犬）がベッドに乗る話。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2322 号脚本"
+   "text": "【第 2322 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -117391,12 +117673,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：統治塔の会議（「件の転校生を優遇する必要はない」）。転校生の待遇が議題。"
+   "text": "【▸ 位置：統治塔の会議（「件の転校生を優遇する必要はない」）。転校生の待遇が議題。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2331 号脚本"
+   "text": "【第 2331 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -117721,12 +118005,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：アナベス先輩との電話、ハンガリー料理の話（「彼はハンガリー料理が好きなんだ」）。"
+   "text": "【▸ 位置：アナベス先輩との電話、ハンガリー料理の話（「彼はハンガリー料理が好きなんだ」）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2332 号脚本"
+   "text": "【第 2332 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118256,12 +118542,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：ウィルヘルム・ライヒの無人邸（「きみの道行きに、尊き黄金があらんことを」）。統治会側の視点。"
+   "text": "【▸ 位置：ウィルヘルム・ライヒの無人邸（「きみの道行きに、尊き黄金があらんことを」）。統治会側の視点。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2341 号脚本"
+   "text": "【第 2341 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118571,12 +118859,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：音楽科のエリック・サティ先生が入院したという噂。"
+   "text": "【▸ 位置：音楽科のエリック・サティ先生が入院したという噂。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2342 号脚本"
+   "text": "【第 2342 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119011,12 +119301,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：合衆国からの違反輸入書籍の話（「校則違反品ってさらっと言った！」）。"
+   "text": "【▸ 位置：合衆国からの違反輸入書籍の話（「校則違反品ってさらっと言った！」）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2351 号脚本"
+   "text": "【第 2351 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119431,12 +119723,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：「臨海公邸における休戦調停。最終日──是は、白い彼がサムライと決闘を行う少し前のこと」＝明示的に**第五章の最中**。"
+   "text": "【▸ 位置：「臨海公邸における休戦調停。最終日──是は、白い彼がサムライと決闘を行う少し前のこと」＝明示的に**第五章の最中**。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2352 号脚本"
+   "text": "【第 2352 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119641,12 +119935,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：部活の合宿で海を逃した男子学生の嘆き（「一生の不覚だ……」）。同じく第五章の裏。"
+   "text": "【▸ 位置：部活の合宿で海を逃した男子学生の嘆き（「一生の不覚だ……」）。同じく第五章の裏。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2361 号脚本"
+   "text": "【第 2361 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119796,12 +120092,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：タブロイド紙の見出しを読む（「殺人道化師現る！？」「真夜中の雷電、巨大怪物出現か！？」）＝第六章の事件を新聞が拾った回。"
+   "text": "【▸ 位置：タブロイド紙の見出しを読む（「殺人道化師現る！？」「真夜中の雷電、巨大怪物出現か！？」）＝第六章の事件を新聞が拾った回。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2362 号脚本"
+   "text": "【第 2362 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120276,12 +120574,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：風紀警察本部で報酬を受け取る（「此度の風紀警察活動への協力について報酬を受領されたし」）。"
+   "text": "【▸ 位置：風紀警察本部で報酬を受け取る（「此度の風紀警察活動への協力について報酬を受領されたし」）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2371 号脚本"
+   "text": "【第 2371 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120631,12 +120931,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：犬のロボが屋敷に来なくなる話（「なぜか、あまりロボが屋敷に来ない」）。"
+   "text": "【▸ 位置：犬のロボが屋敷に来なくなる話（「なぜか、あまりロボが屋敷に来ない」）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2372 号脚本"
+   "text": "【第 2372 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120901,12 +121203,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：史学科のルイ・シャルル先輩の来客（「彼の「たとえばの恋」の話は、これから実に──七通りに渡って語られて」）。"
+   "text": "【▸ 位置：史学科のルイ・シャルル先輩の来客（「彼の「たとえばの恋」の話は、これから実に──七通りに渡って語られて」）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2391 号脚本"
+   "text": "【第 2391 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121201,12 +121505,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：聖誕祭のパーティ準備（「|聖誕祭[クリスマス]のパーティ──思弁的探偵部邸で行われるその催し」）＝第九章の裏。"
+   "text": "【▸ 位置：聖誕祭のパーティ準備（「|聖誕祭[クリスマス]のパーティ──思弁的探偵部邸で行われるその催し」）＝第九章の裏。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2392 号脚本"
+   "text": "【第 2392 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121556,12 +121862,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：ミリー・ミリアムの来客（「先日の地獄門事件の時に白黒の手に狙われていた」）。"
+   "text": "【▸ 位置：ミリー・ミリアムの来客（「先日の地獄門事件の時に白黒の手に狙われていた」）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2401 号脚本"
+   "text": "【第 2401 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121851,12 +122159,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：統治会領域の空中庭園で長身の娘と話す（「右瞳の黄金色を僅かに煌めかせ」）。"
+   "text": "【▸ 位置：統治会領域の空中庭園で長身の娘と話す（「右瞳の黄金色を僅かに煌めかせ」）。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2402 号脚本"
+   "text": "【第 2402 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122221,22 +122531,39 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 位置：ひとりで溜息をつく（「他の人がいる時はそうしないように気を付けてはいて、特に、ネオンと一緒の時は」）。"
+   "text": "【▸ 位置：ひとりで溜息をつく（「他の人がいる時はそうしないように気を付けてはいて、特に、ネオンと一緒の時は」）。】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十四部　GAME OVER　2999」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十四部　GAME OVER　2999」",
+     "target": "part-part_014"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第十四部　GAME OVER　2999"
+   "text": "第十四部　GAME OVER　2999",
+   "anchor": "part-part_014"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "GAME OVER 1 幕 / 8 段 / 127 字。2999.gsc 的正文是「ですから──これで、おしまい。さようなら。」「残 念 で し た」，即失败画面。它在 `1000.gsc` 里被引用 11 次，每一次都紧跟在某一章的最后一幕之后（1109・1205・1305・1407・1514・1606・1710・1804・1906・2009・2105），第十二章（2212）之后没有——这正是「每章一个失败出口、终章没有」的形状，也是本树按章切分的第二个证据。"
+   "text": "【GAME OVER 1 幕 / 8 段 / 127 字。2999.gsc 的正文是「ですから──これで、おしまい。さようなら。」「残 念 で し た」，即失败画面。它在 `1000.gsc` 里被引用 11 次，每一次都紧跟在某一章的最后一幕之后（1109・1205・1305・1407・1514・1606・1710・1804・1906・2009・2105），第十二章（2212）之后没有——这正是「每章一个失败出口、终章没有」的形状，也是本树按章切分的第二个证据。】",
+   "anchor": "node-n_00112",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2999 号脚本"
+   "text": "【第 2999 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122279,19 +122606,35 @@
    "text": "残 念 で した"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十五部　改订稿　scr/*.gsc　二十六幕（正篇同名脚本的修订版）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十五部　改订稿　scr/*.gsc　二十六幕（正篇同名脚本的修订版）」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十五部　改订稿　scr/*.gsc　二十六幕（正篇同名脚本的修订版）"
+   "text": "第十五部　改订稿　scr/*.gsc　二十六幕（正篇同名脚本的修订版）",
+   "anchor": "part-part_015"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "改订稿 26 幕 / 6769 段 / 151662 字。`scr.xfl` 之外，游戏目录里还有 29 个散装 `scr/*.gsc`（其中 3 个没有文本），本书记录当初把它们接在包内脚本之后抽取，于是同名脚本在书里出现两次。逐幕比对后：12 幕与正篇完全同文（1406、2203、2204、2205、2206、2207、2209、2210、2211、2311、2312、2321），其余 14 幕有差异，且差异几乎全是错字修订——如 1403「顔見知りする」→「人見知りする」、1404「フロレンス」→「フロランス」、1503「兵法には叶っている」→「適っている」、1709「直撃はではない」→「直撃ではない」、2212「学園に都市最初にして最強の転送生」→「学園都市最初にして…」。2208 例外：修订稿把一个文本框拆成两条，故 487→488 段、60 行不同。按「重叠只报告不删」的规矩，正篇照原稿排，改订稿单列一部，逐幕标出差异行数。"
+   "text": "【改订稿 26 幕 / 6769 段 / 151662 字。`scr.xfl` 之外，游戏目录里还有 29 个散装 `scr/*.gsc`（其中 3 个没有文本），本书记录当初把它们接在包内脚本之后抽取，于是同名脚本在书里出现两次。逐幕比对后：12 幕与正篇完全同文（1406、2203、2204、2205、2206、2207、2209、2210、2211、2311、2312、2321），其余 14 幕有差异，且差异几乎全是错字修订——如 1403「顔見知りする」→「人見知りする」、1404「フロレンス」→「フロランス」、1503「兵法には叶っている」→「適っている」、1709「直撃はではない」→「直撃ではない」、2212「学園に都市最初にして最強の転送生」→「学園都市最初にして…」。2208 例外：修订稿把一个文本框拆成两条，故 487→488 段、60 行不同。按「重叠只报告不删」的规矩，正篇照原稿排，改订稿单列一部，逐幕标出差异行数。】",
+   "anchor": "node-n_00113",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1403 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1403 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123416,12 +123759,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「曰く、知らない人に顔見知りする。曰く、英語は自分より巧い。曰く、遺跡や遺物の本をよく読んでる。」／改订「曰く、知らない人に人見知りする。曰く、英語は自分より巧い。曰く、遺跡や遺物の本をよく読んでる。」"
+   "text": "【▸ 差异样例：正篇「曰く、知らない人に顔見知りする。曰く、英語は自分より巧い。曰く、遺跡や遺物の本をよく読んでる。」／改订「曰く、知らない人に人見知りする。曰く、英語は自分より巧い。曰く、遺跡や遺物の本をよく読んでる。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1404 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1404 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125076,12 +125421,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「レディ・フロレンス・ナイチンゲール。明後日の会議では話せないことでしょうか。」／改订「レディ・フロランス・ナイチンゲール。明後日の会議では話せないことでしょうか。」"
+   "text": "【▸ 差异样例：正篇「レディ・フロレンス・ナイチンゲール。明後日の会議では話せないことでしょうか。」／改订「レディ・フロランス・ナイチンゲール。明後日の会議では話せないことでしょうか。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1406 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L1406 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127456,7 +127803,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1503 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1503 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127971,12 +128319,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「……兵法には叶っている。」／改订「……兵法には適っている。」"
+   "text": "【▸ 差异样例：正篇「……兵法には叶っている。」／改订「……兵法には適っている。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1511 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1511 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129306,12 +129656,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「余興というのはあまりに息を呑ませられた|それ[・・]は幕を閉ざした。」／改订「余興というにはあまりに息を呑ませられた|それ[・・]は幕を閉ざした。」"
+   "text": "【▸ 差异样例：正篇「余興というのはあまりに息を呑ませられた|それ[・・]は幕を閉ざした。」／改订「余興というにはあまりに息を呑ませられた|それ[・・]は幕を閉ざした。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1513 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1513 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131256,12 +131608,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「考えろ」／改订「考えろ。」"
+   "text": "【▸ 差异样例：正篇「考えろ」／改订「考えろ。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1707 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1707 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133871,12 +134225,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「──待たせたかしら」／改订「──待たせたかしら。」"
+   "text": "【▸ 差异样例：正篇「──待たせたかしら」／改订「──待たせたかしら。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1708 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1708 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134971,12 +135327,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「囀る声が聞こえる。学園祭とは言え３日目の朝ともなれば夜通しの喧噪も、一端はなりを潜めて。」／改订「囀る声が聞こえる。学園祭とは言え３日目の朝ともなれば夜通しの喧噪も、一旦はなりを潜めて。」"
+   "text": "【▸ 差异样例：正篇「囀る声が聞こえる。学園祭とは言え３日目の朝ともなれば夜通しの喧噪も、一端はなりを潜めて。」／改订「囀る声が聞こえる。学園祭とは言え３日目の朝ともなれば夜通しの喧噪も、一旦はなりを潜めて。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1709 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1709 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136256,12 +136614,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「決して正確なものではないし、実際に、こうして、狙いも違えてはいる。直撃はではない。運か。意図的なものか。」／改订「決して正確なものではないし、実際に、こうして、狙いも違えてはいる。直撃ではない。運か。意図的なものか。」"
+   "text": "【▸ 差异样例：正篇「決して正確なものではないし、実際に、こうして、狙いも違えてはいる。直撃はではない。運か。意図的なものか。」／改订「決して正確なものではないし、実際に、こうして、狙いも違えてはいる。直撃ではない。運か。意図的なものか。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1801 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1801 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137266,12 +137626,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「彼は、少し考える素振りで、難しげに腕など組んで」／改订「彼は、少し考える素振りで、難しげに腕など組んで。」"
+   "text": "【▸ 差异样例：正篇「彼は、少し考える素振りで、難しげに腕など組んで」／改订「彼は、少し考える素振りで、難しげに腕など組んで。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1804 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1804 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138036,12 +138398,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「「あんたの壊した《鐘は》、 必ず、再生させられるだろう」」／改订「「あんたの壊した《鐘》は、 必ず、再生させられるだろう」」"
+   "text": "【▸ 差异样例：正篇「「あんたの壊した《鐘は》、 必ず、再生させられるだろう」」／改订「「あんたの壊した《鐘》は、 必ず、再生させられるだろう」」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L1901 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L1901 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138566,12 +138930,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「幾つかの国の申し出を比較的に粗暴な対応で断って、自ら|学園都市[アカデミア]を訪れたのと言われている。」／改订「幾つかの国の申し出を比較的に粗暴な対応で断って、自ら|学園都市[アカデミア]を訪れたと言われている。」"
+   "text": "【▸ 差异样例：正篇「幾つかの国の申し出を比較的に粗暴な対応で断って、自ら|学園都市[アカデミア]を訪れたのと言われている。」／改订「幾つかの国の申し出を比較的に粗暴な対応で断って、自ら|学園都市[アカデミア]を訪れたと言われている。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2203 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2203 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139851,7 +140217,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2204 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2204 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141201,7 +141568,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2205 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2205 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143241,7 +143609,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2206 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2206 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144331,7 +144700,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2207 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2207 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145551,7 +145921,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2208 号脚本（与正篇同名脚本差 60 行）"
+   "text": "【第 L2208 号脚本（与正篇同名脚本差 60 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147996,12 +148367,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「先輩、こっちは準備できた！カメラ以外は難しくてもう、嫌！」／改订「先輩、こっちは準備できた！」"
+   "text": "【▸ 差异样例：正篇「先輩、こっちは準備できた！カメラ以外は難しくてもう、嫌！」／改订「先輩、こっちは準備できた！」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2209 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2209 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149701,7 +150074,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2210 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2210 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150286,7 +150660,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2211 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2211 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153601,7 +153976,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2212 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L2212 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154621,12 +154997,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「学園に都市最初にして最強の転校生。実に、最初にして最後の、唯一の敗北であったとか。」／改订「学園都市最初にして最強の転校生。実に、最初にして最後の、唯一の敗北であったとか。」"
+   "text": "【▸ 差异样例：正篇「学園に都市最初にして最強の転校生。実に、最初にして最後の、唯一の敗北であったとか。」／改订「学園都市最初にして最強の転校生。実に、最初にして最後の、唯一の敗北であったとか。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2311 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2311 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155206,7 +155584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2312 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2312 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155871,7 +156250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2321 号脚本（与正篇同名脚本差 0 行）"
+   "text": "【第 L2321 号脚本（与正篇同名脚本差 0 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156066,7 +156446,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 L2372 号脚本（与正篇同名脚本差 1 行）"
+   "text": "【第 L2372 号脚本（与正篇同名脚本差 1 行）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156331,9 +156712,4947 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 差异样例：正篇「そういものか。なるほどね。」／改订「そういうものか。なるほどね。」"
+   "text": "【▸ 差异样例：正篇「そういものか。なるほどね。」／改订「そういうものか。なるほどね。」】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：0001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0001.jpg",
+   "asset_id": "0001",
+   "group_id": "0001",
+   "caption": "0001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：0002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0002.jpg",
+   "asset_id": "0002",
+   "group_id": "0002",
+   "caption": "0002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：0003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0003.jpg",
+   "asset_id": "0003",
+   "group_id": "0003",
+   "caption": "0003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：0004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0004.jpg",
+   "asset_id": "0004",
+   "group_id": "0004",
+   "caption": "0004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：0005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0005.jpg",
+   "asset_id": "0005",
+   "group_id": "0005",
+   "caption": "0005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：0006】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0006.jpg",
+   "asset_id": "0006",
+   "group_id": "0006",
+   "caption": "0006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：0011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0011.jpg",
+   "asset_id": "0011",
+   "group_id": "0011",
+   "caption": "0011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：0012】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0012.jpg",
+   "asset_id": "0012",
+   "group_id": "0012",
+   "caption": "0012"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：0013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0013.jpg",
+   "asset_id": "0013",
+   "group_id": "0013",
+   "caption": "0013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：0014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0014.jpg",
+   "asset_id": "0014",
+   "group_id": "0014",
+   "caption": "0014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：0015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0015.jpg",
+   "asset_id": "0015",
+   "group_id": "0015",
+   "caption": "0015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：0016】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0016",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0016.jpg",
+   "asset_id": "0016",
+   "group_id": "0016",
+   "caption": "0016"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：0021】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0021.jpg",
+   "asset_id": "0021",
+   "group_id": "0021",
+   "caption": "0021"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：0022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0022.jpg",
+   "asset_id": "0022",
+   "group_id": "0022",
+   "caption": "0022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：0023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0023.jpg",
+   "asset_id": "0023",
+   "group_id": "0023",
+   "caption": "0023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：0024】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0024",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0024.jpg",
+   "asset_id": "0024",
+   "group_id": "0024",
+   "caption": "0024"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：0025】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0025",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0025.jpg",
+   "asset_id": "0025",
+   "group_id": "0025",
+   "caption": "0025"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：0031】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0031",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0031.jpg",
+   "asset_id": "0031",
+   "group_id": "0031",
+   "caption": "0031"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：0032】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0032",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0032.jpg",
+   "asset_id": "0032",
+   "group_id": "0032",
+   "caption": "0032"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：0033】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0033",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0033.jpg",
+   "asset_id": "0033",
+   "group_id": "0033",
+   "caption": "0033"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：0034】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0034",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0034.jpg",
+   "asset_id": "0034",
+   "group_id": "0034",
+   "caption": "0034"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：0035】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0035",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0035.jpg",
+   "asset_id": "0035",
+   "group_id": "0035",
+   "caption": "0035"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：0036】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0036",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0036.jpg",
+   "asset_id": "0036",
+   "group_id": "0036",
+   "caption": "0036"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：0037】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0037",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0037.jpg",
+   "asset_id": "0037",
+   "group_id": "0037",
+   "caption": "0037"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：0038】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0038",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0038.jpg",
+   "asset_id": "0038",
+   "group_id": "0038",
+   "caption": "0038"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：0041】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0041",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0041.jpg",
+   "asset_id": "0041",
+   "group_id": "0041",
+   "caption": "0041"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：0042】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0042",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0042.jpg",
+   "asset_id": "0042",
+   "group_id": "0042",
+   "caption": "0042"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：0043】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0043",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0043.jpg",
+   "asset_id": "0043",
+   "group_id": "0043",
+   "caption": "0043"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：0044】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0044",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0044.jpg",
+   "asset_id": "0044",
+   "group_id": "0044",
+   "caption": "0044"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：0045】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0045",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0045.jpg",
+   "asset_id": "0045",
+   "group_id": "0045",
+   "caption": "0045"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：0046】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0046",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0046.jpg",
+   "asset_id": "0046",
+   "group_id": "0046",
+   "caption": "0046"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：0047】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0047",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0047.jpg",
+   "asset_id": "0047",
+   "group_id": "0047",
+   "caption": "0047"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：0048】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0048",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0048.jpg",
+   "asset_id": "0048",
+   "group_id": "0048",
+   "caption": "0048"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：0061】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0061",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0061.jpg",
+   "asset_id": "0061",
+   "group_id": "0061",
+   "caption": "0061"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：0062】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0062",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0062.jpg",
+   "asset_id": "0062",
+   "group_id": "0062",
+   "caption": "0062"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：0063】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0063",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0063.jpg",
+   "asset_id": "0063",
+   "group_id": "0063",
+   "caption": "0063"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：0067】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0067",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0067.jpg",
+   "asset_id": "0067",
+   "group_id": "0067",
+   "caption": "0067"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：0068】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0068",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0068.jpg",
+   "asset_id": "0068",
+   "group_id": "0068",
+   "caption": "0068"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：0071】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0071",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0071.jpg",
+   "asset_id": "0071",
+   "group_id": "0071",
+   "caption": "0071"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：0072】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0072",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0072.jpg",
+   "asset_id": "0072",
+   "group_id": "0072",
+   "caption": "0072"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：0073】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0073",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0073.jpg",
+   "asset_id": "0073",
+   "group_id": "0073",
+   "caption": "0073"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：0074】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0074",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0074.jpg",
+   "asset_id": "0074",
+   "group_id": "0074",
+   "caption": "0074"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：0075】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0075",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0075.jpg",
+   "asset_id": "0075",
+   "group_id": "0075",
+   "caption": "0075"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：0076】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0076",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0076.jpg",
+   "asset_id": "0076",
+   "group_id": "0076",
+   "caption": "0076"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：0077】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0077",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0077.jpg",
+   "asset_id": "0077",
+   "group_id": "0077",
+   "caption": "0077"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：0078】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0078",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0078.jpg",
+   "asset_id": "0078",
+   "group_id": "0078",
+   "caption": "0078"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：0079】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0079",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0079.jpg",
+   "asset_id": "0079",
+   "group_id": "0079",
+   "caption": "0079"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：0080】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0080",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0080.jpg",
+   "asset_id": "0080",
+   "group_id": "0080",
+   "caption": "0080"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：0081】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0081",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0081.jpg",
+   "asset_id": "0081",
+   "group_id": "0081",
+   "caption": "0081"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：0082】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0082",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0082.jpg",
+   "asset_id": "0082",
+   "group_id": "0082",
+   "caption": "0082"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：0083】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0083",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0083.jpg",
+   "asset_id": "0083",
+   "group_id": "0083",
+   "caption": "0083"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：0084】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0084",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0084.jpg",
+   "asset_id": "0084",
+   "group_id": "0084",
+   "caption": "0084"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：0091】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0091",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0091.jpg",
+   "asset_id": "0091",
+   "group_id": "0091",
+   "caption": "0091"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：0092】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0092",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0092.jpg",
+   "asset_id": "0092",
+   "group_id": "0092",
+   "caption": "0092"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：0093】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0093",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0093.jpg",
+   "asset_id": "0093",
+   "group_id": "0093",
+   "caption": "0093"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：0094】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0094",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0094.jpg",
+   "asset_id": "0094",
+   "group_id": "0094",
+   "caption": "0094"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：0095】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0095",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0095.jpg",
+   "asset_id": "0095",
+   "group_id": "0095",
+   "caption": "0095"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：0096】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0096",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0096.jpg",
+   "asset_id": "0096",
+   "group_id": "0096",
+   "caption": "0096"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：0097】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0097",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0097.jpg",
+   "asset_id": "0097",
+   "group_id": "0097",
+   "caption": "0097"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：0098】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0098",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0098.jpg",
+   "asset_id": "0098",
+   "group_id": "0098",
+   "caption": "0098"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0101.jpg",
+   "asset_id": "0101",
+   "group_id": "0101",
+   "caption": "0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：0102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0102.jpg",
+   "asset_id": "0102",
+   "group_id": "0102",
+   "caption": "0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：0103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0103.jpg",
+   "asset_id": "0103",
+   "group_id": "0103",
+   "caption": "0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：0104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0104.jpg",
+   "asset_id": "0104",
+   "group_id": "0104",
+   "caption": "0104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：0105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0105.jpg",
+   "asset_id": "0105",
+   "group_id": "0105",
+   "caption": "0105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：0106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0106",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0106.jpg",
+   "asset_id": "0106",
+   "group_id": "0106",
+   "caption": "0106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：0107】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0107",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0107.jpg",
+   "asset_id": "0107",
+   "group_id": "0107",
+   "caption": "0107"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：0108】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0108",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0108.jpg",
+   "asset_id": "0108",
+   "group_id": "0108",
+   "caption": "0108"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：0109】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0109",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0109.jpg",
+   "asset_id": "0109",
+   "group_id": "0109",
+   "caption": "0109"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：0110】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0110",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0110.jpg",
+   "asset_id": "0110",
+   "group_id": "0110",
+   "caption": "0110"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：0111】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0111",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0111.jpg",
+   "asset_id": "0111",
+   "group_id": "0111",
+   "caption": "0111"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：0112】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0112",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0112.jpg",
+   "asset_id": "0112",
+   "group_id": "0112",
+   "caption": "0112"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：0113】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0113",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0113.jpg",
+   "asset_id": "0113",
+   "group_id": "0113",
+   "caption": "0113"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：0114】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0114",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0114.jpg",
+   "asset_id": "0114",
+   "group_id": "0114",
+   "caption": "0114"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：0115】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0115",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0115.jpg",
+   "asset_id": "0115",
+   "group_id": "0115",
+   "caption": "0115"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：0116】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0116",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0116.jpg",
+   "asset_id": "0116",
+   "group_id": "0116",
+   "caption": "0116"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：0117】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0117",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0117.jpg",
+   "asset_id": "0117",
+   "group_id": "0117",
+   "caption": "0117"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：0118】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0118",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0118.jpg",
+   "asset_id": "0118",
+   "group_id": "0118",
+   "caption": "0118"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：0119】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0119",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0119.jpg",
+   "asset_id": "0119",
+   "group_id": "0119",
+   "caption": "0119"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：0120】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0120",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0120.jpg",
+   "asset_id": "0120",
+   "group_id": "0120",
+   "caption": "0120"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：0121】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0121",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0121.jpg",
+   "asset_id": "0121",
+   "group_id": "0121",
+   "caption": "0121"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：0122】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0122",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0122.jpg",
+   "asset_id": "0122",
+   "group_id": "0122",
+   "caption": "0122"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：0123】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0123",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0123.jpg",
+   "asset_id": "0123",
+   "group_id": "0123",
+   "caption": "0123"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：0131】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0131",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0131.jpg",
+   "asset_id": "0131",
+   "group_id": "0131",
+   "caption": "0131"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：0132】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0132",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0132.jpg",
+   "asset_id": "0132",
+   "group_id": "0132",
+   "caption": "0132"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：0133】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0133",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0133.jpg",
+   "asset_id": "0133",
+   "group_id": "0133",
+   "caption": "0133"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：0134】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0134",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0134.jpg",
+   "asset_id": "0134",
+   "group_id": "0134",
+   "caption": "0134"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：0141】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0141",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0141.jpg",
+   "asset_id": "0141",
+   "group_id": "0141",
+   "caption": "0141"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：0142】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0142",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0142.jpg",
+   "asset_id": "0142",
+   "group_id": "0142",
+   "caption": "0142"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：0143】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0143",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0143.jpg",
+   "asset_id": "0143",
+   "group_id": "0143",
+   "caption": "0143"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：0151】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0151",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0151.jpg",
+   "asset_id": "0151",
+   "group_id": "0151",
+   "caption": "0151"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：0152】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0152",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0152.jpg",
+   "asset_id": "0152",
+   "group_id": "0152",
+   "caption": "0152"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：0153】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0153",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0153.jpg",
+   "asset_id": "0153",
+   "group_id": "0153",
+   "caption": "0153"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：0154】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0154",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0154.jpg",
+   "asset_id": "0154",
+   "group_id": "0154",
+   "caption": "0154"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：0155】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0155",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0155.jpg",
+   "asset_id": "0155",
+   "group_id": "0155",
+   "caption": "0155"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：0161】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0161",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0161.jpg",
+   "asset_id": "0161",
+   "group_id": "0161",
+   "caption": "0161"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：0162】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0162",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0162.jpg",
+   "asset_id": "0162",
+   "group_id": "0162",
+   "caption": "0162"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：0163】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0163",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0163.jpg",
+   "asset_id": "0163",
+   "group_id": "0163",
+   "caption": "0163"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：0164】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0164",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0164.jpg",
+   "asset_id": "0164",
+   "group_id": "0164",
+   "caption": "0164"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：0165】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0165",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0165.jpg",
+   "asset_id": "0165",
+   "group_id": "0165",
+   "caption": "0165"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：0171】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0171",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0171.jpg",
+   "asset_id": "0171",
+   "group_id": "0171",
+   "caption": "0171"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：0172】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0172",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0172.jpg",
+   "asset_id": "0172",
+   "group_id": "0172",
+   "caption": "0172"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：0173】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0173",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0173.jpg",
+   "asset_id": "0173",
+   "group_id": "0173",
+   "caption": "0173"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：0181】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0181",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0181.jpg",
+   "asset_id": "0181",
+   "group_id": "0181",
+   "caption": "0181"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：0182】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0182",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0182.jpg",
+   "asset_id": "0182",
+   "group_id": "0182",
+   "caption": "0182"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：0183】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0183",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0183.jpg",
+   "asset_id": "0183",
+   "group_id": "0183",
+   "caption": "0183"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：0184】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0184",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0184.jpg",
+   "asset_id": "0184",
+   "group_id": "0184",
+   "caption": "0184"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：0185】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0185",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0185.jpg",
+   "asset_id": "0185",
+   "group_id": "0185",
+   "caption": "0185"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：0186】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0186",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0186.jpg",
+   "asset_id": "0186",
+   "group_id": "0186",
+   "caption": "0186"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：0187】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0187",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0187.jpg",
+   "asset_id": "0187",
+   "group_id": "0187",
+   "caption": "0187"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：0188】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0188",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0188.jpg",
+   "asset_id": "0188",
+   "group_id": "0188",
+   "caption": "0188"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：0191】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0191",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0191.jpg",
+   "asset_id": "0191",
+   "group_id": "0191",
+   "caption": "0191"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：0192】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0192",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0192.jpg",
+   "asset_id": "0192",
+   "group_id": "0192",
+   "caption": "0192"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：0193】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0193",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0193.jpg",
+   "asset_id": "0193",
+   "group_id": "0193",
+   "caption": "0193"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：0194】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0194",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0194.jpg",
+   "asset_id": "0194",
+   "group_id": "0194",
+   "caption": "0194"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：0201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0201.jpg",
+   "asset_id": "0201",
+   "group_id": "0201",
+   "caption": "0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：0202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0202.jpg",
+   "asset_id": "0202",
+   "group_id": "0202",
+   "caption": "0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：0203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0203.jpg",
+   "asset_id": "0203",
+   "group_id": "0203",
+   "caption": "0203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：0211】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0211",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0211.jpg",
+   "asset_id": "0211",
+   "group_id": "0211",
+   "caption": "0211"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：0221】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0221",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0221.jpg",
+   "asset_id": "0221",
+   "group_id": "0221",
+   "caption": "0221"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：0222】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0222",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0222.jpg",
+   "asset_id": "0222",
+   "group_id": "0222",
+   "caption": "0222"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：0223】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0223",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0223.jpg",
+   "asset_id": "0223",
+   "group_id": "0223",
+   "caption": "0223"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：0224】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0224",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0224.jpg",
+   "asset_id": "0224",
+   "group_id": "0224",
+   "caption": "0224"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：0225】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0225",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0225.jpg",
+   "asset_id": "0225",
+   "group_id": "0225",
+   "caption": "0225"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：0226】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0226",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0226.jpg",
+   "asset_id": "0226",
+   "group_id": "0226",
+   "caption": "0226"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：0227】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0227",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0227.jpg",
+   "asset_id": "0227",
+   "group_id": "0227",
+   "caption": "0227"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：0231】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0231",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0231.jpg",
+   "asset_id": "0231",
+   "group_id": "0231",
+   "caption": "0231"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：0232】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0232",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0232.jpg",
+   "asset_id": "0232",
+   "group_id": "0232",
+   "caption": "0232"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：0233】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0233",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0233.jpg",
+   "asset_id": "0233",
+   "group_id": "0233",
+   "caption": "0233"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：0234】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0234",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0234.jpg",
+   "asset_id": "0234",
+   "group_id": "0234",
+   "caption": "0234"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：0235】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0235",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0235.jpg",
+   "asset_id": "0235",
+   "group_id": "0235",
+   "caption": "0235"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：0236】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0236",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0236.jpg",
+   "asset_id": "0236",
+   "group_id": "0236",
+   "caption": "0236"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：0241】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0241",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0241.jpg",
+   "asset_id": "0241",
+   "group_id": "0241",
+   "caption": "0241"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：0242】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0242",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0242.jpg",
+   "asset_id": "0242",
+   "group_id": "0242",
+   "caption": "0242"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：0243】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0243",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0243.jpg",
+   "asset_id": "0243",
+   "group_id": "0243",
+   "caption": "0243"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：0244】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0244",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0244.jpg",
+   "asset_id": "0244",
+   "group_id": "0244",
+   "caption": "0244"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：0245】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0245",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0245.jpg",
+   "asset_id": "0245",
+   "group_id": "0245",
+   "caption": "0245"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：0246】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0246",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0246.jpg",
+   "asset_id": "0246",
+   "group_id": "0246",
+   "caption": "0246"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：0247】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0247",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0247.jpg",
+   "asset_id": "0247",
+   "group_id": "0247",
+   "caption": "0247"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：0248】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0248",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0248.jpg",
+   "asset_id": "0248",
+   "group_id": "0248",
+   "caption": "0248"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：0249】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0249",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0249.jpg",
+   "asset_id": "0249",
+   "group_id": "0249",
+   "caption": "0249"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：0250】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0250",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0250.jpg",
+   "asset_id": "0250",
+   "group_id": "0250",
+   "caption": "0250"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：0251】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0251",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0251.jpg",
+   "asset_id": "0251",
+   "group_id": "0251",
+   "caption": "0251"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：0252】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0252",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0252.jpg",
+   "asset_id": "0252",
+   "group_id": "0252",
+   "caption": "0252"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：0253】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0253",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0253.jpg",
+   "asset_id": "0253",
+   "group_id": "0253",
+   "caption": "0253"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：0254】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0254",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0254.jpg",
+   "asset_id": "0254",
+   "group_id": "0254",
+   "caption": "0254"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：0255】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0255",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0255.jpg",
+   "asset_id": "0255",
+   "group_id": "0255",
+   "caption": "0255"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：0256】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0256",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0256.jpg",
+   "asset_id": "0256",
+   "group_id": "0256",
+   "caption": "0256"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：0257】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0257",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0257.jpg",
+   "asset_id": "0257",
+   "group_id": "0257",
+   "caption": "0257"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：0258】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0258",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0258.jpg",
+   "asset_id": "0258",
+   "group_id": "0258",
+   "caption": "0258"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：0259】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0259",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0259.jpg",
+   "asset_id": "0259",
+   "group_id": "0259",
+   "caption": "0259"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：0260】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0260",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0260.jpg",
+   "asset_id": "0260",
+   "group_id": "0260",
+   "caption": "0260"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：0271】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0271",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0271.jpg",
+   "asset_id": "0271",
+   "group_id": "0271",
+   "caption": "0271"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：0272】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0272",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0272.jpg",
+   "asset_id": "0272",
+   "group_id": "0272",
+   "caption": "0272"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：0273】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0273",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0273.jpg",
+   "asset_id": "0273",
+   "group_id": "0273",
+   "caption": "0273"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：0274】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0274",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0274.jpg",
+   "asset_id": "0274",
+   "group_id": "0274",
+   "caption": "0274"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：0275】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0275",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0275.jpg",
+   "asset_id": "0275",
+   "group_id": "0275",
+   "caption": "0275"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：0276】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0276",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0276.jpg",
+   "asset_id": "0276",
+   "group_id": "0276",
+   "caption": "0276"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：0277】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0277",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0277.jpg",
+   "asset_id": "0277",
+   "group_id": "0277",
+   "caption": "0277"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：0281】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0281",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0281.jpg",
+   "asset_id": "0281",
+   "group_id": "0281",
+   "caption": "0281"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：0282】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0282",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0282.jpg",
+   "asset_id": "0282",
+   "group_id": "0282",
+   "caption": "0282"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：0283】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0283",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0283.jpg",
+   "asset_id": "0283",
+   "group_id": "0283",
+   "caption": "0283"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：0284】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0284",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0284.jpg",
+   "asset_id": "0284",
+   "group_id": "0284",
+   "caption": "0284"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：0291】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0291",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0291.jpg",
+   "asset_id": "0291",
+   "group_id": "0291",
+   "caption": "0291"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：0292】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0292",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0292.jpg",
+   "asset_id": "0292",
+   "group_id": "0292",
+   "caption": "0292"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：0293】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0293",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0293.jpg",
+   "asset_id": "0293",
+   "group_id": "0293",
+   "caption": "0293"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：0294】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0294",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0294.jpg",
+   "asset_id": "0294",
+   "group_id": "0294",
+   "caption": "0294"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：0295】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0295",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0295.jpg",
+   "asset_id": "0295",
+   "group_id": "0295",
+   "caption": "0295"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：0301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0301.jpg",
+   "asset_id": "0301",
+   "group_id": "0301",
+   "caption": "0301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：0302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0302.jpg",
+   "asset_id": "0302",
+   "group_id": "0302",
+   "caption": "0302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：0303】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0303",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0303.jpg",
+   "asset_id": "0303",
+   "group_id": "0303",
+   "caption": "0303"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：0304】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0304",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0304.jpg",
+   "asset_id": "0304",
+   "group_id": "0304",
+   "caption": "0304"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：0305】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0305",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0305.jpg",
+   "asset_id": "0305",
+   "group_id": "0305",
+   "caption": "0305"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：0306】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0306",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0306.jpg",
+   "asset_id": "0306",
+   "group_id": "0306",
+   "caption": "0306"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：0311】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0311",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0311.jpg",
+   "asset_id": "0311",
+   "group_id": "0311",
+   "caption": "0311"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：0312】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0312",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0312.jpg",
+   "asset_id": "0312",
+   "group_id": "0312",
+   "caption": "0312"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：0321】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0321",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0321.jpg",
+   "asset_id": "0321",
+   "group_id": "0321",
+   "caption": "0321"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：0322】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0322",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0322.jpg",
+   "asset_id": "0322",
+   "group_id": "0322",
+   "caption": "0322"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 179：0323】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0323",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0323.jpg",
+   "asset_id": "0323",
+   "group_id": "0323",
+   "caption": "0323"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 180：0324】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0324",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0324.jpg",
+   "asset_id": "0324",
+   "group_id": "0324",
+   "caption": "0324"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 181：0325】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0325",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0325.jpg",
+   "asset_id": "0325",
+   "group_id": "0325",
+   "caption": "0325"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 182：0326】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0326",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0326.jpg",
+   "asset_id": "0326",
+   "group_id": "0326",
+   "caption": "0326"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 183：0331】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0331",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0331.jpg",
+   "asset_id": "0331",
+   "group_id": "0331",
+   "caption": "0331"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 184：0332】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0332",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0332.jpg",
+   "asset_id": "0332",
+   "group_id": "0332",
+   "caption": "0332"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 185：0341】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0341",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0341.jpg",
+   "asset_id": "0341",
+   "group_id": "0341",
+   "caption": "0341"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 186：0342】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0342",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0342.jpg",
+   "asset_id": "0342",
+   "group_id": "0342",
+   "caption": "0342"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 187：0343】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0343",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0343.jpg",
+   "asset_id": "0343",
+   "group_id": "0343",
+   "caption": "0343"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 188：0351】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0351",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0351.jpg",
+   "asset_id": "0351",
+   "group_id": "0351",
+   "caption": "0351"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 189：0352】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0352",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0352.jpg",
+   "asset_id": "0352",
+   "group_id": "0352",
+   "caption": "0352"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 190：0361】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0361",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0361.jpg",
+   "asset_id": "0361",
+   "group_id": "0361",
+   "caption": "0361"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 191：0362】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0362",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0362.jpg",
+   "asset_id": "0362",
+   "group_id": "0362",
+   "caption": "0362"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 192：0363】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0363",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0363.jpg",
+   "asset_id": "0363",
+   "group_id": "0363",
+   "caption": "0363"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 193：0364】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0364",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0364.jpg",
+   "asset_id": "0364",
+   "group_id": "0364",
+   "caption": "0364"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 194：0371】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0371",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0371.jpg",
+   "asset_id": "0371",
+   "group_id": "0371",
+   "caption": "0371"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 195：0372】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0372",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0372.jpg",
+   "asset_id": "0372",
+   "group_id": "0372",
+   "caption": "0372"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 196：0373】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0373",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0373.jpg",
+   "asset_id": "0373",
+   "group_id": "0373",
+   "caption": "0373"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 197：0374】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0374",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0374.jpg",
+   "asset_id": "0374",
+   "group_id": "0374",
+   "caption": "0374"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 198：0375】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0375",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0375.jpg",
+   "asset_id": "0375",
+   "group_id": "0375",
+   "caption": "0375"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 199：0376】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0376",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0376.jpg",
+   "asset_id": "0376",
+   "group_id": "0376",
+   "caption": "0376"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 200：0381】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0381",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0381.jpg",
+   "asset_id": "0381",
+   "group_id": "0381",
+   "caption": "0381"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 201：0382】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0382",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0382.jpg",
+   "asset_id": "0382",
+   "group_id": "0382",
+   "caption": "0382"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 202：0383】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0383",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0383.jpg",
+   "asset_id": "0383",
+   "group_id": "0383",
+   "caption": "0383"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 203：0384】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0384",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0384.jpg",
+   "asset_id": "0384",
+   "group_id": "0384",
+   "caption": "0384"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 204：0391】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0391",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0391.jpg",
+   "asset_id": "0391",
+   "group_id": "0391",
+   "caption": "0391"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 205：0401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0401.jpg",
+   "asset_id": "0401",
+   "group_id": "0401",
+   "caption": "0401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 206：0402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0402.jpg",
+   "asset_id": "0402",
+   "group_id": "0402",
+   "caption": "0402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 207：0403】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0403",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0403.jpg",
+   "asset_id": "0403",
+   "group_id": "0403",
+   "caption": "0403"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 208：0404】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0404",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0404.jpg",
+   "asset_id": "0404",
+   "group_id": "0404",
+   "caption": "0404"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 209：0405】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0405",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0405.jpg",
+   "asset_id": "0405",
+   "group_id": "0405",
+   "caption": "0405"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 210：0406】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0406",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0406.jpg",
+   "asset_id": "0406",
+   "group_id": "0406",
+   "caption": "0406"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 15 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 211：0411】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0411",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0411.jpg",
+   "asset_id": "0411",
+   "group_id": "0411",
+   "caption": "0411"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 212：0412】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0412",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0412.jpg",
+   "asset_id": "0412",
+   "group_id": "0412",
+   "caption": "0412"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 213：0413】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0413",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0413.jpg",
+   "asset_id": "0413",
+   "group_id": "0413",
+   "caption": "0413"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 214：0414】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0414",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0414.jpg",
+   "asset_id": "0414",
+   "group_id": "0414",
+   "caption": "0414"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 215：0415】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0415",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0415.jpg",
+   "asset_id": "0415",
+   "group_id": "0415",
+   "caption": "0415"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 216：0416】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0416",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0416.jpg",
+   "asset_id": "0416",
+   "group_id": "0416",
+   "caption": "0416"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 217：0421】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0421",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0421.jpg",
+   "asset_id": "0421",
+   "group_id": "0421",
+   "caption": "0421"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 218：0422】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0422",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0422.jpg",
+   "asset_id": "0422",
+   "group_id": "0422",
+   "caption": "0422"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 219：0423】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0423",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0423.jpg",
+   "asset_id": "0423",
+   "group_id": "0423",
+   "caption": "0423"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 220：0424】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0424",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/040-Ourai no Gahkthun/0424.jpg",
+   "asset_id": "0424",
+   "group_id": "0424",
+   "caption": "0424"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "黄雷的伽克苏恩（章节重排本）"
+ "title": "黄雷的伽克苏恩（章节重排本）",
+ "cover": "data/cg_assets/040-Ourai no Gahkthun/cover.jpg"
 }

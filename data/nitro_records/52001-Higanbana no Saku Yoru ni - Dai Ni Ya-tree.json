@@ -21,7 +21,8 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　第二夜"
+   "text": "第一部　第二夜",
+   "anchor": "part-part_001"
   },
   {
    "kind": "pagebreak",
@@ -31,7 +32,9 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第一話　（higan1_opning）"
+   "text": "【第一話　（higan1_opning）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -1691,7 +1694,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第二話　（higan2_opning）"
+   "text": "【第二話　（higan2_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7341,7 +7345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第三話　（higan3_opning+ry）"
+   "text": "【第三話　（higan3_opning+ry）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -9281,7 +9286,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第四話　（higan4_opning）"
+   "text": "【第四話　（higan4_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14966,7 +14972,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第五話　（higan5_opning）"
+   "text": "【第五話　（higan5_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -17836,7 +17843,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第六話　（higan6_opning）"
+   "text": "【第六話　（higan6_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -24216,7 +24224,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第七話　（higan7_opning）"
+   "text": "【第七話　（higan7_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -29076,7 +29085,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "番外編　鏡のキョウさま　（higan_extra_opning+da）"
+   "text": "【番外編　鏡のキョウさま　（higan_extra_opning+da）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30004,9 +30014,22 @@
    "text": "シーユー、ネクスト新学期！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「付録　脚本末尾の残留テキスト（削らずに退避）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「付録　脚本末尾の残留テキスト（削らずに退避）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "付録　脚本末尾の残留テキスト（削らずに退避）"
+   "text": "付録　脚本末尾の残留テキスト（削らずに退避）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "pagebreak",
@@ -30016,7 +30039,9 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "システム変数・コマンド断片（*eye1 / *eye2 / *eye11 / *eye12 / *r_exit2_ep5 / *introduction_flg / *jump_start）"
+   "text": "【システム変数・コマンド断片（*eye1 / *eye2 / *eye11 / *eye12 / *r_exit2_ep5 / *introduction_flg / *jump_start）】",
+   "anchor": "node-n_00009",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30060,5 +30085,6 @@
   }
  ],
  "status": [],
- "title": "彼岸花の咲く夜に　第二夜"
+ "title": "彼岸花の咲く夜に　第二夜",
+ "cover": "data/cg_assets/52001-Higanbana no Saku Yoru ni - Dai Ni Ya/cover.jpg"
 }

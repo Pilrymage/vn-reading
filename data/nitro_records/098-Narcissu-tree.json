@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　narcissu　（2005・シリーズ第1作）"
+   "text": "第一部　narcissu　（2005・シリーズ第1作）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　nar1_00"
+   "text": "【第 1 幕　nar1_00】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -786,7 +789,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　nar1_01"
+   "text": "【第 2 幕　nar1_01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2451,7 +2455,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　nar1_02"
+   "text": "【第 3 幕　nar1_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4861,7 +4866,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　nar1_03"
+   "text": "【第 4 幕　nar1_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6946,7 +6952,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　nar1_04"
+   "text": "【第 5 幕　nar1_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8441,7 +8448,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　nar1_05"
+   "text": "【第 6 幕　nar1_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10201,7 +10209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　nar1_06"
+   "text": "【第 7 幕　nar1_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11716,7 +11725,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　nar1_07"
+   "text": "【第 8 幕　nar1_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13306,7 +13316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　nar1_08"
+   "text": "【第 9 幕　nar1_08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14004,14 +14015,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　narcissu SIDE 2nd　（2007・第2作）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　narcissu SIDE 2nd　（2007・第2作）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　narcissu SIDE 2nd　（2007・第2作）"
+   "text": "第二部　narcissu SIDE 2nd　（2007・第2作）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　nar2_01"
+   "text": "【第 1 幕　nar2_01】",
+   "anchor": "node-n_00011",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14406,7 +14432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　nar2_02"
+   "text": "【第 2 幕　nar2_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16196,7 +16223,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　nar2_03"
+   "text": "【第 3 幕　nar2_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17241,7 +17269,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　nar2_04"
+   "text": "【第 4 幕　nar2_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18926,7 +18955,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　nar2_05"
+   "text": "【第 5 幕　nar2_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20796,7 +20826,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　nar2_06"
+   "text": "【第 6 幕　nar2_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21861,7 +21892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　nar2_07"
+   "text": "【第 7 幕　nar2_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22716,7 +22748,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　nar2_08"
+   "text": "【第 8 幕　nar2_08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24581,7 +24614,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　nar2_09"
+   "text": "【第 9 幕　nar2_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25791,7 +25825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 幕　nar2_10"
+   "text": "【第 10 幕　nar2_10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26941,7 +26976,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 幕　nar2_11"
+   "text": "【第 11 幕　nar2_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28091,7 +28127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 幕　nar2_12"
+   "text": "【第 12 幕　nar2_12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30421,7 +30458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 幕　nar2_13"
+   "text": "【第 13 幕　nar2_13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31746,7 +31784,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 幕　nar2_14"
+   "text": "【第 14 幕　nar2_14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33241,7 +33280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 幕　nar2_15"
+   "text": "【第 15 幕　nar2_15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34501,7 +34541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 幕　nar2_16"
+   "text": "【第 16 幕　nar2_16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35856,7 +35897,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 幕　nar2_17"
+   "text": "【第 17 幕　nar2_17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37536,7 +37578,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 幕　nar2_18"
+   "text": "【第 18 幕　nar2_18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38681,7 +38724,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 幕　nar2_19"
+   "text": "【第 19 幕　nar2_19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39391,7 +39435,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 幕　nar2_20"
+   "text": "【第 20 幕　nar2_20】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40019,14 +40064,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「外伝　narcissu 姬子终章　（Himeko's Epilogue）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「外伝　narcissu 姬子终章　（Himeko's Epilogue）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "外伝　narcissu 姬子终章　（Himeko's Epilogue）"
+   "text": "外伝　narcissu 姬子终章　（Himeko's Epilogue）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　hime_ep"
+   "text": "【第 1 幕　hime_ep】",
+   "anchor": "node-n_00032",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46144,14 +46204,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部①　死神の花嫁　（ごぉ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部①　死神の花嫁　（ごぉ）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部①　死神の花嫁　（ごぉ）"
+   "text": "第三部①　死神の花嫁　（ごぉ）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　nara00"
+   "text": "【第 1 幕　nara00】",
+   "anchor": "node-n_00034",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46651,7 +46726,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　nara01"
+   "text": "【第 2 幕　nara01】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48726,7 +48802,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　nara02"
+   "text": "【第 3 幕　nara02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52451,7 +52528,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　nara03"
+   "text": "【第 4 幕　nara03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59331,7 +59409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　nara04"
+   "text": "【第 5 幕　nara04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62776,7 +62855,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　nara05"
+   "text": "【第 6 幕　nara05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66101,7 +66181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　nara06"
+   "text": "【第 7 幕　nara06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70851,7 +70932,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　nara07"
+   "text": "【第 8 幕　nara07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73691,7 +73773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　nara08"
+   "text": "【第 9 幕　nara08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76326,7 +76409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 幕　nara09"
+   "text": "【第 10 幕　nara09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78276,7 +78360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 幕　nara10"
+   "text": "【第 11 幕　nara10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79324,14 +79409,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部②　メサイア　（早狩武志）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部②　メサイア　（早狩武志）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部②　メサイア　（早狩武志）"
+   "text": "第三部②　メサイア　（早狩武志）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　narb00"
+   "text": "【第 1 幕　narb00】",
+   "anchor": "node-n_00046",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80021,7 +80121,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　narb01"
+   "text": "【第 2 幕　narb01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82026,7 +82127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　narb02"
+   "text": "【第 3 幕　narb02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83856,7 +83958,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　narb03"
+   "text": "【第 4 幕　narb03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85621,7 +85724,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　narb04"
+   "text": "【第 5 幕　narb04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87556,7 +87660,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　narb05"
+   "text": "【第 6 幕　narb05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88811,7 +88916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　narb06"
+   "text": "【第 7 幕　narb06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90296,7 +90402,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　narb07"
+   "text": "【第 8 幕　narb07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92541,7 +92648,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　narb08"
+   "text": "【第 9 幕　narb08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93951,7 +94059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 幕　narb09"
+   "text": "【第 10 幕　narb09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95651,7 +95760,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 幕　narb10"
+   "text": "【第 11 幕　narb10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97371,7 +97481,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 幕　narb11"
+   "text": "【第 12 幕　narb11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99606,7 +99717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 幕　narb12"
+   "text": "【第 13 幕　narb12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104711,7 +104823,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 幕　narb13"
+   "text": "【第 14 幕　narb13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106924,14 +107037,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部③　小さなイリス　（片岡とも）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部③　小さなイリス　（片岡とも）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部③　小さなイリス　（片岡とも）"
+   "text": "第三部③　小さなイリス　（片岡とも）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　nar3_00"
+   "text": "【第 1 幕　nar3_00】",
+   "anchor": "node-n_00061",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -108531,7 +108659,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　nar3_01"
+   "text": "【第 2 幕　nar3_01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111286,7 +111415,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　nar3_02"
+   "text": "【第 3 幕　nar3_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112411,7 +112541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　nar3_03"
+   "text": "【第 4 幕　nar3_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114891,7 +115022,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　nar3_04"
+   "text": "【第 5 幕　nar3_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116986,7 +117118,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　nar3_05"
+   "text": "【第 6 幕　nar3_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118466,7 +118599,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　nar3_06"
+   "text": "【第 7 幕　nar3_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120051,7 +120185,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　nar3_07"
+   "text": "【第 8 幕　nar3_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122661,7 +122796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　nar3_08"
+   "text": "【第 9 幕　nar3_08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124829,14 +124965,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部④　-Ci- シーラスの高さへ　（酸橙ひびき）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部④　-Ci- シーラスの高さへ　（酸橙ひびき）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部④　-Ci- シーラスの高さへ　（酸橙ひびき）"
+   "text": "第三部④　-Ci- シーラスの高さへ　（酸橙ひびき）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　nard00"
+   "text": "【第 1 幕　nard00】",
+   "anchor": "node-n_00071",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125586,7 +125737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　nard01"
+   "text": "【第 2 幕　nard01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127516,7 +127668,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　nard02"
+   "text": "【第 3 幕　nard02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129131,7 +129284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　nard03"
+   "text": "【第 4 幕　nard03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134241,7 +134395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　nard04"
+   "text": "【第 5 幕　nard04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135631,7 +135786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　nard05"
+   "text": "【第 6 幕　nard05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136791,7 +136947,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　nard06"
+   "text": "【第 7 幕　nard06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138211,7 +138368,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　nard07"
+   "text": "【第 8 幕　nard07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142636,7 +142794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　nard08"
+   "text": "【第 9 幕　nard08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145291,7 +145450,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 幕　nard09"
+   "text": "【第 10 幕　nard09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146386,7 +146546,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 幕　nard10"
+   "text": "【第 11 幕　nard10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148356,7 +148517,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 幕　nard11"
+   "text": "【第 12 幕　nard11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149651,7 +149813,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 幕　nard12"
+   "text": "【第 13 幕　nard12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151476,7 +151639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 幕　nard13"
+   "text": "【第 14 幕　nard13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153196,7 +153360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 幕　nard14"
+   "text": "【第 15 幕　nard14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153356,7 +153521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 幕　nard15"
+   "text": "【第 16 幕　nard15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155131,7 +155297,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 幕　nard16"
+   "text": "【第 17 幕　nard16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155639,14 +155806,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　product　（片冈とも あとがき）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　product　（片冈とも あとがき）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　product　（片冈とも あとがき）"
+   "text": "附录　product　（片冈とも あとがき）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　product"
+   "text": "【第 1 幕　product】",
+   "anchor": "node-n_00089",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156890,5 +157072,6 @@
   }
  ],
  "status": [],
- "title": "Narcissu 3rd"
+ "title": "Narcissu 3rd",
+ "cover": "data/cg_assets/098-Narcissu/cover.jpg"
 }

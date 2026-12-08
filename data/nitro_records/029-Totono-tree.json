@@ -21,7 +21,8 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　一周目　Aルート（共通主線）"
+   "text": "第一部　一周目　Aルート（共通主線）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "pagebreak",
@@ -31,7 +32,9 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章0　序章（a0001–a0131）"
+   "text": "【章0　序章（a0001–a0131）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1946,7 +1949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章1　第一章（a1111–a1211）"
+   "text": "【章1　第一章（a1111–a1211）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7426,7 +7430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章2　第二章（a2111–a2211）"
+   "text": "【章2　第二章（a2111–a2211）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13581,7 +13586,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章3　第三章（a3111–a3224）"
+   "text": "【章3　第三章（a3111–a3224）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20241,7 +20247,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章5　第五章（a5111–a5173）"
+   "text": "【章5　第五章（a5111–a5173）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23586,7 +23593,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章6　第六章（a6111–a6222）"
+   "text": "【章6　第六章（a6111–a6222）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27311,7 +27319,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章7　第七章（a7111–a7233）"
+   "text": "【章7　第七章（a7111–a7233）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32991,7 +33000,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章9　結末（エンディング分岐）（a9111–a9201）"
+   "text": "【章9　結末（エンディング分岐）（a9111–a9201）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33429,9 +33439,22 @@
    "text": "これが、俺の辿るべき運命だった。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　二周目差分　Bシーン（A と同一時系列の別版）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　二周目差分　Bシーン（A と同一時系列の別版）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　二周目差分　Bシーン（A と同一時系列の別版）"
+   "text": "第二部　二周目差分　Bシーン（A と同一時系列の別版）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "pagebreak",
@@ -33441,7 +33464,9 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b0112　二周目差分（0章の同番シーンを差し替え）"
+   "text": "【b0112　二周目差分（0章の同番シーンを差し替え）】",
+   "anchor": "node-n_00009",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33471,7 +33496,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b1121　二周目差分（1章の同番シーンを差し替え）"
+   "text": "【b1121　二周目差分（1章の同番シーンを差し替え）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33521,7 +33547,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b3122b　二周目差分（3章の同番シーンを差し替え）"
+   "text": "【b3122b　二周目差分（3章の同番シーンを差し替え）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33541,7 +33568,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b3124　二周目差分（3章の同番シーンを差し替え）"
+   "text": "【b3124　二周目差分（3章の同番シーンを差し替え）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33611,7 +33639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b3223　二周目差分（3章の同番シーンを差し替え）"
+   "text": "【b3223　二周目差分（3章の同番シーンを差し替え）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33681,7 +33710,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b5113　二周目差分（5章の同番シーンを差し替え）"
+   "text": "【b5113　二周目差分（5章の同番シーンを差し替え）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33736,7 +33766,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b5162　二周目差分（5章の同番シーンを差し替え）"
+   "text": "【b5162　二周目差分（5章の同番シーンを差し替え）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33956,7 +33987,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b5172　二周目差分（5章の同番シーンを差し替え）"
+   "text": "【b5172　二周目差分（5章の同番シーンを差し替え）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34071,7 +34103,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "b6142　二周目差分（6章の同番シーンを差し替え）"
+   "text": "【b6142　二周目差分（6章の同番シーンを差し替え）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34084,9 +34117,22 @@
    "text": "もう戻れない過去の光景が、目蓋に浮かぶ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　アオイ受容側　Cルート」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　アオイ受容側　Cルート」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　アオイ受容側　Cルート"
+   "text": "第三部　アオイ受容側　Cルート",
+   "anchor": "part-part_003"
   },
   {
    "kind": "pagebreak",
@@ -34096,7 +34142,9 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章2（c2182–c2193）"
+   "text": "【章2（c2182–c2193）】",
+   "anchor": "node-n_00018",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34191,7 +34239,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章3（c3162–c3221）"
+   "text": "【章3（c3162–c3221）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35996,7 +36045,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章4（c4111–c4242）"
+   "text": "【章4（c4111–c4242）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42371,7 +42421,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章5（c5111–c5241）"
+   "text": "【章5（c5111–c5241）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47626,7 +47677,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章6（c6111–c6191）"
+   "text": "【章6（c6111–c6191）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50046,7 +50098,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章7（c7111–c7143）"
+   "text": "【章7（c7111–c7143）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56824,9 +56877,22 @@
    "text": "「――ハッピーバースデー」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　アオイ拒否側　Dルート（ミユキへの告白）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　アオイ拒否側　Dルート（ミユキへの告白）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　アオイ拒否側　Dルート（ミユキへの告白）"
+   "text": "第四部　アオイ拒否側　Dルート（ミユキへの告白）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "pagebreak",
@@ -56836,7 +56902,9 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章3（d3163–d3182）"
+   "text": "【章3（d3163–d3182）】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57141,7 +57209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章4（d4122–d4242）"
+   "text": "【章4（d4122–d4242）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58521,7 +58590,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章6（d6111–d6182）"
+   "text": "【章6（d6111–d6182）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59011,7 +59081,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章7（d7111–d7142）"
+   "text": "【章7（d7111–d7142）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60029,9 +60100,22 @@
    "text": "ずっと……ずっと……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　メタ篇　Eルート（永遠の日常・世界改変）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　メタ篇　Eルート（永遠の日常・世界改変）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　メタ篇　Eルート（永遠の日常・世界改変）"
+   "text": "第五部　メタ篇　Eルート（永遠の日常・世界改変）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "pagebreak",
@@ -60041,7 +60125,9 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章0（e0113–e0116b）"
+   "text": "【章0（e0113–e0116b）】",
+   "anchor": "node-n_00028",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60376,7 +60462,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章1（e1111a–e1213）"
+   "text": "【章1（e1111a–e1213）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67791,7 +67878,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章2（e2011–e2326）"
+   "text": "【章2（e2011–e2326）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85551,7 +85639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "章3（e3112–e3522b）"
+   "text": "【章3（e3112–e3522b）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89874,9 +89963,22 @@
    "text": "「コウカイ、してるの？」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「付録　本体外のテキスト（削らずに退避）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「付録　本体外のテキスト（削らずに退避）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "付録　本体外のテキスト（削らずに退避）"
+   "text": "付録　本体外のテキスト（削らずに退避）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "pagebreak",
@@ -89886,7 +89988,9 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "おまけ　完全攻略後（f0112 / f1111 / f1112a）"
+   "text": "【おまけ　完全攻略後（f0112 / f1111 / f1112a）】",
+   "anchor": "node-n_00032",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90716,7 +90820,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ミユキの日記　function_diary（#diary_read で開く）"
+   "text": "【ミユキの日記　function_diary（#diary_read で開く）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91496,7 +91601,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "システム側の残留テキスト　function / a0000debug"
+   "text": "【システム側の残留テキスト　function / a0000debug】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -91525,5 +91631,6 @@
   }
  ],
  "status": [],
- "title": "君と彼女と彼女の恋。"
+ "title": "君と彼女と彼女の恋。",
+ "cover": "data/cg_assets/029-Totono/cover.jpg"
 }

@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第1部　咲实编（エピソード１）"
+   "text": "第1部　咲实编（エピソード１）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1日目　（脚本 KQA0101–KQA0109）"
+   "text": "【第1日目　（脚本 KQA0101–KQA0109）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14581,7 +14584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2日目　（脚本 KQA0201–KQA0207）"
+   "text": "【第2日目　（脚本 KQA0201–KQA0207）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -21826,7 +21830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3日目　（脚本 KQA0301–KQA0309）"
+   "text": "【第3日目　（脚本 KQA0301–KQA0309）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -28946,7 +28951,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4日目　（脚本 KQA0401–KQA0405，含回想 memo1/memo2、エピローグ）"
+   "text": "【第4日目　（脚本 KQA0401–KQA0405，含回想 memo1/memo2、エピローグ）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -35539,14 +35545,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第2部　丽佳编（エピソード２）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第2部　丽佳编（エピソード２）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第2部　丽佳编（エピソード２）"
+   "text": "第2部　丽佳编（エピソード２）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1日目　（脚本 KQB0101–KQB0112）"
+   "text": "【第1日目　（脚本 KQB0101–KQB0112）】",
+   "anchor": "node-n_00006",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -49591,7 +49612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2日目　（脚本 KQB0201–KQB0208）"
+   "text": "【第2日目　（脚本 KQB0201–KQB0208）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -58676,7 +58698,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3日目　（脚本 KQB0301–KQB0311，含回想 memo3/memo4、エピローグ）"
+   "text": "【第3日目　（脚本 KQB0301–KQB0311，含回想 memo3/memo4、エピローグ）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -73859,14 +73882,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第3部　渚编（エピソード３−１）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第3部　渚编（エピソード３−１）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第3部　渚编（エピソード３−１）"
+   "text": "第3部　渚编（エピソード３−１）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1日目　（脚本 KQC0101–KQC0114）"
+   "text": "【第1日目　（脚本 KQC0101–KQC0114）】",
+   "anchor": "node-n_00010",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -87781,7 +87819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2日目　（脚本 KQC0201–KQC0209）"
+   "text": "【第2日目　（脚本 KQC0201–KQC0209）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -91146,7 +91185,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◇ 分歧点：卡琳ルート　「一个人去确认」→ KQC1 支线（回到主线）；「大家一起去确认」→ 卡琳编（第4部）"
+   "text": "【◇ 分歧点：卡琳ルート　「一个人去确认」→ KQC1 支线（回到主线）；「大家一起去确认」→ 卡琳编（第4部）】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -91161,7 +91201,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 选「一个人去确认」：KQC1 支线（之后回到 2 日目主线）"
+   "text": "【▸ 选「一个人去确认」：KQC1 支线（之后回到 2 日目主线）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98591,7 +98632,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3日目　（脚本 KQC0301–KQC0308，含回想 memo5/memo6、エピローグ）"
+   "text": "【第3日目　（脚本 KQC0301–KQC0308，含回想 memo5/memo6、エピローグ）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -113564,14 +113606,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第4部　卡琳编（エピソード３−２ · 渚编分歧的另一支）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第4部　卡琳编（エピソード３−２ · 渚编分歧的另一支）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第4部　卡琳编（エピソード３−２ · 渚编分歧的另一支）"
+   "text": "第4部　卡琳编（エピソード３−２ · 渚编分歧的另一支）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2日目　（脚本 KQC2 · 卡琳0201–卡琳0203）"
+   "text": "【第2日目　（脚本 KQC2 · 卡琳0201–卡琳0203）】",
+   "anchor": "node-n_00016",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119121,7 +119178,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3日目　（脚本 KQC2 · 卡琳0301–卡琳0307，含回想 memo7/memo8、エピローグ）"
+   "text": "【第3日目　（脚本 KQC2 · 卡琳0301–卡琳0307，含回想 memo7/memo8、エピローグ）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -132749,14 +132807,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第5部　まとめ编（エピソード４）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第5部　まとめ编（エピソード４）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第5部　まとめ编（エピソード４）"
+   "text": "第5部　まとめ编（エピソード４）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1日目　（脚本 KQD0101–KQD0113）"
+   "text": "【第1日目　（脚本 KQD0101–KQD0113）】",
+   "anchor": "node-n_00019",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -149411,7 +149484,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2日目　（脚本 KQD0201–KQD0212）"
+   "text": "【第2日目　（脚本 KQD0201–KQD0212）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -164641,7 +164715,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3日目　（脚本 KQD0301–KQD0311，含回想 memo9/memo10、エピローグＢ＝ハッピーエンド）"
+   "text": "【第3日目　（脚本 KQD0301–KQD0311，含回想 memo9/memo10、エピローグＢ＝ハッピーエンド）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -184964,14 +185039,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　おまけ与引擎残留」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　おまけ与引擎残留」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　おまけ与引擎残留"
+   "text": "附录　おまけ与引擎残留",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "引擎残留文本（脚本 *title2，立ち位置／画像／エフェクト说明）"
+   "text": "【引擎残留文本（脚本 *title2，立ち位置／画像／エフェクト说明）】",
+   "anchor": "node-n_00023",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -185011,7 +185101,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "おまけ剧本（脚本 OMAKE）"
+   "text": "【おまけ剧本（脚本 OMAKE）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -186411,7 +186502,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ＮＧボイス（脚本 NGVOICE，其他路线的台词去粗）"
+   "text": "【ＮＧボイス（脚本 NGVOICE，其他路线的台词去粗）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -186947,8 +187039,3808 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：eva001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva001.jpg",
+   "asset_id": "eva001",
+   "group_id": "eva001",
+   "caption": "eva001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：eva002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva002.jpg",
+   "asset_id": "eva002",
+   "group_id": "eva002",
+   "caption": "eva002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：eva003c（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva003c.jpg",
+   "asset_id": "eva003c",
+   "group_id": "eva003",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva003d.jpg",
+   "asset_id": "eva003d",
+   "group_id": "eva003",
+   "caption": "差分 2/2：eva003d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：eva005（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva005.jpg",
+   "asset_id": "eva005",
+   "group_id": "eva005",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva005a.jpg",
+   "asset_id": "eva005a",
+   "group_id": "eva005",
+   "caption": "差分 2/3：eva005a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva005b.jpg",
+   "asset_id": "eva005b",
+   "group_id": "eva005",
+   "caption": "差分 3/3：eva005b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：eva006】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva006.jpg",
+   "asset_id": "eva006",
+   "group_id": "eva006",
+   "caption": "eva006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：eva007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva007.jpg",
+   "asset_id": "eva007",
+   "group_id": "eva007",
+   "caption": "eva007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：eva008a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva008a.jpg",
+   "asset_id": "eva008a",
+   "group_id": "eva008",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva008b.jpg",
+   "asset_id": "eva008b",
+   "group_id": "eva008",
+   "caption": "差分 2/2：eva008b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：eva009a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva009a.jpg",
+   "asset_id": "eva009a",
+   "group_id": "eva009",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva009b.jpg",
+   "asset_id": "eva009b",
+   "group_id": "eva009",
+   "caption": "差分 2/2：eva009b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：eva010a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva010a.jpg",
+   "asset_id": "eva010a",
+   "group_id": "eva010",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva010a2.jpg",
+   "asset_id": "eva010a2",
+   "group_id": "eva010",
+   "caption": "差分 2/3：eva010a2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva010a3.jpg",
+   "asset_id": "eva010a3",
+   "group_id": "eva010",
+   "caption": "差分 3/3：eva010a3"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：eva011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva011.jpg",
+   "asset_id": "eva011",
+   "group_id": "eva011",
+   "caption": "eva011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：eva012（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva012.jpg",
+   "asset_id": "eva012",
+   "group_id": "eva012",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva012a.jpg",
+   "asset_id": "eva012a",
+   "group_id": "eva012",
+   "caption": "差分 2/2：eva012a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：eva013a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva013a.jpg",
+   "asset_id": "eva013a",
+   "group_id": "eva013",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva013b.jpg",
+   "asset_id": "eva013b",
+   "group_id": "eva013",
+   "caption": "差分 2/2：eva013b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：eva014a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva014a.jpg",
+   "asset_id": "eva014a",
+   "group_id": "eva014",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva014b.jpg",
+   "asset_id": "eva014b",
+   "group_id": "eva014",
+   "caption": "差分 2/3：eva014b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva014e.jpg",
+   "asset_id": "eva014e",
+   "group_id": "eva014",
+   "caption": "差分 3/3：eva014e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：eva015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva015.jpg",
+   "asset_id": "eva015",
+   "group_id": "eva015",
+   "caption": "eva015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：eva016】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva016",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva016.jpg",
+   "asset_id": "eva016",
+   "group_id": "eva016",
+   "caption": "eva016"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：eva017a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva017",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva017a.jpg",
+   "asset_id": "eva017a",
+   "group_id": "eva017",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva017b.jpg",
+   "asset_id": "eva017b",
+   "group_id": "eva017",
+   "caption": "差分 2/2：eva017b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：eva018】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva018",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva018.jpg",
+   "asset_id": "eva018",
+   "group_id": "eva018",
+   "caption": "eva018"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：eva019a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva019",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva019a.jpg",
+   "asset_id": "eva019a",
+   "group_id": "eva019",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva019b.jpg",
+   "asset_id": "eva019b",
+   "group_id": "eva019",
+   "caption": "差分 2/3：eva019b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva019c.jpg",
+   "asset_id": "eva019c",
+   "group_id": "eva019",
+   "caption": "差分 3/3：eva019c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：eva021（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva021.jpg",
+   "asset_id": "eva021",
+   "group_id": "eva021",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva021b.jpg",
+   "asset_id": "eva021b",
+   "group_id": "eva021",
+   "caption": "差分 2/2：eva021b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：eva022a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva022a.jpg",
+   "asset_id": "eva022a",
+   "group_id": "eva022",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva022b.jpg",
+   "asset_id": "eva022b",
+   "group_id": "eva022",
+   "caption": "差分 2/2：eva022b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：eva023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva023.jpg",
+   "asset_id": "eva023",
+   "group_id": "eva023",
+   "caption": "eva023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：eva026a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva026",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva026a.jpg",
+   "asset_id": "eva026a",
+   "group_id": "eva026",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva026b.jpg",
+   "asset_id": "eva026b",
+   "group_id": "eva026",
+   "caption": "差分 2/3：eva026b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva026c.jpg",
+   "asset_id": "eva026c",
+   "group_id": "eva026",
+   "caption": "差分 3/3：eva026c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：eva027a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva027",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva027a.jpg",
+   "asset_id": "eva027a",
+   "group_id": "eva027",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva027b.jpg",
+   "asset_id": "eva027b",
+   "group_id": "eva027",
+   "caption": "差分 2/3：eva027b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva027c.jpg",
+   "asset_id": "eva027c",
+   "group_id": "eva027",
+   "caption": "差分 3/3：eva027c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：eva028（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eva028",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva028.jpg",
+   "asset_id": "eva028",
+   "group_id": "eva028",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eva028s.jpg",
+   "asset_id": "eva028s",
+   "group_id": "eva028",
+   "caption": "差分 2/2：eva028s"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：evb001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb001.jpg",
+   "asset_id": "evb001",
+   "group_id": "evb001",
+   "caption": "evb001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：evb002（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb002.jpg",
+   "asset_id": "evb002",
+   "group_id": "evb002",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb002a.jpg",
+   "asset_id": "evb002a",
+   "group_id": "evb002",
+   "caption": "差分 2/2：evb002a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：evb003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb003.jpg",
+   "asset_id": "evb003",
+   "group_id": "evb003",
+   "caption": "evb003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：evb004（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb004.jpg",
+   "asset_id": "evb004",
+   "group_id": "evb004",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb004a.jpg",
+   "asset_id": "evb004a",
+   "group_id": "evb004",
+   "caption": "差分 2/2：evb004a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：evb005a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb005a.jpg",
+   "asset_id": "evb005a",
+   "group_id": "evb005",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb005b.jpg",
+   "asset_id": "evb005b",
+   "group_id": "evb005",
+   "caption": "差分 2/2：evb005b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：evb006】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb006.jpg",
+   "asset_id": "evb006",
+   "group_id": "evb006",
+   "caption": "evb006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：evb007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb007.jpg",
+   "asset_id": "evb007",
+   "group_id": "evb007",
+   "caption": "evb007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：evb008】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb008.jpg",
+   "asset_id": "evb008",
+   "group_id": "evb008",
+   "caption": "evb008"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：evb009】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb009.jpg",
+   "asset_id": "evb009",
+   "group_id": "evb009",
+   "caption": "evb009"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：evb010】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb010.jpg",
+   "asset_id": "evb010",
+   "group_id": "evb010",
+   "caption": "evb010"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：evb011（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb011.jpg",
+   "asset_id": "evb011",
+   "group_id": "evb011",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb011a.jpg",
+   "asset_id": "evb011a",
+   "group_id": "evb011",
+   "caption": "差分 2/3：evb011a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb011b.jpg",
+   "asset_id": "evb011b",
+   "group_id": "evb011",
+   "caption": "差分 3/3：evb011b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：evb012】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb012.jpg",
+   "asset_id": "evb012",
+   "group_id": "evb012",
+   "caption": "evb012"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：evb013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb013.jpg",
+   "asset_id": "evb013",
+   "group_id": "evb013",
+   "caption": "evb013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：evb014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb014.jpg",
+   "asset_id": "evb014",
+   "group_id": "evb014",
+   "caption": "evb014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：evb015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb015.jpg",
+   "asset_id": "evb015",
+   "group_id": "evb015",
+   "caption": "evb015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：evb016】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb016",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb016.jpg",
+   "asset_id": "evb016",
+   "group_id": "evb016",
+   "caption": "evb016"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：evb017】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb017",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb017.jpg",
+   "asset_id": "evb017",
+   "group_id": "evb017",
+   "caption": "evb017"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：evb018】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb018",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb018.jpg",
+   "asset_id": "evb018",
+   "group_id": "evb018",
+   "caption": "evb018"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：evb019a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb019",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb019a.jpg",
+   "asset_id": "evb019a",
+   "group_id": "evb019",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb019b.jpg",
+   "asset_id": "evb019b",
+   "group_id": "evb019",
+   "caption": "差分 2/2：evb019b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：evb020】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb020",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb020.jpg",
+   "asset_id": "evb020",
+   "group_id": "evb020",
+   "caption": "evb020"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：evb021】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb021.jpg",
+   "asset_id": "evb021",
+   "group_id": "evb021",
+   "caption": "evb021"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：evb022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb022.jpg",
+   "asset_id": "evb022",
+   "group_id": "evb022",
+   "caption": "evb022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：evb023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb023.jpg",
+   "asset_id": "evb023",
+   "group_id": "evb023",
+   "caption": "evb023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：evb024a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb024",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb024a.jpg",
+   "asset_id": "evb024a",
+   "group_id": "evb024",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb024b.jpg",
+   "asset_id": "evb024b",
+   "group_id": "evb024",
+   "caption": "差分 2/3：evb024b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb024c.jpg",
+   "asset_id": "evb024c",
+   "group_id": "evb024",
+   "caption": "差分 3/3：evb024c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：evb025a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb025",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb025a.jpg",
+   "asset_id": "evb025a",
+   "group_id": "evb025",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb025b.jpg",
+   "asset_id": "evb025b",
+   "group_id": "evb025",
+   "caption": "差分 2/2：evb025b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：evb026a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb026",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb026a.jpg",
+   "asset_id": "evb026a",
+   "group_id": "evb026",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb026b.jpg",
+   "asset_id": "evb026b",
+   "group_id": "evb026",
+   "caption": "差分 2/2：evb026b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：evb027】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb027",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb027.jpg",
+   "asset_id": "evb027",
+   "group_id": "evb027",
+   "caption": "evb027"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：evb028a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evb028",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb028a.jpg",
+   "asset_id": "evb028a",
+   "group_id": "evb028",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb028b.jpg",
+   "asset_id": "evb028b",
+   "group_id": "evb028",
+   "caption": "差分 2/3：evb028b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evb028c.jpg",
+   "asset_id": "evb028c",
+   "group_id": "evb028",
+   "caption": "差分 3/3：evb028c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：evc001a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc001a.jpg",
+   "asset_id": "evc001a",
+   "group_id": "evc001",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc001b.jpg",
+   "asset_id": "evc001b",
+   "group_id": "evc001",
+   "caption": "差分 2/3：evc001b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc001c.jpg",
+   "asset_id": "evc001c",
+   "group_id": "evc001",
+   "caption": "差分 3/3：evc001c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：evc002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc002.jpg",
+   "asset_id": "evc002",
+   "group_id": "evc002",
+   "caption": "evc002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：evc003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc003.jpg",
+   "asset_id": "evc003",
+   "group_id": "evc003",
+   "caption": "evc003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：evc005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc005.jpg",
+   "asset_id": "evc005",
+   "group_id": "evc005",
+   "caption": "evc005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：evc006】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc006.jpg",
+   "asset_id": "evc006",
+   "group_id": "evc006",
+   "caption": "evc006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：evc007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc007.jpg",
+   "asset_id": "evc007",
+   "group_id": "evc007",
+   "caption": "evc007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：evc008】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc008.jpg",
+   "asset_id": "evc008",
+   "group_id": "evc008",
+   "caption": "evc008"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：evc009（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc009.jpg",
+   "asset_id": "evc009",
+   "group_id": "evc009",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc009b.jpg",
+   "asset_id": "evc009b",
+   "group_id": "evc009",
+   "caption": "差分 2/2：evc009b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：evc010（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc010.jpg",
+   "asset_id": "evc010",
+   "group_id": "evc010",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc010b.jpg",
+   "asset_id": "evc010b",
+   "group_id": "evc010",
+   "caption": "差分 2/2：evc010b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：evc011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc011.jpg",
+   "asset_id": "evc011",
+   "group_id": "evc011",
+   "caption": "evc011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：evc012】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc012.jpg",
+   "asset_id": "evc012",
+   "group_id": "evc012",
+   "caption": "evc012"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：evc013（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc013.jpg",
+   "asset_id": "evc013",
+   "group_id": "evc013",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc013b.jpg",
+   "asset_id": "evc013b",
+   "group_id": "evc013",
+   "caption": "差分 2/2：evc013b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：evc014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc014.jpg",
+   "asset_id": "evc014",
+   "group_id": "evc014",
+   "caption": "evc014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：evc015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc015.jpg",
+   "asset_id": "evc015",
+   "group_id": "evc015",
+   "caption": "evc015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：evc016】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc016",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc016.jpg",
+   "asset_id": "evc016",
+   "group_id": "evc016",
+   "caption": "evc016"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：evc017】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc017",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc017.jpg",
+   "asset_id": "evc017",
+   "group_id": "evc017",
+   "caption": "evc017"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：evc018】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc018",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc018.jpg",
+   "asset_id": "evc018",
+   "group_id": "evc018",
+   "caption": "evc018"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：evc020】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc020",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc020.jpg",
+   "asset_id": "evc020",
+   "group_id": "evc020",
+   "caption": "evc020"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：evc021a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc021a.jpg",
+   "asset_id": "evc021a",
+   "group_id": "evc021",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc021b.jpg",
+   "asset_id": "evc021b",
+   "group_id": "evc021",
+   "caption": "差分 2/2：evc021b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：evc022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc022.jpg",
+   "asset_id": "evc022",
+   "group_id": "evc022",
+   "caption": "evc022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：evc023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc023.jpg",
+   "asset_id": "evc023",
+   "group_id": "evc023",
+   "caption": "evc023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：evc024】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc024",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc024.jpg",
+   "asset_id": "evc024",
+   "group_id": "evc024",
+   "caption": "evc024"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：evc025】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc025",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc025.jpg",
+   "asset_id": "evc025",
+   "group_id": "evc025",
+   "caption": "evc025"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：evc026（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc026",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc026.jpg",
+   "asset_id": "evc026",
+   "group_id": "evc026",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc026b.jpg",
+   "asset_id": "evc026b",
+   "group_id": "evc026",
+   "caption": "差分 2/2：evc026b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：evc027】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc027",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc027.jpg",
+   "asset_id": "evc027",
+   "group_id": "evc027",
+   "caption": "evc027"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：evc028】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc028",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc028.jpg",
+   "asset_id": "evc028",
+   "group_id": "evc028",
+   "caption": "evc028"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：evc029】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc029",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc029.jpg",
+   "asset_id": "evc029",
+   "group_id": "evc029",
+   "caption": "evc029"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：evc030】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evc030",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evc030.jpg",
+   "asset_id": "evc030",
+   "group_id": "evc030",
+   "caption": "evc030"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：evd001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd001.jpg",
+   "asset_id": "evd001",
+   "group_id": "evd001",
+   "caption": "evd001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：evd002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd002.jpg",
+   "asset_id": "evd002",
+   "group_id": "evd002",
+   "caption": "evd002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：evd003（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd003.jpg",
+   "asset_id": "evd003",
+   "group_id": "evd003",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd003s.jpg",
+   "asset_id": "evd003s",
+   "group_id": "evd003",
+   "caption": "差分 2/2：evd003s"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：evd004a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd004a.jpg",
+   "asset_id": "evd004a",
+   "group_id": "evd004",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd004b.jpg",
+   "asset_id": "evd004b",
+   "group_id": "evd004",
+   "caption": "差分 2/2：evd004b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：evd005（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd005.jpg",
+   "asset_id": "evd005",
+   "group_id": "evd005",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd005a.jpg",
+   "asset_id": "evd005a",
+   "group_id": "evd005",
+   "caption": "差分 2/3：evd005a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd005b.jpg",
+   "asset_id": "evd005b",
+   "group_id": "evd005",
+   "caption": "差分 3/3：evd005b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：evd006（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd006.jpg",
+   "asset_id": "evd006",
+   "group_id": "evd006",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd006a.jpg",
+   "asset_id": "evd006a",
+   "group_id": "evd006",
+   "caption": "差分 2/3：evd006a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd006b.jpg",
+   "asset_id": "evd006b",
+   "group_id": "evd006",
+   "caption": "差分 3/3：evd006b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：evd007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd007.jpg",
+   "asset_id": "evd007",
+   "group_id": "evd007",
+   "caption": "evd007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：evd010b（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd010b.jpg",
+   "asset_id": "evd010b",
+   "group_id": "evd010",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd010c.jpg",
+   "asset_id": "evd010c",
+   "group_id": "evd010",
+   "caption": "差分 2/3：evd010c"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd010d.jpg",
+   "asset_id": "evd010d",
+   "group_id": "evd010",
+   "caption": "差分 3/3：evd010d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：evd011（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd011.jpg",
+   "asset_id": "evd011",
+   "group_id": "evd011",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd011b.jpg",
+   "asset_id": "evd011b",
+   "group_id": "evd011",
+   "caption": "差分 2/3：evd011b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd011c.jpg",
+   "asset_id": "evd011c",
+   "group_id": "evd011",
+   "caption": "差分 3/3：evd011c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：evd013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd013.jpg",
+   "asset_id": "evd013",
+   "group_id": "evd013",
+   "caption": "evd013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：evd015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd015.jpg",
+   "asset_id": "evd015",
+   "group_id": "evd015",
+   "caption": "evd015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：evd016】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd016",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd016.jpg",
+   "asset_id": "evd016",
+   "group_id": "evd016",
+   "caption": "evd016"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：evd017】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd017",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd017.jpg",
+   "asset_id": "evd017",
+   "group_id": "evd017",
+   "caption": "evd017"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：evd018a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd018",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd018a.jpg",
+   "asset_id": "evd018a",
+   "group_id": "evd018",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd018b.jpg",
+   "asset_id": "evd018b",
+   "group_id": "evd018",
+   "caption": "差分 2/2：evd018b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：evd019a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd019",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd019a.jpg",
+   "asset_id": "evd019a",
+   "group_id": "evd019",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd019b.jpg",
+   "asset_id": "evd019b",
+   "group_id": "evd019",
+   "caption": "差分 2/2：evd019b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：evd024】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd024",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd024.jpg",
+   "asset_id": "evd024",
+   "group_id": "evd024",
+   "caption": "evd024"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：evd025】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd025",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd025.jpg",
+   "asset_id": "evd025",
+   "group_id": "evd025",
+   "caption": "evd025"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：evd027】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd027",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd027.jpg",
+   "asset_id": "evd027",
+   "group_id": "evd027",
+   "caption": "evd027"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：evd028】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd028",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd028.jpg",
+   "asset_id": "evd028",
+   "group_id": "evd028",
+   "caption": "evd028"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：evd030】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd030",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd030.jpg",
+   "asset_id": "evd030",
+   "group_id": "evd030",
+   "caption": "evd030"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：evd033】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd033",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd033.jpg",
+   "asset_id": "evd033",
+   "group_id": "evd033",
+   "caption": "evd033"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：evd034】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd034",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd034.jpg",
+   "asset_id": "evd034",
+   "group_id": "evd034",
+   "caption": "evd034"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：evd035】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd035",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd035.jpg",
+   "asset_id": "evd035",
+   "group_id": "evd035",
+   "caption": "evd035"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：evd036】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd036",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd036.jpg",
+   "asset_id": "evd036",
+   "group_id": "evd036",
+   "caption": "evd036"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：evd040】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd040",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd040.jpg",
+   "asset_id": "evd040",
+   "group_id": "evd040",
+   "caption": "evd040"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：evd041（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd041",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd041.jpg",
+   "asset_id": "evd041",
+   "group_id": "evd041",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd041a.jpg",
+   "asset_id": "evd041a",
+   "group_id": "evd041",
+   "caption": "差分 2/3：evd041a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd041b.jpg",
+   "asset_id": "evd041b",
+   "group_id": "evd041",
+   "caption": "差分 3/3：evd041b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：evd042】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd042",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd042.jpg",
+   "asset_id": "evd042",
+   "group_id": "evd042",
+   "caption": "evd042"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：evd043】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd043",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd043.jpg",
+   "asset_id": "evd043",
+   "group_id": "evd043",
+   "caption": "evd043"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：evd044】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evd044",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/evd044.jpg",
+   "asset_id": "evd044",
+   "group_id": "evd044",
+   "caption": "evd044"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：eve001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eve001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve001.jpg",
+   "asset_id": "eve001",
+   "group_id": "eve001",
+   "caption": "eve001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：eve002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eve002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve002.jpg",
+   "asset_id": "eve002",
+   "group_id": "eve002",
+   "caption": "eve002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：eve004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eve004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve004.jpg",
+   "asset_id": "eve004",
+   "group_id": "eve004",
+   "caption": "eve004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：eve005a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eve005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve005a.jpg",
+   "asset_id": "eve005a",
+   "group_id": "eve005",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve005b.jpg",
+   "asset_id": "eve005b",
+   "group_id": "eve005",
+   "caption": "差分 2/2：eve005b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：eve006a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eve006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve006a.jpg",
+   "asset_id": "eve006a",
+   "group_id": "eve006",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve006b.jpg",
+   "asset_id": "eve006b",
+   "group_id": "eve006",
+   "caption": "差分 2/3：eve006b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve006c.jpg",
+   "asset_id": "eve006c",
+   "group_id": "eve006",
+   "caption": "差分 3/3：eve006c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：eve007a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eve007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve007a.jpg",
+   "asset_id": "eve007a",
+   "group_id": "eve007",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve007b.jpg",
+   "asset_id": "eve007b",
+   "group_id": "eve007",
+   "caption": "差分 2/3：eve007b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve007c.jpg",
+   "asset_id": "eve007c",
+   "group_id": "eve007",
+   "caption": "差分 3/3：eve007c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：eve008a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eve008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve008a.jpg",
+   "asset_id": "eve008a",
+   "group_id": "eve008",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve008b.jpg",
+   "asset_id": "eve008b",
+   "group_id": "eve008",
+   "caption": "差分 2/3：eve008b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve008c.jpg",
+   "asset_id": "eve008c",
+   "group_id": "eve008",
+   "caption": "差分 3/3：eve008c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：eve009a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eve009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve009a.jpg",
+   "asset_id": "eve009a",
+   "group_id": "eve009",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve009b.jpg",
+   "asset_id": "eve009b",
+   "group_id": "eve009",
+   "caption": "差分 2/3：eve009b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/eve009c.jpg",
+   "asset_id": "eve009c",
+   "group_id": "eve009",
+   "caption": "差分 3/3：eve009c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：hsa001a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsa001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsa001a.jpg",
+   "asset_id": "hsa001a",
+   "group_id": "hsa001",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsa001b.jpg",
+   "asset_id": "hsa001b",
+   "group_id": "hsa001",
+   "caption": "差分 2/2：hsa001b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：hsa002a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsa002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsa002a.jpg",
+   "asset_id": "hsa002a",
+   "group_id": "hsa002",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsa002b.jpg",
+   "asset_id": "hsa002b",
+   "group_id": "hsa002",
+   "caption": "差分 2/3：hsa002b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsa002c.jpg",
+   "asset_id": "hsa002c",
+   "group_id": "hsa002",
+   "caption": "差分 3/3：hsa002c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：hsa003a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsa003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsa003a.jpg",
+   "asset_id": "hsa003a",
+   "group_id": "hsa003",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsa003b.jpg",
+   "asset_id": "hsa003b",
+   "group_id": "hsa003",
+   "caption": "差分 2/3：hsa003b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsa003c.jpg",
+   "asset_id": "hsa003c",
+   "group_id": "hsa003",
+   "caption": "差分 3/3：hsa003c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：hsb001a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsb001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsb001a.jpg",
+   "asset_id": "hsb001a",
+   "group_id": "hsb001",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsb001b.jpg",
+   "asset_id": "hsb001b",
+   "group_id": "hsb001",
+   "caption": "差分 2/2：hsb001b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：hsb002a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsb002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsb002a.jpg",
+   "asset_id": "hsb002a",
+   "group_id": "hsb002",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsb002b.jpg",
+   "asset_id": "hsb002b",
+   "group_id": "hsb002",
+   "caption": "差分 2/3：hsb002b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsb002c.jpg",
+   "asset_id": "hsb002c",
+   "group_id": "hsb002",
+   "caption": "差分 3/3：hsb002c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：hsb003a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsb003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsb003a.jpg",
+   "asset_id": "hsb003a",
+   "group_id": "hsb003",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsb003b.jpg",
+   "asset_id": "hsb003b",
+   "group_id": "hsb003",
+   "caption": "差分 2/3：hsb003b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsb003c.jpg",
+   "asset_id": "hsb003c",
+   "group_id": "hsb003",
+   "caption": "差分 3/3：hsb003c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：hsc001a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsc001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc001a.jpg",
+   "asset_id": "hsc001a",
+   "group_id": "hsc001",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc001b.jpg",
+   "asset_id": "hsc001b",
+   "group_id": "hsc001",
+   "caption": "差分 2/3：hsc001b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc001c.jpg",
+   "asset_id": "hsc001c",
+   "group_id": "hsc001",
+   "caption": "差分 3/3：hsc001c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：hsc002a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsc002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc002a.jpg",
+   "asset_id": "hsc002a",
+   "group_id": "hsc002",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc002b.jpg",
+   "asset_id": "hsc002b",
+   "group_id": "hsc002",
+   "caption": "差分 2/3：hsc002b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc002c.jpg",
+   "asset_id": "hsc002c",
+   "group_id": "hsc002",
+   "caption": "差分 3/3：hsc002c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：hsc003a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsc003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc003a.jpg",
+   "asset_id": "hsc003a",
+   "group_id": "hsc003",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc003b.jpg",
+   "asset_id": "hsc003b",
+   "group_id": "hsc003",
+   "caption": "差分 2/3：hsc003b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsc003c.jpg",
+   "asset_id": "hsc003c",
+   "group_id": "hsc003",
+   "caption": "差分 3/3：hsc003c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：hsd001a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsd001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd001a.jpg",
+   "asset_id": "hsd001a",
+   "group_id": "hsd001",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd001b.jpg",
+   "asset_id": "hsd001b",
+   "group_id": "hsd001",
+   "caption": "差分 2/2：hsd001b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：hsd002a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsd002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd002a.jpg",
+   "asset_id": "hsd002a",
+   "group_id": "hsd002",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd002b.jpg",
+   "asset_id": "hsd002b",
+   "group_id": "hsd002",
+   "caption": "差分 2/3：hsd002b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd002d.jpg",
+   "asset_id": "hsd002d",
+   "group_id": "hsd002",
+   "caption": "差分 3/3：hsd002d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：hsd003a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsd003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd003a.jpg",
+   "asset_id": "hsd003a",
+   "group_id": "hsd003",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd003b.jpg",
+   "asset_id": "hsd003b",
+   "group_id": "hsd003",
+   "caption": "差分 2/2：hsd003b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：hsd004a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hsd004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd004a.jpg",
+   "asset_id": "hsd004a",
+   "group_id": "hsd004",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hsd004b.jpg",
+   "asset_id": "hsd004b",
+   "group_id": "hsd004",
+   "caption": "差分 2/2：hsd004b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：hse002a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hse002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hse002a.jpg",
+   "asset_id": "hse002a",
+   "group_id": "hse002",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hse002b.jpg",
+   "asset_id": "hse002b",
+   "group_id": "hse002",
+   "caption": "差分 2/2：hse002b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：hse003a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hse003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hse003a.jpg",
+   "asset_id": "hse003a",
+   "group_id": "hse003",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hse003b.jpg",
+   "asset_id": "hse003b",
+   "group_id": "hse003",
+   "caption": "差分 2/2：hse003b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：hse004a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hse004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hse004a.jpg",
+   "asset_id": "hse004a",
+   "group_id": "hse004",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/054-Killer Queen/hse004b.jpg",
+   "asset_id": "hse004b",
+   "group_id": "hse004",
+   "caption": "差分 2/2：hse004b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "Secret Game -KILLER QUEEN-（五编合订·路线重排）"
+ "title": "Secret Game -KILLER QUEEN-（五编合订·路线重排）",
+ "cover": "data/cg_assets/054-Killer Queen/cover.jpg"
 }

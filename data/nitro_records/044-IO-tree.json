@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章　Ｐ（路線選單・0.1）"
+   "text": "序章　Ｐ（路線選單・0.1）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　PA00"
+   "text": "【第 1 節　PA00】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -354,14 +357,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第一部　Ａ 線　0.1 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第一部　Ａ 線　0.1 版」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　Ａ 線　0.1 版"
+   "text": "第一部　Ａ 線　0.1 版",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　AA00"
+   "text": "【第 1 節　AA00】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -576,7 +594,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　AA01"
+   "text": "【第 2 節　AA01】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -766,7 +785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　AA02"
+   "text": "【第 3 節　AA02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1281,7 +1301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　AA03"
+   "text": "【第 4 節　AA03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1891,7 +1912,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　AA04"
+   "text": "【第 5 節　AA04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2596,7 +2618,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　AA05"
+   "text": "【第 6 節　AA05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3536,7 +3559,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　AA06"
+   "text": "【第 7 節　AA06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4991,7 +5015,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　AA07"
+   "text": "【第 8 節　AA07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5481,7 +5506,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 節　AA08"
+   "text": "【第 9 節　AA08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5771,7 +5797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 節　AA09"
+   "text": "【第 10 節　AA09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6206,7 +6233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 節　AA10"
+   "text": "【第 11 節　AA10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6636,7 +6664,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 節　AA11"
+   "text": "【第 12 節　AA11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7636,7 +7665,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 節　AA12"
+   "text": "【第 13 節　AA12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7951,7 +7981,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 節　AA13"
+   "text": "【第 14 節　AA13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8191,7 +8222,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 節　AA14"
+   "text": "【第 15 節　AA14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8416,7 +8448,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 節　AA15"
+   "text": "【第 16 節　AA15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9046,7 +9079,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 節　AA16"
+   "text": "【第 17 節　AA16】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9791,7 +9825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 節　AA17"
+   "text": "【第 18 節　AA17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10406,7 +10441,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 節　AA18"
+   "text": "【第 19 節　AA18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11211,7 +11247,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 節　AA19"
+   "text": "【第 20 節　AA19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12136,7 +12173,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 節　AA20"
+   "text": "【第 21 節　AA20】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12646,7 +12684,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 22 節　AA21"
+   "text": "【第 22 節　AA21】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13746,7 +13785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 23 節　AA22"
+   "text": "【第 23 節　AA22】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13946,7 +13986,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 24 節　AA23"
+   "text": "【第 24 節　AA23】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14521,7 +14562,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 25 節　AA24"
+   "text": "【第 25 節　AA24】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16211,7 +16253,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 26 節　AA25"
+   "text": "【第 26 節　AA25】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16806,7 +16849,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 27 節　AA26"
+   "text": "【第 27 節　AA26】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17351,7 +17395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 28 節　AA27"
+   "text": "【第 28 節　AA27】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18061,7 +18106,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 29 節　AA28"
+   "text": "【第 29 節　AA28】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18321,7 +18367,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 30 節　AA29"
+   "text": "【第 30 節　AA29】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19431,7 +19478,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 31 節　AA30"
+   "text": "【第 31 節　AA30】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20011,7 +20059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 32 節　AA31"
+   "text": "【第 32 節　AA31】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20571,7 +20620,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 33 節　AA32"
+   "text": "【第 33 節　AA32】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21176,7 +21226,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 34 節　AA33"
+   "text": "【第 34 節　AA33】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22056,7 +22107,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 35 節　AA34"
+   "text": "【第 35 節　AA34】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22481,7 +22533,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 36 節　AA35"
+   "text": "【第 36 節　AA35】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23161,7 +23214,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 37 節　AA36"
+   "text": "【第 37 節　AA36】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23956,7 +24010,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 38 節　AA37"
+   "text": "【第 38 節　AA37】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24541,7 +24596,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 39 節　AA38"
+   "text": "【第 39 節　AA38】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25366,7 +25422,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 40 節　AA39"
+   "text": "【第 40 節　AA39】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25846,7 +25903,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 41 節　AA40"
+   "text": "【第 41 節　AA40】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26396,7 +26454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 42 節　AA41"
+   "text": "【第 42 節　AA41】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27186,7 +27245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 43 節　AA42"
+   "text": "【第 43 節　AA42】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28206,7 +28266,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 44 節　AA43"
+   "text": "【第 44 節　AA43】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29591,7 +29652,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 45 節　AA44"
+   "text": "【第 45 節　AA44】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30101,7 +30163,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 46 節　AA45"
+   "text": "【第 46 節　AA45】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -31211,7 +31274,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 47 節　AA46"
+   "text": "【第 47 節　AA46】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32381,7 +32445,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 48 節　AA47"
+   "text": "【第 48 節　AA47】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33721,7 +33786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 49 節　AA48"
+   "text": "【第 49 節　AA48】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35206,7 +35272,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 50 節　AA49"
+   "text": "【第 50 節　AA49】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37346,7 +37413,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 51 節　AA50"
+   "text": "【第 51 節　AA50】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39241,7 +39309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 52 節　AA51"
+   "text": "【第 52 節　AA51】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39951,7 +40020,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 53 節　AA52"
+   "text": "【第 53 節　AA52】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41536,7 +41606,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 54 節　AA53"
+   "text": "【第 54 節　AA53】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42289,14 +42360,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　Ｂ 線　0.1 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　Ｂ 線　0.1 版」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　Ｂ 線　0.1 版"
+   "text": "第二部　Ｂ 線　0.1 版",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　BA00"
+   "text": "【第 1 節　BA00】",
+   "anchor": "node-n_00058",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42571,7 +42657,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　BA01"
+   "text": "【第 2 節　BA01】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42821,7 +42908,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　BA02"
+   "text": "【第 3 節　BA02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43296,7 +43384,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　BA03"
+   "text": "【第 4 節　BA03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44146,7 +44235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　BA04"
+   "text": "【第 5 節　BA04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44896,7 +44986,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　BA05"
+   "text": "【第 6 節　BA05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45431,7 +45522,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　BA06"
+   "text": "【第 7 節　BA06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45636,7 +45728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　BA07"
+   "text": "【第 8 節　BA07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46831,7 +46924,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 節　BA08"
+   "text": "【第 9 節　BA08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47736,7 +47830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 節　BA09"
+   "text": "【第 10 節　BA09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48976,7 +49071,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 節　BA10"
+   "text": "【第 11 節　BA10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50301,7 +50397,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 節　BA11"
+   "text": "【第 12 節　BA11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51086,7 +51183,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 節　BA12"
+   "text": "【第 13 節　BA12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52156,7 +52254,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 節　BA13"
+   "text": "【第 14 節　BA13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53151,7 +53250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 節　BA14"
+   "text": "【第 15 節　BA14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54326,7 +54426,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 節　BA15"
+   "text": "【第 16 節　BA15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54956,7 +55057,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 節　BA16"
+   "text": "【第 17 節　BA16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55636,7 +55738,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 節　BA17"
+   "text": "【第 18 節　BA17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56976,7 +57079,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 節　BA18"
+   "text": "【第 19 節　BA18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58266,7 +58370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 節　BA19"
+   "text": "【第 20 節　BA19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59016,7 +59121,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 節　BA20"
+   "text": "【第 21 節　BA20】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59311,7 +59417,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 22 節　BA21"
+   "text": "【第 22 節　BA21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60151,7 +60258,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 23 節　BA22"
+   "text": "【第 23 節　BA22】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61041,7 +61149,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 24 節　BA23"
+   "text": "【第 24 節　BA23】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61966,7 +62075,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 25 節　BA24"
+   "text": "【第 25 節　BA24】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -63006,7 +63116,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 26 節　BA25"
+   "text": "【第 26 節　BA25】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -63266,7 +63377,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 27 節　BA26"
+   "text": "【第 27 節　BA26】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64526,7 +64638,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 28 節　BA27"
+   "text": "【第 28 節　BA27】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66761,7 +66874,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 29 節　BA28"
+   "text": "【第 29 節　BA28】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67561,7 +67675,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 30 節　BA29"
+   "text": "【第 30 節　BA29】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -69396,7 +69511,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 31 節　BA30"
+   "text": "【第 31 節　BA30】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -70291,7 +70407,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 32 節　BA31"
+   "text": "【第 32 節　BA31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71691,7 +71808,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 33 節　BA32"
+   "text": "【第 33 節　BA32】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73156,7 +73274,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 34 節　BA33"
+   "text": "【第 34 節　BA33】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -74171,7 +74290,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 35 節　BA34"
+   "text": "【第 35 節　BA34】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75239,14 +75359,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　Ｃ 線　0.1 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　Ｃ 線　0.1 版」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　Ｃ 線　0.1 版"
+   "text": "第三部　Ｃ 線　0.1 版",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　CA00"
+   "text": "【第 1 節　CA00】",
+   "anchor": "node-n_00094",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75426,7 +75561,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　CA01"
+   "text": "【第 2 節　CA01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75631,7 +75767,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　CA02"
+   "text": "【第 3 節　CA02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75921,7 +76058,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　CA03"
+   "text": "【第 4 節　CA03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76436,7 +76574,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　CA04"
+   "text": "【第 5 節　CA04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76571,7 +76710,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　CA05"
+   "text": "【第 6 節　CA05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77181,7 +77321,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　CA06"
+   "text": "【第 7 節　CA06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78076,7 +78217,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　CA07"
+   "text": "【第 8 節　CA07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78296,7 +78438,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 節　CA08"
+   "text": "【第 9 節　CA08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78661,7 +78804,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 節　CA09"
+   "text": "【第 10 節　CA09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78936,7 +79080,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 節　CA10"
+   "text": "【第 11 節　CA10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79866,7 +80011,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 節　CA11"
+   "text": "【第 12 節　CA11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80881,7 +81027,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 節　CA12"
+   "text": "【第 13 節　CA12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82161,7 +82308,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 節　CA13"
+   "text": "【第 14 節　CA13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82571,7 +82719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 節　CA14"
+   "text": "【第 15 節　CA14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83086,7 +83235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 節　CA15A"
+   "text": "【第 16 節　CA15A】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83376,7 +83526,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 節　CA15B"
+   "text": "【第 17 節　CA15B】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83881,7 +84032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 節　CA15C"
+   "text": "【第 18 節　CA15C】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84111,7 +84263,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 節　CA16"
+   "text": "【第 19 節　CA16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84551,7 +84704,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 節　CA17"
+   "text": "【第 20 節　CA17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85271,7 +85425,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 節　CA18"
+   "text": "【第 21 節　CA18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85451,7 +85606,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 22 節　CA19"
+   "text": "【第 22 節　CA19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86524,14 +86680,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　Ｄ 線　0.1 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　Ｄ 線　0.1 版」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　Ｄ 線　0.1 版"
+   "text": "第四部　Ｄ 線　0.1 版",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　DA00"
+   "text": "【第 1 節　DA00】",
+   "anchor": "node-n_00117",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86706,7 +86877,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　DA01"
+   "text": "【第 2 節　DA01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86866,7 +87038,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　DA02"
+   "text": "【第 3 節　DA02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87036,7 +87209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　DA03"
+   "text": "【第 4 節　DA03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87366,7 +87540,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　DA04"
+   "text": "【第 5 節　DA04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88011,7 +88186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　DA05"
+   "text": "【第 6 節　DA05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89331,7 +89507,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　DA06"
+   "text": "【第 7 節　DA06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90436,7 +90613,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　DA07"
+   "text": "【第 8 節　DA07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91041,7 +91219,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 節　DA08"
+   "text": "【第 9 節　DA08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91546,7 +91725,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 節　DA09"
+   "text": "【第 10 節　DA09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92926,7 +93106,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 節　DA10"
+   "text": "【第 11 節　DA10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93161,7 +93342,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 節　DA11"
+   "text": "【第 12 節　DA11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94209,14 +94391,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「中幕　Ｐ（路線選單・1.0）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「中幕　Ｐ（路線選單・1.0）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "中幕　Ｐ（路線選單・1.0）"
+   "text": "中幕　Ｐ（路線選單・1.0）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　PD00"
+   "text": "【第 1 節　PD00】",
+   "anchor": "node-n_00130",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94419,14 +94616,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　Ａ 線　1.0 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　Ａ 線　1.0 版」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　Ａ 線　1.0 版"
+   "text": "第五部　Ａ 線　1.0 版",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　AD01"
+   "text": "【第 1 節　AD01】",
+   "anchor": "node-n_00132",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95401,7 +95613,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　AD02"
+   "text": "【第 2 節　AD02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96031,7 +96244,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　AD03"
+   "text": "【第 3 節　AD03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96686,7 +96900,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　AD04"
+   "text": "【第 4 節　AD04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97856,7 +98071,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　AD05"
+   "text": "【第 5 節　AD05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -98946,7 +99162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　AD06"
+   "text": "【第 6 節　AD06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99506,7 +99723,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　AD07"
+   "text": "【第 7 節　AD07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101316,7 +101534,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　AD08"
+   "text": "【第 8 節　AD08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102156,7 +102375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 節　AD09"
+   "text": "【第 9 節　AD09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104391,7 +104611,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 節　AD10"
+   "text": "【第 10 節　AD10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104639,14 +104860,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　Ｂ 線　1.0 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　Ｂ 線　1.0 版」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　Ｂ 線　1.0 版"
+   "text": "第六部　Ｂ 線　1.0 版",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　BD01"
+   "text": "【第 1 節　BD01】",
+   "anchor": "node-n_00143",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104876,7 +105112,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　BD02"
+   "text": "【第 2 節　BD02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105561,7 +105798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　BD03"
+   "text": "【第 3 節　BD03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106466,7 +106704,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　BD04"
+   "text": "【第 4 節　BD04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106546,7 +106785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　BD05"
+   "text": "【第 5 節　BD05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107066,7 +107306,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　BD06"
+   "text": "【第 6 節　BD06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107736,7 +107977,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　BD07"
+   "text": "【第 7 節　BD07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107991,7 +108233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　BD08"
+   "text": "【第 8 節　BD08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -108516,7 +108759,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 節　BD09"
+   "text": "【第 9 節　BD09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109541,7 +109785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 節　BD10"
+   "text": "【第 10 節　BD10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109886,7 +110131,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 節　BD11"
+   "text": "【第 11 節　BD11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -110676,7 +110922,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 節　BD12"
+   "text": "【第 12 節　BD12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111181,7 +111428,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 節　BD13"
+   "text": "【第 13 節　BD13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111336,7 +111584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 節　BD14"
+   "text": "【第 14 節　BD14】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111676,7 +111925,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 節　BD15"
+   "text": "【第 15 節　BD15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115141,7 +115391,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 節　BD16"
+   "text": "【第 16 節　BD16】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -115711,7 +115962,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 節　BD17"
+   "text": "【第 17 節　BD17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115861,7 +116113,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 節　BD18"
+   "text": "【第 18 節　BD18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116836,7 +117089,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 節　BD19"
+   "text": "【第 19 節　BD19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118301,7 +118555,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 節　BD20"
+   "text": "【第 20 節　BD20】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118854,14 +119109,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　Ｃ 線　1.0 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　Ｃ 線　1.0 版」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　Ｃ 線　1.0 版"
+   "text": "第七部　Ｃ 線　1.0 版",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　CD01"
+   "text": "【第 1 節　CD01】",
+   "anchor": "node-n_00164",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119771,7 +120041,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　CD02"
+   "text": "【第 2 節　CD02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120726,7 +120997,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　CD03"
+   "text": "【第 3 節　CD03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121191,7 +121463,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　CD04"
+   "text": "【第 4 節　CD04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121796,7 +122069,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　CD05"
+   "text": "【第 5 節　CD05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122161,7 +122435,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　CD06"
+   "text": "【第 6 節　CD06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122666,7 +122941,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　CD07"
+   "text": "【第 7 節　CD07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123116,7 +123392,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　CD08"
+   "text": "【第 8 節　CD08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123459,14 +123736,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　Ｄ 線　1.0 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　Ｄ 線　1.0 版」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　Ｄ 線　1.0 版"
+   "text": "第八部　Ｄ 線　1.0 版",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　DD01"
+   "text": "【第 1 節　DD01】",
+   "anchor": "node-n_00173",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -123616,7 +123908,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　DD02"
+   "text": "【第 2 節　DD02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123701,7 +123994,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　DD03"
+   "text": "【第 3 節　DD03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -123766,7 +124060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　DD04"
+   "text": "【第 4 節　DD04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -123831,7 +124126,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　DD05"
+   "text": "【第 5 節　DD05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123971,7 +124267,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　DD06"
+   "text": "【第 6 節　DD06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124086,7 +124383,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　DD07"
+   "text": "【第 7 節　DD07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124141,7 +124439,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　DD08"
+   "text": "【第 8 節　DD08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124211,7 +124510,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 節　DD09"
+   "text": "【第 9 節　DD09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124356,7 +124656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 節　DD10"
+   "text": "【第 10 節　DD10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124566,7 +124867,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 節　DD11"
+   "text": "【第 11 節　DD11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124786,7 +125088,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 節　DD12"
+   "text": "【第 12 節　DD12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125131,7 +125434,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 節　DD13"
+   "text": "【第 13 節　DD13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125311,7 +125615,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 節　DD14"
+   "text": "【第 14 節　DD14】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125456,7 +125761,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 節　DD15"
+   "text": "【第 15 節　DD15】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125671,7 +125977,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 節　DD16"
+   "text": "【第 16 節　DD16】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125996,7 +126303,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 節　DD17"
+   "text": "【第 17 節　DD17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126141,7 +126449,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 節　DD18"
+   "text": "【第 18 節　DD18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126381,7 +126690,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 節　DD19"
+   "text": "【第 19 節　DD19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126441,7 +126751,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 節　DD20"
+   "text": "【第 20 節　DD20】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126711,7 +127022,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 節　DD21"
+   "text": "【第 21 節　DD21】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126846,7 +127158,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 22 節　DD22"
+   "text": "【第 22 節　DD22】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127101,7 +127414,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 23 節　DD23"
+   "text": "【第 23 節　DD23】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -127466,7 +127780,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 24 節　DD24"
+   "text": "【第 24 節　DD24】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127981,7 +128296,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 25 節　DD25"
+   "text": "【第 25 節　DD25】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -128486,7 +128802,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 26 節　DD26"
+   "text": "【第 26 節　DD26】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128566,7 +128883,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 27 節　DD27"
+   "text": "【第 27 節　DD27】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -128671,7 +128989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 28 節　DD28"
+   "text": "【第 28 節　DD28】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -128776,7 +129095,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 29 節　DD29"
+   "text": "【第 29 節　DD29】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -129086,7 +129406,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 30 節　DD30"
+   "text": "【第 30 節　DD30】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129451,7 +129772,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 31 節　DD31"
+   "text": "【第 31 節　DD31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129901,7 +130223,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 32 節　DD32"
+   "text": "【第 32 節　DD32】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130131,7 +130454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 33 節　DD33"
+   "text": "【第 33 節　DD33】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130274,14 +130598,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　Ｅ 線　0.1 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　Ｅ 線　0.1 版」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　Ｅ 線　0.1 版"
+   "text": "第九部　Ｅ 線　0.1 版",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　EA00"
+   "text": "【第 1 節　EA00】",
+   "anchor": "node-n_00207",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130486,7 +130825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　EA01"
+   "text": "【第 2 節　EA01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130836,7 +131176,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　EA02"
+   "text": "【第 3 節　EA02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -131161,7 +131502,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　EA03"
+   "text": "【第 4 節　EA03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131516,7 +131858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　EA04"
+   "text": "【第 5 節　EA04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131776,7 +132119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　EA05"
+   "text": "【第 6 節　EA05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132286,7 +132630,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 節　EA06"
+   "text": "【第 7 節　EA06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132651,7 +132996,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 節　EA07"
+   "text": "【第 8 節　EA07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133846,7 +134192,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 節　EA08"
+   "text": "【第 9 節　EA08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134321,7 +134668,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 節　EA09"
+   "text": "【第 10 節　EA09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134616,7 +134964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 節　EA10"
+   "text": "【第 11 節　EA10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -134886,7 +135235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 節　EA11"
+   "text": "【第 12 節　EA11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135661,7 +136011,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 節　EA12"
+   "text": "【第 13 節　EA12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136291,7 +136642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 節　EA13"
+   "text": "【第 14 節　EA13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138786,7 +139138,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 節　EA14"
+   "text": "【第 15 節　EA14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139131,7 +139484,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 節　EA15"
+   "text": "【第 16 節　EA15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140301,7 +140655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 節　EA16"
+   "text": "【第 17 節　EA16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140561,7 +140916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 節　EA17"
+   "text": "【第 18 節　EA17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141931,7 +142287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 節　EA18"
+   "text": "【第 19 節　EA18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143441,7 +143798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 節　EA19"
+   "text": "【第 20 節　EA19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143686,7 +144044,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 節　EA20"
+   "text": "【第 21 節　EA20】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -143886,7 +144245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 22 節　EA21"
+   "text": "【第 22 節　EA21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144166,7 +144526,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 23 節　EA22"
+   "text": "【第 23 節　EA22】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144371,7 +144732,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 24 節　EA23"
+   "text": "【第 24 節　EA23】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144676,7 +145038,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 25 節　EA24"
+   "text": "【第 25 節　EA24】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144906,7 +145269,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 26 節　EA25"
+   "text": "【第 26 節　EA25】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -145521,7 +145885,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 27 節　EA26"
+   "text": "【第 27 節　EA26】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145831,7 +146196,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 28 節　EA27"
+   "text": "【第 28 節　EA27】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -146686,7 +147052,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 29 節　EA28"
+   "text": "【第 29 節　EA28】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147261,7 +147628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 30 節　EA29"
+   "text": "【第 30 節　EA29】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148911,7 +149279,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 31 節　EA30"
+   "text": "【第 31 節　EA30】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149451,7 +149820,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 32 節　EA31"
+   "text": "【第 32 節　EA31】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150526,7 +150896,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 33 節　EA32"
+   "text": "【第 33 節　EA32】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151961,7 +152332,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 34 節　EA33"
+   "text": "【第 34 節　EA33】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152791,7 +153163,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 35 節　EA34"
+   "text": "【第 35 節　EA34】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154146,7 +154519,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 36 節　EA35"
+   "text": "【第 36 節　EA35】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155256,7 +155630,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 37 節　EA36"
+   "text": "【第 37 節　EA36】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155486,7 +155861,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 38 節　EA37"
+   "text": "【第 38 節　EA37】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156376,7 +156752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 39 節　EA38"
+   "text": "【第 39 節　EA38】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -156981,7 +157358,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 40 節　EA39"
+   "text": "【第 40 節　EA39】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157326,7 +157704,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 41 節　EA40"
+   "text": "【第 41 節　EA40】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -157546,7 +157925,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 42 節　EA41"
+   "text": "【第 42 節　EA41】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157871,7 +158251,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 43 節　EA42"
+   "text": "【第 43 節　EA42】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157981,7 +158362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 44 節　EA43"
+   "text": "【第 44 節　EA43】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158471,7 +158853,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 45 節　EA44"
+   "text": "【第 45 節　EA44】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158706,7 +159089,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 46 節　EA45"
+   "text": "【第 46 節　EA45】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159051,7 +159435,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 47 節　EA46"
+   "text": "【第 47 節　EA46】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160436,7 +160821,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 48 節　EA47"
+   "text": "【第 48 節　EA47】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161966,7 +162352,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 49 節　EA48"
+   "text": "【第 49 節　EA48】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162596,7 +162983,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 50 節　EA49"
+   "text": "【第 50 節　EA49】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163591,7 +163979,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 51 節　EA50"
+   "text": "【第 51 節　EA50】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -168971,7 +169360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 52 節　EA51"
+   "text": "【第 52 節　EA51】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169131,7 +169521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 53 節　EA52"
+   "text": "【第 53 節　EA52】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171379,14 +171770,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　Ｅ 線　1.0 版」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　Ｅ 線　1.0 版」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　Ｅ 線　1.0 版"
+   "text": "第十部　Ｅ 線　1.0 版",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　ED01"
+   "text": "【第 1 節　ED01】",
+   "anchor": "node-n_00261",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -173816,7 +174222,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　ED02"
+   "text": "【第 2 節　ED02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -174354,5 +174761,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/044-IO/cover.jpg"
 }

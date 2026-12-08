@@ -21,22 +21,27 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　前导脚本（0003・0004：模式切换与字体/名牌测试）"
+   "text": "第一部　前导脚本（0003・0004：模式切换与字体/名牌测试）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 2 幕 / 4 段 / 31 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 2 幕 / 4 段 / 31 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 0xx（2 幕）　模式切换与字体/名牌测试（0004 的正文就是【菲里奥】名牌）"
+   "text": "【▸ 0xx（2 幕）　模式切换与字体/名牌测试（0004 的正文就是【菲里奥】名牌）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 0003 号脚本"
+   "text": "【第 0003 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56,7 +61,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 0004 号脚本"
+   "text": "【第 0004 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64,24 +70,41 @@
    "text": "【菲里奥】"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　1xxx　路线选择与赛前系统（1000・1231・1612・1615・1616・1699）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　1xxx　路线选择与赛前系统（1000・1231・1612・1615・1616・1699）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　1xxx　路线选择与赛前系统（1000・1231・1612・1615・1616・1699）"
+   "text": "第二部　1xxx　路线选择与赛前系统（1000・1231・1612・1615・1616・1699）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 6 幕 / 159 段 / 1950 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 6 幕 / 159 段 / 1950 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 10xx（1 幕）　路线与赛次选择菜单：爸爸线／妈妈线／预选赛／第一赛～第十一赛"
+   "text": "【▸ 10xx（1 幕）　路线与赛次选择菜单：爸爸线／妈妈线／预选赛／第一赛～第十一赛】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1000 号脚本"
+   "text": "【第 1000 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -211,12 +234,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 12xx（1 幕）　整备（メンテナンス）对话"
+   "text": "【▸ 12xx（1 幕）　整备（メンテナンス）对话】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1231 号脚本"
+   "text": "【第 1231 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -241,12 +266,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 16xx（4 幕）　支线战斗与魔王场面台词（1699 为「魔王」段）"
+   "text": "【▸ 16xx（4 幕）　支线战斗与魔王场面台词（1699 为「魔王」段）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1612 号脚本"
+   "text": "【第 1612 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -286,7 +313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1615 号脚本"
+   "text": "【第 1615 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -576,7 +604,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1616 号脚本"
+   "text": "【第 1616 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -636,7 +665,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1699 号脚本"
+   "text": "【第 1699 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -914,24 +944,41 @@
    "text": "傗傞偐乣偭"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　2xxx　赛事共同线（行星介绍・对手登场・赛道无线电・赛果・起跑）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　2xxx　赛事共同线（行星介绍・对手登场・赛道无线电・赛果・起跑）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　2xxx　赛事共同线（行星介绍・对手登场・赛道无线电・赛果・起跑）"
+   "text": "第三部　2xxx　赛事共同线（行星介绍・对手登场・赛道无线电・赛果・起跑）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 75 幕 / 5087 段 / 95209 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 75 幕 / 5087 段 / 95209 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00009",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 21xx（13 幕）　行星与赛道介绍（2121/2122 是热那亚预选实况）"
+   "text": "【▸ 21xx（13 幕）　行星与赛道介绍（2121/2122 是热那亚预选实况）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2101 号脚本"
+   "text": "【第 2101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1131,7 +1178,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2102 号脚本"
+   "text": "【第 2102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1466,7 +1514,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2103 号脚本"
+   "text": "【第 2103 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1851,7 +1900,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2104 号脚本"
+   "text": "【第 2104 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2046,7 +2096,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2105 号脚本"
+   "text": "【第 2105 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2421,7 +2472,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2106 号脚本"
+   "text": "【第 2106 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2641,7 +2693,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2107 号脚本"
+   "text": "【第 2107 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2816,7 +2869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2108 号脚本"
+   "text": "【第 2108 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3006,7 +3060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2109 号脚本"
+   "text": "【第 2109 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3126,7 +3181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2110 号脚本"
+   "text": "【第 2110 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3301,7 +3357,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2111 号脚本"
+   "text": "【第 2111 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3481,7 +3538,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2121 号脚本"
+   "text": "【第 2121 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4096,7 +4154,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2122 号脚本"
+   "text": "【第 2122 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4271,12 +4330,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 23xx（17 幕）　对手登场（各选手赛前挑衅／自我介绍）"
+   "text": "【▸ 23xx（17 幕）　对手登场（各选手赛前挑衅／自我介绍）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2301 号脚本"
+   "text": "【第 2301 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4971,7 +5032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2302 号脚本"
+   "text": "【第 2302 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6076,7 +6138,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2303 号脚本"
+   "text": "【第 2303 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6646,7 +6709,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2304 号脚本"
+   "text": "【第 2304 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7196,7 +7260,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2305 号脚本"
+   "text": "【第 2305 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7711,7 +7776,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2306 号脚本"
+   "text": "【第 2306 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8136,7 +8202,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2307 号脚本"
+   "text": "【第 2307 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8751,12 +8818,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：2318（与 2318 重叠 60 行 / 本幕 98 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：2318（与 2318 重叠 60 行 / 本幕 98 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2308 号脚本"
+   "text": "【第 2308 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9286,7 +9355,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2309 号脚本"
+   "text": "【第 2309 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9636,12 +9706,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：2317（与 2317 重叠 56 行 / 本幕 56 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：2317（与 2317 重叠 56 行 / 本幕 56 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2310 号脚本"
+   "text": "【第 2310 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10476,12 +10548,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：2316（与 2316 重叠 81 行 / 本幕 148 行，94%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：2316（与 2316 重叠 81 行 / 本幕 148 行，94%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2311 号脚本"
+   "text": "【第 2311 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10861,7 +10935,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2312 号脚本"
+   "text": "【第 2312 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11666,7 +11741,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2314 号脚本"
+   "text": "【第 2314 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12136,7 +12212,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2315 号脚本"
+   "text": "【第 2315 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12896,7 +12973,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2316 号脚本"
+   "text": "【第 2316 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13391,12 +13469,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：2310（与 2310 重叠 81 行 / 本幕 86 行，94%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：2310（与 2310 重叠 81 行 / 本幕 86 行，94%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2317 号脚本"
+   "text": "【第 2317 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13731,12 +13811,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：2309（与 2309 重叠 56 行 / 本幕 57 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：2309（与 2309 重叠 56 行 / 本幕 57 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2318 号脚本"
+   "text": "【第 2318 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14096,17 +14178,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：2307（与 2307 重叠 60 行 / 本幕 61 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：2307（与 2307 重叠 60 行 / 本幕 61 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 24xx（17 幕）　赛道无线电通信（2402 老爷子、2404 哈里·塞、2405 帕蒂…逐位呼叫）"
+   "text": "【▸ 24xx（17 幕）　赛道无线电通信（2402 老爷子、2404 哈里·塞、2405 帕蒂…逐位呼叫）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2401 号脚本"
+   "text": "【第 2401 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14821,7 +14906,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2402 号脚本"
+   "text": "【第 2402 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15556,7 +15642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2403 号脚本"
+   "text": "【第 2403 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15731,7 +15818,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2404 号脚本"
+   "text": "【第 2404 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16326,7 +16414,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2405 号脚本"
+   "text": "【第 2405 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16776,7 +16865,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2406 号脚本"
+   "text": "【第 2406 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17361,7 +17451,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2407 号脚本"
+   "text": "【第 2407 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17861,7 +17952,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2408 号脚本"
+   "text": "【第 2408 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18706,7 +18798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2409 号脚本"
+   "text": "【第 2409 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18926,12 +19019,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：2417（与 2417 重叠 37 行 / 本幕 41 行，90%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：2417（与 2417 重叠 37 行 / 本幕 41 行，90%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2410 号脚本"
+   "text": "【第 2410 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19706,7 +19801,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2411 号脚本"
+   "text": "【第 2411 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20301,7 +20397,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2412 号脚本"
+   "text": "【第 2412 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21311,7 +21408,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2414 号脚本"
+   "text": "【第 2414 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21941,7 +22039,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2415 号脚本"
+   "text": "【第 2415 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22276,7 +22375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2416 号脚本"
+   "text": "【第 2416 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22291,7 +22391,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2417 号脚本"
+   "text": "【第 2417 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22511,12 +22612,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：2409（与 2409 重叠 37 行 / 本幕 41 行，90%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：2409（与 2409 重叠 37 行 / 本幕 41 行，90%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2418 号脚本"
+   "text": "【第 2418 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22531,12 +22634,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 25xx（1 幕）　赛果实况"
+   "text": "【▸ 25xx（1 幕）　赛果实况】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2506 号脚本"
+   "text": "【第 2506 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22571,12 +22676,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 29xx（27 幕）　起跑与赛道突发（比赛演出）"
+   "text": "【▸ 29xx（27 幕）　起跑与赛道突发（比赛演出）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2901 号脚本"
+   "text": "【第 2901 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23121,7 +23228,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2902 号脚本"
+   "text": "【第 2902 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23201,7 +23309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2906 号脚本"
+   "text": "【第 2906 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23301,7 +23410,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2907 号脚本"
+   "text": "【第 2907 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23376,7 +23486,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2908 号脚本"
+   "text": "【第 2908 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23436,7 +23547,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2911 号脚本"
+   "text": "【第 2911 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23616,7 +23728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2912 号脚本"
+   "text": "【第 2912 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23646,7 +23759,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2916 号脚本"
+   "text": "【第 2916 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23806,7 +23920,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2917 号脚本"
+   "text": "【第 2917 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24276,7 +24391,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2918 号脚本"
+   "text": "【第 2918 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24301,7 +24417,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2921 号脚本"
+   "text": "【第 2921 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24491,7 +24608,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2922 号脚本"
+   "text": "【第 2922 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24536,7 +24654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2923 号脚本"
+   "text": "【第 2923 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24636,7 +24755,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2924 号脚本"
+   "text": "【第 2924 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24721,7 +24841,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2925 号脚本"
+   "text": "【第 2925 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24746,7 +24867,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2926 号脚本"
+   "text": "【第 2926 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24861,7 +24983,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2927 号脚本"
+   "text": "【第 2927 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24891,7 +25014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2931 号脚本"
+   "text": "【第 2931 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24951,7 +25075,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2932 号脚本"
+   "text": "【第 2932 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24981,7 +25106,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2936 号脚本"
+   "text": "【第 2936 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26056,7 +26182,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2937 号脚本"
+   "text": "【第 2937 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26081,7 +26208,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2938 号脚本"
+   "text": "【第 2938 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26131,7 +26259,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2941 号脚本"
+   "text": "【第 2941 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26161,7 +26290,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2946 号脚本"
+   "text": "【第 2946 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26176,7 +26306,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2951 号脚本"
+   "text": "【第 2951 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26201,7 +26332,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2956 号脚本"
+   "text": "【第 2956 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26231,7 +26363,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2957 号脚本"
+   "text": "【第 2957 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26799,24 +26932,41 @@
    "text": "劅劅偊偭丠"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　3xxx　预选日～热那亚篇（含 35xx スタッフロール）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　3xxx　预选日～热那亚篇（含 35xx スタッフロール）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　3xxx　预选日～热那亚篇（含 35xx スタッフロール）"
+   "text": "第四部　3xxx　预选日～热那亚篇（含 35xx スタッフロール）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 62 幕 / 4544 段 / 81599 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 62 幕 / 4544 段 / 81599 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00084",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 30xx（18 幕）　预选收尾与赛果实况"
+   "text": "【▸ 30xx（18 幕）　预选收尾与赛果实况】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3001 号脚本"
+   "text": "【第 3001 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27301,7 +27451,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3002 号脚本"
+   "text": "【第 3002 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27576,7 +27727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3003 号脚本"
+   "text": "【第 3003 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27966,7 +28118,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3004 号脚本"
+   "text": "【第 3004 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28376,7 +28529,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3005 号脚本"
+   "text": "【第 3005 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28631,7 +28785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3006 号脚本"
+   "text": "【第 3006 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29091,7 +29246,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3007 号脚本"
+   "text": "【第 3007 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29236,7 +29392,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3008 号脚本"
+   "text": "【第 3008 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29576,7 +29733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3009 号脚本"
+   "text": "【第 3009 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29841,7 +29999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3010 号脚本"
+   "text": "【第 3010 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30221,7 +30380,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3011 号脚本"
+   "text": "【第 3011 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30311,7 +30471,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3012 号脚本"
+   "text": "【第 3012 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30501,7 +30662,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3013 号脚本"
+   "text": "【第 3013 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31201,7 +31363,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3014 号脚本"
+   "text": "【第 3014 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31616,7 +31779,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3015 号脚本"
+   "text": "【第 3015 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32191,7 +32355,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3023 号脚本"
+   "text": "【第 3023 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32201,7 +32366,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3024 号脚本"
+   "text": "【第 3024 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32211,7 +32377,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3025 号脚本"
+   "text": "【第 3025 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32221,12 +32388,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 31xx（24 幕）　预选日前后的热那亚日常"
+   "text": "【▸ 31xx（24 幕）　预选日前后的热那亚日常】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3101 号脚本"
+   "text": "【第 3101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32506,7 +32675,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3102 号脚本"
+   "text": "【第 3102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32996,7 +33166,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3103 号脚本"
+   "text": "【第 3103 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33586,7 +33757,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3104 号脚本"
+   "text": "【第 3104 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34081,7 +34253,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3105 号脚本"
+   "text": "【第 3105 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34751,7 +34924,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3106 号脚本"
+   "text": "【第 3106 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35476,7 +35650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3107 号脚本"
+   "text": "【第 3107 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36061,7 +36236,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3108 号脚本"
+   "text": "【第 3108 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36451,7 +36627,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3109 号脚本"
+   "text": "【第 3109 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36871,7 +37048,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3120 号脚本"
+   "text": "【第 3120 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37316,7 +37494,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3121 号脚本"
+   "text": "【第 3121 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37721,7 +37900,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3122 号脚本"
+   "text": "【第 3122 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38296,7 +38476,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3131 号脚本"
+   "text": "【第 3131 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38611,7 +38792,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3132 号脚本"
+   "text": "【第 3132 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38941,7 +39123,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3133 号脚本"
+   "text": "【第 3133 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39351,7 +39534,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3140 号脚本"
+   "text": "【第 3140 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39601,7 +39785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3150 号脚本"
+   "text": "【第 3150 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39731,7 +39916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3151 号脚本"
+   "text": "【第 3151 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40351,12 +40537,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8169（与 8169 重叠 122 行 / 本幕 122 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8169（与 8169 重叠 122 行 / 本幕 122 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3152 号脚本"
+   "text": "【第 3152 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40761,12 +40949,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8169（与 8169 重叠 80 行 / 本幕 80 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8169（与 8169 重叠 80 行 / 本幕 80 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3161 号脚本"
+   "text": "【第 3161 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40971,7 +41161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3162 号脚本"
+   "text": "【第 3162 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41171,7 +41362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3163 号脚本"
+   "text": "【第 3163 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41371,7 +41563,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3164 号脚本"
+   "text": "【第 3164 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41731,7 +41924,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3165 号脚本"
+   "text": "【第 3165 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42111,17 +42305,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8107（与 8107 重叠 71 行 / 本幕 75 行，95%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8107（与 8107 重叠 71 行 / 本幕 75 行，95%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 32xx（18 幕）　巴比伦都市与媒体节目"
+   "text": "【▸ 32xx（18 幕）　巴比伦都市与媒体节目】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3201 号脚本"
+   "text": "【第 3201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42311,7 +42508,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3202 号脚本"
+   "text": "【第 3202 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42501,7 +42699,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3203 号脚本"
+   "text": "【第 3203 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42661,7 +42860,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3204 号脚本"
+   "text": "【第 3204 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42771,7 +42971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3205 号脚本"
+   "text": "【第 3205 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43161,7 +43362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3206 号脚本"
+   "text": "【第 3206 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43691,7 +43893,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3207 号脚本"
+   "text": "【第 3207 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43756,7 +43959,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3208 号脚本"
+   "text": "【第 3208 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43991,7 +44195,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3210 号脚本"
+   "text": "【第 3210 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44336,7 +44541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3211 号脚本"
+   "text": "【第 3211 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44916,7 +45122,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3212 号脚本"
+   "text": "【第 3212 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45116,7 +45323,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3213 号脚本"
+   "text": "【第 3213 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45646,7 +45854,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3214 号脚本"
+   "text": "【第 3214 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46031,7 +46240,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3230 号脚本"
+   "text": "【第 3230 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46346,7 +46556,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3231 号脚本"
+   "text": "【第 3231 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46866,7 +47077,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3232 号脚本"
+   "text": "【第 3232 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47331,7 +47543,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3233 号脚本"
+   "text": "【第 3233 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47606,7 +47819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3234 号脚本"
+   "text": "【第 3234 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48071,12 +48285,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 35xx（2 幕）　スタッフロール（策划・剧本・制作名单）"
+   "text": "【▸ 35xx（2 幕）　スタッフロール（策划・剧本・制作名单）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3500 号脚本"
+   "text": "【第 3500 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49471,12 +49687,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8151（与 8151 重叠 276 行 / 本幕 276 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8151（与 8151 重叠 276 行 / 本幕 276 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3501 号脚本"
+   "text": "【第 3501 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49879,24 +50097,41 @@
    "text": "惢嶌丒挊嶌"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　4xxx　各赛次章节（第四赛前后）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　4xxx　各赛次章节（第四赛前后）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　4xxx　各赛次章节（第四赛前后）"
+   "text": "第五部　4xxx　各赛次章节（第四赛前后）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 42 幕 / 4918 段 / 82701 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 42 幕 / 4918 段 / 82701 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00146",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 40xx（2 幕）　赛前 dummy 与「終了」标记"
+   "text": "【▸ 40xx（2 幕）　赛前 dummy 与「終了」标记】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4050 号脚本"
+   "text": "【第 4050 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50081,7 +50316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4099 号脚本"
+   "text": "【第 4099 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50091,12 +50327,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 41xx（1 幕）　死亡报告与赛后余波"
+   "text": "【▸ 41xx（1 幕）　死亡报告与赛后余波】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4101 号脚本"
+   "text": "【第 4101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50636,12 +50874,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 42xx（4 幕）"
+   "text": "【▸ 42xx（4 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4201 号脚本"
+   "text": "【第 4201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51686,7 +51926,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4202 号脚本"
+   "text": "【第 4202 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52136,7 +52377,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4203 号脚本"
+   "text": "【第 4203 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52931,7 +53173,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4299 号脚本"
+   "text": "【第 4299 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52941,12 +53184,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 43xx（1 幕）"
+   "text": "【▸ 43xx（1 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4301 号脚本"
+   "text": "【第 4301 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53351,12 +53596,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 44xx（5 幕）"
+   "text": "【▸ 44xx（5 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4401 号脚本"
+   "text": "【第 4401 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54491,7 +54738,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4402 号脚本"
+   "text": "【第 4402 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55121,7 +55369,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4403 号脚本"
+   "text": "【第 4403 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56246,7 +56495,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4404 号脚本"
+   "text": "【第 4404 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56771,7 +57021,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4499 号脚本"
+   "text": "【第 4499 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56781,12 +57032,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 45xx（6 幕）"
+   "text": "【▸ 45xx（6 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4501 号脚本"
+   "text": "【第 4501 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57656,7 +57909,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4502 号脚本"
+   "text": "【第 4502 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58386,7 +58640,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4503 号脚本"
+   "text": "【第 4503 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58966,7 +59221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4504 号脚本"
+   "text": "【第 4504 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59676,7 +59932,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4505 号脚本"
+   "text": "【第 4505 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60391,7 +60648,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4506 号脚本"
+   "text": "【第 4506 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60946,12 +61204,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 46xx（5 幕）"
+   "text": "【▸ 46xx（5 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4601 号脚本"
+   "text": "【第 4601 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61251,7 +61511,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4602 号脚本"
+   "text": "【第 4602 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61861,7 +62122,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4603 号脚本"
+   "text": "【第 4603 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62451,7 +62713,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4604 号脚本"
+   "text": "【第 4604 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -63191,7 +63454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4610 号脚本"
+   "text": "【第 4610 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63321,12 +63585,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 47xx（2 幕）"
+   "text": "【▸ 47xx（2 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4701 号脚本"
+   "text": "【第 4701 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63916,7 +64182,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4703 号脚本"
+   "text": "【第 4703 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64056,12 +64323,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 48xx（12 幕）"
+   "text": "【▸ 48xx（12 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4801 号脚本"
+   "text": "【第 4801 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64311,7 +64580,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4802 号脚本"
+   "text": "【第 4802 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64586,7 +64856,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4803 号脚本"
+   "text": "【第 4803 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65421,7 +65692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4804 号脚本"
+   "text": "【第 4804 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66346,7 +66618,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4805 号脚本"
+   "text": "【第 4805 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66691,7 +66964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4806 号脚本"
+   "text": "【第 4806 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67641,7 +67915,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4807 号脚本"
+   "text": "【第 4807 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -68601,7 +68876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4810 号脚本"
+   "text": "【第 4810 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -69391,7 +69667,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4811 号脚本"
+   "text": "【第 4811 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69701,7 +69978,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4812 号脚本"
+   "text": "【第 4812 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70686,7 +70964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4813 号脚本"
+   "text": "【第 4813 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72836,7 +73115,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4899 号脚本"
+   "text": "【第 4899 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72846,12 +73126,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 49xx（4 幕）"
+   "text": "【▸ 49xx（4 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4901 号脚本"
+   "text": "【第 4901 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73786,12 +74068,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8124（与 8124 重叠 184 行 / 本幕 186 行，99%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8124（与 8124 重叠 184 行 / 本幕 186 行，99%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4902 号脚本"
+   "text": "【第 4902 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -74261,7 +74545,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4903 号脚本"
+   "text": "【第 4903 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74521,7 +74806,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4910 号脚本"
+   "text": "【第 4910 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -74744,24 +75030,41 @@
    "text": "僷僥傿偭両"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　5xxx　各赛次章节（第五～九赛）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　5xxx　各赛次章节（第五～九赛）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　5xxx　各赛次章节（第五～九赛）"
+   "text": "第六部　5xxx　各赛次章节（第五～九赛）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 47 幕 / 5328 段 / 93807 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 47 幕 / 5328 段 / 93807 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00188",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 50xx（12 幕）　第五赛前后"
+   "text": "【▸ 50xx（12 幕）　第五赛前后】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5001 号脚本"
+   "text": "【第 5001 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75126,7 +75429,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5002 号脚本"
+   "text": "【第 5002 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76091,7 +76395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5003 号脚本"
+   "text": "【第 5003 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76281,7 +76586,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5004 号脚本"
+   "text": "【第 5004 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76681,7 +76987,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5005 号脚本"
+   "text": "【第 5005 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77401,7 +77708,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5006 号脚本"
+   "text": "【第 5006 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78121,7 +78429,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5007 号脚本"
+   "text": "【第 5007 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78661,7 +78970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5008 号脚本"
+   "text": "【第 5008 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78991,7 +79301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5009 号脚本"
+   "text": "【第 5009 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79331,7 +79642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5010 号脚本"
+   "text": "【第 5010 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79466,7 +79778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5073 号脚本"
+   "text": "【第 5073 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80196,12 +80509,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：5703、8138（与 5703 重叠 130 行 / 本幕 134 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：5703、8138（与 5703 重叠 130 行 / 本幕 134 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5099 号脚本"
+   "text": "【第 5099 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80211,12 +80526,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 51xx（2 幕）"
+   "text": "【▸ 51xx（2 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5101 号脚本"
+   "text": "【第 5101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81416,7 +81733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5102 号脚本"
+   "text": "【第 5102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81731,12 +82049,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 52xx（6 幕）"
+   "text": "【▸ 52xx（6 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5201 号脚本"
+   "text": "【第 5201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82066,7 +82386,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5202 号脚本"
+   "text": "【第 5202 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83111,7 +83432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5203 号脚本"
+   "text": "【第 5203 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83736,7 +84058,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5204 号脚本"
+   "text": "【第 5204 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -84686,7 +85009,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5205 号脚本"
+   "text": "【第 5205 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85411,7 +85735,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5299 号脚本"
+   "text": "【第 5299 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85421,12 +85746,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 53xx（1 幕）"
+   "text": "【▸ 53xx（1 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5301 号脚本"
+   "text": "【第 5301 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85436,12 +85763,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 54xx（3 幕）"
+   "text": "【▸ 54xx（3 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5401 号脚本"
+   "text": "【第 5401 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85926,7 +86255,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5402 号脚本"
+   "text": "【第 5402 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86906,7 +87236,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5499 号脚本"
+   "text": "【第 5499 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86916,12 +87247,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 55xx（2 幕）"
+   "text": "【▸ 55xx（2 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5501 号脚本"
+   "text": "【第 5501 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87921,12 +88254,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8135、8133（与 8135 重叠 75 行 / 本幕 198 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8135、8133（与 8135 重叠 75 行 / 本幕 198 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5502 号脚本"
+   "text": "【第 5502 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89011,17 +89346,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8134（与 8134 重叠 147 行 / 本幕 214 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8134（与 8134 重叠 147 行 / 本幕 214 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 56xx（5 幕）"
+   "text": "【▸ 56xx（5 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5601 号脚本"
+   "text": "【第 5601 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89686,7 +90024,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5602 号脚本"
+   "text": "【第 5602 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90446,7 +90785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5603 号脚本"
+   "text": "【第 5603 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90886,12 +91226,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8139（与 8139 重叠 49 行 / 本幕 87 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8139（与 8139 重叠 49 行 / 本幕 87 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5604 号脚本"
+   "text": "【第 5604 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92031,7 +92373,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5699 号脚本"
+   "text": "【第 5699 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92041,12 +92384,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 57xx（3 幕）"
+   "text": "【▸ 57xx（3 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5701 号脚本"
+   "text": "【第 5701 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92716,12 +93061,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8138（与 8138 重叠 118 行 / 本幕 121 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8138（与 8138 重叠 118 行 / 本幕 121 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5702 号脚本"
+   "text": "【第 5702 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93676,7 +94023,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5703 号脚本"
+   "text": "【第 5703 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94396,17 +94744,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：5073、8138（与 5073 重叠 130 行 / 本幕 132 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：5073、8138（与 5073 重叠 130 行 / 本幕 132 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 58xx（7 幕）"
+   "text": "【▸ 58xx（7 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5801 号脚本"
+   "text": "【第 5801 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95321,7 +95672,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5802 号脚本"
+   "text": "【第 5802 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -95901,7 +96253,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5803 号脚本"
+   "text": "【第 5803 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96241,7 +96594,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5810 号脚本"
+   "text": "【第 5810 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96556,7 +96910,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5811 号脚本"
+   "text": "【第 5811 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97201,7 +97556,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5812 号脚本"
+   "text": "【第 5812 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97271,7 +97627,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5899 号脚本"
+   "text": "【第 5899 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97281,12 +97638,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 59xx（6 幕）"
+   "text": "【▸ 59xx（6 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5901 号脚本"
+   "text": "【第 5901 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97821,7 +98180,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5902 号脚本"
+   "text": "【第 5902 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -98221,7 +98581,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5903 号脚本"
+   "text": "【第 5903 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -98991,7 +99352,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5904 号脚本"
+   "text": "【第 5904 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99591,7 +99953,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5905 号脚本"
+   "text": "【第 5905 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99926,7 +100289,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5906 号脚本"
+   "text": "【第 5906 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101709,24 +102073,41 @@
    "text": "偦偟偰劅劅劅"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　6xxx　终盘与结局周边（含 6505 过场选择菜单）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　6xxx　终盘与结局周边（含 6505 过场选择菜单）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　6xxx　终盘与结局周边（含 6505 过场选择菜单）"
+   "text": "第七部　6xxx　终盘与结局周边（含 6505 过场选择菜单）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 33 幕 / 3805 段 / 67776 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 33 幕 / 3805 段 / 67776 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00235",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 60xx（6 幕）"
+   "text": "【▸ 60xx（6 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6001 号脚本"
+   "text": "【第 6001 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102361,7 +102742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6002 号脚本"
+   "text": "【第 6002 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102966,7 +103348,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6003 号脚本"
+   "text": "【第 6003 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103526,7 +103909,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6004 号脚本"
+   "text": "【第 6004 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104776,7 +105160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6005 号脚本"
+   "text": "【第 6005 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104866,7 +105251,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6099 号脚本"
+   "text": "【第 6099 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104876,12 +105262,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 61xx（9 幕）"
+   "text": "【▸ 61xx（9 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6101 号脚本"
+   "text": "【第 6101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105266,12 +105654,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8148（与 8148 重叠 66 行 / 本幕 70 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8148（与 8148 重叠 66 行 / 本幕 70 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6102 号脚本"
+   "text": "【第 6102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105736,7 +106126,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6103 号脚本"
+   "text": "【第 6103 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -106301,7 +106692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6104 号脚本"
+   "text": "【第 6104 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107001,7 +107393,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6105 号脚本"
+   "text": "【第 6105 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107626,7 +108019,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6106 号脚本"
+   "text": "【第 6106 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108171,7 +108565,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6107 号脚本"
+   "text": "【第 6107 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -108316,7 +108711,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6108 号脚本"
+   "text": "【第 6108 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -108326,7 +108722,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6110 号脚本"
+   "text": "【第 6110 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108541,12 +108938,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 62xx（14 幕）"
+   "text": "【▸ 62xx（14 幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6201 号脚本"
+   "text": "【第 6201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108736,12 +109135,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7038（与 7038 重叠 36 行 / 本幕 37 行，97%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7038（与 7038 重叠 36 行 / 本幕 37 行，97%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6203 号脚本"
+   "text": "【第 6203 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109221,12 +109622,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8150（与 8150 重叠 91 行 / 本幕 94 行，97%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8150（与 8150 重叠 91 行 / 本幕 94 行，97%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6210 号脚本"
+   "text": "【第 6210 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -110086,7 +110489,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6211 号脚本"
+   "text": "【第 6211 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111016,7 +111420,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6212 号脚本"
+   "text": "【第 6212 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111606,7 +112011,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6213 号脚本"
+   "text": "【第 6213 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112911,7 +113317,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6214 号脚本"
+   "text": "【第 6214 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -114011,7 +114418,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6216 号脚本"
+   "text": "【第 6216 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -114436,7 +114844,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6217 号脚本"
+   "text": "【第 6217 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -115826,7 +116235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6218 号脚本"
+   "text": "【第 6218 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117001,7 +117411,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6219 号脚本"
+   "text": "【第 6219 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -117611,7 +118022,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6220 号脚本"
+   "text": "【第 6220 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -118456,7 +118868,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6221 号脚本"
+   "text": "【第 6221 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -118756,7 +119169,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6222 号脚本"
+   "text": "【第 6222 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119656,12 +120070,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 65xx（4 幕）　过场选择菜单（过场１～８＋下一页）与「尚未确定路线」提示"
+   "text": "【▸ 65xx（4 幕）　过场选择菜单（过场１～８＋下一页）与「尚未确定路线」提示】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6500 号脚本"
+   "text": "【第 6500 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120051,7 +120467,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6501 号脚本"
+   "text": "【第 6501 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120466,7 +120883,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6502 号脚本"
+   "text": "【第 6502 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120691,7 +121109,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6505 号脚本"
+   "text": "【第 6505 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120944,24 +121363,41 @@
    "text": "朻摢偵栠傞"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　7xxx　城内事件集（事件・日常・电视节目・技巧讲座）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　7xxx　城内事件集（事件・日常・电视节目・技巧讲座）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　7xxx　城内事件集（事件・日常・电视节目・技巧讲座）"
+   "text": "第八部　7xxx　城内事件集（事件・日常・电视节目・技巧讲座）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 145 幕 / 7261 段 / 146885 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 145 幕 / 7261 段 / 146885 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00268",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 70xx（92 幕）　城内事件（约会・搭话・电视节目・八卦节目）"
+   "text": "【▸ 70xx（92 幕）　城内事件（约会・搭话・电视节目・八卦节目）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7001 号脚本"
+   "text": "【第 7001 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121361,7 +121797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7002 号脚本"
+   "text": "【第 7002 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121976,12 +122413,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8110、8109（与 8110 重叠 66 行 / 本幕 115 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8110、8109（与 8110 重叠 66 行 / 本幕 115 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7003 号脚本"
+   "text": "【第 7003 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122346,12 +122785,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8157（与 8157 重叠 53 行 / 本幕 72 行，95%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8157（与 8157 重叠 53 行 / 本幕 72 行，95%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7004 号脚本"
+   "text": "【第 7004 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123246,12 +123687,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8158（与 8158 重叠 177 行 / 本幕 178 行，99%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8158（与 8158 重叠 177 行 / 本幕 178 行，99%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7005 号脚本"
+   "text": "【第 7005 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123771,7 +124214,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7006 号脚本"
+   "text": "【第 7006 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124116,7 +124560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7007 号脚本"
+   "text": "【第 7007 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124301,7 +124746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7008 号脚本"
+   "text": "【第 7008 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124501,7 +124947,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7009 号脚本"
+   "text": "【第 7009 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124626,7 +125073,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7010 号脚本"
+   "text": "【第 7010 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124881,7 +125329,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7011 号脚本"
+   "text": "【第 7011 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125056,7 +125505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7012 号脚本"
+   "text": "【第 7012 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125251,7 +125701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7013 号脚本"
+   "text": "【第 7013 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125601,7 +126052,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7014 号脚本"
+   "text": "【第 7014 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125926,7 +126378,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7015 号脚本"
+   "text": "【第 7015 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126236,7 +126689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7016 号脚本"
+   "text": "【第 7016 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126446,7 +126900,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7017 号脚本"
+   "text": "【第 7017 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126856,7 +127311,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7018 号脚本"
+   "text": "【第 7018 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127321,7 +127777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7019 号脚本"
+   "text": "【第 7019 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -127591,7 +128048,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7020 号脚本"
+   "text": "【第 7020 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127696,7 +128154,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7021 号脚本"
+   "text": "【第 7021 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128001,7 +128460,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7022 号脚本"
+   "text": "【第 7022 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -128141,7 +128601,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7023 号脚本"
+   "text": "【第 7023 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128366,7 +128827,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7024 号脚本"
+   "text": "【第 7024 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128626,7 +129088,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7025 号脚本"
+   "text": "【第 7025 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128851,7 +129314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7026 号脚本"
+   "text": "【第 7026 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128966,7 +129430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7027 号脚本"
+   "text": "【第 7027 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129831,7 +130296,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7028 号脚本"
+   "text": "【第 7028 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129981,7 +130447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7029 号脚本"
+   "text": "【第 7029 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130186,7 +130653,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7030 号脚本"
+   "text": "【第 7030 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -130336,7 +130804,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7031 号脚本"
+   "text": "【第 7031 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -130596,7 +131065,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7032 号脚本"
+   "text": "【第 7032 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130621,7 +131091,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7033 号脚本"
+   "text": "【第 7033 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130651,7 +131122,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7034 号脚本"
+   "text": "【第 7034 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130691,7 +131163,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7035 号脚本"
+   "text": "【第 7035 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130721,7 +131194,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7036 号脚本"
+   "text": "【第 7036 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131071,7 +131545,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7037 号脚本"
+   "text": "【第 7037 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131396,7 +131871,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7038 号脚本"
+   "text": "【第 7038 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -131586,12 +132062,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：6201（与 6201 重叠 36 行 / 本幕 37 行，97%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：6201（与 6201 重叠 36 行 / 本幕 37 行，97%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7039 号脚本"
+   "text": "【第 7039 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -131776,7 +132254,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7040 号脚本"
+   "text": "【第 7040 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -131996,7 +132475,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7041 号脚本"
+   "text": "【第 7041 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132216,7 +132696,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7042 号脚本"
+   "text": "【第 7042 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132516,7 +132997,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7043 号脚本"
+   "text": "【第 7043 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132866,7 +133348,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7044 号脚本"
+   "text": "【第 7044 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133076,7 +133559,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7045 号脚本"
+   "text": "【第 7045 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133241,7 +133725,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7046 号脚本"
+   "text": "【第 7046 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133436,7 +133921,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7047 号脚本"
+   "text": "【第 7047 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133636,7 +134122,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7048 号脚本"
+   "text": "【第 7048 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133836,7 +134323,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7049 号脚本"
+   "text": "【第 7049 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133886,7 +134374,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7050 号脚本"
+   "text": "【第 7050 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133966,7 +134455,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7051 号脚本"
+   "text": "【第 7051 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -134141,7 +134631,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7052 号脚本"
+   "text": "【第 7052 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -134346,7 +134837,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7053 号脚本"
+   "text": "【第 7053 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134551,7 +135043,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7054 号脚本"
+   "text": "【第 7054 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134846,7 +135339,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7055 号脚本"
+   "text": "【第 7055 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134986,7 +135480,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7056 号脚本"
+   "text": "【第 7056 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135306,7 +135801,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7057 号脚本"
+   "text": "【第 7057 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135621,7 +136117,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7058 号脚本"
+   "text": "【第 7058 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135816,7 +136313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7059 号脚本"
+   "text": "【第 7059 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136296,7 +136794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7060 号脚本"
+   "text": "【第 7060 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136566,7 +137065,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7061 号脚本"
+   "text": "【第 7061 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -136696,7 +137196,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7062 号脚本"
+   "text": "【第 7062 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136911,7 +137412,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7063 号脚本"
+   "text": "【第 7063 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137116,7 +137618,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7064 号脚本"
+   "text": "【第 7064 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137316,7 +137819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7065 号脚本"
+   "text": "【第 7065 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137556,7 +138060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7066 号脚本"
+   "text": "【第 7066 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137886,7 +138391,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7067 号脚本"
+   "text": "【第 7067 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138006,7 +138512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7068 号脚本"
+   "text": "【第 7068 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138101,7 +138608,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7069 号脚本"
+   "text": "【第 7069 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138286,7 +138794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7070 号脚本"
+   "text": "【第 7070 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138371,7 +138880,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7071 号脚本"
+   "text": "【第 7071 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138506,7 +139016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7072 号脚本"
+   "text": "【第 7072 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138676,7 +139187,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7073 号脚本"
+   "text": "【第 7073 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138776,7 +139288,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7074 号脚本"
+   "text": "【第 7074 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138961,7 +139474,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7075 号脚本"
+   "text": "【第 7075 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139106,7 +139620,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7076 号脚本"
+   "text": "【第 7076 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139231,7 +139746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7077 号脚本"
+   "text": "【第 7077 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139336,7 +139852,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7078 号脚本"
+   "text": "【第 7078 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139426,7 +139943,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7079 号脚本"
+   "text": "【第 7079 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139656,7 +140174,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7080 号脚本"
+   "text": "【第 7080 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -141496,12 +142015,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7081、7082（与 7081 重叠 80 行 / 本幕 367 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7081、7082（与 7081 重叠 80 行 / 本幕 367 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7081 号脚本"
+   "text": "【第 7081 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141916,12 +142437,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7080（与 7080 重叠 80 行 / 本幕 82 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7080（与 7080 重叠 80 行 / 本幕 82 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7082 号脚本"
+   "text": "【第 7082 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142056,12 +142579,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7080（与 7080 重叠 23 行 / 本幕 26 行，88%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7080（与 7080 重叠 23 行 / 本幕 26 行，88%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7090 号脚本"
+   "text": "【第 7090 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142551,7 +143076,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7091 号脚本"
+   "text": "【第 7091 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143086,7 +143612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7092 号脚本"
+   "text": "【第 7092 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143226,7 +143753,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7093 号脚本"
+   "text": "【第 7093 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -143266,7 +143794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7094 号脚本"
+   "text": "【第 7094 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -143321,7 +143850,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7095 号脚本"
+   "text": "【第 7095 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -143386,7 +143916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7096 号脚本"
+   "text": "【第 7096 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144081,7 +144612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7097 号脚本"
+   "text": "【第 7097 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144321,7 +144853,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7098 号脚本"
+   "text": "【第 7098 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144496,7 +145029,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7099 号脚本"
+   "text": "【第 7099 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144586,12 +145120,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 71xx（37 幕）　日常小景（7100-7152）"
+   "text": "【▸ 71xx（37 幕）　日常小景（7100-7152）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7100 号脚本"
+   "text": "【第 7100 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144711,7 +145247,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7101 号脚本"
+   "text": "【第 7101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144826,7 +145363,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7102 号脚本"
+   "text": "【第 7102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144971,7 +145509,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7103 号脚本"
+   "text": "【第 7103 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145051,7 +145590,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7104 号脚本"
+   "text": "【第 7104 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145261,7 +145801,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7105 号脚本"
+   "text": "【第 7105 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145451,7 +145992,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7106 号脚本"
+   "text": "【第 7106 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145791,7 +146333,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7107 号脚本"
+   "text": "【第 7107 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145981,7 +146524,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7108 号脚本"
+   "text": "【第 7108 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -146066,7 +146610,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7109 号脚本"
+   "text": "【第 7109 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146216,7 +146761,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7110 号脚本"
+   "text": "【第 7110 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -146411,7 +146957,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7111 号脚本"
+   "text": "【第 7111 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -146521,7 +147068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7112 号脚本"
+   "text": "【第 7112 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146596,7 +147144,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7113 号脚本"
+   "text": "【第 7113 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146796,7 +147345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7114 号脚本"
+   "text": "【第 7114 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147021,7 +147571,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7115 号脚本"
+   "text": "【第 7115 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147241,7 +147792,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7116 号脚本"
+   "text": "【第 7116 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147366,7 +147918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7117 号脚本"
+   "text": "【第 7117 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147601,7 +148154,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7118 号脚本"
+   "text": "【第 7118 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147811,7 +148365,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7119 号脚本"
+   "text": "【第 7119 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147936,7 +148491,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7120 号脚本"
+   "text": "【第 7120 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -148016,7 +148572,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7121 号脚本"
+   "text": "【第 7121 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -148096,7 +148653,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7122 号脚本"
+   "text": "【第 7122 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148481,7 +149039,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7123 号脚本"
+   "text": "【第 7123 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148691,7 +149250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7124 号脚本"
+   "text": "【第 7124 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148821,7 +149381,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7125 号脚本"
+   "text": "【第 7125 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148926,7 +149487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7126 号脚本"
+   "text": "【第 7126 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149026,7 +149588,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7128 号脚本"
+   "text": "【第 7128 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -149156,7 +149719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7130 号脚本"
+   "text": "【第 7130 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149691,7 +150255,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7131 号脚本"
+   "text": "【第 7131 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150531,7 +151096,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7132 号脚本"
+   "text": "【第 7132 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150866,7 +151432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7133 号脚本"
+   "text": "【第 7133 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151246,7 +151813,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7134 号脚本"
+   "text": "【第 7134 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151501,7 +152069,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7135 号脚本"
+   "text": "【第 7135 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151636,7 +152205,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7150 号脚本"
+   "text": "【第 7150 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151951,12 +152521,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8159（与 8159 重叠 62 行 / 本幕 62 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8159（与 8159 重叠 62 行 / 本幕 62 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7151 号脚本"
+   "text": "【第 7151 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152196,12 +152768,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8160（与 8160 重叠 47 行 / 本幕 47 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8160（与 8160 重叠 47 行 / 本幕 47 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7152 号脚本"
+   "text": "【第 7152 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152976,17 +153550,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8162、8161（与 8162 重叠 102 行 / 本幕 154 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8162、8161（与 8162 重叠 102 行 / 本幕 154 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 72xx（13 幕）　冲撞技巧讲座（7200-7242）"
+   "text": "【▸ 72xx（13 幕）　冲撞技巧讲座（7200-7242）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7200 号脚本"
+   "text": "【第 7200 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153076,7 +153653,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7201 号脚本"
+   "text": "【第 7201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153171,7 +153749,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7210 号脚本"
+   "text": "【第 7210 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153266,7 +153845,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7211 号脚本"
+   "text": "【第 7211 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153331,7 +153911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7212 号脚本"
+   "text": "【第 7212 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153416,7 +153997,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7220 号脚本"
+   "text": "【第 7220 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153511,7 +154093,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7221 号脚本"
+   "text": "【第 7221 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153591,7 +154174,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7222 号脚本"
+   "text": "【第 7222 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153666,7 +154250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7230 号脚本"
+   "text": "【第 7230 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153766,7 +154351,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7231 号脚本"
+   "text": "【第 7231 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153846,7 +154432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7240 号脚本"
+   "text": "【第 7240 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153931,7 +154518,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7241 号脚本"
+   "text": "【第 7241 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -154051,7 +154639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7242 号脚本"
+   "text": "【第 7242 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -154146,12 +154735,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 75xx（3 幕）　特殊场面（7501-7505）"
+   "text": "【▸ 75xx（3 幕）　特殊场面（7501-7505）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7501 号脚本"
+   "text": "【第 7501 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155106,12 +155697,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8165（与 8165 重叠 101 行 / 本幕 190 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8165（与 8165 重叠 101 行 / 本幕 190 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7503 号脚本"
+   "text": "【第 7503 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156331,12 +156924,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8167（与 8167 重叠 89 行 / 本幕 242 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8167（与 8167 重叠 89 行 / 本幕 242 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7505 号脚本"
+   "text": "【第 7505 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158066,27 +158661,45 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：8166（与 8166 重叠 172 行 / 本幕 339 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：8166（与 8166 重叠 172 行 / 本幕 339 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　8xxx　同一事件的他线版本（22 幕均有同文对应）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　8xxx　同一事件的他线版本（22 幕均有同文对应）」",
+     "target": "part-part_009"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　8xxx　同一事件的他线版本（22 幕均有同文对应）"
+   "text": "第九部　8xxx　同一事件的他线版本（22 幕均有同文对应）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本族 22 幕 / 2584 段 / 46483 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。"
+   "text": "【本族 22 幕 / 2584 段 / 46483 字。每一幕的标题是原书的「第 NNNN 号脚本」，正文逐条照搬、只换位置；`▸ 同文变体` 标出与另一幕 80% 以上同文的对应幕（同一事件的两个版本）。】",
+   "anchor": "node-n_00414",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 81xx（22 幕）　与 3xxx/4xxx/5xxx/6xxx/7xxx 同文的他线版本"
+   "text": "【▸ 81xx（22 幕）　与 3xxx/4xxx/5xxx/6xxx/7xxx 同文的他线版本】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8107 号脚本"
+   "text": "【第 8107 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158466,12 +159079,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：3165（与 3165 重叠 71 行 / 本幕 75 行，95%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：3165（与 3165 重叠 71 行 / 本幕 75 行，95%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8109 号脚本"
+   "text": "【第 8109 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158751,12 +159366,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7002（与 7002 重叠 52 行 / 本幕 55 行，95%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7002（与 7002 重叠 52 行 / 本幕 55 行，95%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8110 号脚本"
+   "text": "【第 8110 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -159101,12 +159718,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7002（与 7002 重叠 66 行 / 本幕 66 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7002（与 7002 重叠 66 行 / 本幕 66 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8124 号脚本"
+   "text": "【第 8124 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160041,12 +160660,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：4901（与 4901 重叠 184 行 / 本幕 186 行，99%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：4901（与 4901 重叠 184 行 / 本幕 186 行，99%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8133 号脚本"
+   "text": "【第 8133 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160501,12 +161122,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：5501（与 5501 重叠 87 行 / 本幕 90 行，97%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：5501（与 5501 重叠 87 行 / 本幕 90 行，97%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8134 号脚本"
+   "text": "【第 8134 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -161246,12 +161869,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：5502（与 5502 重叠 147 行 / 本幕 147 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：5502（与 5502 重叠 147 行 / 本幕 147 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8135 号脚本"
+   "text": "【第 8135 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -161631,12 +162256,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：5501（与 5501 重叠 75 行 / 本幕 75 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：5501（与 5501 重叠 75 行 / 本幕 75 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8138 号脚本"
+   "text": "【第 8138 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163286,12 +163913,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：5701、5703、5073（与 5701 重叠 118 行 / 本幕 306 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：5701、5703、5073（与 5701 重叠 118 行 / 本幕 306 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8139 号脚本"
+   "text": "【第 8139 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163541,12 +164170,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：5603（与 5603 重叠 49 行 / 本幕 49 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：5603（与 5603 重叠 49 行 / 本幕 49 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8148 号脚本"
+   "text": "【第 8148 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -163911,12 +164542,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：6101（与 6101 重叠 66 行 / 本幕 66 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：6101（与 6101 重叠 66 行 / 本幕 66 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8150 号脚本"
+   "text": "【第 8150 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164396,12 +165029,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：6203（与 6203 重叠 91 行 / 本幕 94 行，97%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：6203（与 6203 重叠 91 行 / 本幕 94 行，97%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8151 号脚本"
+   "text": "【第 8151 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -165796,12 +166431,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：3500（与 3500 重叠 276 行 / 本幕 276 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：3500（与 3500 重叠 276 行 / 本幕 276 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8157 号脚本"
+   "text": "【第 8157 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -166086,12 +166723,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7003（与 7003 重叠 53 行 / 本幕 56 行，95%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7003（与 7003 重叠 53 行 / 本幕 56 行，95%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8158 号脚本"
+   "text": "【第 8158 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -166986,12 +167625,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7004（与 7004 重叠 177 行 / 本幕 178 行，99%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7004（与 7004 重叠 177 行 / 本幕 178 行，99%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8159 号脚本"
+   "text": "【第 8159 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167306,12 +167947,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7150（与 7150 重叠 62 行 / 本幕 62 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7150（与 7150 重叠 62 行 / 本幕 62 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8160 号脚本"
+   "text": "【第 8160 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167551,12 +168194,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7151（与 7151 重叠 47 行 / 本幕 47 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7151（与 7151 重叠 47 行 / 本幕 47 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8161 号脚本"
+   "text": "【第 8161 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167791,12 +168436,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7152（与 7152 重叠 45 行 / 本幕 46 行，98%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7152（与 7152 重叠 45 行 / 本幕 46 行，98%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8162 号脚本"
+   "text": "【第 8162 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -168311,12 +168958,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7152（与 7152 重叠 102 行 / 本幕 102 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7152（与 7152 重叠 102 行 / 本幕 102 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8165 号脚本"
+   "text": "【第 8165 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -168826,12 +169475,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7501（与 7501 重叠 101 行 / 本幕 101 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7501（与 7501 重叠 101 行 / 本幕 101 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8166 号脚本"
+   "text": "【第 8166 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169726,12 +170377,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7505（与 7505 重叠 172 行 / 本幕 172 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7505（与 7505 重叠 172 行 / 本幕 172 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8167 号脚本"
+   "text": "【第 8167 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -170181,12 +170834,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：7503（与 7503 重叠 89 行 / 本幕 89 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：7503（与 7503 重叠 89 行 / 本幕 89 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8169 号脚本"
+   "text": "【第 8169 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171221,39 +171876,226 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 同文变体：3151、3152（与 3151 重叠 122 行 / 本幕 205 行，100%）　两幕是同一事件的两个版本，各自原样保留。"
+   "text": "【▸ 同文变体：3151、3152（与 3151 重叠 122 行 / 本幕 205 行，100%）　两幕是同一事件的两个版本，各自原样保留。】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　附录　说话人对照・未进书脚本」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　附录　说话人对照・未进书脚本」",
+     "target": "part-part_010"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　附录　说话人对照・未进书脚本"
+   "text": "第十部　附录　说话人对照・未进书脚本",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "说话人：`.gsc` 的台词只带 `^gNNN` 槽位号，屏幕上显示的名字其实是一张图 —— EVB 里的 `gfNNN.wcg` 名牌。名牌已用 `engine_liarsoft_names.decode_wcg`（039/043 那套 WCG 解码）全部解出并逐张读定：EVB 内共 155 张 gf 名牌；本书用到的 128 个槽位号里 125 个是人物槽位，全部对上名牌（去重后 125 个显示名），另外 3 个是旁白（999）与内联字形码（331/332）。本树的说话人已按名牌换成真名（`角色039`→`弗克茜`、`角色036`→`菲里奥`…），**这是游戏自己显示的名字，不是推测**；名牌含多人并列时照录（如 `望都&予知&美夜`），外层【】已去掉（EPUB 的说话人样式自带排版）。`^g999` 是旁白，没有名牌，对应 11028 条 narration，本来就没有说话人。"
+   "text": "【说话人：`.gsc` 的台词只带 `^gNNN` 槽位号，屏幕上显示的名字其实是一张图 —— EVB 里的 `gfNNN.wcg` 名牌。名牌已用 `engine_liarsoft_names.decode_wcg`（039/043 那套 WCG 解码）全部解出并逐张读定：EVB 内共 155 张 gf 名牌；本书用到的 128 个槽位号里 125 个是人物槽位，全部对上名牌（去重后 125 个显示名），另外 3 个是旁白（999）与内联字形码（331/332）。本树的说话人已按名牌换成真名（`角色039`→`弗克茜`、`角色036`→`菲里奥`…），**这是游戏自己显示的名字，不是推测**；名牌含多人并列时照录（如 `望都&予知&美夜`），外层【】已去掉（EPUB 的说话人样式自带排版）。`^g999` 是旁白，没有名牌，对应 11028 条 narration，本来就没有说话人。】",
+   "anchor": "node-n_00437",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 槽位号修形：原记录里有 108 条说话人被写成 `角色056３`／`角色0036` 这种形状——`^g` 后面的全角数字被当成槽位号吃掉了、或者补丁把同一槽位写成四位/两位。本树只修**标签**：去掉被吞掉的全角数字、补齐三位（`0036`→`036`、`63`→`063`），再照名牌换名。**正文一个字没动**：被吞掉的那个数字仍然缺在正文里，这是原记录的抽取缺陷，已在《剧情结构_Cannonball.md》的存疑节列明，没有替它补字。另 `^g331`／`^g332` 是句中的内联字形码（2403.gsc 的 `^g331^n骗人！接通了！`），不是说话人，对应的 2 条记录说话人留空。"
+   "text": "【▸ 槽位号修形：原记录里有 108 条说话人被写成 `角色056３`／`角色0036` 这种形状——`^g` 后面的全角数字被当成槽位号吃掉了、或者补丁把同一槽位写成四位/两位。本树只修**标签**：去掉被吞掉的全角数字、补齐三位（`0036`→`036`、`63`→`063`），再照名牌换名。**正文一个字没动**：被吞掉的那个数字仍然缺在正文里，这是原记录的抽取缺陷，已在《剧情结构_Cannonball.md》的存疑节列明，没有替它补字。另 `^g331`／`^g332` 是句中的内联字形码（2403.gsc 的 `^g331^n骗人！接通了！`），不是说话人，对应的 2 条记录说话人留空。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 名牌对照（槽位→显示名，共 154 条，按槽位号）：001→绫；002→美夜；003→望都；004→予知；005→望都&予知&美夜；006→阿纳斯塔西娅；007→安东；008→亨丽埃特；009→奥莉迦；010→奥登妮；011→奥路菲；012→亚瑟王；013→加拉哈德；014→加拉哈德&梅尔克利乌斯；015→古斯塔夫；016→科拉；017→昭君；018→史蒂文斯；019→塞西尔；020→蒂可；021→蒂可&弗克茜；022→迪阿尔；023→托托；024→医生；025→那查；026→内维尔；027→哈里·塞；028→巴沙洛缪；029→巴鲁多安德鲁斯；030→帕蒂；031→帕特里夏；032→珀西瓦尔；033→希格斯；034→休伊；035→菲茨；036→菲里奥；037→菲里奥&弗克茜；038→菲里奥&玛丽安；039→弗克茜；040→布奇；041→布丽姬特；042→希瑟；043→鲍斯；044→波莉；045→马克西米连；046→马特罗斯；047→马尔蒂瓦克；048→米茨；049→米莉；050→玛丽安；051→梅尔克利乌斯；052→缅什科夫；053→摩根；054→摩根勒菲；055→雅各布；056→弥麻音；057→尤金；058→幸运之星；059→拉德罗上尉；060→勒罗伊；061→卢西；062→蕾吉娜；063→雷缪；064→莱维长老；065→罗恩格林；066→罗缪；067→瓦伦丁；068→维利耶大佐；069→文森佐；070→沃尔加大公；071→雨龙；072→红大人；073→根津科长；074→烛龙；075→烛龙&雨龙；076→新田；077→神谷；078→魔王；079→和仓；080→畸形猫耳人；081→姐姐们；082→骊龙；083→普腊班扎；084→加查·马达；085→阿玛蒂；086→安东尼奥；087→野生猫耳人；088→野生猫耳人众；101→老板；102→新闻相关人员；103→指挥官；104→操作员A；105→操作员B；106→操作员C；107→电视记者；108→摄影师；109→机械工；110→工程师；111→医生；112→葛西勉；113→和泉由纪；114→那雾清香；115→斋藤一；116→永仓新；117→阿弗罗；118→B；119→米莉艾拉；120→阿尔玛；121→高将太郎；122→泷美由纪；123→篠川夏生；124→铃北；125→皇光刀；126→MoCo No. 2；127→拖钓女孩；131→？？？；132→广播；133→拟像体；134→猫耳啦啦队；135→派对来客A；136→警卫；137→女接待员；138→女性；139→女孩；140→少女；141→醉汉；142→醉汉众；143→所有人；144→男孩；145→路人A；146→路人B；147→路人C；148→路人D；201→勉；202→翼；203→土方；204→藏女；205→克洛；206→仁；207→沙希；208→东云；209→神秘声音；602→大叔；603→BB团员；604→法王惠子娘；605→孩子们；666→傻瓜众；700→希里乌丝；701→店员；702→员工；801→帕特里夏；807→男子1；808→男子2；811→那查&弗克茜"
+   "text": "【▸ 名牌对照（槽位→显示名，共 154 条，按槽位号）：001→绫；002→美夜；003→望都；004→予知；005→望都&予知&美夜；006→阿纳斯塔西娅；007→安东；008→亨丽埃特；009→奥莉迦；010→奥登妮；011→奥路菲；012→亚瑟王；013→加拉哈德；014→加拉哈德&梅尔克利乌斯；015→古斯塔夫；016→科拉；017→昭君；018→史蒂文斯；019→塞西尔；020→蒂可；021→蒂可&弗克茜；022→迪阿尔；023→托托；024→医生；025→那查；026→内维尔；027→哈里·塞；028→巴沙洛缪；029→巴鲁多安德鲁斯；030→帕蒂；031→帕特里夏；032→珀西瓦尔；033→希格斯；034→休伊；035→菲茨；036→菲里奥；037→菲里奥&弗克茜；038→菲里奥&玛丽安；039→弗克茜；040→布奇；041→布丽姬特；042→希瑟；043→鲍斯；044→波莉；045→马克西米连；046→马特罗斯；047→马尔蒂瓦克；048→米茨；049→米莉；050→玛丽安；051→梅尔克利乌斯；052→缅什科夫；053→摩根；054→摩根勒菲；055→雅各布；056→弥麻音；057→尤金；058→幸运之星；059→拉德罗上尉；060→勒罗伊；061→卢西；062→蕾吉娜；063→雷缪；064→莱维长老；065→罗恩格林；066→罗缪；067→瓦伦丁；068→维利耶大佐；069→文森佐；070→沃尔加大公；071→雨龙；072→红大人；073→根津科长；074→烛龙；075→烛龙&雨龙；076→新田；077→神谷；078→魔王；079→和仓；080→畸形猫耳人；081→姐姐们；082→骊龙；083→普腊班扎；084→加查·马达；085→阿玛蒂；086→安东尼奥；087→野生猫耳人；088→野生猫耳人众；101→老板；102→新闻相关人员；103→指挥官；104→操作员A；105→操作员B；106→操作员C；107→电视记者；108→摄影师；109→机械工；110→工程师；111→医生；112→葛西勉；113→和泉由纪；114→那雾清香；115→斋藤一；116→永仓新；117→阿弗罗；118→B；119→米莉艾拉；120→阿尔玛；121→高将太郎；122→泷美由纪；123→篠川夏生；124→铃北；125→皇光刀；126→MoCo No. 2；127→拖钓女孩；131→？？？；132→广播；133→拟像体；134→猫耳啦啦队；135→派对来客A；136→警卫；137→女接待员；138→女性；139→女孩；140→少女；141→醉汉；142→醉汉众；143→所有人；144→男孩；145→路人A；146→路人B；147→路人C；148→路人D；201→勉；202→翼；203→土方；204→藏女；205→克洛；206→仁；207→沙希；208→东云；209→神秘声音；602→大叔；603→BB团员；604→法王惠子娘；605→孩子们；666→傻瓜众；700→希里乌丝；701→店员；702→员工；801→帕特里夏；807→男子1；808→男子2；811→那查&弗克茜】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 出现最多的 15 个槽位（行数/幕数・首次出现幕）：036（菲里奥）5742/327・1615；039（弗克茜）2621/218・1231；056（弥麻音）1193/90・1615；023（托托）946/80・3103；030（帕蒂）740/46・2101；033（希格斯）676/55・1699；051（梅尔克利乌斯）651/35・2108；001（绫）594/42・2101；013（加拉哈德）568/36・2108；006（阿纳斯塔西娅）539/34・2101；061（卢西）472/33・2405；025（那查）466/28・2101；046（马特罗斯）415/24・2121；062（蕾吉娜）402/29・2103；040（布奇）344/20・2110"
+   "text": "【▸ 出现最多的 15 个槽位（行数/幕数・首次出现幕）：036（菲里奥）5742/327・1615；039（弗克茜）2621/218・1231；056（弥麻音）1193/90・1615；023（托托）946/80・3103；030（帕蒂）740/46・2101；033（希格斯）676/55・1699；051（梅尔克利乌斯）651/35・2108；001（绫）594/42・2101；013（加拉哈德）568/36・2108；006（阿纳斯塔西娅）539/34・2101；061（卢西）472/33・2405；025（那查）466/28・2101；046（马特罗斯）415/24・2121；062（蕾吉娜）402/29・2103；040（布奇）344/20・2110】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 未进书的脚本：3503（190 字节）、4650（4,669 字节）、8145（1,075 字节）。三个都是被抽取器的语言过滤挡掉的：3503 是制作名单行（`^cr策划·制作　Ｌｉａｒ　Ｓｏｆｔ`，只有汉字没有中文虚词），4650 与 8145 的文本块全是 Shift-JIS 旧行。EVB 内共 437 个 `.gsc`、809 个 `.wcg`、38 个 `.lim`，只有 `.gsc` 含台词。"
+   "text": "【▸ 未进书的脚本：3503（190 字节）、4650（4,669 字节）、8145（1,075 字节）。三个都是被抽取器的语言过滤挡掉的：3503 是制作名单行（`^cr策划·制作　Ｌｉａｒ　Ｓｏｆｔ`，只有汉字没有中文虚词），4650 与 8145 的文本块全是 Shift-JIS 旧行。EVB 内共 437 个 `.gsc`、809 个 `.wcg`、38 个 `.lim`，只有 `.gsc` 含台词。】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：0350】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0350",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/042-Cannonball/0350.jpg",
+   "asset_id": "0350",
+   "group_id": "0350",
+   "caption": "0350"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：0351】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0351",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/042-Cannonball/0351.jpg",
+   "asset_id": "0351",
+   "group_id": "0351",
+   "caption": "0351"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：0352】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0352",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/042-Cannonball/0352.jpg",
+   "asset_id": "0352",
+   "group_id": "0352",
+   "caption": "0352"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：0902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/042-Cannonball/0902.jpg",
+   "asset_id": "0902",
+   "group_id": "0902",
+   "caption": "0902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：0903】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0903",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/042-Cannonball/0903.jpg",
+   "asset_id": "0903",
+   "group_id": "0903",
+   "caption": "0903"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：0904】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0904",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/042-Cannonball/0904.jpg",
+   "asset_id": "0904",
+   "group_id": "0904",
+   "caption": "0904"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：0905】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0905",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/042-Cannonball/0905.jpg",
+   "asset_id": "0905",
+   "group_id": "0905",
+   "caption": "0905"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "Cannonball 猫猫疯狂大赛车（树状合订本）"
+ "title": "Cannonball 猫猫疯狂大赛车（树状合订本）",
+ "cover": "data/cg_assets/042-Cannonball/cover.jpg"
 }

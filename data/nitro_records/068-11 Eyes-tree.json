@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通线　一　000-016　赤之夜与相遇（18 幕 / 3187 段 / 60464 字）"
+   "text": "第一部　共通线　一　000-016　赤之夜与相遇（18 幕 / 3187 段 / 60464 字）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 18 幕 / 3187 段 / 60464 字，脚本 000-016（另有间章 v01）。　分章依据：本作没有「第N章」标记（全 410 个脚本里零命中），但每个脚本头都是 `*start|<标题>` + `;FILEID=<id>`，流程写在 KAG 的 `[next storage=…]` 里。数字编号 000-228 是主线单链，12 段 `v*`（ヴェラード视点间章）由前一幕的 `[next]` 精确插入（016→v01→017、042→v02→043、055→v03→056、079→v04→080、093→v05→094、108→v06→110、134→v07→135、139→v08→140、165→v09→166、186→v10→187、215→v11→216），本树就以这 12 个插入点把共通线切成十二段，间章收在段尾。"
+   "text": "【本部 18 幕 / 3187 段 / 60464 字，脚本 000-016（另有间章 v01）。　分章依据：本作没有「第N章」标记（全 410 个脚本里零命中），但每个脚本头都是 `*start|<标题>` + `;FILEID=<id>`，流程写在 KAG 的 `[next storage=…]` 里。数字编号 000-228 是主线单链，12 段 `v*`（ヴェラード视点间章）由前一幕的 `[next]` 精确插入（016→v01→017、042→v02→043、055→v03→056、079→v04→080、093→v05→094、108→v06→110、134→v07→135、139→v08→140、165→v09→166、186→v10→187、215→v11→216），本树就以这 12 个插入点把共通线切成十二段，间章收在段尾。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "永恒的烈焰（000.txt）"
+   "text": "【永恒的烈焰（000.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -436,7 +440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "没有终结的世界（001.txt）"
+   "text": "【没有终结的世界（001.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1216,7 +1221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "不懂看气氛的男生（002.txt）"
+   "text": "【不懂看气氛的男生（002.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1916,7 +1922,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "赤岭彩子的日常（003.txt）"
+   "text": "【赤岭彩子的日常（003.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2876,7 +2883,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "茫然时刻的随波逐流（004.txt）"
+   "text": "【茫然时刻的随波逐流（004.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3511,7 +3519,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "缓慢的死亡（005.txt）"
+   "text": "【缓慢的死亡（005.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4306,7 +4315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "终结后的开始（006.txt）"
+   "text": "【终结后的开始（006.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5011,7 +5021,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "各自的日常（007.txt）"
+   "text": "【各自的日常（007.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5376,7 +5387,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "赤岭彩子的妖艳（008.txt）"
+   "text": "【赤岭彩子的妖艳（008.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6591,7 +6603,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "与以往不同的今天（009.txt）"
+   "text": "【与以往不同的今天（009.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7606,7 +7619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在绫女百货购物（010.txt）"
+   "text": "【在绫女百货购物（010.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8761,7 +8775,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "新绫女的黄昏（011.txt）"
+   "text": "【新绫女的黄昏（011.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9336,12 +9351,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "赤之夜（012.txt）"
+   "text": "【赤之夜（012.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 013 ／ 014"
+   "text": "【▸ 分流：[next] → 013 ／ 014】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11341,7 +11358,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "夜中狂奔（013.txt）"
+   "text": "【夜中狂奔（013.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13401,7 +13419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "侵蚀之暗（014.txt）"
+   "text": "【侵蚀之暗（014.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14196,7 +14215,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑之月（015.txt）"
+   "text": "【黑之月（015.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15296,12 +15316,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "接着，是属于两人的夜晚（016.txt）"
+   "text": "【接着，是属于两人的夜晚（016.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 从这里起，主线上每隔若干幕插一段 `v*` 间章（ヴェラード视点）；插入位置由前一幕的 [next] 决定，不是本树编的。"
+   "text": "【▸ 从这里起，主线上每隔若干幕插一段 `v*` 间章（ヴェラード视点）；插入位置由前一幕的 [next] 决定，不是本树编的。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15861,7 +15883,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "金眼之王（v01.txt）"
+   "text": "【金眼之王（v01.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16064,24 +16087,41 @@
    "text": "跟我一样染上了金色……！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　共通线　二　017-042　被扭曲的日常・转校生（27 幕 / 2526 段 / 48879 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　共通线　二　017-042　被扭曲的日常・转校生（27 幕 / 2526 段 / 48879 字）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　共通线　二　017-042　被扭曲的日常・转校生（27 幕 / 2526 段 / 48879 字）"
+   "text": "第二部　共通线　二　017-042　被扭曲的日常・转校生（27 幕 / 2526 段 / 48879 字）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 27 幕 / 2526 段 / 48879 字，脚本 017-042（另有间章 v02）。　017「被扭曲的日常」から。転校生・栞の登場と最初の戦い、042「绝路逢生」まで。"
+   "text": "【本部 27 幕 / 2526 段 / 48879 字，脚本 017-042（另有间章 v02）。　017「被扭曲的日常」から。転校生・栞の登場と最初の戦い、042「绝路逢生」まで。】",
+   "anchor": "node-n_00019",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "被扭曲的日常（017.txt）"
+   "text": "【被扭曲的日常（017.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 018 ／ 019"
+   "text": "【▸ 分流：[next] → 018 ／ 019】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17091,7 +17131,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "底力不足（018.txt）"
+   "text": "【底力不足（018.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17126,7 +17167,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "旋转投射！（019.txt）"
+   "text": "【旋转投射！（019.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17176,7 +17218,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "匡的幸福（020.txt）"
+   "text": "【匡的幸福（020.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17276,12 +17319,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "给予男生们的捷报（021.txt）"
+   "text": "【给予男生们的捷报（021.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 022 ／ 023"
+   "text": "【▸ 分流：[next] → 022 ／ 023】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17721,7 +17766,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "痴言妄语（022.txt）"
+   "text": "【痴言妄语（022.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18121,7 +18167,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "匡的鼻血（023.txt）"
+   "text": "【匡的鼻血（023.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18181,7 +18228,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "充满谜团的转学生（024.txt）"
+   "text": "【充满谜团的转学生（024.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18601,7 +18649,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "转学生的视线（025.txt）"
+   "text": "【转学生的视线（025.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19011,7 +19060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "咖啡厅Cyberiad（026.txt）"
+   "text": "【咖啡厅Cyberiad（026.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19986,7 +20036,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "平安无事（027.txt）"
+   "text": "【平安无事（027.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20071,7 +20122,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "驱的一天（028.txt）"
+   "text": "【驱的一天（028.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20906,7 +20958,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和由佳度过的周末（029.txt）"
+   "text": "【和由佳度过的周末（029.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21806,12 +21859,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "公园的一隅（030.txt）"
+   "text": "【公园的一隅（030.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 031 ／ 032"
+   "text": "【▸ 分流：[next] → 031 ／ 032】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22386,7 +22441,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳的膝枕（031.txt）"
+   "text": "【由佳的膝枕（031.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22831,7 +22887,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "驱的羞耻心（032.txt）"
+   "text": "【驱的羞耻心（032.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22951,7 +23008,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "孕育着友情的秋天（033.txt）"
+   "text": "【孕育着友情的秋天（033.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24086,7 +24144,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "安然舒心（034.txt）"
+   "text": "【安然舒心（034.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24556,7 +24615,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "斩月（035.txt）"
+   "text": "【斩月（035.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25066,7 +25126,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "草壁美铃（036.txt）"
+   "text": "【草壁美铃（036.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25751,12 +25812,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "解开谜团的钥匙（037.txt）"
+   "text": "【解开谜团的钥匙（037.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 038 ／ 039"
+   "text": "【▸ 分流：[next] → 038 ／ 039】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26006,12 +26069,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "水晶中的少女（038.txt）"
+   "text": "【水晶中的少女（038.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 040 ／ 041"
+   "text": "【▸ 分流：[next] → 040 ／ 041】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26811,7 +26876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "预料之外的死亡（039.txt）"
+   "text": "【预料之外的死亡（039.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27366,7 +27432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑月的祭品（040.txt）"
+   "text": "【黑月的祭品（040.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27546,7 +27613,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士（041.txt）"
+   "text": "【黑骑士（041.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28336,7 +28404,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "绝路逢生（042.txt）"
+   "text": "【绝路逢生（042.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28756,7 +28825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "沉默与视线（v02.txt）"
+   "text": "【沉默与视线（v02.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28864,19 +28934,35 @@
    "text": "而在这瞬间，男人再次地闭眼，"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　共通线　三　043-055　伙伴集结（14 幕 / 2708 段 / 51124 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　共通线　三　043-055　伙伴集结（14 幕 / 2708 段 / 51124 字）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　共通线　三　043-055　伙伴集结（14 幕 / 2708 段 / 51124 字）"
+   "text": "第三部　共通线　三　043-055　伙伴集结（14 幕 / 2708 段 / 51124 字）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 14 幕 / 2708 段 / 51124 字，脚本 043-055（另有间章 v03）。　美鈴・菊理・雪子が仲間に加わる 043-055。055「能亲手守护的东西」。"
+   "text": "【本部 14 幕 / 2708 段 / 51124 字，脚本 043-055（另有间章 v03）。　美鈴・菊理・雪子が仲間に加わる 043-055。055「能亲手守护的东西」。】",
+   "anchor": "node-n_00046",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃的指甲（043.txt）"
+   "text": "【美铃的指甲（043.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30421,7 +30507,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "随处可见的日常（044.txt）"
+   "text": "【随处可见的日常（044.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32091,7 +32178,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "各自的校园生活（045.txt）"
+   "text": "【各自的校园生活（045.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32906,7 +32994,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "橘菊理（046.txt）"
+   "text": "【橘菊理（046.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34351,7 +34440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "小意外（047.txt）"
+   "text": "【小意外（047.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35436,7 +35526,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "友情的回报（048.txt）"
+   "text": "【友情的回报（048.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36336,7 +36427,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "狂乱再袭（049.txt）"
+   "text": "【狂乱再袭（049.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37426,12 +37518,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "纠缠而来的不安（050.txt）"
+   "text": "【纠缠而来的不安（050.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 051 ／ 052"
+   "text": "【▸ 分流：[next] → 051 ／ 052】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37996,7 +38090,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "蛮勇比懦弱更恶劣（051.txt）"
+   "text": "【蛮勇比懦弱更恶劣（051.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38176,7 +38271,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "拼命逃走（052.txt）"
+   "text": "【拼命逃走（052.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39861,7 +39957,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "破邪的太刀（053.txt）"
+   "text": "【破邪的太刀（053.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40576,7 +40673,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "艾柏拉萨斯的力量（054.txt）"
+   "text": "【艾柏拉萨斯的力量（054.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41391,7 +41489,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "能亲手守护的东西（055.txt）"
+   "text": "【能亲手守护的东西（055.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42246,7 +42345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "渴望力量的人（v03.txt）"
+   "text": "【渴望力量的人（v03.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42489,19 +42589,35 @@
    "text": "坠落到无梦的睡眠之暗……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　共通线　四　056-079　雪子与古拉（25 幕 / 3557 段 / 69977 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　共通线　四　056-079　雪子与古拉（25 幕 / 3557 段 / 69977 字）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　共通线　四　056-079　雪子与古拉（25 幕 / 3557 段 / 69977 字）"
+   "text": "第四部　共通线　四　056-079　雪子与古拉（25 幕 / 3557 段 / 69977 字）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 25 幕 / 3557 段 / 69977 字，脚本 056-079（另有间章 v04）。　栞の加入、049「狂乱再袭」、073「黑骑士古拉」から 079「考现学部的同伴们」。"
+   "text": "【本部 25 幕 / 3557 段 / 69977 字，脚本 056-079（另有间章 v04）。　栞の加入、049「狂乱再袭」、073「黑骑士古拉」から 079「考现学部的同伴们」。】",
+   "anchor": "node-n_00060",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "Cyberiad的新人（056.txt）"
+   "text": "【Cyberiad的新人（056.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43516,12 +43632,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "广原雪子（057.txt）"
+   "text": "【广原雪子（057.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 058 ／ 059"
+   "text": "【▸ 分流：[next] → 058 ／ 059】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44031,7 +44149,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的理想（058.txt）"
+   "text": "【雪子的理想（058.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44411,7 +44530,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "回避着雪子（059.txt）"
+   "text": "【回避着雪子（059.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44571,7 +44691,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳打来的电话（060.txt）"
+   "text": "【由佳打来的电话（060.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44986,7 +45107,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "四个人度过的周末（061.txt）"
+   "text": "【四个人度过的周末（061.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46506,7 +46628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在Cyberiad午餐（062.txt）"
+   "text": "【在Cyberiad午餐（062.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47761,7 +47884,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "被追逼的人（063.txt）"
+   "text": "【被追逼的人（063.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48141,7 +48265,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "可爱的学妹（064.txt）"
+   "text": "【可爱的学妹（064.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49031,12 +49156,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "考现学部（065.txt）"
+   "text": "【考现学部（065.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 066 ／ 067"
+   "text": "【▸ 分流：[next] → 066 ／ 067】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49491,7 +49618,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "名为月子的存在（066.txt）"
+   "text": "【名为月子的存在（066.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49521,7 +49649,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的姐姐（067.txt）"
+   "text": "【雪子的姐姐（067.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49541,7 +49670,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "常言所说（068.txt）"
+   "text": "【常言所说（068.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50256,7 +50386,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "菊理的能力（069.txt）"
+   "text": "【菊理的能力（069.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51231,7 +51362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和彩子在Cyberiad（070.txt）"
+   "text": "【和彩子在Cyberiad（070.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52971,7 +53103,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃与雪子（071.txt）"
+   "text": "【美铃与雪子（071.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53701,7 +53834,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第五个伙伴（072.txt）"
+   "text": "【第五个伙伴（072.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54861,12 +54995,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士古拉（073.txt）"
+   "text": "【黑骑士古拉（073.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 074 ／ 075"
+   "text": "【▸ 分流：[next] → 074 ／ 075】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55131,7 +55267,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "古拉的铁锤（074.txt）"
+   "text": "【古拉的铁锤（074.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55271,12 +55408,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "狂战士（075.txt）"
+   "text": "【狂战士（075.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 076 ／ 077"
+   "text": "【▸ 分流：[next] → 076 ／ 077】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56421,7 +56560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "瞬间越过的死线（076.txt）"
+   "text": "【瞬间越过的死线（076.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56546,7 +56686,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士古拉的真正实力（077.txt）"
+   "text": "【黑骑士古拉的真正实力（077.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58021,7 +58162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的真面目（078.txt）"
+   "text": "【雪子的真面目（078.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59106,7 +59248,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "考现学部的同伴们（079.txt）"
+   "text": "【考现学部的同伴们（079.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60156,7 +60299,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "维拉德的言语（v04.txt）"
+   "text": "【维拉德的言语（v04.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60429,19 +60573,35 @@
    "text": "……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　共通线　五　080-093　训练与贤久（15 幕 / 2408 段 / 44938 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　共通线　五　080-093　训练与贤久（15 幕 / 2408 段 / 44938 字）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　共通线　五　080-093　训练与贤久（15 幕 / 2408 段 / 44938 字）"
+   "text": "第五部　共通线　五　080-093　训练与贤久（15 幕 / 2408 段 / 44938 字）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 15 幕 / 2408 段 / 44938 字，脚本 080-093（另有间章 v05）。　080「和由佳的放学约会」、084「名为贤久的男人」、091「念动发火能力」。"
+   "text": "【本部 15 幕 / 2408 段 / 44938 字，脚本 080-093（另有间章 v05）。　080「和由佳的放学约会」、084「名为贤久的男人」、091「念动发火能力」。】",
+   "anchor": "node-n_00085",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "和由佳的放学约会（080.txt）"
+   "text": "【和由佳的放学约会（080.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61741,7 +61901,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "正义的一方（081.txt）"
+   "text": "【正义的一方（081.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62016,7 +62177,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "力量（082.txt）"
+   "text": "【力量（082.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62221,7 +62383,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "驱的决心（083.txt）"
+   "text": "【驱的决心（083.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63046,7 +63209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "名为贤久的男人（084.txt）"
+   "text": "【名为贤久的男人（084.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -63771,7 +63935,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Cyberiad与伙伴（085.txt）"
+   "text": "【Cyberiad与伙伴（085.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65371,7 +65536,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "准备运动（086.txt）"
+   "text": "【准备运动（086.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -65786,7 +65952,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "锻炼（087.txt）"
+   "text": "【锻炼（087.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67321,7 +67488,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黄昏（088.txt）"
+   "text": "【黄昏（088.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67796,7 +67964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "栞的博学（089.txt）"
+   "text": "【栞的博学（089.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -68571,7 +68740,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "田岛贤久（090.txt）"
+   "text": "【田岛贤久（090.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69991,12 +70161,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "念动发火能力（091.txt）"
+   "text": "【念动发火能力（091.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 092 ／ 093"
+   "text": "【▸ 分流：[next] → 092 ／ 093】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71591,7 +71763,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "误算（092.txt）"
+   "text": "【误算（092.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71691,7 +71864,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "凶鸟（093.txt）"
+   "text": "【凶鸟（093.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72296,7 +72470,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "焦燥（v05.txt）"
+   "text": "【焦燥（v05.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72559,19 +72734,35 @@
    "text": "……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　共通线　六　094-108　依文蒂雅战（16 幕 / 1660 段 / 31543 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　共通线　六　094-108　依文蒂雅战（16 幕 / 1660 段 / 31543 字）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　共通线　六　094-108　依文蒂雅战（16 幕 / 1660 段 / 31543 字）"
+   "text": "第六部　共通线　六　094-108　依文蒂雅战（16 幕 / 1660 段 / 31543 字）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 16 幕 / 1660 段 / 31543 字，脚本 094-108（另有间章 v06）。　094「贤久和雪子」から 100-108 の依文蒂雅戦、108「死亡的预感」。"
+   "text": "【本部 16 幕 / 1660 段 / 31543 字，脚本 094-108（另有间章 v06）。　094「贤久和雪子」から 100-108 の依文蒂雅戦、108「死亡的预感」。】",
+   "anchor": "node-n_00100",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久和雪子（094.txt）"
+   "text": "【贤久和雪子（094.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73046,7 +73237,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "被封锁的世界（095.txt）"
+   "text": "【被封锁的世界（095.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74416,7 +74608,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "为了美少女而死（096.txt）"
+   "text": "【为了美少女而死（096.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75266,12 +75459,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "平稳的日常（097.txt）"
+   "text": "【平稳的日常（097.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 098 ／ 099"
+   "text": "【▸ 分流：[next] → 098 ／ 099】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75861,7 +76056,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃的生活（098.txt）"
+   "text": "【美铃的生活（098.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76066,7 +76262,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "菊理的生活（099.txt）"
+   "text": "【菊理的生活（099.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76281,12 +76478,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士强袭（100.txt）"
+   "text": "【黑骑士强袭（100.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 101 ／ 102"
+   "text": "【▸ 分流：[next] → 101 ／ 102】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76916,7 +77115,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "谋略（101.txt）"
+   "text": "【谋略（101.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77241,7 +77441,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "反反得正（102.txt）"
+   "text": "【反反得正（102.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77341,12 +77542,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士依文蒂雅（103.txt）"
+   "text": "【黑骑士依文蒂雅（103.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 104 ／ 105"
+   "text": "【▸ 分流：[next] → 104 ／ 105】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77911,7 +78114,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "鲁莽的代价（104.txt）"
+   "text": "【鲁莽的代价（104.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77976,12 +78180,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "依文蒂雅之剑（105.txt）"
+   "text": "【依文蒂雅之剑（105.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 106 ／ 107"
+   "text": "【▸ 分流：[next] → 106 ／ 107】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79311,7 +79517,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "肉盾（106.txt）"
+   "text": "【肉盾（106.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79436,12 +79643,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "临死一击（107.txt）"
+   "text": "【临死一击（107.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 108 ／ 109"
+   "text": "【▸ 分流：[next] → 108 ／ 109】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79811,7 +80020,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "死亡的预感（108.txt）"
+   "text": "【死亡的预感（108.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80446,7 +80656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "多拉苏贝尼亚（v06.txt）"
+   "text": "【多拉苏贝尼亚（v06.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80974,19 +81185,35 @@
    "text": "但是手腕与身体，不，甚至连视界跟意识，都沉溺于深深的睡眠之中……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　共通线　七　109-134　复活与魔术师（28 幕 / 3872 段 / 75851 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　共通线　七　109-134　复活与魔术师（28 幕 / 3872 段 / 75851 字）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　共通线　七　109-134　复活与魔术师（28 幕 / 3872 段 / 75851 字）"
+   "text": "第七部　共通线　七　109-134　复活与魔术师（28 幕 / 3872 段 / 75851 字）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 28 幕 / 3872 段 / 75851 字，脚本 109-134（另有间章 v07）。　109「致命一击的代价」から 110「复活」、128「黑骑士阿凯提亚」、130「和魔术师的攻防」。"
+   "text": "【本部 28 幕 / 3872 段 / 75851 字，脚本 109-134（另有间章 v07）。　109「致命一击的代价」から 110「复活」、128「黑骑士阿凯提亚」、130「和魔术师的攻防」。】",
+   "anchor": "node-n_00116",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "致命一击的代价（109.txt）"
+   "text": "【致命一击的代价（109.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -81051,7 +81278,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "复活（110.txt）"
+   "text": "【复活（110.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -82676,7 +82904,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "百野栞（111.txt）"
+   "text": "【百野栞（111.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83201,12 +83430,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和由佳一起（112.txt）"
+   "text": "【和由佳一起（112.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 113 ／ 114"
+   "text": "【▸ 分流：[next] → 113 ／ 114】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83246,7 +83477,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在考现学部里的两人（113.txt）"
+   "text": "【在考现学部里的两人（113.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83886,7 +84118,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在图书馆的栞（114.txt）"
+   "text": "【在图书馆的栞（114.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85141,7 +85374,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Cyberiad的斗争（115.txt）"
+   "text": "【Cyberiad的斗争（115.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86791,7 +87025,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "萌之日的特训（116.txt）"
+   "text": "【萌之日的特训（116.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87561,7 +87796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "恋爱观（117.txt）"
+   "text": "【恋爱观（117.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88796,7 +89032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "全员集合（118.txt）"
+   "text": "【全员集合（118.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89976,12 +90213,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "绫女百货（119.txt）"
+   "text": "【绫女百货（119.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 120 ／ 121 ／ 122 ／ 123"
+   "text": "【▸ 分流：[next] → 120 ／ 121 ／ 122 ／ 123】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90861,7 +91100,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "看着由佳（120.txt）"
+   "text": "【看着由佳（120.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91001,7 +91241,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "看着美铃（121.txt）"
+   "text": "【看着美铃（121.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91266,7 +91507,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "看着菊理（122.txt）"
+   "text": "【看着菊理（122.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91646,7 +91888,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "看着雪子（123.txt）"
+   "text": "【看着雪子（123.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91956,7 +92199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "离开绫女百货之后（124.txt）"
+   "text": "【离开绫女百货之后（124.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92261,12 +92505,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Cyberiad的斗争 第二篇（125.txt）"
+   "text": "【Cyberiad的斗争 第二篇（125.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本幕后接 999「Cyberiad・battle」，再回 126。"
+   "text": "【▸ 本幕后接 999「Cyberiad・battle」，再回 126。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93486,7 +93732,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Cyberiad・battle（999.txt）"
+   "text": "【Cyberiad・battle（999.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94531,7 +94778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "胜者的名字是（126.txt）"
+   "text": "【胜者的名字是（126.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -95131,7 +95379,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "祭典之后（127.txt）"
+   "text": "【祭典之后（127.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95606,12 +95855,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士阿凯提亚（128.txt）"
+   "text": "【黑骑士阿凯提亚（128.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 129 ／ 130"
+   "text": "【▸ 分流：[next] → 129 ／ 130】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96876,7 +97127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "肤浅的代价（129.txt）"
+   "text": "【肤浅的代价（129.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97036,12 +97288,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和魔术师的攻防（130.txt）"
+   "text": "【和魔术师的攻防（130.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 131 ／ 132"
+   "text": "【▸ 分流：[next] → 131 ／ 132】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97656,7 +97910,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "魔术造成的破坏（131.txt）"
+   "text": "【魔术造成的破坏（131.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97871,7 +98126,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "最强的闪击（132.txt）"
+   "text": "【最强的闪击（132.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99121,7 +99377,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "兄妹（133.txt）"
+   "text": "【兄妹（133.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99426,7 +99683,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "侵蚀的恶梦（134.txt）"
+   "text": "【侵蚀的恶梦（134.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100241,7 +100499,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "驱之眼（v07.txt）"
+   "text": "【驱之眼（v07.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100509,19 +100768,35 @@
    "text": "铭记在心吧……。之眼的继承者啊……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　共通线　八　135-139　探索与丝佩碧雅（6 幕 / 1356 段 / 24838 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　共通线　八　135-139　探索与丝佩碧雅（6 幕 / 1356 段 / 24838 字）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　共通线　八　135-139　探索与丝佩碧雅（6 幕 / 1356 段 / 24838 字）"
+   "text": "第八部　共通线　八　135-139　探索与丝佩碧雅（6 幕 / 1356 段 / 24838 字）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 6 幕 / 1356 段 / 24838 字，脚本 135-139（另有间章 v08）。　135「在屋顶的菊理」、136「金眼的魔王」、139「黑骑士丝佩碧雅」。"
+   "text": "【本部 6 幕 / 1356 段 / 24838 字，脚本 135-139（另有间章 v08）。　135「在屋顶的菊理」、136「金眼的魔王」、139「黑骑士丝佩碧雅」。】",
+   "anchor": "node-n_00144",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "在屋顶的菊理（135.txt）"
+   "text": "【在屋顶的菊理（135.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102061,7 +102336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "金眼的魔王（136.txt）"
+   "text": "【金眼的魔王（136.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102881,7 +103157,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "七宗罪（137.txt）"
+   "text": "【七宗罪（137.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104006,7 +104283,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "探索（138.txt）"
+   "text": "【探索（138.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105561,7 +105839,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士丝佩碧雅（139.txt）"
+   "text": "【黑骑士丝佩碧雅（139.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -106986,7 +107265,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "那由他的尽头（v08.txt）"
+   "text": "【那由他的尽头（v08.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107329,19 +107609,35 @@
    "text": "即便是知道未来本质的人，而得以使用真正的力量，也会失去一切……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　共通线　九　140-165　日常与依拉战（27 幕 / 2878 段 / 54861 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　共通线　九　140-165　日常与依拉战（27 幕 / 2878 段 / 54861 字）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　共通线　九　140-165　日常与依拉战（27 幕 / 2878 段 / 54861 字）"
+   "text": "第九部　共通线　九　140-165　日常与依拉战（27 幕 / 2878 段 / 54861 字）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 27 幕 / 2878 段 / 54861 字，脚本 140-165（另有间章 v09）。　140-159 の日常回、160「二刀流」から 165「合流」の依拉戦。"
+   "text": "【本部 27 幕 / 2878 段 / 54861 字，脚本 140-165（另有间章 v09）。　140-159 の日常回、160「二刀流」から 165「合流」の依拉戦。】",
+   "anchor": "node-n_00150",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "女孩子的特有的日子（140.txt）"
+   "text": "【女孩子的特有的日子（140.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107711,7 +108007,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "绫女园（141.txt）"
+   "text": "【绫女园（141.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108091,7 +108388,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Cyberiad狂想曲（142.txt）"
+   "text": "【Cyberiad狂想曲（142.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110896,7 +111194,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和栞度过的周末（143.txt）"
+   "text": "【和栞度过的周末（143.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112161,7 +112460,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "剑与尊严（144.txt）"
+   "text": "【剑与尊严（144.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112476,7 +112776,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和美铃雪子的练习（145.txt）"
+   "text": "【和美铃雪子的练习（145.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112891,12 +113192,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "保健室（146.txt）"
+   "text": "【保健室（146.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 147 ／ 148"
+   "text": "【▸ 分流：[next] → 147 ／ 148】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -113416,7 +113719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "红天女（147.txt）"
+   "text": "【红天女（147.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113861,7 +114165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "欲求不满（148.txt）"
+   "text": "【欲求不满（148.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114056,12 +114361,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在保健室里（149.txt）"
+   "text": "【在保健室里（149.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 150 ／ 155"
+   "text": "【▸ 分流：[next] → 150 ／ 155】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114071,12 +114378,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和彩子的情事（150.txt）"
+   "text": "【和彩子的情事（150.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 153 ／ 151"
+   "text": "【▸ 分流：[next] → 153 ／ 151】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114246,7 +114555,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "随波逐流（151.txt）"
+   "text": "【随波逐流（151.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115231,7 +115541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "骑乘位（152.txt）"
+   "text": "【骑乘位（152.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116256,7 +116567,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "对欲望的反抗（153.txt）"
+   "text": "【对欲望的反抗（153.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116486,7 +116798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "情事之后（154.txt）"
+   "text": "【情事之后（154.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116616,7 +116929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "平静无事（155.txt）"
+   "text": "【平静无事（155.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116771,7 +117085,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "心中各自的情感（156.txt）"
+   "text": "【心中各自的情感（156.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116946,12 +117261,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和雪子在打工（157.txt）"
+   "text": "【和雪子在打工（157.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 158 ／ 159"
+   "text": "【▸ 分流：[next] → 158 ／ 159】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -117226,7 +117543,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "背后袭击（158.txt）"
+   "text": "【背后袭击（158.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118286,7 +118604,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "平稳（159.txt）"
+   "text": "【平稳（159.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -118641,12 +118960,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "二刀流（160.txt）"
+   "text": "【二刀流（160.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 161 ／ 162"
+   "text": "【▸ 分流：[next] → 161 ／ 162】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119916,7 +120237,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "伊拉的一击（161.txt）"
+   "text": "【伊拉的一击（161.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120086,12 +120408,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "为了阻止雷切（162.txt）"
+   "text": "【为了阻止雷切（162.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 163 ／ 164"
+   "text": "【▸ 分流：[next] → 163 ／ 164】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120281,7 +120605,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "鲁莽的一刀（163.txt）"
+   "text": "【鲁莽的一刀（163.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120421,7 +120746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳的能力（164.txt）"
+   "text": "【由佳的能力（164.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120576,7 +120902,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "合流（165.txt）"
+   "text": "【合流（165.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121641,7 +121968,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "劫之眼（v09.txt）"
+   "text": "【劫之眼（v09.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121894,19 +122222,35 @@
    "text": "宿缘穿越了数百年的时光而交会，到达了此时代、此地……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　共通线　十　166-186　休养与特训（22 幕 / 2037 段 / 39233 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　共通线　十　166-186　休养与特训（22 幕 / 2037 段 / 39233 字）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　共通线　十　166-186　休养与特训（22 幕 / 2037 段 / 39233 字）"
+   "text": "第十部　共通线　十　166-186　休养与特训（22 幕 / 2037 段 / 39233 字）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 22 幕 / 2037 段 / 39233 字，脚本 166-186（另有间章 v10）。　166「休养」、173「草壁之血」、175「在杂木林里」、186 まで。"
+   "text": "【本部 22 幕 / 2037 段 / 39233 字，脚本 166-186（另有间章 v10）。　166「休养」、173「草壁之血」、175「在杂木林里」、186 まで。】",
+   "anchor": "node-n_00177",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "休养（166.txt）"
+   "text": "【休养（166.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122071,12 +122415,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "透过电话（167.txt）"
+   "text": "【透过电话（167.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 168 ／ 169"
+   "text": "【▸ 分流：[next] → 168 ／ 169】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122246,7 +122592,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "越过电话的爱情（168.txt）"
+   "text": "【越过电话的爱情（168.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122571,7 +122918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "越过电话的苦闷（169.txt）"
+   "text": "【越过电话的苦闷（169.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122786,7 +123134,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "更强大的力量（170.txt）"
+   "text": "【更强大的力量（170.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123376,7 +123725,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "老板和雪子（171.txt）"
+   "text": "【老板和雪子（171.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123711,7 +124061,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "秘密的训练场（172.txt）"
+   "text": "【秘密的训练场（172.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124081,7 +124432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "草壁之血（173.txt）"
+   "text": "【草壁之血（173.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125276,7 +125628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "特别锻炼（174.txt）"
+   "text": "【特别锻炼（174.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125566,12 +125919,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在杂木林里（175.txt）"
+   "text": "【在杂木林里（175.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 177 ／ 176"
+   "text": "【▸ 分流：[next] → 177 ／ 176】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126341,7 +126696,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃的饭团（176.txt）"
+   "text": "【美铃的饭团（176.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126746,7 +127102,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "顾虑（177.txt）"
+   "text": "【顾虑（177.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126821,7 +127178,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "看望由佳（178.txt）"
+   "text": "【看望由佳（178.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127141,12 +127499,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "与血液同调（179.txt）"
+   "text": "【与血液同调（179.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 180 ／ 181"
+   "text": "【▸ 分流：[next] → 180 ／ 181】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127726,7 +128086,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "不和谐音符（180.txt）"
+   "text": "【不和谐音符（180.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128521,7 +128882,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "错开的思念（181.txt）"
+   "text": "【错开的思念（181.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128706,7 +129068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "从训练场前往（182.txt）"
+   "text": "【从训练场前往（182.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129281,12 +129644,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "屠杀暗精灵（183.txt）"
+   "text": "【屠杀暗精灵（183.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 184 ／ 185"
+   "text": "【▸ 分流：[next] → 184 ／ 185】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -129426,7 +129791,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "通向死亡的少年（184.txt）"
+   "text": "【通向死亡的少年（184.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -129561,7 +129927,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "开拓活路的少年（185.txt）"
+   "text": "【开拓活路的少年（185.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130721,7 +131088,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在保健室的商讨（186.txt）"
+   "text": "【在保健室的商讨（186.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131761,7 +132129,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "维拉德与莉泽特（v10.txt）"
+   "text": "【维拉德与莉泽特（v10.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132219,19 +132588,35 @@
    "text": "梦的终结要到来了吗―――"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一部　共通线　十一　187-215　真相（30 幕 / 3175 段 / 63441 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一部　共通线　十一　187-215　真相（30 幕 / 3175 段 / 63441 字）」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一部　共通线　十一　187-215　真相（30 幕 / 3175 段 / 63441 字）"
+   "text": "第十一部　共通线　十一　187-215　真相（30 幕 / 3175 段 / 63441 字）",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 30 幕 / 3175 段 / 63441 字，脚本 187-215（另有间章 v11）。　187「维拉德与莉泽洛特的关系」から 210「魔女莉泽洛特」、214「禁书目录圣省」、215「64年前的战斗」。"
+   "text": "【本部 30 幕 / 3175 段 / 63441 字，脚本 187-215（另有间章 v11）。　187「维拉德与莉泽洛特的关系」から 210「魔女莉泽洛特」、214「禁书目录圣省」、215「64年前的战斗」。】",
+   "anchor": "node-n_00199",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "维拉德与莉泽洛特的关系（187.txt）"
+   "text": "【维拉德与莉泽洛特的关系（187.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132331,7 +132716,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃学姐的家（188.txt）"
+   "text": "【美铃学姐的家（188.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133111,7 +133497,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "聆听由佳的决心（189.txt）"
+   "text": "【聆听由佳的决心（189.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134286,7 +134673,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "重竖意志（190.txt）"
+   "text": "【重竖意志（190.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134931,12 +135319,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "校门前的死斗（191.txt）"
+   "text": "【校门前的死斗（191.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 192 ／ 193"
+   "text": "【▸ 分流：[next] → 192 ／ 193】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135551,7 +135941,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "沸腾了的死亡（192.txt）"
+   "text": "【沸腾了的死亡（192.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -135881,7 +136272,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久，暴走了（193.txt）"
+   "text": "【贤久，暴走了（193.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136561,7 +136953,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "关于虹校的惨剧（194.txt）"
+   "text": "【关于虹校的惨剧（194.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136856,7 +137249,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久的去向（195.txt）"
+   "text": "【贤久的去向（195.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136961,7 +137355,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "炎之恶魔（196.txt）"
+   "text": "【炎之恶魔（196.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137276,12 +137671,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的决心（197.txt）"
+   "text": "【雪子的决心（197.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 198 ／ 199"
+   "text": "【▸ 分流：[next] → 198 ／ 199】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137481,7 +137878,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "忌剣（198.txt）"
+   "text": "【忌剣（198.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138031,7 +138429,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "将背后面向敌人（199.txt）"
+   "text": "【将背后面向敌人（199.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138156,12 +138555,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "丝佩碧雅的威胁（200.txt）"
+   "text": "【丝佩碧雅的威胁（200.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 201 ／ 202"
+   "text": "【▸ 分流：[next] → 201 ／ 202】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138946,7 +139347,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "碎裂的心（201.txt）"
+   "text": "【碎裂的心（201.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139801,7 +140203,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "最糟糕的事态（202.txt）"
+   "text": "【最糟糕的事态（202.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139996,7 +140399,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久之死（203.txt）"
+   "text": "【贤久之死（203.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140876,7 +141280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "悲伤的旋涡（204.txt）"
+   "text": "【悲伤的旋涡（204.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141116,12 +141521,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的伤心（205.txt）"
+   "text": "【雪子的伤心（205.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 206 ／ 207"
+   "text": "【▸ 分流：[next] → 206 ／ 207】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141571,7 +141978,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子心中的疯狂（206.txt）"
+   "text": "【雪子心中的疯狂（206.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142086,7 +142494,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "转身释放的疯狂（207.txt）"
+   "text": "【转身释放的疯狂（207.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142206,7 +142615,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的行踪（208.txt）"
+   "text": "【雪子的行踪（208.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142621,7 +143031,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在大水晶面前（209.txt）"
+   "text": "【在大水晶面前（209.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142996,7 +143407,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "魔女莉泽洛特（210.txt）"
+   "text": "【魔女莉泽洛特（210.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143801,7 +144213,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "书架之乌露丝拉（211.txt）"
+   "text": "【书架之乌露丝拉（211.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144386,7 +144799,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "被隐藏了的真相（212.txt）"
+   "text": "【被隐藏了的真相（212.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144896,7 +145310,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "烧毁了的Cyberiad（213.txt）"
+   "text": "【烧毁了的Cyberiad（213.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145496,7 +145911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "禁书目录圣省（214.txt）"
+   "text": "【禁书目录圣省（214.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146511,7 +146927,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "64年前的战斗（215.txt）"
+   "text": "【64年前的战斗（215.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147871,7 +148288,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "莉泽洛特（v11.txt）"
+   "text": "【莉泽洛特（v11.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148274,19 +148692,35 @@
    "text": "这比起警告―――听起来更像是维拉德自身的恳求……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二部　共通线　十二　216-228　地狱降临・知道真相（13 幕 / 1127 段 / 22297 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二部　共通线　十二　216-228　地狱降临・知道真相（13 幕 / 1127 段 / 22297 字）」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二部　共通线　十二　216-228　地狱降临・知道真相（13 幕 / 1127 段 / 22297 字）"
+   "text": "第十二部　共通线　十二　216-228　地狱降临・知道真相（13 幕 / 1127 段 / 22297 字）",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 13 幕 / 1127 段 / 22297 字，脚本 216-228。　216「纠缠的谜团」、226「地狱降临」、228「知道真相」＝三线岔口。"
+   "text": "【本部 13 幕 / 1127 段 / 22297 字，脚本 216-228。　216「纠缠的谜团」、226「地狱降临」、228「知道真相」＝三线岔口。】",
+   "anchor": "node-n_00229",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "纠缠的谜团（216.txt）"
+   "text": "【纠缠的谜团（216.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -148896,7 +149330,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "缠绕在绫女丘的谜团（217.txt）"
+   "text": "【缠绕在绫女丘的谜团（217.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149881,12 +150316,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "魔女的碎片（218.txt）"
+   "text": "【魔女的碎片（218.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 221 ／ 219"
+   "text": "【▸ 分流：[next] → 221 ／ 219】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150161,12 +150598,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "重合的世界（219.txt）"
+   "text": "【重合的世界（219.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 220 ／ 222"
+   "text": "【▸ 分流：[next] → 220 ／ 222】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150366,7 +150805,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "重合的世界2（220.txt）"
+   "text": "【重合的世界2（220.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150431,7 +150871,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "重合的世界3（221.txt）"
+   "text": "【重合的世界3（221.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150471,12 +150912,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "重合的世界4（222.txt）"
+   "text": "【重合的世界4（222.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 223 ／ 224"
+   "text": "【▸ 分流：[next] → 223 ／ 224】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150676,7 +151119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "重合的世界5（223.txt）"
+   "text": "【重合的世界5（223.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150711,7 +151155,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "重合的平行世界（224.txt）"
+   "text": "【重合的平行世界（224.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151451,7 +151896,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "草壁操（225.txt）"
+   "text": "【草壁操（225.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152231,7 +152677,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "地狱降临（226.txt）"
+   "text": "【地狱降临（226.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153166,7 +153613,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "宣告（227.txt）"
+   "text": "【宣告（227.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153726,12 +154174,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "知道真相（228.txt）"
+   "text": "【知道真相（228.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：本幕的 [next] 同时指向 232（美铃线）／238（菊理线）／243（栞线）。三条线各自走完都回到 248「分岐点」，再开由佳线 249。"
+   "text": "【▸ 分歧点：本幕的 [next] 同时指向 232（美铃线）／238（菊理线）／243（栞线）。三条线各自走完都回到 248「分岐点」，再开由佳线 249。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -154004,24 +154454,41 @@
    "text": "百野栞"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十三部　分歧点之后①　美铃线　232-237（6 幕 / 804 段 / 14461 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十三部　分歧点之后①　美铃线　232-237（6 幕 / 804 段 / 14461 字）」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十三部　分歧点之后①　美铃线　232-237（6 幕 / 804 段 / 14461 字）"
+   "text": "第十三部　分歧点之后①　美铃线　232-237（6 幕 / 804 段 / 14461 字）",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 6 幕 / 804 段 / 14461 字，脚本 232-237。　228「知道真相」的 `[next]` 同时指向 232/238/243，即三条线的岔口。232-237 是美铃线：232 的 `condex` 分流到 233 或 236，两路都收在 248；235「在杂木林野战」之后是 `badend.ks`。本树按「分歧点 → 各线 → 回流点」排，共用段只印一次。"
+   "text": "【本部 6 幕 / 804 段 / 14461 字，脚本 232-237。　228「知道真相」的 `[next]` 同时指向 232/238/243，即三条线的岔口。232-237 是美铃线：232 的 `condex` 分流到 233 或 236，两路都收在 248；235「在杂木林野战」之后是 `badend.ks`。本树按「分歧点 → 各线 → 回流点」排，共用段只印一次。】",
+   "anchor": "node-n_00242",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃的选择（232.txt）"
+   "text": "【美铃的选择（232.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 233 ／ 236"
+   "text": "【▸ 分流：[next] → 233 ／ 236】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154311,12 +154778,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "请给予我作为女人的幸福（233.txt）"
+   "text": "【请给予我作为女人的幸福（233.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 234 ／ 237"
+   "text": "【▸ 分流：[next] → 234 ／ 237】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154571,7 +155040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "拥抱美铃（234.txt）"
+   "text": "【拥抱美铃（234.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -156166,7 +156636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在杂木林野战（235.txt）"
+   "text": "【在杂木林野战（235.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -157291,7 +157762,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "最后的仪式（236.txt）"
+   "text": "【最后的仪式（236.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -157596,7 +158068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "活着的证明（237.txt）"
+   "text": "【活着的证明（237.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -158074,24 +158547,41 @@
    "text": "我只能这么相信……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十四部　分歧点之后②　菊理线　238-242（5 幕 / 298 段 / 5352 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十四部　分歧点之后②　菊理线　238-242（5 幕 / 298 段 / 5352 字）」",
+     "target": "part-part_014"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十四部　分歧点之后②　菊理线　238-242（5 幕 / 298 段 / 5352 字）"
+   "text": "第十四部　分歧点之后②　菊理线　238-242（5 幕 / 298 段 / 5352 字）",
+   "anchor": "part-part_014"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 5 幕 / 298 段 / 5352 字，脚本 238-242。　238 的 `condex` 分流到 240 或 239；240 再分 241「杀死所爱的人」／242「无法替代的心情」，全部汇到 248。"
+   "text": "【本部 5 幕 / 298 段 / 5352 字，脚本 238-242。　238 的 `condex` 分流到 240 或 239；240 再分 241「杀死所爱的人」／242「无法替代的心情」，全部汇到 248。】",
+   "anchor": "node-n_00248",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "菊理的真心（238.txt）"
+   "text": "【菊理的真心（238.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 240 ／ 239"
+   "text": "【▸ 分流：[next] → 240 ／ 239】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158401,7 +158891,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "担心（239.txt）"
+   "text": "【担心（239.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158516,12 +159007,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "菊理的选择（240.txt）"
+   "text": "【菊理的选择（240.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 241 ／ 242"
+   "text": "【▸ 分流：[next] → 241 ／ 242】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -158971,7 +159464,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "杀死所爱的人（241.txt）"
+   "text": "【杀死所爱的人（241.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -159211,7 +159705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "无法替代的心情（242.txt）"
+   "text": "【无法替代的心情（242.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -159609,24 +160104,41 @@
    "text": "想要传达给她们我自己认为正确的东西，并且为了它而奋斗。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十五部　分歧点之后③　栞线　243-247（5 幕 / 876 段 / 15981 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十五部　分歧点之后③　栞线　243-247（5 幕 / 876 段 / 15981 字）」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十五部　分歧点之后③　栞线　243-247（5 幕 / 876 段 / 15981 字）"
+   "text": "第十五部　分歧点之后③　栞线　243-247（5 幕 / 876 段 / 15981 字）",
+   "anchor": "part-part_015"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 5 幕 / 876 段 / 15981 字，脚本 243-247。　243 的 `condex` 分流到 244 或 246；244 再分 245「解除栞的封印」／246「拒绝栞的心愿」，汇到 248。"
+   "text": "【本部 5 幕 / 876 段 / 15981 字，脚本 243-247。　243 的 `condex` 分流到 244 或 246；244 再分 245「解除栞的封印」／246「拒绝栞的心愿」，汇到 248。】",
+   "anchor": "node-n_00253",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "封印解除（243.txt）"
+   "text": "【封印解除（243.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 244 ／ 246"
+   "text": "【▸ 分流：[next] → 244 ／ 246】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160336,12 +160848,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "封印解除２（244.txt）"
+   "text": "【封印解除２（244.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 245 ／ 246"
+   "text": "【▸ 分流：[next] → 245 ／ 246】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -160381,7 +160895,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "解除栞的封印（245.txt）"
+   "text": "【解除栞的封印（245.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -162731,7 +163246,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "拒绝栞的心愿（246.txt）"
+   "text": "【拒绝栞的心愿（246.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -162866,7 +163382,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "为了解除封印（247.txt）"
+   "text": "【为了解除封印（247.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164034,24 +164551,41 @@
    "text": "离开的时候、从她那脸颊上、我看见一缕泪水流下……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十六部　回流点 248 与由佳线　248-256（9 幕 / 1229 段 / 22397 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十六部　回流点 248 与由佳线　248-256（9 幕 / 1229 段 / 22397 字）」",
+     "target": "part-part_016"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十六部　回流点 248 与由佳线　248-256（9 幕 / 1229 段 / 22397 字）"
+   "text": "第十六部　回流点 248 与由佳线　248-256（9 幕 / 1229 段 / 22397 字）",
+   "anchor": "part-part_016"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 9 幕 / 1229 段 / 22397 字，脚本 248-256（另有间章 v12）。　248「分岐点」是回流枢纽：它的 `[next]` 又指回 232/238/243，同时给出 249（`condex`）——三条线打完都会回到这一幕再选下一条，故本树把它印在三条线之后、由佳线之前，只印一次。249-256 是由佳线（249「嫉妒与独占欲」、250「幻灯结界」、253-254「与由佳结合」、255「通向幸福的彼端」、256「真实」），256 之后接 v12 再进终盘。"
+   "text": "【本部 9 幕 / 1229 段 / 22397 字，脚本 248-256（另有间章 v12）。　248「分岐点」是回流枢纽：它的 `[next]` 又指回 232/238/243，同时给出 249（`condex`）——三条线打完都会回到这一幕再选下一条，故本树把它印在三条线之后、由佳线之前，只印一次。249-256 是由佳线（249「嫉妒与独占欲」、250「幻灯结界」、253-254「与由佳结合」、255「通向幸福的彼端」、256「真实」），256 之后接 v12 再进终盘。】",
+   "anchor": "node-n_00258",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "分岐点（248.txt）"
+   "text": "【分岐点（248.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 回流点：三条线的出口都在这里，本幕又指回 232/238/243，并给出 249（condex）。本树把 248 印在三条线之后、由佳线之前，只印一次。"
+   "text": "【▸ 回流点：三条线的出口都在这里，本幕又指回 232/238/243，并给出 249（condex）。本树把 248 印在三条线之后、由佳线之前，只印一次。】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -164071,7 +164605,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "嫉妒与独占欲（249.txt）"
+   "text": "【嫉妒与独占欲（249.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164626,7 +165161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "幻灯结界（250.txt）"
+   "text": "【幻灯结界（250.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -165056,7 +165592,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "压倒性的乐园（252.txt）"
+   "text": "【压倒性的乐园（252.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -165756,7 +166293,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "与由佳结合（253.txt）"
+   "text": "【与由佳结合（253.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167866,7 +168404,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "与由佳结合２（254.txt）"
+   "text": "【与由佳结合２（254.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -168976,7 +169515,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "通向幸福的彼端（255.txt）"
+   "text": "【通向幸福的彼端（255.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169146,7 +169686,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "真实（256.txt）"
+   "text": "【真实（256.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -169266,7 +169807,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "真实的代价（v12.txt）"
+   "text": "【真实的代价（v12.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -170239,19 +170781,35 @@
    "text": "我已经知道―――我该做什么事了……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十七部　终盘　257-272（16 幕 / 1416 段 / 25605 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十七部　终盘　257-272（16 幕 / 1416 段 / 25605 字）」",
+     "target": "part-part_017"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十七部　终盘　257-272（16 幕 / 1416 段 / 25605 字）"
+   "text": "第十七部　终盘　257-272（16 幕 / 1416 段 / 25605 字）",
+   "anchor": "part-part_017"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 16 幕 / 1416 段 / 25605 字，脚本 257-272。　五条线合流后的共用段，`[next]` 单链到 272「终结」。259/264/266 各有一个通向 `badend.ks` 的死亡分支（261「承受黑龙之炎」、265「如同虫一般」、267「真正的黑暗」）；badend.ks 没有正文，只是失败画面，不进书。"
+   "text": "【本部 16 幕 / 1416 段 / 25605 字，脚本 257-272。　五条线合流后的共用段，`[next]` 单链到 272「终结」。259/264/266 各有一个通向 `badend.ks` 的死亡分支（261「承受黑龙之炎」、265「如同虫一般」、267「真正的黑暗」）；badend.ks 没有正文，只是失败画面，不进书。】",
+   "anchor": "node-n_00267",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳的消失（257.txt）"
+   "text": "【由佳的消失（257.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171146,7 +171704,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "时之终末（258.txt）"
+   "text": "【时之终末（258.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171761,12 +172320,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑之龙（259.txt）"
+   "text": "【黑之龙（259.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 260 ／ 261"
+   "text": "【▸ 分流：[next] → 260 ／ 261】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171966,7 +172527,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使之翼（260.txt）"
+   "text": "【天使之翼（260.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -172226,7 +172788,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "承受黑龙之炎（261.txt）"
+   "text": "【承受黑龙之炎（261.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -172316,7 +172879,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和菊理分别（262.txt）"
+   "text": "【和菊理分别（262.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -172751,7 +173315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "莉泽特的夙愿（263.txt）"
+   "text": "【莉泽特的夙愿（263.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -173866,12 +174431,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "莉泽洛特的力量（264.txt）"
+   "text": "【莉泽洛特的力量（264.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 265 ／ 266"
+   "text": "【▸ 分流：[next] → 265 ／ 266】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -174296,7 +174863,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "如同虫一般（265.txt）"
+   "text": "【如同虫一般（265.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -174421,12 +174989,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "压倒性的差距（266.txt）"
+   "text": "【压倒性的差距（266.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 267 ／ 268"
+   "text": "【▸ 分流：[next] → 267 ／ 268】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -175096,7 +175666,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "真正的黑暗（267.txt）"
+   "text": "【真正的黑暗（267.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -175271,7 +175842,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "飞吧，驱（268.txt）"
+   "text": "【飞吧，驱（268.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -175901,7 +176473,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "疯狂幻灯（269.txt）"
+   "text": "【疯狂幻灯（269.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -176691,7 +177264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "不死的魔女（270.txt）"
+   "text": "【不死的魔女（270.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -177266,7 +177840,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "驱临终之时（271.txt）"
+   "text": "【驱临终之时（271.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -177416,12 +177991,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "终结（272.txt）"
+   "text": "【终结（272.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 结局分歧：本幕按旗标分向 901（由佳所期望的日子）／902（和解）／903（雪子所期望的日子），默认 900（终结的对岸）；四条都汇到 904。"
+   "text": "【▸ 结局分歧：本幕按旗标分向 901（由佳所期望的日子）／902（和解）／903（雪子所期望的日子），默认 900（终结的对岸）；四条都汇到 904。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -177429,19 +178006,35 @@
    "text": "ゆか ＞ 美鈴 ＞ 雪子 ＞ 菊理"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十八部　结局　900-910・933（12 幕 / 3284 段 / 54513 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十八部　结局　900-910・933（12 幕 / 3284 段 / 54513 字）」",
+     "target": "part-part_018"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十八部　结局　900-910・933（12 幕 / 3284 段 / 54513 字）"
+   "text": "第十八部　结局　900-910・933（12 幕 / 3284 段 / 54513 字）",
+   "anchor": "part-part_018"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 12 幕 / 3284 段 / 54513 字，脚本 900-933。　272 的 `[next]` 是三条 `condex` 分支 901「由佳所期望的日子」／902「和解」／903「雪子所期望的日子」，外加默认 900「终结的对岸」；四者都汇到 904「真正期待的日常」，904 再按旗标分到 905(由佳)／907(美铃)／909(雪子) 的三段个人尾声（906・908・910），最后统一进 933「缺失了的平稳」。"
+   "text": "【本部 12 幕 / 3284 段 / 54513 字，脚本 900-933。　272 的 `[next]` 是三条 `condex` 分支 901「由佳所期望的日子」／902「和解」／903「雪子所期望的日子」，外加默认 900「终结的对岸」；四者都汇到 904「真正期待的日常」，904 再按旗标分到 905(由佳)／907(美铃)／909(雪子) 的三段个人尾声（906・908・910），最后统一进 933「缺失了的平稳」。】",
+   "anchor": "node-n_00283",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "终结的对岸（900.txt）"
+   "text": "【终结的对岸（900.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -177576,7 +178169,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳所期望的日子（901.txt）"
+   "text": "【由佳所期望的日子（901.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -178311,7 +178905,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和解（902.txt）"
+   "text": "【和解（902.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -178611,7 +179206,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子所期望的日子（903.txt）"
+   "text": "【雪子所期望的日子（903.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -178946,12 +179542,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "真正期待的日常（904.txt）"
+   "text": "【真正期待的日常（904.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 905 ／ 907 ／ 909 ／ 933"
+   "text": "【▸ 分流：[next] → 905 ／ 907 ／ 909 ／ 933】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179486,7 +180084,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和由佳结合的一天１（905.txt）"
+   "text": "【和由佳结合的一天１（905.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -182296,7 +182895,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和由佳结合的一天２（906.txt）"
+   "text": "【和由佳结合的一天２（906.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -184416,7 +185016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "告白（907.txt）"
+   "text": "【告白（907.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -186561,7 +187162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和美铃结合的一天（908.txt）"
+   "text": "【和美铃结合的一天（908.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -188881,7 +189483,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和雪子结合的一天１（909.txt）"
+   "text": "【和雪子结合的一天１（909.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -189701,7 +190304,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和雪子结合的一天２（910.txt）"
+   "text": "【和雪子结合的一天２（910.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -193551,7 +194155,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "缺失了的平稳（933.txt）"
+   "text": "【缺失了的平稳（933.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -193924,19 +194529,35 @@
    "text": "……结束了？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十九部　菊理编（另一条主线）　911-934（11 幕 / 1425 段 / 23469 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十九部　菊理编（另一条主线）　911-934（11 幕 / 1425 段 / 23469 字）」",
+     "target": "part-part_019"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十九部　菊理编（另一条主线）　911-934（11 幕 / 1425 段 / 23469 字）"
+   "text": "第十九部　菊理编（另一条主线）　911-934（11 幕 / 1425 段 / 23469 字）",
+   "anchor": "part-part_019"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 11 幕 / 1425 段 / 23469 字，脚本 911-934。　入口不在 000-272 的链上，而是单独的 `start_kukuri.ks`（正文只有一行 `[jump storage=\"911.txt\"]`，标题「菊理」）。911「神之眼」→912「真正的觉醒」→913「菊理的过去」→922「中心时点」→927「栞的眼睛」→928「真正的幸福」→929-932（有菊理的世界→爱→结合两天）→934「一如既往」；928 另有 `condex` 直通 934＝普通结局。"
+   "text": "【本部 11 幕 / 1425 段 / 23469 字，脚本 911-934。　入口不在 000-272 的链上，而是单独的 `start_kukuri.ks`（正文只有一行 `[jump storage=\"911.txt\"]`，标题「菊理」）。911「神之眼」→912「真正的觉醒」→913「菊理的过去」→922「中心时点」→927「栞的眼睛」→928「真正的幸福」→929-932（有菊理的世界→爱→结合两天）→934「一如既往」；928 另有 `condex` 直通 934＝普通结局。】",
+   "anchor": "node-n_00295",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "神之眼（911.txt）"
+   "text": "【神之眼（911.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -194131,7 +194752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "真正的觉醒（912.txt）"
+   "text": "【真正的觉醒（912.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -194151,7 +194773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "菊理的过去（913.txt）"
+   "text": "【菊理的过去（913.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -194351,7 +194974,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "中心时点（922.txt）"
+   "text": "【中心时点（922.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -194406,7 +195030,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "栞的眼睛（927.txt）"
+   "text": "【栞的眼睛（927.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -195921,12 +196546,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "真正的幸福（928.txt）"
+   "text": "【真正的幸福（928.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：929-932「有菊理的世界」是菊理编的真结局（condex），934「一如既往」是普通结局。"
+   "text": "【▸ 分歧：929-932「有菊理的世界」是菊理编的真结局（condex），934「一如既往」是普通结局。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -196896,7 +197523,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "有菊理的世界（929.txt）"
+   "text": "【有菊理的世界（929.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -197761,7 +198389,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "爱（930.txt）"
+   "text": "【爱（930.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -198476,7 +199105,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和菊理结合的一天１（931.txt）"
+   "text": "【和菊理结合的一天１（931.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -199416,7 +200046,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "和菊理结合的一天２（932.txt）"
+   "text": "【和菊理结合的一天２（932.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -200751,7 +201382,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "一如既往（934.txt）"
+   "text": "【一如既往（934.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -201119,19 +201751,35 @@
    "text": "不要见死不救啊！菊理学姐！！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十部　番外　雪子编　h01-h07（7 幕 / 1002 段 / 20028 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十部　番外　雪子编　h01-h07（7 幕 / 1002 段 / 20028 字）」",
+     "target": "part-part_020"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十部　番外　雪子编　h01-h07（7 幕 / 1002 段 / 20028 字）"
+   "text": "第二十部　番外　雪子编　h01-h07（7 幕 / 1002 段 / 20028 字）",
+   "anchor": "part-part_020"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 7 幕 / 1002 段 / 20028 字，脚本 h01-h07。　独立短篇：每篇 `*start` 起、`[終了]` 收，全 410 个脚本里没有任何 `storage=` 指向 h*，说明它由菜单启动而不是主线分支。h03 注释写着「関連ファイルt06.txt」、h05 写「関連ファイルt21.txt」、h06 写「関連ファイルt22.txt」，与贤久编互为表里；h07「爱已凝聚了，而凝聚之后迎来死亡」是这条线的结局。"
+   "text": "【本部 7 幕 / 1002 段 / 20028 字，脚本 h01-h07。　独立短篇：每篇 `*start` 起、`[終了]` 收，全 410 个脚本里没有任何 `storage=` 指向 h*，说明它由菜单启动而不是主线分支。h03 注释写着「関連ファイルt06.txt」、h05 写「関連ファイルt21.txt」、h06 写「関連ファイルt22.txt」，与贤久编互为表里；h07「爱已凝聚了，而凝聚之后迎来死亡」是这条线的结局。】",
+   "anchor": "node-n_00306",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "奇怪的客人（h01.txt）"
+   "text": "【奇怪的客人（h01.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -201801,7 +202449,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的隐情（h02.txt）"
+   "text": "【雪子的隐情（h02.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -202721,7 +203370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子隐藏的过去（h03.txt）"
+   "text": "【雪子隐藏的过去（h03.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -202871,7 +203521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "童子军（h04.txt）"
+   "text": "【童子军（h04.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -203291,7 +203942,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的伤痕（h05.txt）"
+   "text": "【雪子的伤痕（h05.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -203971,7 +204623,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "拼死决斗（h06.txt）"
+   "text": "【拼死决斗（h06.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -205791,7 +206444,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "爱已凝聚了，而凝聚之后迎来死亡（h07.txt）"
+   "text": "【爱已凝聚了，而凝聚之后迎来死亡（h07.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -206174,19 +206828,35 @@
    "text": "然后，有如要把席卷而来的火焰切开一般，我开始奔跑―――"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十一部　番外　贤久编　t01-t25（25 幕 / 3491 段 / 67117 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十一部　番外　贤久编　t01-t25（25 幕 / 3491 段 / 67117 字）」",
+     "target": "part-part_021"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十一部　番外　贤久编　t01-t25（25 幕 / 3491 段 / 67117 字）"
+   "text": "第二十一部　番外　贤久编　t01-t25（25 幕 / 3491 段 / 67117 字）",
+   "anchor": "part-part_021"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 25 幕 / 3491 段 / 67117 字，脚本 t01-t25。　田島賢久视点：t01「亲近」起，t23 的 `condex` 直接接 h07，即与雪子编合流。t05「贤久和彩子的关系」→t06「贤久的告白」（`condex` 分 t07/t08）→t11「雪子的回复」→t18「在一切都结束之后」→t21「最后的烟云」→t22「内在的魔鬼」→t25「冲动与情欲的结果」。"
+   "text": "【本部 25 幕 / 3491 段 / 67117 字，脚本 t01-t25。　田島賢久视点：t01「亲近」起，t23 的 `condex` 直接接 h07，即与雪子编合流。t05「贤久和彩子的关系」→t06「贤久的告白」（`condex` 分 t07/t08）→t11「雪子的回复」→t18「在一切都结束之后」→t21「最后的烟云」→t22「内在的魔鬼」→t25「冲动与情欲的结果」。】",
+   "anchor": "node-n_00313",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "亲近（t01.txt）"
+   "text": "【亲近（t01.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -208096,7 +208766,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在部室的贤久（t02.txt）"
+   "text": "【在部室的贤久（t02.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -208776,7 +209447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "分别的话语（t03.txt）"
+   "text": "【分别的话语（t03.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -209631,7 +210303,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久的事情（t04.txt）"
+   "text": "【贤久的事情（t04.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -210316,7 +210989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久和彩子的关系（t05.txt）"
+   "text": "【贤久和彩子的关系（t05.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -212296,7 +212970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久的告白（t06.txt）"
+   "text": "【贤久的告白（t06.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -212536,7 +213211,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "告白的回应（t07.txt）"
+   "text": "【告白的回应（t07.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -212646,7 +213322,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "想听你的回答（t08.txt）"
+   "text": "【想听你的回答（t08.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -212856,7 +213533,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久和依文蒂雅（t09.txt）"
+   "text": "【贤久和依文蒂雅（t09.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -214731,7 +215409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久的纯情（t10.txt）"
+   "text": "【贤久的纯情（t10.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -215271,7 +215950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的回复（t11.txt）"
+   "text": "【雪子的回复（t11.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -215376,7 +216056,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久的失恋（t12.txt）"
+   "text": "【贤久的失恋（t12.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -215801,7 +216482,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "贤久的亲吻（t13.txt）"
+   "text": "【贤久的亲吻（t13.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -216671,7 +217353,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "疯狂的依文蒂雅（t14.txt）"
+   "text": "【疯狂的依文蒂雅（t14.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -218561,7 +219244,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在教室里的贤久（t15.txt）"
+   "text": "【在教室里的贤久（t15.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -218661,7 +219345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子与贤久的友情（t16.txt）"
+   "text": "【雪子与贤久的友情（t16.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -218796,7 +219481,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子与贤久的恋情（t17.txt）"
+   "text": "【雪子与贤久的恋情（t17.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -218986,7 +219672,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在一切都结束之后（t18.txt）"
+   "text": "【在一切都结束之后（t18.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -219971,7 +220658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "伤心的贤久（t19.txt）"
+   "text": "【伤心的贤久（t19.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -220241,7 +220929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "被猜中了（t20.txt）"
+   "text": "【被猜中了（t20.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -220621,7 +221310,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "最后的烟云（t21.txt）"
+   "text": "【最后的烟云（t21.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -221546,7 +222236,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "内在的魔鬼（t22.txt）"
+   "text": "【内在的魔鬼（t22.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -221896,7 +222587,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "死斗的结果（t23.txt）"
+   "text": "【死斗的结果（t23.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -222471,7 +223163,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "雪子的疯狂（t24.txt）"
+   "text": "【雪子的疯狂（t24.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -222711,7 +223404,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "冲动与情欲的结果（t25.txt）"
+   "text": "【冲动与情欲的结果（t25.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -223764,19 +224458,35 @@
    "text": "我从保健室走开出去……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十二部　番外　由佳编　y01-y07（6 幕 / 683 段 / 11621 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十二部　番外　由佳编　y01-y07（6 幕 / 683 段 / 11621 字）」",
+     "target": "part-part_022"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十二部　番外　由佳编　y01-y07（6 幕 / 683 段 / 11621 字）"
+   "text": "第二十二部　番外　由佳编　y01-y07（6 幕 / 683 段 / 11621 字）",
+   "anchor": "part-part_022"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 6 幕 / 683 段 / 11621 字，脚本 y01-y07。　水奈瀬ゆか：y01「由佳的思念」、y02「为了所爱的人」、y03「侵蚀由佳的恶梦」、y04「绫女园集团恐怖事件」、y05「由佳的孤独」、y07「越过电话的心跳加速」（该文件 `;FILEID=a07`，是从 a 系列改名的痕迹）。"
+   "text": "【本部 6 幕 / 683 段 / 11621 字，脚本 y01-y07。　水奈瀬ゆか：y01「由佳的思念」、y02「为了所爱的人」、y03「侵蚀由佳的恶梦」、y04「绫女园集团恐怖事件」、y05「由佳的孤独」、y07「越过电话的心跳加速」（该文件 `;FILEID=a07`，是从 a 系列改名的痕迹）。】",
+   "anchor": "node-n_00338",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳的思念（y01.txt）"
+   "text": "【由佳的思念（y01.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -224626,7 +225336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "为了所爱的人（y02.txt）"
+   "text": "【为了所爱的人（y02.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -225641,7 +226352,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "侵蚀由佳的恶梦（y03.txt）"
+   "text": "【侵蚀由佳的恶梦（y03.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -226176,7 +226888,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "绫女园集团恐怖事件（y04.txt）"
+   "text": "【绫女园集团恐怖事件（y04.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -226476,7 +227189,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳的孤独（y05.txt）"
+   "text": "【由佳的孤独（y05.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -226856,7 +227570,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "越过电话的心跳加速（y07.txt）"
+   "text": "【越过电话的心跳加速（y07.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -227219,19 +227934,35 @@
    "text": "心里只能有我一个人哦……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十三部　番外　美铃编　m01-m12（12 幕 / 1089 段 / 20317 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十三部　番外　美铃编　m01-m12（12 幕 / 1089 段 / 20317 字）」",
+     "target": "part-part_023"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十三部　番外　美铃编　m01-m12（12 幕 / 1089 段 / 20317 字）"
+   "text": "第二十三部　番外　美铃编　m01-m12（12 幕 / 1089 段 / 20317 字）",
+   "anchor": "part-part_023"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 12 幕 / 1089 段 / 20317 字，脚本 m01-m12。　草壁美鈴：m01「美铃的回想」、m02「草壁五宝」、m03「美铃的梦」、m05「拳与剑」、m08「美铃的幸福是」、m09「草壁之血」、m10「背叛」、m12「强化锻炼」。m11 的 `;FILEID=a04`、m12 是 `a05`，同样是从 a 系列改名的痕迹。"
+   "text": "【本部 12 幕 / 1089 段 / 20317 字，脚本 m01-m12。　草壁美鈴：m01「美铃的回想」、m02「草壁五宝」、m03「美铃的梦」、m05「拳与剑」、m08「美铃的幸福是」、m09「草壁之血」、m10「背叛」、m12「强化锻炼」。m11 的 `;FILEID=a04`、m12 是 `a05`，同样是从 a 系列改名的痕迹。】",
+   "anchor": "node-n_00344",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃的回想（m01.txt）"
+   "text": "【美铃的回想（m01.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -227931,7 +228662,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "草壁五宝（m02.txt）"
+   "text": "【草壁五宝（m02.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -228091,7 +228823,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃的梦（m03.txt）"
+   "text": "【美铃的梦（m03.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -228191,7 +228924,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "驱的移动（m04.txt）"
+   "text": "【驱的移动（m04.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -228696,7 +229430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "拳与剑（m05.txt）"
+   "text": "【拳与剑（m05.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -229891,7 +230626,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳的能力（m06.txt）"
+   "text": "【由佳的能力（m06.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -230646,7 +231382,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "丝佩碧雅的术（m07.txt）"
+   "text": "【丝佩碧雅的术（m07.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -231176,7 +231913,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "美铃的幸福是（m08.txt）"
+   "text": "【美铃的幸福是（m08.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -231371,7 +232109,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "草壁之血（m09.txt）"
+   "text": "【草壁之血（m09.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -231886,7 +232625,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "背叛（m10.txt）"
+   "text": "【背叛（m10.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -232171,7 +232911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "驱的异能（m11.txt）"
+   "text": "【驱的异能（m11.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -232511,7 +233252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "强化锻炼（m12.txt）"
+   "text": "【强化锻炼（m12.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -232734,19 +233476,35 @@
    "text": "如今，这一击超越会心，有着绝对必胜的超级神速的一击，朝伊拉而去。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十四部　番外　菊理编・短篇　k01-k07（7 幕 / 597 段 / 11910 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十四部　番外　菊理编・短篇　k01-k07（7 幕 / 597 段 / 11910 字）」",
+     "target": "part-part_024"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十四部　番外　菊理编・短篇　k01-k07（7 幕 / 597 段 / 11910 字）"
+   "text": "第二十四部　番外　菊理编・短篇　k01-k07（7 幕 / 597 段 / 11910 字）",
+   "anchor": "part-part_024"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 7 幕 / 597 段 / 11910 字，脚本 k01-k07。　橘菊理：k01「由佳与菊理的梦」、k02「彩子与贤久」、k03「由佳的苦恼」、k04「圣乔治的宿命」、k05「万魔图书馆」、k06「龙之死」、k07「濒死危机」（k07 的 `;FILEID=a02`）。与第八部的菊理主线是两回事。"
+   "text": "【本部 7 幕 / 597 段 / 11910 字，脚本 k01-k07。　橘菊理：k01「由佳与菊理的梦」、k02「彩子与贤久」、k03「由佳的苦恼」、k04「圣乔治的宿命」、k05「万魔图书馆」、k06「龙之死」、k07「濒死危机」（k07 的 `;FILEID=a02`）。与第八部的菊理主线是两回事。】",
+   "anchor": "node-n_00356",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳与菊理的梦（k01.txt）"
+   "text": "【由佳与菊理的梦（k01.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -233666,7 +234424,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "彩子与贤久（k02.txt）"
+   "text": "【彩子与贤久（k02.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -234111,7 +234870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由佳的苦恼（k03.txt）"
+   "text": "【由佳的苦恼（k03.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -234681,7 +235441,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "圣乔治的宿命（k04.txt）"
+   "text": "【圣乔治的宿命（k04.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -234856,7 +235617,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "万魔图书馆（k05.txt）"
+   "text": "【万魔图书馆（k05.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -235136,7 +235898,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "龙之死（k06.txt）"
+   "text": "【龙之死（k06.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -235676,7 +236439,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "濒死危机（k07.txt）"
+   "text": "【濒死危机（k07.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -235764,19 +236528,35 @@
    "text": "从雷切嵌入的地方，黑雾像涌出的鲜血一样不断向上喷出……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十五部　番外　栞编　s01-s11（10 幕 / 866 段 / 16777 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十五部　番外　栞编　s01-s11（10 幕 / 866 段 / 16777 字）」",
+     "target": "part-part_025"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十五部　番外　栞编　s01-s11（10 幕 / 866 段 / 16777 字）"
+   "text": "第二十五部　番外　栞编　s01-s11（10 幕 / 866 段 / 16777 字）",
+   "anchor": "part-part_025"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 10 幕 / 866 段 / 16777 字，脚本 s01-s11。　百野栞：s01「黑骑士之六人」、s02「丝佩碧雅的内心」、s03「对峙」、s04「黑骑士存在的理由」、s05「丝佩碧雅的决心」、s06「禁书目录圣省的少女」、s07「百野栞的力量」、s09「最强的女术士」、s10「了结」、s11「阿瓦莉提亚的思念」。s03 的注释「関連ファイル139.txt」把它钉在 139 幕附近。"
+   "text": "【本部 10 幕 / 866 段 / 16777 字，脚本 s01-s11。　百野栞：s01「黑骑士之六人」、s02「丝佩碧雅的内心」、s03「对峙」、s04「黑骑士存在的理由」、s05「丝佩碧雅的决心」、s06「禁书目录圣省的少女」、s07「百野栞的力量」、s09「最强的女术士」、s10「了结」、s11「阿瓦莉提亚的思念」。s03 的注释「関連ファイル139.txt」把它钉在 139 幕附近。】",
+   "anchor": "node-n_00363",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士之六人（s01.txt）"
+   "text": "【黑骑士之六人（s01.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -236126,7 +236906,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "丝佩碧雅的内心（s02.txt）"
+   "text": "【丝佩碧雅的内心（s02.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -236601,7 +237382,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "对峙（s03.txt）"
+   "text": "【对峙（s03.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -237051,7 +237833,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑骑士存在的理由（s04.txt）"
+   "text": "【黑骑士存在的理由（s04.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -237626,7 +238409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "丝佩碧雅的决心（s05.txt）"
+   "text": "【丝佩碧雅的决心（s05.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -237986,7 +238770,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "禁书目录圣省的少女（s06.txt）"
+   "text": "【禁书目录圣省的少女（s06.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -238246,7 +239031,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "百野栞的力量（s07.txt）"
+   "text": "【百野栞的力量（s07.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -238616,7 +239402,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "最强的女术士（s09.txt）"
+   "text": "【最强的女术士（s09.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -239246,7 +240033,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "了结（s10.txt）"
+   "text": "【了结（s10.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -239786,7 +240574,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "阿瓦莉提亚的思念（s11.txt）"
+   "text": "【阿瓦莉提亚的思念（s11.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -240154,19 +240943,35 @@
    "text": "我不会迟疑一秒，与你一起赴冥府相会……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十六部　番外　莉泽洛特编　r01-r11（10 幕 / 1161 段 / 26127 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十六部　番外　莉泽洛特编　r01-r11（10 幕 / 1161 段 / 26127 字）」",
+     "target": "part-part_026"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十六部　番外　莉泽洛特编　r01-r11（10 幕 / 1161 段 / 26127 字）"
+   "text": "第二十六部　番外　莉泽洛特编　r01-r11（10 幕 / 1161 段 / 26127 字）",
+   "anchor": "part-part_026"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 10 幕 / 1161 段 / 26127 字，脚本 r01-r11。　リーゼロッテ／ヴェラード：r01「在水晶之中」（注释「関連ファイル038.txt」）、r02「在赤之夜」（`;●次シナリオ　000`）、r04「黑暗时代」、r05「魔术师马克西米利安」、r06「从恶梦中觉醒」、r07「对立」、r08「维拉德之死」、r09「决死」、r10「魔女的心愿」、r11「八百年的孤独」。"
+   "text": "【本部 10 幕 / 1161 段 / 26127 字，脚本 r01-r11。　リーゼロッテ／ヴェラード：r01「在水晶之中」（注释「関連ファイル038.txt」）、r02「在赤之夜」（`;●次シナリオ　000`）、r04「黑暗时代」、r05「魔术师马克西米利安」、r06「从恶梦中觉醒」、r07「对立」、r08「维拉德之死」、r09「决死」、r10「魔女的心愿」、r11「八百年的孤独」。】",
+   "anchor": "node-n_00373",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "在水晶之中（r01.txt）"
+   "text": "【在水晶之中（r01.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -240546,7 +241351,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "在赤之夜（r02.txt）"
+   "text": "【在赤之夜（r02.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -240991,7 +241797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "黑暗时代（r04.txt）"
+   "text": "【黑暗时代（r04.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -241651,7 +242458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "魔术师马克西米利安（r05.txt）"
+   "text": "【魔术师马克西米利安（r05.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -242706,7 +243514,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "从恶梦中觉醒（r06.txt）"
+   "text": "【从恶梦中觉醒（r06.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -242941,7 +243750,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "对立（r07.txt）"
+   "text": "【对立（r07.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -243306,7 +244116,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "维拉德之死（r08.txt）"
+   "text": "【维拉德之死（r08.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -244031,7 +244842,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "决死（r09.txt）"
+   "text": "【决死（r09.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -244191,7 +245003,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "魔女的心愿（r10.txt）"
+   "text": "【魔女的心愿（r10.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -245161,7 +245974,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "八百年的孤独（r11.txt）"
+   "text": "【八百年的孤独（r11.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246019,34 +246833,53 @@
    "text": "来吧，莉泽洛特・薇露库迈苏塔！！！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十七部　附　测试与未使用脚本（28 幕 / 237 段 / 2369 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十七部　附　测试与未使用脚本（28 幕 / 237 段 / 2369 字）」",
+     "target": "part-part_027"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十七部　附　测试与未使用脚本（28 幕 / 237 段 / 2369 字）"
+   "text": "第二十七部　附　测试与未使用脚本（28 幕 / 237 段 / 2369 字）",
+   "anchor": "part-part_027"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本部 28 幕 / 237 段 / 2369 字，脚本 badend-testruby。　`start.ks`／`debug_start.txt`（调试菜单）、`test*.ks`（引擎测试）、`cvtes.txt`（クロスビジョン测试）、`full_cv.txt`。它们带少量正文，按「一个字都不许删」照收在这一部；`badend.ks` 与 `test_scene.ks` 没有正文，故只是在这里列个名。"
+   "text": "【本部 28 幕 / 237 段 / 2369 字，脚本 badend-testruby。　`start.ks`／`debug_start.txt`（调试菜单）、`test*.ks`（引擎测试）、`cvtes.txt`（クロスビジョン测试）、`full_cv.txt`。它们带少量正文，按「一个字都不许删」照收在这一部；`badend.ks` 与 `test_scene.ks` 没有正文，故只是在这里列个名。】",
+   "anchor": "node-n_00383",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "badend（badend.ks）"
+   "text": "【badend（badend.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "クロスビジョンテスト（cvtes.txt）"
+   "text": "【クロスビジョンテスト（cvtes.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "11eyes 選択用デバッグ（debug_start.txt）"
+   "text": "【11eyes 選択用デバッグ（debug_start.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 000 ／ test_snd ／ test_action ／ test_battle ／ test_cv ／ test_macro2"
+   "text": "【▸ 分流：[next] → 000 ／ test_snd ／ test_action ／ test_battle ／ test_cv ／ test_macro2】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -246086,7 +246919,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "CrossVisionKDTest（full_cv.txt）"
+   "text": "【CrossVisionKDTest（full_cv.txt）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246096,12 +246930,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "11eyes 通常体験版（start.ks）"
+   "text": "【11eyes 通常体験版（start.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分流：[next] → 000 ／ test_snd ／ test_action ／ test_battle ／ test_cv ／ test_macro2"
+   "text": "【▸ 分流：[next] → 000 ／ test_snd ／ test_action ／ test_battle ／ test_cv ／ test_macro2】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -246141,12 +246977,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "菊理（start_kukuri.ks）"
+   "text": "【菊理（start_kukuri.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（test.ks）"
+   "text": "【スタート（test.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -246166,7 +247004,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（test_01.ks）"
+   "text": "【スタート（test_01.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246221,12 +247060,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（test_02.ks）"
+   "text": "【スタート（test_02.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "test_action（test_action.ks）"
+   "text": "【test_action（test_action.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246271,7 +247112,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "test_battle（test_battle.ks）"
+   "text": "【test_battle（test_battle.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -246466,7 +247308,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "クロスビジョンテスト（test_cv.ks）"
+   "text": "【クロスビジョンテスト（test_cv.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246506,12 +247349,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "日付表示テスト（test_date.ks）"
+   "text": "【日付表示テスト（test_date.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（test_fade.ks）"
+   "text": "【スタート（test_fade.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246561,7 +247406,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "test_macro2（test_macro2.ks）"
+   "text": "【test_macro2（test_macro2.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246691,17 +247537,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "ポップアップテスト（test_popup.ks）"
+   "text": "【ポップアップテスト（test_popup.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "test_scene（test_scene.ks）"
+   "text": "【test_scene（test_scene.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "test_snd（test_snd.ks）"
+   "text": "【test_snd（test_snd.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -246721,7 +247570,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "テストスクリプト（test_system.ks）"
+   "text": "【テストスクリプト（test_system.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -246801,7 +247651,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（test_tachie.ks）"
+   "text": "【スタート（test_tachie.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -247041,7 +247892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（test_taka.ks）"
+   "text": "【スタート（test_taka.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -247281,7 +248133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（testanim.ks）"
+   "text": "【スタート（testanim.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -247311,12 +248164,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（testcolor.ks）"
+   "text": "【スタート（testcolor.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "testlayer（testlayer.ks）"
+   "text": "【testlayer（testlayer.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -247326,7 +248181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "testlight（testlight.ks）"
+   "text": "【testlight（testlight.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -247351,19 +248207,23 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（testloop.ks）"
+   "text": "【スタート（testloop.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（testnovel.ks）"
+   "text": "【スタート（testnovel.ks）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "スタート（testruby.ks）"
+   "text": "【スタート（testruby.ks）】",
+   "role": "branch_item"
   }
  ],
  "status": [],
- "title": "11eyes 罪与罚与赎罪的少女（树状重排本）"
+ "title": "11eyes 罪与罚与赎罪的少女（树状重排本）",
+ "cover": "data/cg_assets/068-11 Eyes/cover.jpg"
 }

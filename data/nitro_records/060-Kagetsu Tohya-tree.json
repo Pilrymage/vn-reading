@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　序章　四月一日の朝"
+   "text": "第一部　序章　四月一日の朝",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "起動直後の挨拶と、四月一日の朝。（2 幕 / 85 段 / 1611 字）"
+   "text": "【起動直後の挨拶と、四月一日の朝。（2 幕 / 85 段 / 1611 字）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ loaded"
+   "text": "【▸ loaded】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -136,7 +140,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s1"
+   "text": "【▸ s1】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -464,19 +469,35 @@
    "text": "翡翠像是要说些什么，终归默默地行了一礼离开了房间。。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　平日　学校（1001〜1003）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　平日　学校（1001〜1003）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　平日　学校（1001〜1003）"
+   "text": "第二部　平日　学校（1001〜1003）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "平日の学校。1001〜1003 の三つの元ファイルは同じ「学校」段階の分割で、番号順に読めばそのまま一日の流れになる。（82 幕 / 3837 段 / 74252 字）"
+   "text": "【平日の学校。1001〜1003 の三つの元ファイルは同じ「学校」段階の分割で、番号順に読めばそのまま一日の流れになる。（82 幕 / 3837 段 / 74252 字）】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s2"
+   "text": "【▸ s2】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -701,7 +722,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f2：① １、上学去。 → f3　② ２、在宅邸渡过。 → f86"
+   "text": "【▸ 分歧点 f2：① １、上学去。 → f3　② ２、在宅邸渡过。 → f86】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -716,7 +738,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s3"
+   "text": "【▸ s3】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -841,7 +864,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f3：① １、去爱尔奎特的家。 → f4　② ２、去Ｃｉｅｌ的家 → f5　③ ３、直接去学校。 → f6　④ ４、给有彦个突然袭击！？ → f7"
+   "text": "【▸ 分歧点 f3：① １、去爱尔奎特的家。 → f4　② ２、去Ｃｉｅｌ的家 → f5　③ ３、直接去学校。 → f6　④ ４、给有彦个突然袭击！？ → f7】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -866,7 +890,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s4"
+   "text": "【▸ s4】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -1256,7 +1281,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f4：① １、……乖乖上学去。 → f515　② ２、和爱尔奎特聊一会。 → f8"
+   "text": "【▸ 分歧点 f4：① １、……乖乖上学去。 → f515　② ２、和爱尔奎特聊一会。 → f8】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -1271,7 +1297,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s5"
+   "text": "【▸ s5】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -1701,7 +1728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f5：① １、……我绝不动摇。 → f516　② ２、……还是算了吧。 → f9"
+   "text": "【▸ 分歧点 f5：① １、……我绝不动摇。 → f516　② ２、……还是算了吧。 → f9】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -1716,7 +1744,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s8"
+   "text": "【▸ s8】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -2286,7 +2315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s9"
+   "text": "【▸ s9】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -2801,7 +2831,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s10"
+   "text": "【▸ s10】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -3041,7 +3072,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s11"
+   "text": "【▸ s11】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -3066,7 +3098,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f11：① １、和秋叶一起去学校。 → f10　② ２、还是一个人去吧。 → f14"
+   "text": "【▸ 分歧点 f11：① １、和秋叶一起去学校。 → f10　② ２、还是一个人去吧。 → f14】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -3081,7 +3114,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s12"
+   "text": "【▸ s12】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -3331,7 +3365,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s13"
+   "text": "【▸ s13】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -3641,7 +3676,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s15"
+   "text": "【▸ s15】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -3656,7 +3692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f15：① １、先去茶道室。 → f16　② ２、直接去教室。 → f17　③ ３、……去中庭走走？ → f18"
+   "text": "【▸ 分歧点 f15：① １、先去茶道室。 → f16　② ２、直接去教室。 → f17　③ ３、……去中庭走走？ → f18】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -3676,7 +3713,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s16"
+   "text": "【▸ s16】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -3721,7 +3759,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s17"
+   "text": "【▸ s17】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -4011,7 +4050,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s19"
+   "text": "【▸ s19】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -4176,7 +4216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s20"
+   "text": "【▸ s20】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -4251,7 +4292,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s22"
+   "text": "【▸ s22】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -4336,7 +4378,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f22：① １、去食堂吃饭！ → f27　② ２、去茶道室请学姐分给我！ → f23　③ ３、去中庭节约饮食！ → f28"
+   "text": "【▸ 分歧点 f22：① １、去食堂吃饭！ → f27　② ２、去茶道室请学姐分给我！ → f23　③ ３、去中庭节约饮食！ → f28】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -4356,7 +4399,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s24"
+   "text": "【▸ s24】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -4461,7 +4505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s25"
+   "text": "【▸ s25】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -4666,7 +4711,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s26"
+   "text": "【▸ s26】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -5671,7 +5717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s27"
+   "text": "【▸ s27】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -5871,7 +5918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s29"
+   "text": "【▸ s29】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -5896,7 +5944,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f29：① １、和秋叶一起吃午餐。 → f300　② ２、独自一人吃午餐。 → f31"
+   "text": "【▸ 分歧点 f29：① １、和秋叶一起吃午餐。 → f300　② ２、独自一人吃午餐。 → f31】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -5911,7 +5960,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s32"
+   "text": "【▸ s32】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -6171,7 +6221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s34"
+   "text": "【▸ s34】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -6266,7 +6317,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s36"
+   "text": "【▸ s36】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -6376,7 +6428,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s37"
+   "text": "【▸ s37】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -6601,7 +6654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s38"
+   "text": "【▸ s38】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -6761,7 +6815,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s39"
+   "text": "【▸ s39】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -6821,7 +6876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f39：① １、我还是翘课吧。 → f40　② ２、我还是认真上课吧。 → f518"
+   "text": "【▸ 分歧点 f39：① １、我还是翘课吧。 → f40　② ２、我还是认真上课吧。 → f518】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -6836,7 +6892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s40"
+   "text": "【▸ s40】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7221,7 +7278,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s42"
+   "text": "【▸ s42】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7241,7 +7299,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f42：① １、拜访茶道室。 → f44　② ２、在教室待会。 → f45　③ ３、直接回家。 → f46"
+   "text": "【▸ 分歧点 f42：① １、拜访茶道室。 → f44　② ２、在教室待会。 → f45　③ ３、直接回家。 → f46】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -7261,7 +7320,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s43"
+   "text": "【▸ s43】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7281,7 +7341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f43：① １、拜访茶道室。 → f44　② ２、在教室待会。 → f45　③ ３、直接回家。 → f46　④ ４、去街上走走。 → f194"
+   "text": "【▸ 分歧点 f43：① １、拜访茶道室。 → f44　② ２、在教室待会。 → f45　③ ３、直接回家。 → f46　④ ４、去街上走走。 → f194】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -7306,7 +7367,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s44　《学校 放课后～茶道室》"
+   "text": "【▸ s44　《学校 放课后～茶道室》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7366,7 +7428,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s47"
+   "text": "【▸ s47】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7606,7 +7669,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s48"
+   "text": "【▸ s48】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7821,7 +7885,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s49"
+   "text": "【▸ s49】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7881,7 +7946,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s50"
+   "text": "【▸ s50】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -8051,7 +8117,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s51"
+   "text": "【▸ s51】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -8066,7 +8133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f51：① １、和秋叶一起回去。 → f50　② ２、独自一人回去。 → f52"
+   "text": "【▸ 分歧点 f51：① １、和秋叶一起回去。 → f50　② ２、独自一人回去。 → f52】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -8081,7 +8149,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s52"
+   "text": "【▸ s52】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -8176,7 +8245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s53"
+   "text": "【▸ s53】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -8406,7 +8476,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f53：① １、呆在自己的房间里。 → f54　② ２、去秋叶的房间。 → f59　③ ３、和翡翠说说话。 → f55　④ ４、去琥珀的房间。 → f56"
+   "text": "【▸ 分歧点 f53：① １、呆在自己的房间里。 → f54　② ２、去秋叶的房间。 → f59　③ ３、和翡翠说说话。 → f55　④ ４、去琥珀的房间。 → f56】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -8431,7 +8502,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s54"
+   "text": "【▸ s54】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -8721,7 +8793,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s55"
+   "text": "【▸ s55】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -9251,7 +9324,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s56"
+   "text": "【▸ s56】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -9311,7 +9385,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f56：① １、……快住手，再这样我会死的。 → f58　② ２、……一点点的话应该没问题？ → f57"
+   "text": "【▸ 分歧点 f56：① １、……快住手，再这样我会死的。 → f58　② ２、……一点点的话应该没问题？ → f57】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -9326,7 +9401,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s57"
+   "text": "【▸ s57】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -9801,7 +9877,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s58"
+   "text": "【▸ s58】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -9831,7 +9908,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s60"
+   "text": "【▸ s60】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -10226,7 +10304,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s61"
+   "text": "【▸ s61】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -10356,7 +10435,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s62"
+   "text": "【▸ s62】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -10381,7 +10461,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s64"
+   "text": "【▸ s64】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -10631,7 +10712,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s65"
+   "text": "【▸ s65】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -10916,7 +10998,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s66"
+   "text": "【▸ s66】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -11096,7 +11179,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s68"
+   "text": "【▸ s68】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -11146,7 +11230,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f68：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74"
+   "text": "【▸ 分歧点 f68：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -11166,7 +11251,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s69"
+   "text": "【▸ s69】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -11216,7 +11302,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f69：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、消灭和室的猫妖怪。 → f84"
+   "text": "【▸ 分歧点 f69：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、消灭和室的猫妖怪。 → f84】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -11241,7 +11328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s70"
+   "text": "【▸ s70】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -11291,7 +11379,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f70：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、在夜晚的街道散步。 → f85"
+   "text": "【▸ 分歧点 f70：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、在夜晚的街道散步。 → f85】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -11316,7 +11405,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s71"
+   "text": "【▸ s71】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -11391,7 +11481,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f71：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、消灭和室的猫妖怪。 → f84　⑤ ５、在夜晚的街道散步。 → f85"
+   "text": "【▸ 分歧点 f71：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、消灭和室的猫妖怪。 → f84　⑤ ５、在夜晚的街道散步。 → f85】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -11421,7 +11512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s75"
+   "text": "【▸ s75】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -11706,7 +11798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s76"
+   "text": "【▸ s76】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -12396,7 +12489,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s77"
+   "text": "【▸ s77】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -12481,7 +12575,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s78"
+   "text": "【▸ s78】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -12581,7 +12676,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s79"
+   "text": "【▸ s79】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -12751,7 +12847,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s80"
+   "text": "【▸ s80】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -13151,7 +13248,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s81"
+   "text": "【▸ s81】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -13226,7 +13324,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s82"
+   "text": "【▸ s82】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -13431,7 +13530,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s83"
+   "text": "【▸ s83】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -13621,7 +13721,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s84"
+   "text": "【▸ s84】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14136,7 +14237,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s85"
+   "text": "【▸ s85】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14646,7 +14748,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s245"
+   "text": "【▸ s245】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14696,7 +14799,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f245：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、……难道是，梦？ → f250"
+   "text": "【▸ 分歧点 f245：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、……难道是，梦？ → f250】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -14721,7 +14825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s246"
+   "text": "【▸ s246】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14771,7 +14876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f246：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、在夜晚的街道散步。 → f85　⑤ ５、……难道是，梦？ → f250"
+   "text": "【▸ 分歧点 f246：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、在夜晚的街道散步。 → f85　⑤ ５、……难道是，梦？ → f250】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -14801,7 +14907,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s247"
+   "text": "【▸ s247】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14851,7 +14958,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f247：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、消灭和室的猫妖怪。 → f84　⑤ ５、……难道是，梦？ → f250"
+   "text": "【▸ 分歧点 f247：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、消灭和室的猫妖怪。 → f84　⑤ ５、……难道是，梦？ → f250】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -14881,7 +14989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s248"
+   "text": "【▸ s248】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14931,7 +15040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f248：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、消灭和室的猫妖怪。 → f84　⑤ ５、在夜晚的街道散步。 → f85　6 ６、……难道是，梦？ → f250"
+   "text": "【▸ 分歧点 f248：① １、街上发生的杀人事件。 → f72　② ２、看到世界终结的幻觉。 → f73　③ ３、忘记了的事。 → f74　④ ４、消灭和室的猫妖怪。 → f84　⑤ ５、在夜晚的街道散步。 → f85　6 ６、……难道是，梦？ → f250】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -14966,7 +15076,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s250"
+   "text": "【▸ s250】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14986,7 +15097,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f250：① １、肯定是爱尔奎特。 → f251　② ２、可能是Ｃｉｅｌ学姐。 → f251　③ ３、大概是秋叶吧。 → f251　④ ４、也许是翡翠。 → f251　⑤ ５、说不定是琥珀。 → f251　6 ６、……大概是我的幻觉吧。 → f256　7 ７、会不会是翡翠和琥珀姐妹。 → f258　8 １、肯定是爱尔奎特。 → f251　9 ２、可能是Ｃｉｅｌ学姐。 → f251　10 ３、大概是秋叶吧。 → f251　11 ４、也许是翡翠。 → f251　12 ５、说不定是琥珀。 → f251　13 ６、会不会是翡翠和琥珀姐妹。 → f258"
+   "text": "【▸ 分歧点 f250：① １、肯定是爱尔奎特。 → f251　② ２、可能是Ｃｉｅｌ学姐。 → f251　③ ３、大概是秋叶吧。 → f251　④ ４、也许是翡翠。 → f251　⑤ ５、说不定是琥珀。 → f251　6 ６、……大概是我的幻觉吧。 → f256　7 ７、会不会是翡翠和琥珀姐妹。 → f258　8 １、肯定是爱尔奎特。 → f251　9 ２、可能是Ｃｉｅｌ学姐。 → f251　10 ３、大概是秋叶吧。 → f251　11 ４、也许是翡翠。 → f251　12 ５、说不定是琥珀。 → f251　13 ６、会不会是翡翠和琥珀姐妹。 → f258】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -15056,7 +15168,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s251"
+   "text": "【▸ s251】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -15106,7 +15219,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s256"
+   "text": "【▸ s256】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -16466,7 +16580,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s258"
+   "text": "【▸ s258】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -16541,7 +16656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s259"
+   "text": "【▸ s259】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -16661,7 +16777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s260"
+   "text": "【▸ s260】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -16726,7 +16843,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f260：① １、在食堂吃饭！ → f27　② ２、去茶道室请学姐分给我！ → f23　③ ３、去中庭节约饮食！ → f28"
+   "text": "【▸ 分歧点 f260：① １、在食堂吃饭！ → f27　② ２、去茶道室请学姐分给我！ → f23　③ ３、去中庭节约饮食！ → f28】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -16746,7 +16864,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s300"
+   "text": "【▸ s300】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -17216,7 +17335,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s301"
+   "text": "【▸ s301】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -17511,7 +17631,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s302"
+   "text": "【▸ s302】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -17601,7 +17722,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s305"
+   "text": "【▸ s305】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -19856,7 +19978,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s306"
+   "text": "【▸ s306】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -20531,7 +20654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s515"
+   "text": "【▸ s515】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -20571,7 +20695,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s516"
+   "text": "【▸ s516】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -20621,7 +20746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s518"
+   "text": "【▸ s518】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -20634,19 +20760,35 @@
    "text": "嗯，自己跟自己这样说，然后奔向课室。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　文化祭・体育祭（1004）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　文化祭・体育祭（1004）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　文化祭・体育祭（1004）"
+   "text": "第三部　文化祭・体育祭（1004）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "1004.txt 文化祭・体育祭ルート。（20 幕 / 1290 段 / 29598 字）"
+   "text": "【1004.txt 文化祭・体育祭ルート。（20 幕 / 1290 段 / 29598 字）】",
+   "anchor": "node-n_00109",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s223"
+   "text": "【▸ s223】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -20796,7 +20938,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f223：① １、蛋糕茶馆「Ｌｏｗ Ｋｉｃｋ」。 → f224　② ２、服装出租屋「Ｍａｒｂｌｅ　Ｐｈａｎｔａｓｍ」。 → f225　③ ３、不思议电影馆「Ｐｌａｎｅｔａｒｉｕｍ」。 → f226"
+   "text": "【▸ 分歧点 f223：① １、蛋糕茶馆「Ｌｏｗ Ｋｉｃｋ」。 → f224　② ２、服装出租屋「Ｍａｒｂｌｅ　Ｐｈａｎｔａｓｍ」。 → f225　③ ３、不思议电影馆「Ｐｌａｎｅｔａｒｉｕｍ」。 → f226】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -20816,7 +20959,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s224"
+   "text": "【▸ s224】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -20996,7 +21140,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s225"
+   "text": "【▸ s225】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -21166,7 +21311,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s226"
+   "text": "【▸ s226】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -21246,7 +21392,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s227"
+   "text": "【▸ s227】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -21396,7 +21543,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f227：① １、四楼、一年级教室。 → f228　② ２、三楼、二年级教室。 → f229　③ ３、二楼、三年级教室。 → f230"
+   "text": "【▸ 分歧点 f227：① １、四楼、一年级教室。 → f228　② ２、三楼、二年级教室。 → f229　③ ３、二楼、三年级教室。 → f230】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -21416,7 +21564,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s228"
+   "text": "【▸ s228】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -21966,7 +22115,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s229"
+   "text": "【▸ s229】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -22631,7 +22781,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s230"
+   "text": "【▸ s230】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -23026,7 +23177,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s231"
+   "text": "【▸ s231】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -23051,7 +23203,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f231：① １、我必须帮忙！ → f232　② ２、我是过路的。 → f241"
+   "text": "【▸ 分歧点 f231：① １、我必须帮忙！ → f232　② ２、我是过路的。 → f241】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -23066,7 +23219,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s234"
+   "text": "【▸ s234】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -23636,7 +23790,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s235"
+   "text": "【▸ s235】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -23901,7 +24056,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s236"
+   "text": "【▸ s236】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -24436,7 +24592,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s237"
+   "text": "【▸ s237】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -24656,7 +24813,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s242　《文化祭－下午～校内徘徊～翡翠爱的梅酸》"
+   "text": "【▸ s242　《文化祭－下午～校内徘徊～翡翠爱的梅酸》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -25561,7 +25719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s243"
+   "text": "【▸ s243】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -25976,7 +26135,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s244"
+   "text": "【▸ s244】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -26301,7 +26461,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s400"
+   "text": "【▸ s400】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -26326,7 +26487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f400：① １、一如往常的上课内容。 → f22　② ２、今天是文化祭！ → f223"
+   "text": "【▸ 分歧点 f400：① １、一如往常的上课内容。 → f22　② ２、今天是文化祭！ → f223】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -26341,7 +26503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s401"
+   "text": "【▸ s401】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -26366,7 +26529,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f401：① １、一如往常的上课内容。 → f22　② ２、今天是文化祭！ → f223　③ ３、……体育祭……是吗？ → f501"
+   "text": "【▸ 分歧点 f401：① １、一如往常的上课内容。 → f22　② ２、今天是文化祭！ → f223　③ ３、……体育祭……是吗？ → f501】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -26386,7 +26550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s402"
+   "text": "【▸ s402】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -26411,7 +26576,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f402：① １、一如往常的上课内容。 → f22　② ２、……体育祭……是吗？ → f501"
+   "text": "【▸ 分歧点 f402：① １、一如往常的上课内容。 → f22　② ２、……体育祭……是吗？ → f501】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -26426,7 +26592,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s501"
+   "text": "【▸ s501】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -27301,7 +27468,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 独立した選択ブロック f232（同名の場面なし）"
+   "text": "【▸ 独立した選択ブロック f232（同名の場面なし）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -27314,19 +27482,35 @@
    "text": "出错了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　平日　屋敷（1005〜1006）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　平日　屋敷（1005〜1006）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　平日　屋敷（1005〜1006）"
+   "text": "第四部　平日　屋敷（1005〜1006）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "平日の屋敷（1005〜1006）。帰宅〜翡翠〜秋葉〜夕食〜夜の茶会。（64 幕 / 3376 段 / 65406 字）"
+   "text": "【平日の屋敷（1005〜1006）。帰宅〜翡翠〜秋葉〜夕食〜夜の茶会。（64 幕 / 3376 段 / 65406 字）】",
+   "anchor": "node-n_00136",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s86"
+   "text": "【▸ s86】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -27366,7 +27550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s88"
+   "text": "【▸ s88】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -27491,7 +27676,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s89"
+   "text": "【▸ s89】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -27706,7 +27892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s91"
+   "text": "【▸ s91】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -27796,7 +27983,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f91：① １、在房间休息很不错……。 → f92　② ２、前往七夜之森。 → f95　③ ３、拜访秋叶的房间。 → f98　④ ４、去帮下翡翠。 → f101　⑤ ５、去看看的琥珀房间。 → f102　6 ６、去中庭晒太阳。 → f103　7 ７、在和室晒太阳。 → f106　8 ８、……已经厌烦宅邸了，我要外出！ → f154"
+   "text": "【▸ 分歧点 f91：① １、在房间休息很不错……。 → f92　② ２、前往七夜之森。 → f95　③ ３、拜访秋叶的房间。 → f98　④ ４、去帮下翡翠。 → f101　⑤ ５、去看看的琥珀房间。 → f102　6 ６、去中庭晒太阳。 → f103　7 ７、在和室晒太阳。 → f106　8 ８、……已经厌烦宅邸了，我要外出！ → f154】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -27841,7 +28029,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s93"
+   "text": "【▸ s93】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -27896,7 +28085,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s94"
+   "text": "【▸ s94】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -28146,7 +28336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s96"
+   "text": "【▸ s96】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -28576,7 +28767,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f96：① １、要抓住机会……！ → f506　② ２、……这种破绽没办法啊――！ → f505"
+   "text": "【▸ 分歧点 f96：① １、要抓住机会……！ → f506　② ２、……这种破绽没办法啊――！ → f505】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -28591,7 +28783,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s97"
+   "text": "【▸ s97】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -28686,7 +28879,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s98"
+   "text": "【▸ s98】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -28796,7 +28990,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f98：① １、打断秋叶的睡觉！ → f100　② ２、……等等，打断她睡觉不好吧。 → f99"
+   "text": "【▸ 分歧点 f98：① １、打断秋叶的睡觉！ → f100　② ２、……等等，打断她睡觉不好吧。 → f99】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -28811,7 +29006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s99"
+   "text": "【▸ s99】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -28851,7 +29047,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s100"
+   "text": "【▸ s100】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -29276,7 +29473,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s101"
+   "text": "【▸ s101】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -29936,7 +30134,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s102"
+   "text": "【▸ s102】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30346,7 +30545,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s105"
+   "text": "【▸ s105】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30521,7 +30721,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s106"
+   "text": "【▸ s106】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30586,7 +30787,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s107"
+   "text": "【▸ s107】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30616,7 +30818,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s108"
+   "text": "【▸ s108】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30681,7 +30884,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s110"
+   "text": "【▸ s110】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30791,7 +30995,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s111"
+   "text": "【▸ s111】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30886,7 +31091,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s112"
+   "text": "【▸ s112】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31011,7 +31217,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s113"
+   "text": "【▸ s113】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31046,7 +31253,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f113：① １、在自己房间睡觉。 → f114　② ２、去拜访秋叶的房间。 → f117　③ ３、去找翡翠。 → f121　④ ４、帮帮琥珀的忙。 → f126　⑤ ５、前往和室。 → f131　6 ６、在槙久房间里会有什么？ → f135"
+   "text": "【▸ 分歧点 f113：① １、在自己房间睡觉。 → f114　② ２、去拜访秋叶的房间。 → f117　③ ３、去找翡翠。 → f121　④ ４、帮帮琥珀的忙。 → f126　⑤ ５、前往和室。 → f131　6 ６、在槙久房间里会有什么？ → f135】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -31081,7 +31289,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s115"
+   "text": "【▸ s115】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31136,7 +31345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s116"
+   "text": "【▸ s116】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31456,7 +31666,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s118"
+   "text": "【▸ s118】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31571,7 +31782,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f118：① １、……算了吧！ → f120　② ２、……果断上？ → f119"
+   "text": "【▸ 分歧点 f118：① １、……算了吧！ → f120　② ２、……果断上？ → f119】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -31586,7 +31798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s119"
+   "text": "【▸ s119】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31626,7 +31839,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s120"
+   "text": "【▸ s120】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32126,7 +32340,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s123"
+   "text": "【▸ s123】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32161,7 +32376,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s124"
+   "text": "【▸ s124】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32581,7 +32797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s126"
+   "text": "【▸ s126】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32721,7 +32938,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s127"
+   "text": "【▸ s127】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32781,7 +32999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s128"
+   "text": "【▸ s128】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32871,7 +33090,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s129"
+   "text": "【▸ s129】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -33086,7 +33306,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s130"
+   "text": "【▸ s130】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -33346,7 +33567,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s132　《宅邸．午后～别屋。白天的翡翠～过往少女的时光～》"
+   "text": "【▸ s132　《宅邸．午后～别屋。白天的翡翠～过往少女的时光～》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -34046,7 +34268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s133　《宅邸．午后～别屋。妹切草预告篇》"
+   "text": "【▸ s133　《宅邸．午后～别屋。妹切草预告篇》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -34396,7 +34619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s135"
+   "text": "【▸ s135】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -34611,7 +34835,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s136"
+   "text": "【▸ s136】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -34711,7 +34936,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s137　《地狱決定、败者的同情。正解由知得留先生来教授！》"
+   "text": "【▸ s137　《地狱決定、败者的同情。正解由知得留先生来教授！》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -35031,7 +35257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s139"
+   "text": "【▸ s139】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -35411,7 +35638,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s140"
+   "text": "【▸ s140】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -35446,7 +35674,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f140：① １、我出去吃！ → f145　② ２、在家中吃饭已经足够了。 → f303"
+   "text": "【▸ 分歧点 f140：① １、我出去吃！ → f145　② ２、在家中吃饭已经足够了。 → f303】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -35461,7 +35690,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s142"
+   "text": "【▸ s142】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -35741,7 +35971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s143"
+   "text": "【▸ s143】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -36026,7 +36257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s144　《宅邸－晚饭３～驱魔师ーＣｉｅｌ》"
+   "text": "【▸ s144　《宅邸－晚饭３～驱魔师ーＣｉｅｌ》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -36696,7 +36928,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s145"
+   "text": "【▸ s145】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -36726,7 +36959,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f145：① １、「美西亚」印度餐厅。 → f146　② ２、移动的中国饭店「ＭＡＲＫ２」。 → f149　③ ３、隔壁的大帝都烤肉。 → f150"
+   "text": "【▸ 分歧点 f145：① １、「美西亚」印度餐厅。 → f146　② ２、移动的中国饭店「ＭＡＲＫ２」。 → f149　③ ３、隔壁的大帝都烤肉。 → f150】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -36746,7 +36980,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s147"
+   "text": "【▸ s147】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -36851,7 +37086,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s148"
+   "text": "【▸ s148】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -36926,7 +37162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s149　《外出吃饭－中华饭店～有彦和向日葵拉面》"
+   "text": "【▸ s149　《外出吃饭－中华饭店～有彦和向日葵拉面》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -37526,7 +37763,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s151"
+   "text": "【▸ s151】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -37861,7 +38099,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s152　《外出吃饭－烤肉～红色的鬼神》"
+   "text": "【▸ s152　《外出吃饭－烤肉～红色的鬼神》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -38166,7 +38405,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s153　《宅邸－中庭～无人的院子》"
+   "text": "【▸ s153　《宅邸－中庭～无人的院子》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -38236,7 +38476,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s253"
+   "text": "【▸ s253】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -38406,7 +38647,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s254"
+   "text": "【▸ s254】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -38631,7 +38873,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s255"
+   "text": "【▸ s255】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -39051,7 +39294,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s303"
+   "text": "【▸ s303】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -39076,7 +39320,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s307"
+   "text": "【▸ s307】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -39796,7 +40041,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f307：① １、……注视我手指上的血。 → f512　② ２、……露出苦恼表情摇头。 → f511"
+   "text": "【▸ 分歧点 f307：① １、……注视我手指上的血。 → f512　② ２、……露出苦恼表情摇头。 → f511】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -39811,7 +40057,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s308　《光之庭院、梦的终结》"
+   "text": "【▸ s308　《光之庭院、梦的终结》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -40651,7 +40898,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s505"
+   "text": "【▸ s505】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -40741,7 +40989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f505：① １、趁着大树倒塌击败他……！ → f508　② ２、……这种破绽没办法啊―――！ → f507"
+   "text": "【▸ 分歧点 f505：① １、趁着大树倒塌击败他……！ → f508　② ２、……这种破绽没办法啊―――！ → f507】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -40756,7 +41005,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s506"
+   "text": "【▸ s506】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -40871,7 +41121,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s507"
+   "text": "【▸ s507】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -40966,7 +41217,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f507：① １、……攻击他的脖子……！ → f510　② ２、……这种程度够了吧―――！ → f509"
+   "text": "【▸ 分歧点 f507：① １、……攻击他的脖子……！ → f510　② ２、……这种程度够了吧―――！ → f509】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -40981,7 +41233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s508"
+   "text": "【▸ s508】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -41106,7 +41359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s509"
+   "text": "【▸ s509】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -41861,7 +42115,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s510"
+   "text": "【▸ s510】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -41986,7 +42241,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s511"
+   "text": "【▸ s511】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -44526,7 +44782,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s512"
+   "text": "【▸ s512】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -44729,19 +44986,35 @@
    "text": "在那里一定有在梦中相遇的所以人等待着，最后在这梦中认识的她的身影―――"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　放課後・外（1007）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　放課後・外（1007）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　放課後・外（1007）"
+   "text": "第五部　放課後・外（1007）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "1007.txt 放課後・外（街・公園・アルクェイドの部屋・シエルの部屋）。（23 幕 / 813 段 / 20077 字）"
+   "text": "【1007.txt 放課後・外（街・公園・アルクェイドの部屋・シエルの部屋）。（23 幕 / 813 段 / 20077 字）】",
+   "anchor": "node-n_00210",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s194"
+   "text": "【▸ s194】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -44756,7 +45029,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f194：① １、爱尔奎特的住所。 → f195　② ２、Ｃｉｅｌ学姐住所。 → f207　③ ３、……走到后巷。 → f219"
+   "text": "【▸ 分歧点 f194：① １、爱尔奎特的住所。 → f195　② ２、Ｃｉｅｌ学姐住所。 → f207　③ ３、……走到后巷。 → f219】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -44776,7 +45050,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s196"
+   "text": "【▸ s196】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -45321,7 +45596,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s197"
+   "text": "【▸ s197】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -45381,7 +45657,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f197：① １、……赶快回家。 → f198　② ２、……调查下床周围！ → f199　③ ３、……衣柜里面有什么呢？ → f200"
+   "text": "【▸ 分歧点 f197：① １、……赶快回家。 → f198　② ２、……调查下床周围！ → f199　③ ３、……衣柜里面有什么呢？ → f200】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -45401,7 +45678,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s198"
+   "text": "【▸ s198】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -45441,7 +45719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s199"
+   "text": "【▸ s199】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -45671,7 +45950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s200"
+   "text": "【▸ s200】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -45866,7 +46146,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s202"
+   "text": "【▸ s202】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -45956,7 +46237,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f202：① １、我想了解一下那只猫的事情。 → f203　② ２、我想询问关于最近发生的事。 → f205　③ ３、我想问问昨天的事。 → f204"
+   "text": "【▸ 分歧点 f202：① １、我想了解一下那只猫的事情。 → f203　② ２、我想询问关于最近发生的事。 → f205　③ ３、我想问问昨天的事。 → f204】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -45976,7 +46258,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s203"
+   "text": "【▸ s203】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -46066,7 +46349,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s204"
+   "text": "【▸ s204】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -46241,7 +46525,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s205"
+   "text": "【▸ s205】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -46351,7 +46636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s206"
+   "text": "【▸ s206】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -46441,7 +46727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f206：① １、我想了解一下那只猫的声音。 → f203　② ２、我想问问昨天的事。 → f204"
+   "text": "【▸ 分歧点 f206：① １、我想了解一下那只猫的声音。 → f203　② ２、我想问问昨天的事。 → f204】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -46456,7 +46743,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s208"
+   "text": "【▸ s208】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -46971,7 +47259,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s209"
+   "text": "【▸ s209】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -47056,7 +47345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f209：① １、……赶快回家。 → f210　② ２、……打扰一下了。 → f211　③ ３、……检查学姐的衣柜！ → f212"
+   "text": "【▸ 分歧点 f209：① １、……赶快回家。 → f210　② ２、……打扰一下了。 → f211　③ ３、……检查学姐的衣柜！ → f212】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -47076,7 +47366,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s210"
+   "text": "【▸ s210】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -47136,7 +47427,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s211"
+   "text": "【▸ s211】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -47481,7 +47773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s212"
+   "text": "【▸ s212】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -47801,7 +48094,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s214"
+   "text": "【▸ s214】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -47946,7 +48240,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f214：① １、……是关于杀人魔的事。 → f215　② ２、……是关于学校的事。 → f216　③ ３、……是关于昨天的事。 → f217"
+   "text": "【▸ 分歧点 f214：① １、……是关于杀人魔的事。 → f215　② ２、……是关于学校的事。 → f216　③ ３、……是关于昨天的事。 → f217】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -47966,7 +48261,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s215"
+   "text": "【▸ s215】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -48116,7 +48412,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s216"
+   "text": "【▸ s216】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -48231,7 +48528,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s217"
+   "text": "【▸ s217】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -48361,7 +48659,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s218　《傍晚－街道～Ｃｉｅｌ学姐的房间～谈话篇》"
+   "text": "【▸ s218　《傍晚－街道～Ｃｉｅｌ学姐的房间～谈话篇》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -48501,7 +48800,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f218：① １、……是关于学校的事。 → f216　② ２、……是关于昨天的事。 → f217"
+   "text": "【▸ 分歧点 f218：① １、……是关于学校的事。 → f216　② ２、……是关于昨天的事。 → f217】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -48516,7 +48816,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s220　《傍晚的街道～胡同背面～镇魂之花》"
+   "text": "【▸ s220　《傍晚的街道～胡同背面～镇魂之花》】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -48626,7 +48927,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s221"
+   "text": "【▸ s221】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -49049,19 +49351,35 @@
    "text": "……真是的。这样一来和那个孩子说话岂不是像在做梦中梦一样了吗。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　休日（1008）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　休日（1008）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　休日（1008）"
+   "text": "第六部　休日（1008）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "1008.txt 休日その１。（35 幕 / 1632 段 / 32595 字）"
+   "text": "【1008.txt 休日その１。（35 幕 / 1632 段 / 32595 字）】",
+   "anchor": "node-n_00240",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s155"
+   "text": "【▸ s155】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -49091,7 +49409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f155：① １、去爱尔奎特家里。 → f157　② ２、去茶馆。 → f160　③ ３、去公园。 → f166　④ ４、去有彦家里。 → f170　⑤ ５、去Ｃｉｅｌ学姐那里。 → f173"
+   "text": "【▸ 分歧点 f155：① １、去爱尔奎特家里。 → f157　② ２、去茶馆。 → f160　③ ３、去公园。 → f166　④ ４、去有彦家里。 → f170　⑤ ５、去Ｃｉｅｌ学姐那里。 → f173】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -49121,7 +49440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s156"
+   "text": "【▸ s156】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -49151,7 +49471,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f156：① １、去爱尔奎特家里。 → f157　② ２、在茶馆等。 → f160　③ ３、去公园。 → f166　④ ４、去有彦家里。 → f170　⑤ ５、去時南医院看看。 → f172　6 ６、去Ｃｉｅｌ学姐那里。 → f173"
+   "text": "【▸ 分歧点 f156：① １、去爱尔奎特家里。 → f157　② ２、在茶馆等。 → f160　③ ３、去公园。 → f166　④ ４、去有彦家里。 → f170　⑤ ５、去時南医院看看。 → f172　6 ６、去Ｃｉｅｌ学姐那里。 → f173】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -49186,7 +49507,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s157"
+   "text": "【▸ s157】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -49206,12 +49528,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f157："
+   "text": "【▸ 分歧点 f157：】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s158"
+   "text": "【▸ s158】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -49586,7 +49910,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f158：① １、算了，堕落就堕落吧！ → f159　② ２、不，还是冷静下来，保持品性！ → f517"
+   "text": "【▸ 分歧点 f158：① １、算了，堕落就堕落吧！ → f159　② ２、不，还是冷静下来，保持品性！ → f517】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -49601,7 +49926,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s159"
+   "text": "【▸ s159】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -50291,7 +50617,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s160"
+   "text": "【▸ s160】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -50301,12 +50628,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f160："
+   "text": "【▸ 分歧点 f160：】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s161"
+   "text": "【▸ s161】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -50796,7 +51125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f161：① １、和小晶告别。 → f162　② ２、和小晶一起吃午饭。 → f163"
+   "text": "【▸ 分歧点 f161：① １、和小晶告别。 → f162　② ２、和小晶一起吃午饭。 → f163】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -50811,7 +51141,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s162"
+   "text": "【▸ s162】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -50876,7 +51207,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s163"
+   "text": "【▸ s163】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -51081,7 +51413,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s164"
+   "text": "【▸ s164】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -51311,7 +51644,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s165"
+   "text": "【▸ s165】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -51641,7 +51975,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s167"
+   "text": "【▸ s167】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -52071,7 +52406,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s168"
+   "text": "【▸ s168】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -52401,7 +52737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s169"
+   "text": "【▸ s169】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -52436,7 +52773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s171"
+   "text": "【▸ s171】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -52991,7 +53329,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s172"
+   "text": "【▸ s172】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -53571,7 +53910,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s173"
+   "text": "【▸ s173】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -53586,12 +53926,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f173："
+   "text": "【▸ 分歧点 f173：】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s174"
+   "text": "【▸ s174】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -53676,7 +54018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f174：① １、对了，不作考试的温习时不行的！ → f175　② ２、考试的温习明天再说吧！ → f176"
+   "text": "【▸ 分歧点 f174：① １、对了，不作考试的温习时不行的！ → f175　② ２、考试的温习明天再说吧！ → f176】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -53691,7 +54034,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s175"
+   "text": "【▸ s175】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -53901,7 +54245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s176"
+   "text": "【▸ s176】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -54506,7 +54851,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f176：① １、……丢下学姐逃跑……。 → f177　② ２、……既然已经来了，那就陪伴到最后吧。 → f178"
+   "text": "【▸ 分歧点 f176：① １、……丢下学姐逃跑……。 → f177　② ２、……既然已经来了，那就陪伴到最后吧。 → f178】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -54521,7 +54867,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s177"
+   "text": "【▸ s177】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -54576,7 +54923,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s178"
+   "text": "【▸ s178】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -55671,7 +56019,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s179"
+   "text": "【▸ s179】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -55811,7 +56160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s180"
+   "text": "【▸ s180】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -55826,7 +56176,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f180：① １、回到宅邸。 → f181　② ２、在留在街上一会。 → f182"
+   "text": "【▸ 分歧点 f180：① １、回到宅邸。 → f181　② ２、在留在街上一会。 → f182】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -55841,7 +56192,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s181"
+   "text": "【▸ s181】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -55866,7 +56218,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s183"
+   "text": "【▸ s183】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -55956,7 +56309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f183：① １、往主干道。 → f186　② ２、去十字路口。 → f190"
+   "text": "【▸ 分歧点 f183：① １、往主干道。 → f186　② ２、去十字路口。 → f190】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -55971,7 +56325,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s184"
+   "text": "【▸ s184】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -56081,7 +56436,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f184：① １、往主干道。 → f186　② ２、去十字路口。 → f190"
+   "text": "【▸ 分歧点 f184：① １、往主干道。 → f186　② ２、去十字路口。 → f190】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -56096,7 +56452,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s185"
+   "text": "【▸ s185】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -56201,7 +56558,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f185：① １、往主干道。 → f186　② ２、去十字路口。 → f190"
+   "text": "【▸ 分歧点 f185：① １、往主干道。 → f186　② ２、去十字路口。 → f190】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -56216,7 +56574,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s187"
+   "text": "【▸ s187】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -56616,7 +56975,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s188"
+   "text": "【▸ s188】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -56941,7 +57301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s189"
+   "text": "【▸ s189】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -56981,7 +57342,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s191"
+   "text": "【▸ s191】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -57391,7 +57753,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s192"
+   "text": "【▸ s192】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -57516,7 +57879,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s193"
+   "text": "【▸ s193】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -57531,7 +57895,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s517"
+   "text": "【▸ s517】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -57594,19 +57959,35 @@
    "text": "我改变了计划，打算在公园中散步，直到午餐时间到来。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　終盤　十夜への扉（1001 の分岐門）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　終盤　十夜への扉（1001 の分岐門）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　終盤　十夜への扉（1001 の分岐門）"
+   "text": "第七部　終盤　十夜への扉（1001 の分岐門）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "一日の門 f403／f404／f405 と、猫の呪いの終わる f519。f405 は「夢の終わり」で、ここから夢十夜の締めへ入る。（4 幕 / 389 段 / 6038 字）"
+   "text": "【一日の門 f403／f404／f405 と、猫の呪いの終わる f519。f405 は「夢の終わり」で、ここから夢十夜の締めへ入る。（4 幕 / 389 段 / 6038 字）】",
+   "anchor": "node-n_00285",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s403"
+   "text": "【▸ s403】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -57901,7 +58282,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s404"
+   "text": "【▸ s404】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -58361,7 +58743,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s405"
+   "text": "【▸ s405】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -58451,7 +58834,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s519"
+   "text": "【▸ s519】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -59569,19 +59953,35 @@
    "text": "总言而之，这样猫的诅咒就消失了吧―――"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　夢十夜（第一夜〜第十夜）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　夢十夜（第一夜〜第十夜）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　夢十夜（第一夜〜第十夜）"
+   "text": "第八部　夢十夜（第一夜〜第十夜）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "夢十夜 第一夜〜第十夜。各夜は gosub *s528〜*s537。第七夜だけ選択（琥珀／翡翠）で s544 と s545 に分かれ、s546 で合流する。（13 幕 / 7502 段 / 163009 字）"
+   "text": "【夢十夜 第一夜〜第十夜。各夜は gosub *s528〜*s537。第七夜だけ選択（琥珀／翡翠）で s544 と s545 に分かれ、s546 で合流する。（13 幕 / 7502 段 / 163009 字）】",
+   "anchor": "node-n_00289",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s528"
+   "text": "【▸ s528】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -61596,7 +61996,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s529"
+   "text": "【▸ s529】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -67431,7 +67832,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s530"
+   "text": "【▸ s530】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -68886,7 +69288,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s531"
+   "text": "【▸ s531】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -72451,7 +72854,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s532"
+   "text": "【▸ s532】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -77311,7 +77715,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s533"
+   "text": "【▸ s533】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -81371,7 +81776,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s534"
+   "text": "【▸ s534】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -81961,7 +82367,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s535"
+   "text": "【▸ s535】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -85056,7 +85463,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s536"
+   "text": "【▸ s536】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -88951,7 +89359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s537"
+   "text": "【▸ s537】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -92921,7 +93330,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s544"
+   "text": "【▸ s544】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -93861,7 +94271,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s545"
+   "text": "【▸ s545】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -95021,7 +95432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s546"
+   "text": "【▸ s546】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -97169,19 +97581,35 @@
    "text": "宛如从天而降的罪孽般铺积于地的，那是，青黄色的Ｔｈａｎｎａｔｏｓ之花――――"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　宵夢月（終幕）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　宵夢月（終幕）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　宵夢月（終幕）"
+   "text": "第九部　宵夢月（終幕）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "宵夢月（*yoiyumetsuki → s543）。ED 画像 ed_n01e、スタッフロール付きの終幕。（1 幕 / 865 段 / 13530 字）"
+   "text": "【宵夢月（*yoiyumetsuki → s543）。ED 画像 ed_n01e、スタッフロール付きの終幕。（1 幕 / 865 段 / 13530 字）】",
+   "anchor": "node-n_00302",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s543"
+   "text": "【▸ s543】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -101509,19 +101937,35 @@
    "text": "「……是的，一定……」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　番外編　黄昏・夏の名残・知得留先生講座」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　番外編　黄昏・夏の名残・知得留先生講座」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　番外編　黄昏・夏の名残・知得留先生講座"
+   "text": "第十部　番外編　黄昏・夏の名残・知得留先生講座",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "番外編。黄昏（*twilight → s520〜s523）、夏の名残 五篇（*summer_* → s538〜s542）、知得留先生講座（*ciel_teacher_* → s524〜s527・s547〜s556）。（23 幕 / 1193 段 / 27079 字）"
+   "text": "【番外編。黄昏（*twilight → s520〜s523）、夏の名残 五篇（*summer_* → s538〜s542）、知得留先生講座（*ciel_teacher_* → s524〜s527・s547〜s556）。（23 幕 / 1193 段 / 27079 字）】",
+   "anchor": "node-n_00303",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s520"
+   "text": "【▸ s520】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -101726,7 +102170,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s521"
+   "text": "【▸ s521】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -102086,7 +102531,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s522"
+   "text": "【▸ s522】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -102206,7 +102652,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s523"
+   "text": "【▸ s523】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -102916,7 +103363,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s524"
+   "text": "【▸ s524】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -103006,7 +103454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s525"
+   "text": "【▸ s525】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -103071,7 +103520,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s526"
+   "text": "【▸ s526】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -103121,7 +103571,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s527"
+   "text": "【▸ s527】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -103186,7 +103637,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s538"
+   "text": "【▸ s538】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -103891,7 +104343,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s539"
+   "text": "【▸ s539】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -104466,7 +104919,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s540"
+   "text": "【▸ s540】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -105216,7 +105670,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s541"
+   "text": "【▸ s541】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -105726,7 +106181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s542"
+   "text": "【▸ s542】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -106356,7 +106812,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s547"
+   "text": "【▸ s547】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -106456,7 +106913,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s548"
+   "text": "【▸ s548】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -106601,7 +107059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s549"
+   "text": "【▸ s549】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -106706,7 +107165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s550"
+   "text": "【▸ s550】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -106841,7 +107301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s551"
+   "text": "【▸ s551】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -106996,7 +107457,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s552"
+   "text": "【▸ s552】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107116,7 +107578,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s553"
+   "text": "【▸ s553】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107196,7 +107659,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s554"
+   "text": "【▸ s554】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107241,7 +107705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s555"
+   "text": "【▸ s555】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107281,7 +107746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ s556"
+   "text": "【▸ s556】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107659,19 +108125,35 @@
    "text": "唰——、爱尔奎特火箭，发射！——」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一部　追加モード　琥珀のクイズ・画廊」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一部　追加モード　琥珀のクイズ・画廊」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一部　追加モード　琥珀のクイズ・画廊"
+   "text": "第十一部　追加モード　琥珀のクイズ・画廊",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "追加モード。琥珀のクイズ三本（f135 → *quiz）と画廊（*gallery／*imagemode）。（33 幕 / 198 段 / 1932 字）"
+   "text": "【追加モード。琥珀のクイズ三本（f135 → *quiz）と画廊（*gallery／*imagemode）。（33 幕 / 198 段 / 1932 字）】",
+   "anchor": "node-n_00326",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1"
+   "text": "【▸ quiz1】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107691,7 +108173,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_1"
+   "text": "【▸ quiz1_1】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107726,7 +108209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_10"
+   "text": "【▸ quiz1_10】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107766,7 +108250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_2"
+   "text": "【▸ quiz1_2】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107806,7 +108291,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_3"
+   "text": "【▸ quiz1_3】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107851,7 +108337,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_4"
+   "text": "【▸ quiz1_4】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107886,7 +108373,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_5"
+   "text": "【▸ quiz1_5】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107926,7 +108414,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_6"
+   "text": "【▸ quiz1_6】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -107966,7 +108455,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_7"
+   "text": "【▸ quiz1_7】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108006,7 +108496,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_8"
+   "text": "【▸ quiz1_8】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108041,7 +108532,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz1_9"
+   "text": "【▸ quiz1_9】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108081,7 +108573,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2"
+   "text": "【▸ quiz2】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108101,7 +108594,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_1"
+   "text": "【▸ quiz2_1】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108136,7 +108630,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_10"
+   "text": "【▸ quiz2_10】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108176,7 +108671,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_2"
+   "text": "【▸ quiz2_2】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108206,7 +108702,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_3"
+   "text": "【▸ quiz2_3】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108241,7 +108738,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_4"
+   "text": "【▸ quiz2_4】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108266,7 +108764,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_5"
+   "text": "【▸ quiz2_5】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108296,7 +108795,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_6"
+   "text": "【▸ quiz2_6】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108331,7 +108831,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_7"
+   "text": "【▸ quiz2_7】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108361,7 +108862,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_8"
+   "text": "【▸ quiz2_8】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108401,7 +108903,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz2_9"
+   "text": "【▸ quiz2_9】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108431,7 +108934,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3"
+   "text": "【▸ quiz3】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108451,7 +108955,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_1"
+   "text": "【▸ quiz3_1】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108491,7 +108996,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_10"
+   "text": "【▸ quiz3_10】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108531,7 +109037,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_2"
+   "text": "【▸ quiz3_2】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108571,7 +109078,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_3"
+   "text": "【▸ quiz3_3】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108601,7 +109109,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_4"
+   "text": "【▸ quiz3_4】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108641,7 +109150,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_5"
+   "text": "【▸ quiz3_5】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108676,7 +109186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_6"
+   "text": "【▸ quiz3_6】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108711,7 +109222,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_7"
+   "text": "【▸ quiz3_7】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108751,7 +109263,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_8"
+   "text": "【▸ quiz3_8】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108791,7 +109304,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ quiz3_9"
+   "text": "【▸ quiz3_9】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108824,19 +109338,35 @@
    "text": "５、百合科"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二部　系统与错误讯息」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二部　系统与错误讯息」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二部　系统与错误讯息"
+   "text": "第十二部　系统与错误讯息",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "起動チェック・エラー・ゲーム終了処理。（5 幕 / 8 段 / 74 字）"
+   "text": "【起動チェック・エラー・ゲーム終了処理。（5 幕 / 8 段 / 74 字）】",
+   "anchor": "node-n_00359",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ endofplay"
+   "text": "【▸ endofplay】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108846,7 +109376,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ imagemode_guest"
+   "text": "【▸ imagemode_guest】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108861,7 +109392,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ imagemode_post"
+   "text": "【▸ imagemode_post】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108876,7 +109408,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ skid"
+   "text": "【▸ skid】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108886,7 +109419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ start"
+   "text": "【▸ start】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -108897,8 +109431,1863 @@
    "kind": "text",
    "speaker": "",
    "text": "请下载最新版本。"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：cel_e04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cel_e04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cel_e04.jpg",
+   "asset_id": "cel_e04",
+   "group_id": "cel_e04",
+   "caption": "cel_e04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：cmo_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_01.jpg",
+   "asset_id": "cmo_01",
+   "group_id": "cmo_01",
+   "caption": "cmo_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：cmo_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_02.jpg",
+   "asset_id": "cmo_02",
+   "group_id": "cmo_02",
+   "caption": "cmo_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：cmo_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_03.jpg",
+   "asset_id": "cmo_03",
+   "group_id": "cmo_03",
+   "caption": "cmo_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：cmo_04a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_04a.jpg",
+   "asset_id": "cmo_04a",
+   "group_id": "cmo_04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_04b.jpg",
+   "asset_id": "cmo_04b",
+   "group_id": "cmo_04",
+   "caption": "差分 2/2：cmo_04b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：cmo_05（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_05.jpg",
+   "asset_id": "cmo_05",
+   "group_id": "cmo_05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_05b.jpg",
+   "asset_id": "cmo_05b",
+   "group_id": "cmo_05",
+   "caption": "差分 2/2：cmo_05b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：cmo_06（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_06.jpg",
+   "asset_id": "cmo_06",
+   "group_id": "cmo_06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_06b.jpg",
+   "asset_id": "cmo_06b",
+   "group_id": "cmo_06",
+   "caption": "差分 2/2：cmo_06b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：cmo_07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_07.jpg",
+   "asset_id": "cmo_07",
+   "group_id": "cmo_07",
+   "caption": "cmo_07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：cmo_08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_08.jpg",
+   "asset_id": "cmo_08",
+   "group_id": "cmo_08",
+   "caption": "cmo_08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：cmo_09（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_09.jpg",
+   "asset_id": "cmo_09",
+   "group_id": "cmo_09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_09b.jpg",
+   "asset_id": "cmo_09b",
+   "group_id": "cmo_09",
+   "caption": "差分 2/2：cmo_09b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：cmo_10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_10.jpg",
+   "asset_id": "cmo_10",
+   "group_id": "cmo_10",
+   "caption": "cmo_10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：cmo_11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_11.jpg",
+   "asset_id": "cmo_11",
+   "group_id": "cmo_11",
+   "caption": "cmo_11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：cmo_12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_12.jpg",
+   "asset_id": "cmo_12",
+   "group_id": "cmo_12",
+   "caption": "cmo_12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：cmo_13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_13.jpg",
+   "asset_id": "cmo_13",
+   "group_id": "cmo_13",
+   "caption": "cmo_13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：cmo_14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_14.jpg",
+   "asset_id": "cmo_14",
+   "group_id": "cmo_14",
+   "caption": "cmo_14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：cmo_15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_15.jpg",
+   "asset_id": "cmo_15",
+   "group_id": "cmo_15",
+   "caption": "cmo_15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：cmo_16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_16.jpg",
+   "asset_id": "cmo_16",
+   "group_id": "cmo_16",
+   "caption": "cmo_16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：cmo_17】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_17.jpg",
+   "asset_id": "cmo_17",
+   "group_id": "cmo_17",
+   "caption": "cmo_17"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：cmo_18】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_18.jpg",
+   "asset_id": "cmo_18",
+   "group_id": "cmo_18",
+   "caption": "cmo_18"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：cmo_19】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_19.jpg",
+   "asset_id": "cmo_19",
+   "group_id": "cmo_19",
+   "caption": "cmo_19"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：cmo_20】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cmo_20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/cmo_20.jpg",
+   "asset_id": "cmo_20",
+   "group_id": "cmo_20",
+   "caption": "cmo_20"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：ren_e01（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e01.jpg",
+   "asset_id": "ren_e01",
+   "group_id": "ren_e01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e01b.jpg",
+   "asset_id": "ren_e01b",
+   "group_id": "ren_e01",
+   "caption": "差分 2/3：ren_e01b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e01z.jpg",
+   "asset_id": "ren_e01z",
+   "group_id": "ren_e01",
+   "caption": "差分 3/3：ren_e01z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：ren_e02a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e02a.jpg",
+   "asset_id": "ren_e02a",
+   "group_id": "ren_e02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e02b.jpg",
+   "asset_id": "ren_e02b",
+   "group_id": "ren_e02",
+   "caption": "差分 2/2：ren_e02b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：ren_e03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e03.jpg",
+   "asset_id": "ren_e03",
+   "group_id": "ren_e03",
+   "caption": "ren_e03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：ren_e04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e04.jpg",
+   "asset_id": "ren_e04",
+   "group_id": "ren_e04",
+   "caption": "ren_e04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：ren_e05（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e05.jpg",
+   "asset_id": "ren_e05",
+   "group_id": "ren_e05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e05z.jpg",
+   "asset_id": "ren_e05z",
+   "group_id": "ren_e05",
+   "caption": "差分 2/2：ren_e05z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：ren_e06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e06.jpg",
+   "asset_id": "ren_e06",
+   "group_id": "ren_e06",
+   "caption": "ren_e06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：ren_e07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e07.jpg",
+   "asset_id": "ren_e07",
+   "group_id": "ren_e07",
+   "caption": "ren_e07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：ren_e08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e08.jpg",
+   "asset_id": "ren_e08",
+   "group_id": "ren_e08",
+   "caption": "ren_e08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：ren_e09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e09.jpg",
+   "asset_id": "ren_e09",
+   "group_id": "ren_e09",
+   "caption": "ren_e09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：ren_e10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_e10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_e10.jpg",
+   "asset_id": "ren_e10",
+   "group_id": "ren_e10",
+   "caption": "ren_e10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：ren_h01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h01.jpg",
+   "asset_id": "ren_h01",
+   "group_id": "ren_h01",
+   "caption": "ren_h01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：ren_h02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h02.jpg",
+   "asset_id": "ren_h02",
+   "group_id": "ren_h02",
+   "caption": "ren_h02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：ren_h03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h03.jpg",
+   "asset_id": "ren_h03",
+   "group_id": "ren_h03",
+   "caption": "ren_h03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：ren_h04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h04.jpg",
+   "asset_id": "ren_h04",
+   "group_id": "ren_h04",
+   "caption": "ren_h04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：ren_h05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h05.jpg",
+   "asset_id": "ren_h05",
+   "group_id": "ren_h05",
+   "caption": "ren_h05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：ren_h06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h06.jpg",
+   "asset_id": "ren_h06",
+   "group_id": "ren_h06",
+   "caption": "ren_h06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：ren_h07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h07.jpg",
+   "asset_id": "ren_h07",
+   "group_id": "ren_h07",
+   "caption": "ren_h07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：ren_h08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h08.jpg",
+   "asset_id": "ren_h08",
+   "group_id": "ren_h08",
+   "caption": "ren_h08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：ren_h09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ren_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/ren_h09.jpg",
+   "asset_id": "ren_h09",
+   "group_id": "ren_h09",
+   "caption": "ren_h09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：yume_e01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e01.jpg",
+   "asset_id": "yume_e01",
+   "group_id": "yume_e01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e01z.jpg",
+   "asset_id": "yume_e01z",
+   "group_id": "yume_e01",
+   "caption": "差分 2/2：yume_e01z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：yume_e02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e02.jpg",
+   "asset_id": "yume_e02",
+   "group_id": "yume_e02",
+   "caption": "yume_e02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：yume_e03（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e03.jpg",
+   "asset_id": "yume_e03",
+   "group_id": "yume_e03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e03z.jpg",
+   "asset_id": "yume_e03z",
+   "group_id": "yume_e03",
+   "caption": "差分 2/2：yume_e03z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：yume_e04（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e04.jpg",
+   "asset_id": "yume_e04",
+   "group_id": "yume_e04",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e04b.jpg",
+   "asset_id": "yume_e04b",
+   "group_id": "yume_e04",
+   "caption": "差分 2/3：yume_e04b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e04z.jpg",
+   "asset_id": "yume_e04z",
+   "group_id": "yume_e04",
+   "caption": "差分 3/3：yume_e04z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：yume_e05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e05.jpg",
+   "asset_id": "yume_e05",
+   "group_id": "yume_e05",
+   "caption": "yume_e05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：yume_e06a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e06a.jpg",
+   "asset_id": "yume_e06a",
+   "group_id": "yume_e06",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e06b.jpg",
+   "asset_id": "yume_e06b",
+   "group_id": "yume_e06",
+   "caption": "差分 2/3：yume_e06b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e06z.jpg",
+   "asset_id": "yume_e06z",
+   "group_id": "yume_e06",
+   "caption": "差分 3/3：yume_e06z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：yume_e07a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e07a.jpg",
+   "asset_id": "yume_e07a",
+   "group_id": "yume_e07",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e07b.jpg",
+   "asset_id": "yume_e07b",
+   "group_id": "yume_e07",
+   "caption": "差分 2/3：yume_e07b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e07c.jpg",
+   "asset_id": "yume_e07c",
+   "group_id": "yume_e07",
+   "caption": "差分 3/3：yume_e07c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：yume_e08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e08.jpg",
+   "asset_id": "yume_e08",
+   "group_id": "yume_e08",
+   "caption": "yume_e08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：yume_e09a（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e09a.jpg",
+   "asset_id": "yume_e09a",
+   "group_id": "yume_e09",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e09b.jpg",
+   "asset_id": "yume_e09b",
+   "group_id": "yume_e09",
+   "caption": "差分 2/3：yume_e09b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e09c.jpg",
+   "asset_id": "yume_e09c",
+   "group_id": "yume_e09",
+   "caption": "差分 3/3：yume_e09c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：yume_e10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e10.jpg",
+   "asset_id": "yume_e10",
+   "group_id": "yume_e10",
+   "caption": "yume_e10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：yume_e11a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e11a.jpg",
+   "asset_id": "yume_e11a",
+   "group_id": "yume_e11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e11b.jpg",
+   "asset_id": "yume_e11b",
+   "group_id": "yume_e11",
+   "caption": "差分 2/2：yume_e11b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：yume_e12（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e12.jpg",
+   "asset_id": "yume_e12",
+   "group_id": "yume_e12",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e12a.jpg",
+   "asset_id": "yume_e12a",
+   "group_id": "yume_e12",
+   "caption": "差分 2/3：yume_e12a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e12b.jpg",
+   "asset_id": "yume_e12b",
+   "group_id": "yume_e12",
+   "caption": "差分 3/3：yume_e12b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：yume_e13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e13.jpg",
+   "asset_id": "yume_e13",
+   "group_id": "yume_e13",
+   "caption": "yume_e13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：yume_e14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e14.jpg",
+   "asset_id": "yume_e14",
+   "group_id": "yume_e14",
+   "caption": "yume_e14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：yume_e15a（共 5 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e15a.jpg",
+   "asset_id": "yume_e15a",
+   "group_id": "yume_e15",
+   "caption": "差分 1/5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e15b.jpg",
+   "asset_id": "yume_e15b",
+   "group_id": "yume_e15",
+   "caption": "差分 2/5：yume_e15b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e15c.jpg",
+   "asset_id": "yume_e15c",
+   "group_id": "yume_e15",
+   "caption": "差分 3/5：yume_e15c"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e15d.jpg",
+   "asset_id": "yume_e15d",
+   "group_id": "yume_e15",
+   "caption": "差分 4/5：yume_e15d"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e15e.jpg",
+   "asset_id": "yume_e15e",
+   "group_id": "yume_e15",
+   "caption": "差分 5/5：yume_e15e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：yume_e16（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e16.jpg",
+   "asset_id": "yume_e16",
+   "group_id": "yume_e16",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e16b.jpg",
+   "asset_id": "yume_e16b",
+   "group_id": "yume_e16",
+   "caption": "差分 2/3：yume_e16b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e16z.jpg",
+   "asset_id": "yume_e16z",
+   "group_id": "yume_e16",
+   "caption": "差分 3/3：yume_e16z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：yume_e17（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e17.jpg",
+   "asset_id": "yume_e17",
+   "group_id": "yume_e17",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e17a.jpg",
+   "asset_id": "yume_e17a",
+   "group_id": "yume_e17",
+   "caption": "差分 2/4：yume_e17a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e17b.jpg",
+   "asset_id": "yume_e17b",
+   "group_id": "yume_e17",
+   "caption": "差分 3/4：yume_e17b"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e17z.jpg",
+   "asset_id": "yume_e17z",
+   "group_id": "yume_e17",
+   "caption": "差分 4/4：yume_e17z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：yume_e18a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e18a.jpg",
+   "asset_id": "yume_e18a",
+   "group_id": "yume_e18",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e18b.jpg",
+   "asset_id": "yume_e18b",
+   "group_id": "yume_e18",
+   "caption": "差分 2/2：yume_e18b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：yume_e19（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e19",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e19.jpg",
+   "asset_id": "yume_e19",
+   "group_id": "yume_e19",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e19z.jpg",
+   "asset_id": "yume_e19z",
+   "group_id": "yume_e19",
+   "caption": "差分 2/2：yume_e19z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：yume_e20】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_e20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_e20.jpg",
+   "asset_id": "yume_e20",
+   "group_id": "yume_e20",
+   "caption": "yume_e20"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：yume_h01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h01.jpg",
+   "asset_id": "yume_h01",
+   "group_id": "yume_h01",
+   "caption": "yume_h01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：yume_h02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h02.jpg",
+   "asset_id": "yume_h02",
+   "group_id": "yume_h02",
+   "caption": "yume_h02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：yume_h03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h03.jpg",
+   "asset_id": "yume_h03",
+   "group_id": "yume_h03",
+   "caption": "yume_h03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：yume_h04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h04.jpg",
+   "asset_id": "yume_h04",
+   "group_id": "yume_h04",
+   "caption": "yume_h04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：yume_h05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h05.jpg",
+   "asset_id": "yume_h05",
+   "group_id": "yume_h05",
+   "caption": "yume_h05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：yume_h06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h06.jpg",
+   "asset_id": "yume_h06",
+   "group_id": "yume_h06",
+   "caption": "yume_h06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：yume_h07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h07.jpg",
+   "asset_id": "yume_h07",
+   "group_id": "yume_h07",
+   "caption": "yume_h07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：yume_h08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h08.jpg",
+   "asset_id": "yume_h08",
+   "group_id": "yume_h08",
+   "caption": "yume_h08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：yume_h09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yume_h09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/060-Kagetsu Tohya/yume_h09.jpg",
+   "asset_id": "yume_h09",
+   "group_id": "yume_h09",
+   "caption": "yume_h09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "月姫 歌月十夜 Kagetsu Tohya（结构重排本）"
+ "title": "月姫 歌月十夜 Kagetsu Tohya（结构重排本）",
+ "cover": "data/cg_assets/060-Kagetsu Tohya/cover.jpg"
 }

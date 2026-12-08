@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　プロローグ（共通序章・７月１９日〜２１日）"
+   "text": "第一部　プロローグ（共通序章・７月１９日〜２１日）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ プロローグ　７月１９日　〔00-プロローグ.ks〕"
+   "text": "【▸ プロローグ　７月１９日　〔00-プロローグ.ks〕】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -226,7 +229,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ プロローグ　７月１９日　〔00-プロローグ.ks〕（続）"
+   "text": "【▸ プロローグ　７月１９日　〔00-プロローグ.ks〕（続）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1246,7 +1250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 00-プロローグ２.ks　（バナー 0719-04）"
+   "text": "【▸ 00-プロローグ２.ks　（バナー 0719-04）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6741,7 +6746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ プロローグ　７月２０日　〔00-プロローグ３.ks〕"
+   "text": "【▸ プロローグ　７月２０日　〔00-プロローグ３.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9416,7 +9422,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ プロローグ　７月２１日　〔00-プロローグ４.ks〕"
+   "text": "【▸ プロローグ　７月２１日　〔00-プロローグ４.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15891,7 +15898,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 00-プロローグ５.ks　（バナー 0719-30）"
+   "text": "【▸ 00-プロローグ５.ks　（バナー 0719-30）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17261,7 +17269,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 00-プロローグ６.ks　（バナー 0719-32）"
+   "text": "【▸ 00-プロローグ６.ks　（バナー 0719-32）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28986,7 +28995,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ プロローグ　７月２０日　〔00-プロローグ６.ks〕"
+   "text": "【▸ プロローグ　７月２０日　〔00-プロローグ６.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30306,7 +30316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２０日　サクラ１日目　〔00-プロローグ７.ks〕"
+   "text": "【▸ ７月２０日　サクラ１日目　〔00-プロローグ７.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -31609,14 +31620,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　サクラ（７月２０日〜２６日）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　サクラ（７月２０日〜２６日）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　サクラ（７月２０日〜２６日）"
+   "text": "第二部　サクラ（７月２０日〜２６日）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２０日　サクラ１日目　〔01-サクラ.ks〕"
+   "text": "【▸ ７月２０日　サクラ１日目　〔01-サクラ.ks〕】",
+   "anchor": "node-n_00011",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43561,7 +43587,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２１日　サクラ２日目　〔01-サクラ.ks〕"
+   "text": "【▸ ７月２１日　サクラ２日目　〔01-サクラ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50901,7 +50928,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２２日　サクラ３日目　〔01-サクラ.ks〕"
+   "text": "【▸ ７月２２日　サクラ３日目　〔01-サクラ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57901,7 +57929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２３日　サクラ４日目　〔01-サクラ２.ks〕"
+   "text": "【▸ ７月２３日　サクラ４日目　〔01-サクラ２.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60146,7 +60175,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２４日　サクラ５日目　〔01-サクラ２.ks〕"
+   "text": "【▸ ７月２４日　サクラ５日目　〔01-サクラ２.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65741,7 +65771,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２５日　サクラ６日目　〔01-サクラ２.ks〕"
+   "text": "【▸ ７月２５日　サクラ６日目　〔01-サクラ２.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69541,7 +69572,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２６日　サクラ７日目　〔01-サクラ２.ks〕"
+   "text": "【▸ ７月２６日　サクラ７日目　〔01-サクラ２.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -74336,7 +74368,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 特典なし版　01-サクラ特典なし.ks　（本編と重なる代替版）"
+   "text": "【※ 特典なし版　01-サクラ特典なし.ks　（本編と重なる代替版）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75529,14 +75562,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　コトハ（７月２７日〜８月２日）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　コトハ（７月２７日〜８月２日）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　コトハ（７月２７日〜８月２日）"
+   "text": "第三部　コトハ（７月２７日〜８月２日）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２７日　コトハ１日目　〔02-コトハ.ks〕"
+   "text": "【▸ ７月２７日　コトハ１日目　〔02-コトハ.ks〕】",
+   "anchor": "node-n_00020",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -83146,7 +83194,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２８日　コトハ２日目　〔02-コトハ.ks〕"
+   "text": "【▸ ７月２８日　コトハ２日目　〔02-コトハ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85881,7 +85930,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月２９日　コトハ３日目　〔02-コトハ.ks〕"
+   "text": "【▸ ７月２９日　コトハ３日目　〔02-コトハ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88121,7 +88171,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月３０日　コトハ４日目　〔02-コトハ.ks〕"
+   "text": "【▸ ７月３０日　コトハ４日目　〔02-コトハ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90666,7 +90717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ７月３１日　コトハ５日目　〔02-コトハ.ks〕"
+   "text": "【▸ ７月３１日　コトハ５日目　〔02-コトハ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93866,7 +93918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１日　コトハ６日目　〔02-コトハ.ks〕"
+   "text": "【▸ ８月１日　コトハ６日目　〔02-コトハ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96551,7 +96604,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２日　コトハ７日目　〔02-コトハ.ks〕"
+   "text": "【▸ ８月２日　コトハ７日目　〔02-コトハ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102021,7 +102075,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 特典なし版　02-コトハ特典なし.ks　（本編と重なる代替版）"
+   "text": "【※ 特典なし版　02-コトハ特典なし.ks　（本編と重なる代替版）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102329,14 +102384,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　マリ（８月３日〜９日）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　マリ（８月３日〜９日）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　マリ（８月３日〜９日）"
+   "text": "第四部　マリ（８月３日〜９日）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月３日　マリ１日目　〔03-マリ.ks〕"
+   "text": "【▸ ８月３日　マリ１日目　〔03-マリ.ks〕】",
+   "anchor": "node-n_00029",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -106451,7 +106521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月４日　マリ２日目　〔03-マリ.ks〕"
+   "text": "【▸ ８月４日　マリ２日目　〔03-マリ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107976,7 +108047,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 魔法使いマリー　紫戦（紫戦.ks・`[call]` の位置に挿入）"
+   "text": "【◆ 魔法使いマリー　紫戦（紫戦.ks・`[call]` の位置に挿入）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109606,7 +109678,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月５日　マリ３日目　〔03-マリ.ks〕"
+   "text": "【▸ ８月５日　マリ３日目　〔03-マリ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111251,7 +111324,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 魔法使いマリー　紀伊国屋戦（紀伊国屋戦.ks・`[call]` の位置に挿入）"
+   "text": "【◆ 魔法使いマリー　紀伊国屋戦（紀伊国屋戦.ks・`[call]` の位置に挿入）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111486,7 +111560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月５日　マリ３日目　〔03-マリ.ks〕（続）"
+   "text": "【▸ ８月５日　マリ３日目　〔03-マリ.ks〕（続）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112631,7 +112706,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月６日　マリ４日目　〔03-マリ.ks〕"
+   "text": "【▸ ８月６日　マリ４日目　〔03-マリ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113116,7 +113192,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 魔法使いマリー　みつき戦（みつき戦.ks・`[call]` の位置に挿入）"
+   "text": "【◆ 魔法使いマリー　みつき戦（みつき戦.ks・`[call]` の位置に挿入）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -114161,7 +114238,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月７日　マリ５日目　〔03-マリ.ks〕"
+   "text": "【▸ ８月７日　マリ５日目　〔03-マリ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114741,7 +114819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 魔法使いマリー　シズク戦（シズク戦.ks・`[call]` の位置に挿入）"
+   "text": "【◆ 魔法使いマリー　シズク戦（シズク戦.ks・`[call]` の位置に挿入）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -115606,7 +115685,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月８日　マリ６日目　〔03-マリ.ks〕"
+   "text": "【▸ ８月８日　マリ６日目　〔03-マリ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115881,7 +115961,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 魔法使いマリー　デビルロボ戦（デビルロボ戦.ks・`[call]` の位置に挿入）"
+   "text": "【◆ 魔法使いマリー　デビルロボ戦（デビルロボ戦.ks・`[call]` の位置に挿入）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117696,7 +117777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月９日　マリ７日目　〔03-マリ.ks〕"
+   "text": "【▸ ８月９日　マリ７日目　〔03-マリ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119081,7 +119163,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 魔法使いマリー　魔王戦（魔王戦.ks・`[call]` の位置に挿入）"
+   "text": "【◆ 魔法使いマリー　魔王戦（魔王戦.ks・`[call]` の位置に挿入）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -119541,7 +119624,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月９日　マリ７日目　〔03-マリ.ks〕（続）"
+   "text": "【▸ ８月９日　マリ７日目　〔03-マリ.ks〕（続）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119741,7 +119825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03-マリ２.ks　（バナー 0809-07）"
+   "text": "【▸ 03-マリ２.ks　（バナー 0809-07）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121271,7 +121356,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 特典なし版　03-マリ特典なし.ks　（本編と重なる代替版）"
+   "text": "【※ 特典なし版　03-マリ特典なし.ks　（本編と重なる代替版）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121914,14 +122000,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　イチル（８月１０日〜１６日）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　イチル（８月１０日〜１６日）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　イチル（８月１０日〜１６日）"
+   "text": "第五部　イチル（８月１０日〜１６日）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１０日　イチル１日目　〔04-イチル.ks〕"
+   "text": "【▸ ８月１０日　イチル１日目　〔04-イチル.ks〕】",
+   "anchor": "node-n_00047",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125106,7 +125207,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１１日　イチル２日目　〔04-イチル.ks〕"
+   "text": "【▸ ８月１１日　イチル２日目　〔04-イチル.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -127401,7 +127503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１２日　イチル３日目　〔04-イチル.ks〕"
+   "text": "【▸ ８月１２日　イチル３日目　〔04-イチル.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128691,7 +128794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１３日　イチル４日目　〔04-イチル.ks〕"
+   "text": "【▸ ８月１３日　イチル４日目　〔04-イチル.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130166,7 +130270,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１４日　イチル５日目　〔04-イチル.ks〕"
+   "text": "【▸ ８月１４日　イチル５日目　〔04-イチル.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132176,7 +132281,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１５日　イチル６日目　〔04-イチル.ks〕"
+   "text": "【▸ ８月１５日　イチル６日目　〔04-イチル.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134336,7 +134442,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１６日　イチル７日目　〔04-イチル.ks〕"
+   "text": "【▸ ８月１６日　イチル７日目　〔04-イチル.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138561,7 +138668,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 特典なし版　04-イチル特典なし.ks　（本編と重なる代替版）"
+   "text": "【※ 特典なし版　04-イチル特典なし.ks　（本編と重なる代替版）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138669,14 +138777,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　シズク（８月１７日〜２３日）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　シズク（８月１７日〜２３日）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　シズク（８月１７日〜２３日）"
+   "text": "第六部　シズク（８月１７日〜２３日）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１７日　シズク１日目　〔05-シズク.ks〕"
+   "text": "【▸ ８月１７日　シズク１日目　〔05-シズク.ks〕】",
+   "anchor": "node-n_00056",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140891,7 +141014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１８日　シズク２日目　〔05-シズク.ks〕"
+   "text": "【▸ ８月１８日　シズク２日目　〔05-シズク.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142721,7 +142845,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月１９日　シズク３日目　〔05-シズク.ks〕"
+   "text": "【▸ ８月１９日　シズク３日目　〔05-シズク.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144396,7 +144521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２０日　シズク４日目　〔05-シズク.ks〕"
+   "text": "【▸ ８月２０日　シズク４日目　〔05-シズク.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146376,7 +146502,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ※８月２１日（推定・スクリプトに日付なし）　シズク５日目　〔05-シズク.ks〕"
+   "text": "【▸ ※８月２１日（推定・スクリプトに日付なし）　シズク５日目　〔05-シズク.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147596,7 +147723,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２２日　シズク６日目　〔05-シズク.ks〕"
+   "text": "【▸ ８月２２日　シズク６日目　〔05-シズク.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148871,7 +148999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２３日　シズク７日目　〔05-シズク.ks〕"
+   "text": "【▸ ８月２３日　シズク７日目　〔05-シズク.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -152931,7 +153060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 特典なし版　05-シズク特典なし.ks　（本編と重なる代替版）"
+   "text": "【※ 特典なし版　05-シズク特典なし.ks　（本編と重なる代替版）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153539,14 +153669,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　ネネ（８月２４日〜３０日）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　ネネ（８月２４日〜３０日）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　ネネ（８月２４日〜３０日）"
+   "text": "第七部　ネネ（８月２４日〜３０日）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２４日　ネネ１日目　〔06-ネネ.ks〕"
+   "text": "【▸ ８月２４日　ネネ１日目　〔06-ネネ.ks〕】",
+   "anchor": "node-n_00065",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -157891,7 +158036,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２５日　ネネ２日目　〔06-ネネ.ks〕"
+   "text": "【▸ ８月２５日　ネネ２日目　〔06-ネネ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160196,7 +160342,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ※８月２６日（推定・スクリプトに日付なし）　ネネ３日目　〔06-ネネ.ks〕"
+   "text": "【▸ ※８月２６日（推定・スクリプトに日付なし）　ネネ３日目　〔06-ネネ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -162721,7 +162868,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２７日　ネネ４日目　〔06-ネネ.ks〕"
+   "text": "【▸ ８月２７日　ネネ４日目　〔06-ネネ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164676,7 +164824,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２８日　ネネ５日目　〔06-ネネ.ks〕"
+   "text": "【▸ ８月２８日　ネネ５日目　〔06-ネネ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167441,7 +167590,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月２９日　ネネ６日目　〔06-ネネ.ks〕"
+   "text": "【▸ ８月２９日　ネネ６日目　〔06-ネネ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169371,7 +169521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月３０日　ネネ７日目　〔06-ネネ.ks〕"
+   "text": "【▸ ８月３０日　ネネ７日目　〔06-ネネ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -173129,14 +173280,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　千夜子（８月３０日〜９月１日）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　千夜子（８月３０日〜９月１日）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　千夜子（８月３０日〜９月１日）"
+   "text": "第八部　千夜子（８月３０日〜９月１日）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月３０日　千夜子０日目　〔07-千夜子.ks〕"
+   "text": "【▸ ８月３０日　千夜子０日目　〔07-千夜子.ks〕】",
+   "anchor": "node-n_00073",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -174446,7 +174612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 07-千夜子２.ks　（バナー 0831-01）"
+   "text": "【▸ 07-千夜子２.ks　（バナー 0831-01）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -175241,7 +175408,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８月３１日　千夜子１日目　〔07-千夜子２.ks〕"
+   "text": "【▸ ８月３１日　千夜子１日目　〔07-千夜子２.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -175736,7 +175904,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 07-千夜子３.ks　（バナー 0831-02）"
+   "text": "【▸ 07-千夜子３.ks　（バナー 0831-02）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -181021,7 +181190,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ９月１日　千夜子２日目　〔07-千夜子３.ks〕"
+   "text": "【▸ ９月１日　千夜子２日目　〔07-千夜子３.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -181786,7 +181956,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 特典なし版　07-千夜子特典なし.ks　（本編と重なる代替版）"
+   "text": "【※ 特典なし版　07-千夜子特典なし.ks　（本編と重なる代替版）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -181909,14 +182080,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　零（二千四年・二千七年・二千十一年／エピローグ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　零（二千四年・二千七年・二千十一年／エピローグ）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　零（二千四年・二千七年・二千十一年／エピローグ）"
+   "text": "第九部　零（二千四年・二千七年・二千十一年／エピローグ）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 零　〔08-ゼロ.ks〕"
+   "text": "【▸ 零　〔08-ゼロ.ks〕】",
+   "anchor": "node-n_00080",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -187671,7 +187857,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 零　千夜子・２００７　〔08-ゼロ.ks〕"
+   "text": "【▸ 零　千夜子・２００７　〔08-ゼロ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -188881,7 +189068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 零　千夜子・２００４　〔08-ゼロ.ks〕"
+   "text": "【▸ 零　千夜子・２００４　〔08-ゼロ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -192756,7 +192944,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ エピローグ　〔08-ゼロ.ks〕"
+   "text": "【▸ エピローグ　〔08-ゼロ.ks〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -194049,14 +194238,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附録　戦闘スクリプト（マリ線の戦闘が呼ぶ共有部品）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附録　戦闘スクリプト（マリ線の戦闘が呼ぶ共有部品）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附録　戦闘スクリプト（マリ線の戦闘が呼ぶ共有部品）"
+   "text": "附録　戦闘スクリプト（マリ線の戦闘が呼ぶ共有部品）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 戦闘.ks"
+   "text": "【▸ 戦闘.ks】",
+   "anchor": "node-n_00085",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -194241,7 +194445,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 戦闘2.ks　（バナー・見出しともに無し）"
+   "text": "【▸ 戦闘2.ks　（バナー・見出しともに無し）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -194426,7 +194631,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ test.ks　（バナー・見出しともに無し）"
+   "text": "【▸ test.ks　（バナー・見出しともに無し）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -194567,8 +194773,4923 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：02c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-02c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/02c.jpg",
+   "asset_id": "02c",
+   "group_id": "02c",
+   "caption": "02c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：02d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-02d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/02d.jpg",
+   "asset_id": "02d",
+   "group_id": "02d",
+   "caption": "02d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：02e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-02e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/02e.jpg",
+   "asset_id": "02e",
+   "group_id": "02e",
+   "caption": "02e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：02f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-02f",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/02f.jpg",
+   "asset_id": "02f",
+   "group_id": "02f",
+   "caption": "02f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：02g】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-02g",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/02g.jpg",
+   "asset_id": "02g",
+   "group_id": "02g",
+   "caption": "02g"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：03a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03a.jpg",
+   "asset_id": "03a",
+   "group_id": "03a",
+   "caption": "03a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：03b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03b.jpg",
+   "asset_id": "03b",
+   "group_id": "03b",
+   "caption": "03b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：03c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03c.jpg",
+   "asset_id": "03c",
+   "group_id": "03c",
+   "caption": "03c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：03d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03d.jpg",
+   "asset_id": "03d",
+   "group_id": "03d",
+   "caption": "03d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：03e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03e.jpg",
+   "asset_id": "03e",
+   "group_id": "03e",
+   "caption": "03e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：03f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03f",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03f.jpg",
+   "asset_id": "03f",
+   "group_id": "03f",
+   "caption": "03f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：03g】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03g",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03g.jpg",
+   "asset_id": "03g",
+   "group_id": "03g",
+   "caption": "03g"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：03h】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03h",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03h.jpg",
+   "asset_id": "03h",
+   "group_id": "03h",
+   "caption": "03h"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：03z】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-03z",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/03z.jpg",
+   "asset_id": "03z",
+   "group_id": "03z",
+   "caption": "03z"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04.jpg",
+   "asset_id": "04",
+   "group_id": "04",
+   "caption": "04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：04_2a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04_2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04_2a.jpg",
+   "asset_id": "04_2a",
+   "group_id": "04_2",
+   "caption": "04_2a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：04_3a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04_3",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04_3a.jpg",
+   "asset_id": "04_3a",
+   "group_id": "04_3",
+   "caption": "04_3a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：04_4a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04_4",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04_4a.jpg",
+   "asset_id": "04_4a",
+   "group_id": "04_4",
+   "caption": "04_4a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：04b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04b.jpg",
+   "asset_id": "04b",
+   "group_id": "04b",
+   "caption": "04b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：04c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04c.jpg",
+   "asset_id": "04c",
+   "group_id": "04c",
+   "caption": "04c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：04d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04d.jpg",
+   "asset_id": "04d",
+   "group_id": "04d",
+   "caption": "04d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：04e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04e.jpg",
+   "asset_id": "04e",
+   "group_id": "04e",
+   "caption": "04e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：04f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04f",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04f.jpg",
+   "asset_id": "04f",
+   "group_id": "04f",
+   "caption": "04f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：04g】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04g",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04g.jpg",
+   "asset_id": "04g",
+   "group_id": "04g",
+   "caption": "04g"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：04h】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04h",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04h.jpg",
+   "asset_id": "04h",
+   "group_id": "04h",
+   "caption": "04h"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：04i】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04i",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04i.jpg",
+   "asset_id": "04i",
+   "group_id": "04i",
+   "caption": "04i"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：04j】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04j",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04j.jpg",
+   "asset_id": "04j",
+   "group_id": "04j",
+   "caption": "04j"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：04k】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-04k",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/04k.jpg",
+   "asset_id": "04k",
+   "group_id": "04k",
+   "caption": "04k"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05.jpg",
+   "asset_id": "05",
+   "group_id": "05",
+   "caption": "05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：0501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/0501.jpg",
+   "asset_id": "0501",
+   "group_id": "0501",
+   "caption": "0501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：0502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/0502.jpg",
+   "asset_id": "0502",
+   "group_id": "0502",
+   "caption": "0502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：05a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05a.jpg",
+   "asset_id": "05a",
+   "group_id": "05a",
+   "caption": "05a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：05b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05b.jpg",
+   "asset_id": "05b",
+   "group_id": "05b",
+   "caption": "05b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：05c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05c.jpg",
+   "asset_id": "05c",
+   "group_id": "05c",
+   "caption": "05c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：05d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05d.jpg",
+   "asset_id": "05d",
+   "group_id": "05d",
+   "caption": "05d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：05e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05e.jpg",
+   "asset_id": "05e",
+   "group_id": "05e",
+   "caption": "05e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：05f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05f",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05f.jpg",
+   "asset_id": "05f",
+   "group_id": "05f",
+   "caption": "05f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：05h】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05h",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05h.jpg",
+   "asset_id": "05h",
+   "group_id": "05h",
+   "caption": "05h"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：05i】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-05i",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/05i.jpg",
+   "asset_id": "05i",
+   "group_id": "05i",
+   "caption": "05i"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：0613】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0613",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/0613.jpg",
+   "asset_id": "0613",
+   "group_id": "0613",
+   "caption": "0613"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：0614】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0614",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/0614.jpg",
+   "asset_id": "0614",
+   "group_id": "0614",
+   "caption": "0614"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：0615】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0615",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/0615.jpg",
+   "asset_id": "0615",
+   "group_id": "0615",
+   "caption": "0615"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：0620】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0620",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/0620.jpg",
+   "asset_id": "0620",
+   "group_id": "0620",
+   "caption": "0620"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：0621】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0621",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/0621.jpg",
+   "asset_id": "0621",
+   "group_id": "0621",
+   "caption": "0621"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：06a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06a.jpg",
+   "asset_id": "06a",
+   "group_id": "06a",
+   "caption": "06a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：06b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06b.jpg",
+   "asset_id": "06b",
+   "group_id": "06b",
+   "caption": "06b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：06c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06c.jpg",
+   "asset_id": "06c",
+   "group_id": "06c",
+   "caption": "06c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：06d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06d.jpg",
+   "asset_id": "06d",
+   "group_id": "06d",
+   "caption": "06d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：06e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06e.jpg",
+   "asset_id": "06e",
+   "group_id": "06e",
+   "caption": "06e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：06f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06f",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06f.jpg",
+   "asset_id": "06f",
+   "group_id": "06f",
+   "caption": "06f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：06g】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06g",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06g.jpg",
+   "asset_id": "06g",
+   "group_id": "06g",
+   "caption": "06g"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：06h】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06h",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06h.jpg",
+   "asset_id": "06h",
+   "group_id": "06h",
+   "caption": "06h"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：06i】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06i",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06i.jpg",
+   "asset_id": "06i",
+   "group_id": "06i",
+   "caption": "06i"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：06j】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-06j",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/06j.jpg",
+   "asset_id": "06j",
+   "group_id": "06j",
+   "caption": "06j"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/08.jpg",
+   "asset_id": "08",
+   "group_id": "08",
+   "caption": "08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：08a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-08a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/08a.jpg",
+   "asset_id": "08a",
+   "group_id": "08a",
+   "caption": "08a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：08b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-08b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/08b.jpg",
+   "asset_id": "08b",
+   "group_id": "08b",
+   "caption": "08b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：08c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-08c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/08c.jpg",
+   "asset_id": "08c",
+   "group_id": "08c",
+   "caption": "08c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：08d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-08d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/08d.jpg",
+   "asset_id": "08d",
+   "group_id": "08d",
+   "caption": "08d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：08e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-08e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/08e.jpg",
+   "asset_id": "08e",
+   "group_id": "08e",
+   "caption": "08e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：1001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1001.jpg",
+   "asset_id": "1001",
+   "group_id": "1001",
+   "caption": "1001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：1002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1002.jpg",
+   "asset_id": "1002",
+   "group_id": "1002",
+   "caption": "1002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：1003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1003.jpg",
+   "asset_id": "1003",
+   "group_id": "1003",
+   "caption": "1003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：1004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1004.jpg",
+   "asset_id": "1004",
+   "group_id": "1004",
+   "caption": "1004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：1005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1005.jpg",
+   "asset_id": "1005",
+   "group_id": "1005",
+   "caption": "1005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：1007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1007.jpg",
+   "asset_id": "1007",
+   "group_id": "1007",
+   "caption": "1007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：1008】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1008.jpg",
+   "asset_id": "1008",
+   "group_id": "1008",
+   "caption": "1008"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：1009】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1009.jpg",
+   "asset_id": "1009",
+   "group_id": "1009",
+   "caption": "1009"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：1010】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1010.jpg",
+   "asset_id": "1010",
+   "group_id": "1010",
+   "caption": "1010"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：1011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1011.jpg",
+   "asset_id": "1011",
+   "group_id": "1011",
+   "caption": "1011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：1012】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1012.jpg",
+   "asset_id": "1012",
+   "group_id": "1012",
+   "caption": "1012"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：1013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1013.jpg",
+   "asset_id": "1013",
+   "group_id": "1013",
+   "caption": "1013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：1014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1014.jpg",
+   "asset_id": "1014",
+   "group_id": "1014",
+   "caption": "1014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：1015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1015.jpg",
+   "asset_id": "1015",
+   "group_id": "1015",
+   "caption": "1015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：1101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1101.jpg",
+   "asset_id": "1101",
+   "group_id": "1101",
+   "caption": "1101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：1102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1102.jpg",
+   "asset_id": "1102",
+   "group_id": "1102",
+   "caption": "1102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：1103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1103.jpg",
+   "asset_id": "1103",
+   "group_id": "1103",
+   "caption": "1103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：1104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1104.jpg",
+   "asset_id": "1104",
+   "group_id": "1104",
+   "caption": "1104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：1105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1105.jpg",
+   "asset_id": "1105",
+   "group_id": "1105",
+   "caption": "1105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：1201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1201.jpg",
+   "asset_id": "1201",
+   "group_id": "1201",
+   "caption": "1201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：1202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1202.jpg",
+   "asset_id": "1202",
+   "group_id": "1202",
+   "caption": "1202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：1203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1203.jpg",
+   "asset_id": "1203",
+   "group_id": "1203",
+   "caption": "1203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：1204】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1204",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1204.jpg",
+   "asset_id": "1204",
+   "group_id": "1204",
+   "caption": "1204"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：1205】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1205",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1205.jpg",
+   "asset_id": "1205",
+   "group_id": "1205",
+   "caption": "1205"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：1206】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1206",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1206.jpg",
+   "asset_id": "1206",
+   "group_id": "1206",
+   "caption": "1206"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：1207】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1207",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1207.jpg",
+   "asset_id": "1207",
+   "group_id": "1207",
+   "caption": "1207"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：1208】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1208",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1208.jpg",
+   "asset_id": "1208",
+   "group_id": "1208",
+   "caption": "1208"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：1209】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1209",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1209.jpg",
+   "asset_id": "1209",
+   "group_id": "1209",
+   "caption": "1209"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：1210】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1210",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1210.jpg",
+   "asset_id": "1210",
+   "group_id": "1210",
+   "caption": "1210"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：1211】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1211",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1211.jpg",
+   "asset_id": "1211",
+   "group_id": "1211",
+   "caption": "1211"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：1212】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1212",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1212.jpg",
+   "asset_id": "1212",
+   "group_id": "1212",
+   "caption": "1212"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：1213】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1213",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1213.jpg",
+   "asset_id": "1213",
+   "group_id": "1213",
+   "caption": "1213"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：1214】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1214",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1214.jpg",
+   "asset_id": "1214",
+   "group_id": "1214",
+   "caption": "1214"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：1215】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1215",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1215.jpg",
+   "asset_id": "1215",
+   "group_id": "1215",
+   "caption": "1215"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：1216】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1216",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1216.jpg",
+   "asset_id": "1216",
+   "group_id": "1216",
+   "caption": "1216"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：1217】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1217",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1217.jpg",
+   "asset_id": "1217",
+   "group_id": "1217",
+   "caption": "1217"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：1218】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1218",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1218.jpg",
+   "asset_id": "1218",
+   "group_id": "1218",
+   "caption": "1218"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：1219】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1219",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1219.jpg",
+   "asset_id": "1219",
+   "group_id": "1219",
+   "caption": "1219"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：1220】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1220",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1220.jpg",
+   "asset_id": "1220",
+   "group_id": "1220",
+   "caption": "1220"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：1221】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1221",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1221.jpg",
+   "asset_id": "1221",
+   "group_id": "1221",
+   "caption": "1221"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：1222】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1222",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1222.jpg",
+   "asset_id": "1222",
+   "group_id": "1222",
+   "caption": "1222"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：1301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1301.jpg",
+   "asset_id": "1301",
+   "group_id": "1301",
+   "caption": "1301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：1302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1302.jpg",
+   "asset_id": "1302",
+   "group_id": "1302",
+   "caption": "1302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：1303】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1303",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1303.jpg",
+   "asset_id": "1303",
+   "group_id": "1303",
+   "caption": "1303"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：1304】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1304",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1304.jpg",
+   "asset_id": "1304",
+   "group_id": "1304",
+   "caption": "1304"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：1305】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1305",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1305.jpg",
+   "asset_id": "1305",
+   "group_id": "1305",
+   "caption": "1305"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：1306】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1306",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1306.jpg",
+   "asset_id": "1306",
+   "group_id": "1306",
+   "caption": "1306"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：1401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1401.jpg",
+   "asset_id": "1401",
+   "group_id": "1401",
+   "caption": "1401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：1402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1402.jpg",
+   "asset_id": "1402",
+   "group_id": "1402",
+   "caption": "1402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：1403】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1403",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1403.jpg",
+   "asset_id": "1403",
+   "group_id": "1403",
+   "caption": "1403"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：1501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1501.jpg",
+   "asset_id": "1501",
+   "group_id": "1501",
+   "caption": "1501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：1502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1502.jpg",
+   "asset_id": "1502",
+   "group_id": "1502",
+   "caption": "1502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：1503】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1503",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1503.jpg",
+   "asset_id": "1503",
+   "group_id": "1503",
+   "caption": "1503"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：1504】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1504",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1504.jpg",
+   "asset_id": "1504",
+   "group_id": "1504",
+   "caption": "1504"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：1505】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1505",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1505.jpg",
+   "asset_id": "1505",
+   "group_id": "1505",
+   "caption": "1505"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：1506】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1506",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1506.jpg",
+   "asset_id": "1506",
+   "group_id": "1506",
+   "caption": "1506"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：1507】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1507",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1507.jpg",
+   "asset_id": "1507",
+   "group_id": "1507",
+   "caption": "1507"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：1508】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1508",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1508.jpg",
+   "asset_id": "1508",
+   "group_id": "1508",
+   "caption": "1508"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：1509】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1509",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1509.jpg",
+   "asset_id": "1509",
+   "group_id": "1509",
+   "caption": "1509"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：1510】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1510",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1510.jpg",
+   "asset_id": "1510",
+   "group_id": "1510",
+   "caption": "1510"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：1511】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1511",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1511.jpg",
+   "asset_id": "1511",
+   "group_id": "1511",
+   "caption": "1511"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：1513】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1513",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1513.jpg",
+   "asset_id": "1513",
+   "group_id": "1513",
+   "caption": "1513"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：1514】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1514",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1514.jpg",
+   "asset_id": "1514",
+   "group_id": "1514",
+   "caption": "1514"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：1515】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1515",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1515.jpg",
+   "asset_id": "1515",
+   "group_id": "1515",
+   "caption": "1515"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：1516】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1516",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1516.jpg",
+   "asset_id": "1516",
+   "group_id": "1516",
+   "caption": "1516"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：1517】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1517",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1517.jpg",
+   "asset_id": "1517",
+   "group_id": "1517",
+   "caption": "1517"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：1518】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1518",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1518.jpg",
+   "asset_id": "1518",
+   "group_id": "1518",
+   "caption": "1518"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：1519】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1519",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1519.jpg",
+   "asset_id": "1519",
+   "group_id": "1519",
+   "caption": "1519"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：1520】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1520",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1520.jpg",
+   "asset_id": "1520",
+   "group_id": "1520",
+   "caption": "1520"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：1521】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1521",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1521.jpg",
+   "asset_id": "1521",
+   "group_id": "1521",
+   "caption": "1521"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：1601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1601.jpg",
+   "asset_id": "1601",
+   "group_id": "1601",
+   "caption": "1601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：1602】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1602",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1602.jpg",
+   "asset_id": "1602",
+   "group_id": "1602",
+   "caption": "1602"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：1603】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1603",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1603.jpg",
+   "asset_id": "1603",
+   "group_id": "1603",
+   "caption": "1603"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：1701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1701.jpg",
+   "asset_id": "1701",
+   "group_id": "1701",
+   "caption": "1701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：1702】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1702",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1702.jpg",
+   "asset_id": "1702",
+   "group_id": "1702",
+   "caption": "1702"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：1705】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1705",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1705.jpg",
+   "asset_id": "1705",
+   "group_id": "1705",
+   "caption": "1705"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：1706】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1706",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1706.jpg",
+   "asset_id": "1706",
+   "group_id": "1706",
+   "caption": "1706"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：1707】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1707",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1707.jpg",
+   "asset_id": "1707",
+   "group_id": "1707",
+   "caption": "1707"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：1801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1801.jpg",
+   "asset_id": "1801",
+   "group_id": "1801",
+   "caption": "1801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：1802】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1802",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1802.jpg",
+   "asset_id": "1802",
+   "group_id": "1802",
+   "caption": "1802"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：1810】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1810",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1810.jpg",
+   "asset_id": "1810",
+   "group_id": "1810",
+   "caption": "1810"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：1811】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1811",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1811.jpg",
+   "asset_id": "1811",
+   "group_id": "1811",
+   "caption": "1811"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：1820】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1820",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1820.jpg",
+   "asset_id": "1820",
+   "group_id": "1820",
+   "caption": "1820"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：1901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1901.jpg",
+   "asset_id": "1901",
+   "group_id": "1901",
+   "caption": "1901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：1902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1902.jpg",
+   "asset_id": "1902",
+   "group_id": "1902",
+   "caption": "1902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：1903】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1903",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1903.jpg",
+   "asset_id": "1903",
+   "group_id": "1903",
+   "caption": "1903"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：1904】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1904",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1904.jpg",
+   "asset_id": "1904",
+   "group_id": "1904",
+   "caption": "1904"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：1905】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1905",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/1905.jpg",
+   "asset_id": "1905",
+   "group_id": "1905",
+   "caption": "1905"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：2001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2001.jpg",
+   "asset_id": "2001",
+   "group_id": "2001",
+   "caption": "2001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：2010】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2010.jpg",
+   "asset_id": "2010",
+   "group_id": "2010",
+   "caption": "2010"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：2011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2011.jpg",
+   "asset_id": "2011",
+   "group_id": "2011",
+   "caption": "2011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：2012】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2012.jpg",
+   "asset_id": "2012",
+   "group_id": "2012",
+   "caption": "2012"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：2013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2013.jpg",
+   "asset_id": "2013",
+   "group_id": "2013",
+   "caption": "2013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：2020】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2020",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2020.jpg",
+   "asset_id": "2020",
+   "group_id": "2020",
+   "caption": "2020"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：2021】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2021.jpg",
+   "asset_id": "2021",
+   "group_id": "2021",
+   "caption": "2021"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：2022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2022.jpg",
+   "asset_id": "2022",
+   "group_id": "2022",
+   "caption": "2022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：2023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2023.jpg",
+   "asset_id": "2023",
+   "group_id": "2023",
+   "caption": "2023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：2024】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2024",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2024.jpg",
+   "asset_id": "2024",
+   "group_id": "2024",
+   "caption": "2024"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：2101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2101.jpg",
+   "asset_id": "2101",
+   "group_id": "2101",
+   "caption": "2101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：2102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2102.jpg",
+   "asset_id": "2102",
+   "group_id": "2102",
+   "caption": "2102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：2103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2103.jpg",
+   "asset_id": "2103",
+   "group_id": "2103",
+   "caption": "2103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：2201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2201.jpg",
+   "asset_id": "2201",
+   "group_id": "2201",
+   "caption": "2201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：2202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2202.jpg",
+   "asset_id": "2202",
+   "group_id": "2202",
+   "caption": "2202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：2203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2203.jpg",
+   "asset_id": "2203",
+   "group_id": "2203",
+   "caption": "2203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：2204】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2204",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2204.jpg",
+   "asset_id": "2204",
+   "group_id": "2204",
+   "caption": "2204"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：2206】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2206",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2206.jpg",
+   "asset_id": "2206",
+   "group_id": "2206",
+   "caption": "2206"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：2209】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2209",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2209.jpg",
+   "asset_id": "2209",
+   "group_id": "2209",
+   "caption": "2209"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：2210】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2210",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2210.jpg",
+   "asset_id": "2210",
+   "group_id": "2210",
+   "caption": "2210"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：2301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2301.jpg",
+   "asset_id": "2301",
+   "group_id": "2301",
+   "caption": "2301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：2302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2302.jpg",
+   "asset_id": "2302",
+   "group_id": "2302",
+   "caption": "2302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：2303】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2303",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2303.jpg",
+   "asset_id": "2303",
+   "group_id": "2303",
+   "caption": "2303"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：2304】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2304",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2304.jpg",
+   "asset_id": "2304",
+   "group_id": "2304",
+   "caption": "2304"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：2401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2401.jpg",
+   "asset_id": "2401",
+   "group_id": "2401",
+   "caption": "2401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：2402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2402.jpg",
+   "asset_id": "2402",
+   "group_id": "2402",
+   "caption": "2402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：2403】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2403",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2403.jpg",
+   "asset_id": "2403",
+   "group_id": "2403",
+   "caption": "2403"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：2405】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2405",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2405.jpg",
+   "asset_id": "2405",
+   "group_id": "2405",
+   "caption": "2405"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：2406】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2406",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2406.jpg",
+   "asset_id": "2406",
+   "group_id": "2406",
+   "caption": "2406"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：2407】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2407",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2407.jpg",
+   "asset_id": "2407",
+   "group_id": "2407",
+   "caption": "2407"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 179：2408】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2408",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2408.jpg",
+   "asset_id": "2408",
+   "group_id": "2408",
+   "caption": "2408"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 180：2409】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2409",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2409.jpg",
+   "asset_id": "2409",
+   "group_id": "2409",
+   "caption": "2409"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 181：2410】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2410",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2410.jpg",
+   "asset_id": "2410",
+   "group_id": "2410",
+   "caption": "2410"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 182：2411】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2411",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2411.jpg",
+   "asset_id": "2411",
+   "group_id": "2411",
+   "caption": "2411"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 183：2412】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2412",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2412.jpg",
+   "asset_id": "2412",
+   "group_id": "2412",
+   "caption": "2412"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 184：2413】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2413",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2413.jpg",
+   "asset_id": "2413",
+   "group_id": "2413",
+   "caption": "2413"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 185：2414】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2414",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2414.jpg",
+   "asset_id": "2414",
+   "group_id": "2414",
+   "caption": "2414"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 186：2415】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2415",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2415.jpg",
+   "asset_id": "2415",
+   "group_id": "2415",
+   "caption": "2415"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 187：2416】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2416",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2416.jpg",
+   "asset_id": "2416",
+   "group_id": "2416",
+   "caption": "2416"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 188：2417】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2417",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2417.jpg",
+   "asset_id": "2417",
+   "group_id": "2417",
+   "caption": "2417"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 189：2418】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2418",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2418.jpg",
+   "asset_id": "2418",
+   "group_id": "2418",
+   "caption": "2418"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 190：2419】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2419",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2419.jpg",
+   "asset_id": "2419",
+   "group_id": "2419",
+   "caption": "2419"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 191：2501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2501.jpg",
+   "asset_id": "2501",
+   "group_id": "2501",
+   "caption": "2501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 192：2502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2502.jpg",
+   "asset_id": "2502",
+   "group_id": "2502",
+   "caption": "2502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 193：2503】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2503",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2503.jpg",
+   "asset_id": "2503",
+   "group_id": "2503",
+   "caption": "2503"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 194：2504】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2504",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2504.jpg",
+   "asset_id": "2504",
+   "group_id": "2504",
+   "caption": "2504"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 195：2505】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2505",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2505.jpg",
+   "asset_id": "2505",
+   "group_id": "2505",
+   "caption": "2505"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 196：2506】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2506",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2506.jpg",
+   "asset_id": "2506",
+   "group_id": "2506",
+   "caption": "2506"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 197：2507】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2507",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2507.jpg",
+   "asset_id": "2507",
+   "group_id": "2507",
+   "caption": "2507"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 198：2508】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2508",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2508.jpg",
+   "asset_id": "2508",
+   "group_id": "2508",
+   "caption": "2508"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 199：2509】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2509",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2509.jpg",
+   "asset_id": "2509",
+   "group_id": "2509",
+   "caption": "2509"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 200：2601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2601.jpg",
+   "asset_id": "2601",
+   "group_id": "2601",
+   "caption": "2601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 201：2701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2701.jpg",
+   "asset_id": "2701",
+   "group_id": "2701",
+   "caption": "2701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 202：2702】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2702",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2702.jpg",
+   "asset_id": "2702",
+   "group_id": "2702",
+   "caption": "2702"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 203：2703】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2703",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2703.jpg",
+   "asset_id": "2703",
+   "group_id": "2703",
+   "caption": "2703"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 204：2704】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2704",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2704.jpg",
+   "asset_id": "2704",
+   "group_id": "2704",
+   "caption": "2704"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 205：2730】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2730",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2730.jpg",
+   "asset_id": "2730",
+   "group_id": "2730",
+   "caption": "2730"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 206：2731】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2731",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2731.jpg",
+   "asset_id": "2731",
+   "group_id": "2731",
+   "caption": "2731"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 207：2801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2801.jpg",
+   "asset_id": "2801",
+   "group_id": "2801",
+   "caption": "2801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 208：2802】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2802",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2802.jpg",
+   "asset_id": "2802",
+   "group_id": "2802",
+   "caption": "2802"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 209：2803】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2803",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2803.jpg",
+   "asset_id": "2803",
+   "group_id": "2803",
+   "caption": "2803"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 210：2804】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2804",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2804.jpg",
+   "asset_id": "2804",
+   "group_id": "2804",
+   "caption": "2804"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 15 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 211：2901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2901.jpg",
+   "asset_id": "2901",
+   "group_id": "2901",
+   "caption": "2901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 212：2902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2902.jpg",
+   "asset_id": "2902",
+   "group_id": "2902",
+   "caption": "2902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 213：2903】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2903",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2903.jpg",
+   "asset_id": "2903",
+   "group_id": "2903",
+   "caption": "2903"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 214：2904】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2904",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2904.jpg",
+   "asset_id": "2904",
+   "group_id": "2904",
+   "caption": "2904"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 215：2905】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2905",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2905.jpg",
+   "asset_id": "2905",
+   "group_id": "2905",
+   "caption": "2905"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 216：2910】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2910",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/2910.jpg",
+   "asset_id": "2910",
+   "group_id": "2910",
+   "caption": "2910"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 217：3001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/3001.jpg",
+   "asset_id": "3001",
+   "group_id": "3001",
+   "caption": "3001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 218：3002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/3002.jpg",
+   "asset_id": "3002",
+   "group_id": "3002",
+   "caption": "3002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 219：3003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/095-Seven Days/3003.jpg",
+   "asset_id": "3003",
+   "group_id": "3003",
+   "caption": "3003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "Seven Days（七日間×ルート 重排）"
+ "title": "Seven Days（七日間×ルート 重排）",
+ "cover": "data/cg_assets/095-Seven Days/cover.jpg"
 }

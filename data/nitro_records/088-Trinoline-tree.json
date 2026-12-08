@@ -21,22 +21,27 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通线（K00–K16）"
+   "text": "第一部　共通线（K00–K16）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "共通 18 幕 / 4380 段 / 247114 字：K00 → K16，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。"
+   "text": "【共通 18 幕 / 4380 段 / 247114 字：K00 → K16，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：K00 是共通线首幕（A50／B50／C50 三个 `.set route=1/2/3` 的 stub 只把它各自接到 A00／B00／C01，本作没有任何 .sc 以 .chain 指向它们，启动由 .sc 层之外决定）。K16 播 op.avi 并置 K16_CLEAR，.chain K51。"
+   "text": "【▸ 入口：K00 是共通线首幕（A50／B50／C50 三个 `.set route=1/2/3` 的 stub 只把它各自接到 A00／B00／C01，本作没有任何 .sc 以 .chain 指向它们，启动由 .sc 层之外决定）。K16 播 op.avi 并置 K16_CLEAR，.chain K51。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　K00（50 段）"
+   "text": "【第 1 幕　K00（50 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -291,7 +296,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　K01（539 段）"
+   "text": "【第 2 幕　K01（539 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2991,7 +2997,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　K02（248 段）"
+   "text": "【第 3 幕　K02（248 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4236,7 +4243,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　K03（309 段）"
+   "text": "【第 4 幕　K03（309 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5786,7 +5794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　K04（345 段）"
+   "text": "【第 5 幕　K04（345 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7516,7 +7525,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　K05（221 段）"
+   "text": "【第 6 幕　K05（221 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8626,7 +8636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　K06（242 段）"
+   "text": "【第 7 幕　K06（242 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9841,7 +9852,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　K07（323 段）"
+   "text": "【第 8 幕　K07（323 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11461,7 +11473,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　K08（207 段）"
+   "text": "【第 9 幕　K08（207 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12501,7 +12514,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 幕　K09_PRE（115 段）　· 先于 K09 播放（#include）　· 无上游连接"
+   "text": "【第 10 幕　K09_PRE（115 段）　· 先于 K09 播放（#include）　· 无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13081,7 +13095,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 幕　K09（40 段）　· 菜单分歧"
+   "text": "【第 11 幕　K09（40 段）　· 菜单分歧】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13286,12 +13301,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 K09（共通线中途，仅当 B／C 已通关时出现）：① Hear Sara's thoughts → .chain K09_2 → 第三部 沙羅线 A00　② Stay true to my feelings（或 BC_CLEAR=0 时强制）→ .chain K10 → 继续共通线"
+   "text": "【▸ 分歧点 K09（共通线中途，仅当 B／C 已通关时出现）：① Hear Sara's thoughts → .chain K09_2 → 第三部 沙羅线 A00　② Stay true to my feelings（或 BC_CLEAR=0 时强制）→ .chain K10 → 继续共通线】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 幕　K10（212 段）"
+   "text": "【第 12 幕　K10（212 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14356,7 +14373,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 幕　K11（250 段）"
+   "text": "【第 13 幕　K11（250 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15611,7 +15629,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 幕　K12_STEAM（309 段）"
+   "text": "【第 14 幕　K12_STEAM（309 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17161,7 +17180,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 幕　K13_STEAM（221 段）"
+   "text": "【第 15 幕　K13_STEAM（221 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18271,7 +18291,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 幕　K14（205 段）"
+   "text": "【第 16 幕　K14（205 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19301,7 +19322,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 幕　K15_STEAM（141 段）"
+   "text": "【第 17 幕　K15_STEAM（141 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20011,7 +20033,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 幕　K16（403 段）　· OP op.avi　· 通关标记 K16_CLEAR"
+   "text": "【第 18 幕　K16（403 段）　· OP op.avi　· 通关标记 K16_CLEAR】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22029,24 +22052,41 @@
    "text": "I looked up to the sky and gently, quietly closed my eyes."
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　共通线后篇・新循环（K50–K55）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　共通线后篇・新循环（K50–K55）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　共通线后篇・新循环（K50–K55）"
+   "text": "第二部　共通线后篇・新循环（K50–K55）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "共通后篇 6 幕 / 860 段 / 51843 字：K50 → K55_PRE，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。"
+   "text": "【共通后篇 6 幕 / 860 段 / 51843 字：K50 → K55_PRE，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。】",
+   "anchor": "node-n_00019",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本段为 B／C 两条线共用的后篇：K16 之后 .chain 进来，K50 是另一个无上游连接的入口（正文是「…that ending had summoned forth a new beginning」的回顾 + 新循环开场，与 K61 有 31/41 句重合），两者都 .chain K51。"
+   "text": "【▸ 本段为 B／C 两条线共用的后篇：K16 之后 .chain 进来，K50 是另一个无上游连接的入口（正文是「…that ending had summoned forth a new beginning」的回顾 + 新循环开场，与 K61 有 31/41 句重合），两者都 .chain K51。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　K50（67 段）　· 无上游连接"
+   "text": "【第 1 幕　K50（67 段）　· 无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22386,7 +22426,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　K51（222 段）"
+   "text": "【第 2 幕　K51（222 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23501,7 +23542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　K52（328 段）"
+   "text": "【第 3 幕　K52（328 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25146,7 +25188,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　K53（117 段）"
+   "text": "【第 4 幕　K53（117 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25736,7 +25779,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　K54（117 段）"
+   "text": "【第 5 幕　K54（117 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26326,7 +26370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　K55_PRE（9 段）"
+   "text": "【第 6 幕　K55_PRE（9 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26376,27 +26421,45 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 K55：共通线后篇在此分入两条女主角线。脚本判定顺序 ALL_CLEAR→label0／BC_CLEAR→label0（出菜单）／B_CLEAR→label2／C_CLEAR→label1；label1 置 route=2 后 #include K55_B 并 .chain B00（第四部 白音线），label2 置 route=3 后 #include K55_C 并 .chain C01（第五部 結衣线）。K55 本身无正文。"
+   "text": "【▸ 分歧点 K55：共通线后篇在此分入两条女主角线。脚本判定顺序 ALL_CLEAR→label0／BC_CLEAR→label0（出菜单）／B_CLEAR→label2／C_CLEAR→label1；label1 置 route=2 后 #include K55_B 并 .chain B00（第四部 白音线），label2 置 route=3 后 #include K55_C 并 .chain C01（第五部 結衣线）。K55 本身无正文。】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　沙羅线（A00–A17）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　沙羅线（A00–A17）」",
+     "target": "part-part_003"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　沙羅线（A00–A17）"
+   "text": "第三部　沙羅线（A00–A17）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "沙羅 21 幕 / 5849 段 / 311314 字：K09_2 → A17，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。"
+   "text": "【沙羅 21 幕 / 5849 段 / 311314 字：K09_2 → A17，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。】",
+   "anchor": "node-n_00026",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：共通线 K09 的菜单「Hear Sara's thoughts」→ .chain K09_2 → A00。A18 无正文，只播 ep_sara 并置 A18_CLEAR／A_CLEAR／ALL_CLEAR。"
+   "text": "【▸ 入口：共通线 K09 的菜单「Hear Sara's thoughts」→ .chain K09_2 → A00。A18 无正文，只播 ep_sara 并置 A18_CLEAR／A_CLEAR／ALL_CLEAR。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　K09_2（36 段）"
+   "text": "【第 1 幕　K09_2（36 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26581,7 +26644,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　A00（76 段）"
+   "text": "【第 2 幕　A00（76 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26966,7 +27030,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　A01（188 段）"
+   "text": "【第 3 幕　A01（188 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27911,7 +27976,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　A02（210 段）"
+   "text": "【第 4 幕　A02（210 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28966,7 +29032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　A03（282 段）"
+   "text": "【第 5 幕　A03（282 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30381,7 +30448,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　A04（187 段）"
+   "text": "【第 6 幕　A04（187 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -31321,7 +31389,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　A05（88 段）"
+   "text": "【第 7 幕　A05（88 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -31766,7 +31835,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　A06（83 段）"
+   "text": "【第 8 幕　A06（83 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32186,7 +32256,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　A07_STEAM（794 段）"
+   "text": "【第 9 幕　A07_STEAM（794 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36161,7 +36232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 幕　A08（286 段）"
+   "text": "【第 10 幕　A08（286 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37596,7 +37668,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 幕　A09_STEAM（365 段）"
+   "text": "【第 11 幕　A09_STEAM（365 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39426,7 +39499,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 幕　A10（58 段）"
+   "text": "【第 12 幕　A10（58 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39721,7 +39795,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 幕　A11（125 段）"
+   "text": "【第 13 幕　A11（125 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40351,7 +40426,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 幕　A12（439 段）"
+   "text": "【第 14 幕　A12（439 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42551,7 +42627,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 幕　A13_STEAM（136 段）"
+   "text": "【第 15 幕　A13_STEAM（136 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43236,7 +43313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 幕　A13_2（88 段）"
+   "text": "【第 16 幕　A13_2（88 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43681,7 +43759,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 幕　A14（118 段）"
+   "text": "【第 17 幕　A14（118 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44276,7 +44355,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 幕　A15（504 段）"
+   "text": "【第 18 幕　A15（504 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46801,7 +46881,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 幕　A16_1（433 段）"
+   "text": "【第 19 幕　A16_1（433 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48971,7 +49052,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 幕　A16_2（1009 段）"
+   "text": "【第 20 幕　A16_2（1009 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54021,7 +54103,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 幕　A17（344 段）　· ED ed_sara　· 通关标记 A17_CLEAR"
+   "text": "【第 21 幕　A17（344 段）　· ED ed_sara　· 通关标记 A17_CLEAR】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55744,24 +55827,41 @@
    "text": "The summer had only just begun."
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　白音线（B00–B19）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　白音线（B00–B19）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　白音线（B00–B19）"
+   "text": "第四部　白音线（B00–B19）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "白音 21 幕 / 5128 段 / 269244 字：K55_B → B19，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。"
+   "text": "【白音 21 幕 / 5128 段 / 269244 字：K55_B → B19，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。】",
+   "anchor": "node-n_00047",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：K55 菜单 label1 置 route=2 → #include K55_B → .chain B00。另有无正文入口 B50（set route=2 → B00）与 K60_B（#include K60+K55_PRE+K55_B → .chain B50），二者都不被任何 .sc 以 .chain 指向。"
+   "text": "【▸ 入口：K55 菜单 label1 置 route=2 → #include K55_B → .chain B00。另有无正文入口 B50（set route=2 → B00）与 K60_B（#include K60+K55_PRE+K55_B → .chain B50），二者都不被任何 .sc 以 .chain 指向。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　K55_B（4 段）"
+   "text": "【第 1 幕　K55_B（4 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55786,7 +55886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　B00（40 段）"
+   "text": "【第 2 幕　B00（40 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55991,7 +56092,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　B01（183 段）"
+   "text": "【第 3 幕　B01（183 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56911,7 +57013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　B02（318 段）"
+   "text": "【第 4 幕　B02（318 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58506,7 +58609,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　B03（358 段）"
+   "text": "【第 5 幕　B03（358 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60301,7 +60405,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　B04（270 段）"
+   "text": "【第 6 幕　B04（270 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61656,7 +61761,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　B05（205 段）"
+   "text": "【第 7 幕　B05（205 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62686,7 +62792,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　B06（312 段）"
+   "text": "【第 8 幕　B06（312 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64251,7 +64358,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　B07（321 段）"
+   "text": "【第 9 幕　B07（321 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65861,7 +65969,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 幕　B08（589 段）"
+   "text": "【第 10 幕　B08（589 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -68811,7 +68920,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 幕　B09_STEAM（482 段）"
+   "text": "【第 11 幕　B09_STEAM（482 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71226,7 +71336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 幕　B10（339 段）"
+   "text": "【第 12 幕　B10（339 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72926,7 +73037,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 幕　B11（128 段）"
+   "text": "【第 13 幕　B11（128 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73571,7 +73683,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 幕　B12（153 段）"
+   "text": "【第 14 幕　B12（153 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74341,7 +74454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 幕　B13（189 段）"
+   "text": "【第 15 幕　B13（189 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75291,7 +75405,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 幕　B14（227 段）"
+   "text": "【第 16 幕　B14（227 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76431,7 +76546,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 幕　B15（262 段）"
+   "text": "【第 17 幕　B15（262 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77746,7 +77862,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 幕　B16（304 段）"
+   "text": "【第 18 幕　B16（304 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79271,7 +79388,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 幕　B17（127 段）"
+   "text": "【第 19 幕　B17（127 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79911,7 +80029,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 幕　B18（66 段）　· ED ed_shirone　· 通关标记 B18_CLEAR・B_CLEAR"
+   "text": "【第 20 幕　B18（66 段）　· ED ed_shirone　· 通关标记 B18_CLEAR・B_CLEAR】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -80246,7 +80365,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 幕　B19（251 段）"
+   "text": "【第 21 幕　B19（251 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81504,24 +81624,41 @@
    "text": "It had to be."
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　結衣线（C01–C30）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　結衣线（C01–C30）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　結衣线（C01–C30）"
+   "text": "第五部　結衣线（C01–C30）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "結衣 31 幕 / 5900 段 / 307680 字：K55_C → C30，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。"
+   "text": "【結衣 31 幕 / 5900 段 / 307680 字：K55_C → C30，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。】",
+   "anchor": "node-n_00068",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：K55 菜单 label2 置 route=3 → #include K55_C → .chain C01。另有无正文入口 C50（set route=3 → C01）与 K60_C（#include K60+K55_PRE+K55_C → .chain C50），二者都不被任何 .sc 以 .chain 指向。"
+   "text": "【▸ 入口：K55 菜单 label2 置 route=3 → #include K55_C → .chain C01。另有无正文入口 C50（set route=3 → C01）与 K60_C（#include K60+K55_PRE+K55_C → .chain C50），二者都不被任何 .sc 以 .chain 指向。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　K55_C（121 段）"
+   "text": "【第 1 幕　K55_C（121 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -82131,7 +82268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　C01（48 段）"
+   "text": "【第 2 幕　C01（48 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82376,7 +82514,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　C02（343 段）"
+   "text": "【第 3 幕　C02（343 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84096,7 +84235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　C03（293 段）"
+   "text": "【第 4 幕　C03（293 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85566,7 +85706,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　C04（74 段）"
+   "text": "【第 5 幕　C04（74 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85941,7 +86082,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　C05（275 段）"
+   "text": "【第 6 幕　C05（275 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -87321,7 +87463,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　C06（212 段）"
+   "text": "【第 7 幕　C06（212 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88386,7 +88529,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　C07（163 段）"
+   "text": "【第 8 幕　C07（163 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89206,7 +89350,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　C08（226 段）"
+   "text": "【第 9 幕　C08（226 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90341,7 +90486,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 幕　C09（196 段）"
+   "text": "【第 10 幕　C09（196 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91326,7 +91472,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 幕　C10（187 段）"
+   "text": "【第 11 幕　C10（187 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92266,7 +92413,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 幕　C11_STEAM（244 段）"
+   "text": "【第 12 幕　C11_STEAM（244 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93491,7 +93639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 幕　C12（126 段）"
+   "text": "【第 13 幕　C12（126 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -94126,7 +94275,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 幕　C13（142 段）"
+   "text": "【第 14 幕　C13（142 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94841,7 +94991,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 幕　C14_STEAM（304 段）"
+   "text": "【第 15 幕　C14_STEAM（304 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96366,7 +96517,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 幕　C15（99 段）"
+   "text": "【第 16 幕　C15（99 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96866,7 +97018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 幕　C16（192 段）"
+   "text": "【第 17 幕　C16（192 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97831,7 +97984,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 幕　C17（206 段）"
+   "text": "【第 18 幕　C17（206 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98866,7 +99020,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 幕　C18（162 段）"
+   "text": "【第 19 幕　C18（162 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99681,7 +99836,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 幕　C19（64 段）"
+   "text": "【第 20 幕　C19（64 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100006,7 +100162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 幕　C20（200 段）"
+   "text": "【第 21 幕　C20（200 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101011,7 +101168,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 22 幕　C21（104 段）"
+   "text": "【第 22 幕　C21（104 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101536,7 +101694,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 23 幕　C22（267 段）"
+   "text": "【第 23 幕　C22（267 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102876,7 +103035,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 24 幕　C23（99 段）"
+   "text": "【第 24 幕　C23（99 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103376,7 +103536,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 25 幕　C24（177 段）"
+   "text": "【第 25 幕　C24（177 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104266,7 +104427,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 26 幕　C25（341 段）"
+   "text": "【第 26 幕　C25（341 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105976,7 +106138,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 27 幕　C26（360 段）"
+   "text": "【第 27 幕　C26（360 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107781,7 +107944,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 28 幕　C27（287 段）"
+   "text": "【第 28 幕　C27（287 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109221,7 +109385,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 29 幕　C28（101 段）"
+   "text": "【第 29 幕　C28（101 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109731,7 +109896,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 30 幕　C29（134 段）"
+   "text": "【第 30 幕　C29（134 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110406,7 +110572,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 31 幕　C30（153 段）　· ED ed_yuri　· 通关标记 C30_CLEAR・C_CLEAR"
+   "text": "【第 31 幕　C30（153 段）　· ED ed_yuri　· 通关标记 C30_CLEAR・C_CLEAR】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111174,24 +111341,41 @@
    "text": "Heading straight into the future that was yet to come."
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　附加・变体（无上游连接）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　附加・变体（无上游连接）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　附加・变体（无上游连接）"
+   "text": "第六部　附加・变体（无上游连接）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "附加 9 幕 / 447 段 / 23253 字：A17H_STEAM → K61，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。"
+   "text": "【附加 9 幕 / 447 段 / 23253 字：A17H_STEAM → K61，按脚本 .chain 顺序；幕标题带 ED／OP／分歧／接续／变体标记。】",
+   "anchor": "node-n_00099",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本部 9 个场景没有任何 .sc 以 .chain 指向：7 个 *H_STEAM 是同一幕的 H 变体（R18 补丁 Tritoline_en_R18Patch 安装后是否由引擎按命名挑用，未验证）；K60／K61 是另一套开场与结局文本，只能从标题／鉴赏菜单进入。K60_B／K60_C 无正文，因此不在书里。"
+   "text": "【▸ 本部 9 个场景没有任何 .sc 以 .chain 指向：7 个 *H_STEAM 是同一幕的 H 变体（R18 补丁 Tritoline_en_R18Patch 安装后是否由引擎按命名挑用，未验证）；K60／K61 是另一套开场与结局文本，只能从标题／鉴赏菜单进入。K60_B／K60_C 无正文，因此不在书里。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 幕　A17H_STEAM（55 段）　· H 变体，本作无上游连接"
+   "text": "【第 1 幕　A17H_STEAM（55 段）　· H 变体，本作无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111471,7 +111655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 幕　B09H_STEAM（84 段）　· H 变体，本作无上游连接"
+   "text": "【第 2 幕　B09H_STEAM（84 段）　· H 变体，本作无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111896,7 +112081,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 幕　B12H_STEAM（34 段）　· H 变体，本作无上游连接"
+   "text": "【第 3 幕　B12H_STEAM（34 段）　· H 变体，本作无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112071,7 +112257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 幕　B17H_STEAM（114 段）　· H 变体，本作无上游连接"
+   "text": "【第 4 幕　B17H_STEAM（114 段）　· H 变体，本作无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112646,7 +112833,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 幕　C18H_STEAM（12 段）　· H 变体，本作无上游连接"
+   "text": "【第 5 幕　C18H_STEAM（12 段）　· H 变体，本作无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112711,7 +112899,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 幕　C29H_STEAM（48 段）　· H 变体，本作无上游连接"
+   "text": "【第 6 幕　C29H_STEAM（48 段）　· H 变体，本作无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112956,7 +113145,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 幕　K14H_STEAM（45 段）　· H 变体，本作无上游连接"
+   "text": "【第 7 幕　K14H_STEAM（45 段）　· H 变体，本作无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113186,7 +113376,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 幕　K60（14 段）　· 无上游连接"
+   "text": "【第 8 幕　K60（14 段）　· 无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113261,7 +113452,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 幕　K61（41 段）　· 无上游连接"
+   "text": "【第 9 幕　K61（41 段）　· 无上游连接】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113469,5 +113661,6 @@
    "text": "With that reality before him, Shun was compelled to make a new choice..."
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/088-Trinoline/cover.jpg"
 }

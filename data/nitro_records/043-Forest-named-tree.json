@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　第一話"
+   "text": "第一部　第一話",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2100（540 段）、2101（145 段） ／ 合计 685 段 / 20649 字"
+   "text": "【脚本文件 2100（540 段）、2101（145 段） ／ 合计 685 段 / 20649 字】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2100 号脚本（540 段 / 17654 字）"
+   "text": "【▸ 第 2100 号脚本（540 段 / 17654 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2736,7 +2740,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2101 号脚本（145 段 / 2995 字）"
+   "text": "【▸ 第 2101 号脚本（145 段 / 2995 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3464,19 +3469,35 @@
    "text": "するとそのとき───"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　第二話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　第二話」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　第二話"
+   "text": "第二部　第二話",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2200（169 段） ／ 合计 169 段 / 5842 字"
+   "text": "【脚本文件 2200（169 段） ／ 合计 169 段 / 5842 字】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2200 号脚本（169 段 / 5842 字）"
+   "text": "【▸ 第 2200 号脚本（169 段 / 5842 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4324,19 +4345,35 @@
    "text": "私が思いだしたのは、こういうお話です。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　第三話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　第三話」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　第三話"
+   "text": "第三部　第三話",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2300（469 段）、2301（205 段）、2302（75 段） ／ 合计 749 段 / 23459 字"
+   "text": "【脚本文件 2300（469 段）、2301（205 段）、2302（75 段） ／ 合计 749 段 / 23459 字】",
+   "anchor": "node-n_00004",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2300 号脚本（469 段 / 16169 字）"
+   "text": "【▸ 第 2300 号脚本（469 段 / 16169 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6686,7 +6723,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2301 号脚本（205 段 / 5310 字）"
+   "text": "【▸ 第 2301 号脚本（205 段 / 5310 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7716,7 +7754,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2302 号脚本（75 段 / 1980 字）"
+   "text": "【▸ 第 2302 号脚本（75 段 / 1980 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8094,19 +8133,35 @@
    "text": "あっ……うっ、あつい……あ、ああ……あぁぁぁぁ……、あっ、ああぁぁぁぁ────っ！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　第四話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　第四話」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　第四話"
+   "text": "第四部　第四話",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2400（183 段） ／ 合计 183 段 / 6479 字"
+   "text": "【脚本文件 2400（183 段） ／ 合计 183 段 / 6479 字】",
+   "anchor": "node-n_00007",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2400 号脚本（183 段 / 6479 字）"
+   "text": "【▸ 第 2400 号脚本（183 段 / 6479 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9024,19 +9079,35 @@
    "text": "さあ、どうかな。ヨーホー！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　第五話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　第五話」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　第五話"
+   "text": "第五部　第五話",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2500（3192 段）、2501（175 段） ／ 合计 3367 段 / 111994 字"
+   "text": "【脚本文件 2500（3192 段）、2501（175 段） ／ 合计 3367 段 / 111994 字】",
+   "anchor": "node-n_00008",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2500 号脚本（3192 段 / 107331 字）"
+   "text": "【▸ 第 2500 号脚本（3192 段 / 107331 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25001,7 +25072,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2501 号脚本（175 段 / 4663 字）"
+   "text": "【▸ 第 2501 号脚本（175 段 / 4663 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25879,19 +25951,35 @@
    "text": "……お手柔らかに頼む。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　第六話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　第六話」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　第六話"
+   "text": "第六部　第六話",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2600（2497 段）、2601（70 段） ／ 合计 2567 段 / 92844 字"
+   "text": "【脚本文件 2600（2497 段）、2601（70 段） ／ 合计 2567 段 / 92844 字】",
+   "anchor": "node-n_00010",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2600 号脚本（2497 段 / 90942 字）"
+   "text": "【▸ 第 2600 号脚本（2497 段 / 90942 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38381,7 +38469,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2601 号脚本（70 段 / 1902 字）"
+   "text": "【▸ 第 2601 号脚本（70 段 / 1902 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38734,19 +38823,35 @@
    "text": "ネメシス。運命の剣は……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　第七話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　第七話」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　第七話"
+   "text": "第七部　第七話",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2700（1216 段）、2701（70 段） ／ 合计 1286 段 / 38806 字"
+   "text": "【脚本文件 2700（1216 段）、2701（70 段） ／ 合计 1286 段 / 38806 字】",
+   "anchor": "node-n_00012",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2700 号脚本（1216 段 / 37144 字）"
+   "text": "【▸ 第 2700 号脚本（1216 段 / 37144 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44831,7 +44936,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2701 号脚本（70 段 / 1662 字）"
+   "text": "【▸ 第 2701 号脚本（70 段 / 1662 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45184,19 +45290,35 @@
    "text": "ひ……あ……ッ……あああああああああああああッッッ！！！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　第八話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　第八話」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　第八話"
+   "text": "第八部　第八話",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2800（283 段）、2801（119 段） ／ 合计 402 段 / 12789 字"
+   "text": "【脚本文件 2800（283 段）、2801（119 段） ／ 合计 402 段 / 12789 字】",
+   "anchor": "node-n_00014",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2800 号脚本（283 段 / 10077 字）"
+   "text": "【▸ 第 2800 号脚本（283 段 / 10077 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46616,7 +46738,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2801 号脚本（119 段 / 2712 字）"
+   "text": "【▸ 第 2801 号脚本（119 段 / 2712 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47214,19 +47337,35 @@
    "text": "もっとずっと素晴らしいものよ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　エピローグ　いまのいま、ここは新宿」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　エピローグ　いまのいま、ここは新宿」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　エピローグ　いまのいま、ここは新宿"
+   "text": "第九部　エピローグ　いまのいま、ここは新宿",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 2900（40 段） ／ 合计 40 段 / 1276 字"
+   "text": "【脚本文件 2900（40 段） ／ 合计 40 段 / 1276 字】",
+   "anchor": "node-n_00016",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 2900 号脚本（40 段 / 1276 字）"
+   "text": "【▸ 第 2900 号脚本（40 段 / 1276 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47429,19 +47568,35 @@
    "text": "それはまた、別のお話。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　副章節 01」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　副章節 01」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　副章節 01"
+   "text": "第十部　副章節 01",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3011（49 段） ／ 合计 49 段 / 1315 字"
+   "text": "【脚本文件 3011（49 段） ／ 合计 49 段 / 1315 字】",
+   "anchor": "node-n_00017",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3011 号脚本（49 段 / 1315 字）"
+   "text": "【▸ 第 3011 号脚本（49 段 / 1315 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47689,19 +47844,35 @@
    "text": "あたしの名前……。ほんとうの名前……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一部　副章節 02」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一部　副章節 02」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一部　副章節 02"
+   "text": "第十一部　副章節 02",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3021（47 段）、3022（45 段）、3023（10 段）、3024（12 段） ／ 合计 114 段 / 4370 字"
+   "text": "【脚本文件 3021（47 段）、3022（45 段）、3023（10 段）、3024（12 段） ／ 合计 114 段 / 4370 字】",
+   "anchor": "node-n_00018",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3021 号脚本（47 段 / 2110 字）"
+   "text": "【▸ 第 3021 号脚本（47 段 / 2110 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47941,7 +48112,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3022 号脚本（45 段 / 1255 字）"
+   "text": "【▸ 第 3022 号脚本（45 段 / 1255 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48171,7 +48343,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3023 号脚本（10 段 / 482 字）"
+   "text": "【▸ 第 3023 号脚本（10 段 / 482 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48226,7 +48399,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3024 号脚本（12 段 / 523 字）"
+   "text": "【▸ 第 3024 号脚本（12 段 / 523 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48289,19 +48463,35 @@
    "text": "そう吐き捨てて、ヴォーカルの彼女──黛 薫と名乗っていた医大生は、刈谷真季の店を飛び出していったのだ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二部　副章節 03」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二部　副章節 03」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二部　副章節 03"
+   "text": "第十二部　副章節 03",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3031（119 段）、3032（21 段）、3033（64 段）、3034（30 段）、3039（221 段） ／ 合计 455 段 / 12855 字"
+   "text": "【脚本文件 3031（119 段）、3032（21 段）、3033（64 段）、3034（30 段）、3039（221 段） ／ 合计 455 段 / 12855 字】",
+   "anchor": "node-n_00022",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3031 号脚本（119 段 / 3718 字）"
+   "text": "【▸ 第 3031 号脚本（119 段 / 3718 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48901,7 +49091,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3032 号脚本（21 段 / 823 字）"
+   "text": "【▸ 第 3032 号脚本（21 段 / 823 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49011,7 +49202,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3033 号脚本（64 段 / 2152 字）"
+   "text": "【▸ 第 3033 号脚本（64 段 / 2152 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49336,7 +49528,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3034 号脚本（30 段 / 623 字）"
+   "text": "【▸ 第 3034 号脚本（30 段 / 623 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49491,7 +49684,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3039 号脚本（221 段 / 5539 字）"
+   "text": "【▸ 第 3039 号脚本（221 段 / 5539 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50599,19 +50793,35 @@
    "text": "ぶるっ……と、もう一度、小さい尻を震わせ、黛は熱い吐息をついた……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十三部　副章節 04」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十三部　副章節 04」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十三部　副章節 04"
+   "text": "第十三部　副章節 04",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3041（53 段）、3042（40 段）、3043（30 段）、3044（20 段） ／ 合计 143 段 / 3896 字"
+   "text": "【脚本文件 3041（53 段）、3042（40 段）、3043（30 段）、3044（20 段） ／ 合计 143 段 / 3896 字】",
+   "anchor": "node-n_00027",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3041 号脚本（53 段 / 1274 字）"
+   "text": "【▸ 第 3041 号脚本（53 段 / 1274 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50881,7 +51091,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3042 号脚本（40 段 / 1321 字）"
+   "text": "【▸ 第 3042 号脚本（40 段 / 1321 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51086,7 +51297,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3043 号脚本（30 段 / 1001 字）"
+   "text": "【▸ 第 3043 号脚本（30 段 / 1001 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51241,7 +51453,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3044 号脚本（20 段 / 300 字）"
+   "text": "【▸ 第 3044 号脚本（20 段 / 300 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51344,19 +51557,35 @@
    "text": "……そうなのかな。そうだったらいいな。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十四部　副章節 06」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十四部　副章節 06」",
+     "target": "part-part_014"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十四部　副章節 06"
+   "text": "第十四部　副章節 06",
+   "anchor": "part-part_014"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3061（26 段）、3062（9 段）、3063（5 段） ／ 合计 40 段 / 1195 字"
+   "text": "【脚本文件 3061（26 段）、3062（9 段）、3063（5 段） ／ 合计 40 段 / 1195 字】",
+   "anchor": "node-n_00031",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3061 号脚本（26 段 / 578 字）"
+   "text": "【▸ 第 3061 号脚本（26 段 / 578 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51491,7 +51720,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3062 号脚本（9 段 / 395 字）"
+   "text": "【▸ 第 3062 号脚本（9 段 / 395 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51541,7 +51771,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3063 号脚本（5 段 / 222 字）"
+   "text": "【▸ 第 3063 号脚本（5 段 / 222 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51569,19 +51800,35 @@
    "text": "「ごめんなさいごめんなさいってさ、 泣くんだよ。なあ。弱っちまうよ。 泣かれたら困るよなぁ……」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十五部　副章節 07」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十五部　副章節 07」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十五部　副章節 07"
+   "text": "第十五部　副章節 07",
+   "anchor": "part-part_015"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3071（16 段）、3072（20 段）、3073（206 段）、3074（63 段） ／ 合计 305 段 / 7006 字"
+   "text": "【脚本文件 3071（16 段）、3072（20 段）、3073（206 段）、3074（63 段） ／ 合计 305 段 / 7006 字】",
+   "anchor": "node-n_00034",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3071 号脚本（16 段 / 323 字）"
+   "text": "【▸ 第 3071 号脚本（16 段 / 323 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51666,7 +51913,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3072 号脚本（20 段 / 522 字）"
+   "text": "【▸ 第 3072 号脚本（20 段 / 522 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51771,7 +52019,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3073 号脚本（206 段 / 4474 字）"
+   "text": "【▸ 第 3073 号脚本（206 段 / 4474 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52806,7 +53055,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3074 号脚本（63 段 / 1687 字）"
+   "text": "【▸ 第 3074 号脚本（63 段 / 1687 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53124,19 +53374,35 @@
    "text": "……あたし、やだ。それじゃ安心できないもん。なんか……怖い気、するもん。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十六部　副章節 08」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十六部　副章節 08」",
+     "target": "part-part_016"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十六部　副章節 08"
+   "text": "第十六部　副章節 08",
+   "anchor": "part-part_016"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3081（300 段）、3082（57 段） ／ 合计 357 段 / 9166 字"
+   "text": "【脚本文件 3081（300 段）、3082（57 段） ／ 合计 357 段 / 9166 字】",
+   "anchor": "node-n_00038",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3081 号脚本（300 段 / 7425 字）"
+   "text": "【▸ 第 3081 号脚本（300 段 / 7425 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54641,7 +54907,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3082 号脚本（57 段 / 1741 字）"
+   "text": "【▸ 第 3082 号脚本（57 段 / 1741 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54929,19 +55196,35 @@
    "text": "乽乧乧乿"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十七部　副章節 09」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十七部　副章節 09」",
+     "target": "part-part_017"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十七部　副章節 09"
+   "text": "第十七部　副章節 09",
+   "anchor": "part-part_017"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3091（62 段）、3092（78 段）、3093（75 段） ／ 合计 215 段 / 5434 字"
+   "text": "【脚本文件 3091（62 段）、3092（78 段）、3093（75 段） ／ 合计 215 段 / 5434 字】",
+   "anchor": "node-n_00040",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3091 号脚本（62 段 / 1891 字）"
+   "text": "【▸ 第 3091 号脚本（62 段 / 1891 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55256,7 +55539,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3092 号脚本（78 段 / 1755 字）"
+   "text": "【▸ 第 3092 号脚本（78 段 / 1755 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55651,7 +55935,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3093 号脚本（75 段 / 1788 字）"
+   "text": "【▸ 第 3093 号脚本（75 段 / 1788 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56029,19 +56314,35 @@
    "text": "そうなんです……また毎度の癖が……お忍びで視察、と云う体裁で……ええ……ハイ……ハイ…………"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十八部　副章節 10」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十八部　副章節 10」",
+     "target": "part-part_018"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十八部　副章節 10"
+   "text": "第十八部　副章節 10",
+   "anchor": "part-part_018"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3101（60 段）、3102（54 段）、3103（44 段）、3104（8 段） ／ 合计 166 段 / 3922 字"
+   "text": "【脚本文件 3101（60 段）、3102（54 段）、3103（44 段）、3104（8 段） ／ 合计 166 段 / 3922 字】",
+   "anchor": "node-n_00043",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3101 号脚本（60 段 / 1506 字）"
+   "text": "【▸ 第 3101 号脚本（60 段 / 1506 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56346,7 +56647,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3102 号脚本（54 段 / 1077 字）"
+   "text": "【▸ 第 3102 号脚本（54 段 / 1077 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56621,7 +56923,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3103 号脚本（44 段 / 1020 字）"
+   "text": "【▸ 第 3103 号脚本（44 段 / 1020 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56846,7 +57149,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3104 号脚本（8 段 / 319 字）"
+   "text": "【▸ 第 3104 号脚本（8 段 / 319 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56889,19 +57193,35 @@
    "text": "「なんかね、しゃべってた。 いっつもね、顔、くっつきそうにして。 でもね、ちょっと怖そうだった」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十九部　副章節 11」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十九部　副章節 11」",
+     "target": "part-part_019"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十九部　副章節 11"
+   "text": "第十九部　副章節 11",
+   "anchor": "part-part_019"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3111（126 段）、3112（83 段） ／ 合计 209 段 / 5448 字"
+   "text": "【脚本文件 3111（126 段）、3112（83 段） ／ 合计 209 段 / 5448 字】",
+   "anchor": "node-n_00047",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3111 号脚本（126 段 / 2806 字）"
+   "text": "【▸ 第 3111 号脚本（126 段 / 2806 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57536,7 +57856,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3112 号脚本（83 段 / 2642 字）"
+   "text": "【▸ 第 3112 号脚本（83 段 / 2642 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57954,19 +58275,35 @@
    "text": "あたし、幸せ！満足してる！ここがいいのっ！ ここで！ いいのっ！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十部　副章節 12」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十部　副章節 12」",
+     "target": "part-part_020"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十部　副章節 12"
+   "text": "第二十部　副章節 12",
+   "anchor": "part-part_020"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3121（175 段）、3122（147 段）、3123（15 段） ／ 合计 337 段 / 7784 字"
+   "text": "【脚本文件 3121（175 段）、3122（147 段）、3123（15 段） ／ 合计 337 段 / 7784 字】",
+   "anchor": "node-n_00049",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3121 号脚本（175 段 / 4006 字）"
+   "text": "【▸ 第 3121 号脚本（175 段 / 4006 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58846,7 +59183,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3122 号脚本（147 段 / 3567 字）"
+   "text": "【▸ 第 3122 号脚本（147 段 / 3567 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59586,7 +59924,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3123 号脚本（15 段 / 211 字）"
+   "text": "【▸ 第 3123 号脚本（15 段 / 211 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59664,19 +60003,35 @@
    "text": "『……うん！ ありがとう、先生』"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二十一部　副章節 13」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二十一部　副章節 13」",
+     "target": "part-part_021"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二十一部　副章節 13"
+   "text": "第二十一部　副章節 13",
+   "anchor": "part-part_021"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 3131（34 段） ／ 合计 34 段 / 1226 字"
+   "text": "【脚本文件 3131（34 段） ／ 合计 34 段 / 1226 字】",
+   "anchor": "node-n_00052",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 3131 号脚本（34 段 / 1226 字）"
+   "text": "【▸ 第 3131 号脚本（34 段 / 1226 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59849,19 +60204,35 @@
    "text": "「あてはない。 長い旅になるだろう。 だが、必ず──」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附録　チャプター入口（第3〜6話のコンティニュー詢問）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附録　チャプター入口（第3〜6話のコンティニュー詢問）」",
+     "target": "part-part_022"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附録　チャプター入口（第3〜6話のコンティニュー詢問）"
+   "text": "附録　チャプター入口（第3〜6話のコンティニュー詢問）",
+   "anchor": "part-part_022"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 1300（3 段）、1400（3 段）、1500（3 段）、1600（3 段） ／ 合计 12 段 / 144 字"
+   "text": "【脚本文件 1300（3 段）、1400（3 段）、1500（3 段）、1600（3 段） ／ 合计 12 段 / 144 字】",
+   "anchor": "node-n_00053",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 1300 号脚本（3 段 / 36 字）"
+   "text": "【▸ 第 1300 号脚本（3 段 / 36 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59881,7 +60252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 1400 号脚本（3 段 / 36 字）"
+   "text": "【▸ 第 1400 号脚本（3 段 / 36 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59901,7 +60273,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 1500 号脚本（3 段 / 36 字）"
+   "text": "【▸ 第 1500 号脚本（3 段 / 36 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59921,7 +60294,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 1600 号脚本（3 段 / 36 字）"
+   "text": "【▸ 第 1600 号脚本（3 段 / 36 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59939,19 +60313,35 @@
    "text": "コンティニューしない"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附録　スタッフロール」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附録　スタッフロール」",
+     "target": "part-part_023"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附録　スタッフロール"
+   "text": "附録　スタッフロール",
+   "anchor": "part-part_023"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "脚本文件 4000（3 段）、5000（55 段） ／ 合计 58 段 / 434 字"
+   "text": "【脚本文件 4000（3 段）、5000（55 段） ／ 合计 58 段 / 434 字】",
+   "anchor": "node-n_00057",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 4000 号脚本（3 段 / 24 字）"
+   "text": "【▸ 第 4000 号脚本（3 段 / 24 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59971,7 +60361,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第 5000 号脚本（55 段 / 410 字）"
+   "text": "【▸ 第 5000 号脚本（55 段 / 410 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60247,8 +60638,4901 @@
    "kind": "narration",
    "speaker": "",
    "text": "俴倝倎倰亅倱倧倖倲"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：0004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0004.jpg",
+   "asset_id": "0004",
+   "group_id": "0004",
+   "caption": "0004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：0005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0005.jpg",
+   "asset_id": "0005",
+   "group_id": "0005",
+   "caption": "0005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：0014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0014.jpg",
+   "asset_id": "0014",
+   "group_id": "0014",
+   "caption": "0014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：0015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0015.jpg",
+   "asset_id": "0015",
+   "group_id": "0015",
+   "caption": "0015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：0024】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0024",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0024.jpg",
+   "asset_id": "0024",
+   "group_id": "0024",
+   "caption": "0024"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：0025】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0025",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0025.jpg",
+   "asset_id": "0025",
+   "group_id": "0025",
+   "caption": "0025"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：0034】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0034",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0034.jpg",
+   "asset_id": "0034",
+   "group_id": "0034",
+   "caption": "0034"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：0044】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0044",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0044.jpg",
+   "asset_id": "0044",
+   "group_id": "0044",
+   "caption": "0044"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：0045】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0045",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0045.jpg",
+   "asset_id": "0045",
+   "group_id": "0045",
+   "caption": "0045"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：0046】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0046",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0046.jpg",
+   "asset_id": "0046",
+   "group_id": "0046",
+   "caption": "0046"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：0053】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0053",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0053.jpg",
+   "asset_id": "0053",
+   "group_id": "0053",
+   "caption": "0053"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：0054】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0054",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0054.jpg",
+   "asset_id": "0054",
+   "group_id": "0054",
+   "caption": "0054"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：0064】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0064",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0064.jpg",
+   "asset_id": "0064",
+   "group_id": "0064",
+   "caption": "0064"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：0075】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0075",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0075.jpg",
+   "asset_id": "0075",
+   "group_id": "0075",
+   "caption": "0075"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：0084】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0084",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0084.jpg",
+   "asset_id": "0084",
+   "group_id": "0084",
+   "caption": "0084"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：0085】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0085",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0085.jpg",
+   "asset_id": "0085",
+   "group_id": "0085",
+   "caption": "0085"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：0093】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0093",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0093.jpg",
+   "asset_id": "0093",
+   "group_id": "0093",
+   "caption": "0093"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：0095】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0095",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0095.jpg",
+   "asset_id": "0095",
+   "group_id": "0095",
+   "caption": "0095"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：0096】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0096",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0096.jpg",
+   "asset_id": "0096",
+   "group_id": "0096",
+   "caption": "0096"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：0097】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0097",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0097.jpg",
+   "asset_id": "0097",
+   "group_id": "0097",
+   "caption": "0097"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：0098】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0098",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0098.jpg",
+   "asset_id": "0098",
+   "group_id": "0098",
+   "caption": "0098"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：0121】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0121",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0121.jpg",
+   "asset_id": "0121",
+   "group_id": "0121",
+   "caption": "0121"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：0122】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0122",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/0122.jpg",
+   "asset_id": "0122",
+   "group_id": "0122",
+   "caption": "0122"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：1001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1001.jpg",
+   "asset_id": "1001",
+   "group_id": "1001",
+   "caption": "1001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：1002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1002.jpg",
+   "asset_id": "1002",
+   "group_id": "1002",
+   "caption": "1002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：1003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1003.jpg",
+   "asset_id": "1003",
+   "group_id": "1003",
+   "caption": "1003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：1004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1004.jpg",
+   "asset_id": "1004",
+   "group_id": "1004",
+   "caption": "1004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：1101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1101.jpg",
+   "asset_id": "1101",
+   "group_id": "1101",
+   "caption": "1101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：1102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1102.jpg",
+   "asset_id": "1102",
+   "group_id": "1102",
+   "caption": "1102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：1103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1103.jpg",
+   "asset_id": "1103",
+   "group_id": "1103",
+   "caption": "1103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：1104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1104.jpg",
+   "asset_id": "1104",
+   "group_id": "1104",
+   "caption": "1104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：1105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1105.jpg",
+   "asset_id": "1105",
+   "group_id": "1105",
+   "caption": "1105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：1106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1106",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1106.jpg",
+   "asset_id": "1106",
+   "group_id": "1106",
+   "caption": "1106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：1201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1201.jpg",
+   "asset_id": "1201",
+   "group_id": "1201",
+   "caption": "1201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：1202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1202.jpg",
+   "asset_id": "1202",
+   "group_id": "1202",
+   "caption": "1202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：1203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1203.jpg",
+   "asset_id": "1203",
+   "group_id": "1203",
+   "caption": "1203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：1204】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1204",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1204.jpg",
+   "asset_id": "1204",
+   "group_id": "1204",
+   "caption": "1204"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：1205】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1205",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1205.jpg",
+   "asset_id": "1205",
+   "group_id": "1205",
+   "caption": "1205"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：1206】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1206",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1206.jpg",
+   "asset_id": "1206",
+   "group_id": "1206",
+   "caption": "1206"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：1207】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1207",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1207.jpg",
+   "asset_id": "1207",
+   "group_id": "1207",
+   "caption": "1207"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：1208】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1208",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1208.jpg",
+   "asset_id": "1208",
+   "group_id": "1208",
+   "caption": "1208"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：1301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1301.jpg",
+   "asset_id": "1301",
+   "group_id": "1301",
+   "caption": "1301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：1302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1302.jpg",
+   "asset_id": "1302",
+   "group_id": "1302",
+   "caption": "1302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：1303】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1303",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1303.jpg",
+   "asset_id": "1303",
+   "group_id": "1303",
+   "caption": "1303"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：1304】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1304",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1304.jpg",
+   "asset_id": "1304",
+   "group_id": "1304",
+   "caption": "1304"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：1305】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1305",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1305.jpg",
+   "asset_id": "1305",
+   "group_id": "1305",
+   "caption": "1305"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：1306】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1306",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1306.jpg",
+   "asset_id": "1306",
+   "group_id": "1306",
+   "caption": "1306"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：1307】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1307",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1307.jpg",
+   "asset_id": "1307",
+   "group_id": "1307",
+   "caption": "1307"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：1308】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1308",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1308.jpg",
+   "asset_id": "1308",
+   "group_id": "1308",
+   "caption": "1308"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：1309】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1309",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1309.jpg",
+   "asset_id": "1309",
+   "group_id": "1309",
+   "caption": "1309"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：1310】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1310",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1310.jpg",
+   "asset_id": "1310",
+   "group_id": "1310",
+   "caption": "1310"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：1311】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1311",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1311.jpg",
+   "asset_id": "1311",
+   "group_id": "1311",
+   "caption": "1311"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：1401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1401.jpg",
+   "asset_id": "1401",
+   "group_id": "1401",
+   "caption": "1401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：1402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1402.jpg",
+   "asset_id": "1402",
+   "group_id": "1402",
+   "caption": "1402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：1403】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1403",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1403.jpg",
+   "asset_id": "1403",
+   "group_id": "1403",
+   "caption": "1403"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：1404】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1404",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1404.jpg",
+   "asset_id": "1404",
+   "group_id": "1404",
+   "caption": "1404"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：1405】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1405",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1405.jpg",
+   "asset_id": "1405",
+   "group_id": "1405",
+   "caption": "1405"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：1406】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1406",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1406.jpg",
+   "asset_id": "1406",
+   "group_id": "1406",
+   "caption": "1406"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：1407】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1407",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1407.jpg",
+   "asset_id": "1407",
+   "group_id": "1407",
+   "caption": "1407"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：1409】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1409",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1409.jpg",
+   "asset_id": "1409",
+   "group_id": "1409",
+   "caption": "1409"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：1410】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1410",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1410.jpg",
+   "asset_id": "1410",
+   "group_id": "1410",
+   "caption": "1410"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：1411】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1411",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1411.jpg",
+   "asset_id": "1411",
+   "group_id": "1411",
+   "caption": "1411"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：1412】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1412",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1412.jpg",
+   "asset_id": "1412",
+   "group_id": "1412",
+   "caption": "1412"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：1413】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1413",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1413.jpg",
+   "asset_id": "1413",
+   "group_id": "1413",
+   "caption": "1413"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：1414】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1414",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1414.jpg",
+   "asset_id": "1414",
+   "group_id": "1414",
+   "caption": "1414"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：1415】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1415",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1415.jpg",
+   "asset_id": "1415",
+   "group_id": "1415",
+   "caption": "1415"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：1501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1501.jpg",
+   "asset_id": "1501",
+   "group_id": "1501",
+   "caption": "1501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：1502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1502.jpg",
+   "asset_id": "1502",
+   "group_id": "1502",
+   "caption": "1502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：1503】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1503",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1503.jpg",
+   "asset_id": "1503",
+   "group_id": "1503",
+   "caption": "1503"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：1504】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1504",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1504.jpg",
+   "asset_id": "1504",
+   "group_id": "1504",
+   "caption": "1504"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：1505】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1505",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1505.jpg",
+   "asset_id": "1505",
+   "group_id": "1505",
+   "caption": "1505"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：1601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1601.jpg",
+   "asset_id": "1601",
+   "group_id": "1601",
+   "caption": "1601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：1602】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1602",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1602.jpg",
+   "asset_id": "1602",
+   "group_id": "1602",
+   "caption": "1602"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：1603】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1603",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1603.jpg",
+   "asset_id": "1603",
+   "group_id": "1603",
+   "caption": "1603"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：1604】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1604",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1604.jpg",
+   "asset_id": "1604",
+   "group_id": "1604",
+   "caption": "1604"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：1605】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1605",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1605.jpg",
+   "asset_id": "1605",
+   "group_id": "1605",
+   "caption": "1605"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：1606】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1606",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1606.jpg",
+   "asset_id": "1606",
+   "group_id": "1606",
+   "caption": "1606"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：1607】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1607",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1607.jpg",
+   "asset_id": "1607",
+   "group_id": "1607",
+   "caption": "1607"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：1608】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1608",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1608.jpg",
+   "asset_id": "1608",
+   "group_id": "1608",
+   "caption": "1608"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：1609】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1609",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1609.jpg",
+   "asset_id": "1609",
+   "group_id": "1609",
+   "caption": "1609"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：1701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1701.jpg",
+   "asset_id": "1701",
+   "group_id": "1701",
+   "caption": "1701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：1702】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1702",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1702.jpg",
+   "asset_id": "1702",
+   "group_id": "1702",
+   "caption": "1702"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：1703】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1703",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1703.jpg",
+   "asset_id": "1703",
+   "group_id": "1703",
+   "caption": "1703"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：1801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1801.jpg",
+   "asset_id": "1801",
+   "group_id": "1801",
+   "caption": "1801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：1802】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1802",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1802.jpg",
+   "asset_id": "1802",
+   "group_id": "1802",
+   "caption": "1802"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：1803】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1803",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1803.jpg",
+   "asset_id": "1803",
+   "group_id": "1803",
+   "caption": "1803"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：1804】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1804",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1804.jpg",
+   "asset_id": "1804",
+   "group_id": "1804",
+   "caption": "1804"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：1805】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1805",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1805.jpg",
+   "asset_id": "1805",
+   "group_id": "1805",
+   "caption": "1805"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：1806】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1806",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1806.jpg",
+   "asset_id": "1806",
+   "group_id": "1806",
+   "caption": "1806"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：1807】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1807",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1807.jpg",
+   "asset_id": "1807",
+   "group_id": "1807",
+   "caption": "1807"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：1809】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1809",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1809.jpg",
+   "asset_id": "1809",
+   "group_id": "1809",
+   "caption": "1809"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：1810】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1810",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1810.jpg",
+   "asset_id": "1810",
+   "group_id": "1810",
+   "caption": "1810"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：1901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1901.jpg",
+   "asset_id": "1901",
+   "group_id": "1901",
+   "caption": "1901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：1902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/1902.jpg",
+   "asset_id": "1902",
+   "group_id": "1902",
+   "caption": "1902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：2001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2001.jpg",
+   "asset_id": "2001",
+   "group_id": "2001",
+   "caption": "2001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：2002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2002.jpg",
+   "asset_id": "2002",
+   "group_id": "2002",
+   "caption": "2002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：2003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2003.jpg",
+   "asset_id": "2003",
+   "group_id": "2003",
+   "caption": "2003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：2004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2004.jpg",
+   "asset_id": "2004",
+   "group_id": "2004",
+   "caption": "2004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：2005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2005.jpg",
+   "asset_id": "2005",
+   "group_id": "2005",
+   "caption": "2005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：2006】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2006.jpg",
+   "asset_id": "2006",
+   "group_id": "2006",
+   "caption": "2006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：2007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2007.jpg",
+   "asset_id": "2007",
+   "group_id": "2007",
+   "caption": "2007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：2008】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2008.jpg",
+   "asset_id": "2008",
+   "group_id": "2008",
+   "caption": "2008"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：2009】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2009.jpg",
+   "asset_id": "2009",
+   "group_id": "2009",
+   "caption": "2009"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：2101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2101.jpg",
+   "asset_id": "2101",
+   "group_id": "2101",
+   "caption": "2101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：2102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2102.jpg",
+   "asset_id": "2102",
+   "group_id": "2102",
+   "caption": "2102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：2103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2103.jpg",
+   "asset_id": "2103",
+   "group_id": "2103",
+   "caption": "2103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：2104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2104.jpg",
+   "asset_id": "2104",
+   "group_id": "2104",
+   "caption": "2104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：2105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2105.jpg",
+   "asset_id": "2105",
+   "group_id": "2105",
+   "caption": "2105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：2106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2106",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2106.jpg",
+   "asset_id": "2106",
+   "group_id": "2106",
+   "caption": "2106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：2107】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2107",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2107.jpg",
+   "asset_id": "2107",
+   "group_id": "2107",
+   "caption": "2107"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：2108】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2108",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2108.jpg",
+   "asset_id": "2108",
+   "group_id": "2108",
+   "caption": "2108"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：2201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2201.jpg",
+   "asset_id": "2201",
+   "group_id": "2201",
+   "caption": "2201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：2301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2301.jpg",
+   "asset_id": "2301",
+   "group_id": "2301",
+   "caption": "2301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：2302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2302.jpg",
+   "asset_id": "2302",
+   "group_id": "2302",
+   "caption": "2302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：2303】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2303",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2303.jpg",
+   "asset_id": "2303",
+   "group_id": "2303",
+   "caption": "2303"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：2401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2401.jpg",
+   "asset_id": "2401",
+   "group_id": "2401",
+   "caption": "2401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：2402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2402.jpg",
+   "asset_id": "2402",
+   "group_id": "2402",
+   "caption": "2402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：2403】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2403",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2403.jpg",
+   "asset_id": "2403",
+   "group_id": "2403",
+   "caption": "2403"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：2404】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2404",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2404.jpg",
+   "asset_id": "2404",
+   "group_id": "2404",
+   "caption": "2404"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：2405】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2405",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2405.jpg",
+   "asset_id": "2405",
+   "group_id": "2405",
+   "caption": "2405"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：2406】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2406",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2406.jpg",
+   "asset_id": "2406",
+   "group_id": "2406",
+   "caption": "2406"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：2407】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2407",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2407.jpg",
+   "asset_id": "2407",
+   "group_id": "2407",
+   "caption": "2407"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：2408】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2408",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2408.jpg",
+   "asset_id": "2408",
+   "group_id": "2408",
+   "caption": "2408"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：2501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2501.jpg",
+   "asset_id": "2501",
+   "group_id": "2501",
+   "caption": "2501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：2502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2502.jpg",
+   "asset_id": "2502",
+   "group_id": "2502",
+   "caption": "2502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：2503】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2503",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2503.jpg",
+   "asset_id": "2503",
+   "group_id": "2503",
+   "caption": "2503"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：2504】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2504",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2504.jpg",
+   "asset_id": "2504",
+   "group_id": "2504",
+   "caption": "2504"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：2505】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2505",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2505.jpg",
+   "asset_id": "2505",
+   "group_id": "2505",
+   "caption": "2505"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：2506】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2506",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2506.jpg",
+   "asset_id": "2506",
+   "group_id": "2506",
+   "caption": "2506"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：2507】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2507",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2507.jpg",
+   "asset_id": "2507",
+   "group_id": "2507",
+   "caption": "2507"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：2508】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2508",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2508.jpg",
+   "asset_id": "2508",
+   "group_id": "2508",
+   "caption": "2508"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：2511】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2511",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2511.jpg",
+   "asset_id": "2511",
+   "group_id": "2511",
+   "caption": "2511"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：2512】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2512",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2512.jpg",
+   "asset_id": "2512",
+   "group_id": "2512",
+   "caption": "2512"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：2513】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2513",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2513.jpg",
+   "asset_id": "2513",
+   "group_id": "2513",
+   "caption": "2513"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：2514】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2514",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2514.jpg",
+   "asset_id": "2514",
+   "group_id": "2514",
+   "caption": "2514"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：2515】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2515",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2515.jpg",
+   "asset_id": "2515",
+   "group_id": "2515",
+   "caption": "2515"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：2516】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2516",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2516.jpg",
+   "asset_id": "2516",
+   "group_id": "2516",
+   "caption": "2516"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：2701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2701.jpg",
+   "asset_id": "2701",
+   "group_id": "2701",
+   "caption": "2701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：2801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2801.jpg",
+   "asset_id": "2801",
+   "group_id": "2801",
+   "caption": "2801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：2802】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2802",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2802.jpg",
+   "asset_id": "2802",
+   "group_id": "2802",
+   "caption": "2802"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：2803】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2803",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2803.jpg",
+   "asset_id": "2803",
+   "group_id": "2803",
+   "caption": "2803"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：2804】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2804",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2804.jpg",
+   "asset_id": "2804",
+   "group_id": "2804",
+   "caption": "2804"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：2901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2901.jpg",
+   "asset_id": "2901",
+   "group_id": "2901",
+   "caption": "2901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：2902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2902.jpg",
+   "asset_id": "2902",
+   "group_id": "2902",
+   "caption": "2902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：2903】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2903",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2903.jpg",
+   "asset_id": "2903",
+   "group_id": "2903",
+   "caption": "2903"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：2904】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2904",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/2904.jpg",
+   "asset_id": "2904",
+   "group_id": "2904",
+   "caption": "2904"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：3001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3001.jpg",
+   "asset_id": "3001",
+   "group_id": "3001",
+   "caption": "3001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：3002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3002.jpg",
+   "asset_id": "3002",
+   "group_id": "3002",
+   "caption": "3002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：3003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3003.jpg",
+   "asset_id": "3003",
+   "group_id": "3003",
+   "caption": "3003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：3004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3004.jpg",
+   "asset_id": "3004",
+   "group_id": "3004",
+   "caption": "3004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：3005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3005.jpg",
+   "asset_id": "3005",
+   "group_id": "3005",
+   "caption": "3005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：3006】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3006.jpg",
+   "asset_id": "3006",
+   "group_id": "3006",
+   "caption": "3006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：3007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3007.jpg",
+   "asset_id": "3007",
+   "group_id": "3007",
+   "caption": "3007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：3008】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3008.jpg",
+   "asset_id": "3008",
+   "group_id": "3008",
+   "caption": "3008"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：3009】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3009.jpg",
+   "asset_id": "3009",
+   "group_id": "3009",
+   "caption": "3009"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：3010】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3010.jpg",
+   "asset_id": "3010",
+   "group_id": "3010",
+   "caption": "3010"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：3011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3011.jpg",
+   "asset_id": "3011",
+   "group_id": "3011",
+   "caption": "3011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：3013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3013.jpg",
+   "asset_id": "3013",
+   "group_id": "3013",
+   "caption": "3013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：3014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3014.jpg",
+   "asset_id": "3014",
+   "group_id": "3014",
+   "caption": "3014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：3015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3015.jpg",
+   "asset_id": "3015",
+   "group_id": "3015",
+   "caption": "3015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：3016】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3016",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3016.jpg",
+   "asset_id": "3016",
+   "group_id": "3016",
+   "caption": "3016"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：3017】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3017",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3017.jpg",
+   "asset_id": "3017",
+   "group_id": "3017",
+   "caption": "3017"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：3018】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3018",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3018.jpg",
+   "asset_id": "3018",
+   "group_id": "3018",
+   "caption": "3018"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：3019】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3019",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3019.jpg",
+   "asset_id": "3019",
+   "group_id": "3019",
+   "caption": "3019"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：3101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3101.jpg",
+   "asset_id": "3101",
+   "group_id": "3101",
+   "caption": "3101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：3102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3102.jpg",
+   "asset_id": "3102",
+   "group_id": "3102",
+   "caption": "3102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：3103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3103.jpg",
+   "asset_id": "3103",
+   "group_id": "3103",
+   "caption": "3103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：3104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3104.jpg",
+   "asset_id": "3104",
+   "group_id": "3104",
+   "caption": "3104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：3105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3105.jpg",
+   "asset_id": "3105",
+   "group_id": "3105",
+   "caption": "3105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：3106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3106",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3106.jpg",
+   "asset_id": "3106",
+   "group_id": "3106",
+   "caption": "3106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：3107】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3107",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3107.jpg",
+   "asset_id": "3107",
+   "group_id": "3107",
+   "caption": "3107"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：3108】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3108",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3108.jpg",
+   "asset_id": "3108",
+   "group_id": "3108",
+   "caption": "3108"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：3109】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3109",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3109.jpg",
+   "asset_id": "3109",
+   "group_id": "3109",
+   "caption": "3109"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：3110】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3110",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3110.jpg",
+   "asset_id": "3110",
+   "group_id": "3110",
+   "caption": "3110"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：3111】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3111",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3111.jpg",
+   "asset_id": "3111",
+   "group_id": "3111",
+   "caption": "3111"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：3112】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3112",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3112.jpg",
+   "asset_id": "3112",
+   "group_id": "3112",
+   "caption": "3112"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：3113】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3113",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3113.jpg",
+   "asset_id": "3113",
+   "group_id": "3113",
+   "caption": "3113"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：3201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3201.jpg",
+   "asset_id": "3201",
+   "group_id": "3201",
+   "caption": "3201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 179：3202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3202.jpg",
+   "asset_id": "3202",
+   "group_id": "3202",
+   "caption": "3202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 180：3301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3301.jpg",
+   "asset_id": "3301",
+   "group_id": "3301",
+   "caption": "3301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 181：3302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3302.jpg",
+   "asset_id": "3302",
+   "group_id": "3302",
+   "caption": "3302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 182：3303】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3303",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3303.jpg",
+   "asset_id": "3303",
+   "group_id": "3303",
+   "caption": "3303"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 183：3304】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3304",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3304.jpg",
+   "asset_id": "3304",
+   "group_id": "3304",
+   "caption": "3304"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 184：3305】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3305",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3305.jpg",
+   "asset_id": "3305",
+   "group_id": "3305",
+   "caption": "3305"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 185：3306】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3306",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3306.jpg",
+   "asset_id": "3306",
+   "group_id": "3306",
+   "caption": "3306"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 186：3307】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3307",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3307.jpg",
+   "asset_id": "3307",
+   "group_id": "3307",
+   "caption": "3307"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 187：3308】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3308",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3308.jpg",
+   "asset_id": "3308",
+   "group_id": "3308",
+   "caption": "3308"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 188：3309】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3309",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3309.jpg",
+   "asset_id": "3309",
+   "group_id": "3309",
+   "caption": "3309"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 189：3401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3401.jpg",
+   "asset_id": "3401",
+   "group_id": "3401",
+   "caption": "3401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 190：3402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3402.jpg",
+   "asset_id": "3402",
+   "group_id": "3402",
+   "caption": "3402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 191：3403】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3403",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3403.jpg",
+   "asset_id": "3403",
+   "group_id": "3403",
+   "caption": "3403"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 192：3404】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3404",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3404.jpg",
+   "asset_id": "3404",
+   "group_id": "3404",
+   "caption": "3404"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 193：3405】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3405",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3405.jpg",
+   "asset_id": "3405",
+   "group_id": "3405",
+   "caption": "3405"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 194：3406】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3406",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3406.jpg",
+   "asset_id": "3406",
+   "group_id": "3406",
+   "caption": "3406"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 195：3407】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3407",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3407.jpg",
+   "asset_id": "3407",
+   "group_id": "3407",
+   "caption": "3407"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 196：3408】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3408",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3408.jpg",
+   "asset_id": "3408",
+   "group_id": "3408",
+   "caption": "3408"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 197：3409】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3409",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3409.jpg",
+   "asset_id": "3409",
+   "group_id": "3409",
+   "caption": "3409"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 198：3410】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3410",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3410.jpg",
+   "asset_id": "3410",
+   "group_id": "3410",
+   "caption": "3410"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 199：3501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3501.jpg",
+   "asset_id": "3501",
+   "group_id": "3501",
+   "caption": "3501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 200：3502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3502.jpg",
+   "asset_id": "3502",
+   "group_id": "3502",
+   "caption": "3502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 201：3503】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3503",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3503.jpg",
+   "asset_id": "3503",
+   "group_id": "3503",
+   "caption": "3503"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 202：3504】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3504",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3504.jpg",
+   "asset_id": "3504",
+   "group_id": "3504",
+   "caption": "3504"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 203：3505】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3505",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3505.jpg",
+   "asset_id": "3505",
+   "group_id": "3505",
+   "caption": "3505"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 204：3601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3601.jpg",
+   "asset_id": "3601",
+   "group_id": "3601",
+   "caption": "3601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 205：3602】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3602",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3602.jpg",
+   "asset_id": "3602",
+   "group_id": "3602",
+   "caption": "3602"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 206：3604】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3604",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3604.jpg",
+   "asset_id": "3604",
+   "group_id": "3604",
+   "caption": "3604"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 207：3605】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3605",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3605.jpg",
+   "asset_id": "3605",
+   "group_id": "3605",
+   "caption": "3605"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 208：3606】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3606",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3606.jpg",
+   "asset_id": "3606",
+   "group_id": "3606",
+   "caption": "3606"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 209：3607】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3607",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3607.jpg",
+   "asset_id": "3607",
+   "group_id": "3607",
+   "caption": "3607"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 210：3608】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3608",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3608.jpg",
+   "asset_id": "3608",
+   "group_id": "3608",
+   "caption": "3608"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 15 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 211：3609】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3609",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3609.jpg",
+   "asset_id": "3609",
+   "group_id": "3609",
+   "caption": "3609"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 212：3610】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3610",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3610.jpg",
+   "asset_id": "3610",
+   "group_id": "3610",
+   "caption": "3610"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 213：3611】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3611",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3611.jpg",
+   "asset_id": "3611",
+   "group_id": "3611",
+   "caption": "3611"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 214：3612】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3612",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3612.jpg",
+   "asset_id": "3612",
+   "group_id": "3612",
+   "caption": "3612"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 215：3613】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3613",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3613.jpg",
+   "asset_id": "3613",
+   "group_id": "3613",
+   "caption": "3613"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 216：3614】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3614",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3614.jpg",
+   "asset_id": "3614",
+   "group_id": "3614",
+   "caption": "3614"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 217：3615】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3615",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3615.jpg",
+   "asset_id": "3615",
+   "group_id": "3615",
+   "caption": "3615"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 218：3616】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3616",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/043-Forest/3616.jpg",
+   "asset_id": "3616",
+   "group_id": "3616",
+   "caption": "3616"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "Forest（结构重排本・真名版）"
+ "title": "Forest（结构重排本・真名版）",
+ "cover": "data/cg_assets/043-Forest/cover.jpg"
 }

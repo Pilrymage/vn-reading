@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章"
+   "text": "序章",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1场（r_0_a）　酒吧里的采访开始"
+   "text": "【▸ 第1场（r_0_a）　酒吧里的采访开始】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -904,14 +907,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第一章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第一章」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第一章"
+   "text": "第一章",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1场（r_1_a）　海德里希卿与黄金"
+   "text": "【▸ 第1场（r_1_a）　海德里希卿与黄金】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1166,7 +1184,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第2场（r_1_b）　――哦哦哦哦欧啦啊啊啊！"
+   "text": "【▸ 第2场（r_1_b）　――哦哦哦哦欧啦啊啊啊！】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2021,7 +2040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3场（r_1_c）　克劳迪娅·耶路撒冷――这家伙是个修女，概括一"
+   "text": "【▸ 第3场（r_1_c）　克劳迪娅·耶路撒冷――这家伙是个修女，概括一】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2591,7 +2611,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4场（r_1_d）　然后。"
+   "text": "【▸ 第4场（r_1_d）　然后。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3106,7 +3127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5场（r_1_e）　那时我们就像这样度日。"
+   "text": "【▸ 第5场（r_1_e）　那时我们就像这样度日。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3631,7 +3653,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6场（r_1_f）　呵呵呵，怎么样。放心了吧？ 太阳照不到这里的"
+   "text": "【▸ 第6场（r_1_f）　呵呵呵，怎么样。放心了吧？ 太阳照不到这里的】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4211,7 +4234,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7场（r_1_g）　城堡名叫威维尔斯堡。"
+   "text": "【▸ 第7场（r_1_g）　城堡名叫威维尔斯堡。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4751,7 +4775,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第8场（r_1_g2）　话说，你不去卡廷啊？"
+   "text": "【▸ 第8场（r_1_g2）　话说，你不去卡廷啊？】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5156,7 +5181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第9场（r_1_h）　可是啊，就算没想那么多，事情也已经够麻烦了。"
+   "text": "【▸ 第9场（r_1_h）　可是啊，就算没想那么多，事情也已经够麻烦了。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6006,7 +6032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第10场（r_1_i）　之后我们下了火车，换乘了好几辆车驶向卡廷。"
+   "text": "【▸ 第10场（r_1_i）　之后我们下了火车，换乘了好几辆车驶向卡廷。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6571,7 +6598,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第11场（r_1_j）　是这样啊。所以丽莎小姐这是第三次来解决灵异现"
+   "text": "【▸ 第11场（r_1_j）　是这样啊。所以丽莎小姐这是第三次来解决灵异现】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8171,7 +8199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第12场（r_1_k）　看来，这样就算是解决了吧"
+   "text": "【▸ 第12场（r_1_k）　看来，这样就算是解决了吧】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10296,7 +10325,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第13场（r_1_l）　原来如此。你也是来调查卡廷灵异的么？"
+   "text": "【▸ 第13场（r_1_l）　原来如此。你也是来调查卡廷灵异的么？】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10701,7 +10731,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第14场（r_1_l2）　一瞬间。"
+   "text": "【▸ 第14场（r_1_l2）　一瞬间。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11366,7 +11397,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第15场（r_1_m）　然后――"
+   "text": "【▸ 第15场（r_1_m）　然后――】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12089,14 +12121,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二章」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二章"
+   "text": "第二章",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1场（r_2_a）　迪娜问起「癌」"
+   "text": "【▸ 第1场（r_2_a）　迪娜问起「癌」】",
+   "anchor": "node-n_00019",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12601,7 +12648,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第2场（r_2_b）　不满一瞬的刹那间，我在小睡中做了个模糊的梦。"
+   "text": "【▸ 第2场（r_2_b）　不满一瞬的刹那间，我在小睡中做了个模糊的梦。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12956,7 +13004,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3场（r_2_c）　白日梦。明晰梦。有声有色有味。"
+   "text": "【▸ 第3场（r_2_c）　白日梦。明晰梦。有声有色有味。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13296,7 +13345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4场（r_2_d）　Bey，Bey……"
+   "text": "【▸ 第4场（r_2_d）　Bey，Bey……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14146,7 +14196,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5场（r_2_e）　哈啊，真是一次让人胃痛的集会呢。你呀，别带这"
+   "text": "【▸ 第5场（r_2_e）　哈啊，真是一次让人胃痛的集会呢。你呀，别带这】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14706,7 +14757,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6场（r_2_f）　什么天使啊，你就扯吧"
+   "text": "【▸ 第6场（r_2_f）　什么天使啊，你就扯吧】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15391,7 +15443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7场（r_2_g）　听到那个词的瞬间，启示如闪电一般在我脑海中驰"
+   "text": "【▸ 第7场（r_2_g）　听到那个词的瞬间，启示如闪电一般在我脑海中驰】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15876,7 +15929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第8场（r_2_h）　威廉、威廉……"
+   "text": "【▸ 第8场（r_2_h）　威廉、威廉……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16166,7 +16220,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第9场（r_2_h2）　而这多灾多难的一天中，无聊的事情接踵而至。"
+   "text": "【▸ 第9场（r_2_h2）　而这多灾多难的一天中，无聊的事情接踵而至。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16921,7 +16976,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第10场（r_2_i）　然后，灾难之日也不止这么一天。"
+   "text": "【▸ 第10场（r_2_i）　然后，灾难之日也不止这么一天。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17151,7 +17207,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第11场（r_2_j）　于是呢，怎么了吗。你这样干站在我面前，很不舒"
+   "text": "【▸ 第11场（r_2_j）　于是呢，怎么了吗。你这样干站在我面前，很不舒】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17866,7 +17923,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第12场（r_2_k）　我倒是明白你想对我做什么……"
+   "text": "【▸ 第12场（r_2_k）　我倒是明白你想对我做什么……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18466,7 +18524,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第13场（r_2_l）　我是这么想的。现在想起来还真是幼稚啊，不过那"
+   "text": "【▸ 第13场（r_2_l）　我是这么想的。现在想起来还真是幼稚啊，不过那】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19476,7 +19535,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第14场（r_2_m2）　天气真好。今天也是晴空万里"
+   "text": "【▸ 第14场（r_2_m2）　天气真好。今天也是晴空万里】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19891,7 +19951,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第15场（r_2_m3）　……呃"
+   "text": "【▸ 第15场（r_2_m3）　……呃】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20146,7 +20207,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第16场（r_2_m）　然而，越接近目的地，我的脚步越是沉重。"
+   "text": "【▸ 第16场（r_2_m）　然而，越接近目的地，我的脚步越是沉重。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20756,7 +20818,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第17场（r_2_n）　欢迎，玛士撒拉。果然又见面了"
+   "text": "【▸ 第17场（r_2_n）　欢迎，玛士撒拉。果然又见面了】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21296,7 +21359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第18场（r_2_o）　切……那笨蛋到底跑哪儿去了"
+   "text": "【▸ 第18场（r_2_o）　切……那笨蛋到底跑哪儿去了】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21696,7 +21760,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第19场（r_2_p）　……那么，一起走吧，克劳迪娅。前往只属于我们"
+   "text": "【▸ 第19场（r_2_p）　……那么，一起走吧，克劳迪娅。前往只属于我们】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22276,7 +22341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第20场（r_2_q）　一滴液体落至我彻底冰冷的身体上。"
+   "text": "【▸ 第20场（r_2_q）　一滴液体落至我彻底冰冷的身体上。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22684,14 +22750,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三章」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三章"
+   "text": "第三章",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1场（r_3_a）　克劳迪娅从梦中醒来"
+   "text": "【▸ 第1场（r_3_a）　克劳迪娅从梦中醒来】",
+   "anchor": "node-n_00040",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23291,7 +23372,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第2场（r_3_b）　北纬七十五度，东经九度――沿着挪威海向斯瓦尔"
+   "text": "【▸ 第2场（r_3_b）　北纬七十五度，东经九度――沿着挪威海向斯瓦尔】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24661,7 +24743,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3场（r_3_c）　――哦哦哦哦哦啦啊啊啊！"
+   "text": "【▸ 第3场（r_3_c）　――哦哦哦哦哦啦啊啊啊！】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25571,7 +25654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4场（r_3_c2）　这走向还真是看不厌呢。不，应该说这就是所谓王"
+   "text": "【▸ 第4场（r_3_c2）　这走向还真是看不厌呢。不，应该说这就是所谓王】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25716,7 +25800,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5场（r_3_d）　咕呜呜呜呜呜呜――"
+   "text": "【▸ 第5场（r_3_d）　咕呜呜呜呜呜呜――】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26101,7 +26186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6场（r_3_e）　铁拳交错。下颚上扬。然后，飞起的血沫将北极的"
+   "text": "【▸ 第6场（r_3_e）　铁拳交错。下颚上扬。然后，飞起的血沫将北极的】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26991,7 +27077,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7场（r_3_f）　等叫声的回声消失，留下的只有一个人。他粗重地"
+   "text": "【▸ 第7场（r_3_f）　等叫声的回声消失，留下的只有一个人。他粗重地】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27311,7 +27398,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第8场（r_3_g）　那时我感到了难以置信的温暖。"
+   "text": "【▸ 第8场（r_3_g）　那时我感到了难以置信的温暖。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27996,7 +28084,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第9场（r_3_h）　听到他的话，我心中涌出的情感。"
+   "text": "【▸ 第9场（r_3_h）　听到他的话，我心中涌出的情感。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28261,7 +28350,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第10场（r_3_i）　随后在我的眼前展开的是，淹没了极圈景色的无垠"
+   "text": "【▸ 第10场（r_3_i）　随后在我的眼前展开的是，淹没了极圈景色的无垠】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28821,7 +28911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第11场（r_3_j）　威廉……"
+   "text": "【▸ 第11场（r_3_j）　威廉……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29306,7 +29397,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第12场（r_3_k）　呜、啊……啊啊啊啊啊啊啊！"
+   "text": "【▸ 第12场（r_3_k）　呜、啊……啊啊啊啊啊啊啊！】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29836,7 +29928,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第13场（r_3_l）　………"
+   "text": "【▸ 第13场（r_3_l）　………】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30336,7 +30429,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第14场（r_3_m）　于是，这样故事就讲完了"
+   "text": "【▸ 第14场（r_3_m）　于是，这样故事就讲完了】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -31191,7 +31285,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第15场（r_3_n）　那是不满一瞬、只有刹那的小睡……他缓缓睁眼，"
+   "text": "【▸ 第15场（r_3_n）　那是不满一瞬、只有刹那的小睡……他缓缓睁眼，】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31269,14 +31364,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录 · 系统界面字符串（非剧情，游戏本身无选项）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录 · 系统界面字符串（非剧情，游戏本身无选项）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录 · 系统界面字符串（非剧情，游戏本身无选项）"
+   "text": "附录 · 系统界面字符串（非剧情，游戏本身无选项）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ seg3 字符串池里的 UI 文案"
+   "text": "【▸ seg3 字符串池里的 UI 文案】",
+   "anchor": "node-n_00056",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -31354,5 +31464,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/066-Ikabey/cover.jpg"
 }

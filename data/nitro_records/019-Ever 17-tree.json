@@ -21,12 +21,14 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　少年視点（少年／桑古木）（第2日　S2A…S2A｜60 段 / 804 字）"
+   "text": "第一部　少年視点（少年／桑古木）（第2日　S2A…S2A｜60 段 / 804 字）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "narration",
    "speaker": "",
-   "text": "水面淹过了喉咙，冰冷的海水窜进口中。"
+   "text": "水面淹过了喉咙，冰冷的海水窜进口中。",
+   "anchor": "node-n_00001"
   },
   {
    "kind": "narration",
@@ -51,7 +53,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第2日 A 块　S2A（少年視点（少年／桑古木））"
+   "text": "【▸ 第2日 A 块　S2A（少年視点（少年／桑古木））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -329,14 +332,28 @@
    "text": "「我没有这样说。」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　武視点（倉成武）（第1–6日　T1A…T6B｜10859 段 / 155068 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　武視点（倉成武）（第1–6日　T1A…T6B｜10859 段 / 155068 字）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　武視点（倉成武）（第1–6日　T1A…T6B｜10859 段 / 155068 字）"
+   "text": "第二部　武視点（倉成武）（第1–6日　T1A…T6B｜10859 段 / 155068 字）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "speech",
    "speaker": "武",
-   "text": "「可是你的眼神说了。」"
+   "text": "「可是你的眼神说了。」",
+   "anchor": "node-n_00003"
   },
   {
    "kind": "speech",
@@ -356,7 +373,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　S3A（少年視点（少年／桑古木））"
+   "text": "【▸ 交叉：第3日 A 块　S3A（少年視点（少年／桑古木））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -401,7 +419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第5日 A 块　S5A（少年視点（少年／桑古木））"
+   "text": "【▸ 交叉：第5日 A 块　S5A（少年視点（少年／桑古木））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -506,7 +525,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第4日 A 块　Y4A（優編（茜ヶ崎優））"
+   "text": "【▸ 交叉：第4日 A 块　Y4A（優編（茜ヶ崎優））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -516,7 +536,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第2日 B 块　T2B（武視点（倉成武））"
+   "text": "【▸ 第2日 B 块　T2B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2861,7 +2882,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第2日 C 块　T2C（武視点（倉成武））"
+   "text": "【▸ 第2日 C 块　T2C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8761,7 +8783,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12116,7 +12139,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 B 块　T3B（武視点（倉成武））"
+   "text": "【▸ 第3日 B 块　T3B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14961,7 +14985,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 C 块　T3C（武視点（倉成武））"
+   "text": "【▸ 第3日 C 块　T3C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16541,7 +16566,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4日 A 块　T4A（武視点（倉成武））"
+   "text": "【▸ 第4日 A 块　T4A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19716,7 +19742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4日 B 块　T4B（武視点（倉成武））"
+   "text": "【▸ 第4日 B 块　T4B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24741,7 +24768,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4日 C 块　T4C（武視点（倉成武））"
+   "text": "【▸ 第4日 C 块　T4C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27701,7 +27729,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27721,7 +27750,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4日 C 块　T4C（武視点（倉成武））"
+   "text": "【▸ 第4日 C 块　T4C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30011,7 +30041,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5日 A 块　T5A（武視点（倉成武））"
+   "text": "【▸ 第5日 A 块　T5A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30461,7 +30492,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第2日 B 块　T2B（武視点（倉成武））"
+   "text": "【▸ 第2日 B 块　T2B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30471,7 +30503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5日 A 块　T5A（武視点（倉成武））"
+   "text": "【▸ 第5日 A 块　T5A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32606,7 +32639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5日 B 块　T5B（武視点（倉成武））"
+   "text": "【▸ 第5日 B 块　T5B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34666,7 +34700,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5日 C 块　T5C（武視点（倉成武））"
+   "text": "【▸ 第5日 C 块　T5C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42696,7 +42731,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1日 A 块　T1A（武視点（倉成武））"
+   "text": "【▸ 第1日 A 块　T1A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43096,7 +43132,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　T6A（武視点（倉成武））"
+   "text": "【▸ 第6日 A 块　T6A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46821,7 +46858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51381,7 +51419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52671,7 +52710,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1日 B 块　T1B（武視点（倉成武））"
+   "text": "【▸ 第1日 B 块　T1B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52801,7 +52841,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52861,7 +52902,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1日 C 块　T1C（武視点（倉成武））"
+   "text": "【▸ 第1日 C 块　T1C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52876,7 +52918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53431,7 +53474,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1日 C 块　T1C（武視点（倉成武））"
+   "text": "【▸ 第1日 C 块　T1C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53676,7 +53720,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第2日 T 块　C2T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第2日 T 块　C2T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53701,7 +53746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第2日 C 块　T2C（武視点（倉成武））"
+   "text": "【▸ 第2日 C 块　T2C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53781,7 +53827,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第2日 T 块　C2T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第2日 T 块　C2T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54779,14 +54826,29 @@
    "text": "「也就是说，暂时无计可施了是吗……？」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　武視点（倉成武）（第1–7日　T1C…T7T｜4307 段 / 62876 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　武視点（倉成武）（第1–7日　T1C…T7T｜4307 段 / 62876 字）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　武視点（倉成武）（第1–7日　T1C…T7T｜4307 段 / 62876 字）"
+   "text": "第三部　武視点（倉成武）（第1–7日　T1C…T7T｜4307 段 / 62876 字）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "anchor": "node-n_00034",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56291,7 +56353,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56301,7 +56364,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56311,7 +56375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56386,7 +56451,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56396,7 +56462,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56601,7 +56668,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56706,7 +56774,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56721,7 +56790,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56831,7 +56901,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56841,7 +56912,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56996,7 +57068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57396,7 +57469,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60951,7 +61025,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 L 块　T7L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 第7日 L 块　T7L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62176,7 +62251,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67501,7 +67577,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -70841,7 +70918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71151,7 +71229,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71241,7 +71320,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71256,7 +71336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第1日 T 块　C1T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71406,7 +71487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第2日 T 块　C2T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第2日 T 块　C2T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71576,7 +71658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1日 C 块　T1C（武視点（倉成武））"
+   "text": "【▸ 第1日 C 块　T1C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71731,7 +71814,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第2日 T 块　C2T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第2日 T 块　C2T（可可編（八神可可））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72216,7 +72300,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72226,7 +72311,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72271,7 +72357,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72281,7 +72368,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72321,7 +72409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72351,7 +72440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72456,7 +72546,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72471,7 +72562,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72481,7 +72573,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72491,7 +72584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72526,7 +72620,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72561,7 +72656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72571,7 +72667,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72651,7 +72748,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72671,7 +72769,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72716,7 +72815,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72726,7 +72826,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72791,7 +72892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73076,7 +73178,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73121,7 +73224,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73136,7 +73240,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73226,7 +73331,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73276,7 +73382,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73291,7 +73398,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73311,7 +73419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73451,7 +73560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73461,7 +73571,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73686,7 +73797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 交叉：第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75766,7 +75878,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　S3A（少年視点（少年／桑古木））"
+   "text": "【▸ 交叉：第3日 A 块　S3A（少年視点（少年／桑古木））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76579,14 +76692,29 @@
    "text": "「沙罗？」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　可可編（八神可可）（第3–7日　C3A…C7A｜5629 段 / 100598 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　可可編（八神可可）（第3–7日　C3A…C7A｜5629 段 / 100598 字）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　可可編（八神可可）（第3–7日　C3A…C7A｜5629 段 / 100598 字）"
+   "text": "第四部　可可編（八神可可）（第3–7日　C3A…C7A｜5629 段 / 100598 字）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 第3日 A 块　C3A（可可編（八神可可））】",
+   "anchor": "node-n_00086",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79716,7 +79844,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　T3A（武視点（倉成武））"
+   "text": "【▸ 交叉：第3日 A 块　T3A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79856,7 +79985,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第3日 A 块　C3A（可可編（八神可可））"
+   "text": "【▸ 第3日 A 块　C3A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81376,7 +81506,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4日 A 块　C4A（可可編（八神可可））"
+   "text": "【▸ 第4日 A 块　C4A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88646,7 +88777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第1日 C 块　S1C（少年視点（少年／桑古木））"
+   "text": "【▸ 交叉：第1日 C 块　S1C（少年視点（少年／桑古木））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88681,7 +88813,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第4日 A 块　C4A（可可編（八神可可））"
+   "text": "【▸ 第4日 A 块　C4A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89371,7 +89504,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5日 A 块　C5A（可可編（八神可可））"
+   "text": "【▸ 第5日 A 块　C5A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93071,7 +93205,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第5日 A 块　T5A（武視点（倉成武））"
+   "text": "【▸ 交叉：第5日 A 块　T5A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93176,7 +93311,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第5日 A 块　C5A（可可編（八神可可））"
+   "text": "【▸ 第5日 A 块　C5A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97661,7 +97797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 A 块　T6A（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 A 块　T6A（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97726,7 +97863,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97771,7 +97909,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97811,7 +97950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97826,7 +97966,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97836,7 +97977,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97851,7 +97993,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97866,7 +98009,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97891,7 +98035,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97906,7 +98051,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97926,7 +98072,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97956,7 +98103,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97976,7 +98124,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97986,7 +98135,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98026,7 +98176,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98051,7 +98202,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98116,7 +98268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98131,7 +98284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98221,7 +98375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98236,7 +98391,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98351,7 +98507,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98446,7 +98603,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98536,7 +98694,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98546,7 +98705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98556,7 +98716,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98566,7 +98727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98681,7 +98843,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98696,7 +98859,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98706,7 +98870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98736,7 +98901,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98766,7 +98932,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98791,7 +98958,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98856,7 +99024,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98881,7 +99050,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98891,7 +99061,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98916,7 +99087,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98931,7 +99103,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98981,7 +99154,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99001,7 +99175,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99046,7 +99221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99056,7 +99232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99136,7 +99313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99156,7 +99334,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99181,7 +99360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99246,7 +99426,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99306,7 +99487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99341,7 +99523,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99371,7 +99554,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99386,7 +99570,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99406,7 +99591,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99456,7 +99642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99471,7 +99658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99481,7 +99669,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99501,7 +99690,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99511,7 +99701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99531,7 +99722,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99541,7 +99733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99561,7 +99754,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99571,7 +99765,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99591,7 +99786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99601,7 +99797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99631,7 +99828,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99641,7 +99839,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99656,7 +99855,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99666,7 +99866,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99681,7 +99882,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99691,7 +99893,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99736,7 +99939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99746,7 +99950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17"
+   "text": "【▸ 交叉：第6日 L 块　T6L（武視点（倉成武））　第6/7日 L 块＝空（Sora）编分支：段内【空】对话最多，对应 movie/end_so00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99771,7 +99976,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99851,7 +100057,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99896,7 +100103,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99936,7 +100144,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99951,7 +100160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99961,7 +100171,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99971,7 +100182,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99991,7 +100203,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100006,7 +100219,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100026,7 +100240,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100036,7 +100251,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100056,7 +100272,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100066,7 +100283,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100126,7 +100344,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100141,7 +100360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100156,7 +100376,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100176,7 +100397,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100201,7 +100423,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100231,7 +100454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100246,7 +100470,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100266,7 +100491,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100316,7 +100542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100326,7 +100553,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100336,7 +100564,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100366,7 +100595,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100376,7 +100606,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100416,7 +100647,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100426,7 +100658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100451,7 +100684,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101056,7 +101290,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101066,7 +101301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101086,7 +101322,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101111,7 +101348,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101206,7 +101444,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101266,7 +101505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101276,7 +101516,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101311,7 +101552,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101336,7 +101578,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101351,7 +101594,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101361,7 +101605,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101396,7 +101641,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101411,7 +101657,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101471,7 +101718,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101486,7 +101734,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101501,7 +101750,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101531,7 +101781,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101541,7 +101792,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101551,7 +101803,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101561,7 +101814,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101571,7 +101825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101586,7 +101841,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101596,7 +101852,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101616,7 +101873,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101626,7 +101884,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101646,7 +101905,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101656,7 +101916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101676,7 +101937,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101891,7 +102153,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101906,7 +102169,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101916,7 +102180,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101926,7 +102191,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101946,7 +102212,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101966,7 +102233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101976,7 +102244,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101986,7 +102255,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101996,7 +102266,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102006,7 +102277,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102016,7 +102288,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102031,7 +102304,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102041,7 +102315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102051,7 +102326,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102061,7 +102337,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102071,7 +102348,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102081,7 +102359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102091,7 +102370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102101,7 +102381,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102111,7 +102392,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102121,7 +102403,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102131,7 +102414,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102141,7 +102425,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102181,7 +102466,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102221,7 +102507,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102236,7 +102523,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102266,7 +102554,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102291,7 +102580,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102346,7 +102636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102361,7 +102652,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102386,7 +102678,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102401,7 +102694,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102421,7 +102715,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102436,7 +102731,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102456,7 +102752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102476,7 +102773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102511,7 +102809,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102531,7 +102830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102561,7 +102861,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102571,7 +102872,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102586,7 +102888,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102656,7 +102959,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102861,7 +103165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102876,7 +103181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103066,7 +103372,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103076,7 +103383,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103111,7 +103419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103121,7 +103430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103131,7 +103441,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103141,7 +103452,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103151,7 +103463,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103161,7 +103474,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103191,7 +103505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103221,7 +103536,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103236,7 +103552,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103246,7 +103563,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103371,7 +103689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103381,7 +103700,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103401,7 +103721,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103416,7 +103737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103431,7 +103753,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103441,7 +103764,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103451,7 +103775,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103466,7 +103791,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103476,7 +103802,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103486,7 +103813,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103521,7 +103849,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第6日 T 块　T6T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103676,7 +104005,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 A 块　S6A（少年視点（少年／桑古木））"
+   "text": "【▸ 交叉：第6日 A 块　S6A（少年視点（少年／桑古木））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104256,7 +104586,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104276,7 +104607,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104301,7 +104633,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104331,7 +104664,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104341,7 +104675,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104351,7 +104686,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104381,7 +104717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104391,7 +104728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104436,7 +104774,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第3日 A 块　S3A（少年視点（少年／桑古木））"
+   "text": "【▸ 交叉：第3日 A 块　S3A（少年視点（少年／桑古木））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104521,7 +104860,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104546,7 +104886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104556,7 +104897,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104581,7 +104923,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104606,7 +104949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104621,7 +104965,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104641,7 +104986,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104676,7 +105022,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104701,7 +105048,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104756,7 +105104,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104776,7 +105125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104801,7 +105151,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104811,7 +105162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104831,7 +105183,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104846,7 +105199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104881,7 +105235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104896,7 +105251,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104916,7 +105272,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104926,7 +105283,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104946,7 +105304,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104956,7 +105315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104966,7 +105326,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104986,7 +105347,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105051,7 +105413,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105066,7 +105429,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105146,7 +105510,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105176,7 +105541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105186,7 +105552,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105196,7 +105563,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105206,7 +105574,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105221,7 +105590,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105246,7 +105616,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105256,7 +105627,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105271,7 +105643,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105286,7 +105659,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105316,7 +105690,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105371,7 +105746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105386,7 +105762,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105396,7 +105773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105406,7 +105784,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105426,7 +105805,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105456,7 +105836,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105496,7 +105877,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105526,7 +105908,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105581,7 +105964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105596,7 +105980,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105621,7 +106006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105646,7 +106032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105671,7 +106058,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105696,7 +106084,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105726,7 +106115,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105756,7 +106146,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105776,7 +106167,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105796,7 +106188,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105806,7 +106199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105816,7 +106210,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105826,7 +106221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105896,7 +106292,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105991,7 +106388,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106001,7 +106399,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106089,14 +106488,29 @@
    "text": "但是……现在不是沉浸在悲伤中的时候。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　可可編（八神可可）（第6–7日　C6A…C7A｜2164 段 / 39206 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　可可編（八神可可）（第6–7日　C6A…C7A｜2164 段 / 39206 字）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　可可編（八神可可）（第6–7日　C6A…C7A｜2164 段 / 39206 字）"
+   "text": "第五部　可可編（八神可可）（第6–7日　C6A…C7A｜2164 段 / 39206 字）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17"
+   "text": "【▸ 交叉：第7日 T 块　T7T（武視点（倉成武））　第6/7日 T 块＝鸠（Tsugumi）编分支：段内【鸠】【月海】最多，对应 movie/end_tu00.e17】",
+   "anchor": "node-n_00358",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106331,7 +106745,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -107741,7 +108156,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -107811,7 +108227,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109076,7 +109493,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第6日 B 块　T6B（武視点（倉成武））"
+   "text": "【▸ 交叉：第6日 B 块　T6B（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109091,7 +109509,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第7日 A 块　C7A（可可編（八神可可））"
+   "text": "【▸ 第7日 A 块　C7A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -114911,7 +115330,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第6日 A 块　C6A（可可編（八神可可））"
+   "text": "【▸ 第6日 A 块　C6A（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116949,14 +117369,29 @@
    "text": "空挥了挥手，全息影像就立刻出现她的眼前。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　武視点（倉成武）（第1日　T1C…T1C｜2001 段 / 32958 字）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　武視点（倉成武）（第1日　T1C…T1C｜2001 段 / 32958 字）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　武視点（倉成武）（第1日　T1C…T1C｜2001 段 / 32958 字）"
+   "text": "第六部　武視点（倉成武）（第1日　T1C…T1C｜2001 段 / 32958 字）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1日 C 块　T1C（武視点（倉成武））"
+   "text": "【▸ 第1日 C 块　T1C（武視点（倉成武））】",
+   "anchor": "node-n_00365",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119206,7 +119641,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交叉：第1日 S 块　C1S（可可編（八神可可））"
+   "text": "【▸ 交叉：第1日 S 块　C1S（可可編（八神可可））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119331,7 +119767,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第1日 C 块　T1C（武視点（倉成武））"
+   "text": "【▸ 第1日 C 块　T1C（武視点（倉成武））】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126975,5 +127412,6 @@
   }
  ],
  "status": [],
- "title": "Ever 17（树状重排）"
+ "title": "Ever 17（树状重排）",
+ "cover": "data/cg_assets/019-Ever 17/cover.jpg"
 }

@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　正篇（无配音）"
+   "text": "第一部　正篇（无配音）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "序章"
+   "text": "【序章】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -786,7 +789,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　７Ｆ"
+   "text": "【第1章　７Ｆ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -2551,7 +2555,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　银色的酷派"
+   "text": "【第2章　银色的酷派】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -5161,7 +5166,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　地图"
+   "text": "【第3章　地图】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -7361,7 +7367,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　翡翠色的大海（一〜三）"
+   "text": "【第4章　翡翠色的大海（一〜三）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -8971,7 +8978,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　一号公路（一〜三）"
+   "text": "【第5章　一号公路（一〜三）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -10886,7 +10894,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　艾歌"
+   "text": "【第6章　艾歌】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -12561,7 +12570,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　那耳喀索斯"
+   "text": "【第7章　那耳喀索斯】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -14281,7 +14291,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　白石建筑公司"
+   "text": "【第8章　白石建筑公司】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -15044,14 +15055,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　正篇（有配音版　ＶＯＩＣＥＤ；同一剧本的另一次汉化，用词有细微差异）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　正篇（有配音版　ＶＯＩＣＥＤ；同一剧本的另一次汉化，用词有细微差异）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　正篇（有配音版　ＶＯＩＣＥＤ；同一剧本的另一次汉化，用词有细微差异）"
+   "text": "第二部　正篇（有配音版　ＶＯＩＣＥＤ；同一剧本的另一次汉化，用词有细微差异）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "序章　ＶＯＩＣＥＤ"
+   "text": "【序章　ＶＯＩＣＥＤ】",
+   "anchor": "node-n_00011",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -15821,7 +15847,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　７Ｆ　ＶＯＩＣＥＤ"
+   "text": "【第1章　７Ｆ　ＶＯＩＣＥＤ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -17586,7 +17613,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　银色的酷派　ＶＯＩＣＥＤ"
+   "text": "【第2章　银色的酷派　ＶＯＩＣＥＤ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -20196,7 +20224,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　地图　ＶＯＩＣＥＤ"
+   "text": "【第3章　地图　ＶＯＩＣＥＤ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -22401,7 +22430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　翡翠色的大海（一〜三）　ＶＯＩＣＥＤ"
+   "text": "【第4章　翡翠色的大海（一〜三）　ＶＯＩＣＥＤ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -24011,7 +24041,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　一号公路（一〜三）　ＶＯＩＣＥＤ"
+   "text": "【第5章　一号公路（一〜三）　ＶＯＩＣＥＤ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -25926,7 +25957,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　艾歌　ＶＯＩＣＥＤ"
+   "text": "【第6章　艾歌　ＶＯＩＣＥＤ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -27601,7 +27633,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　那耳喀索斯　ＶＯＩＣＥＤ"
+   "text": "【第7章　那耳喀索斯　ＶＯＩＣＥＤ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -29321,7 +29354,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　白石建筑公司　ＶＯＩＣＥＤ"
+   "text": "【第8章　白石建筑公司　ＶＯＩＣＥＤ】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30084,14 +30118,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录一　原作「制作创意・后记・鸣谢・关于中文化」」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录一　原作「制作创意・后记・鸣谢・关于中文化」」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录一　原作「制作创意・后记・鸣谢・关于中文化」"
+   "text": "附录一　原作「制作创意・后记・鸣谢・关于中文化」",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "标题画面署名（ＳＴＡＧＥ　ＮＡＮＡ　ＶＯＬ２４）"
+   "text": "【标题画面署名（ＳＴＡＧＥ　ＮＡＮＡ　ＶＯＬ２４）】",
+   "anchor": "node-n_00021",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30111,7 +30160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "选单：制作创意／制作后记／关于内容／鸣谢／关于中文化"
+   "text": "【选单：制作创意／制作后记／关于内容／鸣谢／关于中文化】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -30151,7 +30201,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "制作创意"
+   "text": "【制作创意】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30256,7 +30307,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "制作后记"
+   "text": "【制作后记】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30501,7 +30553,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "关于内容"
+   "text": "【关于内容】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30596,7 +30649,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "鸣谢"
+   "text": "【鸣谢】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30701,7 +30755,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "关于中文化（ＫＦＣ 组介绍入口）"
+   "text": "【关于中文化（ＫＦＣ 组介绍入口）】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -30754,14 +30809,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录二　汉化组「ＫＦＣ」感言」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录二　汉化组「ＫＦＣ」感言」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录二　汉化组「ＫＦＣ」感言"
+   "text": "附录二　汉化组「ＫＦＣ」感言",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：关于ＫＥＹ　ＦＡＮＳ　ＣＬＵＢ（kfc01）"
+   "text": "【汉化组：关于ＫＥＹ　ＦＡＮＳ　ＣＬＵＢ（kfc01）】",
+   "anchor": "node-n_00029",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -30926,7 +30996,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：关于策划／翻译（kfc02）"
+   "text": "【汉化组：关于策划／翻译（kfc02）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31146,7 +31217,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：关于润色（kfc04）"
+   "text": "【汉化组：关于润色（kfc04）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31446,7 +31518,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：关于美工（kfc05）"
+   "text": "【汉化组：关于美工（kfc05）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31721,7 +31794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：关于繁体版制作（kfc06）"
+   "text": "【汉化组：关于繁体版制作（kfc06）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -31821,7 +31895,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：关于ＭＡＤ／屏幕保护程序（kfc07）"
+   "text": "【汉化组：关于ＭＡＤ／屏幕保护程序（kfc07）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32046,7 +32121,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：关于ＭＡＤ插图（kfc08）"
+   "text": "【汉化组：关于ＭＡＤ插图（kfc08）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32336,7 +32412,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：关于系统主题套件（kfc09）"
+   "text": "【汉化组：关于系统主题套件（kfc09）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -32401,14 +32478,2549 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "汉化组：kfc10（脚本只有 goto，无正文）"
+   "text": "【汉化组：kfc10（脚本只有 goto，无正文）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：amazora02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-amazora02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/amazora02.jpg",
+   "asset_id": "amazora02",
+   "group_id": "amazora02",
+   "caption": "amazora02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：amazora03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-amazora03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/amazora03.jpg",
+   "asset_id": "amazora03",
+   "group_id": "amazora03",
+   "caption": "amazora03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/b.jpg",
+   "asset_id": "b",
+   "group_id": "b",
+   "caption": "b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：byoin7_rouka】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-byoin7",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/byoin7_rouka.jpg",
+   "asset_id": "byoin7_rouka",
+   "group_id": "byoin7",
+   "caption": "byoin7_rouka"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：byoin_chusyajo】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-byoin_chusyajo",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/byoin_chusyajo.jpg",
+   "asset_id": "byoin_chusyajo",
+   "group_id": "byoin_chusyajo",
+   "caption": "byoin_chusyajo"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：byoin_heya_yu2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-byoin_heya_yu2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/byoin_heya_yu2.jpg",
+   "asset_id": "byoin_heya_yu2",
+   "group_id": "byoin_heya_yu2",
+   "caption": "byoin_heya_yu2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：byoin_rouka】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-byoin_rouka",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/byoin_rouka.jpg",
+   "asset_id": "byoin_rouka",
+   "group_id": "byoin_rouka",
+   "caption": "byoin_rouka"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：c00】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c00",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c00.jpg",
+   "asset_id": "c00",
+   "group_id": "c00",
+   "caption": "c00"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：c001（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c001.jpg",
+   "asset_id": "c001",
+   "group_id": "c001",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c001a.jpg",
+   "asset_id": "c001a",
+   "group_id": "c001",
+   "caption": "差分 2/3：c001a"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c001b.jpg",
+   "asset_id": "c001b",
+   "group_id": "c001",
+   "caption": "差分 3/3：c001b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：c002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c002.jpg",
+   "asset_id": "c002",
+   "group_id": "c002",
+   "caption": "c002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：c003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c003.jpg",
+   "asset_id": "c003",
+   "group_id": "c003",
+   "caption": "c003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：c004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c004.jpg",
+   "asset_id": "c004",
+   "group_id": "c004",
+   "caption": "c004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：c005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c005.jpg",
+   "asset_id": "c005",
+   "group_id": "c005",
+   "caption": "c005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：c0052】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c0052",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c0052.jpg",
+   "asset_id": "c0052",
+   "group_id": "c0052",
+   "caption": "c0052"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：c03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c03.jpg",
+   "asset_id": "c03",
+   "group_id": "c03",
+   "caption": "c03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：c032】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c032",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c032.jpg",
+   "asset_id": "c032",
+   "group_id": "c032",
+   "caption": "c032"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：c033】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c033",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c033.jpg",
+   "asset_id": "c033",
+   "group_id": "c033",
+   "caption": "c033"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：c04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c04.jpg",
+   "asset_id": "c04",
+   "group_id": "c04",
+   "caption": "c04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：c042】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c042",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c042.jpg",
+   "asset_id": "c042",
+   "group_id": "c042",
+   "caption": "c042"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：c043】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c043",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/c043.jpg",
+   "asset_id": "c043",
+   "group_id": "c043",
+   "caption": "c043"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：car_byoin_chusyajo】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-car_byoin_chusyajo",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/car_byoin_chusyajo.jpg",
+   "asset_id": "car_byoin_chusyajo",
+   "group_id": "car_byoin_chusyajo",
+   "caption": "car_byoin_chusyajo"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：car_byoin_chusyajo_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-car_byoin_chusyajo_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/car_byoin_chusyajo_yoru.jpg",
+   "asset_id": "car_byoin_chusyajo_yoru",
+   "group_id": "car_byoin_chusyajo_yoru",
+   "caption": "car_byoin_chusyajo_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：car_byoin_chusyajo_yoru_ame】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-car_byoin_chusyajo_yoru_ame",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/car_byoin_chusyajo_yoru_ame.jpg",
+   "asset_id": "car_byoin_chusyajo_yoru_ame",
+   "group_id": "car_byoin_chusyajo_yoru_ame",
+   "caption": "car_byoin_chusyajo_yoru_ame"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：car_michi01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-car_michi01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/car_michi01.jpg",
+   "asset_id": "car_michi01",
+   "group_id": "car_michi01",
+   "caption": "car_michi01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：car_naname_michi01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-car_naname_michi01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/car_naname_michi01.jpg",
+   "asset_id": "car_naname_michi01",
+   "group_id": "car_naname_michi01",
+   "caption": "car_naname_michi01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：carkey】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-carkey",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/carkey.jpg",
+   "asset_id": "carkey",
+   "group_id": "carkey",
+   "caption": "carkey"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：chicken00a（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chicken00",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chicken00a.jpg",
+   "asset_id": "chicken00a",
+   "group_id": "chicken00",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chicken00b.jpg",
+   "asset_id": "chicken00b",
+   "group_id": "chicken00",
+   "caption": "差分 2/2：chicken00b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：chicken01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chicken01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chicken01.jpg",
+   "asset_id": "chicken01",
+   "group_id": "chicken01",
+   "caption": "chicken01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：chicken02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chicken02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chicken02.jpg",
+   "asset_id": "chicken02",
+   "group_id": "chicken02",
+   "caption": "chicken02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：chicken03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chicken03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chicken03.jpg",
+   "asset_id": "chicken03",
+   "group_id": "chicken03",
+   "caption": "chicken03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：chicken04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chicken04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chicken04.jpg",
+   "asset_id": "chicken04",
+   "group_id": "chicken04",
+   "caption": "chicken04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：chicken05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chicken05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chicken05.jpg",
+   "asset_id": "chicken05",
+   "group_id": "chicken05",
+   "caption": "chicken05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：chicken06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chicken06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chicken06.jpg",
+   "asset_id": "chicken06",
+   "group_id": "chicken06",
+   "caption": "chicken06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：chusha_hamabe_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chusha_hamabe_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chusha_hamabe_yu.jpg",
+   "asset_id": "chusha_hamabe_yu",
+   "group_id": "chusha_hamabe_yu",
+   "caption": "chusha_hamabe_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：chusha_michi2_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chusha_michi2_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chusha_michi2_yoru.jpg",
+   "asset_id": "chusha_michi2_yoru",
+   "group_id": "chusha_michi2_yoru",
+   "caption": "chusha_michi2_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：chusha_michi2_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chusha_michi2_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chusha_michi2_yu.jpg",
+   "asset_id": "chusha_michi2_yu",
+   "group_id": "chusha_michi2_yu",
+   "caption": "chusha_michi2_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：chusha_michi_ame_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chusha_michi_ame_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/chusha_michi_ame_yoru.jpg",
+   "asset_id": "chusha_michi_ame_yoru",
+   "group_id": "chusha_michi_ame_yoru",
+   "caption": "chusha_michi_ame_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：coin_tennai】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-coin_tennai",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/coin_tennai.jpg",
+   "asset_id": "coin_tennai",
+   "group_id": "coin_tennai",
+   "caption": "coin_tennai"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：danwa】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-danwa",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/danwa.jpg",
+   "asset_id": "danwa",
+   "group_id": "danwa",
+   "caption": "danwa"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：danwa_ame】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-danwa_ame",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/danwa_ame.jpg",
+   "asset_id": "danwa_ame",
+   "group_id": "danwa_ame",
+   "caption": "danwa_ame"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：danwa_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-danwa_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/danwa_yoru.jpg",
+   "asset_id": "danwa_yoru",
+   "group_id": "danwa_yoru",
+   "caption": "danwa_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：gs】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-gs",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/gs.jpg",
+   "asset_id": "gs",
+   "group_id": "gs",
+   "caption": "gs"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：hashigeta】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hashigeta",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/hashigeta.jpg",
+   "asset_id": "hashigeta",
+   "group_id": "hashigeta",
+   "caption": "hashigeta"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：hiki_kosoku】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hiki_kosoku",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/hiki_kosoku.jpg",
+   "asset_id": "hiki_kosoku",
+   "group_id": "hiki_kosoku",
+   "caption": "hiki_kosoku"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：hiki_kosoku2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hiki_kosoku2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/hiki_kosoku2.jpg",
+   "asset_id": "hiki_kosoku2",
+   "group_id": "hiki_kosoku2",
+   "caption": "hiki_kosoku2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：hiki_shigai_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hiki_shigai_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/hiki_shigai_yu.jpg",
+   "asset_id": "hiki_shigai_yu",
+   "group_id": "hiki_shigai_yu",
+   "caption": "hiki_shigai_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：image01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-image01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/image01.jpg",
+   "asset_id": "image01",
+   "group_id": "image01",
+   "caption": "image01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：imege03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege03.jpg",
+   "asset_id": "imege03",
+   "group_id": "imege03",
+   "caption": "imege03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：imege04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege04.jpg",
+   "asset_id": "imege04",
+   "group_id": "imege04",
+   "caption": "imege04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：imege05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege05.jpg",
+   "asset_id": "imege05",
+   "group_id": "imege05",
+   "caption": "imege05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：imege06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege06.jpg",
+   "asset_id": "imege06",
+   "group_id": "imege06",
+   "caption": "imege06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：imege07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege07.jpg",
+   "asset_id": "imege07",
+   "group_id": "imege07",
+   "caption": "imege07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：imege072】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege072",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege072.jpg",
+   "asset_id": "imege072",
+   "group_id": "imege072",
+   "caption": "imege072"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：imege09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege09.jpg",
+   "asset_id": "imege09",
+   "group_id": "imege09",
+   "caption": "imege09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：imege92】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege92",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege92.jpg",
+   "asset_id": "imege92",
+   "group_id": "imege92",
+   "caption": "imege92"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：imege93】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege93",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege93.jpg",
+   "asset_id": "imege93",
+   "group_id": "imege93",
+   "caption": "imege93"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：imege94】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-imege94",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/imege94.jpg",
+   "asset_id": "imege94",
+   "group_id": "imege94",
+   "caption": "imege94"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：joku_kosoku】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-joku_kosoku",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/joku_kosoku.jpg",
+   "asset_id": "joku_kosoku",
+   "group_id": "joku_kosoku",
+   "caption": "joku_kosoku"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：joku_kosoku_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-joku_kosoku_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/joku_kosoku_yu.jpg",
+   "asset_id": "joku_kosoku_yu",
+   "group_id": "joku_kosoku_yu",
+   "caption": "joku_kosoku_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：joku_shigaichi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-joku_shigaichi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/joku_shigaichi.jpg",
+   "asset_id": "joku_shigaichi",
+   "group_id": "joku_shigaichi",
+   "caption": "joku_shigaichi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：kfc01（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-kfc01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/kfc01.jpg",
+   "asset_id": "kfc01",
+   "group_id": "kfc01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/kfc01c.jpg",
+   "asset_id": "kfc01c",
+   "group_id": "kfc01",
+   "caption": "差分 2/3：kfc01c"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/kfc01d.jpg",
+   "asset_id": "kfc01d",
+   "group_id": "kfc01",
+   "caption": "差分 3/3：kfc01d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：naname_inaka_ame2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_inaka_ame2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_inaka_ame2.jpg",
+   "asset_id": "naname_inaka_ame2",
+   "group_id": "naname_inaka_ame2",
+   "caption": "naname_inaka_ame2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：naname_inaka_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_inaka_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_inaka_yoru.jpg",
+   "asset_id": "naname_inaka_yoru",
+   "group_id": "naname_inaka_yoru",
+   "caption": "naname_inaka_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：naname_inaka_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_inaka_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_inaka_yu.jpg",
+   "asset_id": "naname_inaka_yu",
+   "group_id": "naname_inaka_yu",
+   "caption": "naname_inaka_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：naname_machi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_machi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_machi.jpg",
+   "asset_id": "naname_machi",
+   "group_id": "naname_machi",
+   "caption": "naname_machi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：naname_machi2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_machi2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_machi2.jpg",
+   "asset_id": "naname_machi2",
+   "group_id": "naname_machi2",
+   "caption": "naname_machi2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：naname_machi2_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_machi2_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_machi2_yoru.jpg",
+   "asset_id": "naname_machi2_yoru",
+   "group_id": "naname_machi2_yoru",
+   "caption": "naname_machi2_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：naname_michi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_michi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_michi.jpg",
+   "asset_id": "naname_michi",
+   "group_id": "naname_michi",
+   "caption": "naname_michi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：naname_michi_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_michi_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_michi_yoru.jpg",
+   "asset_id": "naname_michi_yoru",
+   "group_id": "naname_michi_yoru",
+   "caption": "naname_michi_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：naname_yuki】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-naname_yuki",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/naname_yuki.jpg",
+   "asset_id": "naname_yuki",
+   "group_id": "naname_yuki",
+   "caption": "naname_yuki"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：nar01（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-nar01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/nar01.jpg",
+   "asset_id": "nar01",
+   "group_id": "nar01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/nar01c.jpg",
+   "asset_id": "nar01c",
+   "group_id": "nar01",
+   "caption": "差分 2/3：nar01c"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/nar01d.jpg",
+   "asset_id": "nar01d",
+   "group_id": "nar01",
+   "caption": "差分 3/3：nar01d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：narcissu_b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-narcissu_b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/narcissu_b.jpg",
+   "asset_id": "narcissu_b",
+   "group_id": "narcissu_b",
+   "caption": "narcissu_b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：narcissu_yoru_ame】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-narcissu_yoru_ame",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/narcissu_yoru_ame.jpg",
+   "asset_id": "narcissu_yoru_ame",
+   "group_id": "narcissu_yoru_ame",
+   "caption": "narcissu_yoru_ame"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：pachi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-pachi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/pachi.jpg",
+   "asset_id": "pachi",
+   "group_id": "pachi",
+   "caption": "pachi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：setsumi_kaisou】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-setsumi_kaisou",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/setsumi_kaisou.jpg",
+   "asset_id": "setsumi_kaisou",
+   "group_id": "setsumi_kaisou",
+   "caption": "setsumi_kaisou"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：shanai_inaka】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-shanai_inaka",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/shanai_inaka.jpg",
+   "asset_id": "shanai_inaka",
+   "group_id": "shanai_inaka",
+   "caption": "shanai_inaka"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：shanai_michi01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-shanai_michi01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/shanai_michi01.jpg",
+   "asset_id": "shanai_michi01",
+   "group_id": "shanai_michi01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/shanai_michi01b.jpg",
+   "asset_id": "shanai_michi01b",
+   "group_id": "shanai_michi01",
+   "caption": "差分 2/2：shanai_michi01b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：shanai_michi01_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-shanai_michi01_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/shanai_michi01_yoru.jpg",
+   "asset_id": "shanai_michi01_yoru",
+   "group_id": "shanai_michi01_yoru",
+   "caption": "shanai_michi01_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：shanai_michi01_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-shanai_michi01_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/shanai_michi01_yu.jpg",
+   "asset_id": "shanai_michi01_yu",
+   "group_id": "shanai_michi01_yu",
+   "caption": "shanai_michi01_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：shanai_michi02_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-shanai_michi02_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/shanai_michi02_yoru.jpg",
+   "asset_id": "shanai_michi02_yoru",
+   "group_id": "shanai_michi02_yoru",
+   "caption": "shanai_michi02_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：shanai_michi03_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-shanai_michi03_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/shanai_michi03_yu.jpg",
+   "asset_id": "shanai_michi03_yu",
+   "group_id": "shanai_michi03_yu",
+   "caption": "shanai_michi03_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：shanai_michi04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-shanai_michi04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/shanai_michi04.jpg",
+   "asset_id": "shanai_michi04",
+   "group_id": "shanai_michi04",
+   "caption": "shanai_michi04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：sora01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora01.jpg",
+   "asset_id": "sora01",
+   "group_id": "sora01",
+   "caption": "sora01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：sora02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora02.jpg",
+   "asset_id": "sora02",
+   "group_id": "sora02",
+   "caption": "sora02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：sora03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora03.jpg",
+   "asset_id": "sora03",
+   "group_id": "sora03",
+   "caption": "sora03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：sora06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora06.jpg",
+   "asset_id": "sora06",
+   "group_id": "sora06",
+   "caption": "sora06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：sora07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora07.jpg",
+   "asset_id": "sora07",
+   "group_id": "sora07",
+   "caption": "sora07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：sora_ame01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora_ame01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora_ame01.jpg",
+   "asset_id": "sora_ame01",
+   "group_id": "sora_ame01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora_ame01b.jpg",
+   "asset_id": "sora_ame01b",
+   "group_id": "sora_ame01",
+   "caption": "差分 2/2：sora_ame01b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：sora_ame02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora_ame02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora_ame02.jpg",
+   "asset_id": "sora_ame02",
+   "group_id": "sora_ame02",
+   "caption": "sora_ame02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：sora_ame03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora_ame03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora_ame03.jpg",
+   "asset_id": "sora_ame03",
+   "group_id": "sora_ame03",
+   "caption": "sora_ame03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：sora_yoru01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora_yoru01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora_yoru01.jpg",
+   "asset_id": "sora_yoru01",
+   "group_id": "sora_yoru01",
+   "caption": "sora_yoru01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：sora_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/sora_yu.jpg",
+   "asset_id": "sora_yu",
+   "group_id": "sora_yu",
+   "caption": "sora_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：soukou】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-soukou",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/soukou.jpg",
+   "asset_id": "soukou",
+   "group_id": "soukou",
+   "caption": "soukou"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：soukou_machi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-soukou_machi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/soukou_machi.jpg",
+   "asset_id": "soukou_machi",
+   "group_id": "soukou_machi",
+   "caption": "soukou_machi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：soukou_machi_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-soukou_machi_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/soukou_machi_yoru.jpg",
+   "asset_id": "soukou_machi_yoru",
+   "group_id": "soukou_machi_yoru",
+   "caption": "soukou_machi_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：soukou_machi_yu】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-soukou_machi_yu",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/soukou_machi_yu.jpg",
+   "asset_id": "soukou_machi_yu",
+   "group_id": "soukou_machi_yu",
+   "caption": "soukou_machi_yu"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：soukou_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-soukou_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/soukou_yoru.jpg",
+   "asset_id": "soukou_yoru",
+   "group_id": "soukou_yoru",
+   "caption": "soukou_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：st00】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-st00",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/st00.jpg",
+   "asset_id": "st00",
+   "group_id": "st00",
+   "caption": "st00"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：st01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-st01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/st01.jpg",
+   "asset_id": "st01",
+   "group_id": "st01",
+   "caption": "st01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：st02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-st02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/st02.jpg",
+   "asset_id": "st02",
+   "group_id": "st02",
+   "caption": "st02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：st03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-st03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/st03.jpg",
+   "asset_id": "st03",
+   "group_id": "st03",
+   "caption": "st03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：st04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-st04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/st04.jpg",
+   "asset_id": "st04",
+   "group_id": "st04",
+   "caption": "st04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：st05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-st05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/st05.jpg",
+   "asset_id": "st05",
+   "group_id": "st05",
+   "caption": "st05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：tv_hana】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-tv_hana",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/tv_hana.jpg",
+   "asset_id": "tv_hana",
+   "group_id": "tv_hana",
+   "caption": "tv_hana"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：umibe_yoru】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-umibe_yoru",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/umibe_yoru.jpg",
+   "asset_id": "umibe_yoru",
+   "group_id": "umibe_yoru",
+   "caption": "umibe_yoru"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：w】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-w",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/w.jpg",
+   "asset_id": "w",
+   "group_id": "w",
+   "caption": "w"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：yakkyoku】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yakkyoku",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/yakkyoku.jpg",
+   "asset_id": "yakkyoku",
+   "group_id": "yakkyoku",
+   "caption": "yakkyoku"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：yuki_kohan】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yuki_kohan",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/yuki_kohan.jpg",
+   "asset_id": "yuki_kohan",
+   "group_id": "yuki_kohan",
+   "caption": "yuki_kohan"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：yukizora】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yukizora",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/98001-narcissu/yukizora.jpg",
+   "asset_id": "yukizora",
+   "group_id": "yukizora",
+   "caption": "yukizora"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "ナルキッソス（narcissu　1st）　章别编"
+ "title": "ナルキッソス（narcissu　1st）　章别编",
+ "cover": "data/cg_assets/98001-narcissu/cover.jpg"
 }

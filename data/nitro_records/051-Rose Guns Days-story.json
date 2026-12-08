@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第0部　序　（操作说明／チュートリアル）"
+   "text": "第0部　序　（操作说明／チュートリアル）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 原文为游戏内操作说明，非剧情"
+   "text": "【※ 原文为游戏内操作说明，非剧情】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -664,14 +667,29 @@
    "text": "「どうかごゆっくりお楽しみ下さいね！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第1部　Season 1」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第1部　Season 1」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第1部　Season 1"
+   "text": "第1部　Season 1",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　（脚本 *rgd1_opning）"
+   "text": "【第1章　（脚本 *rgd1_opning）】",
+   "anchor": "node-n_00002",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7511,7 +7529,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　（脚本 *rgd2_opning）"
+   "text": "【第2章　（脚本 *rgd2_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15446,7 +15465,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　（脚本 *rgd3_opning）"
+   "text": "【第3章　（脚本 *rgd3_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -24016,7 +24036,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　（脚本 *rgd4_opning）"
+   "text": "【第4章　（脚本 *rgd4_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -34411,7 +34432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　（脚本 *rgd5_opning）"
+   "text": "【第5章　（脚本 *rgd5_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -42576,7 +42598,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　（脚本 *rgd6_opning）"
+   "text": "【第6章　（脚本 *rgd6_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -52786,7 +52809,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　（脚本 *rgd7_opning）"
+   "text": "【第7章　（脚本 *rgd7_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -69849,14 +69873,29 @@
    "text": "部屋を借りて、今日の原稿起こしをする予定です……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第2部　Season 2」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第2部　Season 2」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第2部　Season 2"
+   "text": "第2部　Season 2",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　（脚本 *rgds2_1_opning）"
+   "text": "【第1章　（脚本 *rgds2_1_opning）】",
+   "anchor": "node-n_00009",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77191,7 +77230,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　（脚本 *rgds2_2_opning）"
+   "text": "【第2章　（脚本 *rgds2_2_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -86566,7 +86606,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　（脚本 *rgds2_3_opning）"
+   "text": "【第3章　（脚本 *rgds2_3_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -93116,7 +93157,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　（脚本 *rgds2_4_opning）"
+   "text": "【第4章　（脚本 *rgds2_4_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103021,7 +103063,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　（脚本 *rgds2_5_opning）"
+   "text": "【第5章　（脚本 *rgds2_5_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -111151,7 +111194,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　（脚本 *rgds2_6_opning）"
+   "text": "【第6章　（脚本 *rgds2_6_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -118751,7 +118795,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　（脚本 *rgds2_7_opning）"
+   "text": "【第7章　（脚本 *rgds2_7_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -128329,14 +128374,29 @@
    "text": "私のプライベートを、返してぇええ！！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第3部　Season 3」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第3部　Season 3」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第3部　Season 3"
+   "text": "第3部　Season 3",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　（脚本 *rgds3_1_opning）"
+   "text": "【第1章　（脚本 *rgds3_1_opning）】",
+   "anchor": "node-n_00016",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -137141,7 +137201,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　（脚本 *rgds3_2_opning）"
+   "text": "【第2章　（脚本 *rgds3_2_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139221,7 +139282,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章（续）　（脚本 *rgds3_2_1_opning）"
+   "text": "【第2章（续）　（脚本 *rgds3_2_1_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -146006,7 +146068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　（脚本 *rgds3_3_opning）"
+   "text": "【第3章　（脚本 *rgds3_3_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -152521,7 +152584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　（脚本 *rgds3_4_opning）"
+   "text": "【第4章　（脚本 *rgds3_4_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -154311,7 +154375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章（续）　（脚本 *rgds3_4_2_opning）"
+   "text": "【第4章（续）　（脚本 *rgds3_4_2_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -161726,7 +161791,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　（脚本 *rgds3_5_opning）"
+   "text": "【第5章　（脚本 *rgds3_5_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -171084,14 +171150,29 @@
    "text": "アラぁあああぁあああああン！！！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第4部　Season 4」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第4部　Season 4」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第4部　Season 4"
+   "text": "第4部　Season 4",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　（脚本 *rgds4_1_opning）"
+   "text": "【第1章　（脚本 *rgds4_1_opning）】",
+   "anchor": "node-n_00023",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -176681,7 +176762,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章（续）　（脚本 *rgds4_1_2_opning）"
+   "text": "【第1章（续）　（脚本 *rgds4_1_2_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -180486,7 +180568,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　（脚本 *rgds4_2_opning）"
+   "text": "【第2章　（脚本 *rgds4_2_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -187981,7 +188064,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　（脚本 *rgds4_3_opning）"
+   "text": "【第3章　（脚本 *rgds4_3_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -194451,7 +194535,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　（脚本 *rgds4_4_opning）"
+   "text": "【第4章　（脚本 *rgds4_4_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -204161,7 +204246,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　（脚本 *rgds4_5_opning）"
+   "text": "【第5章　（脚本 *rgds4_5_opning）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -205019,14 +205105,29 @@
    "text": "「私のナイトが、こんな軽薄なソシャゲ廃人なんて嫌ぁあああぁああああああああぁあああッ！！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　系统残留文本」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　系统残留文本」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　系统残留文本"
+   "text": "附录　系统残留文本",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 引擎菜单／变量残留，保留原文，不从正文删除"
+   "text": "【※ 引擎菜单／变量残留，保留原文，不从正文删除】",
+   "anchor": "node-n_00029",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -205145,5 +205246,6 @@
   }
  ],
  "status": [],
- "title": "Rose Guns Days（Season 1-4 合订·章节重排）"
+ "title": "Rose Guns Days（Season 1-4 合订·章节重排）",
+ "cover": "data/cg_assets/051-Rose Guns Days/cover.jpg"
 }

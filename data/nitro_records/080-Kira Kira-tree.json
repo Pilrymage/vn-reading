@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通線　第１章（1010〜1080）"
+   "text": "第一部　共通線　第１章（1010〜1080）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "01　1010"
+   "text": "【01　1010】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1071,7 +1074,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "02　1020"
+   "text": "【02　1020】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1481,7 +1485,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "03　1030"
+   "text": "【03　1030】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2286,7 +2291,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "04　1040"
+   "text": "【04　1040】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3251,7 +3257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "05　1050"
+   "text": "【05　1050】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3701,7 +3708,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "06　1060"
+   "text": "【06　1060】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4906,7 +4914,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "07　1070"
+   "text": "【07　1070】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6146,7 +6155,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "08　1080"
+   "text": "【08　1080】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8046,17 +8056,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ live_1080（ライブ演出）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第二部　共通線　第２章（2010〜2230）"
+   "text": "【▸ live_1080（ライブ演出）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "01　2010"
+   "text": "→ 进入「第二部　共通線　第２章（2010〜2230）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　共通線　第２章（2010〜2230）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第二部　共通線　第２章（2010〜2230）",
+   "anchor": "part-part_002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【01　2010】",
+   "anchor": "node-n_00010",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8666,12 +8692,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：2021 ／ 2022（同一格的两个版本，各进其一）"
+   "text": "【▸ 分歧点：2021 ／ 2022（同一格的两个版本，各进其一）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "02　2021"
+   "text": "【02　2021】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8851,7 +8879,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "03　2022"
+   "text": "【03　2022】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9061,7 +9090,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "04　2030"
+   "text": "【04　2030】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10656,7 +10686,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "05　2040"
+   "text": "【05　2040】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11861,7 +11892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "06　2050"
+   "text": "【06　2050】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13066,7 +13098,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "07　2060"
+   "text": "【07　2060】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13946,12 +13979,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：2071 ／ 2072"
+   "text": "【▸ 分歧点：2071 ／ 2072】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "08　2071"
+   "text": "【08　2071】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14046,7 +14081,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "09　2072"
+   "text": "【09　2072】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14231,7 +14267,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "10　2080"
+   "text": "【10　2080】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15296,7 +15333,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "11　2090"
+   "text": "【11　2090】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16466,7 +16504,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "12　2100"
+   "text": "【12　2100】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17386,7 +17425,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "13　2110"
+   "text": "【13　2110】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17426,12 +17466,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：2121 ／ 2122"
+   "text": "【▸ 分歧点：2121 ／ 2122】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "14　2121"
+   "text": "【14　2121】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17561,7 +17603,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "15　2122"
+   "text": "【15　2122】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17726,7 +17769,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "16　2130"
+   "text": "【16　2130】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17836,12 +17880,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：2141 ／ 2142"
+   "text": "【▸ 分歧点：2141 ／ 2142】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "17　2141"
+   "text": "【17　2141】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19536,7 +19582,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "18　2142"
+   "text": "【18　2142】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19601,7 +19648,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "19　2150"
+   "text": "【19　2150】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20651,7 +20699,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "20　2160"
+   "text": "【20　2160】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22511,7 +22560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "21　2170"
+   "text": "【21　2170】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24591,7 +24641,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "22　2180"
+   "text": "【22　2180】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25831,7 +25882,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "23　2190"
+   "text": "【23　2190】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26681,7 +26733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "24　2200"
+   "text": "【24　2200】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27766,7 +27819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "25　2210"
+   "text": "【25　2210】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29141,7 +29195,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "26　2220"
+   "text": "【26　2220】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30776,7 +30831,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "27　2230"
+   "text": "【27　2230】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32066,22 +32122,39 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ live_2230（ライブ演出）"
+   "text": "【▸ live_2230（ライブ演出）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ live_2231（ライブ演出）"
+   "text": "【▸ live_2231（ライブ演出）】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　共通線　第３章（3010〜3300）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　共通線　第３章（3010〜3300）」",
+     "target": "part-part_003"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　共通線　第３章（3010〜3300）"
+   "text": "第三部　共通線　第３章（3010〜3300）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "01　3010"
+   "text": "【01　3010】",
+   "anchor": "node-n_00038",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32606,12 +32679,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：3021 ／ 3022"
+   "text": "【▸ 分歧点：3021 ／ 3022】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "02　3021"
+   "text": "【02　3021】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32721,7 +32796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "03　3022"
+   "text": "【03　3022】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32841,7 +32917,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "04　3030"
+   "text": "【04　3030】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34831,12 +34908,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：3041 ／ 3042 ／ 3043（三版本）"
+   "text": "【▸ 分歧点：3041 ／ 3042 ／ 3043（三版本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "05　3041"
+   "text": "【05　3041】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35231,7 +35310,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "06　3042"
+   "text": "【06　3042】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35706,7 +35786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "07　3043"
+   "text": "【07　3043】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36196,7 +36277,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "08　3050"
+   "text": "【08　3050】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37701,7 +37783,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "09　3060"
+   "text": "【09　3060】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40026,7 +40109,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "10　3070"
+   "text": "【10　3070】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41661,7 +41745,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "11　3080"
+   "text": "【11　3080】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43886,7 +43971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "12　3090"
+   "text": "【12　3090】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45491,7 +45577,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "13　3100"
+   "text": "【13　3100】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47116,7 +47203,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "14　3110"
+   "text": "【14　3110】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48156,12 +48244,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：3121 →（3131 ／ 3132）→ 3122　—　main 的调用表把 3131・3132 夹在 3121 与 3122 之间，是全线唯一决定结局的选择（「バンドって、ちょろいですね」／「かえって怖いような気がします」）"
+   "text": "【▸ 分歧点：3121 →（3131 ／ 3132）→ 3122　—　main 的调用表把 3131・3132 夹在 3121 与 3122 之间，是全线唯一决定结局的选择（「バンドって、ちょろいですね」／「かえって怖いような気がします」）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "15　3121"
+   "text": "【15　3121】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48361,7 +48451,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "16　3131"
+   "text": "【16　3131】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48471,7 +48562,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "17　3132"
+   "text": "【17　3132】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48586,7 +48678,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "18　3122"
+   "text": "【18　3122】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48776,7 +48869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "19　3140"
+   "text": "【19　3140】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49726,7 +49820,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "20　3150"
+   "text": "【20　3150】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50301,7 +50396,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "21　e010"
+   "text": "【21　e010】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50816,7 +50912,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "22　3160"
+   "text": "【22　3160】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52141,7 +52238,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "23　3170"
+   "text": "【23　3170】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53666,12 +53764,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：3181 ／ 3182 ／ 3183（三版本）"
+   "text": "【▸ 分歧点：3181 ／ 3182 ／ 3183（三版本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "24　3181"
+   "text": "【24　3181】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54016,7 +54116,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "25　3182"
+   "text": "【25　3182】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54446,7 +54547,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "26　3183"
+   "text": "【26　3183】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54871,7 +54973,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "27　3190"
+   "text": "【27　3190】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55941,7 +56044,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "28　3200"
+   "text": "【28　3200】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56401,12 +56505,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：恩田 ＥＮＤ（e020 ／ e021 完全同文，正文本就是两份）"
+   "text": "【▸ 分歧点：恩田 ＥＮＤ（e020 ／ e021 完全同文，正文本就是两份）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "29　e020"
+   "text": "【29　e020】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56971,7 +57077,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "30　e021"
+   "text": "【30　e021】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57536,7 +57643,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "31　3210"
+   "text": "【31　3210】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58786,7 +58894,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "32　3220"
+   "text": "【32　3220】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59926,7 +60035,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "33　3230"
+   "text": "【33　3230】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60326,12 +60436,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ live_3230（ライブ演出）"
+   "text": "【▸ live_3230（ライブ演出）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "34　3240"
+   "text": "【34　3240】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61311,7 +61423,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "35　3250"
+   "text": "【35　3250】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61756,7 +61869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "36　3260"
+   "text": "【36　3260】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63391,7 +63505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "37　3270"
+   "text": "【37　3270】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64526,12 +64641,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ live_3270（ライブ演出）"
+   "text": "【▸ live_3270（ライブ演出）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "38　3280"
+   "text": "【38　3280】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -65151,12 +65268,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：3291 ／ 3292"
+   "text": "【▸ 分歧点：3291 ／ 3292】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "39　3291"
+   "text": "【39　3291】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65301,7 +65420,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "40　3292"
+   "text": "【40　3292】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66486,7 +66606,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "41　3300"
+   "text": "【41　3300】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66559,14 +66680,29 @@
    "text": "「一度くらい試してみるのもいいかもしれないですよ。あれはあれで、おもしろいもんです」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　石動千絵ルート（b 系 36 幕）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　石動千絵ルート（b 系 36 幕）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　石動千絵ルート（b 系 36 幕）"
+   "text": "第四部　石動千絵ルート（b 系 36 幕）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "01　b010"
+   "text": "【01　b010】",
+   "anchor": "node-n_00079",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66666,7 +66802,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "02　b020"
+   "text": "【02　b020】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68546,7 +68683,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "03　b030"
+   "text": "【03　b030】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69646,7 +69784,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "04　b040"
+   "text": "【04　b040】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71756,7 +71895,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "05　b050"
+   "text": "【05　b050】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73616,7 +73756,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "06　b061"
+   "text": "【06　b061】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73631,7 +73772,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "07　b062"
+   "text": "【07　b062】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73711,7 +73853,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "08　b070"
+   "text": "【08　b070】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74436,7 +74579,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "09　b080"
+   "text": "【09　b080】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -74861,7 +75005,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "10　b090"
+   "text": "【10　b090】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75676,7 +75821,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "11　b100"
+   "text": "【11　b100】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76771,7 +76917,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "12　b110"
+   "text": "【12　b110】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78131,7 +78278,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "13　b120"
+   "text": "【13　b120】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79136,7 +79284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "14　b130"
+   "text": "【14　b130】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80611,7 +80760,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "15　b140"
+   "text": "【15　b140】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -81361,7 +81511,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "16　b150"
+   "text": "【16　b150】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82536,7 +82687,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "17　b160"
+   "text": "【17　b160】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83636,7 +83788,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "18　b170"
+   "text": "【18　b170】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84676,7 +84829,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "19　b180"
+   "text": "【19　b180】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85426,7 +85580,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "20　b190"
+   "text": "【20　b190】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85851,7 +86006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "21　b200"
+   "text": "【21　b200】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86416,7 +86572,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "22　b210"
+   "text": "【22　b210】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87856,7 +88013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "23　b220"
+   "text": "【23　b220】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90216,12 +90374,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "24　b225"
+   "text": "【24　b225】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "25　b230"
+   "text": "【25　b230】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91166,7 +91326,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "26　b241"
+   "text": "【26　b241】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92001,7 +92162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "27　b242"
+   "text": "【27　b242】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92706,7 +92868,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "28　b250"
+   "text": "【28　b250】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92801,7 +92964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "29　b260"
+   "text": "【29　b260】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93416,7 +93580,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "30　b270"
+   "text": "【30　b270】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93826,7 +93991,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "31　b280"
+   "text": "【31　b280】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94561,7 +94727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "32　b290"
+   "text": "【32　b290】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94896,7 +95063,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "33　b300"
+   "text": "【33　b300】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96091,7 +96259,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "34　b310"
+   "text": "【34　b310】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96176,7 +96345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "35　b320"
+   "text": "【35　b320】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97246,7 +97416,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "36　b330"
+   "text": "【36　b330】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97751,7 +97922,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "37　b340"
+   "text": "【37　b340】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -98881,12 +99053,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ live_b340（ライブ演出）"
+   "text": "【▸ live_b340（ライブ演出）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "38　b350"
+   "text": "【38　b350】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99251,7 +99425,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "39　b360"
+   "text": "【39　b360】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -100409,14 +100584,29 @@
    "text": "『ロックンロール！』"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　樫原紗理奈ルート（c 系 36 幕）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　樫原紗理奈ルート（c 系 36 幕）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　樫原紗理奈ルート（c 系 36 幕）"
+   "text": "第五部　樫原紗理奈ルート（c 系 36 幕）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "01　c010"
+   "text": "【01　c010】",
+   "anchor": "node-n_00117",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100511,7 +100701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "02　c020"
+   "text": "【02　c020】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101321,7 +101512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "03　c030"
+   "text": "【03　c030】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102056,7 +102248,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "04　c040"
+   "text": "【04　c040】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103146,7 +103339,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "05　c051"
+   "text": "【05　c051】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103331,7 +103525,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "06　c052"
+   "text": "【06　c052】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103776,7 +103971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "07　c060"
+   "text": "【07　c060】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105441,7 +105637,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "08　c070"
+   "text": "【08　c070】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106221,7 +106418,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "09　c080"
+   "text": "【09　c080】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107471,7 +107669,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "10　c090"
+   "text": "【10　c090】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -108211,7 +108410,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "11　c100"
+   "text": "【11　c100】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109746,7 +109946,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "12　c110"
+   "text": "【12　c110】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111381,7 +111582,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "13　c120"
+   "text": "【13　c120】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112166,7 +112368,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "14　c130"
+   "text": "【14　c130】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113296,12 +113499,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕間 e040（cmain 在此调用：c130 与 c140 之间）"
+   "text": "【▸ 幕間 e040（cmain 在此调用：c130 与 c140 之间）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "14b　e040（幕間）"
+   "text": "【14b　e040（幕間）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114486,7 +114691,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "15　c140"
+   "text": "【15　c140】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114906,7 +115112,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "16　c150"
+   "text": "【16　c150】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115511,7 +115718,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "17　c160"
+   "text": "【17　c160】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116326,7 +116534,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "18　c170"
+   "text": "【18　c170】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118546,7 +118755,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "19　c180"
+   "text": "【19　c180】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119741,7 +119951,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "20　c190"
+   "text": "【20　c190】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120861,7 +121072,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "21　c200"
+   "text": "【21　c200】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121601,7 +121813,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "22　c210"
+   "text": "【22　c210】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122716,7 +122929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "23　c220"
+   "text": "【23　c220】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123446,7 +123660,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "24　c230"
+   "text": "【24　c230】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124701,7 +124916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "25　c240"
+   "text": "【25　c240】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126681,7 +126897,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "26　c250"
+   "text": "【26　c250】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127536,7 +127753,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "27　c260"
+   "text": "【27　c260】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128516,7 +128734,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "28　c270"
+   "text": "【28　c270】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129486,7 +129705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "29　c280"
+   "text": "【29　c280】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131341,7 +131561,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "30　c290"
+   "text": "【30　c290】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132881,7 +133102,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "31　c300"
+   "text": "【31　c300】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134221,7 +134443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "32　c310"
+   "text": "【32　c310】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135371,7 +135594,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "33　c320"
+   "text": "【33　c320】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -135981,7 +136205,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "34　c330"
+   "text": "【34　c330】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136426,7 +136651,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "35　c340"
+   "text": "【35　c340】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137646,7 +137872,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "36　c350"
+   "text": "【36　c350】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138239,14 +138466,29 @@
    "text": "ゴトゴトゆれる電車は、のんびりと東京へ向かっていた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　椎野きらりルート（a 系 41 幕・两结局）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　椎野きらりルート（a 系 41 幕・两结局）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　椎野きらりルート（a 系 41 幕・两结局）"
+   "text": "第六部　椎野きらりルート（a 系 41 幕・两结局）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "01　a010"
+   "text": "【01　a010】",
+   "anchor": "node-n_00154",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138511,7 +138753,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "02　a020"
+   "text": "【02　a020】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139396,7 +139639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "03　a030"
+   "text": "【03　a030】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140246,7 +140490,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "04　a041"
+   "text": "【04　a041】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140301,7 +140546,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "05　a050"
+   "text": "【05　a050】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141081,7 +141327,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "06　a060"
+   "text": "【06　a060】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142066,7 +142313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "07　a070"
+   "text": "【07　a070】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143506,7 +143754,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "08　a080"
+   "text": "【08　a080】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144561,12 +144810,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ live_a080（ライブ演出）"
+   "text": "【▸ live_a080（ライブ演出）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "09　a090"
+   "text": "【09　a090】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145481,7 +145732,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "10　a100"
+   "text": "【10　a100】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146021,7 +146273,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "11　a110"
+   "text": "【11　a110】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147011,7 +147264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "12　a120"
+   "text": "【12　a120】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147736,7 +147990,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "13　a130"
+   "text": "【13　a130】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148481,7 +148736,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "14　a140"
+   "text": "【14　a140】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -149261,7 +149517,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "15　a150"
+   "text": "【15　a150】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150126,7 +150383,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "16　a155"
+   "text": "【16　a155】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150161,7 +150419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "17　a160"
+   "text": "【17　a160】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150871,7 +151130,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "18　a170"
+   "text": "【18　a170】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152566,7 +152826,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "19　a180"
+   "text": "【19　a180】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154091,17 +154352,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：きらり線在此分岔　① きらり ＥＮＤ１（a410〜a490：きらり 走上职业之路，广播里的声音）　② きらり ＥＮＤ２　ＴＲＵＥ（a190〜a310：最后一场演出。攻略称全结局后开放，建议最后读）"
+   "text": "【▸ 分歧点：きらり線在此分岔　① きらり ＥＮＤ１（a410〜a490：きらり 走上职业之路，广播里的声音）　② きらり ＥＮＤ２　ＴＲＵＥ（a190〜a310：最后一场演出。攻略称全结局后开放，建议最后读）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ きらり ＥＮＤ１（dmain：a410〜a490）"
+   "text": "【▸ きらり ＥＮＤ１（dmain：a410〜a490）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-01　a410"
+   "text": "【E1-01　a410】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -155331,7 +155595,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-02　a420"
+   "text": "【E1-02　a420】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155956,7 +156221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-03　a430"
+   "text": "【E1-03　a430】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157166,7 +157432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-04　a440"
+   "text": "【E1-04　a440】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159221,7 +159488,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-05　a450"
+   "text": "【E1-05　a450】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159606,7 +159874,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-06　a460"
+   "text": "【E1-06　a460】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160686,7 +160955,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-07　a470"
+   "text": "【E1-07　a470】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161871,7 +162141,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-08　a480"
+   "text": "【E1-08　a480】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163271,7 +163542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E1-09　a490"
+   "text": "【E1-09　a490】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164931,12 +165203,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ きらり ＥＮＤ２　ＴＲＵＥ（a190〜a310）"
+   "text": "【▸ きらり ＥＮＤ２　ＴＲＵＥ（a190〜a310）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-01　a190"
+   "text": "【E2-01　a190】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -165166,7 +165440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-02　a200"
+   "text": "【E2-02　a200】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -166121,7 +166396,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-03　a210"
+   "text": "【E2-03　a210】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167611,7 +167887,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-04　a220"
+   "text": "【E2-04　a220】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167856,7 +168133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-05　a230"
+   "text": "【E2-05　a230】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -168511,7 +168789,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-06　a240"
+   "text": "【E2-06　a240】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169786,7 +170065,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-07　a250"
+   "text": "【E2-07　a250】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171261,7 +171541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-08　a260"
+   "text": "【E2-08　a260】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -172076,7 +172357,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-09　a270"
+   "text": "【E2-09　a270】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -172876,7 +173158,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-10　a280"
+   "text": "【E2-10　a280】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -174221,7 +174504,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-11　a290"
+   "text": "【E2-11　a290】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -176466,7 +176750,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-12　a300"
+   "text": "【E2-12　a300】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -179001,7 +179286,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "E2-13　a310"
+   "text": "【E2-13　a310】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179384,19 +179670,35 @@
    "text": "この、くそったれな世界に、精一杯の愛をこめて。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　ノーマルエンド／終幕（e030）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　ノーマルエンド／終幕（e030）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　ノーマルエンド／終幕（e030）"
+   "text": "第七部　ノーマルエンド／終幕（e030）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 未进入任何女主角线时的收尾"
+   "text": "【▸ 未进入任何女主角线时的收尾】",
+   "anchor": "node-n_00195",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "01　e030（終幕）"
+   "text": "【01　e030（終幕）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -180069,19 +180371,35 @@
    "text": "そして明日からはいつもどおりの僕の日常が、始まるのだ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　附録（回想・ギャラリー・デモ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　附録（回想・ギャラリー・デモ）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　附録（回想・ギャラリー・デモ）"
+   "text": "第八部　附録（回想・ギャラリー・デモ）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 回想モード用：1080 ライブ场景的再掲（与 1080 逐句相同）"
+   "text": "【▸ 回想モード用：1080 ライブ场景的再掲（与 1080 逐句相同）】",
+   "anchor": "node-n_00196",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "01　9020"
+   "text": "【01　9020】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -180231,53 +180549,64 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "02　gallery_02_04"
+   "text": "【02　gallery_02_04】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "03　gallery_03_03"
+   "text": "【03　gallery_03_03】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "04　gallery_03_04"
+   "text": "【04　gallery_03_04】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "05　gallery_04_02"
+   "text": "【05　gallery_04_02】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "06　gallery_08_01"
+   "text": "【06　gallery_08_01】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "07　gallery_08_05"
+   "text": "【07　gallery_08_05】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "08　gallery_10_07"
+   "text": "【08　gallery_10_07】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "09　setupforgallery"
+   "text": "【09　setupforgallery】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "10　setupforreplay"
+   "text": "【10　setupforreplay】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "11　makerlogo"
+   "text": "【11　makerlogo】",
+   "role": "branch_item"
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/080-Kira Kira/cover.jpg"
 }

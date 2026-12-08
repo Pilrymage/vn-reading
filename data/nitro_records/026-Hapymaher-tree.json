@@ -21,37 +21,45 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通線（sky01〜sky07620・64 場／第１話〜第７話）"
+   "text": "第一部　共通線（sky01〜sky07620・64 場／第１話〜第７話）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky01"
+   "text": "【sky01】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "プロローグ"
+   "text": "【プロローグ】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "オープニング"
+   "text": "【オープニング】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第１話【夢見がちなリアリスト】"
+   "text": "【第１話【夢見がちなリアリスト】】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "序言"
+   "text": "【序言】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "饗幕"
+   "text": "【饗幕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5221,12 +5229,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky021"
+   "text": "【sky021】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第２話【イン・ワンダーランド】"
+   "text": "【第２話【イン・ワンダーランド】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12351,7 +12361,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky022a"
+   "text": "【sky022a】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13561,7 +13572,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky022b"
+   "text": "【sky022b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13771,17 +13783,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky031"
+   "text": "【sky031】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第３話【Ｇｅｔｔｉｎｇ　ｅｎｔａｎｇｌｅｄ】"
+   "text": "【第３話【Ｇｅｔｔｉｎｇ　ｅｎｔａｎｇｌｅｄ】】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第３巣【Ｇｅｔｔｉｎｇ　ｅｎｔａｎｇｌｅｄ】"
+   "text": "【第３巣【Ｇｅｔｔｉｎｇ　ｅｎｔａｎｇｌｅｄ】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19821,7 +19836,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky032"
+   "text": "【sky032】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22346,12 +22362,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky033a"
+   "text": "【sky033a】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23341,7 +23359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky033b"
+   "text": "【sky033b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23601,7 +23620,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky034"
+   "text": "【sky034】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24406,12 +24426,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky041"
+   "text": "【sky041】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第４話【正反対の２人】"
+   "text": "【第４話【正反対の２人】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33491,17 +33513,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky051"
+   "text": "【sky051】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第５話【Ｒｅａｌ×Ｄｒｅａｍ】"
+   "text": "【第５話【Ｒｅａｌ×Ｄｒｅａｍ】】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第５巣【Ｒｅａｌ×Ｄｒｅａｍ】"
+   "text": "【第５巣【Ｒｅａｌ×Ｄｒｅａｍ】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36621,7 +36646,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky052a"
+   "text": "【sky052a】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37796,7 +37822,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky052b"
+   "text": "【sky052b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38821,7 +38848,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky052c"
+   "text": "【sky052c】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39881,7 +39909,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky052d"
+   "text": "【sky052d】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41191,7 +41220,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky053"
+   "text": "【sky053】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42406,7 +42436,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky054a"
+   "text": "【sky054a】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43096,7 +43127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky054b"
+   "text": "【sky054b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43586,7 +43618,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky054c"
+   "text": "【sky054c】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44136,7 +44169,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky054d"
+   "text": "【sky054d】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44616,7 +44650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky055"
+   "text": "【sky055】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45166,7 +45201,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky056ab"
+   "text": "【sky056ab】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45461,7 +45497,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky056c"
+   "text": "【sky056c】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45921,7 +45958,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky056d"
+   "text": "【sky056d】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46366,7 +46404,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky057"
+   "text": "【sky057】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46891,12 +46930,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0601"
+   "text": "【sky0601】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第６話【夢のようなクリスマス】"
+   "text": "【第６話【夢のようなクリスマス】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49251,7 +49292,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky06010"
+   "text": "【sky06010】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49656,7 +49698,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0602a"
+   "text": "【sky0602a】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49826,7 +49869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0602b"
+   "text": "【sky0602b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49986,7 +50030,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0603"
+   "text": "【sky0603】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50591,7 +50636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0604a"
+   "text": "【sky0604a】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51111,7 +51157,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0605"
+   "text": "【sky0605】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51851,7 +51898,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0606"
+   "text": "【sky0606】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53741,7 +53789,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0607a"
+   "text": "【sky0607a】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54481,7 +54530,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0607b"
+   "text": "【sky0607b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54816,7 +54866,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0608"
+   "text": "【sky0608】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56836,7 +56887,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0609a"
+   "text": "【sky0609a】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57186,7 +57238,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky0609b"
+   "text": "【sky0609b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57446,12 +57499,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky06110"
+   "text": "【sky06110】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第６話【街中はネバーランド】"
+   "text": "【第６話【街中はネバーランド】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66471,12 +66526,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07100"
+   "text": "【sky07100】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第７話【ラストリゾート】"
+   "text": "【第７話【ラストリゾート】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71156,7 +71213,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07210"
+   "text": "【sky07210】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71636,7 +71694,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07220"
+   "text": "【sky07220】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72106,7 +72165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07230"
+   "text": "【sky07230】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72641,7 +72701,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07240"
+   "text": "【sky07240】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73186,12 +73247,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07311"
+   "text": "【sky07311】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74591,7 +74654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07312"
+   "text": "【sky07312】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75101,7 +75165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07320"
+   "text": "【sky07320】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75906,7 +75971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07400"
+   "text": "【sky07400】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79251,12 +79317,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07511"
+   "text": "【sky07511】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81216,7 +81284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07512"
+   "text": "【sky07512】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81901,12 +81970,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07521"
+   "text": "【sky07521】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -83606,7 +83677,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07522"
+   "text": "【sky07522】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -84246,12 +84318,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07531"
+   "text": "【sky07531】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86916,7 +86990,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07532"
+   "text": "【sky07532】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -87441,7 +87516,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07541"
+   "text": "【sky07541】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88331,7 +88407,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07542"
+   "text": "【sky07542】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88696,7 +88773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07551"
+   "text": "【sky07551】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89171,7 +89249,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07552"
+   "text": "【sky07552】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89366,7 +89445,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07611"
+   "text": "【sky07611】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89981,7 +90061,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07612"
+   "text": "【sky07612】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90581,7 +90662,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07613"
+   "text": "【sky07613】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90946,7 +91028,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07614"
+   "text": "【sky07614】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91236,7 +91319,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07615"
+   "text": "【sky07615】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91556,7 +91640,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sky07620"
+   "text": "【sky07620】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91914,29 +91999,47 @@
    "text": "？？？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　幕間　インタールード１〜４（sir 26 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　幕間　インタールード１〜４（sir 26 場）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　幕間　インタールード１〜４（sir 26 場）"
+   "text": "第二部　幕間　インタールード１〜４（sir 26 場）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ インタールード１（第２話の後）。a/b 结尾是同一幕的两种收束"
+   "text": "【▸ インタールード１（第２話の後）。a/b 结尾是同一幕的两种收束】",
+   "anchor": "node-n_00065",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0200"
+   "text": "【sir0200】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード１"
+   "text": "【インタールード１】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード１"
+   "text": "【インタールード１】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92306,7 +92409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0200a"
+   "text": "【sir0200a】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92461,7 +92565,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0200b"
+   "text": "【sir0200b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92536,17 +92641,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0201"
+   "text": "【sir0201】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード１"
+   "text": "【インタールード１】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード１"
+   "text": "【インタールード１】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92721,7 +92829,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0202"
+   "text": "【sir0202】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92816,7 +92925,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0203"
+   "text": "【sir0203】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93011,12 +93121,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：sir0210a ／ b ／ c ／ e（同一幕的按女主角变体）"
+   "text": "【▸ 分歧点：sir0210a ／ b ／ c ／ e（同一幕的按女主角变体）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0210a"
+   "text": "【sir0210a】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -94201,7 +94313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0210b"
+   "text": "【sir0210b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -95271,7 +95384,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0210c"
+   "text": "【sir0210c】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96046,7 +96160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0210e"
+   "text": "【sir0210e】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96591,22 +96706,26 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ インタールード２（第３話の後）"
+   "text": "【▸ インタールード２（第３話の後）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0300a"
+   "text": "【sir0300a】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード２"
+   "text": "【インタールード２】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード２"
+   "text": "【インタールード２】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97096,17 +97215,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0301"
+   "text": "【sir0301】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード２"
+   "text": "【インタールード２】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード２"
+   "text": "【インタールード２】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97361,12 +97483,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：sir0310a 有栖 ／ b 咲 ／ c 部長（弥生） ／ e 誰も思い浮かばない　—　按当时好感度择一"
+   "text": "【▸ 分歧点：sir0310a 有栖 ／ b 咲 ／ c 部長（弥生） ／ e 誰も思い浮かばない　—　按当时好感度择一】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0310a"
+   "text": "【sir0310a】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99381,7 +99505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0310b"
+   "text": "【sir0310b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101876,7 +102001,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0310c"
+   "text": "【sir0310c】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104361,7 +104487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0310e"
+   "text": "【sir0310e】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104991,22 +105118,26 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ インタールード３（第４話の後）"
+   "text": "【▸ インタールード３（第４話の後）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0401"
+   "text": "【sir0401】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード３"
+   "text": "【インタールード３】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード３"
+   "text": "【インタールード３】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105356,27 +105487,32 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：sir0410a〜e（掴んだ鍵が違う＝女主角ごとの五変体。ハート型／ステンレス／鉄色／ギターケース／蹴る）"
+   "text": "【▸ 分歧点：sir0410a〜e（掴んだ鍵が違う＝女主角ごとの五変体。ハート型／ステンレス／鉄色／ギターケース／蹴る）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0410a"
+   "text": "【sir0410a】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "その言葉は、何時か聞いたような"
+   "text": "【その言葉は、何時か聞いたような】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -108106,12 +108242,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0410b"
+   "text": "【sir0410b】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "そもそも、俺の呼び方が"
+   "text": "【そもそも、俺の呼び方が】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109826,7 +109964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0410c"
+   "text": "【sir0410c】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111346,7 +111485,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0410d"
+   "text": "【sir0410d】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112426,17 +112566,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0410e"
+   "text": "【sir0410e】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113756,37 +113899,44 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ インタールード４（第６話の後・クリスマス）"
+   "text": "【▸ インタールード４（第６話の後・クリスマス）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0610a"
+   "text": "【sir0610a】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード４"
+   "text": "【インタールード４】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "ハッピーメリークリスマス♪"
+   "text": "【ハッピーメリークリスマス♪】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード４"
+   "text": "【インタールード４】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117281,32 +117431,38 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0610b"
+   "text": "【sir0610b】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード４"
+   "text": "【インタールード４】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "つぷんっ"
+   "text": "【つぷんっ】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード４"
+   "text": "【インタールード４】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120841,17 +120997,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0610c"
+   "text": "【sir0610c】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード４"
+   "text": "【インタールード４】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード４"
+   "text": "【インタールード４】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122411,17 +122570,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sir0610d"
+   "text": "【sir0610d】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード４"
+   "text": "【インタールード４】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "インタールード４"
+   "text": "【インタールード４】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124014,19 +124176,35 @@
    "text": "「不行。」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　弥生・Ｂ・ルートウィッジ（szya 13 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　弥生・Ｂ・ルートウィッジ（szya 13 場）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　弥生・Ｂ・ルートウィッジ（szya 13 場）"
+   "text": "第三部　弥生・Ｂ・ルートウィッジ（szya 13 場）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya01"
+   "text": "【szya01】",
+   "anchor": "node-n_00091",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第８話【はじめてのおはなし】"
+   "text": "【第８話【はじめてのおはなし】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125011,7 +125189,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya02"
+   "text": "【szya02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125381,7 +125560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya03"
+   "text": "【szya03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126506,7 +126686,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya05"
+   "text": "【szya05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132541,7 +132722,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya06"
+   "text": "【szya06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134396,17 +134578,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya07"
+   "text": "【szya07】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136016,7 +136201,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya08"
+   "text": "【szya08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137341,7 +137527,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya09"
+   "text": "【szya09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138426,17 +138613,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya10"
+   "text": "【szya10】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140251,7 +140441,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya11"
+   "text": "【szya11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -141511,7 +141702,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya12"
+   "text": "【szya12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144031,17 +144223,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szya13"
+   "text": "【szya13】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エンドロール"
+   "text": "【エンドロール】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エンドロール"
+   "text": "【エンドロール】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145206,12 +145401,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szyaep"
+   "text": "【szyaep】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エピローグ【これからのおはなし】"
+   "text": "【エピローグ【これからのおはなし】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146274,19 +146471,35 @@
    "text": "所以。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　平坂景子ルート（szke 16 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　平坂景子ルート（szke 16 場）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　平坂景子ルート（szke 16 場）"
+   "text": "第四部　平坂景子ルート（szke 16 場）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke01"
+   "text": "【szke01】",
+   "anchor": "node-n_00104",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第８話【ネヴァーネヴァーランド】"
+   "text": "【第８話【ネヴァーネヴァーランド】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149151,12 +149364,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke02"
+   "text": "【szke02】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150551,12 +150766,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke03"
+   "text": "【szke03】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152916,7 +153133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke04"
+   "text": "【szke04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153861,7 +154079,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke05"
+   "text": "【szke05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -156591,12 +156810,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke06"
+   "text": "【szke06】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159776,7 +159997,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke07"
+   "text": "【szke07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160906,7 +161128,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke08"
+   "text": "【szke08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161631,7 +161854,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke09"
+   "text": "【szke09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162461,7 +162685,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke10"
+   "text": "【szke10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -163641,7 +163866,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke11"
+   "text": "【szke11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164106,7 +164332,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke12"
+   "text": "【szke12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164816,7 +165043,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke13"
+   "text": "【szke13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -165506,7 +165734,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke14"
+   "text": "【szke14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -165711,12 +165940,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szke15"
+   "text": "【szke15】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エンドロール"
+   "text": "【エンドロール】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -166976,17 +167207,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szkeep"
+   "text": "【szkeep】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エピローグ【家出好きの家猫】"
+   "text": "【エピローグ【家出好きの家猫】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169134,14 +169368,29 @@
    "text": "「平坂……！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　蓮乃咲ルート（szsa＋szsaep 17 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　蓮乃咲ルート（szsa＋szsaep 17 場）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　蓮乃咲ルート（szsa＋szsaep 17 場）"
+   "text": "第五部　蓮乃咲ルート（szsa＋szsaep 17 場）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa01"
+   "text": "【szsa01】",
+   "anchor": "node-n_00120",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -169191,12 +169440,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa02"
+   "text": "【szsa02】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -173096,7 +173347,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa04"
+   "text": "【szsa04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -177496,7 +177748,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa05"
+   "text": "【szsa05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179046,7 +179299,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa06"
+   "text": "【szsa06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -181741,7 +181995,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa07"
+   "text": "【szsa07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -182261,7 +182516,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa08"
+   "text": "【szsa08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -183161,7 +183417,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa09"
+   "text": "【szsa09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -184006,7 +184263,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa10"
+   "text": "【szsa10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -185196,7 +185454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa11"
+   "text": "【szsa11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -185866,7 +186125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa12"
+   "text": "【szsa12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -186121,7 +186381,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa13"
+   "text": "【szsa13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -186496,7 +186757,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa14"
+   "text": "【szsa14】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -186791,7 +187053,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa15"
+   "text": "【szsa15】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -188566,12 +188829,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsa16"
+   "text": "【szsa16】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エンドロール"
+   "text": "【エンドロール】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -189436,12 +189701,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsaep"
+   "text": "【szsaep】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エピローグ【光差す森の中で】"
+   "text": "【エピローグ【光差す森の中で】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190236,12 +190503,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szsaep2"
+   "text": "【szsaep2】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -191964,34 +192233,53 @@
    "text": "「咲？」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　舞亜ルート（szma 1 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　舞亜ルート（szma 1 場）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　舞亜ルート（szma 1 場）"
+   "text": "第六部　舞亜ルート（szma 1 場）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "szma01"
+   "text": "【szma01】",
+   "anchor": "node-n_00137",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第８話【おやすみ】"
+   "text": "【第８話【おやすみ】】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エンドロール"
+   "text": "【エンドロール】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エンドロール"
+   "text": "【エンドロール】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -193984,24 +194272,41 @@
    "text": "我。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　鳥海有栖ルート（szal 12 場・ＴＲＵＥ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　鳥海有栖ルート（szal 12 場・ＴＲＵＥ）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　鳥海有栖ルート（szal 12 場・ＴＲＵＥ）"
+   "text": "第七部　鳥海有栖ルート（szal 12 場・ＴＲＵＥ）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal01"
+   "text": "【szal01】",
+   "anchor": "node-n_00138",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第８話【ｄｒｅａｍ　ｓｉｃｋ　ｄｉｓｅａｓｅｄ】"
+   "text": "【第８話【ｄｒｅａｍ　ｓｉｃｋ　ｄｉｓｅａｓｅｄ】】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第８巣【ｄｒｅａｍ　ｓｉｃｋ　ｄｉｓｅａｓｅｄ】"
+   "text": "【第８巣【ｄｒｅａｍ　ｓｉｃｋ　ｄｉｓｅａｓｅｄ】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -196326,7 +196631,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal01b"
+   "text": "【szal01b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -196661,7 +196967,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal02"
+   "text": "【szal02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -198351,7 +198658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal03"
+   "text": "【szal03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -199901,12 +200209,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal04"
+   "text": "【szal04】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想モード実行中"
+   "text": "【回想モード実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -202341,7 +202651,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal05"
+   "text": "【szal05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -203116,7 +203427,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal06"
+   "text": "【szal06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -203926,7 +204238,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal07"
+   "text": "【szal07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -206181,7 +206494,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal08"
+   "text": "【szal08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -207656,7 +207970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal09"
+   "text": "【szal09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -208401,12 +208716,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szal10"
+   "text": "【szal10】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エンドロール"
+   "text": "【エンドロール】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -209016,12 +209333,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "szalep"
+   "text": "【szalep】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "エピローグ【おはよう】"
+   "text": "【エピローグ【おはよう】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -210549,24 +210868,41 @@
    "text": "「――慣！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　デモ／その他（autodemo・cdemo）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　デモ／その他（autodemo・cdemo）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　デモ／その他（autodemo・cdemo）"
+   "text": "第八部　デモ／その他（autodemo・cdemo）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ オートデモ（本編外）"
+   "text": "【▸ オートデモ（本編外）】",
+   "anchor": "node-n_00150",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "autodemo"
+   "text": "【autodemo】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "オートデモ実行中"
+   "text": "【オートデモ実行中】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -211831,17 +212167,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ オートデモ（本編外）"
+   "text": "【▸ オートデモ（本編外）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "cdemo"
+   "text": "【cdemo】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "オートデモ"
+   "text": "【オートデモ】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -213104,5 +213443,6 @@
    "text": "「該！」"
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/026-Hapymaher/cover.jpg"
 }

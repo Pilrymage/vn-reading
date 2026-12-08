@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "ＥＰＩＳＯＤＥ　３　はるいろはるこいはるのかぜ"
+   "text": "ＥＰＩＳＯＤＥ　３　はるいろはるこいはるのかぜ",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本記録＝シリーズ第 3 編「はるいろ」の一編まるごと；話者普查：翔 2,281 条／春風 2,123 条／天 653 条（＝ヒロインは香坂春風）"
+   "text": "【▸ 本記録＝シリーズ第 3 編「はるいろ」の一編まるごと；話者普查：翔 2,281 条／春風 2,123 条／天 653 条（＝ヒロインは香坂春風）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -34,14 +37,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 1 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 1 章」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 1 章"
+   "text": "第 1 章",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c01a"
+   "text": "【第 1 節　scn__c01a】",
+   "anchor": "node-n_00002",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -341,7 +359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c01b"
+   "text": "【第 2 節　scn__c01b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1006,7 +1025,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　scn__c01c"
+   "text": "【第 3 節　scn__c01c】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1901,7 +1921,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　scn__c01d"
+   "text": "【第 4 節　scn__c01d】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2934,14 +2955,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 2 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 2 章」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 2 章"
+   "text": "第 2 章",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c02a"
+   "text": "【第 1 節　scn__c02a】",
+   "anchor": "node-n_00007",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5216,7 +5252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c02b"
+   "text": "【第 2 節　scn__c02b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6076,7 +6113,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　scn__c02c"
+   "text": "【第 3 節　scn__c02c】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7044,14 +7082,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 3 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 3 章」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 3 章"
+   "text": "第 3 章",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c03a"
+   "text": "【第 1 節　scn__c03a】",
+   "anchor": "node-n_00011",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8381,7 +8434,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c03b"
+   "text": "【第 2 節　scn__c03b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9606,7 +9660,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　scn__c03c"
+   "text": "【第 3 節　scn__c03c】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11466,7 +11521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　scn__c03d"
+   "text": "【第 4 節　scn__c03d】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12644,14 +12700,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 4 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 4 章」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 4 章"
+   "text": "第 4 章",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c04a"
+   "text": "【第 1 節　scn__c04a】",
+   "anchor": "node-n_00016",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13866,7 +13937,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c04b"
+   "text": "【第 2 節　scn__c04b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14821,7 +14893,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　scn__c04c"
+   "text": "【第 3 節　scn__c04c】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15686,7 +15759,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　scn__c04d"
+   "text": "【第 4 節　scn__c04d】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16754,14 +16828,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 5 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 5 章」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 5 章"
+   "text": "第 5 章",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c05a"
+   "text": "【第 1 節　scn__c05a】",
+   "anchor": "node-n_00021",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18176,7 +18265,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c05b"
+   "text": "【第 2 節　scn__c05b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20064,19 +20154,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 6 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 6 章」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 6 章"
+   "text": "第 6 章",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 欠番　scn__c06a（298,535 バイト、単バイト XOR でないため未復号；本記録に正文なし）"
+   "text": "【▸ 欠番　scn__c06a（298,535 バイト、単バイト XOR でないため未復号；本記録に正文なし）】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c06b"
+   "text": "【第 1 節　scn__c06b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21131,7 +21237,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c06c"
+   "text": "【第 2 節　scn__c06c】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23054,14 +23161,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 7 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 7 章」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 7 章"
+   "text": "第 7 章",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c07a"
+   "text": "【第 1 節　scn__c07a】",
+   "anchor": "node-n_00027",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24211,7 +24333,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c07b"
+   "text": "【第 2 節　scn__c07b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25226,7 +25349,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　scn__c07c"
+   "text": "【第 3 節　scn__c07c】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26234,14 +26358,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 8 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 8 章」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 8 章"
+   "text": "第 8 章",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c08a"
+   "text": "【第 1 節　scn__c08a】",
+   "anchor": "node-n_00031",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27566,7 +27705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c08b"
+   "text": "【第 2 節　scn__c08b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28969,14 +29109,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 9 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 9 章」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 9 章"
+   "text": "第 9 章",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c09"
+   "text": "【第 1 節　scn__c09】",
+   "anchor": "node-n_00034",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30399,14 +30554,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 10 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 10 章」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 10 章"
+   "text": "第 10 章",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c10a"
+   "text": "【第 1 節　scn__c10a】",
+   "anchor": "node-n_00036",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31776,7 +31946,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c10b"
+   "text": "【第 2 節　scn__c10b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32589,14 +32760,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 11 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 11 章」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 11 章"
+   "text": "第 11 章",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c11a1"
+   "text": "【第 1 節　scn__c11a1】",
+   "anchor": "node-n_00039",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33731,7 +33917,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c11a2"
+   "text": "【第 2 節　scn__c11a2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34901,7 +35088,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　scn__c11a3"
+   "text": "【第 3 節　scn__c11a3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35951,7 +36139,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　scn__c11a4"
+   "text": "【第 4 節　scn__c11a4】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37271,12 +37460,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 欠番　scn__c11c（541,459 バイト、単バイト XOR でないため未復号；本記録に正文なし）"
+   "text": "【▸ 欠番　scn__c11c（541,459 バイト、単バイト XOR でないため未復号；本記録に正文なし）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　scn__c11b"
+   "text": "【第 5 節　scn__c11b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38194,14 +38385,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 12 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 12 章」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 12 章"
+   "text": "第 12 章",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c12a"
+   "text": "【第 1 節　scn__c12a】",
+   "anchor": "node-n_00045",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39331,7 +39537,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c12b"
+   "text": "【第 2 節　scn__c12b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40174,14 +40381,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 13 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 13 章」",
+     "target": "part-part_014"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 13 章"
+   "text": "第 13 章",
+   "anchor": "part-part_014"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c13a"
+   "text": "【第 1 節　scn__c13a】",
+   "anchor": "node-n_00048",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41186,7 +41408,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c13b"
+   "text": "【第 2 節　scn__c13b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42636,7 +42859,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　scn__c13c"
+   "text": "【第 3 節　scn__c13c】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43726,7 +43950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　scn__c13d"
+   "text": "【第 4 節　scn__c13d】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44601,7 +44826,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　scn__c13e"
+   "text": "【第 5 節　scn__c13e】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44901,7 +45127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 節　scn__c13f"
+   "text": "【第 6 節　scn__c13f】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46979,14 +47206,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 14 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 14 章」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 14 章"
+   "text": "第 14 章",
+   "anchor": "part-part_015"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c14a"
+   "text": "【第 1 節　scn__c14a】",
+   "anchor": "node-n_00055",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47481,7 +47723,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 節　scn__c14b"
+   "text": "【第 2 節　scn__c14b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48736,7 +48979,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 節　scn__c14c"
+   "text": "【第 3 節　scn__c14c】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50106,7 +50350,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 節　scn__c14d"
+   "text": "【第 4 節　scn__c14d】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52146,7 +52391,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 節　scn__c14e"
+   "text": "【第 5 節　scn__c14e】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53519,14 +53765,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 15 章（エピローグ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 15 章（エピローグ）」",
+     "target": "part-part_016"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 15 章（エピローグ）"
+   "text": "第 15 章（エピローグ）",
+   "anchor": "part-part_016"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 節　scn__c15"
+   "text": "【第 1 節　scn__c15】",
+   "anchor": "node-n_00061",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54189,5 +54450,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/069-9 Nine/cover.jpg"
 }

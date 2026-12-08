@@ -21,12 +21,14 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章　空降机兵"
+   "text": "序章　空降机兵",
+   "anchor": "part-part_001"
   },
   {
    "kind": "narration",
    "speaker": "",
-   "text": "如同戰鬥機般，在空中以音速自由地飛翔！"
+   "text": "如同戰鬥機般，在空中以音速自由地飛翔！",
+   "anchor": "node-n_00001"
   },
   {
    "kind": "narration",
@@ -389,14 +391,28 @@
    "text": "要讓那瘦小的小鬼在國際軍旗節中背負整個日本，這世界要完蛋了呢，真是的。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第1幕　國際平和軍旗祭」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第1幕　國際平和軍旗祭」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第1幕　國際平和軍旗祭"
+   "text": "第1幕　國際平和軍旗祭",
+   "anchor": "part-part_002"
   },
   {
    "kind": "speech",
    "speaker": "小此木",
-   "text": "超東京塔頂部。距離地面666公尺。從這裡看去的風景，廣闊的夜景世界一直延續到地平線。"
+   "text": "超東京塔頂部。距離地面666公尺。從這裡看去的風景，廣闊的夜景世界一直延續到地平線。",
+   "anchor": "node-n_00002"
   },
   {
    "kind": "speech",
@@ -2079,14 +2095,28 @@
    "text": "但是對於悠哉的中年人們來說，是很好的下酒菜與開賭局的對象呢。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第2幕　代表選手入場」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第2幕　代表選手入場」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第2幕　代表選手入場"
+   "text": "第2幕　代表選手入場",
+   "anchor": "part-part_003"
   },
   {
    "kind": "speech",
    "speaker": "藤治郎",
-   "text": "豪華設計的三角形桌子，被微弱的燈光照亮。"
+   "text": "豪華設計的三角形桌子，被微弱的燈光照亮。",
+   "anchor": "node-n_00003"
   },
   {
    "kind": "speech",
@@ -3274,14 +3304,28 @@
    "text": "向【潔特雷斯】發送一封電子郵件。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第3幕　辛苦了大浴場」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第3幕　辛苦了大浴場」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第3幕　辛苦了大浴場"
+   "text": "第3幕　辛苦了大浴場",
+   "anchor": "part-part_004"
   },
   {
    "kind": "speech",
    "speaker": "都雄",
-   "text": "開設新房間了啵呦！房間名字要取什麼啵呦？"
+   "text": "開設新房間了啵呦！房間名字要取什麼啵呦？",
+   "anchor": "node-n_00004"
   },
   {
    "kind": "speech",
@@ -4934,14 +4978,28 @@
    "text": "就只是個殺人程式啊………。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第4幕　平行處理者」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第4幕　平行處理者」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第4幕　平行處理者"
+   "text": "第4幕　平行處理者",
+   "anchor": "part-part_005"
   },
   {
    "kind": "speech",
    "speaker": "都雄",
-   "text": "好了！再來一次，從固定位置開始！ 這次要更加注重協力喔！"
+   "text": "好了！再來一次，從固定位置開始！ 這次要更加注重協力喔！",
+   "anchor": "node-n_00005"
   },
   {
    "kind": "speech",
@@ -6254,14 +6312,28 @@
    "text": "到最後，……兩人一起回到了宿舍。……而途中似乎沒有遇到任何一位認識的人，好來解釋男女朋友的機會……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第5幕　菲亞・德拉希」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第5幕　菲亞・德拉希」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第5幕　菲亞・德拉希"
+   "text": "第5幕　菲亞・德拉希",
+   "anchor": "part-part_006"
   },
   {
    "kind": "speech",
    "speaker": "喵雄",
-   "text": "電梯不停地一直往地下下降。裡面站了一位穿著西裝並有點害怕的矮小男人與在身後的兩位身穿防彈背心，手拿最新型步槍並戴著太陽眼鏡的士兵。"
+   "text": "電梯不停地一直往地下下降。裡面站了一位穿著西裝並有點害怕的矮小男人與在身後的兩位身穿防彈背心，手拿最新型步槍並戴著太陽眼鏡的士兵。",
+   "anchor": "node-n_00006"
   },
   {
    "kind": "speech",
@@ -7299,14 +7371,28 @@
    "text": "……放，開啊啊啊啊啊！！！！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第6幕　人格混和的人権侵犯」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第6幕　人格混和的人権侵犯」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第6幕　人格混和的人権侵犯"
+   "text": "第6幕　人格混和的人権侵犯",
+   "anchor": "part-part_007"
   },
   {
    "kind": "speech",
    "speaker": "傑登",
-   "text": "……那個我說，……我有在反省啊。……有傳道歉的訊息過去，但都被已讀無視掉了。"
+   "text": "……那個我說，……我有在反省啊。……有傳道歉的訊息過去，但都被已讀無視掉了。",
+   "anchor": "node-n_00007"
   },
   {
    "kind": "speech",
@@ -8519,14 +8605,28 @@
    "text": "藤治郎一口乾盡了玻璃杯並放在吧檯上，悠閒地站了起來。然後左右兩邊並緊跟著憲兵們……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第7幕　三位國王」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第7幕　三位國王」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第7幕　三位國王"
+   "text": "第7幕　三位國王",
+   "anchor": "part-part_008"
   },
   {
    "kind": "speech",
    "speaker": "播報員",
-   "text": "上週，在ACR利比亞宣布病逝的前總統札伊坦被洩漏出真正死因是槍殺，在該國引起軒然大波。"
+   "text": "上週，在ACR利比亞宣布病逝的前總統札伊坦被洩漏出真正死因是槍殺，在該國引起軒然大波。",
+   "anchor": "node-n_00008"
   },
   {
    "kind": "speech",
@@ -10144,14 +10244,28 @@
    "text": "呱呱啵呦啵呦！ 你現在擁有的是新版本凸臍蛙！ 只要課金就可以刪除這個廣告啵呦？ 因為還沒課金，距離CM結束還有2分58秒啵呦～！！ 現在讓我們來聽首曲子，一隻凸臍蛙的男兒之旅～！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第8幕　第三項資質」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第8幕　第三項資質」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第8幕　第三項資質"
+   "text": "第8幕　第三項資質",
+   "anchor": "part-part_009"
   },
   {
    "kind": "speech",
    "speaker": "中斷CM",
-   "text": "在遼闊的巨蛋裡，是可以容納好幾座美式足球場的巨大全天候運動設施。天花板相當高，而寬闊度甚至覺得可以容納一座城市的大小。無數的小孩正接受著嚴格的軍事訓練，而在小孩的聲音中參雜著教官嚴厲的聲音。"
+   "text": "在遼闊的巨蛋裡，是可以容納好幾座美式足球場的巨大全天候運動設施。天花板相當高，而寬闊度甚至覺得可以容納一座城市的大小。無數的小孩正接受著嚴格的軍事訓練，而在小孩的聲音中參雜著教官嚴厲的聲音。",
+   "anchor": "node-n_00009"
   },
   {
    "kind": "speech",
@@ -11729,14 +11843,28 @@
    "text": "與菲亞同行的男子，因眼下那噁心的黑暗而一整個人顯得坐立難安的一直摸著自己的頭。……那頭頂，……就好像以額頭為中心以水平的方式切開……，而變得平坦。男子摸著那平坦的頭似乎越摸越開心地開始傻傻地笑著並持續不斷的摸著……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第9幕　Monster Party」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第9幕　Monster Party」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第9幕　Monster Party"
+   "text": "第9幕　Monster Party",
+   "anchor": "part-part_010"
   },
   {
    "kind": "speech",
    "speaker": "菲亞",
-   "text": "無論是學校還是軍隊。年輕人有時會被迫去聽老人家說著無聊的故事這種服務活動。"
+   "text": "無論是學校還是軍隊。年輕人有時會被迫去聽老人家說著無聊的故事這種服務活動。",
+   "anchor": "node-n_00010"
   },
   {
    "kind": "speech",
@@ -13489,14 +13617,28 @@
    "text": "潔特雷斯在恭敬的敬禮之後，並消失了蹤影。國王們也邁出腳步，消失在黑暗之中………。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第10幕　世界同時多處紛爭」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第10幕　世界同時多處紛爭」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第10幕　世界同時多處紛爭"
+   "text": "第10幕　世界同時多處紛爭",
+   "anchor": "part-part_011"
   },
   {
    "kind": "speech",
    "speaker": "潔特雷斯",
-   "text": "大家都相信著今年也會像一如往常的平淡結束。"
+   "text": "大家都相信著今年也會像一如往常的平淡結束。",
+   "anchor": "node-n_00011"
   },
   {
    "kind": "speech",
@@ -14984,14 +15126,28 @@
    "text": "就說不要說服我。你這樣不算搞外遇嗎？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第11幕　平和守護者」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第11幕　平和守護者」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第11幕　平和守護者"
+   "text": "第11幕　平和守護者",
+   "anchor": "part-part_012"
   },
   {
    "kind": "speech",
    "speaker": "戰略士官",
-   "text": "今天，AOU統合會議批准了我國政府對COU日本軍國境警備隊在玻璃之海上的非法配置進行軍事攻擊。攻擊目標為排列在玻璃之海中部建設中的防空陣地旁的防空車輛。"
+   "text": "今天，AOU統合會議批准了我國政府對COU日本軍國境警備隊在玻璃之海上的非法配置進行軍事攻擊。攻擊目標為排列在玻璃之海中部建設中的防空陣地旁的防空車輛。",
+   "anchor": "node-n_00012"
   },
   {
    "kind": "speech",
@@ -16424,14 +16580,28 @@
    "text": "……那個，真的……是真的？ ……會攻擊過來嗎………？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第12幕　禮物」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第12幕　禮物」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第12幕　禮物"
+   "text": "第12幕　禮物",
+   "anchor": "part-part_013"
   },
   {
    "kind": "speech",
    "speaker": "廣播",
-   "text": "各位旅客。歡迎來到和諧與文化之國，亞伯拉罕兄弟國群ABN。聖福裏安國際機場歡迎各位光臨。各位旅客。歡迎來到和諧與文化……，"
+   "text": "各位旅客。歡迎來到和諧與文化之國，亞伯拉罕兄弟國群ABN。聖福裏安國際機場歡迎各位光臨。各位旅客。歡迎來到和諧與文化……，",
+   "anchor": "node-n_00013"
   },
   {
    "kind": "speech",
@@ -18074,14 +18244,28 @@
    "text": "年紀大了呢—。只是稍微工作一下，馬上就把能量消耗殆盡了啊—。哈哈哈—。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第13幕　身為程式的證據」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第13幕　身為程式的證據」",
+     "target": "part-part_014"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第13幕　身為程式的證據"
+   "text": "第13幕　身為程式的證據",
+   "anchor": "part-part_014"
   },
   {
    "kind": "speech",
    "speaker": "賽夏特",
-   "text": "臂鎧騎士們的交流場所，通稱辛苦了大浴場在今天也相當熱鬧。"
+   "text": "臂鎧騎士們的交流場所，通稱辛苦了大浴場在今天也相當熱鬧。",
+   "anchor": "node-n_00014"
   },
   {
    "kind": "speech",
@@ -19664,14 +19848,28 @@
    "text": "只有這點，是唯一一個能夠迴避那個＜地獄＞的方法………。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第14幕　和平的價值與相應的重量」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第14幕　和平的價值與相應的重量」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第14幕　和平的價值與相應的重量"
+   "text": "第14幕　和平的價值與相應的重量",
+   "anchor": "part-part_015"
   },
   {
    "kind": "speech",
    "speaker": "AOU政治家",
-   "text": "到頭來，那些老政治家們都沒有做好覺悟！ 沒有做好為了守護國民與國家利益的覺悟！ 如果沒有這次在玻璃之海那英勇的軍事作戰的話，現在玻璃之海的全海域就早已被COU給非法佔領了！ 如果是歷代的弱勢政權現在會變成怎樣，光想像就是場噩夢！"
+   "text": "到頭來，那些老政治家們都沒有做好覺悟！ 沒有做好為了守護國民與國家利益的覺悟！ 如果沒有這次在玻璃之海那英勇的軍事作戰的話，現在玻璃之海的全海域就早已被COU給非法佔領了！ 如果是歷代的弱勢政權現在會變成怎樣，光想像就是場噩夢！",
+   "anchor": "node-n_00015"
   },
   {
    "kind": "speech",
@@ -21289,14 +21487,28 @@
    "text": "請不要這樣，是要我說多少次……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第15幕　騎士團結成」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第15幕　騎士團結成」",
+     "target": "part-part_016"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第15幕　騎士團結成"
+   "text": "第15幕　騎士團結成",
+   "anchor": "part-part_016"
   },
   {
    "kind": "speech",
    "speaker": "潔特雷斯",
-   "text": "【傑登】進入了房間啵呦。【瓊希爾德】進入了房間啵呦。"
+   "text": "【傑登】進入了房間啵呦。【瓊希爾德】進入了房間啵呦。",
+   "anchor": "node-n_00016"
   },
   {
    "kind": "speech",
@@ -22564,14 +22776,28 @@
    "text": "那個都雄，好像又說出奇怪的事了。……雖然不知道多少程度才會影響到現況，但是只要有心想摧毀他的話一個簡單的告密就可以做到的吧。就如潔特雷斯大人所說，先放任他去行動也是有好處的。搞不好會有可以利用的機會也說不定。暫時先採取表面贊成都雄的騎士團並加以觀察。 全部都是為了要正確的指引人類……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第16幕　辛苦了大情慾？」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第16幕　辛苦了大情慾？」",
+     "target": "part-part_017"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第16幕　辛苦了大情慾？"
+   "text": "第16幕　辛苦了大情慾？",
+   "anchor": "part-part_017"
   },
   {
    "kind": "speech",
    "speaker": "藤治郎",
-   "text": "哈哈哈哈哈哈哈哈。真是可愛啊，都雄。"
+   "text": "哈哈哈哈哈哈哈哈。真是可愛啊，都雄。",
+   "anchor": "node-n_00017"
   },
   {
    "kind": "speech",
@@ -24039,14 +24265,28 @@
    "text": "趴搭。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第17幕　不能死，不能殺。」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第17幕　不能死，不能殺。」",
+     "target": "part-part_018"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第17幕　不能死，不能殺。"
+   "text": "第17幕　不能死，不能殺。",
+   "anchor": "part-part_018"
   },
   {
    "kind": "speech",
    "speaker": "都雄",
-   "text": "不想承認。"
+   "text": "不想承認。",
+   "anchor": "node-n_00018"
   },
   {
    "kind": "speech",
@@ -25619,14 +25859,28 @@
    "text": "………都雄……………。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第18幕　神的劇本」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第18幕　神的劇本」",
+     "target": "part-part_019"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第18幕　神的劇本"
+   "text": "第18幕　神的劇本",
+   "anchor": "part-part_019"
   },
   {
    "kind": "speech",
    "speaker": "鈴姬",
-   "text": "致都雄。謝謝你的來信。"
+   "text": "致都雄。謝謝你的來信。",
+   "anchor": "node-n_00019"
   },
   {
    "kind": "speech",
@@ -27274,14 +27528,28 @@
    "text": "請務必將人類……，引導到約束之地……………。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第19幕　世界同時停戰與恐怖份子」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第19幕　世界同時停戰與恐怖份子」",
+     "target": "part-part_020"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第19幕　世界同時停戰與恐怖份子"
+   "text": "第19幕　世界同時停戰與恐怖份子",
+   "anchor": "part-part_020"
   },
   {
    "kind": "speech",
    "speaker": "新聞",
-   "text": "世界同時停戰！國際和平調停機構向全陣營的呼籲有了回應，並快速的讓世界同時停戰生效！"
+   "text": "世界同時停戰！國際和平調停機構向全陣營的呼籲有了回應，並快速的讓世界同時停戰生效！",
+   "anchor": "node-n_00020"
   },
   {
    "kind": "speech",
@@ -28729,14 +28997,28 @@
    "text": "了解了啵呦～！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第20幕　災害烏托邦」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第20幕　災害烏托邦」",
+     "target": "part-part_021"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第20幕　災害烏托邦"
+   "text": "第20幕　災害烏托邦",
+   "anchor": "part-part_021"
   },
   {
    "kind": "speech",
    "speaker": "都雄",
-   "text": "準備播放影片中啵呦～！呱呱……呱呱……。"
+   "text": "準備播放影片中啵呦～！呱呱……呱呱……。",
+   "anchor": "node-n_00021"
   },
   {
    "kind": "speech",
@@ -30274,14 +30556,28 @@
    "text": "……真糟糕。……沒問題嗎……？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第21幕　回歸塵土的尊嚴」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第21幕　回歸塵土的尊嚴」",
+     "target": "part-part_022"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第21幕　回歸塵土的尊嚴"
+   "text": "第21幕　回歸塵土的尊嚴",
+   "anchor": "part-part_022"
   },
   {
    "kind": "speech",
    "speaker": "都雄",
-   "text": "令人毛骨悚然的神祕地下研究所……。"
+   "text": "令人毛骨悚然的神祕地下研究所……。",
+   "anchor": "node-n_00022"
   },
   {
    "kind": "speech",
@@ -32164,14 +32460,28 @@
    "text": "只要有我們支撐著和平之牆，……就不會讓戰爭再度發生！！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第22幕　第２次世界同時停戰」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第22幕　第２次世界同時停戰」",
+     "target": "part-part_023"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第22幕　第２次世界同時停戰"
+   "text": "第22幕　第２次世界同時停戰",
+   "anchor": "part-part_023"
   },
   {
    "kind": "speech",
    "speaker": "ＡＯＵ將校",
-   "text": "此外，在近日因國際和平調停機構的介入，世界同時停戰有很高的機率會再次發表！這一如往常，只不過是個連日本首都的名字都不知道在地球另一半的某個國家自以為是世界警察的在愛管閒事罷了！"
+   "text": "此外，在近日因國際和平調停機構的介入，世界同時停戰有很高的機率會再次發表！這一如往常，只不過是個連日本首都的名字都不知道在地球另一半的某個國家自以為是世界警察的在愛管閒事罷了！",
+   "anchor": "node-n_00023"
   },
   {
    "kind": "speech",
@@ -34004,14 +34314,28 @@
    "text": "太太，太太！！啵呦啵呦啵呦！！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第23幕　預言之刻※」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第23幕　預言之刻※」",
+     "target": "part-part_024"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第23幕　預言之刻※"
+   "text": "第23幕　預言之刻※",
+   "anchor": "part-part_024"
   },
   {
    "kind": "speech",
    "speaker": "都雄",
-   "text": "現在的世界，……壟罩在沉重的迷霧之中。"
+   "text": "現在的世界，……壟罩在沉重的迷霧之中。",
+   "anchor": "node-n_00024"
   },
   {
    "kind": "speech",
@@ -35529,14 +35853,28 @@
    "text": "……………………………。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第24幕　天災是兒童套餐」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第24幕　天災是兒童套餐」",
+     "target": "part-part_025"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第24幕　天災是兒童套餐"
+   "text": "第24幕　天災是兒童套餐",
+   "anchor": "part-part_025"
   },
   {
    "kind": "speech",
    "speaker": "新聞",
-   "text": "儘管採取了各種措施來預防像這樣的暴走！但是為什麼卻無法阻止這次的無人兵器的暴走事件呢？"
+   "text": "儘管採取了各種措施來預防像這樣的暴走！但是為什麼卻無法阻止這次的無人兵器的暴走事件呢？",
+   "anchor": "node-n_00025"
   },
   {
    "kind": "speech",
@@ -37129,14 +37467,28 @@
    "text": "……………………………。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第25幕　預言之刻」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第25幕　預言之刻」",
+     "target": "part-part_026"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第25幕　預言之刻"
+   "text": "第25幕　預言之刻",
+   "anchor": "part-part_026"
   },
   {
    "kind": "speech",
    "speaker": "都雄",
-   "text": "１２月２５號。"
+   "text": "１２月２５號。",
+   "anchor": "node-n_00026"
   },
   {
    "kind": "speech",
@@ -39694,14 +40046,28 @@
    "text": "走吧，和我一起。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「終幕（第25幕之后）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「終幕（第25幕之后）」",
+     "target": "part-part_027"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "終幕（第25幕之后）"
+   "text": "終幕（第25幕之后）",
+   "anchor": "part-part_027"
   },
   {
    "kind": "speech",
    "speaker": "ＡＯＵ將校",
-   "text": "以分析的結果。空降機兵被指出有很高的可能在組織性的怠工。"
+   "text": "以分析的結果。空降機兵被指出有很高的可能在組織性的怠工。",
+   "anchor": "node-n_00027"
   },
   {
    "kind": "speech",
@@ -40084,14 +40450,28 @@
    "text": "我是神聖0901空降機兵分隊“三劍客”的奈瑪……！！！我會殺掉試圖殺人的傢伙！！四處逃命吧！我將一個人主宰這個戰場！！！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「断章　Fragment 01」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「断章　Fragment 01」",
+     "target": "part-part_028"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "断章　Fragment 01"
+   "text": "断章　Fragment 01",
+   "anchor": "part-part_028"
   },
   {
    "kind": "speech",
    "speaker": "柯修卡",
-   "text": "天空雲迷霧鎖。"
+   "text": "天空雲迷霧鎖。",
+   "anchor": "node-n_00028"
   },
   {
    "kind": "speech",
@@ -40464,14 +40844,28 @@
    "text": "嗚嘰啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊＞＜"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　TIPS（用语集）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　TIPS（用语集）」",
+     "target": "part-part_029"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　TIPS（用语集）"
+   "text": "附录　TIPS（用语集）",
+   "anchor": "part-part_029"
   },
   {
    "kind": "speech",
    "speaker": "傑登",
-   "text": "建立新房間啵呦！"
+   "text": "建立新房間啵呦！",
+   "anchor": "node-n_00029"
   },
   {
    "kind": "speech",
@@ -48569,14 +48963,28 @@
    "text": "在人類獲得勝利之前，可不知道會失去多少人類呢……。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　菜单与引擎残留」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　菜单与引擎残留」",
+     "target": "part-part_030"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　菜单与引擎残留"
+   "text": "附录　菜单与引擎残留",
+   "anchor": "part-part_030"
   },
   {
    "kind": "narration",
    "speaker": "",
-   "text": "この座標で処理を進めますか？"
+   "text": "この座標で処理を進めますか？",
+   "anchor": "node-n_00030"
   },
   {
    "kind": "narration",
@@ -48586,6 +48994,7 @@
  ],
  "status": [],
  "title": "Ciconia When They Cry Phase 1（分幕本）",
+ "cover": "data/cg_assets/033-Ciconia/cover.jpg",
  "chapters": [
   {
    "unit": "prologue",

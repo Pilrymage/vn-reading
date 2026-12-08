@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章"
+   "text": "序章",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕一 · 鞍马山中的两个人（01_josyou）　某月某日　深夜、鞍马　天岳山中"
+   "text": "【▸ 幕一 · 鞍马山中的两个人（01_josyou）　某月某日　深夜、鞍马　天岳山中】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -709,14 +712,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第一章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第一章」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第一章"
+   "text": "第一章",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕一 · 恳求她去死（02_1syou）　「拜托了。为了我们人类，请你死去吧」"
+   "text": "【▸ 幕一 · 恳求她去死（02_1syou）　「拜托了。为了我们人类，请你死去吧」】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8524,14 +8542,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二章」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二章"
+   "text": "第二章",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕一 · 融化的暑气（04_2syou）　「好热……要融化了……」"
+   "text": "【▸ 幕一 · 融化的暑气（04_2syou）　「好热……要融化了……」】",
+   "anchor": "node-n_00005",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16894,14 +16927,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三章」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三章"
+   "text": "第三章",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕一 · 浓雾下的京都（05_3syou_1）　街道被雾气所覆盖"
+   "text": "【▸ 幕一 · 浓雾下的京都（05_3syou_1）　街道被雾气所覆盖】",
+   "anchor": "node-n_00007",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23246,7 +23294,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕二 · 受卖命的心意（H）（06_3syou_2_h）　现在的受卖命……到底是什么样的心情呢"
+   "text": "【▸ 幕二 · 受卖命的心意（H）（06_3syou_2_h）　现在的受卖命……到底是什么样的心情呢】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23881,7 +23930,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕三 · 无法直视她（07_3syou_3）　「……抱、抱歉。我现在脑子里一片空白」"
+   "text": "【▸ 幕三 · 无法直视她（07_3syou_3）　「……抱、抱歉。我现在脑子里一片空白」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24109,14 +24159,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四章」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四章"
+   "text": "第四章",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕一 · 深夜的作战会议（08_4syou_1）　「不好意思深夜把大家叫了起来」"
+   "text": "【▸ 幕一 · 深夜的作战会议（08_4syou_1）　「不好意思深夜把大家叫了起来」】",
+   "anchor": "node-n_00011",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30406,7 +30471,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕二 · 艾草的香气（H）（09_4syou_2_h）　「抱歉……呢，一直都是我在渴求着受卖命」"
+   "text": "【▸ 幕二 · 艾草的香气（H）（09_4syou_2_h）　「抱歉……呢，一直都是我在渴求着受卖命」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -31106,7 +31172,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕三 · 醒来的早晨（10_4syou_3）　「嗯……现在是几点……」"
+   "text": "【▸ 幕三 · 醒来的早晨（10_4syou_3）　「嗯……现在是几点……」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32249,14 +32316,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「转章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「转章」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "转章"
+   "text": "转章",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕一 · 土御门带来的蛋糕（11_4.5syou_1）　那一天，土御门罕见地带了蛋糕来"
+   "text": "【▸ 幕一 · 土御门带来的蛋糕（11_4.5syou_1）　那一天，土御门罕见地带了蛋糕来】",
+   "anchor": "node-n_00015",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35626,7 +35708,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕二 · 久违的体温（H）（12_4.5syou_2_h）　「真的……太久没做，身子里都发痒了」"
+   "text": "【▸ 幕二 · 久违的体温（H）（12_4.5syou_2_h）　「真的……太久没做，身子里都发痒了」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36196,7 +36279,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕三 · 沉默之后（13_4.5syou_3）　……／…………／………………"
+   "text": "【▸ 幕三 · 沉默之后（13_4.5syou_3）　……／…………／………………】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40104,14 +40188,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录 · 脚本指令参考（开发文档，非剧情）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录 · 脚本指令参考（开发文档，非剧情）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录 · 脚本指令参考（开发文档，非剧情）"
+   "text": "附录 · 脚本指令参考（开发文档，非剧情）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ test_script · \\. 指令说明（test_script）　引擎自带的命令说明，日文原文"
+   "text": "【▸ test_script · \\. 指令说明（test_script）　引擎自带的命令说明，日文原文】",
+   "anchor": "node-n_00019",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40212,7 +40311,899 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：cg01_1（共 9 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_1.jpg",
+   "asset_id": "cg01_1",
+   "group_id": "cg01",
+   "caption": "差分 1/9"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_2.jpg",
+   "asset_id": "cg01_2",
+   "group_id": "cg01",
+   "caption": "差分 2/9：cg01_2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_3.jpg",
+   "asset_id": "cg01_3",
+   "group_id": "cg01",
+   "caption": "差分 3/9：cg01_3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_4.jpg",
+   "asset_id": "cg01_4",
+   "group_id": "cg01",
+   "caption": "差分 4/9：cg01_4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_5.jpg",
+   "asset_id": "cg01_5",
+   "group_id": "cg01",
+   "caption": "差分 5/9：cg01_5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_6.jpg",
+   "asset_id": "cg01_6",
+   "group_id": "cg01",
+   "caption": "差分 6/9：cg01_6"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_7.jpg",
+   "asset_id": "cg01_7",
+   "group_id": "cg01",
+   "caption": "差分 7/9：cg01_7"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_8.jpg",
+   "asset_id": "cg01_8",
+   "group_id": "cg01",
+   "caption": "差分 8/9：cg01_8"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg01_9.jpg",
+   "asset_id": "cg01_9",
+   "group_id": "cg01",
+   "caption": "差分 9/9：cg01_9"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：cg02_1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg02_1.jpg",
+   "asset_id": "cg02_1",
+   "group_id": "cg02",
+   "caption": "cg02_1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：cg03_1（共 5 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg03_1.jpg",
+   "asset_id": "cg03_1",
+   "group_id": "cg03",
+   "caption": "差分 1/5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg03_2.jpg",
+   "asset_id": "cg03_2",
+   "group_id": "cg03",
+   "caption": "差分 2/5：cg03_2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg03_3.jpg",
+   "asset_id": "cg03_3",
+   "group_id": "cg03",
+   "caption": "差分 3/5：cg03_3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg03_4.jpg",
+   "asset_id": "cg03_4",
+   "group_id": "cg03",
+   "caption": "差分 4/5：cg03_4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg03_5.jpg",
+   "asset_id": "cg03_5",
+   "group_id": "cg03",
+   "caption": "差分 5/5：cg03_5"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：cg04_1（共 11 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_1.jpg",
+   "asset_id": "cg04_1",
+   "group_id": "cg04",
+   "caption": "差分 1/11"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_10.jpg",
+   "asset_id": "cg04_10",
+   "group_id": "cg04",
+   "caption": "差分 2/11：cg04_10"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_11.jpg",
+   "asset_id": "cg04_11",
+   "group_id": "cg04",
+   "caption": "差分 3/11：cg04_11"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_2.jpg",
+   "asset_id": "cg04_2",
+   "group_id": "cg04",
+   "caption": "差分 4/11：cg04_2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_3.jpg",
+   "asset_id": "cg04_3",
+   "group_id": "cg04",
+   "caption": "差分 5/11：cg04_3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_4.jpg",
+   "asset_id": "cg04_4",
+   "group_id": "cg04",
+   "caption": "差分 6/11：cg04_4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_5.jpg",
+   "asset_id": "cg04_5",
+   "group_id": "cg04",
+   "caption": "差分 7/11：cg04_5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_6.jpg",
+   "asset_id": "cg04_6",
+   "group_id": "cg04",
+   "caption": "差分 8/11：cg04_6"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_7.jpg",
+   "asset_id": "cg04_7",
+   "group_id": "cg04",
+   "caption": "差分 9/11：cg04_7"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_8.jpg",
+   "asset_id": "cg04_8",
+   "group_id": "cg04",
+   "caption": "差分 10/11：cg04_8"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg04_9.jpg",
+   "asset_id": "cg04_9",
+   "group_id": "cg04",
+   "caption": "差分 11/11：cg04_9"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：cg05_1（共 33 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_1.jpg",
+   "asset_id": "cg05_1",
+   "group_id": "cg05",
+   "caption": "差分 1/33"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_10.jpg",
+   "asset_id": "cg05_10",
+   "group_id": "cg05",
+   "caption": "差分 2/33：cg05_10"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_11.jpg",
+   "asset_id": "cg05_11",
+   "group_id": "cg05",
+   "caption": "差分 3/33：cg05_11"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_12.jpg",
+   "asset_id": "cg05_12",
+   "group_id": "cg05",
+   "caption": "差分 4/33：cg05_12"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_13.jpg",
+   "asset_id": "cg05_13",
+   "group_id": "cg05",
+   "caption": "差分 5/33：cg05_13"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_14.jpg",
+   "asset_id": "cg05_14",
+   "group_id": "cg05",
+   "caption": "差分 6/33：cg05_14"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_15.jpg",
+   "asset_id": "cg05_15",
+   "group_id": "cg05",
+   "caption": "差分 7/33：cg05_15"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_16.jpg",
+   "asset_id": "cg05_16",
+   "group_id": "cg05",
+   "caption": "差分 8/33：cg05_16"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_17.jpg",
+   "asset_id": "cg05_17",
+   "group_id": "cg05",
+   "caption": "差分 9/33：cg05_17"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_18.jpg",
+   "asset_id": "cg05_18",
+   "group_id": "cg05",
+   "caption": "差分 10/33：cg05_18"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_19.jpg",
+   "asset_id": "cg05_19",
+   "group_id": "cg05",
+   "caption": "差分 11/33：cg05_19"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_2.jpg",
+   "asset_id": "cg05_2",
+   "group_id": "cg05",
+   "caption": "差分 12/33：cg05_2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_20.jpg",
+   "asset_id": "cg05_20",
+   "group_id": "cg05",
+   "caption": "差分 13/33：cg05_20"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_21.jpg",
+   "asset_id": "cg05_21",
+   "group_id": "cg05",
+   "caption": "差分 14/33：cg05_21"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_22.jpg",
+   "asset_id": "cg05_22",
+   "group_id": "cg05",
+   "caption": "差分 15/33：cg05_22"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_23.jpg",
+   "asset_id": "cg05_23",
+   "group_id": "cg05",
+   "caption": "差分 16/33：cg05_23"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_24.jpg",
+   "asset_id": "cg05_24",
+   "group_id": "cg05",
+   "caption": "差分 17/33：cg05_24"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_25.jpg",
+   "asset_id": "cg05_25",
+   "group_id": "cg05",
+   "caption": "差分 18/33：cg05_25"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_26.jpg",
+   "asset_id": "cg05_26",
+   "group_id": "cg05",
+   "caption": "差分 19/33：cg05_26"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_27.jpg",
+   "asset_id": "cg05_27",
+   "group_id": "cg05",
+   "caption": "差分 20/33：cg05_27"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_28.jpg",
+   "asset_id": "cg05_28",
+   "group_id": "cg05",
+   "caption": "差分 21/33：cg05_28"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_29.jpg",
+   "asset_id": "cg05_29",
+   "group_id": "cg05",
+   "caption": "差分 22/33：cg05_29"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_3.jpg",
+   "asset_id": "cg05_3",
+   "group_id": "cg05",
+   "caption": "差分 23/33：cg05_3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_30.jpg",
+   "asset_id": "cg05_30",
+   "group_id": "cg05",
+   "caption": "差分 24/33：cg05_30"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_31.jpg",
+   "asset_id": "cg05_31",
+   "group_id": "cg05",
+   "caption": "差分 25/33：cg05_31"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_32.jpg",
+   "asset_id": "cg05_32",
+   "group_id": "cg05",
+   "caption": "差分 26/33：cg05_32"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_33.jpg",
+   "asset_id": "cg05_33",
+   "group_id": "cg05",
+   "caption": "差分 27/33：cg05_33"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_4.jpg",
+   "asset_id": "cg05_4",
+   "group_id": "cg05",
+   "caption": "差分 28/33：cg05_4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_5.jpg",
+   "asset_id": "cg05_5",
+   "group_id": "cg05",
+   "caption": "差分 29/33：cg05_5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_6.jpg",
+   "asset_id": "cg05_6",
+   "group_id": "cg05",
+   "caption": "差分 30/33：cg05_6"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_7.jpg",
+   "asset_id": "cg05_7",
+   "group_id": "cg05",
+   "caption": "差分 31/33：cg05_7"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_8.jpg",
+   "asset_id": "cg05_8",
+   "group_id": "cg05",
+   "caption": "差分 32/33：cg05_8"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg05_9.jpg",
+   "asset_id": "cg05_9",
+   "group_id": "cg05",
+   "caption": "差分 33/33：cg05_9"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：cg06_1（共 28 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_1.jpg",
+   "asset_id": "cg06_1",
+   "group_id": "cg06",
+   "caption": "差分 1/28"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_10.jpg",
+   "asset_id": "cg06_10",
+   "group_id": "cg06",
+   "caption": "差分 2/28：cg06_10"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_11.jpg",
+   "asset_id": "cg06_11",
+   "group_id": "cg06",
+   "caption": "差分 3/28：cg06_11"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_12.jpg",
+   "asset_id": "cg06_12",
+   "group_id": "cg06",
+   "caption": "差分 4/28：cg06_12"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_13.jpg",
+   "asset_id": "cg06_13",
+   "group_id": "cg06",
+   "caption": "差分 5/28：cg06_13"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_14.jpg",
+   "asset_id": "cg06_14",
+   "group_id": "cg06",
+   "caption": "差分 6/28：cg06_14"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_15.jpg",
+   "asset_id": "cg06_15",
+   "group_id": "cg06",
+   "caption": "差分 7/28：cg06_15"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_16.jpg",
+   "asset_id": "cg06_16",
+   "group_id": "cg06",
+   "caption": "差分 8/28：cg06_16"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_17.jpg",
+   "asset_id": "cg06_17",
+   "group_id": "cg06",
+   "caption": "差分 9/28：cg06_17"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_18.jpg",
+   "asset_id": "cg06_18",
+   "group_id": "cg06",
+   "caption": "差分 10/28：cg06_18"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_19.jpg",
+   "asset_id": "cg06_19",
+   "group_id": "cg06",
+   "caption": "差分 11/28：cg06_19"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_2.jpg",
+   "asset_id": "cg06_2",
+   "group_id": "cg06",
+   "caption": "差分 12/28：cg06_2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_20.jpg",
+   "asset_id": "cg06_20",
+   "group_id": "cg06",
+   "caption": "差分 13/28：cg06_20"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_21.jpg",
+   "asset_id": "cg06_21",
+   "group_id": "cg06",
+   "caption": "差分 14/28：cg06_21"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_22.jpg",
+   "asset_id": "cg06_22",
+   "group_id": "cg06",
+   "caption": "差分 15/28：cg06_22"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_23.jpg",
+   "asset_id": "cg06_23",
+   "group_id": "cg06",
+   "caption": "差分 16/28：cg06_23"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_24.jpg",
+   "asset_id": "cg06_24",
+   "group_id": "cg06",
+   "caption": "差分 17/28：cg06_24"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_25.jpg",
+   "asset_id": "cg06_25",
+   "group_id": "cg06",
+   "caption": "差分 18/28：cg06_25"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_26.jpg",
+   "asset_id": "cg06_26",
+   "group_id": "cg06",
+   "caption": "差分 19/28：cg06_26"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_27.jpg",
+   "asset_id": "cg06_27",
+   "group_id": "cg06",
+   "caption": "差分 20/28：cg06_27"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_28.jpg",
+   "asset_id": "cg06_28",
+   "group_id": "cg06",
+   "caption": "差分 21/28：cg06_28"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_3.jpg",
+   "asset_id": "cg06_3",
+   "group_id": "cg06",
+   "caption": "差分 22/28：cg06_3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_4.jpg",
+   "asset_id": "cg06_4",
+   "group_id": "cg06",
+   "caption": "差分 23/28：cg06_4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_5.jpg",
+   "asset_id": "cg06_5",
+   "group_id": "cg06",
+   "caption": "差分 24/28：cg06_5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_6.jpg",
+   "asset_id": "cg06_6",
+   "group_id": "cg06",
+   "caption": "差分 25/28：cg06_6"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_7.jpg",
+   "asset_id": "cg06_7",
+   "group_id": "cg06",
+   "caption": "差分 26/28：cg06_7"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_8.jpg",
+   "asset_id": "cg06_8",
+   "group_id": "cg06",
+   "caption": "差分 27/28：cg06_8"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/073-Ne no Kami/cg06_9.jpg",
+   "asset_id": "cg06_9",
+   "group_id": "cg06",
+   "caption": "差分 28/28：cg06_9"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/073-Ne no Kami/cover.jpg"
 }

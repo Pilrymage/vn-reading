@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章　二〇〇九年十一月六日　涩谷地震"
+   "text": "序章　二〇〇九年十一月六日　涩谷地震",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_01_01（序章）"
+   "text": "【第 1 节　cc_01_01（序章）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -184,14 +187,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 1 章　情报强者追逐事件（Digital Native）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 1 章　情报强者追逐事件（Digital Native）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 1 章　情报强者追逐事件（Digital Native）"
+   "text": "第 1 章　情报强者追逐事件（Digital Native）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_01_01（续：二〇一五年）"
+   "text": "【第 1 节　cc_01_01（续：二〇一五年）】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1936,7 +1954,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_01_02"
+   "text": "【第 2 节　cc_01_02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3471,7 +3490,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_01_02b"
+   "text": "【第 3 节　cc_01_02b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3486,7 +3506,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_01_03"
+   "text": "【第 4 节　cc_01_03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6191,7 +6212,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_01_04"
+   "text": "【第 5 节　cc_01_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8671,7 +8693,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_01_05"
+   "text": "【第 6 节　cc_01_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11661,7 +11684,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_01_06"
+   "text": "【第 7 节　cc_01_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12316,7 +12340,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_01_07"
+   "text": "【第 8 节　cc_01_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13441,7 +13466,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_01_08"
+   "text": "【第 9 节　cc_01_08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15216,12 +15242,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_01_08b（284 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_01_08b（284 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_01_09"
+   "text": "【第 10 节　cc_01_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15606,7 +15634,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　cc_01_10"
+   "text": "【第 11 节　cc_01_10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16721,7 +16750,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 节　cc_01_11"
+   "text": "【第 12 节　cc_01_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18881,7 +18911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 节　cc_01_12"
+   "text": "【第 13 节　cc_01_12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21661,7 +21692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 节　cc_01_13"
+   "text": "【第 14 节　cc_01_13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22901,12 +22933,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_01_13b（272 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_01_13b（272 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 节　cc_01_14"
+   "text": "【第 15 节　cc_01_14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23566,7 +23600,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 节　cc_01_15"
+   "text": "【第 16 节　cc_01_15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23701,7 +23736,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 节　cc_01_16"
+   "text": "【第 17 节　cc_01_16】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24316,7 +24352,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_01_17（400 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_01_17（400 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -24324,14 +24361,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 2 章　事件促使他们自傲（Rikishi Sticker）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 2 章　事件促使他们自傲（Rikishi Sticker）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 2 章　事件促使他们自傲（Rikishi Sticker）"
+   "text": "第 2 章　事件促使他们自傲（Rikishi Sticker）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_02_01"
+   "text": "【第 1 节　cc_02_01】",
+   "anchor": "node-n_00021",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24576,7 +24628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_02_02"
+   "text": "【第 2 节　cc_02_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27726,12 +27779,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_02_02b（272 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_02_02b（272 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_02_03"
+   "text": "【第 3 节　cc_02_03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28856,7 +28911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_02_04"
+   "text": "【第 4 节　cc_02_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29466,7 +29522,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_02_05"
+   "text": "【第 5 节　cc_02_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29706,7 +29763,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_02_06"
+   "text": "【第 6 节　cc_02_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30216,7 +30274,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_02_07"
+   "text": "【第 7 节　cc_02_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30881,7 +30940,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_02_08"
+   "text": "【第 8 节　cc_02_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33701,7 +33761,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_02_09"
+   "text": "【第 9 节　cc_02_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35211,7 +35272,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_02_10"
+   "text": "【第 10 节　cc_02_10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38666,7 +38728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　cc_02_11"
+   "text": "【第 11 节　cc_02_11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39306,7 +39369,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 节　cc_02_12"
+   "text": "【第 12 节　cc_02_12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40296,7 +40360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 节　cc_02_12b"
+   "text": "【第 13 节　cc_02_12b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40316,7 +40381,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 节　cc_02_13"
+   "text": "【第 14 节　cc_02_13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41106,7 +41172,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 节　cc_02_14"
+   "text": "【第 15 节　cc_02_14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41246,7 +41313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_02_15（436 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_02_15（436 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -41254,14 +41322,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 3 章　他们对祭典的言论（School Festival!）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 3 章　他们对祭典的言论（School Festival!）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 3 章　他们对祭典的言论（School Festival!）"
+   "text": "第 3 章　他们对祭典的言论（School Festival!）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_03_01"
+   "text": "【第 1 节　cc_03_01】",
+   "anchor": "node-n_00037",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41396,7 +41479,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_03_02"
+   "text": "【第 2 节　cc_03_02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43796,7 +43880,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_03_02b"
+   "text": "【第 3 节　cc_03_02b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44131,7 +44216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_03_03"
+   "text": "【第 4 节　cc_03_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46371,7 +46457,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_03_04"
+   "text": "【第 5 节　cc_03_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46771,7 +46858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_03_05"
+   "text": "【第 6 节　cc_03_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47851,7 +47939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_03_06"
+   "text": "【第 7 节　cc_03_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49101,12 +49190,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_03_06b（288 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_03_06b（288 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_03_07"
+   "text": "【第 8 节　cc_03_07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50526,7 +50617,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_03_08"
+   "text": "【第 9 节　cc_03_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -51046,7 +51138,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_03_09"
+   "text": "【第 10 节　cc_03_09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -51659,14 +51752,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 4 章　言论的阴影里妄想初萌（Her words）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 4 章　言论的阴影里妄想初萌（Her words）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 4 章　言论的阴影里妄想初萌（Her words）"
+   "text": "第 4 章　言论的阴影里妄想初萌（Her words）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_04_00"
+   "text": "【第 1 节　cc_04_00】",
+   "anchor": "node-n_00048",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51916,7 +52024,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_04_01"
+   "text": "【第 2 节　cc_04_01】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53771,12 +53880,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_04_02（376 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_04_02（376 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_04_02b"
+   "text": "【第 3 节　cc_04_02b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54191,7 +54302,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_04_03"
+   "text": "【第 4 节　cc_04_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56121,7 +56233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_04_03b"
+   "text": "【第 5 节　cc_04_03b】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56171,7 +56284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_04_04"
+   "text": "【第 6 节　cc_04_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58281,7 +58395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_04_05"
+   "text": "【第 7 节　cc_04_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58386,7 +58501,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_04_06"
+   "text": "【第 8 节　cc_04_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60464,14 +60580,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 5 章　妄想的居民骚动着迫近（Gigalomaniax）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 5 章　妄想的居民骚动着迫近（Gigalomaniax）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 5 章　妄想的居民骚动着迫近（Gigalomaniax）"
+   "text": "第 5 章　妄想的居民骚动着迫近（Gigalomaniax）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_05_01"
+   "text": "【第 1 节　cc_05_01】",
+   "anchor": "node-n_00057",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61691,7 +61822,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_05_02"
+   "text": "【第 2 节　cc_05_02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64151,7 +64283,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_05_03"
+   "text": "【第 3 节　cc_05_03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64851,7 +64984,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_05_04"
+   "text": "【第 4 节　cc_05_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66631,7 +66765,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_05_05"
+   "text": "【第 5 节　cc_05_05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67901,7 +68036,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_05_06"
+   "text": "【第 6 节　cc_05_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68101,7 +68237,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_05_07（436 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_05_07（436 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -68109,14 +68246,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 6 章　抗争的是迫近着的过去（Their ResistanceI）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 6 章　抗争的是迫近着的过去（Their ResistanceI）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 6 章　抗争的是迫近着的过去（Their ResistanceI）"
+   "text": "第 6 章　抗争的是迫近着的过去（Their ResistanceI）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_06_01"
+   "text": "【第 1 节　cc_06_01】",
+   "anchor": "node-n_00064",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68401,7 +68553,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_06_02"
+   "text": "【第 2 节　cc_06_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69061,12 +69214,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_06_03（288 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_06_03（288 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_06_04"
+   "text": "【第 3 节　cc_06_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -70401,7 +70556,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_06_05"
+   "text": "【第 4 节　cc_06_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71021,7 +71177,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_06_06"
+   "text": "【第 5 节　cc_06_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71826,7 +71983,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_06_07"
+   "text": "【第 6 节　cc_06_07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73441,7 +73599,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_06_08"
+   "text": "【第 7 节　cc_06_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -74851,7 +75010,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_06_09"
+   "text": "【第 8 节　cc_06_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75299,14 +75459,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 7 章　为弥补侵蚀而来的过去（Their ResistanceII）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 7 章　为弥补侵蚀而来的过去（Their ResistanceII）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 7 章　为弥补侵蚀而来的过去（Their ResistanceII）"
+   "text": "第 7 章　为弥补侵蚀而来的过去（Their ResistanceII）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_07_01"
+   "text": "【第 1 节　cc_07_01】",
+   "anchor": "node-n_00073",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79761,7 +79936,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_07_02"
+   "text": "【第 2 节　cc_07_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80006,7 +80182,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_07_03"
+   "text": "【第 3 节　cc_07_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80281,7 +80458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_07_04"
+   "text": "【第 4 节　cc_07_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81691,7 +81869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_07_05"
+   "text": "【第 5 节　cc_07_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82821,7 +83000,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_07_06"
+   "text": "【第 6 节　cc_07_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -83876,7 +84056,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_07_07"
+   "text": "【第 7 节　cc_07_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85996,7 +86177,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_07_08"
+   "text": "【第 8 节　cc_07_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86476,12 +86658,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_07_09（460 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_07_09（460 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_07_10"
+   "text": "【第 9 节　cc_07_10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -87946,7 +88130,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_07_11"
+   "text": "【第 10 节　cc_07_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88634,14 +88819,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 8 章　不断侵蚀的错综事件（Betrayal）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 8 章　不断侵蚀的错综事件（Betrayal）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 8 章　不断侵蚀的错综事件（Betrayal）"
+   "text": "第 8 章　不断侵蚀的错综事件（Betrayal）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_08_01"
+   "text": "【第 1 节　cc_08_01】",
+   "anchor": "node-n_00084",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90796,7 +90996,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_08_02"
+   "text": "【第 2 节　cc_08_02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92011,7 +92212,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_08_03"
+   "text": "【第 3 节　cc_08_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92771,7 +92973,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_08_04"
+   "text": "【第 4 节　cc_08_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93661,7 +93864,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_08_05"
+   "text": "【第 5 节　cc_08_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94111,7 +94315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_08_06"
+   "text": "【第 6 节　cc_08_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96931,7 +97136,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_08_07"
+   "text": "【第 7 节　cc_08_07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97544,14 +97750,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 9 章　错综的想法所至之地（Duel）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 9 章　错综的想法所至之地（Duel）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 9 章　错综的想法所至之地（Duel）"
+   "text": "第 9 章　错综的想法所至之地（Duel）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_09_01"
+   "text": "【第 1 节　cc_09_01】",
+   "anchor": "node-n_00092",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98431,7 +98652,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_09_02"
+   "text": "【第 2 节　cc_09_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99406,12 +99628,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分支桩　cc_09_03（308 字节，无字符串堆：只跳转）"
+   "text": "【▸ 分支桩　cc_09_03（308 字节，无字符串堆：只跳转）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_09_04"
+   "text": "【第 3 节　cc_09_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100441,7 +100665,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_09_05"
+   "text": "【第 4 节　cc_09_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101576,7 +101801,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_09_06"
+   "text": "【第 5 节　cc_09_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104196,7 +104422,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_09_07"
+   "text": "【第 6 节　cc_09_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105021,7 +105248,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_09_08"
+   "text": "【第 7 节　cc_09_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -106056,7 +106284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_09_09"
+   "text": "【第 8 节　cc_09_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106826,7 +107055,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_09_10"
+   "text": "【第 9 节　cc_09_10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -107834,14 +108064,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 10 章　她的想法（Serika Onoe）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 10 章　她的想法（Serika Onoe）」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 10 章　她的想法（Serika Onoe）"
+   "text": "第 10 章　她的想法（Serika Onoe）",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_10_01"
+   "text": "【第 1 节　cc_10_01】",
+   "anchor": "node-n_00102",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108706,7 +108951,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_10_02"
+   "text": "【第 2 节　cc_10_02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109631,7 +109877,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_10_03"
+   "text": "【第 3 节　cc_10_03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -110376,7 +110623,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_10_04"
+   "text": "【第 4 节　cc_10_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111451,7 +111699,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_10_05"
+   "text": "【第 5 节　cc_10_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111831,7 +112080,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_10_06"
+   "text": "【第 6 节　cc_10_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112626,7 +112876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_10_07"
+   "text": "【第 7 节　cc_10_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113486,7 +113737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_10_08"
+   "text": "【第 8 节　cc_10_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -114809,14 +115061,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 11 章　他的战斗（Takuru Miyashiro）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 11 章　他的战斗（Takuru Miyashiro）」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 11 章　他的战斗（Takuru Miyashiro）"
+   "text": "第 11 章　他的战斗（Takuru Miyashiro）",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_11_01"
+   "text": "【第 1 节　cc_11_01】",
+   "anchor": "node-n_00111",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -115576,7 +115843,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_11_02"
+   "text": "【第 2 节　cc_11_02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117361,7 +117629,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_11_03"
+   "text": "【第 3 节　cc_11_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118271,7 +118540,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_11_04"
+   "text": "【第 4 节　cc_11_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118826,7 +119096,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_11_05"
+   "text": "【第 5 节　cc_11_05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120471,7 +120742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_11_06"
+   "text": "【第 6 节　cc_11_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122201,7 +122473,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_11_07"
+   "text": "【第 7 节　cc_11_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123001,7 +123274,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_11_08"
+   "text": "【第 8 节　cc_11_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -125411,7 +125685,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_11_09"
+   "text": "【第 9 节　cc_11_09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132846,7 +133121,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_11_10"
+   "text": "【第 10 节　cc_11_10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133276,7 +133552,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　cc_11_11"
+   "text": "【第 11 节　cc_11_11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -136051,7 +136328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 节　cc_11_12"
+   "text": "【第 12 节　cc_11_12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -136801,7 +137079,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 节　cc_11_13"
+   "text": "【第 13 节　cc_11_13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137566,7 +137845,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 节　cc_11_14"
+   "text": "【第 14 节　cc_11_14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137711,17 +137991,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：第 11 章之后是四条角色支线，世莉架线（Chaos；Child）是终局路线（原作章节表把它列在最后）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "支线一　有村（雅绘）线　—　那反抗真伪之眸所映之物（True world）"
+   "text": "【▸ 分歧点：第 11 章之后是四条角色支线，世莉架线（Chaos；Child）是终局路线（原作章节表把它列在最后）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_ah_01"
+   "text": "→ 进入「支线一　有村（雅绘）线　—　那反抗真伪之眸所映之物（True world）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「支线一　有村（雅绘）线　—　那反抗真伪之眸所映之物（True world）」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "支线一　有村（雅绘）线　—　那反抗真伪之眸所映之物（True world）",
+   "anchor": "part-part_013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【第 1 节　cc_ah_01】",
+   "anchor": "node-n_00126",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140241,7 +140537,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_ah_02"
+   "text": "【第 2 节　cc_ah_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140381,7 +140678,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_ah_03"
+   "text": "【第 3 节　cc_ah_03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -141641,7 +141939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_ah_04"
+   "text": "【第 4 节　cc_ah_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142651,7 +142950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_ah_05"
+   "text": "【第 5 节　cc_ah_05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -143666,7 +143966,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_ah_06"
+   "text": "【第 6 节　cc_ah_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143891,7 +144192,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_ah_07"
+   "text": "【第 7 节　cc_ah_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145636,7 +145938,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_ah_08"
+   "text": "【第 8 节　cc_ah_08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147306,7 +147609,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_ah_09"
+   "text": "【第 9 节　cc_ah_09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147506,7 +147810,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_ah_10"
+   "text": "【第 10 节　cc_ah_10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147816,7 +148121,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　cc_ah_11"
+   "text": "【第 11 节　cc_ah_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149336,7 +149642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 节　cc_ah_12"
+   "text": "【第 12 节　cc_ah_12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -149871,7 +150178,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 节　cc_ah_13"
+   "text": "【第 13 节　cc_ah_13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150571,7 +150879,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 节　cc_ah_14"
+   "text": "【第 14 节　cc_ah_14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151171,7 +151480,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 节　cc_ah_15"
+   "text": "【第 15 节　cc_ah_15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151411,7 +151721,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 节　cc_ah_16"
+   "text": "【第 16 节　cc_ah_16】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151686,7 +151997,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 节　cc_ah_17"
+   "text": "【第 17 节　cc_ah_17】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -152501,7 +152813,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 节　cc_ah_18"
+   "text": "【第 18 节　cc_ah_18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153091,7 +153404,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 节　cc_ah_19"
+   "text": "【第 19 节　cc_ah_19】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -153656,7 +153970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 节　cc_ah_20"
+   "text": "【第 20 节　cc_ah_20】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154511,7 +154826,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 节　cc_ah_21"
+   "text": "【第 21 节　cc_ah_21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155216,7 +155532,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 22 节　cc_ah_22"
+   "text": "【第 22 节　cc_ah_22】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -155481,7 +155798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 23 节　cc_ah_24"
+   "text": "【第 23 节　cc_ah_24】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -158624,14 +158942,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「支线二　香月（华）线　—　因自过去而至的残响起舞（Pandemic Call）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「支线二　香月（华）线　—　因自过去而至的残响起舞（Pandemic Call）」",
+     "target": "part-part_014"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "支线二　香月（华）线　—　因自过去而至的残响起舞（Pandemic Call）"
+   "text": "支线二　香月（华）线　—　因自过去而至的残响起舞（Pandemic Call）",
+   "anchor": "part-part_014"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_kh_01"
+   "text": "【第 1 节　cc_kh_01】",
+   "anchor": "node-n_00150",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159246,7 +159579,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_kh_02"
+   "text": "【第 2 节　cc_kh_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160176,7 +160510,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_kh_03"
+   "text": "【第 3 节　cc_kh_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161716,7 +162051,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_kh_04"
+   "text": "【第 4 节　cc_kh_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163026,7 +163362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_kh_05"
+   "text": "【第 5 节　cc_kh_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164691,7 +165028,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_kh_06"
+   "text": "【第 6 节　cc_kh_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -165391,7 +165729,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_kh_07"
+   "text": "【第 7 节　cc_kh_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -166601,7 +166940,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_kh_08"
+   "text": "【第 8 节　cc_kh_08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -170716,7 +171056,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_kh_09"
+   "text": "【第 9 节　cc_kh_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -171126,7 +171467,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_kh_10"
+   "text": "【第 10 节　cc_kh_10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -172421,7 +172763,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　cc_kh_11"
+   "text": "【第 11 节　cc_kh_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -173386,7 +173729,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 节　cc_kh_12"
+   "text": "【第 12 节　cc_kh_12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -176356,7 +176700,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 节　cc_kh_13"
+   "text": "【第 13 节　cc_kh_13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -176369,14 +176714,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「支线三　来栖乃乃线　—　错综光影所迷惑的思念是（Heads Or Tails）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「支线三　来栖乃乃线　—　错综光影所迷惑的思念是（Heads Or Tails）」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "支线三　来栖乃乃线　—　错综光影所迷惑的思念是（Heads Or Tails）"
+   "text": "支线三　来栖乃乃线　—　错综光影所迷惑的思念是（Heads Or Tails）",
+   "anchor": "part-part_015"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_kn_01"
+   "text": "【第 1 节　cc_kn_01】",
+   "anchor": "node-n_00164",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -177976,7 +178336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_kn_02"
+   "text": "【第 2 节　cc_kn_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -178531,7 +178892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_kn_03"
+   "text": "【第 3 节　cc_kn_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179011,7 +179373,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_kn_04"
+   "text": "【第 4 节　cc_kn_04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -179881,7 +180244,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_kn_05"
+   "text": "【第 5 节　cc_kn_05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -180466,7 +180830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_kn_06"
+   "text": "【第 6 节　cc_kn_06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -180721,7 +181086,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_kn_07"
+   "text": "【第 7 节　cc_kn_07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -181436,7 +181802,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_kn_08"
+   "text": "【第 8 节　cc_kn_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -182891,7 +183258,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_kn_09"
+   "text": "【第 9 节　cc_kn_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -183691,7 +184059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_kn_10"
+   "text": "【第 10 节　cc_kn_10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -184021,7 +184390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　cc_kn_11"
+   "text": "【第 11 节　cc_kn_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -184846,7 +185216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 节　cc_kn_12"
+   "text": "【第 12 节　cc_kn_12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -185611,7 +185982,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 13 节　cc_kn_13"
+   "text": "【第 13 节　cc_kn_13】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -186131,7 +186503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 14 节　cc_kn_14"
+   "text": "【第 14 节　cc_kn_14】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -186806,7 +187179,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 15 节　cc_kn_15"
+   "text": "【第 15 节　cc_kn_15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -187611,7 +187985,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16 节　cc_kn_16"
+   "text": "【第 16 节　cc_kn_16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -188261,7 +188636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 17 节　cc_kn_17"
+   "text": "【第 17 节　cc_kn_17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -189076,7 +189452,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 节　cc_kn_18"
+   "text": "【第 18 节　cc_kn_18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190891,7 +191268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 节　cc_kn_19"
+   "text": "【第 19 节　cc_kn_19】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -193621,7 +193999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 节　cc_kn_20"
+   "text": "【第 20 节　cc_kn_20】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -194126,7 +194505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 节　cc_kn_21"
+   "text": "【第 21 节　cc_kn_21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -195149,14 +195529,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「支线四　山添羽希线　—　无意间被任性的温柔腐蚀（Butterfly）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「支线四　山添羽希线　—　无意间被任性的温柔腐蚀（Butterfly）」",
+     "target": "part-part_016"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "支线四　山添羽希线　—　无意间被任性的温柔腐蚀（Butterfly）"
+   "text": "支线四　山添羽希线　—　无意间被任性的温柔腐蚀（Butterfly）",
+   "anchor": "part-part_016"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_uk_01"
+   "text": "【第 1 节　cc_uk_01】",
+   "anchor": "node-n_00186",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -195936,7 +196331,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_uk_02"
+   "text": "【第 2 节　cc_uk_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -197356,7 +197752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_uk_03"
+   "text": "【第 3 节　cc_uk_03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -198721,7 +199118,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_uk_04"
+   "text": "【第 4 节　cc_uk_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -200116,7 +200514,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_uk_05"
+   "text": "【第 5 节　cc_uk_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -201776,7 +202175,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_uk_06"
+   "text": "【第 6 节　cc_uk_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -203561,7 +203961,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_uk_07"
+   "text": "【第 7 节　cc_uk_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -205466,7 +205867,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_uk_08"
+   "text": "【第 8 节　cc_uk_08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -206771,7 +207173,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_uk_09"
+   "text": "【第 9 节　cc_uk_09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -209571,7 +209974,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_uk_10"
+   "text": "【第 10 节　cc_uk_10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -210096,7 +210500,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　cc_uk_11"
+   "text": "【第 11 节　cc_uk_11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -210859,14 +211264,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「结局　尾上世莉架线　—　真实无妄她们的人生之路（Chaos;Child）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「结局　尾上世莉架线　—　真实无妄她们的人生之路（Chaos;Child）」",
+     "target": "part-part_017"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "结局　尾上世莉架线　—　真实无妄她们的人生之路（Chaos;Child）"
+   "text": "结局　尾上世莉架线　—　真实无妄她们的人生之路（Chaos;Child）",
+   "anchor": "part-part_017"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　cc_tr_01"
+   "text": "【第 1 节　cc_tr_01】",
+   "anchor": "node-n_00198",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -211461,7 +211881,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　cc_tr_02"
+   "text": "【第 2 节　cc_tr_02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -212711,7 +213132,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　cc_tr_03"
+   "text": "【第 3 节　cc_tr_03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -214031,7 +214453,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　cc_tr_04"
+   "text": "【第 4 节　cc_tr_04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -214636,7 +215059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　cc_tr_05"
+   "text": "【第 5 节　cc_tr_05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -215541,7 +215965,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　cc_tr_06"
+   "text": "【第 6 节　cc_tr_06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -216196,7 +216621,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　cc_tr_07"
+   "text": "【第 7 节　cc_tr_07】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -217826,7 +218252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　cc_tr_08"
+   "text": "【第 8 节　cc_tr_08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -219671,7 +220098,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　cc_tr_09"
+   "text": "【第 9 节　cc_tr_09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -220856,7 +221284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　cc_tr_10"
+   "text": "【第 10 节　cc_tr_10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -223221,7 +223650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　cc_tr_11"
+   "text": "【第 11 节　cc_tr_11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -223981,7 +224411,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 12 节　cc_tr_12"
+   "text": "【第 12 节　cc_tr_12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -226019,24 +226450,41 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　系统文本与ＴＩＰＳ」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　系统文本与ＴＩＰＳ」",
+     "target": "part-part_018"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　系统文本与ＴＩＰＳ"
+   "text": "附录　系统文本与ＴＩＰＳ",
+   "anchor": "part-part_018"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 原作章节表（macrosys2 罐）：第 1–11 章 ＋ 四条角色支线 ＋ 世莉架线"
+   "text": "【▸ 原作章节表（macrosys2 罐）：第 1–11 章 ＋ 四条角色支线 ＋ 世莉架线】",
+   "anchor": "node-n_00211",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 原作结局表（clrflg 罐）：共通／有村／山添羽希１–４／香月 ＢＡＤ ＥＮＤ；Ｏｖｅｒ・Ｒｅａｌ・Ｄａｒｋ・Ｄｒｅａｍ・Ａｎｏｔｈｅｒ・Ｄｅｅｐ・Ｓｉｌｅｎｔ ｓｋｙ ｅｎｄ"
+   "text": "【▸ 原作结局表（clrflg 罐）：共通／有村／山添羽希１–４／香月 ＢＡＤ ＥＮＤ；Ｏｖｅｒ・Ｒｅａｌ・Ｄａｒｋ・Ｄｒｅａｍ・Ａｎｏｔｈｅｒ・Ｄｅｅｐ・Ｓｉｌｅｎｔ ｓｋｙ ｅｎｄ】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统文本　_startup_win"
+   "text": "【系统文本　_startup_win】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -226666,7 +227114,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统文本　_system"
+   "text": "【系统文本　_system】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -228031,7 +228480,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统文本　_tips"
+   "text": "【系统文本　_tips】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -231441,7 +231891,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统文本　clrflg"
+   "text": "【系统文本　clrflg】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -231631,7 +232082,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统文本　macrosys2"
+   "text": "【系统文本　macrosys2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -231881,7 +232333,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统文本　main00"
+   "text": "【系统文本　main00】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -231891,7 +232344,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统文本　main90"
+   "text": "【系统文本　main90】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -231901,7 +232355,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统文本　zz"
+   "text": "【系统文本　zz】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -232199,5 +232654,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/022-Chaos;Child/cover.jpg"
 }

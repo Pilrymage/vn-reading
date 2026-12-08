@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章　プロローグ"
+   "text": "序章　プロローグ",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　b999（プロローグ）"
+   "text": "【第 1 节　b999（プロローグ）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99,14 +102,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 1 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 1 章」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 1 章"
+   "text": "第 1 章",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　b101"
+   "text": "【第 1 节　b101】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1841,7 +1859,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　b102"
+   "text": "【第 2 节　b102】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3541,7 +3560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　b103"
+   "text": "【第 3 节　b103】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4286,7 +4306,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　b111"
+   "text": "【第 4 节　b111】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5536,7 +5557,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　b112"
+   "text": "【第 5 节　b112】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6711,7 +6733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　b113"
+   "text": "【第 6 节　b113】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8286,7 +8309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　b114"
+   "text": "【第 7 节　b114】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9901,7 +9925,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　b121"
+   "text": "【第 8 节　b121】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11306,7 +11331,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9 节　b122"
+   "text": "【第 9 节　b122】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12466,7 +12492,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 10 节　b123"
+   "text": "【第 10 节　b123】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13991,7 +14018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 11 节　b124（第一章 尾声）"
+   "text": "【第 11 节　b124（第一章 尾声）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14324,14 +14352,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 2 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 2 章」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 2 章"
+   "text": "第 2 章",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　b200（第二章 序章）"
+   "text": "【第 1 节　b200（第二章 序章）】",
+   "anchor": "node-n_00015",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14481,7 +14524,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　b201"
+   "text": "【第 2 节　b201】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15846,7 +15890,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　b202"
+   "text": "【第 3 节　b202】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17311,7 +17356,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　b203"
+   "text": "【第 4 节　b203】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18931,7 +18977,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　b204"
+   "text": "【第 5 节　b204】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20391,7 +20438,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　b205"
+   "text": "【第 6 节　b205】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21651,7 +21699,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　b206"
+   "text": "【第 7 节　b206】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23326,7 +23375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 节　b207"
+   "text": "【第 8 节　b207】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25349,14 +25399,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 3 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 3 章」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 3 章"
+   "text": "第 3 章",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　b301（第三章 序章）"
+   "text": "【第 1 节　b301（第三章 序章）】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25831,7 +25896,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　b302"
+   "text": "【第 2 节　b302】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27491,7 +27557,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　b303"
+   "text": "【第 3 节　b303】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28921,7 +28988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　b304"
+   "text": "【第 4 节　b304】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30444,14 +30512,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第 4 章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第 4 章」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第 4 章"
+   "text": "第 4 章",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　b401"
+   "text": "【第 1 节　b401】",
+   "anchor": "node-n_00029",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32681,7 +32764,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 节　b402"
+   "text": "【第 2 节　b402】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34241,7 +34325,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 节　b403"
+   "text": "【第 3 节　b403】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35916,7 +36001,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 节　b404"
+   "text": "【第 4 节　b404】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37166,7 +37252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 节　b405"
+   "text": "【第 5 节　b405】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39351,7 +39438,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 节　b406"
+   "text": "【第 6 节　b406】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41316,7 +41404,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 节　b407"
+   "text": "【第 7 节　b407】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42989,14 +43078,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「结末」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「结末」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "结末"
+   "text": "结末",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 结末分歧点：エンディング１（b501）／ エンディング２（b601）—— 二者互斥；终章 b701 承接的是结局１（火箭发射之后六十年）"
+   "text": "【▸ 结末分歧点：エンディング１（b501）／ エンディング２（b601）—— 二者互斥；终章 b701 承接的是结局１（火箭发射之后六十年）】",
+   "anchor": "node-n_00037",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -43004,14 +43108,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「结末一　エンディング１」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「结末一　エンディング１」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "结末一　エンディング１"
+   "text": "结末一　エンディング１",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　b501（エンディング１）"
+   "text": "【第 1 节　b501（エンディング１）】",
+   "anchor": "node-n_00038",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43809,14 +43928,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「结末二　エンディング２」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「结末二　エンディング２」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "结末二　エンディング２"
+   "text": "结末二　エンディング２",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　b601（エンディング２）"
+   "text": "【第 1 节　b601（エンディング２）】",
+   "anchor": "node-n_00040",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44329,14 +44463,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「终章　六十年后」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「终章　六十年后」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "终章　六十年后"
+   "text": "终章　六十年后",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 节　b701"
+   "text": "【第 1 节　b701】",
+   "anchor": "node-n_00042",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45279,5 +45428,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/094-Atri My Dear Moments/cover.jpg"
 }

@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　序章（A001）"
+   "text": "第一部　序章（A001）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "序章・军港：亮在出发前回想（A001.sc　主：シオン・亮）"
+   "text": "【序章・军港：亮在出发前回想（A001.sc　主：シオン・亮）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1404,14 +1407,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　７０３研究所（B001–B006）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　７０３研究所（B001–B006）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　７０３研究所（B001–B006）"
+   "text": "第二部　７０３研究所（B001–B006）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1幕　B001.sc　（主：亮・エリカ・稲 葉）"
+   "text": "【第1幕　B001.sc　（主：亮・エリカ・稲 葉）】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3856,7 +3874,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2幕　B002.sc　（主：亮・ラヴィ・エリカ）"
+   "text": "【第2幕　B002.sc　（主：亮・ラヴィ・エリカ）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5641,7 +5660,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3幕　B003.sc　（主：シオン・稲 葉・亮）"
+   "text": "【第3幕　B003.sc　（主：シオン・稲 葉・亮）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8321,7 +8341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4幕　B004.sc　（主：亮・シオン・ラヴィ）"
+   "text": "【第4幕　B004.sc　（主：亮・シオン・ラヴィ）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11731,7 +11752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5幕　B005.sc　（主：亮・エリカ・稲 葉）"
+   "text": "【第5幕　B005.sc　（主：亮・エリカ・稲 葉）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16136,7 +16158,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6幕　B006.sc　（主：エリカ・亮・ラヴィ）"
+   "text": "【第6幕　B006.sc　（主：エリカ・亮・ラヴィ）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20099,14 +20122,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　湖畔（C001–C013）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　湖畔（C001–C013）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　湖畔（C001–C013）"
+   "text": "第三部　湖畔（C001–C013）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1幕　C001.sc　（主：亮・シオン）"
+   "text": "【第1幕　C001.sc　（主：亮・シオン）】",
+   "anchor": "node-n_00010",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21506,7 +21544,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2幕　C002.sc　（主：シオン・亮）"
+   "text": "【第2幕　C002.sc　（主：シオン・亮）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22521,7 +22560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3幕　C003.sc　（主：シオン・亮・エリカ）"
+   "text": "【第3幕　C003.sc　（主：シオン・亮・エリカ）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24301,7 +24341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4幕　C004.sc　（主：亮・シオン・真 夜）"
+   "text": "【第4幕　C004.sc　（主：亮・シオン・真 夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26996,7 +27037,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5幕　C005.sc　（主：真 夜・亮・シオン）"
+   "text": "【第5幕　C005.sc　（主：真 夜・亮・シオン）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28716,7 +28758,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6幕　C006.sc　（主：亮・真 夜・シオン）"
+   "text": "【第6幕　C006.sc　（主：亮・真 夜・シオン）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31516,7 +31559,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7幕　C007.sc　（主：シオン・亮・真 夜）"
+   "text": "【第7幕　C007.sc　（主：シオン・亮・真 夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34691,7 +34735,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8幕　C008.sc　（主：亮・シオン・真 夜）"
+   "text": "【第8幕　C008.sc　（主：亮・シオン・真 夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36451,7 +36496,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9幕　C009.sc　（主：真 夜・亮・シオン）"
+   "text": "【第9幕　C009.sc　（主：真 夜・亮・シオン）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37631,7 +37677,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10幕　C010.sc　（主：シオン・亮）"
+   "text": "【第10幕　C010.sc　（主：シオン・亮）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38591,7 +38638,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11幕　C011.sc　（主：シオン・亮）"
+   "text": "【第11幕　C011.sc　（主：シオン・亮）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40496,7 +40544,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第12幕　C012.sc　（主：シオン・亮）"
+   "text": "【第12幕　C012.sc　（主：シオン・亮）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41996,7 +42045,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第13幕　C013.sc　（主：亮・シオン・エリカ）"
+   "text": "【第13幕　C013.sc　（主：亮・シオン・エリカ）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44079,14 +44129,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「終章（D001）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「終章（D001）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "終章（D001）"
+   "text": "終章（D001）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "終章・诗音的墓前，归途（D001.sc　主：亮）"
+   "text": "【終章・诗音的墓前，归途（D001.sc　主：亮）】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44540,5 +44605,6 @@
   }
  ],
  "status": [],
- "title": "eden* They Were Only Two, On The Planet.（幕别编）"
+ "title": "eden* They Were Only Two, On The Planet.（幕别编）",
+ "cover": "data/cg_assets/086-Eden/cover.jpg"
 }

@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　第一話"
+   "text": "第一部　第一話",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "場次名 S01 の 33 幕 / 1063 段 / 20313 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）"
+   "text": "【場次名 S01 の 33 幕 / 1063 段 / 20313 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_00_00　プロローグ（34 段 / 727 字）"
+   "text": "【▸ S01_00_00　プロローグ（34 段 / 727 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -206,7 +210,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_01_01　初登校（49 段 / 988 字）"
+   "text": "【▸ S01_01_01　初登校（49 段 / 988 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -456,7 +461,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_01_02　何の像？（6 段 / 132 字）"
+   "text": "【▸ S01_01_02　何の像？（6 段 / 132 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -491,7 +497,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_01_03　君は誰？（6 段 / 97 字）"
+   "text": "【▸ S01_01_03　君は誰？（6 段 / 97 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -526,7 +533,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_01_04　初めまして（9 段 / 161 字）"
+   "text": "【▸ S01_01_04　初めまして（9 段 / 161 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -576,7 +584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_01_05　（場次名なし）（100 段 / 1730 字）"
+   "text": "【▸ S01_01_05　（場次名なし）（100 段 / 1730 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1081,7 +1090,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_02_01　初登校（2 段 / 59 字）"
+   "text": "【▸ S01_02_01　初登校（2 段 / 59 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1096,7 +1106,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_03_01　学園長室（159 段 / 3059 字）"
+   "text": "【▸ S01_03_01　学園長室（159 段 / 3059 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1896,7 +1907,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_03_02　烏丸にはやらないのか？（8 段 / 155 字）"
+   "text": "【▸ S01_03_02　烏丸にはやらないのか？（8 段 / 155 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1941,7 +1953,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_03_03　何を試した？（11 段 / 218 字）"
+   "text": "【▸ S01_03_03　何を試した？（11 段 / 218 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2001,7 +2014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_03_04　（場次名なし）（56 段 / 1103 字）"
+   "text": "【▸ S01_03_04　（場次名なし）（56 段 / 1103 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2286,7 +2300,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_04_01　学園長室（16 段 / 314 字）"
+   "text": "【▸ S01_04_01　学園長室（16 段 / 314 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2371,7 +2386,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_05_01　風紀委員と遭遇（99 段 / 1994 字）"
+   "text": "【▸ S01_05_01　風紀委員と遭遇（99 段 / 1994 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2871,7 +2887,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_05_02　しずかちゃん？（12 段 / 253 字）"
+   "text": "【▸ S01_05_02　しずかちゃん？（12 段 / 253 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2936,7 +2953,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_05_03　風紀委員？（63 段 / 1055 字）"
+   "text": "【▸ S01_05_03　風紀委員？（63 段 / 1055 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3256,7 +3274,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_05_05　まさか、って何ですか？（32 段 / 471 字）"
+   "text": "【▸ S01_05_05　まさか、って何ですか？（32 段 / 471 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3421,7 +3440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_05_07　（場次名なし）（5 段 / 107 字）"
+   "text": "【▸ S01_05_07　（場次名なし）（5 段 / 107 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3451,7 +3471,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_01　鏡（64 段 / 1048 字）"
+   "text": "【▸ S01_06_01　鏡（64 段 / 1048 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3776,7 +3797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_02　不思議なもん嫌いなんだな（6 段 / 115 字）"
+   "text": "【▸ S01_06_02　不思議なもん嫌いなんだな（6 段 / 115 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3811,7 +3833,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_03　わかった落ち着け（14 段 / 239 字）"
+   "text": "【▸ S01_06_03　わかった落ち着け（14 段 / 239 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3886,7 +3909,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_04　（場次名なし）（10 段 / 162 字）"
+   "text": "【▸ S01_06_04　（場次名なし）（10 段 / 162 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3941,7 +3965,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_05　危ないって！（18 段 / 449 字）"
+   "text": "【▸ S01_06_05　危ないって！（18 段 / 449 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4036,7 +4061,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_06　わかった（15 段 / 377 字）"
+   "text": "【▸ S01_06_06　わかった（15 段 / 377 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4116,7 +4142,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_07　（場次名なし）（60 段 / 1123 字）"
+   "text": "【▸ S01_06_07　（場次名なし）（60 段 / 1123 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4421,7 +4448,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_08　悪い…（5 段 / 104 字）"
+   "text": "【▸ S01_06_08　悪い…（5 段 / 104 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4451,7 +4479,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_09　手当する（8 段 / 136 字）"
+   "text": "【▸ S01_06_09　手当する（8 段 / 136 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4496,7 +4525,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_06_10　（場次名なし）（44 段 / 903 字）"
+   "text": "【▸ S01_06_10　（場次名なし）（44 段 / 903 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4721,7 +4751,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_07_01　夜の世界（19 段 / 482 字）"
+   "text": "【▸ S01_07_01　夜の世界（19 段 / 482 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -4821,7 +4852,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_08_01　夜の世界（48 段 / 968 字）"
+   "text": "【▸ S01_08_01　夜の世界（48 段 / 968 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5066,7 +5098,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_08_02　挨拶する（22 段 / 344 字）"
+   "text": "【▸ S01_08_02　挨拶する（22 段 / 344 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5181,7 +5214,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_08_03　………（5 段 / 78 字）"
+   "text": "【▸ S01_08_03　………（5 段 / 78 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5211,7 +5245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_08_04　（場次名なし）（45 段 / 964 字）"
+   "text": "【▸ S01_08_04　（場次名なし）（45 段 / 964 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5441,7 +5476,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S01_09_01　夜の世界（13 段 / 198 字）"
+   "text": "【▸ S01_09_01　夜の世界（13 段 / 198 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5509,19 +5545,35 @@
    "text": "「あいつ、俺達に合わせる気まったくねーな……」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　第二話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　第二話」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　第二話"
+   "text": "第二部　第二話",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "場次名 S02 の 79 幕 / 2144 段 / 44624 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）"
+   "text": "【場次名 S02 の 79 幕 / 2144 段 / 44624 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）】",
+   "anchor": "node-n_00034",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_01_01　懐中時計（13 段 / 248 字）"
+   "text": "【▸ S02_01_01　懐中時計（13 段 / 248 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5591,7 +5643,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_02_01　幽霊の噂（77 段 / 1524 字）"
+   "text": "【▸ S02_02_01　幽霊の噂（77 段 / 1524 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5981,7 +6034,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_03_01　放課後（27 段 / 459 字）"
+   "text": "【▸ S02_03_01　放課後（27 段 / 459 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6121,7 +6175,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_03_02　真弥を煽る（7 段 / 177 字）"
+   "text": "【▸ S02_03_02　真弥を煽る（7 段 / 177 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6161,7 +6216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_03_03　そあらを庇う（9 段 / 172 字）"
+   "text": "【▸ S02_03_03　そあらを庇う（9 段 / 172 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6211,7 +6267,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_03_04　小太郎を脅かす（11 段 / 269 字）"
+   "text": "【▸ S02_03_04　小太郎を脅かす（11 段 / 269 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6271,7 +6328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_03_05　（場次名なし）（13 段 / 299 字）"
+   "text": "【▸ S02_03_05　（場次名なし）（13 段 / 299 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6341,7 +6399,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_04_01　白い幽霊（93 段 / 1902 字）"
+   "text": "【▸ S02_04_01　白い幽霊（93 段 / 1902 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6811,7 +6870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_04_02　それはあり得る（8 段 / 210 字）"
+   "text": "【▸ S02_04_02　それはあり得る（8 段 / 210 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6856,7 +6916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_04_03　それはないだろう（16 段 / 437 字）"
+   "text": "【▸ S02_04_03　それはないだろう（16 段 / 437 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6941,7 +7002,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_04_04　（場次名なし）（40 段 / 894 字）"
+   "text": "【▸ S02_04_04　（場次名なし）（40 段 / 894 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7146,7 +7208,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_04_05　（場次名なし）（145 段 / 3089 字）"
+   "text": "【▸ S02_04_05　（場次名なし）（145 段 / 3089 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7876,7 +7939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_01　図書館（60 段 / 1525 字）"
+   "text": "【▸ S02_05_01　図書館（60 段 / 1525 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8181,7 +8245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_02　魔力について（35 段 / 944 字）"
+   "text": "【▸ S02_05_02　魔力について（35 段 / 944 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8361,7 +8426,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_03　魔力について（3 段 / 100 字）"
+   "text": "【▸ S02_05_03　魔力について（3 段 / 100 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8381,7 +8447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_04　遺品について（39 段 / 987 字）"
+   "text": "【▸ S02_05_04　遺品について（39 段 / 987 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8581,7 +8648,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_05　遺品について（2 段 / 64 字）"
+   "text": "【▸ S02_05_05　遺品について（2 段 / 64 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8596,7 +8664,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_06　夜の世界について（17 段 / 327 字）"
+   "text": "【▸ S02_05_06　夜の世界について（17 段 / 327 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8686,7 +8755,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_07　夜の世界について（1 段 / 39 字）"
+   "text": "【▸ S02_05_07　夜の世界について（1 段 / 39 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8696,7 +8766,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_09　（場次名なし）（1 段 / 11 字）"
+   "text": "【▸ S02_05_09　（場次名なし）（1 段 / 11 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8706,7 +8777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_05_08　（場次名なし）（18 段 / 372 字）"
+   "text": "【▸ S02_05_08　（場次名なし）（18 段 / 372 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8801,7 +8873,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_06_01　妖精さん（14 段 / 239 字）"
+   "text": "【▸ S02_06_01　妖精さん（14 段 / 239 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8876,7 +8949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_07_01　忘れ物（161 段 / 3040 字）"
+   "text": "【▸ S02_07_01　忘れ物（161 段 / 3040 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9686,7 +9760,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_01　緊張の夜（148 段 / 2773 字）"
+   "text": "【▸ S02_08_01　緊張の夜（148 段 / 2773 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10431,7 +10506,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_02　鍵が目的だろ（18 段 / 479 字）"
+   "text": "【▸ S02_08_02　鍵が目的だろ（18 段 / 479 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10526,7 +10602,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_03　俺達を拘束したかった（15 段 / 290 字）"
+   "text": "【▸ S02_08_03　俺達を拘束したかった（15 段 / 290 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10606,7 +10683,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_04　（場次名なし）（5 段 / 91 字）"
+   "text": "【▸ S02_08_04　（場次名なし）（5 段 / 91 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10636,7 +10714,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_05　手錠の鍵じゃない（8 段 / 152 字）"
+   "text": "【▸ S02_08_05　手錠の鍵じゃない（8 段 / 152 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10681,7 +10760,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_06　鍵なら何でも（3 段 / 87 字）"
+   "text": "【▸ S02_08_06　鍵なら何でも（3 段 / 87 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10701,7 +10781,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_07　２つとも正解（6 段 / 89 字）"
+   "text": "【▸ S02_08_07　２つとも正解（6 段 / 89 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10736,7 +10817,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_08　１つだけ正解（6 段 / 130 字）"
+   "text": "【▸ S02_08_08　１つだけ正解（6 段 / 130 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10771,7 +10853,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_09　全て不正解（7 段 / 110 字）"
+   "text": "【▸ S02_08_09　全て不正解（7 段 / 110 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10811,7 +10894,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_08_10　（場次名なし）（156 段 / 2837 字）"
+   "text": "【▸ S02_08_10　（場次名なし）（156 段 / 2837 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11596,7 +11680,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_09_01　鍵がない！（21 段 / 396 字）"
+   "text": "【▸ S02_09_01　鍵がない！（21 段 / 396 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11706,7 +11791,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_01　礼拝堂の鍵（28 段 / 436 字）"
+   "text": "【▸ S02_10_01　礼拝堂の鍵（28 段 / 436 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11851,7 +11937,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_02　鍵を見たのは（5 段 / 120 字）"
+   "text": "【▸ S02_10_02　鍵を見たのは（5 段 / 120 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11881,7 +11968,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_03　鍵を見たのは（1 段 / 26 字）"
+   "text": "【▸ S02_10_03　鍵を見たのは（1 段 / 26 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11891,7 +11979,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_04　無いのに気づいた（9 段 / 205 字）"
+   "text": "【▸ S02_10_04　無いのに気づいた（9 段 / 205 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11941,7 +12030,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_05　無いのに気づいた（2 段 / 53 字）"
+   "text": "【▸ S02_10_05　無いのに気づいた（2 段 / 53 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11956,7 +12046,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_06　妖精来なかった（6 段 / 137 字）"
+   "text": "【▸ S02_10_06　妖精来なかった（6 段 / 137 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11991,7 +12082,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_07　妖精来なかった（1 段 / 15 字）"
+   "text": "【▸ S02_10_07　妖精来なかった（1 段 / 15 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12001,7 +12093,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_09　（場次名なし）（1 段 / 11 字）"
+   "text": "【▸ S02_10_09　（場次名なし）（1 段 / 11 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12011,7 +12104,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_10_08　（場次名なし）（61 段 / 1160 字）"
+   "text": "【▸ S02_10_08　（場次名なし）（61 段 / 1160 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12321,7 +12415,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_01　聞き込みタイム（27 段 / 526 字）"
+   "text": "【▸ S02_11_01　聞き込みタイム（27 段 / 526 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12461,7 +12556,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_02　静春（59 段 / 1229 字）"
+   "text": "【▸ S02_11_02　静春（59 段 / 1229 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12761,7 +12857,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_03　静春（2 段 / 45 字）"
+   "text": "【▸ S02_11_03　静春（2 段 / 45 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12776,7 +12873,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_04　鍔姫（22 段 / 455 字）"
+   "text": "【▸ S02_11_04　鍔姫（22 段 / 455 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12891,7 +12989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_05　鍔姫（2 段 / 40 字）"
+   "text": "【▸ S02_11_05　鍔姫（2 段 / 40 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12906,7 +13005,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_06　リト（40 段 / 1043 字）"
+   "text": "【▸ S02_11_06　リト（40 段 / 1043 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13111,7 +13211,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_07　リト（3 段 / 77 字）"
+   "text": "【▸ S02_11_07　リト（3 段 / 77 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13131,7 +13232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_09　（場次名なし）（1 段 / 18 字）"
+   "text": "【▸ S02_11_09　（場次名なし）（1 段 / 18 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13141,7 +13243,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_11_08　（場次名なし）（13 段 / 241 字）"
+   "text": "【▸ S02_11_08　（場次名なし）（13 段 / 241 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13211,7 +13314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_12_01　夜の世界（56 段 / 1234 字）"
+   "text": "【▸ S02_12_01　夜の世界（56 段 / 1234 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13496,7 +13600,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_12_02　昼の生徒（9 段 / 202 字）"
+   "text": "【▸ S02_12_02　昼の生徒（9 段 / 202 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13546,7 +13651,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_12_03　夜の生徒（5 段 / 198 字）"
+   "text": "【▸ S02_12_03　夜の生徒（5 段 / 198 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13576,7 +13682,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_12_04　（場次名なし）（30 段 / 680 字）"
+   "text": "【▸ S02_12_04　（場次名なし）（30 段 / 680 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13731,7 +13838,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_13_01　妖精発見（34 段 / 641 字）"
+   "text": "【▸ S02_13_01　妖精発見（34 段 / 641 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13906,7 +14014,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_14_01　真由美と鍵の山（74 段 / 1470 字）"
+   "text": "【▸ S02_14_01　真由美と鍵の山（74 段 / 1470 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14281,7 +14390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_01　図書館にて（59 段 / 1427 字）"
+   "text": "【▸ S02_15_01　図書館にて（59 段 / 1427 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14581,7 +14691,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_02　自分の部屋に置いてきた（10 段 / 191 字）"
+   "text": "【▸ S02_15_02　自分の部屋に置いてきた（10 段 / 191 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14636,7 +14747,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_03　どこか鍵の掛かる部屋（5 段 / 100 字）"
+   "text": "【▸ S02_15_03　どこか鍵の掛かる部屋（5 段 / 100 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14666,7 +14778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_04　時計もなくしてる（6 段 / 140 字）"
+   "text": "【▸ S02_15_04　時計もなくしてる（6 段 / 140 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14701,7 +14814,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_05　（場次名なし）（10 段 / 141 字）"
+   "text": "【▸ S02_15_05　（場次名なし）（10 段 / 141 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14756,7 +14870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_06　女子トイレ（16 段 / 383 字）"
+   "text": "【▸ S02_15_06　女子トイレ（16 段 / 383 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14841,7 +14956,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_07　風紀委員室（13 段 / 319 字）"
+   "text": "【▸ S02_15_07　風紀委員室（13 段 / 319 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14911,7 +15027,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_08　礼拝堂（8 段 / 217 字）"
+   "text": "【▸ S02_15_08　礼拝堂（8 段 / 217 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14956,7 +15073,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_09　（場次名なし）（9 段 / 122 字）"
+   "text": "【▸ S02_15_09　（場次名なし）（9 段 / 122 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15006,7 +15124,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_10　（場次名なし）（10 段 / 163 字）"
+   "text": "【▸ S02_15_10　（場次名なし）（10 段 / 163 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15061,7 +15180,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_15_12　（場次名なし）（17 段 / 368 字）"
+   "text": "【▸ S02_15_12　（場次名なし）（17 段 / 368 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15151,7 +15271,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_16_01　鍵探し（65 段 / 1598 字）"
+   "text": "【▸ S02_16_01　鍵探し（65 段 / 1598 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15481,7 +15602,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_17_01　礼拝堂（52 段 / 1122 字）"
+   "text": "【▸ S02_17_01　礼拝堂（52 段 / 1122 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15746,7 +15868,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_17_02　自分で壊す（3 段 / 69 字）"
+   "text": "【▸ S02_17_02　自分で壊す（3 段 / 69 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15766,7 +15889,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_17_03　壊していいかもう一度確認（8 段 / 134 字）"
+   "text": "【▸ S02_17_03　壊していいかもう一度確認（8 段 / 134 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15811,7 +15935,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_17_04　（場次名なし）（48 段 / 897 字）"
+   "text": "【▸ S02_17_04　（場次名なし）（48 段 / 897 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16056,7 +16181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_18_01　妖精（5 段 / 91 字）"
+   "text": "【▸ S02_18_01　妖精（5 段 / 91 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16086,7 +16212,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_19_01　封印（45 段 / 934 字）"
+   "text": "【▸ S02_19_01　封印（45 段 / 934 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16316,7 +16443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_20_01　解決？（24 段 / 468 字）"
+   "text": "【▸ S02_20_01　解決？（24 段 / 468 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16441,7 +16569,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_22_01　エピローグ（31 段 / 630 字）"
+   "text": "【▸ S02_22_01　エピローグ（31 段 / 630 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16601,7 +16730,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S02_21_01　鍵の行方（6 段 / 86 字）"
+   "text": "【▸ S02_21_01　鍵の行方（6 段 / 86 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16634,19 +16764,35 @@
    "text": "「何の鍵だろ？」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　第三話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　第三話」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　第三話"
+   "text": "第三部　第三話",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "場次名 S03 の 75 幕 / 2209 段 / 43648 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）"
+   "text": "【場次名 S03 の 75 幕 / 2209 段 / 43648 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）】",
+   "anchor": "node-n_00113",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_01_01　眠子の夢（25 段 / 377 字）"
+   "text": "【▸ S03_01_01　眠子の夢（25 段 / 377 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16776,7 +16922,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_02_01　学園長の依頼（69 段 / 1572 字）"
+   "text": "【▸ S03_02_01　学園長の依頼（69 段 / 1572 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17126,7 +17273,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_03_01　鍵（16 段 / 342 字）"
+   "text": "【▸ S03_03_01　鍵（16 段 / 342 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17211,7 +17359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_04_01　分室会議（9 段 / 252 字）"
+   "text": "【▸ S03_04_01　分室会議（9 段 / 252 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17261,7 +17410,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_04_02　別に犯人がいる（17 段 / 461 字）"
+   "text": "【▸ S03_04_02　別に犯人がいる（17 段 / 461 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17351,7 +17501,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_04_03　妖精が犯人（14 段 / 366 字）"
+   "text": "【▸ S03_04_03　妖精が犯人（14 段 / 366 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17426,7 +17577,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_04_04　（場次名なし）（43 段 / 969 字）"
+   "text": "【▸ S03_04_04　（場次名なし）（43 段 / 969 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17646,7 +17798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_05_01　もうひとつの依頼（23 段 / 390 字）"
+   "text": "【▸ S03_05_01　もうひとつの依頼（23 段 / 390 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17766,7 +17919,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_05_02　一年の子って？（2 段 / 50 字）"
+   "text": "【▸ S03_05_02　一年の子って？（2 段 / 50 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17781,7 +17935,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_05_03　憂緒にどうしたのかと聞く（12 段 / 235 字）"
+   "text": "【▸ S03_05_03　憂緒にどうしたのかと聞く（12 段 / 235 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17846,7 +18001,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_05_04　（場次名なし）（33 段 / 670 字）"
+   "text": "【▸ S03_05_04　（場次名なし）（33 段 / 670 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18016,7 +18172,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_06_01　鍵発見（18 段 / 303 字）"
+   "text": "【▸ S03_06_01　鍵発見（18 段 / 303 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18111,7 +18268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_06_02　学園長の鍵（4 段 / 72 字）"
+   "text": "【▸ S03_06_02　学園長の鍵（4 段 / 72 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18136,7 +18294,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_06_03　妖精が持ってた（6 段 / 79 字）"
+   "text": "【▸ S03_06_03　妖精が持ってた（6 段 / 79 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18171,7 +18330,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_06_04　（場次名なし）（20 段 / 479 字）"
+   "text": "【▸ S03_06_04　（場次名なし）（20 段 / 479 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18276,7 +18436,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_01　図書館（33 段 / 615 字）"
+   "text": "【▸ S03_07_01　図書館（33 段 / 615 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18446,7 +18607,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_02　眠子が使ったらどうなる？（9 段 / 249 字）"
+   "text": "【▸ S03_07_02　眠子が使ったらどうなる？（9 段 / 249 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18496,7 +18658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_03　眠子が使ったらどうなる？（1 段 / 46 字）"
+   "text": "【▸ S03_07_03　眠子が使ったらどうなる？（1 段 / 46 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18506,7 +18669,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_04　どういう鍵か知らずに（6 段 / 139 字）"
+   "text": "【▸ S03_07_04　どういう鍵か知らずに（6 段 / 139 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18541,7 +18705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_06　使用の意図（9 段 / 192 字）"
+   "text": "【▸ S03_07_06　使用の意図（9 段 / 192 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18591,7 +18756,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_07　使用の意図（2 段 / 69 字）"
+   "text": "【▸ S03_07_07　使用の意図（2 段 / 69 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18606,7 +18772,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_08　（場次名なし）（1 段 / 11 字）"
+   "text": "【▸ S03_07_08　（場次名なし）（1 段 / 11 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18616,7 +18783,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_09　（場次名なし）（11 段 / 337 字）"
+   "text": "【▸ S03_07_09　（場次名なし）（11 段 / 337 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18676,7 +18844,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_10　風呂屋のいる場所を指定できないかな？（6 段 / 119 字）"
+   "text": "【▸ S03_07_10　風呂屋のいる場所を指定できないかな？（6 段 / 119 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18711,7 +18880,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_11　この鍵が最後に繋げた場所を指定できないかな？（7 段 / 146 字）"
+   "text": "【▸ S03_07_11　この鍵が最後に繋げた場所を指定できないかな？（7 段 / 146 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18751,7 +18921,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_07_12　（場次名なし）（76 段 / 1272 字）"
+   "text": "【▸ S03_07_12　（場次名なし）（76 段 / 1272 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19136,7 +19307,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_08_01　異空間A（93 段 / 1876 字）"
+   "text": "【▸ S03_08_01　異空間A（93 段 / 1876 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19606,7 +19778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_08_02　わかった（3 段 / 59 字）"
+   "text": "【▸ S03_08_02　わかった（3 段 / 59 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19626,7 +19799,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_08_03　その、思うところってなんだよ？（7 段 / 136 字）"
+   "text": "【▸ S03_08_03　その、思うところってなんだよ？（7 段 / 136 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19666,7 +19840,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_08_04　（場次名なし）（5 段 / 99 字）"
+   "text": "【▸ S03_08_04　（場次名なし）（5 段 / 99 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19696,7 +19871,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_09_01　緊急事態（58 段 / 1080 字）"
+   "text": "【▸ S03_09_01　緊急事態（58 段 / 1080 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19991,7 +20167,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_10_01　異空間B（24 段 / 488 字）"
+   "text": "【▸ S03_10_01　異空間B（24 段 / 488 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20116,7 +20293,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_10_02　奇妙なものを蹴り飛ばして突破する（4 段 / 75 字）"
+   "text": "【▸ S03_10_02　奇妙なものを蹴り飛ばして突破する（4 段 / 75 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20141,7 +20319,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_10_03　風呂屋を呼ぶ（9 段 / 141 字）"
+   "text": "【▸ S03_10_03　風呂屋を呼ぶ（9 段 / 141 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20191,7 +20370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_10_04　（場次名なし）（42 段 / 715 字）"
+   "text": "【▸ S03_10_04　（場次名なし）（42 段 / 715 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20406,7 +20586,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_11_01　眠子の妄想（13 段 / 348 字）"
+   "text": "【▸ S03_11_01　眠子の妄想（13 段 / 348 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20476,7 +20657,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_12_01　一息（26 段 / 538 字）"
+   "text": "【▸ S03_12_01　一息（26 段 / 538 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20611,7 +20793,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_12_02　大丈夫か？（4 段 / 57 字）"
+   "text": "【▸ S03_12_02　大丈夫か？（4 段 / 57 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20636,7 +20819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_12_03　怪我はないか？（5 段 / 69 字）"
+   "text": "【▸ S03_12_03　怪我はないか？（5 段 / 69 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20666,7 +20850,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_12_04　（場次名なし）（89 段 / 1761 字）"
+   "text": "【▸ S03_12_04　（場次名なし）（89 段 / 1761 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21116,7 +21301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_13_01　探索（86 段 / 1935 字）"
+   "text": "【▸ S03_13_01　探索（86 段 / 1935 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21551,7 +21737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_13_02　薄暗い方へ（22 段 / 371 字）"
+   "text": "【▸ S03_13_02　薄暗い方へ（22 段 / 371 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21666,7 +21853,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_13_03　塔のようなものを目指す（18 段 / 366 字）"
+   "text": "【▸ S03_13_03　塔のようなものを目指す（18 段 / 366 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21761,7 +21949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_13_04　何か光ってる方へ（25 段 / 423 字）"
+   "text": "【▸ S03_13_04　何か光ってる方へ（25 段 / 423 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21891,7 +22080,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_13_05　（場次名なし）（2 段 / 18 字）"
+   "text": "【▸ S03_13_05　（場次名なし）（2 段 / 18 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21906,7 +22096,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_13_06　（場次名なし）（30 段 / 578 字）"
+   "text": "【▸ S03_13_06　（場次名なし）（30 段 / 578 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22061,7 +22252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_14_01　池ぽちゃ（14 段 / 298 字）"
+   "text": "【▸ S03_14_01　池ぽちゃ（14 段 / 298 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22136,7 +22328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_15_01　乾かしましょう（39 段 / 953 字）"
+   "text": "【▸ S03_15_01　乾かしましょう（39 段 / 953 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22336,7 +22529,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_15_02　熱でもあんのか？（12 段 / 203 字）"
+   "text": "【▸ S03_15_02　熱でもあんのか？（12 段 / 203 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22401,7 +22595,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_15_03　何してんだ、お前……？（4 段 / 93 字）"
+   "text": "【▸ S03_15_03　何してんだ、お前……？（4 段 / 93 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22426,7 +22621,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_15_04　（場次名なし）（43 段 / 820 字）"
+   "text": "【▸ S03_15_04　（場次名なし）（43 段 / 820 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22646,7 +22842,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_16_01　夜（47 段 / 1177 字）"
+   "text": "【▸ S03_16_01　夜（47 段 / 1177 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22886,7 +23083,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_16_02　夜（16 段 / 284 字）"
+   "text": "【▸ S03_16_02　夜（16 段 / 284 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22971,7 +23169,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_17_01　謎の階段（146 段 / 2524 字）"
+   "text": "【▸ S03_17_01　謎の階段（146 段 / 2524 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23706,7 +23905,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_17_02　謎の階段（53 段 / 1153 字）"
+   "text": "【▸ S03_17_02　謎の階段（53 段 / 1153 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23976,7 +24176,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_18_01　（場次名なし）（76 段 / 1505 字）"
+   "text": "【▸ S03_18_01　（場次名なし）（76 段 / 1505 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24361,7 +24562,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_18_02　（場次名なし）（2 段 / 17 字）"
+   "text": "【▸ S03_18_02　（場次名なし）（2 段 / 17 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -24376,7 +24578,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_18_04　もう少しこのままで……（21 段 / 334 字）"
+   "text": "【▸ S03_18_04　もう少しこのままで……（21 段 / 334 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24486,7 +24689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_18_06　（場次名なし）（47 段 / 926 字）"
+   "text": "【▸ S03_18_06　（場次名なし）（47 段 / 926 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24726,7 +24930,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_19_01　緊急停止ボタン（180 段 / 3667 字）"
+   "text": "【▸ S03_19_01　緊急停止ボタン（180 段 / 3667 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25631,7 +25836,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_20_01　階段上の幽霊（57 段 / 1172 字）"
+   "text": "【▸ S03_20_01　階段上の幽霊（57 段 / 1172 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25921,7 +26127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_20_02　ここは、どこだ……？（5 段 / 75 字）"
+   "text": "【▸ S03_20_02　ここは、どこだ……？（5 段 / 75 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25951,7 +26158,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_20_03　あんた、誰だ？（5 段 / 62 字）"
+   "text": "【▸ S03_20_03　あんた、誰だ？（5 段 / 62 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25981,7 +26189,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_20_04　ゆ、幽霊……？（7 段 / 109 字）"
+   "text": "【▸ S03_20_04　ゆ、幽霊……？（7 段 / 109 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26021,7 +26230,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_20_05　（場次名なし）（49 段 / 887 字）"
+   "text": "【▸ S03_20_05　（場次名なし）（49 段 / 887 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26271,7 +26481,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_21_01　帰還（30 段 / 574 字）"
+   "text": "【▸ S03_21_01　帰還（30 段 / 574 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26426,7 +26637,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_22_01　憂緒の激昂（112 段 / 2136 字）"
+   "text": "【▸ S03_22_01　憂緒の激昂（112 段 / 2136 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26991,7 +27203,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_23_01　喧嘩のあと（51 段 / 794 字）"
+   "text": "【▸ S03_23_01　喧嘩のあと（51 段 / 794 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27251,7 +27464,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_24_01　鍵回収（18 段 / 381 字）"
+   "text": "【▸ S03_24_01　鍵回収（18 段 / 381 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27346,7 +27560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_25_01　憂緒の実験（16 段 / 306 字）"
+   "text": "【▸ S03_25_01　憂緒の実験（16 段 / 306 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27431,7 +27646,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_26_01　忘れ物（80 段 / 1278 字）"
+   "text": "【▸ S03_26_01　忘れ物（80 段 / 1278 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27836,7 +28052,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_27_01　鍵返還（20 段 / 401 字）"
+   "text": "【▸ S03_27_01　鍵返還（20 段 / 401 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27941,7 +28158,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S03_28_01　白マント（22 段 / 574 字）"
+   "text": "【▸ S03_28_01　白マント（22 段 / 574 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28054,19 +28272,35 @@
    "text": "「くくくくっ……あははははははは……」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　第四話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　第四話」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　第四話"
+   "text": "第四部　第四話",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "場次名 S04 の 80 幕 / 2448 段 / 49971 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）"
+   "text": "【場次名 S04 の 80 幕 / 2448 段 / 49971 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）】",
+   "anchor": "node-n_00186",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_01_01　プロローグ（35 段 / 785 字）"
+   "text": "【▸ S04_01_01　プロローグ（35 段 / 785 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28246,7 +28480,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_02_01　依頼いっぱい（111 段 / 2339 字）"
+   "text": "【▸ S04_02_01　依頼いっぱい（111 段 / 2339 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28806,7 +29041,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_01　鍔姫の様子（64 段 / 1019 字）"
+   "text": "【▸ S04_03_01　鍔姫の様子（64 段 / 1019 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29131,7 +29367,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_02　何か隠してないですか？（3 段 / 59 字）"
+   "text": "【▸ S04_03_02　何か隠してないですか？（3 段 / 59 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29151,7 +29388,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_03　体調でも悪いんじゃないですか？（3 段 / 56 字）"
+   "text": "【▸ S04_03_03　体調でも悪いんじゃないですか？（3 段 / 56 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29171,7 +29409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_04　（場次名なし）（24 段 / 375 字）"
+   "text": "【▸ S04_03_04　（場次名なし）（24 段 / 375 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29296,7 +29535,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_05　部屋を調べよう（8 段 / 156 字）"
+   "text": "【▸ S04_03_05　部屋を調べよう（8 段 / 156 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29341,7 +29581,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_06　村雲に聞いてみるか（11 段 / 253 字）"
+   "text": "【▸ S04_03_06　村雲に聞いてみるか（11 段 / 253 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29401,7 +29642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_07　（場次名なし）（6 段 / 100 字）"
+   "text": "【▸ S04_03_07　（場次名なし）（6 段 / 100 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29436,7 +29678,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_08　おまる、女装しろ（7 段 / 121 字）"
+   "text": "【▸ S04_03_08　おまる、女装しろ（7 段 / 121 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29476,7 +29719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_09　合い鍵とか（4 段 / 93 字）"
+   "text": "【▸ S04_03_09　合い鍵とか（4 段 / 93 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29501,7 +29745,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_10　ベランダから入れないか（1 段 / 13 字）"
+   "text": "【▸ S04_03_10　ベランダから入れないか（1 段 / 13 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29511,7 +29756,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_03_11　（場次名なし）（13 段 / 261 字）"
+   "text": "【▸ S04_03_11　（場次名なし）（13 段 / 261 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29581,7 +29827,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_04_01　屋上（59 段 / 1190 字）"
+   "text": "【▸ S04_04_01　屋上（59 段 / 1190 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29881,7 +30128,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_05_01　鍔姫の部屋（68 段 / 1267 字）"
+   "text": "【▸ S04_05_01　鍔姫の部屋（68 段 / 1267 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30226,7 +30474,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_06_01　スミちゃん（40 段 / 675 字）"
+   "text": "【▸ S04_06_01　スミちゃん（40 段 / 675 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30431,7 +30680,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_06_02　確かに意外だ（10 段 / 158 字）"
+   "text": "【▸ S04_06_02　確かに意外だ（10 段 / 158 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30486,7 +30736,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_06_03　別にそんなことない（7 段 / 131 字）"
+   "text": "【▸ S04_06_03　別にそんなことない（7 段 / 131 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30526,7 +30777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_06_04　（場次名なし）（46 段 / 912 字）"
+   "text": "【▸ S04_06_04　（場次名なし）（46 段 / 912 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30761,7 +31013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_07_01　図書室（174 段 / 4435 字）"
+   "text": "【▸ S04_07_01　図書室（174 段 / 4435 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31636,7 +31889,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_01　鍔姫の決心（77 段 / 1848 字）"
+   "text": "【▸ S04_08_01　鍔姫の決心（77 段 / 1848 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32026,7 +32280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_02　学園長の鍵は使えないだろうか（10 段 / 169 字）"
+   "text": "【▸ S04_08_02　学園長の鍵は使えないだろうか（10 段 / 169 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32081,7 +32336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_03　壬生さんが寂しくなければいいんだろ？（9 段 / 191 字）"
+   "text": "【▸ S04_08_03　壬生さんが寂しくなければいいんだろ？（9 段 / 191 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32131,7 +32387,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_04　お友達を連れてくるなら待ち伏せしよう（10 段 / 164 字）"
+   "text": "【▸ S04_08_04　お友達を連れてくるなら待ち伏せしよう（10 段 / 164 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32186,7 +32443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_05　（場次名なし）（12 段 / 320 字）"
+   "text": "【▸ S04_08_05　（場次名なし）（12 段 / 320 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32251,7 +32509,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_06　もう友達だと思ってた（17 段 / 354 字）"
+   "text": "【▸ S04_08_06　もう友達だと思ってた（17 段 / 354 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32341,7 +32600,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_07　よし、俺がやる（9 段 / 121 字）"
+   "text": "【▸ S04_08_07　よし、俺がやる（9 段 / 121 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32391,7 +32651,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_08　くじ引きしよう（15 段 / 204 字）"
+   "text": "【▸ S04_08_08　くじ引きしよう（15 段 / 204 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32471,7 +32732,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_08_09　（場次名なし）（22 段 / 491 字）"
+   "text": "【▸ S04_08_09　（場次名なし）（22 段 / 491 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32586,7 +32848,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_09_01　お友達作戦（26 段 / 566 字）"
+   "text": "【▸ S04_09_01　お友達作戦（26 段 / 566 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32721,7 +32984,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_09_02　くん付けなくてもいいよ（18 段 / 362 字）"
+   "text": "【▸ S04_09_02　くん付けなくてもいいよ（18 段 / 362 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32816,7 +33080,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_09_03　好きな呼び方でいいよ（20 段 / 326 字）"
+   "text": "【▸ S04_09_03　好きな呼び方でいいよ（20 段 / 326 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -32921,7 +33186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_09_04　（場次名なし）（105 段 / 1860 字）"
+   "text": "【▸ S04_09_04　（場次名なし）（105 段 / 1860 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33451,7 +33717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_10_01　お友達二日目（100 段 / 1882 字）"
+   "text": "【▸ S04_10_01　お友達二日目（100 段 / 1882 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33956,7 +34223,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_11_01　放課後（69 段 / 1351 字）"
+   "text": "【▸ S04_11_01　放課後（69 段 / 1351 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34306,7 +34574,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_12_01　スミちゃんの忠告（45 段 / 819 字）"
+   "text": "【▸ S04_12_01　スミちゃんの忠告（45 段 / 819 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34536,7 +34805,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_12_02　じゃあ、鍔姫ちゃん？（21 段 / 297 字）"
+   "text": "【▸ S04_12_02　じゃあ、鍔姫ちゃん？（21 段 / 297 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34646,7 +34916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_12_03　それ以外は……照れくさいんだよ（25 段 / 500 字）"
+   "text": "【▸ S04_12_03　それ以外は……照れくさいんだよ（25 段 / 500 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34776,7 +35047,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_12_04　（場次名なし）（79 段 / 1608 字）"
+   "text": "【▸ S04_12_04　（場次名なし）（79 段 / 1608 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35176,7 +35448,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_13_01　本体（51 段 / 1014 字）"
+   "text": "【▸ S04_13_01　本体（51 段 / 1014 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35436,7 +35709,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_14_01　事故ちゅー？（57 段 / 1138 字）"
+   "text": "【▸ S04_14_01　事故ちゅー？（57 段 / 1138 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35726,7 +36000,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_15_01　パニック（12 段 / 315 字）"
+   "text": "【▸ S04_15_01　パニック（12 段 / 315 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35791,7 +36066,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_16_01　満琉の部屋（80 段 / 1645 字）"
+   "text": "【▸ S04_16_01　満琉の部屋（80 段 / 1645 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36196,7 +36472,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_16_03　俺の代わりに特査で働いてくれ（22 段 / 388 字）"
+   "text": "【▸ S04_16_03　俺の代わりに特査で働いてくれ（22 段 / 388 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36311,7 +36588,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_17_01　結婚してくれ（22 段 / 322 字）"
+   "text": "【▸ S04_17_01　結婚してくれ（22 段 / 322 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36426,7 +36704,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_18_01　翌日（91 段 / 2152 字）"
+   "text": "【▸ S04_18_01　翌日（91 段 / 2152 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36886,7 +37165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_18_02　心強いよ（10 段 / 193 字）"
+   "text": "【▸ S04_18_02　心強いよ（10 段 / 193 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -36941,7 +37221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_18_03　別にいいから（14 段 / 368 字）"
+   "text": "【▸ S04_18_03　別にいいから（14 段 / 368 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37016,7 +37297,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_18_04　（場次名なし）（18 段 / 438 字）"
+   "text": "【▸ S04_18_04　（場次名なし）（18 段 / 438 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37111,7 +37393,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_19_01　小太郎の心配（17 段 / 487 字）"
+   "text": "【▸ S04_19_01　小太郎の心配（17 段 / 487 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37201,7 +37484,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_20_02　鍔姫の護衛B（41 段 / 832 字）"
+   "text": "【▸ S04_20_02　鍔姫の護衛B（41 段 / 832 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37411,7 +37695,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_21_01　再び作戦会議（15 段 / 305 字）"
+   "text": "【▸ S04_21_01　再び作戦会議（15 段 / 305 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37491,7 +37776,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_21_02　待ち伏せしてるのがバレたかな（11 段 / 224 字）"
+   "text": "【▸ S04_21_02　待ち伏せしてるのがバレたかな（11 段 / 224 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37551,7 +37837,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_21_03　俺の部屋知らないとか（7 段 / 170 字）"
+   "text": "【▸ S04_21_03　俺の部屋知らないとか（7 段 / 170 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37591,7 +37878,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_21_04　（場次名なし）（12 段 / 245 字）"
+   "text": "【▸ S04_21_04　（場次名なし）（12 段 / 245 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37656,7 +37944,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_21_05　やっぱり待つより捜すだよな（6 段 / 81 字）"
+   "text": "【▸ S04_21_05　やっぱり待つより捜すだよな（6 段 / 81 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37691,7 +37980,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_21_06　俺が囮になればいいんだろ？（4 段 / 53 字）"
+   "text": "【▸ S04_21_06　俺が囮になればいいんだろ？（4 段 / 53 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37716,7 +38006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_22_01　囮作戦（30 段 / 526 字）"
+   "text": "【▸ S04_22_01　囮作戦（30 段 / 526 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37871,7 +38162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_23_01　作戦確認（42 段 / 1296 字）"
+   "text": "【▸ S04_23_01　作戦確認（42 段 / 1296 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38086,7 +38378,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_24_01　本体襲来（24 段 / 476 字）"
+   "text": "【▸ S04_24_01　本体襲来（24 段 / 476 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38211,7 +38504,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_24_02　うっ、足がしびれた！（10 段 / 156 字）"
+   "text": "【▸ S04_24_02　うっ、足がしびれた！（10 段 / 156 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38266,7 +38560,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_24_03　趣味なんだ、ほっといてくれ！（6 段 / 144 字）"
+   "text": "【▸ S04_24_03　趣味なんだ、ほっといてくれ！（6 段 / 144 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38301,7 +38596,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_24_04　（場次名なし）（35 段 / 677 字）"
+   "text": "【▸ S04_24_04　（場次名なし）（35 段 / 677 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38481,7 +38777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_25_01　作戦決行（135 段 / 2365 字）"
+   "text": "【▸ S04_25_01　作戦決行（135 段 / 2365 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39161,7 +39458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_25_02　そんな奴につくられたもん友達じゃねえ！（9 段 / 174 字）"
+   "text": "【▸ S04_25_02　そんな奴につくられたもん友達じゃねえ！（9 段 / 174 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39211,7 +39509,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_25_03　友達ならもういるだろ！（7 段 / 159 字）"
+   "text": "【▸ S04_25_03　友達ならもういるだろ！（7 段 / 159 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39251,7 +39550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_25_04　（場次名なし）（84 段 / 1800 字）"
+   "text": "【▸ S04_25_04　（場次名なし）（84 段 / 1800 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39676,7 +39976,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_01　スミちゃんの正体（44 段 / 833 字）"
+   "text": "【▸ S04_26_01　スミちゃんの正体（44 段 / 833 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39901,7 +40202,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_02　遺品の本体はスミちゃんかも（12 段 / 298 字）"
+   "text": "【▸ S04_26_02　遺品の本体はスミちゃんかも（12 段 / 298 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39966,7 +40268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_03　本当に遺品とは関係なかったのかも（7 段 / 162 字）"
+   "text": "【▸ S04_26_03　本当に遺品とは関係なかったのかも（7 段 / 162 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40006,7 +40309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_04　（場次名なし）（4 段 / 50 字）"
+   "text": "【▸ S04_26_04　（場次名なし）（4 段 / 50 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40031,7 +40335,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_05　夜になると寝ていたこととか（6 段 / 181 字）"
+   "text": "【▸ S04_26_05　夜になると寝ていたこととか（6 段 / 181 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40066,7 +40371,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_06　ヒメちゃんって呼んでただろ？（4 段 / 89 字）"
+   "text": "【▸ S04_26_06　ヒメちゃんって呼んでただろ？（4 段 / 89 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40091,7 +40397,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_07　人にダメ出ししてきただろ（5 段 / 109 字）"
+   "text": "【▸ S04_26_07　人にダメ出ししてきただろ（5 段 / 109 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40121,7 +40428,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_08　（場次名なし）（3 段 / 114 字）"
+   "text": "【▸ S04_26_08　（場次名なし）（3 段 / 114 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40141,7 +40449,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_26_09　（場次名なし）（51 段 / 1087 字）"
+   "text": "【▸ S04_26_09　（場次名なし）（51 段 / 1087 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40401,7 +40710,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_27_01　エピローグ（41 段 / 860 字）"
+   "text": "【▸ S04_27_01　エピローグ（41 段 / 860 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40611,7 +40921,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S04_28_01　憂緒の夢（16 段 / 214 字）"
+   "text": "【▸ S04_28_01　憂緒の夢（16 段 / 214 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40694,19 +41005,35 @@
    "text": "「睦月……」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　第五話」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　第五話」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　第五話"
+   "text": "第五部　第五話",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "場次名 S05 の 95 幕 / 4683 段 / 108940 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）"
+   "text": "【場次名 S05 の 95 幕 / 4683 段 / 108940 字（幕の区切りは TEXT.DAT の「S01_01_01　初登校」式場次名の位置）】",
+   "anchor": "node-n_00264",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_01_01　魔方陣（6 段 / 60 字）"
+   "text": "【▸ S05_01_01　魔方陣（6 段 / 60 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40741,7 +41068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_02_01　静春がいない（220 段 / 5371 字）"
+   "text": "【▸ S05_02_01　静春がいない（220 段 / 5371 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41846,7 +42174,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_03_01　静春昏倒（28 段 / 582 字）"
+   "text": "【▸ S05_03_01　静春昏倒（28 段 / 582 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41991,7 +42320,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_03_02　白マントを追う（38 段 / 825 字）"
+   "text": "【▸ S05_03_02　白マントを追う（38 段 / 825 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42186,7 +42516,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_03_03　静春に駆け寄る（34 段 / 759 字）"
+   "text": "【▸ S05_03_03　静春に駆け寄る（34 段 / 759 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42361,7 +42692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_03_04　（場次名なし）（52 段 / 1317 字）"
+   "text": "【▸ S05_03_04　（場次名なし）（52 段 / 1317 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42626,7 +42958,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_04_01　何も覚えてない（84 段 / 1875 字）"
+   "text": "【▸ S05_04_01　何も覚えてない（84 段 / 1875 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43051,7 +43384,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_04_02　遺品ぽいもの拾ったりしなかった？（5 段 / 81 字）"
+   "text": "【▸ S05_04_02　遺品ぽいもの拾ったりしなかった？（5 段 / 81 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43081,7 +43415,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_04_03　白マントが側にいたけど…（7 段 / 158 字）"
+   "text": "【▸ S05_04_03　白マントが側にいたけど…（7 段 / 158 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43121,7 +43456,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_04_04　変なもん拾い食いでもした？（9 段 / 155 字）"
+   "text": "【▸ S05_04_04　変なもん拾い食いでもした？（9 段 / 155 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43171,7 +43507,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_04_05　（場次名なし）（1 段 / 11 字）"
+   "text": "【▸ S05_04_05　（場次名なし）（1 段 / 11 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43181,7 +43518,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_04_06　（場次名なし）（127 段 / 3205 字）"
+   "text": "【▸ S05_04_06　（場次名なし）（127 段 / 3205 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43821,7 +44159,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_05_01　第二の被害者（258 段 / 6589 字）"
+   "text": "【▸ S05_05_01　第二の被害者（258 段 / 6589 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45116,7 +45455,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_06_01　図書館１（85 段 / 2063 字）"
+   "text": "【▸ S05_06_01　図書館１（85 段 / 2063 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45546,7 +45886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_07_01　翌日（33 段 / 626 字）"
+   "text": "【▸ S05_07_01　翌日（33 段 / 626 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45716,7 +46057,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_07_02　昨日のこと覚えてる？（8 段 / 208 字）"
+   "text": "【▸ S05_07_02　昨日のこと覚えてる？（8 段 / 208 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45761,7 +46103,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_07_03　昨日のこと覚えてる？（1 段 / 18 字）"
+   "text": "【▸ S05_07_03　昨日のこと覚えてる？（1 段 / 18 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45771,7 +46114,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_07_04　どの辺から記憶無い？（9 段 / 239 字）"
+   "text": "【▸ S05_07_04　どの辺から記憶無い？（9 段 / 239 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45821,7 +46165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_07_05　どの辺から記憶無い？（1 段 / 35 字）"
+   "text": "【▸ S05_07_05　どの辺から記憶無い？（1 段 / 35 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45831,7 +46176,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_07_06　白マントについて（15 段 / 321 字）"
+   "text": "【▸ S05_07_06　白マントについて（15 段 / 321 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45911,7 +46257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_07_08　（場次名なし）（1 段 / 11 字）"
+   "text": "【▸ S05_07_08　（場次名なし）（1 段 / 11 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45921,7 +46268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_07_09　（場次名なし）（63 段 / 1698 字）"
+   "text": "【▸ S05_07_09　（場次名なし）（63 段 / 1698 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46241,7 +46589,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_08_01　報告と会議（39 段 / 994 字）"
+   "text": "【▸ S05_08_01　報告と会議（39 段 / 994 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46441,7 +46790,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_08_02　記憶を奪うのが目的かも（5 段 / 96 字）"
+   "text": "【▸ S05_08_02　記憶を奪うのが目的かも（5 段 / 96 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46471,7 +46821,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_08_03　目的は達成されてないかも（7 段 / 153 字）"
+   "text": "【▸ S05_08_03　目的は達成されてないかも（7 段 / 153 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46511,7 +46862,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_08_04　事故の可能性もある（15 段 / 453 字）"
+   "text": "【▸ S05_08_04　事故の可能性もある（15 段 / 453 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46591,7 +46943,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_08_05　（場次名なし）（6 段 / 118 字）"
+   "text": "【▸ S05_08_05　（場次名なし）（6 段 / 118 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46626,7 +46979,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_08_06　見たとは限らない（11 段 / 282 字）"
+   "text": "【▸ S05_08_06　見たとは限らない（11 段 / 282 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46686,7 +47040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_08_07　白い奴かな（12 段 / 233 字）"
+   "text": "【▸ S05_08_07　白い奴かな（12 段 / 233 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46751,7 +47106,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_08_08　（場次名なし）（149 段 / 3702 字）"
+   "text": "【▸ S05_08_08　（場次名なし）（149 段 / 3702 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47501,7 +47857,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_09_01　第三の犠牲者？（49 段 / 1065 字）"
+   "text": "【▸ S05_09_01　第三の犠牲者？（49 段 / 1065 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47751,7 +48108,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_10_01　放課後（50 段 / 1582 字）"
+   "text": "【▸ S05_10_01　放課後（50 段 / 1582 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48006,7 +48364,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_11_01　図書館２（41 段 / 1248 字）"
+   "text": "【▸ S05_11_01　図書館２（41 段 / 1248 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48216,7 +48575,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_11_02　どこかに蓄えられてるのかも（11 段 / 147 字）"
+   "text": "【▸ S05_11_02　どこかに蓄えられてるのかも（11 段 / 147 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48276,7 +48636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_11_03　大量に消費する物ならある（7 段 / 95 字）"
+   "text": "【▸ S05_11_03　大量に消費する物ならある（7 段 / 95 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48316,7 +48677,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_11_04　（場次名なし）（219 段 / 5845 字）"
+   "text": "【▸ S05_11_04　（場次名なし）（219 段 / 5845 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49416,7 +49778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_12_01　密室（51 段 / 1194 字）"
+   "text": "【▸ S05_12_01　密室（51 段 / 1194 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49676,7 +50039,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_13_01　白マントの噂（70 段 / 1588 字）"
+   "text": "【▸ S05_13_01　白マントの噂（70 段 / 1588 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50031,7 +50395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_14_01　推理（51 段 / 1037 字）"
+   "text": "【▸ S05_14_01　推理（51 段 / 1037 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50291,7 +50656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_14_02　懐中時計（6 段 / 99 字）"
+   "text": "【▸ S05_14_02　懐中時計（6 段 / 99 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50326,7 +50692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_14_03　鍵（4 段 / 66 字）"
+   "text": "【▸ S05_14_03　鍵（4 段 / 66 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50351,7 +50718,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_14_04　人形（6 段 / 68 字）"
+   "text": "【▸ S05_14_04　人形（6 段 / 68 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50386,7 +50754,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_14_05　（場次名なし）（55 段 / 1731 字）"
+   "text": "【▸ S05_14_05　（場次名なし）（55 段 / 1731 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50666,7 +51035,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_15_01　静春離脱（112 段 / 2746 字）"
+   "text": "【▸ S05_15_01　静春離脱（112 段 / 2746 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51231,7 +51601,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_16_01　遺品暴走中（92 段 / 2016 字）"
+   "text": "【▸ S05_16_01　遺品暴走中（92 段 / 2016 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51696,7 +52067,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_17_01　質問遺品（42 段 / 1183 字）"
+   "text": "【▸ S05_17_01　質問遺品（42 段 / 1183 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51911,7 +52283,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_17_02　わざと暴走させた？（15 段 / 362 字）"
+   "text": "【▸ S05_17_02　わざと暴走させた？（15 段 / 362 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -51991,7 +52364,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_17_03　もう代償で倒れてる？（10 段 / 259 字）"
+   "text": "【▸ S05_17_03　もう代償で倒れてる？（10 段 / 259 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52046,7 +52420,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_17_04　（場次名なし）（19 段 / 557 字）"
+   "text": "【▸ S05_17_04　（場次名なし）（19 段 / 557 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52146,7 +52521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_18_01　遺品探し（361 段 / 7934 字）"
+   "text": "【▸ S05_18_01　遺品探し（361 段 / 7934 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53956,7 +54332,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_19_01　学園長室（31 段 / 683 字）"
+   "text": "【▸ S05_19_01　学園長室（31 段 / 683 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54116,7 +54493,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_20_01　遺品強奪（31 段 / 603 字）"
+   "text": "【▸ S05_20_01　遺品強奪（31 段 / 603 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54276,7 +54654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_21_01　喧嘩（146 段 / 3207 字）"
+   "text": "【▸ S05_21_01　喧嘩（146 段 / 3207 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55011,7 +55390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_22_01　白マント（8 段 / 113 字）"
+   "text": "【▸ S05_22_01　白マント（8 段 / 113 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55056,7 +55436,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_23_01　コロン（49 段 / 1072 字）"
+   "text": "【▸ S05_23_01　コロン（49 段 / 1072 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55306,7 +55687,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_24_01　ふたりきりの特査（42 段 / 844 字）"
+   "text": "【▸ S05_24_01　ふたりきりの特査（42 段 / 844 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55521,7 +55903,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_25_01　憂緒拉致（11 段 / 339 字）"
+   "text": "【▸ S05_25_01　憂緒拉致（11 段 / 339 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55581,7 +55964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_26_01　緊急事態（58 段 / 1213 字）"
+   "text": "【▸ S05_26_01　緊急事態（58 段 / 1213 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55876,7 +56260,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_27_01　学園長室（81 段 / 1701 字）"
+   "text": "【▸ S05_27_01　学園長室（81 段 / 1701 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56286,7 +56671,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_28_01　異空間（10 段 / 161 字）"
+   "text": "【▸ S05_28_01　異空間（10 段 / 161 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56341,7 +56727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_29_01　白マントの正体（9 段 / 176 字）"
+   "text": "【▸ S05_29_01　白マントの正体（9 段 / 176 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56391,7 +56778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_29_02　様子を見る（62 段 / 1138 字）"
+   "text": "【▸ S05_29_02　様子を見る（62 段 / 1138 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56706,7 +57094,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_29_03　（場次名なし）（53 段 / 795 字）"
+   "text": "【▸ S05_29_03　（場次名なし）（53 段 / 795 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56976,7 +57365,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_29_04　（場次名なし）（54 段 / 1419 字）"
+   "text": "【▸ S05_29_04　（場次名なし）（54 段 / 1419 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57251,7 +57641,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_29_05　あれは狂言では？（10 段 / 181 字）"
+   "text": "【▸ S05_29_05　あれは狂言では？（10 段 / 181 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57306,7 +57697,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_29_06　あれは事故か？（9 段 / 239 字）"
+   "text": "【▸ S05_29_06　あれは事故か？（9 段 / 239 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57356,7 +57748,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_29_07　（場次名なし）（64 段 / 1684 字）"
+   "text": "【▸ S05_29_07　（場次名なし）（64 段 / 1684 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57681,7 +58074,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_30_01　静春の回想（18 段 / 567 字）"
+   "text": "【▸ S05_30_01　静春の回想（18 段 / 567 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57776,7 +58170,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_31_01　ふたたび魔方陣（108 段 / 2217 字）"
+   "text": "【▸ S05_31_01　ふたたび魔方陣（108 段 / 2217 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58321,7 +58716,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_31_02　婿養子かよ（4 段 / 67 字）"
+   "text": "【▸ S05_31_02　婿養子かよ（4 段 / 67 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58346,7 +58742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_31_03　それプロポーズ？（6 段 / 113 字）"
+   "text": "【▸ S05_31_03　それプロポーズ？（6 段 / 113 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58381,7 +58778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_31_04　こんな継母いやだ…（3 段 / 64 字）"
+   "text": "【▸ S05_31_04　こんな継母いやだ…（3 段 / 64 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58401,7 +58799,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_31_05　（場次名なし）（117 段 / 2266 字）"
+   "text": "【▸ S05_31_05　（場次名なし）（117 段 / 2266 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58991,7 +59390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_32_01　春霞（83 段 / 2143 字）"
+   "text": "【▸ S05_32_01　春霞（83 段 / 2143 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59411,7 +59811,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_33_01　春霞の部屋（90 段 / 2281 字）"
+   "text": "【▸ S05_33_01　春霞の部屋（90 段 / 2281 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59866,7 +60267,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_34_01　電池候補（204 段 / 4489 字）"
+   "text": "【▸ S05_34_01　電池候補（204 段 / 4489 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60891,7 +61293,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_35_01　時計塔の地下（35 段 / 803 字）"
+   "text": "【▸ S05_35_01　時計塔の地下（35 段 / 803 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61071,7 +61474,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_36_01　満琉の記憶（50 段 / 769 字）"
+   "text": "【▸ S05_36_01　満琉の記憶（50 段 / 769 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61326,7 +61730,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_37_01　学園の秘密（105 段 / 2485 字）"
+   "text": "【▸ S05_37_01　学園の秘密（105 段 / 2485 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61856,7 +62261,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_38_01　大団円（79 段 / 1700 字）"
+   "text": "【▸ S05_38_01　大団円（79 段 / 1700 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62256,7 +62662,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_38_03　（場次名なし）（5 段 / 105 字）"
+   "text": "【▸ S05_38_03　（場次名なし）（5 段 / 105 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62286,7 +62693,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_38_02　（場次名なし）（2 段 / 29 字）"
+   "text": "【▸ S05_38_02　（場次名なし）（2 段 / 29 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -62301,7 +62709,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_38_04　ほっとけるわけないだろ（4 段 / 68 字）"
+   "text": "【▸ S05_38_04　ほっとけるわけないだろ（4 段 / 68 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62326,7 +62735,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_38_05　犯人捜してたらたまたまお前がいただけ（18 段 / 341 字）"
+   "text": "【▸ S05_38_05　犯人捜してたらたまたまお前がいただけ（18 段 / 341 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62421,7 +62831,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_38_06　（場次名なし）（84 段 / 1729 字）"
+   "text": "【▸ S05_38_06　（場次名なし）（84 段 / 1729 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62846,7 +63257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_39_01　憂緒とリト（92 段 / 2116 字）"
+   "text": "【▸ S05_39_01　憂緒とリト（92 段 / 2116 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -63311,7 +63723,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ S05_40_01　トゥルーエンド（248 段 / 5960 字）"
+   "text": "【▸ S05_40_01　トゥルーエンド（248 段 / 5960 字）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64554,14 +64967,29 @@
    "text": "……だと、いいけど。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　場次名なしの残部（S05_99_08〔E〕以降）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　場次名なしの残部（S05_99_08〔E〕以降）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　場次名なしの残部（S05_99_08〔E〕以降）"
+   "text": "第六部　場次名なしの残部（S05_99_08〔E〕以降）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "最後の場次名は S05_99_08（TEXT.DAT offset 704910）。これ以降 7096 段 / 158064 字に場次名がいっさい無く、章の境界を作品自身のデータから決められないため分割しない。"
+   "text": "【最後の場次名は S05_99_08（TEXT.DAT offset 704910）。これ以降 7096 段 / 158064 字に場次名がいっさい無く、章の境界を作品自身のデータから決められないため分割しない。】",
+   "anchor": "node-n_00351",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -100045,5 +100473,6 @@
   }
  ],
  "status": [],
- "title": "時計仕掛けのレイライン 黄昏時の境界線（结构重排本）"
+ "title": "時計仕掛けのレイライン 黄昏時の境界線（结构重排本）",
+ "cover": "data/cg_assets/031-Leyline/cover.jpg"
 }

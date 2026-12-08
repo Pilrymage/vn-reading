@@ -158,42 +158,42 @@
   "file": "051-Rose Guns Days-story.json",
   "tag": "生肉",
   "chars": 263759,
-  "bigram_coverage": 0.3491
+  "bigram_coverage": 0.349
  },
  {
   "root": "051-Rose Guns Days",
   "file": "051-Rose Guns Days.json",
   "tag": "生肉",
   "chars": 263759,
-  "bigram_coverage": 0.3491
+  "bigram_coverage": 0.349
  },
  {
   "root": "031-Leyline-tree",
   "file": "031-Leyline-tree.json",
   "tag": "生肉",
   "chars": 82771,
-  "bigram_coverage": 0.3526
+  "bigram_coverage": 0.3525
  },
  {
   "root": "031-Leyline",
   "file": "031-Leyline.json",
   "tag": "生肉",
   "chars": 82771,
-  "bigram_coverage": 0.3526
+  "bigram_coverage": 0.3525
  },
  {
   "root": "040-Ourai no Gahkthun-tree",
   "file": "040-Ourai no Gahkthun-tree.json",
   "tag": "生肉",
   "chars": 181820,
-  "bigram_coverage": 0.365
+  "bigram_coverage": 0.3649
  },
  {
   "root": "040-Ourai no Gahkthun",
   "file": "040-Ourai no Gahkthun.json",
   "tag": "生肉",
   "chars": 181820,
-  "bigram_coverage": 0.365
+  "bigram_coverage": 0.3649
  },
  {
   "root": "101-Maggot Baits-tree",
@@ -214,14 +214,14 @@
   "file": "057-Dies Irae-tree.json",
   "tag": "生肉",
   "chars": 422687,
-  "bigram_coverage": 0.3668
+  "bigram_coverage": 0.3667
  },
  {
   "root": "057-Dies Irae",
   "file": "057-Dies Irae.json",
   "tag": "生肉",
   "chars": 422687,
-  "bigram_coverage": 0.3668
+  "bigram_coverage": 0.3667
  },
  {
   "root": "096-One To the Radiant Season-tree",
@@ -319,28 +319,35 @@
   "file": "069-9 Nine-tree.json",
   "tag": "生肉",
   "chars": 42693,
-  "bigram_coverage": 0.3792
+  "bigram_coverage": 0.3791
  },
  {
   "root": "069-9 Nine",
   "file": "069-9 Nine.json",
   "tag": "生肉",
   "chars": 42693,
-  "bigram_coverage": 0.3792
+  "bigram_coverage": 0.3791
  },
  {
   "root": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya-tree",
   "file": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya-tree.json",
   "tag": "生肉",
   "chars": 45779,
-  "bigram_coverage": 0.3816
+  "bigram_coverage": 0.3815
  },
  {
   "root": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya",
   "file": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya.json",
   "tag": "生肉",
   "chars": 45779,
-  "bigram_coverage": 0.3816
+  "bigram_coverage": 0.3815
+ },
+ {
+  "root": "014-YU-NO-tree",
+  "file": "014-YU-NO-tree.json",
+  "tag": "生肉",
+  "chars": 293650,
+  "bigram_coverage": 0.3856
  },
  {
   "root": "014-YU-NO",
@@ -348,13 +355,6 @@
   "tag": "生肉",
   "chars": 293650,
   "bigram_coverage": 0.3856
- },
- {
-  "root": "014-YU-NO-tree",
-  "file": "014-YU-NO-tree.json",
-  "tag": "生肉",
-  "chars": 293650,
-  "bigram_coverage": 0.3857
  },
  {
   "root": "075-Fatal Twelve",
@@ -630,6 +630,13 @@
   "bigram_coverage": 0.9572
  },
  {
+  "root": "060-Kagetsu Tohya-tree",
+  "file": "060-Kagetsu Tohya-tree.json",
+  "tag": "熟肉",
+  "chars": 351352,
+  "bigram_coverage": 0.9592
+ },
+ {
   "root": "060-Kagetsu Tohya",
   "file": "060-Kagetsu Tohya.json",
   "tag": "熟肉",
@@ -648,13 +655,6 @@
   "file": "019-Ever 17.json",
   "tag": "熟肉",
   "chars": 282973,
-  "bigram_coverage": 0.9593
- },
- {
-  "root": "060-Kagetsu Tohya-tree",
-  "file": "060-Kagetsu Tohya-tree.json",
-  "tag": "熟肉",
-  "chars": 351352,
   "bigram_coverage": 0.9593
  },
  {
@@ -871,15 +871,15 @@
   "root": "059-Tsukihime-tree",
   "file": "059-Tsukihime-tree.json",
   "tag": "熟肉",
-  "chars": 940766,
-  "bigram_coverage": 0.978
+  "chars": 876534,
+  "bigram_coverage": 0.9773
  },
  {
   "root": "059-Tsukihime",
   "file": "059-Tsukihime.json",
   "tag": "熟肉",
   "chars": 954412,
-  "bigram_coverage": 0.9781
+  "bigram_coverage": 0.9779
  },
  {
   "root": "090-Nanairo Reincarnation-tree",
@@ -935,7 +935,7 @@
   "file": "059-Tsukihime-arcueid-true.json",
   "tag": "熟肉",
   "chars": 82270,
-  "bigram_coverage": 0.9851
+  "bigram_coverage": 0.9849
  },
  {
   "root": "059-Tsukihime-ciel-true",
@@ -949,7 +949,7 @@
   "file": "059-Tsukihime-akiha-true.json",
   "tag": "熟肉",
   "chars": 73307,
-  "bigram_coverage": 0.9886
+  "bigram_coverage": 0.9885
  },
  {
   "root": "98001-narcissu-tree",

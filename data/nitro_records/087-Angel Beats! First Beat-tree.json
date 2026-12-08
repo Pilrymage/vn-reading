@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第1部　SSS 战线成立（EPISODE.01 Departure）"
+   "text": "第1部　SSS 战线成立（EPISODE.01 Departure）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 0 天（ab01a）"
+   "text": "【第 0 天（ab01a）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1031,7 +1034,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 天（ab01b）"
+   "text": "【第 1 天（ab01b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9564,14 +9568,29 @@
    "text": "我钻进了被窝，很快就睡着了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第2部　Guild 攻防（EPISODE.02 Guild）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第2部　Guild 攻防（EPISODE.02 Guild）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第2部　Guild 攻防（EPISODE.02 Guild）"
+   "text": "第2部　Guild 攻防（EPISODE.02 Guild）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 天（ab02a）"
+   "text": "【第 2 天（ab02a）】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16089,14 +16108,29 @@
    "text": "我就这么睡着了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第3部　我的歌（EPISODE.03 My Song）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第3部　我的歌（EPISODE.03 My Song）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第3部　我的歌（EPISODE.03 My Song）"
+   "text": "第3部　我的歌（EPISODE.03 My Song）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 天（ab03a）"
+   "text": "【第 3 天（ab03a）】",
+   "anchor": "node-n_00004",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19741,7 +19775,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 天（ab04a）"
+   "text": "【第 4 天（ab04a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23016,7 +23051,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 天（ab05a）"
+   "text": "【第 5 天（ab05a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27521,7 +27557,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 天（ab05b）"
+   "text": "【第 5 天（ab05b）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28229,14 +28266,29 @@
    "text": "只能这样回答了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第4部　球技大会（EPISODE.04 Day Game）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第4部　球技大会（EPISODE.04 Day Game）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第4部　球技大会（EPISODE.04 Day Game）"
+   "text": "第4部　球技大会（EPISODE.04 Day Game）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 天（ab06a）"
+   "text": "【第 6 天（ab06a）】",
+   "anchor": "node-n_00008",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29721,7 +29773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 天（ab06b）"
+   "text": "【第 6 天（ab06b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35121,7 +35174,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 天（ab07a）"
+   "text": "【第 7 天（ab07a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42636,7 +42690,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 天　·　篮球篇（ab07a）"
+   "text": "【第 7 天　·　篮球篇（ab07a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45551,7 +45606,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 7 天　·　棒球篇（ab07a）"
+   "text": "【第 7 天　·　棒球篇（ab07a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52019,14 +52075,29 @@
    "text": "游佐再次突然出现了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第5部　喜欢的味道（EPISODE.05 Favorite Flavor）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第5部　喜欢的味道（EPISODE.05 Favorite Flavor）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第5部　喜欢的味道（EPISODE.05 Favorite Flavor）"
+   "text": "第5部　喜欢的味道（EPISODE.05 Favorite Flavor）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 天（ab08a）"
+   "text": "【第 8 天（ab08a）】",
+   "anchor": "node-n_00013",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54016,7 +54087,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 天　·　野田（ab08a）"
+   "text": "【第 8 天　·　野田（ab08a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55731,7 +55803,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 8 天　·　揭穿餐券（ab08a）"
+   "text": "【第 8 天　·　揭穿餐券（ab08a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57091,7 +57164,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9–15 天（ab09a）"
+   "text": "【第 9–15 天（ab09a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59861,7 +59935,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9–15 天（ab09b）"
+   "text": "【第 9–15 天（ab09b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62441,7 +62516,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 9–15 天（ab09c）"
+   "text": "【第 9–15 天（ab09c）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64001,7 +64077,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 16–17 天（ab10a）"
+   "text": "【第 16–17 天（ab10a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67629,14 +67706,29 @@
    "text": "「晚安」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第6部　家族之事（EPISODE.06 Family Affair）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第6部　家族之事（EPISODE.06 Family Affair）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第6部　家族之事（EPISODE.06 Family Affair）"
+   "text": "第6部　家族之事（EPISODE.06 Family Affair）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 18 天（ab11a）"
+   "text": "【第 18 天（ab11a）】",
+   "anchor": "node-n_00020",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71231,7 +71323,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 19 天（ab12a）"
+   "text": "【第 19 天（ab12a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73391,7 +73484,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 20 天（ab13a）"
+   "text": "【第 20 天（ab13a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75966,7 +76060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 天（ab14a）"
+   "text": "【第 21 天（ab14a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79066,7 +79161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 21 天（ab14b）"
+   "text": "【第 21 天（ab14b）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -82479,14 +82575,29 @@
    "text": "「所以…已经没事了吧？」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第7部　活着（EPISODE.07 Alive）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第7部　活着（EPISODE.07 Alive）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第7部　活着（EPISODE.07 Alive）"
+   "text": "第7部　活着（EPISODE.07 Alive）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 22 天（ab15a）"
+   "text": "【第 22 天（ab15a）】",
+   "anchor": "node-n_00025",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85376,7 +85487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 23 天（ab15b）"
+   "text": "【第 23 天（ab15b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88904,14 +89016,29 @@
    "text": "祈祷着神会在某一天出现在我们的眼前，为此而一直战斗下去。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第8部　黑暗中的舞者（EPISODE.08 Dancer in the Dark）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第8部　黑暗中的舞者（EPISODE.08 Dancer in the Dark）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第8部　黑暗中的舞者（EPISODE.08 Dancer in the Dark）"
+   "text": "第8部　黑暗中的舞者（EPISODE.08 Dancer in the Dark）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 24 天（ab16a）"
+   "text": "【第 24 天（ab16a）】",
+   "anchor": "node-n_00027",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89901,7 +90028,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 25 天（ab17a）"
+   "text": "【第 25 天（ab17a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92296,7 +92424,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 25 天（ab17b）"
+   "text": "【第 25 天（ab17b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94851,7 +94980,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 26 天（ab18a）"
+   "text": "【第 26 天（ab18a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96389,14 +96519,29 @@
    "text": "…到了那时，我们会怎么样呢？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第9部　岩沢篇　成佛（EPISODE.Iwasawa）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第9部　岩沢篇　成佛（EPISODE.Iwasawa）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第9部　岩沢篇　成佛（EPISODE.Iwasawa）"
+   "text": "第9部　岩沢篇　成佛（EPISODE.Iwasawa）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　01"
+   "text": "【岩沢　01】",
+   "anchor": "node-n_00031",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97386,7 +97531,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　02"
+   "text": "【岩沢　02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97641,7 +97787,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　03"
+   "text": "【岩沢　03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97681,7 +97828,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　04"
+   "text": "【岩沢　04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97726,7 +97874,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　05"
+   "text": "【岩沢　05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97786,7 +97935,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　06"
+   "text": "【岩沢　06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97846,7 +97996,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　07"
+   "text": "【岩沢　07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98036,7 +98187,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　08"
+   "text": "【岩沢　08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98101,7 +98253,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　09"
+   "text": "【岩沢　09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -98336,7 +98489,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　10"
+   "text": "【岩沢　10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99066,7 +99220,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　10b"
+   "text": "【岩沢　10b】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99436,7 +99591,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　11"
+   "text": "【岩沢　11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99951,7 +100107,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　12"
+   "text": "【岩沢　12】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101621,7 +101778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　15"
+   "text": "【岩沢　15】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101841,7 +101999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　16"
+   "text": "【岩沢　16】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102006,7 +102165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　17"
+   "text": "【岩沢　17】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102021,7 +102181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　18"
+   "text": "【岩沢　18】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102091,7 +102252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　19"
+   "text": "【岩沢　19】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102856,7 +103018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　21"
+   "text": "【岩沢　21】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103081,7 +103244,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　23"
+   "text": "【岩沢　23】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103296,7 +103460,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　28"
+   "text": "【岩沢　28】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103986,7 +104151,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢　寻找她感兴趣的话题"
+   "text": "【岩沢　寻找她感兴趣的话题】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104536,7 +104702,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "岩沢线　结局（岩沢成佛后）"
+   "text": "【岩沢线　结局（岩沢成佛后）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109854,14 +110021,29 @@
    "text": "「而且只能这么做了…让你看到我的哭相的话太羞耻了…」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第10部　由依篇　成佛（EPISODE.Yui）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第10部　由依篇　成佛（EPISODE.Yui）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第10部　由依篇　成佛（EPISODE.Yui）"
+   "text": "第10部　由依篇　成佛（EPISODE.Yui）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　00"
+   "text": "【由依　00】",
+   "anchor": "node-n_00054",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110116,7 +110298,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　01"
+   "text": "【由依　01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110406,7 +110589,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　02"
+   "text": "【由依　02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111166,7 +111350,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　03"
+   "text": "【由依　03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111631,7 +111816,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　04"
+   "text": "【由依　04】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111951,7 +112137,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　05"
+   "text": "【由依　05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112371,7 +112558,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　06"
+   "text": "【由依　06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112771,7 +112959,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　07"
+   "text": "【由依　07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112996,7 +113185,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　08"
+   "text": "【由依　08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -113356,7 +113546,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　09"
+   "text": "【由依　09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113531,7 +113722,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　10"
+   "text": "【由依　10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -113786,7 +113978,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　11"
+   "text": "【由依　11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114551,7 +114744,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　12"
+   "text": "【由依　12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -114841,7 +115035,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　13"
+   "text": "【由依　13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -115021,7 +115216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　15"
+   "text": "【由依　15】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -115481,7 +115677,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依　16"
+   "text": "【由依　16】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116426,7 +116623,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由依线　结局"
+   "text": "【由依线　结局】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122204,14 +122402,29 @@
    "text": "也就是说，日向也还有必须要在这里完成的事情。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第11部　松下篇（EPISODE.Matsushita）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第11部　松下篇（EPISODE.Matsushita）」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第11部　松下篇（EPISODE.Matsushita）"
+   "text": "第11部　松下篇（EPISODE.Matsushita）",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下线　结局（EPISODE.Matsushita）"
+   "text": "【松下线　结局（EPISODE.Matsushita）】",
+   "anchor": "node-n_00071",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -131056,7 +131269,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　01"
+   "text": "【松下　01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131706,7 +131920,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　02"
+   "text": "【松下　02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -131811,7 +132026,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　03"
+   "text": "【松下　03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -131926,7 +132142,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　04"
+   "text": "【松下　04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132201,7 +132418,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　05"
+   "text": "【松下　05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132781,7 +132999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　06"
+   "text": "【松下　06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -132921,7 +133140,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　07"
+   "text": "【松下　07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133061,7 +133281,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　08"
+   "text": "【松下　08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133331,7 +133552,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　09"
+   "text": "【松下　09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133676,7 +133898,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　10"
+   "text": "【松下　10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133811,7 +134034,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　11"
+   "text": "【松下　11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133866,7 +134090,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　12"
+   "text": "【松下　12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -133971,7 +134196,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　13"
+   "text": "【松下　13】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -134491,7 +134717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "松下　瘦身后的抉择"
+   "text": "【松下　瘦身后的抉择】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134779,14 +135006,29 @@
    "text": "「…我还不想消失呢」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第12部　战线群像（MAP 支线：日向・野田・久子・藤巻・大山）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第12部　战线群像（MAP 支线：日向・野田・久子・藤巻・大山）」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第12部　战线群像（MAP 支线：日向・野田・久子・藤巻・大山）"
+   "text": "第12部　战线群像（MAP 支线：日向・野田・久子・藤巻・大山）",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "久子　01"
+   "text": "【久子　01】",
+   "anchor": "node-n_00086",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134941,7 +135183,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "久子　02"
+   "text": "【久子　02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -135101,7 +135344,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "久子　03"
+   "text": "【久子　03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -135486,7 +135730,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "久子　04"
+   "text": "【久子　04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -135566,7 +135811,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "久子　05"
+   "text": "【久子　05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135806,7 +136052,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "日向　01"
+   "text": "【日向　01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137296,7 +137543,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "日向　02"
+   "text": "【日向　02】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138516,7 +138764,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "日向　03"
+   "text": "【日向　03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139616,7 +139865,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　01"
+   "text": "【野田　01】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140146,7 +140396,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　02"
+   "text": "【野田　02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140316,7 +140567,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　03"
+   "text": "【野田　03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140376,7 +140628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　04"
+   "text": "【野田　04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140561,7 +140814,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　05"
+   "text": "【野田　05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140696,7 +140950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　06"
+   "text": "【野田　06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141676,7 +141931,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　07"
+   "text": "【野田　07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -141926,7 +142182,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　08"
+   "text": "【野田　08】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142546,7 +142803,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　09"
+   "text": "【野田　09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142836,7 +143094,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　10"
+   "text": "【野田　10】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -143756,7 +144015,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　11"
+   "text": "【野田　11】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144276,7 +144536,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "野田　12"
+   "text": "【野田　12】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144791,7 +145052,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "藤巻"
+   "text": "【藤巻】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145211,7 +145473,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "大山"
+   "text": "【大山】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145329,14 +145592,29 @@
    "text": "「是啊…」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第13部　天使篇（かなで）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第13部　天使篇（かなで）」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第13部　天使篇（かなで）"
+   "text": "第13部　天使篇（かなで）",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　01"
+   "text": "【天使　01】",
+   "anchor": "node-n_00108",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145666,7 +145944,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　02"
+   "text": "【天使　02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -145996,7 +146275,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　03"
+   "text": "【天使　03】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146636,7 +146916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　04"
+   "text": "【天使　04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147136,7 +147417,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　05"
+   "text": "【天使　05】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147416,7 +147698,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　06"
+   "text": "【天使　06】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -147836,7 +148119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　08"
+   "text": "【天使　08】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -148091,7 +148375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　09"
+   "text": "【天使　09】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148336,7 +148621,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　10"
+   "text": "【天使　10】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148671,7 +148957,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使　11"
+   "text": "【天使　11】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148756,7 +149043,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使战　01"
+   "text": "【天使战　01】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -148966,7 +149254,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使战　02"
+   "text": "【天使战　02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -149586,7 +149875,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使战　03"
+   "text": "【天使战　03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150146,7 +150436,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "天使战　04"
+   "text": "【天使战　04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150779,14 +151070,29 @@
    "text": "不知为何，天使表现出了相当惊人的气势，转身看向了身后。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第14部　由理篇」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第14部　由理篇」",
+     "target": "part-part_014"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第14部　由理篇"
+   "text": "第14部　由理篇",
+   "anchor": "part-part_014"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　00　由理的事"
+   "text": "【由理　00　由理的事】",
+   "anchor": "node-n_00122",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151131,7 +151437,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　01"
+   "text": "【由理　01】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -151646,7 +151953,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　02"
+   "text": "【由理　02】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -152111,7 +152419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　03"
+   "text": "【由理　03】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -152361,7 +152670,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　04"
+   "text": "【由理　04】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -152486,7 +152796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　05"
+   "text": "【由理　05】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -152946,7 +153257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　06"
+   "text": "【由理　06】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154396,7 +154708,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　07"
+   "text": "【由理　07】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -154866,7 +155179,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "由理　09"
+   "text": "【由理　09】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -155099,14 +155413,29 @@
    "text": "我老老实实地离开了作战总部。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第15部　音無的过去」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第15部　音無的过去」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第15部　音無的过去"
+   "text": "第15部　音無的过去",
+   "anchor": "part-part_015"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "音無的过去　第一次"
+   "text": "【音無的过去　第一次】",
+   "anchor": "node-n_00131",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156766,7 +157095,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "音無的过去　第二次"
+   "text": "【音無的过去　第二次】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157711,7 +158041,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "图书馆"
+   "text": "【图书馆】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158589,14 +158920,29 @@
    "text": "回到房间之后，把它们放在了床边。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第16部　最终话（EPISODE.10 Goodbye Days ／ EPISODE.11 Change the World）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第16部　最终话（EPISODE.10 Goodbye Days ／ EPISODE.11 Change the World）」",
+     "target": "part-part_016"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第16部　最终话（EPISODE.10 Goodbye Days ／ EPISODE.11 Change the World）"
+   "text": "第16部　最终话（EPISODE.10 Goodbye Days ／ EPISODE.11 Change the World）",
+   "anchor": "part-part_016"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 27 天（ab19a）"
+   "text": "【第 27 天（ab19a）】",
+   "anchor": "node-n_00134",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159976,7 +160322,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 27 天（ab20a）"
+   "text": "【第 27 天（ab20a）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -162551,7 +162898,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "BAD END 群（6 个 BAD EPISODE）"
+   "text": "【BAD END 群（6 个 BAD EPISODE）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167624,14 +167972,29 @@
    "text": "那么，今天也去上课吧。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第17部　附录　系统文本」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第17部　附录　系统文本」",
+     "target": "part-part_017"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第17部　附录　系统文本"
+   "text": "第17部　附录　系统文本",
+   "anchor": "part-part_017"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "地图　地点选择"
+   "text": "【地图　地点选择】",
+   "anchor": "node-n_00137",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167711,7 +168074,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统　表情指令"
+   "text": "【系统　表情指令】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167721,7 +168085,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "系统　CG 表"
+   "text": "【系统　CG 表】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167732,8 +168097,4945 @@
    "kind": "narration",
    "speaker": "",
    "text": "："
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：evcm_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0101.jpg",
+   "asset_id": "evcm_0101",
+   "group_id": "evcm_0101",
+   "caption": "evcm_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：evcm_0201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0201.jpg",
+   "asset_id": "evcm_0201",
+   "group_id": "evcm_0201",
+   "caption": "evcm_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：evcm_0202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0202.jpg",
+   "asset_id": "evcm_0202",
+   "group_id": "evcm_0202",
+   "caption": "evcm_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：evcm_0301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0301.jpg",
+   "asset_id": "evcm_0301",
+   "group_id": "evcm_0301",
+   "caption": "evcm_0301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：evcm_0401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0401.jpg",
+   "asset_id": "evcm_0401",
+   "group_id": "evcm_0401",
+   "caption": "evcm_0401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：evcm_0402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0402.jpg",
+   "asset_id": "evcm_0402",
+   "group_id": "evcm_0402",
+   "caption": "evcm_0402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：evcm_0501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0501.jpg",
+   "asset_id": "evcm_0501",
+   "group_id": "evcm_0501",
+   "caption": "evcm_0501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：evcm_0502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0502.jpg",
+   "asset_id": "evcm_0502",
+   "group_id": "evcm_0502",
+   "caption": "evcm_0502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：evcm_0503】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0503",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0503.jpg",
+   "asset_id": "evcm_0503",
+   "group_id": "evcm_0503",
+   "caption": "evcm_0503"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：evcm_0504】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0504",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0504.jpg",
+   "asset_id": "evcm_0504",
+   "group_id": "evcm_0504",
+   "caption": "evcm_0504"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：evcm_0505】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0505",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0505.jpg",
+   "asset_id": "evcm_0505",
+   "group_id": "evcm_0505",
+   "caption": "evcm_0505"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：evcm_0506】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0506",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0506.jpg",
+   "asset_id": "evcm_0506",
+   "group_id": "evcm_0506",
+   "caption": "evcm_0506"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：evcm_0507】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0507",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0507.jpg",
+   "asset_id": "evcm_0507",
+   "group_id": "evcm_0507",
+   "caption": "evcm_0507"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：evcm_0508】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0508",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0508.jpg",
+   "asset_id": "evcm_0508",
+   "group_id": "evcm_0508",
+   "caption": "evcm_0508"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：evcm_0509】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0509",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0509.jpg",
+   "asset_id": "evcm_0509",
+   "group_id": "evcm_0509",
+   "caption": "evcm_0509"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：evcm_0510】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0510",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0510.jpg",
+   "asset_id": "evcm_0510",
+   "group_id": "evcm_0510",
+   "caption": "evcm_0510"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：evcm_0511】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0511",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0511.jpg",
+   "asset_id": "evcm_0511",
+   "group_id": "evcm_0511",
+   "caption": "evcm_0511"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：evcm_0512】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0512",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0512.jpg",
+   "asset_id": "evcm_0512",
+   "group_id": "evcm_0512",
+   "caption": "evcm_0512"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：evcm_0513】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0513",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0513.jpg",
+   "asset_id": "evcm_0513",
+   "group_id": "evcm_0513",
+   "caption": "evcm_0513"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：evcm_0514】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0514",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0514.jpg",
+   "asset_id": "evcm_0514",
+   "group_id": "evcm_0514",
+   "caption": "evcm_0514"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：evcm_0515】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0515",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0515.jpg",
+   "asset_id": "evcm_0515",
+   "group_id": "evcm_0515",
+   "caption": "evcm_0515"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：evcm_0516】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0516",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0516.jpg",
+   "asset_id": "evcm_0516",
+   "group_id": "evcm_0516",
+   "caption": "evcm_0516"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：evcm_0517】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0517",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0517.jpg",
+   "asset_id": "evcm_0517",
+   "group_id": "evcm_0517",
+   "caption": "evcm_0517"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：evcm_0518】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0518",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0518.jpg",
+   "asset_id": "evcm_0518",
+   "group_id": "evcm_0518",
+   "caption": "evcm_0518"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：evcm_0601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0601.jpg",
+   "asset_id": "evcm_0601",
+   "group_id": "evcm_0601",
+   "caption": "evcm_0601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：evcm_0602】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0602",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0602.jpg",
+   "asset_id": "evcm_0602",
+   "group_id": "evcm_0602",
+   "caption": "evcm_0602"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：evcm_0603】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0603",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0603.jpg",
+   "asset_id": "evcm_0603",
+   "group_id": "evcm_0603",
+   "caption": "evcm_0603"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：evcm_0701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0701.jpg",
+   "asset_id": "evcm_0701",
+   "group_id": "evcm_0701",
+   "caption": "evcm_0701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：evcm_0702】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0702",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0702.jpg",
+   "asset_id": "evcm_0702",
+   "group_id": "evcm_0702",
+   "caption": "evcm_0702"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：evcm_0703】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0703",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0703.jpg",
+   "asset_id": "evcm_0703",
+   "group_id": "evcm_0703",
+   "caption": "evcm_0703"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：evcm_0704】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0704",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0704.jpg",
+   "asset_id": "evcm_0704",
+   "group_id": "evcm_0704",
+   "caption": "evcm_0704"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：evcm_0801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0801.jpg",
+   "asset_id": "evcm_0801",
+   "group_id": "evcm_0801",
+   "caption": "evcm_0801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：evcm_0901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0901.jpg",
+   "asset_id": "evcm_0901",
+   "group_id": "evcm_0901",
+   "caption": "evcm_0901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：evcm_0902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_0902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_0902.jpg",
+   "asset_id": "evcm_0902",
+   "group_id": "evcm_0902",
+   "caption": "evcm_0902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：evcm_1001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1001.jpg",
+   "asset_id": "evcm_1001",
+   "group_id": "evcm_1001",
+   "caption": "evcm_1001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：evcm_1002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1002.jpg",
+   "asset_id": "evcm_1002",
+   "group_id": "evcm_1002",
+   "caption": "evcm_1002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：evcm_1003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1003.jpg",
+   "asset_id": "evcm_1003",
+   "group_id": "evcm_1003",
+   "caption": "evcm_1003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：evcm_1101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1101.jpg",
+   "asset_id": "evcm_1101",
+   "group_id": "evcm_1101",
+   "caption": "evcm_1101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：evcm_1102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1102.jpg",
+   "asset_id": "evcm_1102",
+   "group_id": "evcm_1102",
+   "caption": "evcm_1102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：evcm_1103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1103.jpg",
+   "asset_id": "evcm_1103",
+   "group_id": "evcm_1103",
+   "caption": "evcm_1103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：evcm_1201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1201.jpg",
+   "asset_id": "evcm_1201",
+   "group_id": "evcm_1201",
+   "caption": "evcm_1201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：evcm_1202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1202.jpg",
+   "asset_id": "evcm_1202",
+   "group_id": "evcm_1202",
+   "caption": "evcm_1202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：evcm_1203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1203.jpg",
+   "asset_id": "evcm_1203",
+   "group_id": "evcm_1203",
+   "caption": "evcm_1203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：evcm_1204】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1204",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1204.jpg",
+   "asset_id": "evcm_1204",
+   "group_id": "evcm_1204",
+   "caption": "evcm_1204"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：evcm_1205】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1205",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1205.jpg",
+   "asset_id": "evcm_1205",
+   "group_id": "evcm_1205",
+   "caption": "evcm_1205"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：evcm_1206】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1206",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1206.jpg",
+   "asset_id": "evcm_1206",
+   "group_id": "evcm_1206",
+   "caption": "evcm_1206"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：evcm_1207】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1207",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1207.jpg",
+   "asset_id": "evcm_1207",
+   "group_id": "evcm_1207",
+   "caption": "evcm_1207"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：evcm_1301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1301.jpg",
+   "asset_id": "evcm_1301",
+   "group_id": "evcm_1301",
+   "caption": "evcm_1301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：evcm_1302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1302.jpg",
+   "asset_id": "evcm_1302",
+   "group_id": "evcm_1302",
+   "caption": "evcm_1302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：evcm_1401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1401.jpg",
+   "asset_id": "evcm_1401",
+   "group_id": "evcm_1401",
+   "caption": "evcm_1401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：evcm_1402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1402.jpg",
+   "asset_id": "evcm_1402",
+   "group_id": "evcm_1402",
+   "caption": "evcm_1402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：evcm_1501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1501.jpg",
+   "asset_id": "evcm_1501",
+   "group_id": "evcm_1501",
+   "caption": "evcm_1501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：evcm_1502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1502.jpg",
+   "asset_id": "evcm_1502",
+   "group_id": "evcm_1502",
+   "caption": "evcm_1502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：evcm_1601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1601.jpg",
+   "asset_id": "evcm_1601",
+   "group_id": "evcm_1601",
+   "caption": "evcm_1601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：evcm_1602】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1602",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1602.jpg",
+   "asset_id": "evcm_1602",
+   "group_id": "evcm_1602",
+   "caption": "evcm_1602"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：evcm_17_base___000】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_17_base___000",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_17_base___000.jpg",
+   "asset_id": "evcm_17_base___000",
+   "group_id": "evcm_17_base___000",
+   "caption": "evcm_17_base___000"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：evcm_17_base___001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_17_base___001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_17_base___001.jpg",
+   "asset_id": "evcm_17_base___001",
+   "group_id": "evcm_17_base___001",
+   "caption": "evcm_17_base___001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：evcm_17_base___002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_17_base___002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_17_base___002.jpg",
+   "asset_id": "evcm_17_base___002",
+   "group_id": "evcm_17_base___002",
+   "caption": "evcm_17_base___002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：evcm_17_base___003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_17_base___003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_17_base___003.jpg",
+   "asset_id": "evcm_17_base___003",
+   "group_id": "evcm_17_base___003",
+   "caption": "evcm_17_base___003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：evcm_17_base___004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_17_base___004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_17_base___004.jpg",
+   "asset_id": "evcm_17_base___004",
+   "group_id": "evcm_17_base___004",
+   "caption": "evcm_17_base___004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：evcm_17_base___005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_17_base___005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_17_base___005.jpg",
+   "asset_id": "evcm_17_base___005",
+   "group_id": "evcm_17_base___005",
+   "caption": "evcm_17_base___005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：evcm_1801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1801.jpg",
+   "asset_id": "evcm_1801",
+   "group_id": "evcm_1801",
+   "caption": "evcm_1801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：evcm_1802】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1802",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1802.jpg",
+   "asset_id": "evcm_1802",
+   "group_id": "evcm_1802",
+   "caption": "evcm_1802"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：evcm_1803】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1803",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1803.jpg",
+   "asset_id": "evcm_1803",
+   "group_id": "evcm_1803",
+   "caption": "evcm_1803"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：evcm_1804】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1804",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1804.jpg",
+   "asset_id": "evcm_1804",
+   "group_id": "evcm_1804",
+   "caption": "evcm_1804"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：evcm_1805】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1805",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1805.jpg",
+   "asset_id": "evcm_1805",
+   "group_id": "evcm_1805",
+   "caption": "evcm_1805"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：evcm_1806】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1806",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1806.jpg",
+   "asset_id": "evcm_1806",
+   "group_id": "evcm_1806",
+   "caption": "evcm_1806"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：evcm_1807】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1807",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1807.jpg",
+   "asset_id": "evcm_1807",
+   "group_id": "evcm_1807",
+   "caption": "evcm_1807"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：evcm_1808】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1808",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1808.jpg",
+   "asset_id": "evcm_1808",
+   "group_id": "evcm_1808",
+   "caption": "evcm_1808"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：evcm_1809】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1809",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1809.jpg",
+   "asset_id": "evcm_1809",
+   "group_id": "evcm_1809",
+   "caption": "evcm_1809"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：evcm_1901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_1901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_1901.jpg",
+   "asset_id": "evcm_1901",
+   "group_id": "evcm_1901",
+   "caption": "evcm_1901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：evcm_2001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2001.jpg",
+   "asset_id": "evcm_2001",
+   "group_id": "evcm_2001",
+   "caption": "evcm_2001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：evcm_2101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2101.jpg",
+   "asset_id": "evcm_2101",
+   "group_id": "evcm_2101",
+   "caption": "evcm_2101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：evcm_2201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2201.jpg",
+   "asset_id": "evcm_2201",
+   "group_id": "evcm_2201",
+   "caption": "evcm_2201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：evcm_2301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2301.jpg",
+   "asset_id": "evcm_2301",
+   "group_id": "evcm_2301",
+   "caption": "evcm_2301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：evcm_2401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2401.jpg",
+   "asset_id": "evcm_2401",
+   "group_id": "evcm_2401",
+   "caption": "evcm_2401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：evcm_2501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2501.jpg",
+   "asset_id": "evcm_2501",
+   "group_id": "evcm_2501",
+   "caption": "evcm_2501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：evcm_2601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2601.jpg",
+   "asset_id": "evcm_2601",
+   "group_id": "evcm_2601",
+   "caption": "evcm_2601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：evcm_2602】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2602",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2602.jpg",
+   "asset_id": "evcm_2602",
+   "group_id": "evcm_2602",
+   "caption": "evcm_2602"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：evcm_2603】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2603",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2603.jpg",
+   "asset_id": "evcm_2603",
+   "group_id": "evcm_2603",
+   "caption": "evcm_2603"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：evcm_2604】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2604",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2604.jpg",
+   "asset_id": "evcm_2604",
+   "group_id": "evcm_2604",
+   "caption": "evcm_2604"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：evcm_2701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2701.jpg",
+   "asset_id": "evcm_2701",
+   "group_id": "evcm_2701",
+   "caption": "evcm_2701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：evcm_2702】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2702",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2702.jpg",
+   "asset_id": "evcm_2702",
+   "group_id": "evcm_2702",
+   "caption": "evcm_2702"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：evcm_2703】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2703",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2703.jpg",
+   "asset_id": "evcm_2703",
+   "group_id": "evcm_2703",
+   "caption": "evcm_2703"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：evcm_2801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2801.jpg",
+   "asset_id": "evcm_2801",
+   "group_id": "evcm_2801",
+   "caption": "evcm_2801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：evcm_2802】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2802",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2802.jpg",
+   "asset_id": "evcm_2802",
+   "group_id": "evcm_2802",
+   "caption": "evcm_2802"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：evcm_2803】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2803",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2803.jpg",
+   "asset_id": "evcm_2803",
+   "group_id": "evcm_2803",
+   "caption": "evcm_2803"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：evcm_2804】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2804",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2804.jpg",
+   "asset_id": "evcm_2804",
+   "group_id": "evcm_2804",
+   "caption": "evcm_2804"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：evcm_2805】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2805",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2805.jpg",
+   "asset_id": "evcm_2805",
+   "group_id": "evcm_2805",
+   "caption": "evcm_2805"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：evcm_2806】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2806",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2806.jpg",
+   "asset_id": "evcm_2806",
+   "group_id": "evcm_2806",
+   "caption": "evcm_2806"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：evcm_2901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_2901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_2901.jpg",
+   "asset_id": "evcm_2901",
+   "group_id": "evcm_2901",
+   "caption": "evcm_2901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：evcm_3001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3001.jpg",
+   "asset_id": "evcm_3001",
+   "group_id": "evcm_3001",
+   "caption": "evcm_3001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：evcm_3002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3002.jpg",
+   "asset_id": "evcm_3002",
+   "group_id": "evcm_3002",
+   "caption": "evcm_3002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：evcm_3003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3003.jpg",
+   "asset_id": "evcm_3003",
+   "group_id": "evcm_3003",
+   "caption": "evcm_3003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：evcm_3101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3101.jpg",
+   "asset_id": "evcm_3101",
+   "group_id": "evcm_3101",
+   "caption": "evcm_3101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：evcm_3102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3102.jpg",
+   "asset_id": "evcm_3102",
+   "group_id": "evcm_3102",
+   "caption": "evcm_3102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：evcm_3103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3103.jpg",
+   "asset_id": "evcm_3103",
+   "group_id": "evcm_3103",
+   "caption": "evcm_3103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：evcm_3104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3104.jpg",
+   "asset_id": "evcm_3104",
+   "group_id": "evcm_3104",
+   "caption": "evcm_3104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：evcm_3105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3105.jpg",
+   "asset_id": "evcm_3105",
+   "group_id": "evcm_3105",
+   "caption": "evcm_3105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：evcm_3106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3106",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3106.jpg",
+   "asset_id": "evcm_3106",
+   "group_id": "evcm_3106",
+   "caption": "evcm_3106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：evcm_3107】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3107",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3107.jpg",
+   "asset_id": "evcm_3107",
+   "group_id": "evcm_3107",
+   "caption": "evcm_3107"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：evcm_3108】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3108",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3108.jpg",
+   "asset_id": "evcm_3108",
+   "group_id": "evcm_3108",
+   "caption": "evcm_3108"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：evcm_3201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3201.jpg",
+   "asset_id": "evcm_3201",
+   "group_id": "evcm_3201",
+   "caption": "evcm_3201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：evcm_3202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3202.jpg",
+   "asset_id": "evcm_3202",
+   "group_id": "evcm_3202",
+   "caption": "evcm_3202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：evcm_3203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3203.jpg",
+   "asset_id": "evcm_3203",
+   "group_id": "evcm_3203",
+   "caption": "evcm_3203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：evcm_3204】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3204",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3204.jpg",
+   "asset_id": "evcm_3204",
+   "group_id": "evcm_3204",
+   "caption": "evcm_3204"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：evcm_3205】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3205",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3205.jpg",
+   "asset_id": "evcm_3205",
+   "group_id": "evcm_3205",
+   "caption": "evcm_3205"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：evcm_3206】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3206",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3206.jpg",
+   "asset_id": "evcm_3206",
+   "group_id": "evcm_3206",
+   "caption": "evcm_3206"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：evcm_3207】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3207",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3207.jpg",
+   "asset_id": "evcm_3207",
+   "group_id": "evcm_3207",
+   "caption": "evcm_3207"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：evcm_3208】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3208",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3208.jpg",
+   "asset_id": "evcm_3208",
+   "group_id": "evcm_3208",
+   "caption": "evcm_3208"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：evcm_3209】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3209",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3209.jpg",
+   "asset_id": "evcm_3209",
+   "group_id": "evcm_3209",
+   "caption": "evcm_3209"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：evcm_3210】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3210",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3210.jpg",
+   "asset_id": "evcm_3210",
+   "group_id": "evcm_3210",
+   "caption": "evcm_3210"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：evcm_3211】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3211",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3211.jpg",
+   "asset_id": "evcm_3211",
+   "group_id": "evcm_3211",
+   "caption": "evcm_3211"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：evcm_3212】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3212",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3212.jpg",
+   "asset_id": "evcm_3212",
+   "group_id": "evcm_3212",
+   "caption": "evcm_3212"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：evcm_3213】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3213",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3213.jpg",
+   "asset_id": "evcm_3213",
+   "group_id": "evcm_3213",
+   "caption": "evcm_3213"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：evcm_3214】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3214",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3214.jpg",
+   "asset_id": "evcm_3214",
+   "group_id": "evcm_3214",
+   "caption": "evcm_3214"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：evcm_3215】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3215",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3215.jpg",
+   "asset_id": "evcm_3215",
+   "group_id": "evcm_3215",
+   "caption": "evcm_3215"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：evcm_3216】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3216",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3216.jpg",
+   "asset_id": "evcm_3216",
+   "group_id": "evcm_3216",
+   "caption": "evcm_3216"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：evcm_3217】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3217",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3217.jpg",
+   "asset_id": "evcm_3217",
+   "group_id": "evcm_3217",
+   "caption": "evcm_3217"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：evcm_3218】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3218",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3218.jpg",
+   "asset_id": "evcm_3218",
+   "group_id": "evcm_3218",
+   "caption": "evcm_3218"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：evcm_3219】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3219",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3219.jpg",
+   "asset_id": "evcm_3219",
+   "group_id": "evcm_3219",
+   "caption": "evcm_3219"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：evcm_3220】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3220",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3220.jpg",
+   "asset_id": "evcm_3220",
+   "group_id": "evcm_3220",
+   "caption": "evcm_3220"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：evcm_3301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3301.jpg",
+   "asset_id": "evcm_3301",
+   "group_id": "evcm_3301",
+   "caption": "evcm_3301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：evcm_3302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3302.jpg",
+   "asset_id": "evcm_3302",
+   "group_id": "evcm_3302",
+   "caption": "evcm_3302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：evcm_3401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3401.jpg",
+   "asset_id": "evcm_3401",
+   "group_id": "evcm_3401",
+   "caption": "evcm_3401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：evcm_3501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3501.jpg",
+   "asset_id": "evcm_3501",
+   "group_id": "evcm_3501",
+   "caption": "evcm_3501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：evcm_3502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3502.jpg",
+   "asset_id": "evcm_3502",
+   "group_id": "evcm_3502",
+   "caption": "evcm_3502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：evcm_3503】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3503",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3503.jpg",
+   "asset_id": "evcm_3503",
+   "group_id": "evcm_3503",
+   "caption": "evcm_3503"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：evcm_3504】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3504",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3504.jpg",
+   "asset_id": "evcm_3504",
+   "group_id": "evcm_3504",
+   "caption": "evcm_3504"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：evcm_3505】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3505",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3505.jpg",
+   "asset_id": "evcm_3505",
+   "group_id": "evcm_3505",
+   "caption": "evcm_3505"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：evcm_3506】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3506",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3506.jpg",
+   "asset_id": "evcm_3506",
+   "group_id": "evcm_3506",
+   "caption": "evcm_3506"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：evcm_3507】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3507",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3507.jpg",
+   "asset_id": "evcm_3507",
+   "group_id": "evcm_3507",
+   "caption": "evcm_3507"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：evcm_3508】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3508",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3508.jpg",
+   "asset_id": "evcm_3508",
+   "group_id": "evcm_3508",
+   "caption": "evcm_3508"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：evcm_3509】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3509",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3509.jpg",
+   "asset_id": "evcm_3509",
+   "group_id": "evcm_3509",
+   "caption": "evcm_3509"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：evcm_3510】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3510",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3510.jpg",
+   "asset_id": "evcm_3510",
+   "group_id": "evcm_3510",
+   "caption": "evcm_3510"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：evcm_3511】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3511",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3511.jpg",
+   "asset_id": "evcm_3511",
+   "group_id": "evcm_3511",
+   "caption": "evcm_3511"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：evcm_3512】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3512",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3512.jpg",
+   "asset_id": "evcm_3512",
+   "group_id": "evcm_3512",
+   "caption": "evcm_3512"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：evcm_3513】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3513",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3513.jpg",
+   "asset_id": "evcm_3513",
+   "group_id": "evcm_3513",
+   "caption": "evcm_3513"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：evcm_3514】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3514",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3514.jpg",
+   "asset_id": "evcm_3514",
+   "group_id": "evcm_3514",
+   "caption": "evcm_3514"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：evcm_3601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3601.jpg",
+   "asset_id": "evcm_3601",
+   "group_id": "evcm_3601",
+   "caption": "evcm_3601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：evcm_3602】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3602",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3602.jpg",
+   "asset_id": "evcm_3602",
+   "group_id": "evcm_3602",
+   "caption": "evcm_3602"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：evcm_3603】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3603",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3603.jpg",
+   "asset_id": "evcm_3603",
+   "group_id": "evcm_3603",
+   "caption": "evcm_3603"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：evcm_3604】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3604",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3604.jpg",
+   "asset_id": "evcm_3604",
+   "group_id": "evcm_3604",
+   "caption": "evcm_3604"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：evcm_3605】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3605",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3605.jpg",
+   "asset_id": "evcm_3605",
+   "group_id": "evcm_3605",
+   "caption": "evcm_3605"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：evcm_3606】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3606",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3606.jpg",
+   "asset_id": "evcm_3606",
+   "group_id": "evcm_3606",
+   "caption": "evcm_3606"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：evcm_3607】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3607",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3607.jpg",
+   "asset_id": "evcm_3607",
+   "group_id": "evcm_3607",
+   "caption": "evcm_3607"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：evcm_3608】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3608",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3608.jpg",
+   "asset_id": "evcm_3608",
+   "group_id": "evcm_3608",
+   "caption": "evcm_3608"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：evcm_3701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3701.jpg",
+   "asset_id": "evcm_3701",
+   "group_id": "evcm_3701",
+   "caption": "evcm_3701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：evcm_3702】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3702",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3702.jpg",
+   "asset_id": "evcm_3702",
+   "group_id": "evcm_3702",
+   "caption": "evcm_3702"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：evcm_3801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3801.jpg",
+   "asset_id": "evcm_3801",
+   "group_id": "evcm_3801",
+   "caption": "evcm_3801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：evcm_3901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3901.jpg",
+   "asset_id": "evcm_3901",
+   "group_id": "evcm_3901",
+   "caption": "evcm_3901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：evcm_3902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_3902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_3902.jpg",
+   "asset_id": "evcm_3902",
+   "group_id": "evcm_3902",
+   "caption": "evcm_3902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：evcm_4001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4001.jpg",
+   "asset_id": "evcm_4001",
+   "group_id": "evcm_4001",
+   "caption": "evcm_4001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：evcm_4002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4002.jpg",
+   "asset_id": "evcm_4002",
+   "group_id": "evcm_4002",
+   "caption": "evcm_4002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：evcm_4003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4003.jpg",
+   "asset_id": "evcm_4003",
+   "group_id": "evcm_4003",
+   "caption": "evcm_4003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：evcm_4004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4004.jpg",
+   "asset_id": "evcm_4004",
+   "group_id": "evcm_4004",
+   "caption": "evcm_4004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：evcm_4101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4101.jpg",
+   "asset_id": "evcm_4101",
+   "group_id": "evcm_4101",
+   "caption": "evcm_4101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：evcm_4102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4102.jpg",
+   "asset_id": "evcm_4102",
+   "group_id": "evcm_4102",
+   "caption": "evcm_4102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：evcm_4103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4103.jpg",
+   "asset_id": "evcm_4103",
+   "group_id": "evcm_4103",
+   "caption": "evcm_4103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：evcm_4104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4104.jpg",
+   "asset_id": "evcm_4104",
+   "group_id": "evcm_4104",
+   "caption": "evcm_4104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：evcm_4105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4105.jpg",
+   "asset_id": "evcm_4105",
+   "group_id": "evcm_4105",
+   "caption": "evcm_4105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：evcm_4106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4106",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4106.jpg",
+   "asset_id": "evcm_4106",
+   "group_id": "evcm_4106",
+   "caption": "evcm_4106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：evcm_4107】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4107",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4107.jpg",
+   "asset_id": "evcm_4107",
+   "group_id": "evcm_4107",
+   "caption": "evcm_4107"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：evcm_4108】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4108",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4108.jpg",
+   "asset_id": "evcm_4108",
+   "group_id": "evcm_4108",
+   "caption": "evcm_4108"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：evcm_4109】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4109",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4109.jpg",
+   "asset_id": "evcm_4109",
+   "group_id": "evcm_4109",
+   "caption": "evcm_4109"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：evcm_4110】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4110",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4110.jpg",
+   "asset_id": "evcm_4110",
+   "group_id": "evcm_4110",
+   "caption": "evcm_4110"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：evcm_4111】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4111",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4111.jpg",
+   "asset_id": "evcm_4111",
+   "group_id": "evcm_4111",
+   "caption": "evcm_4111"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：evcm_4112】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4112",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4112.jpg",
+   "asset_id": "evcm_4112",
+   "group_id": "evcm_4112",
+   "caption": "evcm_4112"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：evcm_4113】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4113",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4113.jpg",
+   "asset_id": "evcm_4113",
+   "group_id": "evcm_4113",
+   "caption": "evcm_4113"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：evcm_4114】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4114",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4114.jpg",
+   "asset_id": "evcm_4114",
+   "group_id": "evcm_4114",
+   "caption": "evcm_4114"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：evcm_4115】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4115",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4115.jpg",
+   "asset_id": "evcm_4115",
+   "group_id": "evcm_4115",
+   "caption": "evcm_4115"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：evcm_4201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4201.jpg",
+   "asset_id": "evcm_4201",
+   "group_id": "evcm_4201",
+   "caption": "evcm_4201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：evcm_4202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4202.jpg",
+   "asset_id": "evcm_4202",
+   "group_id": "evcm_4202",
+   "caption": "evcm_4202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：evcm_4203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4203.jpg",
+   "asset_id": "evcm_4203",
+   "group_id": "evcm_4203",
+   "caption": "evcm_4203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：evcm_4204】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4204",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4204.jpg",
+   "asset_id": "evcm_4204",
+   "group_id": "evcm_4204",
+   "caption": "evcm_4204"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：evcm_4205】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4205",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4205.jpg",
+   "asset_id": "evcm_4205",
+   "group_id": "evcm_4205",
+   "caption": "evcm_4205"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：evcm_4206】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4206",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4206.jpg",
+   "asset_id": "evcm_4206",
+   "group_id": "evcm_4206",
+   "caption": "evcm_4206"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：evcm_4207】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4207",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4207.jpg",
+   "asset_id": "evcm_4207",
+   "group_id": "evcm_4207",
+   "caption": "evcm_4207"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 179：evcm_4208】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4208",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4208.jpg",
+   "asset_id": "evcm_4208",
+   "group_id": "evcm_4208",
+   "caption": "evcm_4208"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 180：evcm_4209】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4209",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4209.jpg",
+   "asset_id": "evcm_4209",
+   "group_id": "evcm_4209",
+   "caption": "evcm_4209"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 181：evcm_4210】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4210",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4210.jpg",
+   "asset_id": "evcm_4210",
+   "group_id": "evcm_4210",
+   "caption": "evcm_4210"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 182：evcm_4211】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4211",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4211.jpg",
+   "asset_id": "evcm_4211",
+   "group_id": "evcm_4211",
+   "caption": "evcm_4211"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 183：evcm_4212】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4212",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4212.jpg",
+   "asset_id": "evcm_4212",
+   "group_id": "evcm_4212",
+   "caption": "evcm_4212"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 184：evcm_4213】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4213",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4213.jpg",
+   "asset_id": "evcm_4213",
+   "group_id": "evcm_4213",
+   "caption": "evcm_4213"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 185：evcm_4214】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4214",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4214.jpg",
+   "asset_id": "evcm_4214",
+   "group_id": "evcm_4214",
+   "caption": "evcm_4214"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 186：evcm_4301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4301.jpg",
+   "asset_id": "evcm_4301",
+   "group_id": "evcm_4301",
+   "caption": "evcm_4301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 187：evcm_4302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4302.jpg",
+   "asset_id": "evcm_4302",
+   "group_id": "evcm_4302",
+   "caption": "evcm_4302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 188：evcm_4303】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4303",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4303.jpg",
+   "asset_id": "evcm_4303",
+   "group_id": "evcm_4303",
+   "caption": "evcm_4303"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 189：evcm_4304】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4304",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4304.jpg",
+   "asset_id": "evcm_4304",
+   "group_id": "evcm_4304",
+   "caption": "evcm_4304"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 190：evcm_4305】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4305",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4305.jpg",
+   "asset_id": "evcm_4305",
+   "group_id": "evcm_4305",
+   "caption": "evcm_4305"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 191：evcm_4401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4401.jpg",
+   "asset_id": "evcm_4401",
+   "group_id": "evcm_4401",
+   "caption": "evcm_4401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 192：evcm_4501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4501.jpg",
+   "asset_id": "evcm_4501",
+   "group_id": "evcm_4501",
+   "caption": "evcm_4501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 193：evcm_4502】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4502",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4502.jpg",
+   "asset_id": "evcm_4502",
+   "group_id": "evcm_4502",
+   "caption": "evcm_4502"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 194：evcm_4601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evcm_4601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evcm_4601.jpg",
+   "asset_id": "evcm_4601",
+   "group_id": "evcm_4601",
+   "caption": "evcm_4601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 195：evhs_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evhs_0101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evhs_0101.jpg",
+   "asset_id": "evhs_0101",
+   "group_id": "evhs_0101",
+   "caption": "evhs_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 196：evhs_0102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evhs_0102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evhs_0102.jpg",
+   "asset_id": "evhs_0102",
+   "group_id": "evhs_0102",
+   "caption": "evhs_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 197：evhs_0103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evhs_0103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evhs_0103.jpg",
+   "asset_id": "evhs_0103",
+   "group_id": "evhs_0103",
+   "caption": "evhs_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 198：evhs_0104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evhs_0104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evhs_0104.jpg",
+   "asset_id": "evhs_0104",
+   "group_id": "evhs_0104",
+   "caption": "evhs_0104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 199：evhs_0105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evhs_0105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evhs_0105.jpg",
+   "asset_id": "evhs_0105",
+   "group_id": "evhs_0105",
+   "caption": "evhs_0105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 200：eviw_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0101.jpg",
+   "asset_id": "eviw_0101",
+   "group_id": "eviw_0101",
+   "caption": "eviw_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 201：eviw_0201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0201.jpg",
+   "asset_id": "eviw_0201",
+   "group_id": "eviw_0201",
+   "caption": "eviw_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 202：eviw_0301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0301.jpg",
+   "asset_id": "eviw_0301",
+   "group_id": "eviw_0301",
+   "caption": "eviw_0301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 203：eviw_0401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0401.jpg",
+   "asset_id": "eviw_0401",
+   "group_id": "eviw_0401",
+   "caption": "eviw_0401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 204：eviw_0501】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0501",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0501.jpg",
+   "asset_id": "eviw_0501",
+   "group_id": "eviw_0501",
+   "caption": "eviw_0501"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 205：eviw_0601】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0601",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0601.jpg",
+   "asset_id": "eviw_0601",
+   "group_id": "eviw_0601",
+   "caption": "eviw_0601"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 206：eviw_0701】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0701",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0701.jpg",
+   "asset_id": "eviw_0701",
+   "group_id": "eviw_0701",
+   "caption": "eviw_0701"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 207：eviw_0702】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0702",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0702.jpg",
+   "asset_id": "eviw_0702",
+   "group_id": "eviw_0702",
+   "caption": "eviw_0702"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 208：eviw_0703】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0703",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0703.jpg",
+   "asset_id": "eviw_0703",
+   "group_id": "eviw_0703",
+   "caption": "eviw_0703"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 209：eviw_0801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0801.jpg",
+   "asset_id": "eviw_0801",
+   "group_id": "eviw_0801",
+   "caption": "eviw_0801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 210：eviw_0802】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0802",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0802.jpg",
+   "asset_id": "eviw_0802",
+   "group_id": "eviw_0802",
+   "caption": "eviw_0802"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 15 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 211：eviw_0803】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0803",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0803.jpg",
+   "asset_id": "eviw_0803",
+   "group_id": "eviw_0803",
+   "caption": "eviw_0803"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 212：eviw_0901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0901.jpg",
+   "asset_id": "eviw_0901",
+   "group_id": "eviw_0901",
+   "caption": "eviw_0901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 213：eviw_0902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0902.jpg",
+   "asset_id": "eviw_0902",
+   "group_id": "eviw_0902",
+   "caption": "eviw_0902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 214：eviw_0903】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_0903",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_0903.jpg",
+   "asset_id": "eviw_0903",
+   "group_id": "eviw_0903",
+   "caption": "eviw_0903"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 215：eviw_1001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eviw_1001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/eviw_1001.jpg",
+   "asset_id": "eviw_1001",
+   "group_id": "eviw_1001",
+   "caption": "eviw_1001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 216：evmt_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evmt_0101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evmt_0101.jpg",
+   "asset_id": "evmt_0101",
+   "group_id": "evmt_0101",
+   "caption": "evmt_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 217：evmt_0102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evmt_0102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evmt_0102.jpg",
+   "asset_id": "evmt_0102",
+   "group_id": "evmt_0102",
+   "caption": "evmt_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 218：evmt_0201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evmt_0201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evmt_0201.jpg",
+   "asset_id": "evmt_0201",
+   "group_id": "evmt_0201",
+   "caption": "evmt_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 219：evmt_0202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evmt_0202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evmt_0202.jpg",
+   "asset_id": "evmt_0202",
+   "group_id": "evmt_0202",
+   "caption": "evmt_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 220：evmt_0203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-evmt_0203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/087-Angel Beats! First Beat/evmt_0203.jpg",
+   "asset_id": "evmt_0203",
+   "group_id": "evmt_0203",
+   "caption": "evmt_0203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "Angel Beats! -1st beat-"
+ "title": "Angel Beats! -1st beat-",
+ "cover": "data/cg_assets/087-Angel Beats! First Beat/cover.jpg"
 }

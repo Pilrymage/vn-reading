@@ -21,27 +21,33 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　第一章『空、太陽がふたつある』　34 幕 / 1719 段 / 48211 字"
+   "text": "第一部　第一章『空、太陽がふたつある』　34 幕 / 1719 段 / 48211 字",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1101/1102/1103/1104/1105/1106/1107/1108/1109/1110/1111/1112/1113/1114（14 幕）、本編 3111/3112/3113/3121/3122/3123/3131/3132/3133/3141/3142/3143/3161/3162/3163/3164/3171/3172/3173/3174（20 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1101/1102/1103/1104/1105/1106/1107/1108/1109/1110/1111/1112/1113/1114（14 幕）、本編 3111/3112/3113/3121/3122/3123/3131/3132/3133/3141/3142/3143/3161/3162/3163/3164/3171/3172/3173/3174（20 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0001.wcg，400×80 的图片）由前段第一幕 1101 调用；前段第一行实读：「──ああ。」　本章主要视角：ギー／キーア／サレム／アティ。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0001.wcg，400×80 的图片）由前段第一幕 1101 调用；前段第一行实读：「──ああ。」　本章主要视角：ギー／キーア／サレム／アティ。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（11xx）：14 幕 / 1500 段 / 41392 字　第一行实读：「──ああ。」"
+   "text": "【▸ 本篇（11xx）：14 幕 / 1500 段 / 41392 字　第一行实读：「──ああ。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1101 号脚本"
+   "text": "【第 1101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141,7 +147,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1102 号脚本"
+   "text": "【第 1102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -586,7 +593,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1103 号脚本"
+   "text": "【第 1103 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -891,7 +899,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1104 号脚本"
+   "text": "【第 1104 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1396,7 +1405,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1105 号脚本"
+   "text": "【第 1105 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1766,7 +1776,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1106 号脚本"
+   "text": "【第 1106 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2341,7 +2352,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1107 号脚本"
+   "text": "【第 1107 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2581,7 +2593,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1108 号脚本"
+   "text": "【第 1108 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3151,7 +3164,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1109 号脚本"
+   "text": "【第 1109 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3766,7 +3780,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1110 号脚本"
+   "text": "【第 1110 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4506,7 +4521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1111 号脚本"
+   "text": "【第 1111 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5241,7 +5257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1112 号脚本"
+   "text": "【第 1112 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6006,7 +6023,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1113 号脚本"
+   "text": "【第 1113 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7356,7 +7374,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1114 号脚本"
+   "text": "【第 1114 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7611,12 +7630,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3100 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 20 幕（3111–3174）每幕是一名角色的心声短章，共 219 段 / 6819 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3100 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 20 幕（3111–3174）每幕是一名角色的心声短章，共 219 段 / 6819 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3111 号脚本"
+   "text": "【第 3111 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7706,7 +7727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3112 号脚本"
+   "text": "【第 3112 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7756,7 +7778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3113 号脚本"
+   "text": "【第 3113 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7831,7 +7854,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3121 号脚本"
+   "text": "【第 3121 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7871,7 +7895,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3122 号脚本"
+   "text": "【第 3122 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7921,7 +7946,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3123 号脚本"
+   "text": "【第 3123 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7951,7 +7977,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3131 号脚本"
+   "text": "【第 3131 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8006,7 +8033,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3132 号脚本"
+   "text": "【第 3132 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8091,7 +8119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3133 号脚本"
+   "text": "【第 3133 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8141,7 +8170,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3141 号脚本"
+   "text": "【第 3141 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8186,7 +8216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3142 号脚本"
+   "text": "【第 3142 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8251,7 +8282,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3143 号脚本"
+   "text": "【第 3143 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8301,7 +8333,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3161 号脚本"
+   "text": "【第 3161 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8421,7 +8454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3162 号脚本"
+   "text": "【第 3162 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8486,7 +8520,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3163 号脚本"
+   "text": "【第 3163 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8536,7 +8571,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3164 号脚本"
+   "text": "【第 3164 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8586,7 +8622,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3171 号脚本"
+   "text": "【第 3171 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8636,7 +8673,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3172 号脚本"
+   "text": "【第 3172 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8696,7 +8734,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3173 号脚本"
+   "text": "【第 3173 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8766,7 +8805,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3174 号脚本"
+   "text": "【第 3174 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8809,29 +8849,47 @@
    "text": "大量の犠牲者を生み出した《教団》は、ストリートナイトによって壊滅させられ、ウェンディゴも姿を消したとされている。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　第二章『今、おとぎ話ひとつ』　23 幕 / 729 段 / 20916 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　第二章『今、おとぎ話ひとつ』　23 幕 / 729 段 / 20916 字」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　第二章『今、おとぎ話ひとつ』　23 幕 / 729 段 / 20916 字"
+   "text": "第二部　第二章『今、おとぎ話ひとつ』　23 幕 / 729 段 / 20916 字",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1201/1202/1203/1204/1205/1206（6 幕）、本編 3211/3212/3213/3221/3222/3223/3231/3232/3241/3242/3243/3261/3262/3263/3271/3272/3273（17 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1201/1202/1203/1204/1205/1206（6 幕）、本編 3211/3212/3213/3221/3222/3223/3231/3232/3241/3242/3243/3261/3262/3263/3271/3272/3273（17 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00035",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0002.wcg，400×80 的图片）由前段第一幕 1201 调用；前段第一行实读：「──都市摩天楼の朝。」　本章主要视角：ギー／キーア／イル／アティ。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0002.wcg，400×80 的图片）由前段第一幕 1201 调用；前段第一行实读：「──都市摩天楼の朝。」　本章主要视角：ギー／キーア／イル／アティ。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（12xx）：6 幕 / 548 段 / 16187 字　第一行实读：「──都市摩天楼の朝。」"
+   "text": "【▸ 本篇（12xx）：6 幕 / 548 段 / 16187 字　第一行实读：「──都市摩天楼の朝。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1201 号脚本"
+   "text": "【第 1201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9086,7 +9144,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1202 号脚本"
+   "text": "【第 1202 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9686,7 +9745,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1203 号脚本"
+   "text": "【第 1203 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9941,7 +10001,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1204 号脚本"
+   "text": "【第 1204 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10571,7 +10632,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1205 号脚本"
+   "text": "【第 1205 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11226,7 +11288,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1206 号脚本"
+   "text": "【第 1206 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11601,12 +11664,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3200 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 17 幕（3211–3273）每幕是一名角色的心声短章，共 181 段 / 4729 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3200 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 17 幕（3211–3273）每幕是一名角色的心声短章，共 181 段 / 4729 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3211 号脚本"
+   "text": "【第 3211 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11681,7 +11746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3212 号脚本"
+   "text": "【第 3212 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11736,7 +11802,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3213 号脚本"
+   "text": "【第 3213 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11801,7 +11868,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3221 号脚本"
+   "text": "【第 3221 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11846,7 +11914,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3222 号脚本"
+   "text": "【第 3222 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11916,7 +11985,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3223 号脚本"
+   "text": "【第 3223 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11976,7 +12046,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3231 号脚本"
+   "text": "【第 3231 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12021,7 +12092,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3232 号脚本"
+   "text": "【第 3232 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12076,7 +12148,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3241 号脚本"
+   "text": "【第 3241 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12136,7 +12209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3242 号脚本"
+   "text": "【第 3242 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12206,7 +12280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3243 号脚本"
+   "text": "【第 3243 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12256,7 +12331,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3261 号脚本"
+   "text": "【第 3261 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12321,7 +12397,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3262 号脚本"
+   "text": "【第 3262 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12351,7 +12428,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3263 号脚本"
+   "text": "【第 3263 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12411,7 +12489,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3271 号脚本"
+   "text": "【第 3271 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12471,7 +12550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3272 号脚本"
+   "text": "【第 3272 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12526,7 +12606,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3273 号脚本"
+   "text": "【第 3273 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12594,29 +12675,47 @@
    "text": "クリッターも人間も幻想生物も区別なく、心を貪り喰らうと。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　第三章『音、奏でればきっと』　29 幕 / 1704 段 / 43173 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　第三章『音、奏でればきっと』　29 幕 / 1704 段 / 43173 字」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　第三章『音、奏でればきっと』　29 幕 / 1704 段 / 43173 字"
+   "text": "第三部　第三章『音、奏でればきっと』　29 幕 / 1704 段 / 43173 字",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1301/1302/1303/1304/1305/1306/1307/1308/1309/1310/1311（11 幕）、本編 3311/3312/3313/3321/3322/3323/3331/3332/3333/3341/3342/3343/3361/3362/3363/3371/3372/3373（18 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1301/1302/1303/1304/1305/1306/1307/1308/1309/1310/1311（11 幕）、本編 3311/3312/3313/3321/3322/3323/3331/3332/3333/3341/3342/3343/3361/3362/3363/3371/3372/3373（18 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00058",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0003.wcg，400×80 的图片）由前段第一幕 1301 调用；前段第一行实读：「……わたしは音を奏でる。今日も。」　本章主要视角：ギー／キーア／ドロシー／ケルカン。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0003.wcg，400×80 的图片）由前段第一幕 1301 调用；前段第一行实读：「……わたしは音を奏でる。今日も。」　本章主要视角：ギー／キーア／ドロシー／ケルカン。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（13xx）：11 幕 / 1511 段 / 37881 字　第一行实读：「……わたしは音を奏でる。今日も。」"
+   "text": "【▸ 本篇（13xx）：11 幕 / 1511 段 / 37881 字　第一行实读：「……わたしは音を奏でる。今日も。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1301 号脚本"
+   "text": "【第 1301 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12791,7 +12890,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1302 号脚本"
+   "text": "【第 1302 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13626,7 +13726,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1303 号脚本"
+   "text": "【第 1303 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14431,7 +14532,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1304 号脚本"
+   "text": "【第 1304 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14936,7 +15038,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1305 号脚本"
+   "text": "【第 1305 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15461,7 +15564,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1306 号脚本"
+   "text": "【第 1306 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15976,7 +16080,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1307 号脚本"
+   "text": "【第 1307 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16721,7 +16826,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1308 号脚本"
+   "text": "【第 1308 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17056,7 +17162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1309 号脚本"
+   "text": "【第 1309 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18221,7 +18328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1310 号脚本"
+   "text": "【第 1310 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19621,7 +19729,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1311 号脚本"
+   "text": "【第 1311 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20226,12 +20335,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3300 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 18 幕（3311–3373）每幕是一名角色的心声短章，共 193 段 / 5292 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3300 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 18 幕（3311–3373）每幕是一名角色的心声短章，共 193 段 / 5292 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3311 号脚本"
+   "text": "【第 3311 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20311,7 +20422,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3312 号脚本"
+   "text": "【第 3312 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20391,7 +20503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3313 号脚本"
+   "text": "【第 3313 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20446,7 +20559,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3321 号脚本"
+   "text": "【第 3321 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20496,7 +20610,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3322 号脚本"
+   "text": "【第 3322 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20551,7 +20666,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3323 号脚本"
+   "text": "【第 3323 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20586,7 +20702,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3331 号脚本"
+   "text": "【第 3331 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20661,7 +20778,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3332 号脚本"
+   "text": "【第 3332 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20731,7 +20849,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3333 号脚本"
+   "text": "【第 3333 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20781,7 +20900,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3341 号脚本"
+   "text": "【第 3341 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20841,7 +20961,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3342 号脚本"
+   "text": "【第 3342 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20891,7 +21012,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3343 号脚本"
+   "text": "【第 3343 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20946,7 +21068,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3361 号脚本"
+   "text": "【第 3361 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20996,7 +21119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3362 号脚本"
+   "text": "【第 3362 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21071,7 +21195,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3363 号脚本"
+   "text": "【第 3363 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21111,7 +21236,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3371 号脚本"
+   "text": "【第 3371 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21161,7 +21287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3372 号脚本"
+   "text": "【第 3372 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21231,7 +21358,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3373 号脚本"
+   "text": "【第 3373 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21284,29 +21412,47 @@
    "text": "「諦めて、しまったの」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　第四章『鏡、何も映らなくても』　28 幕 / 1373 段 / 35231 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　第四章『鏡、何も映らなくても』　28 幕 / 1373 段 / 35231 字」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　第四章『鏡、何も映らなくても』　28 幕 / 1373 段 / 35231 字"
+   "text": "第四部　第四章『鏡、何も映らなくても』　28 幕 / 1373 段 / 35231 字",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1401/1402/1403/1404/1405/1406/1407/1408/1409/1410（10 幕）、本編 3411/3412/3413/3421/3422/3423/3431/3432/3441/3442/3443/3461/3462/3463/3464/3471/3472/3473（18 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1401/1402/1403/1404/1405/1406/1407/1408/1409/1410（10 幕）、本編 3411/3412/3413/3421/3422/3423/3431/3432/3441/3442/3443/3461/3462/3463/3464/3471/3472/3473（18 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00087",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0004.wcg，400×80 的图片）由前段第一幕 1401 调用；前段第一行实读：「──たゆたう海の中で私は漂う。」　本章主要视角：ギー／キーア／アティ／自動人形。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0004.wcg，400×80 的图片）由前段第一幕 1401 调用；前段第一行实读：「──たゆたう海の中で私は漂う。」　本章主要视角：ギー／キーア／アティ／自動人形。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（14xx）：10 幕 / 1186 段 / 29714 字　第一行实读：「──たゆたう海の中で私は漂う。」"
+   "text": "【▸ 本篇（14xx）：10 幕 / 1186 段 / 29714 字　第一行实读：「──たゆたう海の中で私は漂う。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1401 号脚本"
+   "text": "【第 1401 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21341,7 +21487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1402 号脚本"
+   "text": "【第 1402 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21966,7 +22113,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1403 号脚本"
+   "text": "【第 1403 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23141,7 +23289,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1404 号脚本"
+   "text": "【第 1404 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23356,7 +23505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1405 号脚本"
+   "text": "【第 1405 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24576,7 +24726,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1406 号脚本"
+   "text": "【第 1406 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25071,7 +25222,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1407 号脚本"
+   "text": "【第 1407 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25861,7 +26013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1408 号脚本"
+   "text": "【第 1408 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26286,7 +26439,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1409 号脚本"
+   "text": "【第 1409 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26501,7 +26655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1410 号脚本"
+   "text": "【第 1410 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27286,12 +27441,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3400 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 18 幕（3411–3473）每幕是一名角色的心声短章，共 187 段 / 5517 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3400 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 18 幕（3411–3473）每幕是一名角色的心声短章，共 187 段 / 5517 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3411 号脚本"
+   "text": "【第 3411 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27356,7 +27513,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3412 号脚本"
+   "text": "【第 3412 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27426,7 +27584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3413 号脚本"
+   "text": "【第 3413 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27466,7 +27625,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3421 号脚本"
+   "text": "【第 3421 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27501,7 +27661,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3422 号脚本"
+   "text": "【第 3422 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27536,7 +27697,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3423 号脚本"
+   "text": "【第 3423 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27566,7 +27728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3431 号脚本"
+   "text": "【第 3431 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27621,7 +27784,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3432 号脚本"
+   "text": "【第 3432 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27666,7 +27830,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3441 号脚本"
+   "text": "【第 3441 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27721,7 +27886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3442 号脚本"
+   "text": "【第 3442 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27801,7 +27967,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3443 号脚本"
+   "text": "【第 3443 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27846,7 +28013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3461 号脚本"
+   "text": "【第 3461 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27896,7 +28064,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3462 号脚本"
+   "text": "【第 3462 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28021,7 +28190,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3463 号脚本"
+   "text": "【第 3463 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28116,7 +28286,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3464 号脚本"
+   "text": "【第 3464 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28201,7 +28372,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3471 号脚本"
+   "text": "【第 3471 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28231,7 +28403,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3472 号脚本"
+   "text": "【第 3472 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28271,7 +28444,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3473 号脚本"
+   "text": "【第 3473 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28314,29 +28488,47 @@
    "text": "……そう。わかっていない。……まだ、誰も。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　第五章『今、あなたの涙はここに』　39 幕 / 2336 段 / 63885 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　第五章『今、あなたの涙はここに』　39 幕 / 2336 段 / 63885 字」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　第五章『今、あなたの涙はここに』　39 幕 / 2336 段 / 63885 字"
+   "text": "第五部　第五章『今、あなたの涙はここに』　39 幕 / 2336 段 / 63885 字",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1501/1502/1503/1504/1505/1506/1507/1508/1509/1510/1511/1512/1513/1514/1515/1516（16 幕）、本編 3511/3512/3513/3521/3522/3523/3531/3532/3533/3541/3542/3543/3551/3552/3561/3562/3563/3564/3571/3572/3573/3574/3575（23 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1501/1502/1503/1504/1505/1506/1507/1508/1509/1510/1511/1512/1513/1514/1515/1516（16 幕）、本編 3511/3512/3513/3521/3522/3523/3531/3532/3533/3541/3542/3543/3551/3552/3561/3562/3563/3564/3571/3572/3573/3574/3575（23 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00115",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0005.wcg，400×80 的图片）由前段第一幕 1501 调用；前段第一行实读：「──雨が降り注ぐ。」　本章主要视角：ギー／キーア／くろぎぬの子／アグネス＆フランシスカ。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0005.wcg，400×80 的图片）由前段第一幕 1501 调用；前段第一行实读：「──雨が降り注ぐ。」　本章主要视角：ギー／キーア／くろぎぬの子／アグネス＆フランシスカ。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（15xx）：16 幕 / 2105 段 / 57077 字　第一行实读：「──雨が降り注ぐ。」"
+   "text": "【▸ 本篇（15xx）：16 幕 / 2105 段 / 57077 字　第一行实读：「──雨が降り注ぐ。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1501 号脚本"
+   "text": "【第 1501 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28656,7 +28848,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1502 号脚本"
+   "text": "【第 1502 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30096,7 +30289,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1503 号脚本"
+   "text": "【第 1503 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30591,7 +30785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1504 号脚本"
+   "text": "【第 1504 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31206,7 +31401,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1505 号脚本"
+   "text": "【第 1505 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31526,7 +31722,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1506 号脚本"
+   "text": "【第 1506 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32496,7 +32693,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1507 号脚本"
+   "text": "【第 1507 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33441,7 +33639,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1508 号脚本"
+   "text": "【第 1508 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34741,7 +34940,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1509 号脚本"
+   "text": "【第 1509 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35226,7 +35426,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1510 号脚本"
+   "text": "【第 1510 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36236,7 +36437,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1511 号脚本"
+   "text": "【第 1511 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36386,7 +36588,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1512 号脚本"
+   "text": "【第 1512 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36636,7 +36839,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1513 号脚本"
+   "text": "【第 1513 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37311,7 +37515,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1514 号脚本"
+   "text": "【第 1514 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37911,7 +38116,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1515 号脚本"
+   "text": "【第 1515 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38361,7 +38567,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1516 号脚本"
+   "text": "【第 1516 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38941,12 +39148,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3500 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 23 幕（3511–3575）每幕是一名角色的心声短章，共 231 段 / 6808 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3500 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 23 幕（3511–3575）每幕是一名角色的心声短章，共 231 段 / 6808 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3511 号脚本"
+   "text": "【第 3511 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39006,7 +39215,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3512 号脚本"
+   "text": "【第 3512 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39076,7 +39286,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3513 号脚本"
+   "text": "【第 3513 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39136,7 +39347,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3521 号脚本"
+   "text": "【第 3521 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39196,7 +39408,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3522 号脚本"
+   "text": "【第 3522 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39246,7 +39459,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3523 号脚本"
+   "text": "【第 3523 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39276,7 +39490,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3531 号脚本"
+   "text": "【第 3531 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39331,7 +39546,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3532 号脚本"
+   "text": "【第 3532 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39396,7 +39612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3533 号脚本"
+   "text": "【第 3533 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39426,7 +39643,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3541 号脚本"
+   "text": "【第 3541 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39516,7 +39734,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3542 号脚本"
+   "text": "【第 3542 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39581,7 +39800,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3543 号脚本"
+   "text": "【第 3543 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39656,7 +39876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3551 号脚本"
+   "text": "【第 3551 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39721,7 +39942,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3552 号脚本"
+   "text": "【第 3552 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39781,7 +40003,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3561 号脚本"
+   "text": "【第 3561 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39846,7 +40069,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3562 号脚本"
+   "text": "【第 3562 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39886,7 +40110,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3563 号脚本"
+   "text": "【第 3563 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39931,7 +40156,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3564 号脚本"
+   "text": "【第 3564 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39981,7 +40207,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3571 号脚本"
+   "text": "【第 3571 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40041,7 +40268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3572 号脚本"
+   "text": "【第 3572 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40086,7 +40314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3573 号脚本"
+   "text": "【第 3573 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40151,7 +40380,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3574 号脚本"
+   "text": "【第 3574 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40186,7 +40416,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3575 号脚本"
+   "text": "【第 3575 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40214,29 +40445,47 @@
    "text": "──弱い個体であれば、の話だが。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　第六章『窓、雨の流れ落ちる夜に』　29 幕 / 1599 段 / 39318 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　第六章『窓、雨の流れ落ちる夜に』　29 幕 / 1599 段 / 39318 字」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　第六章『窓、雨の流れ落ちる夜に』　29 幕 / 1599 段 / 39318 字"
+   "text": "第六部　第六章『窓、雨の流れ落ちる夜に』　29 幕 / 1599 段 / 39318 字",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1601/1602/1603/1604/1605/1606/1607/1608/1609/1610/1611（11 幕）、本編 3611/3612/3613/3621/3622/3623/3631/3632/3633/3641/3642/3643/3661/3662/3663/3671/3672/3673（18 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1601/1602/1603/1604/1605/1606/1607/1608/1609/1610/1611（11 幕）、本編 3611/3612/3613/3621/3622/3623/3631/3632/3633/3641/3642/3643/3661/3662/3663/3671/3672/3673（18 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00154",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0006.wcg，400×80 的图片）由前段第一幕 1601 调用；前段第一行实读：「──薄暗い、雑踏街の違法娼館の一室で。──私は嗚咽する。」　本章主要视角：ギー／マグダル／少年／ケルカン。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0006.wcg，400×80 的图片）由前段第一幕 1601 调用；前段第一行实读：「──薄暗い、雑踏街の違法娼館の一室で。──私は嗚咽する。」　本章主要视角：ギー／マグダル／少年／ケルカン。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（16xx）：11 幕 / 1408 段 / 34038 字　第一行实读：「──薄暗い、雑踏街の違法娼館の一室で。──私は嗚咽する。」"
+   "text": "【▸ 本篇（16xx）：11 幕 / 1408 段 / 34038 字　第一行实读：「──薄暗い、雑踏街の違法娼館の一室で。──私は嗚咽する。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1601 号脚本"
+   "text": "【第 1601 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40536,7 +40785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1602 号脚本"
+   "text": "【第 1602 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41656,7 +41906,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1603 号脚本"
+   "text": "【第 1603 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42721,7 +42972,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1604 号脚本"
+   "text": "【第 1604 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43386,7 +43638,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1605 号脚本"
+   "text": "【第 1605 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44196,7 +44449,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1606 号脚本"
+   "text": "【第 1606 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44761,7 +45015,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1607 号脚本"
+   "text": "【第 1607 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45191,7 +45446,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1608 号脚本"
+   "text": "【第 1608 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45411,7 +45667,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1609 号脚本"
+   "text": "【第 1609 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46821,7 +47078,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1610 号脚本"
+   "text": "【第 1610 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47031,7 +47289,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1611 号脚本"
+   "text": "【第 1611 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47331,12 +47590,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3600 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 18 幕（3611–3673）每幕是一名角色的心声短章，共 191 段 / 5280 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3600 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 18 幕（3611–3673）每幕是一名角色的心声短章，共 191 段 / 5280 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3611 号脚本"
+   "text": "【第 3611 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47386,7 +47647,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3612 号脚本"
+   "text": "【第 3612 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47431,7 +47693,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3613 号脚本"
+   "text": "【第 3613 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47486,7 +47749,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3621 号脚本"
+   "text": "【第 3621 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47556,7 +47820,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3622 号脚本"
+   "text": "【第 3622 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47611,7 +47876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3623 号脚本"
+   "text": "【第 3623 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47701,7 +47967,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3631 号脚本"
+   "text": "【第 3631 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47751,7 +48018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3632 号脚本"
+   "text": "【第 3632 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47851,7 +48119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3633 号脚本"
+   "text": "【第 3633 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47896,7 +48165,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3641 号脚本"
+   "text": "【第 3641 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47956,7 +48226,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3642 号脚本"
+   "text": "【第 3642 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47996,7 +48267,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3643 号脚本"
+   "text": "【第 3643 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48041,7 +48313,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3661 号脚本"
+   "text": "【第 3661 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48091,7 +48364,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3662 号脚本"
+   "text": "【第 3662 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48161,7 +48435,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3663 号脚本"
+   "text": "【第 3663 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48241,7 +48516,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3671 号脚本"
+   "text": "【第 3671 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48306,7 +48582,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3672 号脚本"
+   "text": "【第 3672 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48351,7 +48628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3673 号脚本"
+   "text": "【第 3673 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48379,29 +48657,47 @@
    "text": "「それとも──」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　第七章『声、今は届かなくても』　29 幕 / 1306 段 / 33770 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　第七章『声、今は届かなくても』　29 幕 / 1306 段 / 33770 字」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　第七章『声、今は届かなくても』　29 幕 / 1306 段 / 33770 字"
+   "text": "第七部　第七章『声、今は届かなくても』　29 幕 / 1306 段 / 33770 字",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1701/1702/1703/1704/1705/1706/1707/1708（8 幕）、本編 3711/3712/3713/3721/3722/3723/3731/3732/3733/3741/3742/3743/3761/3762/3763/3764/3765/3771/3772/3773/3774（21 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1701/1702/1703/1704/1705/1706/1707/1708（8 幕）、本編 3711/3712/3713/3721/3722/3723/3731/3732/3733/3741/3742/3743/3761/3762/3763/3764/3765/3771/3772/3773/3774（21 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00183",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0007.wcg，400×80 的图片）由前段第一幕 1701 调用；前段第一行实读：「……あたしは誰にも弱みを見せない。」　本章主要视角：ギー／クルツ／サラ／ケルカン。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0007.wcg，400×80 的图片）由前段第一幕 1701 调用；前段第一行实读：「……あたしは誰にも弱みを見せない。」　本章主要视角：ギー／クルツ／サラ／ケルカン。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（17xx）：8 幕 / 1081 段 / 27948 字　第一行实读：「……あたしは誰にも弱みを見せない。」"
+   "text": "【▸ 本篇（17xx）：8 幕 / 1081 段 / 27948 字　第一行实读：「……あたしは誰にも弱みを見せない。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1701 号脚本"
+   "text": "【第 1701 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48491,7 +48787,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1702 号脚本"
+   "text": "【第 1702 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49366,7 +49663,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1703 号脚本"
+   "text": "【第 1703 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50036,7 +50334,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1704 号脚本"
+   "text": "【第 1704 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50981,7 +51280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1705 号脚本"
+   "text": "【第 1705 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51901,7 +52201,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1706 号脚本"
+   "text": "【第 1706 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52621,7 +52922,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1707 号脚本"
+   "text": "【第 1707 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53656,7 +53958,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1708 号脚本"
+   "text": "【第 1708 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53846,12 +54149,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3700 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 21 幕（3711–3774）每幕是一名角色的心声短章，共 225 段 / 5822 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3700 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 21 幕（3711–3774）每幕是一名角色的心声短章，共 225 段 / 5822 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3711 号脚本"
+   "text": "【第 3711 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53886,7 +54191,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3712 号脚本"
+   "text": "【第 3712 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53946,7 +54252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3713 号脚本"
+   "text": "【第 3713 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54016,7 +54323,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3721 号脚本"
+   "text": "【第 3721 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54071,7 +54379,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3722 号脚本"
+   "text": "【第 3722 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54121,7 +54430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3723 号脚本"
+   "text": "【第 3723 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54231,7 +54541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3731 号脚本"
+   "text": "【第 3731 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54311,7 +54622,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3732 号脚本"
+   "text": "【第 3732 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54371,7 +54683,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3733 号脚本"
+   "text": "【第 3733 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54476,7 +54789,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3741 号脚本"
+   "text": "【第 3741 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54521,7 +54835,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3742 号脚本"
+   "text": "【第 3742 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54601,7 +54916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3743 号脚本"
+   "text": "【第 3743 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54651,7 +54967,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3761 号脚本"
+   "text": "【第 3761 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54716,7 +55033,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3762 号脚本"
+   "text": "【第 3762 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54751,7 +55069,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3763 号脚本"
+   "text": "【第 3763 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54781,7 +55100,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3764 号脚本"
+   "text": "【第 3764 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54841,7 +55161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3765 号脚本"
+   "text": "【第 3765 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54876,7 +55197,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3771 号脚本"
+   "text": "【第 3771 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54956,7 +55278,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3772 号脚本"
+   "text": "【第 3772 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54996,7 +55319,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3773 号脚本"
+   "text": "【第 3773 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55046,7 +55370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3774 号脚本"
+   "text": "【第 3774 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55079,29 +55404,47 @@
    "text": "「……きみは、どうするの」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　第八章『死、幕間から声がする』　30 幕 / 1427 段 / 39278 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　第八章『死、幕間から声がする』　30 幕 / 1427 段 / 39278 字」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　第八章『死、幕間から声がする』　30 幕 / 1427 段 / 39278 字"
+   "text": "第八部　第八章『死、幕間から声がする』　30 幕 / 1427 段 / 39278 字",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1801/1802/1803/1804/1805/1806/1807/1808/1809/1810/1811/1812/1813（13 幕）、本編 3811/3812/3813/3821/3822/3823/3831/3832/3833/3861/3862/3863/3864/3871/3872/3873/3874（17 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1801/1802/1803/1804/1805/1806/1807/1808/1809/1810/1811/1812/1813（13 幕）、本編 3811/3812/3813/3821/3822/3823/3831/3832/3833/3861/3862/3863/3864/3871/3872/3873/3874（17 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00212",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0008.wcg，400×80 的图片）由前段第一幕 1801 调用；前段第一行实读：「──私は、いつも目で追っている。」　本章主要视角：ギー／ケルカン／ルアハ。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0008.wcg，400×80 的图片）由前段第一幕 1801 调用；前段第一行实读：「──私は、いつも目で追っている。」　本章主要视角：ギー／ケルカン／ルアハ。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（18xx）：13 幕 / 1285 段 / 35697 字　第一行实读：「──私は、いつも目で追っている。」"
+   "text": "【▸ 本篇（18xx）：13 幕 / 1285 段 / 35697 字　第一行实读：「──私は、いつも目で追っている。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1801 号脚本"
+   "text": "【第 1801 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55526,7 +55869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1802 号脚本"
+   "text": "【第 1802 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55926,7 +56270,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1803 号脚本"
+   "text": "【第 1803 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56421,7 +56766,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1804 号脚本"
+   "text": "【第 1804 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57071,7 +57417,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1805 号脚本"
+   "text": "【第 1805 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57591,7 +57938,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1806 号脚本"
+   "text": "【第 1806 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58006,7 +58354,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1807 号脚本"
+   "text": "【第 1807 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58576,7 +58925,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1808 号脚本"
+   "text": "【第 1808 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59016,7 +59366,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1809 号脚本"
+   "text": "【第 1809 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59906,7 +60257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1810 号脚本"
+   "text": "【第 1810 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60216,7 +60568,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1811 号脚本"
+   "text": "【第 1811 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60691,7 +61044,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1812 号脚本"
+   "text": "【第 1812 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61401,7 +61755,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1813 号脚本"
+   "text": "【第 1813 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61591,12 +61946,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3800 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 17 幕（3811–3874）每幕是一名角色的心声短章，共 142 段 / 3581 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3800 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 17 幕（3811–3874）每幕是一名角色的心声短章，共 142 段 / 3581 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3811 号脚本"
+   "text": "【第 3811 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61641,7 +61998,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3812 号脚本"
+   "text": "【第 3812 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61691,7 +62049,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3813 号脚本"
+   "text": "【第 3813 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61751,7 +62110,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3821 号脚本"
+   "text": "【第 3821 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61781,7 +62141,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3822 号脚本"
+   "text": "【第 3822 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61826,7 +62187,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3823 号脚本"
+   "text": "【第 3823 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61866,7 +62228,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3831 号脚本"
+   "text": "【第 3831 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61916,7 +62279,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3832 号脚本"
+   "text": "【第 3832 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61961,7 +62325,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3833 号脚本"
+   "text": "【第 3833 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62021,7 +62386,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3861 号脚本"
+   "text": "【第 3861 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62096,7 +62462,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3862 号脚本"
+   "text": "【第 3862 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62136,7 +62503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3863 号脚本"
+   "text": "【第 3863 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62171,7 +62539,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3864 号脚本"
+   "text": "【第 3864 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62226,7 +62595,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3871 号脚本"
+   "text": "【第 3871 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62271,7 +62641,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3872 号脚本"
+   "text": "【第 3872 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62331,7 +62702,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3873 号脚本"
+   "text": "【第 3873 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62351,7 +62723,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3874 号脚本"
+   "text": "【第 3874 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62389,29 +62762,47 @@
    "text": "記録を残した碩学は、それを知ることなく倒れた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　第九章『花、輝くものひとつ』　30 幕 / 949 段 / 24555 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　第九章『花、輝くものひとつ』　30 幕 / 949 段 / 24555 字」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　第九章『花、輝くものひとつ』　30 幕 / 949 段 / 24555 字"
+   "text": "第九部　第九章『花、輝くものひとつ』　30 幕 / 949 段 / 24555 字",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 1901/1902/1903/1904/1905/1906/1907（7 幕）、本編 3911/3912/3913/3921/3922/3923/3924/3931/3932/3933/3941/3942/3943/3951/3952/3953/3954/3961/3962/3963/3971/3972/3973（23 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 1901/1902/1903/1904/1905/1906/1907（7 幕）、本編 3911/3912/3913/3921/3922/3923/3924/3931/3932/3933/3941/3942/3943/3951/3952/3953/3954/3961/3962/3963/3971/3972/3973（23 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00242",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0009.wcg，400×80 的图片）由前段第一幕 1901 调用；前段第一行实读：「キーア：こんにちは、ミスター・マクドガル。ごきげんよう。」　本章主要视角：ギー／キーア／イル／レムル・レムル／アティ。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0009.wcg，400×80 的图片）由前段第一幕 1901 调用；前段第一行实读：「キーア：こんにちは、ミスター・マクドガル。ごきげんよう。」　本章主要视角：ギー／キーア／イル／レムル・レムル／アティ。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（19xx）：7 幕 / 730 段 / 18305 字　第一行实读：「キーア：こんにちは、ミスター・マクドガル。ごきげんよう。」"
+   "text": "【▸ 本篇（19xx）：7 幕 / 730 段 / 18305 字　第一行实读：「キーア：こんにちは、ミスター・マクドガル。ごきげんよう。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1901 号脚本"
+   "text": "【第 1901 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -63206,7 +63597,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1902 号脚本"
+   "text": "【第 1902 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63731,7 +64123,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1903 号脚本"
+   "text": "【第 1903 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64616,7 +65009,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1904 号脚本"
+   "text": "【第 1904 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64856,7 +65250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1905 号脚本"
+   "text": "【第 1905 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65711,7 +66106,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1906 号脚本"
+   "text": "【第 1906 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -65891,7 +66287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1907 号脚本"
+   "text": "【第 1907 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66096,12 +66493,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：3900 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 23 幕（3911–3973）每幕是一名角色的心声短章，共 219 段 / 6250 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：3900 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 23 幕（3911–3973）每幕是一名角色的心声短章，共 219 段 / 6250 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3911 号脚本"
+   "text": "【第 3911 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66156,7 +66555,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3912 号脚本"
+   "text": "【第 3912 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66226,7 +66626,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3913 号脚本"
+   "text": "【第 3913 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66286,7 +66687,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3921 号脚本"
+   "text": "【第 3921 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66341,7 +66743,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3922 号脚本"
+   "text": "【第 3922 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66396,7 +66799,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3923 号脚本"
+   "text": "【第 3923 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66446,7 +66850,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3924 号脚本"
+   "text": "【第 3924 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66481,7 +66886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3931 号脚本"
+   "text": "【第 3931 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66541,7 +66947,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3932 号脚本"
+   "text": "【第 3932 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66576,7 +66983,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3933 号脚本"
+   "text": "【第 3933 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66621,7 +67029,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3941 号脚本"
+   "text": "【第 3941 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66681,7 +67090,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3942 号脚本"
+   "text": "【第 3942 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66736,7 +67146,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3943 号脚本"
+   "text": "【第 3943 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66791,7 +67202,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3951 号脚本"
+   "text": "【第 3951 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66846,7 +67258,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3952 号脚本"
+   "text": "【第 3952 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66896,7 +67309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3953 号脚本"
+   "text": "【第 3953 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66931,7 +67345,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3954 号脚本"
+   "text": "【第 3954 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66981,7 +67396,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3961 号脚本"
+   "text": "【第 3961 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67031,7 +67447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3962 号脚本"
+   "text": "【第 3962 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67101,7 +67518,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3963 号脚本"
+   "text": "【第 3963 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67146,7 +67564,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3971 号脚本"
+   "text": "【第 3971 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67201,7 +67620,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3972 号脚本"
+   "text": "【第 3972 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67271,7 +67691,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3973 号脚本"
+   "text": "【第 3973 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67309,29 +67730,47 @@
    "text": "──大人たちは息を呑んだという。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　第十章『花、咲き誇るあの日を』　28 幕 / 1036 段 / 27066 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　第十章『花、咲き誇るあの日を』　28 幕 / 1036 段 / 27066 字」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　第十章『花、咲き誇るあの日を』　28 幕 / 1036 段 / 27066 字"
+   "text": "第十部　第十章『花、咲き誇るあの日を』　28 幕 / 1036 段 / 27066 字",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 2001/2002/2003/2004/2005/2006/2007/2008（8 幕）、本編 4011/4012/4013/4021/4022/4031/4032/4033/4041/4042/4043/4051/4052/4053/4061/4062/4063/4071/4072/4073（20 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 2001/2002/2003/2004/2005/2006/2007/2008（8 幕）、本編 4011/4012/4013/4021/4022/4031/4032/4033/4041/4042/4043/4051/4052/4053/4061/4062/4063/4071/4072/4073（20 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00272",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0010.wcg，400×80 的图片）由前段第一幕 2001 调用；前段第一行实读：「──過去の記憶。」　本章主要视角：ギー／ペトロヴナ／ケルカン／レムル・レムル。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0010.wcg，400×80 的图片）由前段第一幕 2001 调用；前段第一行实读：「──過去の記憶。」　本章主要视角：ギー／ペトロヴナ／ケルカン／レムル・レムル。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（20xx）：8 幕 / 846 段 / 21973 字　第一行实读：「──過去の記憶。」"
+   "text": "【▸ 本篇（20xx）：8 幕 / 846 段 / 21973 字　第一行实读：「──過去の記憶。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2001 号脚本"
+   "text": "【第 2001 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67426,7 +67865,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2002 号脚本"
+   "text": "【第 2002 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67896,7 +68336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2003 号脚本"
+   "text": "【第 2003 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68311,7 +68752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2004 号脚本"
+   "text": "【第 2004 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69016,7 +69458,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2005 号脚本"
+   "text": "【第 2005 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69931,7 +70374,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2006 号脚本"
+   "text": "【第 2006 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70076,7 +70520,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2007 号脚本"
+   "text": "【第 2007 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71331,7 +71776,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2008 号脚本"
+   "text": "【第 2008 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71601,12 +72047,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：4000 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 20 幕（4011–4073）每幕是一名角色的心声短章，共 190 段 / 5093 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：4000 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 20 幕（4011–4073）每幕是一名角色的心声短章，共 190 段 / 5093 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4011 号脚本"
+   "text": "【第 4011 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71656,7 +72104,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4012 号脚本"
+   "text": "【第 4012 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71736,7 +72185,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4013 号脚本"
+   "text": "【第 4013 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71796,7 +72246,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4021 号脚本"
+   "text": "【第 4021 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71846,7 +72297,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4022 号脚本"
+   "text": "【第 4022 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71871,7 +72323,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4031 号脚本"
+   "text": "【第 4031 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71911,7 +72364,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4032 号脚本"
+   "text": "【第 4032 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71981,7 +72435,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4033 号脚本"
+   "text": "【第 4033 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72066,7 +72521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4041 号脚本"
+   "text": "【第 4041 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72116,7 +72572,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4042 号脚本"
+   "text": "【第 4042 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72156,7 +72613,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4043 号脚本"
+   "text": "【第 4043 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72196,7 +72654,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4051 号脚本"
+   "text": "【第 4051 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72261,7 +72720,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4052 号脚本"
+   "text": "【第 4052 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72316,7 +72776,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4053 号脚本"
+   "text": "【第 4053 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72371,7 +72832,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4061 号脚本"
+   "text": "【第 4061 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72416,7 +72878,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4062 号脚本"
+   "text": "【第 4062 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72456,7 +72919,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4063 号脚本"
+   "text": "【第 4063 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72506,7 +72970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4071 号脚本"
+   "text": "【第 4071 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72556,7 +73021,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4072 号脚本"
+   "text": "【第 4072 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72596,7 +73062,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4073 号脚本"
+   "text": "【第 4073 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72654,29 +73121,47 @@
    "text": "──その頃にはまだ。──大公爵は、完全に狂ってはいなかった。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一部　第十一章『心、私の胸のどこに』　34 幕 / 1303 段 / 35864 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一部　第十一章『心、私の胸のどこに』　34 幕 / 1303 段 / 35864 字」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一部　第十一章『心、私の胸のどこに』　34 幕 / 1303 段 / 35864 字"
+   "text": "第十一部　第十一章『心、私の胸のどこに』　34 幕 / 1303 段 / 35864 字",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 2101/2102/2103/2104/2105/2106/2107/2108/2109/2110/2111/2112（12 幕）、本編 4111/4112/4113/4121/4122/4123/4131/4132/4133/4141/4142/4143/4151/4152/4153/4161/4162/4163/4164/4171/4172/4173（22 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 2101/2102/2103/2104/2105/2106/2107/2108/2109/2110/2111/2112（12 幕）、本編 4111/4112/4113/4121/4122/4123/4131/4132/4133/4141/4142/4143/4151/4152/4153/4161/4162/4163/4164/4171/4172/4173（22 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00300",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0011.wcg，400×80 的图片）由前段第一幕 2101 调用；前段第一行实读：「カチカチ。 カチカチ。 カチカチ。」　本章主要视角：ギー／レムル・レムル／アティ／ケルカン。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0011.wcg，400×80 的图片）由前段第一幕 2101 调用；前段第一行实读：「カチカチ。 カチカチ。 カチカチ。」　本章主要视角：ギー／レムル・レムル／アティ／ケルカン。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（21xx）：12 幕 / 1108 段 / 30884 字　第一行实读：「カチカチ。 カチカチ。 カチカチ。」"
+   "text": "【▸ 本篇（21xx）：12 幕 / 1108 段 / 30884 字　第一行实读：「カチカチ。 カチカチ。 カチカチ。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2101 号脚本"
+   "text": "【第 2101 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72986,7 +73471,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2102 号脚本"
+   "text": "【第 2102 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73241,7 +73727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2103 号脚本"
+   "text": "【第 2103 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73751,7 +74238,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2104 号脚本"
+   "text": "【第 2104 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74131,7 +74619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2105 号脚本"
+   "text": "【第 2105 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74321,7 +74810,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2106 号脚本"
+   "text": "【第 2106 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75481,7 +75971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2107 号脚本"
+   "text": "【第 2107 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75541,7 +76032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2108 号脚本"
+   "text": "【第 2108 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76521,7 +77013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2109 号脚本"
+   "text": "【第 2109 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76576,7 +77069,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2110 号脚本"
+   "text": "【第 2110 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76876,7 +77370,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2111 号脚本"
+   "text": "【第 2111 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77541,7 +78036,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2112 号脚本"
+   "text": "【第 2112 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78276,12 +78772,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：4100 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 22 幕（4111–4173）每幕是一名角色的心声短章，共 195 段 / 4980 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：4100 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 22 幕（4111–4173）每幕是一名角色的心声短章，共 195 段 / 4980 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4111 号脚本"
+   "text": "【第 4111 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78356,7 +78854,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4112 号脚本"
+   "text": "【第 4112 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78416,7 +78915,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4113 号脚本"
+   "text": "【第 4113 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78481,7 +78981,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4121 号脚本"
+   "text": "【第 4121 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78511,7 +79012,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4122 号脚本"
+   "text": "【第 4122 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78561,7 +79063,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4123 号脚本"
+   "text": "【第 4123 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78591,7 +79094,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4131 号脚本"
+   "text": "【第 4131 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78666,7 +79170,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4132 号脚本"
+   "text": "【第 4132 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78711,7 +79216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4133 号脚本"
+   "text": "【第 4133 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78751,7 +79257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4141 号脚本"
+   "text": "【第 4141 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78811,7 +79318,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4142 号脚本"
+   "text": "【第 4142 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78881,7 +79389,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4143 号脚本"
+   "text": "【第 4143 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78936,7 +79445,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4151 号脚本"
+   "text": "【第 4151 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78981,7 +79491,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4152 号脚本"
+   "text": "【第 4152 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79016,7 +79527,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4153 号脚本"
+   "text": "【第 4153 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -79056,7 +79568,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4161 号脚本"
+   "text": "【第 4161 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79106,7 +79619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4162 号脚本"
+   "text": "【第 4162 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79146,7 +79660,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4163 号脚本"
+   "text": "【第 4163 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79176,7 +79691,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4164 号脚本"
+   "text": "【第 4164 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79221,7 +79737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4171 号脚本"
+   "text": "【第 4171 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79266,7 +79783,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4172 号脚本"
+   "text": "【第 4172 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79311,7 +79829,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4173 号脚本"
+   "text": "【第 4173 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79364,29 +79883,47 @@
    "text": "人々は想いを失わない。枯れ果てたはずの涙を、流すことができる。たとえ、明日を夢見ることができなくとも。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二部　最終章『赫炎のインガノック』　37 幕 / 2271 段 / 59694 字」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二部　最終章『赫炎のインガノック』　37 幕 / 2271 段 / 59694 字」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二部　最終章『赫炎のインガノック』　37 幕 / 2271 段 / 59694 字"
+   "text": "第十二部　最終章『赫炎のインガノック』　37 幕 / 2271 段 / 59694 字",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本章的脚本：前段 2201/2202/2203/2204/2205/2206/2207/2208/2209/2210/2211/2212/2213/2214/2215/2216（16 幕）、本編 4211/4212/4213/4221/4222/4223/4231/4232/4233/4241/4242/4243/4251/4252/4253/4261/4262/4263/4271/4272/4273（21 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。"
+   "text": "【▸ 本章的脚本：前段 2201/2202/2203/2204/2205/2206/2207/2208/2209/2210/2211/2212/2213/2214/2215/2216（16 幕）、本編 4211/4212/4213/4221/4222/4223/4231/4232/4233/4241/4242/4243/4251/4252/4253/4261/4262/4263/4271/4272/4273（21 幕）。每幕标题沿用原书的「第 NNNN 号脚本」。】",
+   "anchor": "node-n_00334",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章首：本章的章节卡（grpo.xfl 的 0012.wcg，400×80 的图片）由前段第一幕 2201 调用；前段第一行实读：「──雨が降り注ぐ。」　本章主要视角：ギー／レムル・レムル／ルアハ／ケルカン。"
+   "text": "【▸ 章首：本章的章节卡（grpo.xfl 的 0012.wcg，400×80 的图片）由前段第一幕 2201 调用；前段第一行实读：「──雨が降り注ぐ。」　本章主要视角：ギー／レムル・レムル／ルアハ／ケルカン。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本篇（22xx）：16 幕 / 2056 段 / 54617 字　第一行实读：「──雨が降り注ぐ。」"
+   "text": "【▸ 本篇（22xx）：16 幕 / 2056 段 / 54617 字　第一行实读：「──雨が降り注ぐ。」】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2201 号脚本"
+   "text": "【第 2201 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79726,7 +80263,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2202 号脚本"
+   "text": "【第 2202 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79981,7 +80519,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2203 号脚本"
+   "text": "【第 2203 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80326,7 +80865,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2204 号脚本"
+   "text": "【第 2204 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82001,7 +82541,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2205 号脚本"
+   "text": "【第 2205 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82326,7 +82867,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2206 号脚本"
+   "text": "【第 2206 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83446,7 +83988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2207 号脚本"
+   "text": "【第 2207 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84251,7 +84794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2208 号脚本"
+   "text": "【第 2208 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84946,7 +85490,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2209 号脚本"
+   "text": "【第 2209 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85396,7 +85941,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2210 号脚本"
+   "text": "【第 2210 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85501,7 +86047,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2211 号脚本"
+   "text": "【第 2211 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85831,7 +86378,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2212 号脚本"
+   "text": "【第 2212 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87316,7 +87864,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2213 号脚本"
+   "text": "【第 2213 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87666,7 +88215,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2214 号脚本"
+   "text": "【第 2214 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88381,7 +88931,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2215 号脚本"
+   "text": "【第 2215 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89191,7 +89742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2216 号脚本"
+   "text": "【第 2216 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89746,12 +90298,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 章末・心の声（ＩＶ）：4200 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 21 幕（4211–4273）每幕是一名角色的心声短章，共 215 段 / 5077 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。"
+   "text": "【▸ 章末・心の声（ＩＶ）：4200 是「登场人物の心の声を聞く」的选择画面（12 张 grpo_iv 立绘，正文 0 字，原书里本来就没有它的文本）；随后的 21 幕（4211–4273）每幕是一名角色的心声短章，共 215 段 / 5077 字。30xx 里另有 3051–3062（12 名角色的心声语音脚本，无正文）与 3098（玩法说明，正文放在附録）；攻略里每章的 ■角色 选择步数与本块的幕数相差 0–2，因为同一幕可能在一次流程里被选到多次。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4211 号脚本"
+   "text": "【第 4211 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89841,7 +90395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4212 号脚本"
+   "text": "【第 4212 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89876,7 +90431,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4213 号脚本"
+   "text": "【第 4213 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89956,7 +90512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4221 号脚本"
+   "text": "【第 4221 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90001,7 +90558,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4222 号脚本"
+   "text": "【第 4222 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90041,7 +90599,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4223 号脚本"
+   "text": "【第 4223 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90091,7 +90650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4231 号脚本"
+   "text": "【第 4231 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90136,7 +90696,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4232 号脚本"
+   "text": "【第 4232 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90191,7 +90752,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4233 号脚本"
+   "text": "【第 4233 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90246,7 +90808,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4241 号脚本"
+   "text": "【第 4241 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90306,7 +90869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4242 号脚本"
+   "text": "【第 4242 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90361,7 +90925,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4243 号脚本"
+   "text": "【第 4243 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90426,7 +90991,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4251 号脚本"
+   "text": "【第 4251 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90481,7 +91047,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4252 号脚本"
+   "text": "【第 4252 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90531,7 +91098,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4253 号脚本"
+   "text": "【第 4253 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90566,7 +91134,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4261 号脚本"
+   "text": "【第 4261 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90641,7 +91210,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4262 号脚本"
+   "text": "【第 4262 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90701,7 +91271,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4263 号脚本"
+   "text": "【第 4263 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90731,7 +91302,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4271 号脚本"
+   "text": "【第 4271 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90811,7 +91383,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4272 号脚本"
+   "text": "【第 4272 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90846,7 +91419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4273 号脚本"
+   "text": "【第 4273 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90929,19 +91503,35 @@
    "text": "（西方碩学協会主宰トートが記す）"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附録　系统脚本・说话人・守恒」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附録　系统脚本・说话人・守恒」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附録　系统脚本・说话人・守恒"
+   "text": "附録　系统脚本・说话人・守恒",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 没有归章的 1 幕 / 14 段 / 559 字：第 3098 号脚本。这些是 30xx 段的心の声系统脚本（ＩＶ 立绘、语音、玩法说明），不属于任何一章，正文原样保留在这里。"
+   "text": "【▸ 没有归章的 1 幕 / 14 段 / 559 字：第 3098 号脚本。这些是 30xx 段的心の声系统脚本（ＩＶ 立绘、语音、玩法说明），不属于任何一章，正文原样保留在这里。】",
+   "anchor": "node-n_00371",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3098 号脚本"
+   "text": "【第 3098 号脚本】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91016,9 +91606,3377 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 编号规则（408 个 `.gsc` 全部实读确认）：四位数是 `[块][章][项]`。块 1/2 是「前段」（章首独白与场景），块 3/4 是「本編」；第 N 章 = 前段 `(10+N)xx` + 本編 `(30+N)xx`（第 12 章 = 22xx + 42xx）。30xx 的 3051–3062 是 12 名角色的心の声语音脚本（无正文），3098 是心の声玩法说明（有正文，见上），3099/3000 无正文。`grpo_top`/`grpo_bu`/`grpo_cu`/`grpo_ex`/`grpo_fc` 里是立绘与表情，`grpo.xfl` 里正好 12 张 400×80 的章节卡，与「全 12 章」一致。"
+   "text": "【▸ 编号规则（408 个 `.gsc` 全部实读确认）：四位数是 `[块][章][项]`。块 1/2 是「前段」（章首独白与场景），块 3/4 是「本編」；第 N 章 = 前段 `(10+N)xx` + 本編 `(30+N)xx`（第 12 章 = 22xx + 42xx）。30xx 的 3051–3062 是 12 名角色的心の声语音脚本（无正文），3098 是心の声玩法说明（有正文，见上），3099/3000 无正文。`grpo_top`/`grpo_bu`/`grpo_cu`/`grpo_ex`/`grpo_fc` 里是立绘与表情，`grpo.xfl` 里正好 12 张 400×80 的章节卡，与「全 12 章」一致。】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：0001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0001.jpg",
+   "asset_id": "0001",
+   "group_id": "0001",
+   "caption": "0001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：0002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0002.jpg",
+   "asset_id": "0002",
+   "group_id": "0002",
+   "caption": "0002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：0003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0003.jpg",
+   "asset_id": "0003",
+   "group_id": "0003",
+   "caption": "0003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：0004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0004.jpg",
+   "asset_id": "0004",
+   "group_id": "0004",
+   "caption": "0004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：0011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0011.jpg",
+   "asset_id": "0011",
+   "group_id": "0011",
+   "caption": "0011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：0012】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0012.jpg",
+   "asset_id": "0012",
+   "group_id": "0012",
+   "caption": "0012"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：0021】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0021.jpg",
+   "asset_id": "0021",
+   "group_id": "0021",
+   "caption": "0021"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：0022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0022.jpg",
+   "asset_id": "0022",
+   "group_id": "0022",
+   "caption": "0022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：0031】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0031",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0031.jpg",
+   "asset_id": "0031",
+   "group_id": "0031",
+   "caption": "0031"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：0032】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0032",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0032.jpg",
+   "asset_id": "0032",
+   "group_id": "0032",
+   "caption": "0032"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：0041】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0041",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0041.jpg",
+   "asset_id": "0041",
+   "group_id": "0041",
+   "caption": "0041"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：0042】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0042",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0042.jpg",
+   "asset_id": "0042",
+   "group_id": "0042",
+   "caption": "0042"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：0051】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0051",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0051.jpg",
+   "asset_id": "0051",
+   "group_id": "0051",
+   "caption": "0051"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：0052】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0052",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0052.jpg",
+   "asset_id": "0052",
+   "group_id": "0052",
+   "caption": "0052"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：0061】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0061",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0061.jpg",
+   "asset_id": "0061",
+   "group_id": "0061",
+   "caption": "0061"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：0071】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0071",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0071.jpg",
+   "asset_id": "0071",
+   "group_id": "0071",
+   "caption": "0071"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：0072】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0072",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0072.jpg",
+   "asset_id": "0072",
+   "group_id": "0072",
+   "caption": "0072"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：0081】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0081",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0081.jpg",
+   "asset_id": "0081",
+   "group_id": "0081",
+   "caption": "0081"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：0082】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0082",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0082.jpg",
+   "asset_id": "0082",
+   "group_id": "0082",
+   "caption": "0082"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：0091】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0091",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0091.jpg",
+   "asset_id": "0091",
+   "group_id": "0091",
+   "caption": "0091"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0101.jpg",
+   "asset_id": "0101",
+   "group_id": "0101",
+   "caption": "0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：0102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0102.jpg",
+   "asset_id": "0102",
+   "group_id": "0102",
+   "caption": "0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：0103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0103.jpg",
+   "asset_id": "0103",
+   "group_id": "0103",
+   "caption": "0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：0111】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0111",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0111.jpg",
+   "asset_id": "0111",
+   "group_id": "0111",
+   "caption": "0111"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：0112】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0112",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0112.jpg",
+   "asset_id": "0112",
+   "group_id": "0112",
+   "caption": "0112"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：0113】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0113",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0113.jpg",
+   "asset_id": "0113",
+   "group_id": "0113",
+   "caption": "0113"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：0121】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0121",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0121.jpg",
+   "asset_id": "0121",
+   "group_id": "0121",
+   "caption": "0121"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：0131】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0131",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0131.jpg",
+   "asset_id": "0131",
+   "group_id": "0131",
+   "caption": "0131"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：0132】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0132",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0132.jpg",
+   "asset_id": "0132",
+   "group_id": "0132",
+   "caption": "0132"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：0141】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0141",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0141.jpg",
+   "asset_id": "0141",
+   "group_id": "0141",
+   "caption": "0141"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：0142】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0142",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0142.jpg",
+   "asset_id": "0142",
+   "group_id": "0142",
+   "caption": "0142"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：0143】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0143",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0143.jpg",
+   "asset_id": "0143",
+   "group_id": "0143",
+   "caption": "0143"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：0151】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0151",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0151.jpg",
+   "asset_id": "0151",
+   "group_id": "0151",
+   "caption": "0151"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：0152】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0152",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0152.jpg",
+   "asset_id": "0152",
+   "group_id": "0152",
+   "caption": "0152"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：0161】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0161",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0161.jpg",
+   "asset_id": "0161",
+   "group_id": "0161",
+   "caption": "0161"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：0171】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0171",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0171.jpg",
+   "asset_id": "0171",
+   "group_id": "0171",
+   "caption": "0171"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：0172】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0172",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0172.jpg",
+   "asset_id": "0172",
+   "group_id": "0172",
+   "caption": "0172"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：0181】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0181",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0181.jpg",
+   "asset_id": "0181",
+   "group_id": "0181",
+   "caption": "0181"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：0182】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0182",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0182.jpg",
+   "asset_id": "0182",
+   "group_id": "0182",
+   "caption": "0182"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：0191】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0191",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0191.jpg",
+   "asset_id": "0191",
+   "group_id": "0191",
+   "caption": "0191"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：0192】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0192",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0192.jpg",
+   "asset_id": "0192",
+   "group_id": "0192",
+   "caption": "0192"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：0201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0201.jpg",
+   "asset_id": "0201",
+   "group_id": "0201",
+   "caption": "0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：0202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0202.jpg",
+   "asset_id": "0202",
+   "group_id": "0202",
+   "caption": "0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：0221】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0221",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0221.jpg",
+   "asset_id": "0221",
+   "group_id": "0221",
+   "caption": "0221"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：0222】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0222",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0222.jpg",
+   "asset_id": "0222",
+   "group_id": "0222",
+   "caption": "0222"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：0231】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0231",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0231.jpg",
+   "asset_id": "0231",
+   "group_id": "0231",
+   "caption": "0231"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：0241】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0241",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0241.jpg",
+   "asset_id": "0241",
+   "group_id": "0241",
+   "caption": "0241"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：0242】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0242",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0242.jpg",
+   "asset_id": "0242",
+   "group_id": "0242",
+   "caption": "0242"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：0251】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0251",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0251.jpg",
+   "asset_id": "0251",
+   "group_id": "0251",
+   "caption": "0251"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：0252】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0252",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0252.jpg",
+   "asset_id": "0252",
+   "group_id": "0252",
+   "caption": "0252"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：0253】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0253",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0253.jpg",
+   "asset_id": "0253",
+   "group_id": "0253",
+   "caption": "0253"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：0254】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0254",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0254.jpg",
+   "asset_id": "0254",
+   "group_id": "0254",
+   "caption": "0254"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：0261】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0261",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0261.jpg",
+   "asset_id": "0261",
+   "group_id": "0261",
+   "caption": "0261"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：0271】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0271",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0271.jpg",
+   "asset_id": "0271",
+   "group_id": "0271",
+   "caption": "0271"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：0281】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0281",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0281.jpg",
+   "asset_id": "0281",
+   "group_id": "0281",
+   "caption": "0281"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：0301】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0301",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0301.jpg",
+   "asset_id": "0301",
+   "group_id": "0301",
+   "caption": "0301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：0302】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0302",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0302.jpg",
+   "asset_id": "0302",
+   "group_id": "0302",
+   "caption": "0302"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：0311】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0311",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0311.jpg",
+   "asset_id": "0311",
+   "group_id": "0311",
+   "caption": "0311"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：0312】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0312",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0312.jpg",
+   "asset_id": "0312",
+   "group_id": "0312",
+   "caption": "0312"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：0321】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0321",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0321.jpg",
+   "asset_id": "0321",
+   "group_id": "0321",
+   "caption": "0321"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：0322】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0322",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0322.jpg",
+   "asset_id": "0322",
+   "group_id": "0322",
+   "caption": "0322"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：0331】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0331",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0331.jpg",
+   "asset_id": "0331",
+   "group_id": "0331",
+   "caption": "0331"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：0332】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0332",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0332.jpg",
+   "asset_id": "0332",
+   "group_id": "0332",
+   "caption": "0332"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：0341】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0341",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0341.jpg",
+   "asset_id": "0341",
+   "group_id": "0341",
+   "caption": "0341"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：0342】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0342",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0342.jpg",
+   "asset_id": "0342",
+   "group_id": "0342",
+   "caption": "0342"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：0351】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0351",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0351.jpg",
+   "asset_id": "0351",
+   "group_id": "0351",
+   "caption": "0351"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：0352】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0352",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0352.jpg",
+   "asset_id": "0352",
+   "group_id": "0352",
+   "caption": "0352"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：0353】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0353",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0353.jpg",
+   "asset_id": "0353",
+   "group_id": "0353",
+   "caption": "0353"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：0361】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0361",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0361.jpg",
+   "asset_id": "0361",
+   "group_id": "0361",
+   "caption": "0361"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：0362】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0362",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0362.jpg",
+   "asset_id": "0362",
+   "group_id": "0362",
+   "caption": "0362"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：0371】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0371",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0371.jpg",
+   "asset_id": "0371",
+   "group_id": "0371",
+   "caption": "0371"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：0372】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0372",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0372.jpg",
+   "asset_id": "0372",
+   "group_id": "0372",
+   "caption": "0372"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：0381】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0381",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0381.jpg",
+   "asset_id": "0381",
+   "group_id": "0381",
+   "caption": "0381"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：0382】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0382",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0382.jpg",
+   "asset_id": "0382",
+   "group_id": "0382",
+   "caption": "0382"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：0391】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0391",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0391.jpg",
+   "asset_id": "0391",
+   "group_id": "0391",
+   "caption": "0391"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：0392】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0392",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0392.jpg",
+   "asset_id": "0392",
+   "group_id": "0392",
+   "caption": "0392"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：0401】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0401",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0401.jpg",
+   "asset_id": "0401",
+   "group_id": "0401",
+   "caption": "0401"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：0402】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0402",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0402.jpg",
+   "asset_id": "0402",
+   "group_id": "0402",
+   "caption": "0402"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：0411】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0411",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0411.jpg",
+   "asset_id": "0411",
+   "group_id": "0411",
+   "caption": "0411"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：0412】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0412",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0412.jpg",
+   "asset_id": "0412",
+   "group_id": "0412",
+   "caption": "0412"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：0413】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0413",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0413.jpg",
+   "asset_id": "0413",
+   "group_id": "0413",
+   "caption": "0413"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：0421】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0421",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0421.jpg",
+   "asset_id": "0421",
+   "group_id": "0421",
+   "caption": "0421"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：0431】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0431",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0431.jpg",
+   "asset_id": "0431",
+   "group_id": "0431",
+   "caption": "0431"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：0432】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0432",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0432.jpg",
+   "asset_id": "0432",
+   "group_id": "0432",
+   "caption": "0432"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：0433】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0433",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0433.jpg",
+   "asset_id": "0433",
+   "group_id": "0433",
+   "caption": "0433"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：0434】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0434",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0434.jpg",
+   "asset_id": "0434",
+   "group_id": "0434",
+   "caption": "0434"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：0441】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0441",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0441.jpg",
+   "asset_id": "0441",
+   "group_id": "0441",
+   "caption": "0441"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：0442】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0442",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0442.jpg",
+   "asset_id": "0442",
+   "group_id": "0442",
+   "caption": "0442"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：0443】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0443",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0443.jpg",
+   "asset_id": "0443",
+   "group_id": "0443",
+   "caption": "0443"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：0451】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0451",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0451.jpg",
+   "asset_id": "0451",
+   "group_id": "0451",
+   "caption": "0451"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：0801】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0801",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0801.jpg",
+   "asset_id": "0801",
+   "group_id": "0801",
+   "caption": "0801"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：0802】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0802",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0802.jpg",
+   "asset_id": "0802",
+   "group_id": "0802",
+   "caption": "0802"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：0803】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0803",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0803.jpg",
+   "asset_id": "0803",
+   "group_id": "0803",
+   "caption": "0803"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：0804】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0804",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0804.jpg",
+   "asset_id": "0804",
+   "group_id": "0804",
+   "caption": "0804"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：0805】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0805",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0805.jpg",
+   "asset_id": "0805",
+   "group_id": "0805",
+   "caption": "0805"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：0806】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0806",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0806.jpg",
+   "asset_id": "0806",
+   "group_id": "0806",
+   "caption": "0806"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：0807】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0807",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0807.jpg",
+   "asset_id": "0807",
+   "group_id": "0807",
+   "caption": "0807"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：0808】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0808",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0808.jpg",
+   "asset_id": "0808",
+   "group_id": "0808",
+   "caption": "0808"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：0809】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0809",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0809.jpg",
+   "asset_id": "0809",
+   "group_id": "0809",
+   "caption": "0809"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：0810】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0810",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0810.jpg",
+   "asset_id": "0810",
+   "group_id": "0810",
+   "caption": "0810"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：0811】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0811",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0811.jpg",
+   "asset_id": "0811",
+   "group_id": "0811",
+   "caption": "0811"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：0813】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0813",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0813.jpg",
+   "asset_id": "0813",
+   "group_id": "0813",
+   "caption": "0813"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：0814】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0814",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0814.jpg",
+   "asset_id": "0814",
+   "group_id": "0814",
+   "caption": "0814"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：0815】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0815",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0815.jpg",
+   "asset_id": "0815",
+   "group_id": "0815",
+   "caption": "0815"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：0816】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0816",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0816.jpg",
+   "asset_id": "0816",
+   "group_id": "0816",
+   "caption": "0816"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：0817】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0817",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0817.jpg",
+   "asset_id": "0817",
+   "group_id": "0817",
+   "caption": "0817"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：0818】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0818",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0818.jpg",
+   "asset_id": "0818",
+   "group_id": "0818",
+   "caption": "0818"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：0819】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0819",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0819.jpg",
+   "asset_id": "0819",
+   "group_id": "0819",
+   "caption": "0819"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：0820】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0820",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0820.jpg",
+   "asset_id": "0820",
+   "group_id": "0820",
+   "caption": "0820"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：0901】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0901",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0901.jpg",
+   "asset_id": "0901",
+   "group_id": "0901",
+   "caption": "0901"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：0902】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0902",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0902.jpg",
+   "asset_id": "0902",
+   "group_id": "0902",
+   "caption": "0902"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：0903】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0903",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0903.jpg",
+   "asset_id": "0903",
+   "group_id": "0903",
+   "caption": "0903"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：0904】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0904",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0904.jpg",
+   "asset_id": "0904",
+   "group_id": "0904",
+   "caption": "0904"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：0906】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-0906",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/0906.jpg",
+   "asset_id": "0906",
+   "group_id": "0906",
+   "caption": "0906"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：1001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1001.jpg",
+   "asset_id": "1001",
+   "group_id": "1001",
+   "caption": "1001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：1002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1002.jpg",
+   "asset_id": "1002",
+   "group_id": "1002",
+   "caption": "1002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：1003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1003.jpg",
+   "asset_id": "1003",
+   "group_id": "1003",
+   "caption": "1003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：1011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1011.jpg",
+   "asset_id": "1011",
+   "group_id": "1011",
+   "caption": "1011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：1012】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1012.jpg",
+   "asset_id": "1012",
+   "group_id": "1012",
+   "caption": "1012"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：1013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1013.jpg",
+   "asset_id": "1013",
+   "group_id": "1013",
+   "caption": "1013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：1021】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1021.jpg",
+   "asset_id": "1021",
+   "group_id": "1021",
+   "caption": "1021"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：1022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1022.jpg",
+   "asset_id": "1022",
+   "group_id": "1022",
+   "caption": "1022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：1023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1023.jpg",
+   "asset_id": "1023",
+   "group_id": "1023",
+   "caption": "1023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：1031】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1031",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1031.jpg",
+   "asset_id": "1031",
+   "group_id": "1031",
+   "caption": "1031"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：1032】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1032",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1032.jpg",
+   "asset_id": "1032",
+   "group_id": "1032",
+   "caption": "1032"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：1033】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1033",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1033.jpg",
+   "asset_id": "1033",
+   "group_id": "1033",
+   "caption": "1033"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：1041】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1041",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1041.jpg",
+   "asset_id": "1041",
+   "group_id": "1041",
+   "caption": "1041"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：1051】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1051",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1051.jpg",
+   "asset_id": "1051",
+   "group_id": "1051",
+   "caption": "1051"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：1052】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1052",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1052.jpg",
+   "asset_id": "1052",
+   "group_id": "1052",
+   "caption": "1052"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：1053】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1053",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1053.jpg",
+   "asset_id": "1053",
+   "group_id": "1053",
+   "caption": "1053"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：1054】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1054",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1054.jpg",
+   "asset_id": "1054",
+   "group_id": "1054",
+   "caption": "1054"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：1061】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1061",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1061.jpg",
+   "asset_id": "1061",
+   "group_id": "1061",
+   "caption": "1061"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：1062】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1062",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1062.jpg",
+   "asset_id": "1062",
+   "group_id": "1062",
+   "caption": "1062"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：1063】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1063",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1063.jpg",
+   "asset_id": "1063",
+   "group_id": "1063",
+   "caption": "1063"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：1071】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1071",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1071.jpg",
+   "asset_id": "1071",
+   "group_id": "1071",
+   "caption": "1071"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：1072】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1072",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1072.jpg",
+   "asset_id": "1072",
+   "group_id": "1072",
+   "caption": "1072"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：1073】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1073",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1073.jpg",
+   "asset_id": "1073",
+   "group_id": "1073",
+   "caption": "1073"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：1081】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1081",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1081.jpg",
+   "asset_id": "1081",
+   "group_id": "1081",
+   "caption": "1081"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：1082】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1082",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1082.jpg",
+   "asset_id": "1082",
+   "group_id": "1082",
+   "caption": "1082"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：1091】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1091",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1091.jpg",
+   "asset_id": "1091",
+   "group_id": "1091",
+   "caption": "1091"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：1101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1101.jpg",
+   "asset_id": "1101",
+   "group_id": "1101",
+   "caption": "1101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：1111】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1111",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1111.jpg",
+   "asset_id": "1111",
+   "group_id": "1111",
+   "caption": "1111"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：1121】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1121",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1121.jpg",
+   "asset_id": "1121",
+   "group_id": "1121",
+   "caption": "1121"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：1131】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1131",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1131.jpg",
+   "asset_id": "1131",
+   "group_id": "1131",
+   "caption": "1131"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：1141】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1141",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/1141.jpg",
+   "asset_id": "1141",
+   "group_id": "1141",
+   "caption": "1141"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：9000】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-9000",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/9000.jpg",
+   "asset_id": "9000",
+   "group_id": "9000",
+   "caption": "9000"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：9001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-9001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/9001.jpg",
+   "asset_id": "9001",
+   "group_id": "9001",
+   "caption": "9001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：9002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-9002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/9002.jpg",
+   "asset_id": "9002",
+   "group_id": "9002",
+   "caption": "9002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：9003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-9003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/9003.jpg",
+   "asset_id": "9003",
+   "group_id": "9003",
+   "caption": "9003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：9900】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-9900",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/039-Sekien no Inganock/9900.jpg",
+   "asset_id": "9900",
+   "group_id": "9900",
+   "caption": "9900"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "赫炎的印加诺克（十二章合订本・说话人已还原真名）"
+ "title": "赫炎的印加诺克（十二章合订本・说话人已还原真名）",
+ "cover": "data/cg_assets/039-Sekien no Inganock/cover.jpg"
 }

@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第1部　R1 组（脚本 R1_*）"
+   "text": "第1部　R1 组（脚本 R1_*）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH00　（label R1_MYTH00_top）87 段 1,738 字　起：打开窗户， 光芒射入昏暗的房间。"
+   "text": "【R1_MYTH00　（label R1_MYTH00_top）87 段 1,738 字　起：打开窗户， 光芒射入昏暗的房间。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -471,7 +474,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH00_2　（label R1_MYTH00_2_top）6 段 113 字　起：早晨。准时起床。 整理好穿着上学"
+   "text": "【R1_MYTH00_2　（label R1_MYTH00_2_top）6 段 113 字　起：早晨。准时起床。 整理好穿着上学】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -511,7 +515,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH00_3　（label R1_MYTH00_3_top）96 段 1,525 字　起：「……！」"
+   "text": "【R1_MYTH00_3　（label R1_MYTH00_3_top）96 段 1,525 字　起：「……！」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1001,7 +1006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH00_s1　（label R1_MYTH00_s1_top）6 段 89 字　起：暂时停住脚步， 眺望交叉路口的另"
+   "text": "【R1_MYTH00_s1　（label R1_MYTH00_s1_top）6 段 89 字　起：暂时停住脚步， 眺望交叉路口的另】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1041,7 +1047,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH00_s2　（label R1_MYTH00_s2）1 段 12 字　起：我和往常一样走向自己家。"
+   "text": "【R1_MYTH00_s2　（label R1_MYTH00_s2）1 段 12 字　起：我和往常一样走向自己家。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1056,7 +1063,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH00_s3　（label R1_MYTH00_s3）4 段 63 字　起：我怀着小小的希望看着交叉路的另一"
+   "text": "【R1_MYTH00_s3　（label R1_MYTH00_s3）4 段 63 字　起：我怀着小小的希望看着交叉路的另一】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1086,7 +1094,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH00_s4　（label R1_MYTH00_s4_top）32 段 511 字　起：没必要绕道。"
+   "text": "【R1_MYTH00_s4　（label R1_MYTH00_s4_top）32 段 511 字　起：没必要绕道。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1256,7 +1265,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH01　（label R1_MYTH01_top）397 段 5,730 字　起：周围一片漆黑。 因为实在是太暗了"
+   "text": "【R1_MYTH01　（label R1_MYTH01_top）397 段 5,730 字　起：周围一片漆黑。 因为实在是太暗了】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3251,7 +3261,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH02　（label R1_MYTH02_top）642 段 9,770 字　起：…陌生的拟声擦过耳边。"
+   "text": "【R1_MYTH02　（label R1_MYTH02_top）642 段 9,770 字　起：…陌生的拟声擦过耳边。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6471,7 +6482,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH03　（label R1_MYTH03_top）628 段 9,767 字　起：「早上好」"
+   "text": "【R1_MYTH03　（label R1_MYTH03_top）628 段 9,767 字　起：「早上好」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9621,7 +9633,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH04　（label R1_MYTH04_top）428 段 6,750 字　起：鸟叫声。…到早上了。"
+   "text": "【R1_MYTH04　（label R1_MYTH04_top）428 段 6,750 字　起：鸟叫声。…到早上了。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11771,7 +11784,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH05　（label R1_MYTH05_top）341 段 4,898 字　起：「我起来了」"
+   "text": "【R1_MYTH05　（label R1_MYTH05_top）341 段 4,898 字　起：「我起来了」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13486,7 +13500,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH06　（label R1_MYTH06_top）637 段 9,178 字　起：「早上好」"
+   "text": "【R1_MYTH06　（label R1_MYTH06_top）637 段 9,178 字　起：「早上好」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16681,7 +16696,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH07　（label R1_MYTH07_top）104 段 1,680 字　起：『住手！！！！！！』"
+   "text": "【R1_MYTH07　（label R1_MYTH07_top）104 段 1,680 字　起：『住手！！！！！！』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17211,7 +17227,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH07_s　（label R1_MYTH07_s_top）601 段 8,675 字　起：「为什么！！」"
+   "text": "【R1_MYTH07_s　（label R1_MYTH07_s_top）601 段 8,675 字　起：「为什么！！」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20226,7 +20243,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH08　（label R1_MYTH08_top）298 段 5,666 字　起：「早、早上好」"
+   "text": "【R1_MYTH08　（label R1_MYTH08_top）298 段 5,666 字　起：「早、早上好」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21726,7 +21744,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH09　（label R1_MYTH09_top）243 段 4,372 字　起：今天依旧瞒着梓门来到草原。"
+   "text": "【R1_MYTH09　（label R1_MYTH09_top）243 段 4,372 字　起：今天依旧瞒着梓门来到草原。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22951,7 +22970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH10　（label R1_MYTH10_top）456 段 6,609 字　起：「……」"
+   "text": "【R1_MYTH10　（label R1_MYTH10_top）456 段 6,609 字　起：「……」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25241,7 +25261,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH11　（label R1_MYTH11_top）345 段 3,669 字　起：「呼哇」"
+   "text": "【R1_MYTH11　（label R1_MYTH11_top）345 段 3,669 字　起：「呼哇」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26976,7 +26997,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH12　（label R1_MYTH12_top）277 段 3,144 字　起：「命人啊？你记得吗？」"
+   "text": "【R1_MYTH12　（label R1_MYTH12_top）277 段 3,144 字　起：「命人啊？你记得吗？」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -28371,7 +28393,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH13　（label R1_MYTH13_top）159 段 1,704 字　起：「呼啊啊」"
+   "text": "【R1_MYTH13　（label R1_MYTH13_top）159 段 1,704 字　起：「呼啊啊」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29176,7 +29199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH14　（label R1_MYTH14_top）96 段 918 字　起：「早上好」"
+   "text": "【R1_MYTH14　（label R1_MYTH14_top）96 段 918 字　起：「早上好」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29666,7 +29690,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH15　（label R1_MYTH15_top）754 段 12,418 字　起：「哦，早上好」"
+   "text": "【R1_MYTH15　（label R1_MYTH15_top）754 段 12,418 字　起：「哦，早上好」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33446,7 +33471,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH16　（label R1_MYTH16_top）465 段 6,211 字　起：「早上好」"
+   "text": "【R1_MYTH16　（label R1_MYTH16_top）465 段 6,211 字　起：「早上好」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35781,7 +35807,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH17　（label R1_MYTH17_top）375 段 5,652 字　起：空白。 这是我的一切。"
+   "text": "【R1_MYTH17　（label R1_MYTH17_top）375 段 5,652 字　起：空白。 这是我的一切。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -37666,7 +37693,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH18　（label R1_MYTH18_top）347 段 4,924 字　起：「久等了～」"
+   "text": "【R1_MYTH18　（label R1_MYTH18_top）347 段 4,924 字　起：「久等了～」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39411,7 +39439,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH19　（label R1_MYTH19_top）251 段 3,038 字　起：思考发生交错。 也可以说是困惑。"
+   "text": "【R1_MYTH19　（label R1_MYTH19_top）251 段 3,038 字　起：思考发生交错。 也可以说是困惑。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40676,7 +40705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_MYTH20　（label R1_MYTH20_top）56 段 829 字　起：「今天也很漂亮啊」"
+   "text": "【R1_MYTH20　（label R1_MYTH20_top）56 段 829 字　起：「今天也很漂亮啊」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40966,7 +40996,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA00　（label R1_ASGA00_top）5 段 232 字　起：我身处于漆黑，深邃的黑暗。"
+   "text": "【R1_ASGA00　（label R1_ASGA00_top）5 段 232 字　起：我身处于漆黑，深邃的黑暗。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41001,7 +41032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA01　（label R1_ASGA01_top）31 段 1,119 字　起：我住在大房子里。 　和最喜欢的妈"
+   "text": "【R1_ASGA01　（label R1_ASGA01_top）31 段 1,119 字　起：我住在大房子里。 　和最喜欢的妈】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41166,7 +41198,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA02　（label R1_ASGA02_top）48 段 1,591 字　起：看着从肩膀上垂下的血管。 　一根"
+   "text": "【R1_ASGA02　（label R1_ASGA02_top）48 段 1,591 字　起：看着从肩膀上垂下的血管。 　一根】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41416,7 +41449,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA03　（label R1_ASGA03_top）23 段 1,687 字　起：攀爬。 　爬行。 　行凶。 　凶"
+   "text": "【R1_ASGA03　（label R1_ASGA03_top）23 段 1,687 字　起：攀爬。 　爬行。 　行凶。 　凶】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41541,7 +41575,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA04　（label R1_ASGA04_top）43 段 2,452 字　起：吃完晚饭的我。"
+   "text": "【R1_ASGA04　（label R1_ASGA04_top）43 段 2,452 字　起：吃完晚饭的我。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41766,7 +41801,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA05　（label R1_ASGA05_top）29 段 1,968 字　起：我追赶着『黑色』前进。 　是什么"
+   "text": "【R1_ASGA05　（label R1_ASGA05_top）29 段 1,968 字　起：我追赶着『黑色』前进。 　是什么】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41921,7 +41957,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA06　（label R1_ASGA06_top）64 段 3,251 字　起：愉快的气氛瞬间消失了。"
+   "text": "【R1_ASGA06　（label R1_ASGA06_top）64 段 3,251 字　起：愉快的气氛瞬间消失了。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42251,7 +42288,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA07　（label R1_ASGA07_top）22 段 1,430 字　起：「啊………唉？」  　不知何时之"
+   "text": "【R1_ASGA07　（label R1_ASGA07_top）22 段 1,430 字　起：「啊………唉？」  　不知何时之】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42371,7 +42409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA08　（label R1_ASGA08_top）33 段 2,099 字　起：我开始在这个家里生活。 　在众人"
+   "text": "【R1_ASGA08　（label R1_ASGA08_top）33 段 2,099 字　起：我开始在这个家里生活。 　在众人】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42546,7 +42585,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA09　（label R1_ASGA09_top）17 段 1,367 字　起：「喂……我说你」 「嗯」  　自"
+   "text": "【R1_ASGA09　（label R1_ASGA09_top）17 段 1,367 字　起：「喂……我说你」 「嗯」  　自】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42641,7 +42681,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA10　（label R1_ASGA10_top）21 段 1,264 字　起：「请告诉我名字」  　我对洛奇的"
+   "text": "【R1_ASGA10　（label R1_ASGA10_top）21 段 1,264 字　起：「请告诉我名字」  　我对洛奇的】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42756,7 +42797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R1_ASGA12　（label R1_ASGA12_top）16 段 822 字　起：「我还真是被瞧扁了」"
+   "text": "【R1_ASGA12　（label R1_ASGA12_top）16 段 822 字　起：「我还真是被瞧扁了」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42844,14 +42886,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第2部　R2 组（脚本 R2_*，MYTH_a/b 主线 + ASGA/SIGN 支线）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第2部　R2 组（脚本 R2_*，MYTH_a/b 主线 + ASGA/SIGN 支线）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第2部　R2 组（脚本 R2_*，MYTH_a/b 主线 + ASGA/SIGN 支线）"
+   "text": "第2部　R2 组（脚本 R2_*，MYTH_a/b 主线 + ASGA/SIGN 支线）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH00　（label R2_MYTH00_top）75 段 1,092 字　起：打开窗户，光芒射入昏暗的房间。"
+   "text": "【R2_MYTH00　（label R2_MYTH00_top）75 段 1,092 字　起：打开窗户，光芒射入昏暗的房间。】",
+   "anchor": "node-n_00042",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43236,7 +43293,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH00_2　（label R2_MYTH00_2_top）6 段 78 字　起：早晨。 准时起床。 和往常一样整"
+   "text": "【R2_MYTH00_2　（label R2_MYTH00_2_top）6 段 78 字　起：早晨。 准时起床。 和往常一样整】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43276,7 +43334,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH00_2_s1　（label R2_MYTH00_2_s1）3 段 57 字　起：怀着小小的希望看着交叉路的另一边"
+   "text": "【R2_MYTH00_2_s1　（label R2_MYTH00_2_s1）3 段 57 字　起：怀着小小的希望看着交叉路的另一边】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43301,7 +43360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH00_2_s2　（label R2_MYTH00_2_s2）33 段 507 字　起：没有必要绕道。"
+   "text": "【R2_MYTH00_2_s2　（label R2_MYTH00_2_s2）33 段 507 字　起：没有必要绕道。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43476,7 +43536,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH00_3　（label R2_MYTH00_3_top）148 段 1,843 字　起：「……！」"
+   "text": "【R2_MYTH00_3　（label R2_MYTH00_3_top）148 段 1,843 字　起：「……！」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44226,7 +44287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH00_s1　（label R2_MYTH00_s1_top）15 段 264 字　起：停下脚步转换心情。 为了稍微享受"
+   "text": "【R2_MYTH00_s1　（label R2_MYTH00_s1_top）15 段 264 字　起：停下脚步转换心情。 为了稍微享受】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44311,7 +44373,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH00_s2　（label R2_MYTH00_s2）1 段 13 字　起：我和往常一样走向自己的家。"
+   "text": "【R2_MYTH00_s2　（label R2_MYTH00_s2）1 段 13 字　起：我和往常一样走向自己的家。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44326,7 +44389,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a01　（label R2_MYTH_a01_top）348 段 4,808 字　起：周围一片漆黑。"
+   "text": "【R2_MYTH_a01　（label R2_MYTH_a01_top）348 段 4,808 字　起：周围一片漆黑。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46076,7 +46140,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a02　（label R2_MYTH_a02_top）534 段 7,737 字　起：「………」"
+   "text": "【R2_MYTH_a02　（label R2_MYTH_a02_top）534 段 7,737 字　起：「………」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48756,7 +48821,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a03　（label R2_MYTH_a03_top）232 段 3,376 字　起：「早上好」"
+   "text": "【R2_MYTH_a03　（label R2_MYTH_a03_top）232 段 3,376 字　起：「早上好」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49926,7 +49992,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a04　（label R2_MYTH_a04_top）300 段 4,495 字　起：是鸟叫声…早上了啊。 我张开有些"
+   "text": "【R2_MYTH_a04　（label R2_MYTH_a04_top）300 段 4,495 字　起：是鸟叫声…早上了啊。 我张开有些】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -51436,7 +51503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a05　（label R2_MYTH_a05_top）189 段 3,192 字　起：「……真的会有什么游乐园吗」"
+   "text": "【R2_MYTH_a05　（label R2_MYTH_a05_top）189 段 3,192 字　起：「……真的会有什么游乐园吗」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52391,7 +52459,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a06　（label R2_MYTH_a06_top）131 段 1,959 字　起：「将军是也」"
+   "text": "【R2_MYTH_a06　（label R2_MYTH_a06_top）131 段 1,959 字　起：「将军是也」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53056,7 +53125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a07　（label R2_MYTH_a07_top）164 段 2,150 字　起：……。"
+   "text": "【R2_MYTH_a07　（label R2_MYTH_a07_top）164 段 2,150 字　起：……。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53886,7 +53956,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a07_2　（label R2_MYTH_a07_2_top）131 段 1,971 字　起：「…所以？ 　犯人是奏吗？」"
+   "text": "【R2_MYTH_a07_2　（label R2_MYTH_a07_2_top）131 段 1,971 字　起：「…所以？ 　犯人是奏吗？」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54551,7 +54622,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a07_s1　（label R2_MYTH_a07_s1_top）9 段 134 字　起：「啊，梓门在站着撒尿」"
+   "text": "【R2_MYTH_a07_s1　（label R2_MYTH_a07_s1_top）9 段 134 字　起：「啊，梓门在站着撒尿」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54606,7 +54678,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a08　（label R2_MYTH_a08_top）372 段 4,767 字　起：……。"
+   "text": "【R2_MYTH_a08　（label R2_MYTH_a08_top）372 段 4,767 字　起：……。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56476,7 +56549,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a09　（label R2_MYTH_a09_top）315 段 4,441 字　起：……。"
+   "text": "【R2_MYTH_a09　（label R2_MYTH_a09_top）315 段 4,441 字　起：……。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58061,7 +58135,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a10　（label R2_MYTH_a10_top）215 段 2,901 字　起：放逐的通知来了。"
+   "text": "【R2_MYTH_a10　（label R2_MYTH_a10_top）215 段 2,901 字　起：放逐的通知来了。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59146,7 +59221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a11　（label R2_MYTH_a11_top）237 段 3,724 字　起：『这边』"
+   "text": "【R2_MYTH_a11　（label R2_MYTH_a11_top）237 段 3,724 字　起：『这边』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60341,7 +60417,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a12　（label R2_MYTH_a12_top）127 段 1,411 字　起：…… ……"
+   "text": "【R2_MYTH_a12　（label R2_MYTH_a12_top）127 段 1,411 字　起：…… ……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60986,7 +61063,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a13　（label R2_MYTH_a13_top）70 段 930 字　起：『……』"
+   "text": "【R2_MYTH_a13　（label R2_MYTH_a13_top）70 段 930 字　起：『……』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61346,7 +61424,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a14　（label R2_MYTH_a14_top）49 段 849 字　起：列车载着数人发车了。"
+   "text": "【R2_MYTH_a14　（label R2_MYTH_a14_top）49 段 849 字　起：列车载着数人发车了。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61601,7 +61680,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a15　（label R2_MYTH_a15_top）78 段 979 字　起：包围着坑而排列的大树。"
+   "text": "【R2_MYTH_a15　（label R2_MYTH_a15_top）78 段 979 字　起：包围着坑而排列的大树。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62001,7 +62081,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a16　（label R2_MYTH_a16_top）125 段 1,350 字　起：『……』"
+   "text": "【R2_MYTH_a16　（label R2_MYTH_a16_top）125 段 1,350 字　起：『……』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62636,7 +62717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a17　（label R2_MYTH_a17_top）70 段 884 字　起：…… 真是糟糕的早晨。"
+   "text": "【R2_MYTH_a17　（label R2_MYTH_a17_top）70 段 884 字　起：…… 真是糟糕的早晨。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62996,7 +63078,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a18　（label R2_MYTH_a18_top）140 段 1,580 字　起：我被叫到铁道口。 被父母。"
+   "text": "【R2_MYTH_a18　（label R2_MYTH_a18_top）140 段 1,580 字　起：我被叫到铁道口。 被父母。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -63706,7 +63789,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_a19　（label R2_MYTH_a19_top）89 段 1,108 字　起：『………………瓦尔基里』"
+   "text": "【R2_MYTH_a19　（label R2_MYTH_a19_top）89 段 1,108 字　起：『………………瓦尔基里』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64161,7 +64245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b01　（label R2_MYTH_b01_top）761 段 13,579 字　起：周围一片漆黑。 因为实在是太暗了"
+   "text": "【R2_MYTH_b01　（label R2_MYTH_b01_top）761 段 13,579 字　起：周围一片漆黑。 因为实在是太暗了】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67976,7 +68061,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b02　（label R2_MYTH_b02_top）345 段 6,400 字　起：我是什么时候合上眼睛的呢。 好像"
+   "text": "【R2_MYTH_b02　（label R2_MYTH_b02_top）345 段 6,400 字　起：我是什么时候合上眼睛的呢。 好像】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -69711,7 +69797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b03　（label R2_MYTH_b03_top）120 段 1,626 字　起：『…』"
+   "text": "【R2_MYTH_b03　（label R2_MYTH_b03_top）120 段 1,626 字　起：『…』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -70321,7 +70408,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b03_2　（label R2_MYTH_b03_2_top）310 段 4,945 字　起：『…来整理现状吧』"
+   "text": "【R2_MYTH_b03_2　（label R2_MYTH_b03_2_top）310 段 4,945 字　起：『…来整理现状吧』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -71881,7 +71969,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b03_s1　（label R2_MYTH_b03_s1_top）241 段 4,688 字　起：我决定笔直前进。"
+   "text": "【R2_MYTH_b03_s1　（label R2_MYTH_b03_s1_top）241 段 4,688 字　起：我决定笔直前进。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73096,7 +73185,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b03_s2　（label R2_MYTH_b03_s2_top）220 段 3,360 字　起：总之先…往回走吧。"
+   "text": "【R2_MYTH_b03_s2　（label R2_MYTH_b03_s2_top）220 段 3,360 字　起：总之先…往回走吧。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -74206,7 +74296,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b04　（label R2_MYTH_b04_top）182 段 3,407 字　起：「话说回来，琴美那家伙……」"
+   "text": "【R2_MYTH_b04　（label R2_MYTH_b04_top）182 段 3,407 字　起：「话说回来，琴美那家伙……」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75126,7 +75217,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b05　（label R2_MYTH_b05_top）351 段 7,423 字　起：『喂，那是什么？』"
+   "text": "【R2_MYTH_b05　（label R2_MYTH_b05_top）351 段 7,423 字　起：『喂，那是什么？』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76891,7 +76983,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b06　（label R2_MYTH_b06_top）282 段 5,153 字　起：『傍晚。 　绮姬不明白右上角的符"
+   "text": "【R2_MYTH_b06　（label R2_MYTH_b06_top）282 段 5,153 字　起：『傍晚。 　绮姬不明白右上角的符】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78311,7 +78404,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b07　（label _R2_MYTH_b07__00022）511 段 6,994 字　起：凌晨４时３４分。群青色的更衣室。"
+   "text": "【R2_MYTH_b07　（label _R2_MYTH_b07__00022）511 段 6,994 字　起：凌晨４时３４分。群青色的更衣室。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -80876,7 +80970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b08　（label R2_MYTH_b08_top）325 段 4,788 字　起：……。"
+   "text": "【R2_MYTH_b08　（label R2_MYTH_b08_top）325 段 4,788 字　起：……。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -82511,7 +82606,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b09　（label R2_MYTH_b09_top）208 段 2,673 字　起：……"
+   "text": "【R2_MYTH_b09　（label R2_MYTH_b09_top）208 段 2,673 字　起：……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -83561,7 +83657,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_b10　（label R2_MYTH_b10_top）217 段 3,083 字　起：「悧里……？」"
+   "text": "【R2_MYTH_b10　（label R2_MYTH_b10_top）217 段 3,083 字　起：「悧里……？」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -84656,7 +84753,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_MYTH_ep　（label R2_MYTH_ep_top）121 段 1,431 字　起：宛如流星一般。"
+   "text": "【R2_MYTH_ep　（label R2_MYTH_ep_top）121 段 1,431 字　起：宛如流星一般。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85271,7 +85369,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA13　（label R2_ASGA13_top）47 段 1,908 字　起：Ｓｈｉ界改变了。"
+   "text": "【R2_ASGA13　（label R2_ASGA13_top）47 段 1,908 字　起：Ｓｈｉ界改变了。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85516,7 +85615,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA14　（label R2_ASGA14_top）52 段 1,864 字　起：……。 　回过神来时，我已经在草"
+   "text": "【R2_ASGA14　（label R2_ASGA14_top）52 段 1,864 字　起：……。 　回过神来时，我已经在草】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85786,7 +85886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA15　（label R2_ASGA15_top）27 段 1,338 字　起：『…响的母亲就在前面』  　在上"
+   "text": "【R2_ASGA15　（label R2_ASGA15_top）27 段 1,338 字　起：『…响的母亲就在前面』  　在上】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85931,7 +86032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA16　（label R2_ASGA16_top）96 段 6,091 字　起：很久以前， 　在某个地方住着一对"
+   "text": "【R2_ASGA16　（label R2_ASGA16_top）96 段 6,091 字　起：很久以前， 　在某个地方住着一对】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86421,7 +86523,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA17　（label R2_ASGA17_top）23 段 1,098 字　起：『……幸福』  琴美小姐说。"
+   "text": "【R2_ASGA17　（label R2_ASGA17_top）23 段 1,098 字　起：『……幸福』  琴美小姐说。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86546,7 +86649,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA18　（label R2_ASGA18_top）29 段 1,406 字　起：洛奇走了很长的时间。"
+   "text": "【R2_ASGA18　（label R2_ASGA18_top）29 段 1,406 字　起：洛奇走了很长的时间。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86701,7 +86805,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA19　（label R2_ASGA19_top）31 段 2,529 字　起：木。"
+   "text": "【R2_ASGA19　（label R2_ASGA19_top）31 段 2,529 字　起：木。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86866,7 +86971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA20　（label R2_ASGA20_top）16 段 1,018 字　起：『角色和自己的融合啊……』  洛"
+   "text": "【R2_ASGA20　（label R2_ASGA20_top）16 段 1,018 字　起：『角色和自己的融合啊……』  洛】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -86956,7 +87062,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA21　（label R2_ASGA21_top）51 段 1,945 字　起：『果然不是普通的树木吗』  我询"
+   "text": "【R2_ASGA21　（label R2_ASGA21_top）51 段 1,945 字　起：『果然不是普通的树木吗』  我询】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -87221,7 +87328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA22　（label R2_ASGA22_top）14 段 832 字　起：『能看见吗，狂战士』  　我觉得"
+   "text": "【R2_ASGA22　（label R2_ASGA22_top）14 段 832 字　起：『能看见吗，狂战士』  　我觉得】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -87301,7 +87409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA23　（label R2_ASGA23_top）26 段 419 字　起：……。 　……感觉特别地。"
+   "text": "【R2_ASGA23　（label R2_ASGA23_top）26 段 419 字　起：……。 　……感觉特别地。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -87441,7 +87550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA24　（label R2_ASGA24_top）99 段 1,312 字　起：『好痛！！』"
+   "text": "【R2_ASGA24　（label R2_ASGA24_top）99 段 1,312 字　起：『好痛！！』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -87946,7 +88056,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA25　（label R2_ASGA25_top）79 段 1,043 字　起：似乎走到一个陌生的地方了。"
+   "text": "【R2_ASGA25　（label R2_ASGA25_top）79 段 1,043 字　起：似乎走到一个陌生的地方了。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88351,7 +88462,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA26　（label R2_ASGA26_top）51 段 619 字　起：『雪。 　我出去一下』"
+   "text": "【R2_ASGA26　（label R2_ASGA26_top）51 段 619 字　起：『雪。 　我出去一下』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88616,7 +88728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA27　（label R2_ASGA27_top）42 段 536 字　起：『…你说路？』"
+   "text": "【R2_ASGA27　（label R2_ASGA27_top）42 段 536 字　起：『…你说路？』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88836,7 +88949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA28　（label R2_ASGA28_top）27 段 390 字　起：『试着使用她的超力』"
+   "text": "【R2_ASGA28　（label R2_ASGA28_top）27 段 390 字　起：『试着使用她的超力』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -88981,7 +89095,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA29　（label R2_ASGA29_top）16 段 185 字　起：『…要开始了』"
+   "text": "【R2_ASGA29　（label R2_ASGA29_top）16 段 185 字　起：『…要开始了』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89071,7 +89186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA30　（label R2_ASGA30_top）50 段 638 字　起：我住在一个大房子里。"
+   "text": "【R2_ASGA30　（label R2_ASGA30_top）50 段 638 字　起：我住在一个大房子里。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89331,7 +89447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA31　（label R2_ASGA31_top）6 段 28 字　起：『……』"
+   "text": "【R2_ASGA31　（label R2_ASGA31_top）6 段 28 字　起：『……』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89371,7 +89488,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA32　（label R2_ASGA32_top）9 段 51 字　起：『………』"
+   "text": "【R2_ASGA32　（label R2_ASGA32_top）9 段 51 字　起：『………』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89426,7 +89544,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_ASGA33　（label R2_ASGA33_top）53 段 595 字　起：呼……呼………呼……。"
+   "text": "【R2_ASGA33　（label R2_ASGA33_top）53 段 595 字　起：呼……呼………呼……。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89701,7 +89820,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN00　（label R2_SIGN00_top）9 段 256 字　起：不停地呕吐。"
+   "text": "【R2_SIGN00　（label R2_SIGN00_top）9 段 256 字　起：不停地呕吐。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89756,7 +89876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN01　（label R2_SIGN01_top）80 段 6,590 字　起：世界是一成不变的。"
+   "text": "【R2_SIGN01　（label R2_SIGN01_top）80 段 6,590 字　起：世界是一成不变的。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90166,7 +90287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN02　（label R2_SIGN02_top）187 段 6,917 字　起：很严重的低血压。 　…所以我讨厌"
+   "text": "【R2_SIGN02　（label R2_SIGN02_top）187 段 6,917 字　起：很严重的低血压。 　…所以我讨厌】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -91111,7 +91233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN03　（label R2_SIGN03_top）111 段 8,237 字　起：回顾过去， 　我曾经对熟悉的风景"
+   "text": "【R2_SIGN03　（label R2_SIGN03_top）111 段 8,237 字　起：回顾过去， 　我曾经对熟悉的风景】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -91676,7 +91799,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN04　（label R2_SIGN04_top）92 段 5,880 字　起：因为廉价酒的原因，醒来的感觉特别"
+   "text": "【R2_SIGN04　（label R2_SIGN04_top）92 段 5,880 字　起：因为廉价酒的原因，醒来的感觉特别】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92146,7 +92270,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN05　（label R2_SIGN05_top）30 段 2,166 字　起：「我是ＰＮ２３７２８１，打扰了」"
+   "text": "【R2_SIGN05　（label R2_SIGN05_top）30 段 2,166 字　起：「我是ＰＮ２３７２８１，打扰了」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92306,7 +92431,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN06　（label R2_SIGN06_top）29 段 1,342 字　起：打开房间的灯，咖啡的气味扑鼻而来"
+   "text": "【R2_SIGN06　（label R2_SIGN06_top）29 段 1,342 字　起：打开房间的灯，咖啡的气味扑鼻而来】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92461,7 +92587,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN07　（label R2_SIGN07_top）27 段 2,015 字　起：与从身体内往外涌的疼痛成反比，意"
+   "text": "【R2_SIGN07　（label R2_SIGN07_top）27 段 2,015 字　起：与从身体内往外涌的疼痛成反比，意】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92606,7 +92733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN08　（label R2_SIGN08_top）17 段 1,349 字　起：阳光透过窗帘射进来后，我才明白早"
+   "text": "【R2_SIGN08　（label R2_SIGN08_top）17 段 1,349 字　起：阳光透过窗帘射进来后，我才明白早】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92701,7 +92829,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN09　（label R2_SIGN09_top）19 段 1,432 字　起：我选择了哲学作为无聊的排解法。"
+   "text": "【R2_SIGN09　（label R2_SIGN09_top）19 段 1,432 字　起：我选择了哲学作为无聊的排解法。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92806,7 +92935,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN10　（label R2_SIGN10_top）22 段 1,881 字　起：今天一整天都是阴天。 　在会面时"
+   "text": "【R2_SIGN10　（label R2_SIGN10_top）22 段 1,881 字　起：今天一整天都是阴天。 　在会面时】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92926,7 +93056,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R2_SIGN11　（label R2_SIGN11_top）55 段 1,147 字　起：「……不要」"
+   "text": "【R2_SIGN11　（label R2_SIGN11_top）55 段 1,147 字　起：「……不要」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93209,14 +93340,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第3部　R3 组（脚本 R3_*，KIKI／MEITO／RIRI／ROKI 四条支线）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第3部　R3 组（脚本 R3_*，KIKI／MEITO／RIRI／ROKI 四条支线）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第3部　R3 组（脚本 R3_*，KIKI／MEITO／RIRI／ROKI 四条支线）"
+   "text": "第3部　R3 组（脚本 R3_*，KIKI／MEITO／RIRI／ROKI 四条支线）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_KIKI_01　（label R3_KIKI_01_top）62 段 795 字　起：「……嗯嗯……」"
+   "text": "【R3_KIKI_01　（label R3_KIKI_01_top）62 段 795 字　起：「……嗯嗯……」】",
+   "anchor": "node-n_00118",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93536,7 +93682,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_KIKI_02　（label R3_KIKI_02_top）79 段 1,032 字　起：穿过洞窟，那里全都是……"
+   "text": "【R3_KIKI_02　（label R3_KIKI_02_top）79 段 1,032 字　起：穿过洞窟，那里全都是……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93941,7 +94088,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_MEITO_01　（label R3_MEITO_01_top）190 段 3,524 字　起：「明天会发生些什么呢」"
+   "text": "【R3_MEITO_01　（label R3_MEITO_01_top）190 段 3,524 字　起：「明天会发生些什么呢」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -94901,7 +95049,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_MEITO_02　（label R3_MEITO_02_top）76 段 1,868 字　起：随着深入森林，世界完全化为了灰色"
+   "text": "【R3_MEITO_02　（label R3_MEITO_02_top）76 段 1,868 字　起：随着深入森林，世界完全化为了灰色】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -95291,7 +95440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_MEITO_03　（label R3_MEITO_03_top）174 段 3,160 字　起：「……你是？」"
+   "text": "【R3_MEITO_03　（label R3_MEITO_03_top）174 段 3,160 字　起：「……你是？」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96171,7 +96321,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_MEITO_04　（label R3_MEITO_04_top）153 段 3,662 字　起：………"
+   "text": "【R3_MEITO_04　（label R3_MEITO_04_top）153 段 3,662 字　起：………】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96946,7 +97097,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_MEITO_05　（label R3_MEITO_05_top）84 段 1,437 字　起：不在平时的车站下车，而是直接去父"
+   "text": "【R3_MEITO_05　（label R3_MEITO_05_top）84 段 1,437 字　起：不在平时的车站下车，而是直接去父】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97376,7 +97528,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_MEITO_06　（label R3_MEITO_06_top）342 段 6,260 字　起：我填写了志愿调查表。"
+   "text": "【R3_MEITO_06　（label R3_MEITO_06_top）342 段 6,260 字　起：我填写了志愿调查表。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99096,7 +99249,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_RIRI_01　（label R3_RIRI_01_top）164 段 2,392 字　起：不自然的光从树荫处照射进来。"
+   "text": "【R3_RIRI_01　（label R3_RIRI_01_top）164 段 2,392 字　起：不自然的光从树荫处照射进来。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99926,7 +100080,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_RIRI_02　（label R3_RIRI_02_top）184 段 2,655 字　起：「………」"
+   "text": "【R3_RIRI_02　（label R3_RIRI_02_top）184 段 2,655 字　起：「………」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100856,7 +101011,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_RIRI_03　（label R3_RIRI_03_top）101 段 1,073 字　起：『……』"
+   "text": "【R3_RIRI_03　（label R3_RIRI_03_top）101 段 1,073 字　起：『……』】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101371,7 +101527,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_RIRI_04　（label R3_RIRI_04_top）234 段 3,148 字　起：遥远。"
+   "text": "【R3_RIRI_04　（label R3_RIRI_04_top）234 段 3,148 字　起：遥远。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102551,7 +102708,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_RIRI_05　（label R3_RIRI_05_top）27 段 348 字　起：「那，我回去了」"
+   "text": "【R3_RIRI_05　（label R3_RIRI_05_top）27 段 348 字　起：「那，我回去了」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102696,7 +102854,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "R3_ROKI_01　（label R3_ROKI_01_top）211 段 3,408 字　起：首先我得说个大前提。"
+   "text": "【R3_ROKI_01　（label R3_ROKI_01_top）211 段 3,408 字　起：首先我得说个大前提。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -103759,14 +103918,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第4部　Aguni 组（脚本 Aguni_*）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第4部　Aguni 组（脚本 Aguni_*）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第4部　Aguni 组（脚本 Aguni_*）"
+   "text": "第4部　Aguni 组（脚本 Aguni_*）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "Aguni_00　（label Aguni_00_st）147 段 2,308 字　起：哈啊―――哈啊，哈啊…… （救…"
+   "text": "【Aguni_00　（label Aguni_00_st）147 段 2,308 字　起：哈啊―――哈啊，哈啊…… （救…】",
+   "anchor": "node-n_00133",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -104511,7 +104685,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Aguni_01　（label Aguni_01_st）189 段 2,806 字　起：神技官「自亚空神去世已有两百年的"
+   "text": "【Aguni_01　（label Aguni_01_st）189 段 2,806 字　起：神技官「自亚空神去世已有两百年的】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105466,7 +105641,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Aguni_02　（label Aguni_02_st）923 段 14,670 字　起：民众「喂，听说了吗。冷鬼好像又行"
+   "text": "【Aguni_02　（label Aguni_02_st）923 段 14,670 字　起：民众「喂，听说了吗。冷鬼好像又行】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -110091,7 +110267,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Aguni_03　（label Aguni_03_st）743 段 11,063 字　起：平民「冷鬼似乎又出现了」 　　（"
+   "text": "【Aguni_03　（label Aguni_03_st）743 段 11,063 字　起：平民「冷鬼似乎又出现了」 　　（】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -113816,7 +113993,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Aguni_04　（label Aguni_04_st）179 段 2,622 字　起：明「所有人！仔细听我说！」"
+   "text": "【Aguni_04　（label Aguni_04_st）179 段 2,622 字　起：明「所有人！仔细听我说！」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -114721,7 +114899,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "Aguni_05　（label Aguni_05_st）452 段 5,878 字　起：悧里「那个时候……」"
+   "text": "【Aguni_05　（label Aguni_05_st）452 段 5,878 字　起：悧里「那个时候……」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116989,14 +117168,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第5部　おまけ OMAKE 组（脚本 OMAKE_SOU_*）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第5部　おまけ OMAKE 组（脚本 OMAKE_SOU_*）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第5部　おまけ OMAKE 组（脚本 OMAKE_SOU_*）"
+   "text": "第5部　おまけ OMAKE 组（脚本 OMAKE_SOU_*）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_00_jiken_loop　（label jiken_loop）609 段 7,227 字　起：现在姑且先回到了起居室。"
+   "text": "【OMAKE_SOU_00_jiken_loop　（label jiken_loop）609 段 7,227 字　起：现在姑且先回到了起居室。】",
+   "anchor": "node-n_00140",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120051,7 +120245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_00_jump　（label OMAKE_SOU_00_jump）2 段 28 字　起：你……有玩过我的事件簿吧……？"
+   "text": "【OMAKE_SOU_00_jump　（label OMAKE_SOU_00_jump）2 段 28 字　起：你……有玩过我的事件簿吧……？】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120071,7 +120266,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_00_jump2　（label OMAKE_SOU_00_jump2）124 段 1,434 字　起：禁不住从炙热得要命的外面退避到起"
+   "text": "【OMAKE_SOU_00_jump2　（label OMAKE_SOU_00_jump2）124 段 1,434 字　起：禁不住从炙热得要命的外面退避到起】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120701,7 +120897,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_00_top　（label OMAKE_SOU_00_top）1 段 8 字　起：「烫死我也！！」"
+   "text": "【OMAKE_SOU_00_top　（label OMAKE_SOU_00_top）1 段 8 字　起：「烫死我也！！」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120716,7 +120913,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_01_ans　（label OMAKE_SOU_01_ans）3 段 13 字　起：请输入数字。"
+   "text": "【OMAKE_SOU_01_ans　（label OMAKE_SOU_01_ans）3 段 13 字　起：请输入数字。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120741,7 +120939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_01_hint　（label OMAKE_SOU_01_hint）15 段 223 字　起：确认第一话的内容。"
+   "text": "【OMAKE_SOU_01_hint　（label OMAKE_SOU_01_hint）15 段 223 字　起：确认第一话的内容。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120826,7 +121025,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_01_top　（label OMAKE_SOU_01_top）155 段 3,064 字　起：那是某个晴朗的午后。"
+   "text": "【OMAKE_SOU_01_top　（label OMAKE_SOU_01_top）155 段 3,064 字　起：那是某个晴朗的午后。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121611,7 +121811,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_02_ans　（label OMAKE_SOU_02_ans）39 段 657 字　起：「没错。 　犯人……就是你！」"
+   "text": "【OMAKE_SOU_02_ans　（label OMAKE_SOU_02_ans）39 段 657 字　起：「没错。 　犯人……就是你！」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121816,7 +122017,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_02_hint　（label OMAKE_SOU_02_hint）21 段 395 字　起：确认第二话的内容。"
+   "text": "【OMAKE_SOU_02_hint　（label OMAKE_SOU_02_hint）21 段 395 字　起：确认第二话的内容。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121931,7 +122133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "OMAKE_SOU_02_top　（label OMAKE_SOU_02_top）216 段 3,848 字　起：…喀嚓……滴……"
+   "text": "【OMAKE_SOU_02_top　（label OMAKE_SOU_02_top）216 段 3,848 字　起：…喀嚓……滴……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -123017,8 +123220,1361 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/1.jpg",
+   "asset_id": "1",
+   "group_id": "1",
+   "caption": "1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：1a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/1a.jpg",
+   "asset_id": "1a",
+   "group_id": "1a",
+   "caption": "1a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：1b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/1b.jpg",
+   "asset_id": "1b",
+   "group_id": "1b",
+   "caption": "1b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/2.jpg",
+   "asset_id": "2",
+   "group_id": "2",
+   "caption": "2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：3a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/3a.jpg",
+   "asset_id": "3a",
+   "group_id": "3a",
+   "caption": "3a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：3a_kage】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3a_kage",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/3a_kage.jpg",
+   "asset_id": "3a_kage",
+   "group_id": "3a_kage",
+   "caption": "3a_kage"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：3b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/3b.jpg",
+   "asset_id": "3b",
+   "group_id": "3b",
+   "caption": "3b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：3b_kage】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3b_kage",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/3b_kage.jpg",
+   "asset_id": "3b_kage",
+   "group_id": "3b_kage",
+   "caption": "3b_kage"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：4】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-4",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/4.jpg",
+   "asset_id": "4",
+   "group_id": "4",
+   "caption": "4"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：base】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-base",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/base.jpg",
+   "asset_id": "base",
+   "group_id": "base",
+   "caption": "base"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：base1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-base1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/base1.jpg",
+   "asset_id": "base1",
+   "group_id": "base1",
+   "caption": "base1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：base4】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-base4",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/base4.jpg",
+   "asset_id": "base4",
+   "group_id": "base4",
+   "caption": "base4"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：blackgirl】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-blackgirl",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/blackgirl.jpg",
+   "asset_id": "blackgirl",
+   "group_id": "blackgirl",
+   "caption": "blackgirl"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：blackgirl_s】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-blackgirl_s",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/blackgirl_s.jpg",
+   "asset_id": "blackgirl_s",
+   "group_id": "blackgirl_s",
+   "caption": "blackgirl_s"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：bug】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-bug",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/bug.jpg",
+   "asset_id": "bug",
+   "group_id": "bug",
+   "caption": "bug"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：door_meito】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-door_meito",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/door_meito.jpg",
+   "asset_id": "door_meito",
+   "group_id": "door_meito",
+   "caption": "door_meito"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：furo1_aa】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-furo1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/furo1_aa.jpg",
+   "asset_id": "furo1_aa",
+   "group_id": "furo1",
+   "caption": "furo1_aa"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：furo1_s2_aa】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-furo1_s2_aa",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/furo1_s2_aa.jpg",
+   "asset_id": "furo1_s2_aa",
+   "group_id": "furo1_s2_aa",
+   "caption": "furo1_s2_aa"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：furo1_s_aa】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-furo1_s_aa",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/furo1_s_aa.jpg",
+   "asset_id": "furo1_s_aa",
+   "group_id": "furo1_s_aa",
+   "caption": "furo1_s_aa"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：furo2_aa】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-furo2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/furo2_aa.jpg",
+   "asset_id": "furo2_aa",
+   "group_id": "furo2",
+   "caption": "furo2_aa"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：furo2_s_aa】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-furo2_s_aa",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/furo2_s_aa.jpg",
+   "asset_id": "furo2_s_aa",
+   "group_id": "furo2_s_aa",
+   "caption": "furo2_s_aa"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：furo_w】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-furo_w",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/furo_w.jpg",
+   "asset_id": "furo_w",
+   "group_id": "furo_w",
+   "caption": "furo_w"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：hangedman01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hangedman01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/hangedman01.jpg",
+   "asset_id": "hangedman01",
+   "group_id": "hangedman01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/hangedman01_s.jpg",
+   "asset_id": "hangedman01_s",
+   "group_id": "hangedman01",
+   "caption": "差分 2/2：hangedman01_s"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：hangedman02（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hangedman02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/hangedman02.jpg",
+   "asset_id": "hangedman02",
+   "group_id": "hangedman02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/hangedman02_s.jpg",
+   "asset_id": "hangedman02_s",
+   "group_id": "hangedman02",
+   "caption": "差分 2/2：hangedman02_s"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：hasi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-hasi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/hasi.jpg",
+   "asset_id": "hasi",
+   "group_id": "hasi",
+   "caption": "hasi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：itiba_real】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-itiba_real",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/itiba_real.jpg",
+   "asset_id": "itiba_real",
+   "group_id": "itiba_real",
+   "caption": "itiba_real"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：note2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-note2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/note2.jpg",
+   "asset_id": "note2",
+   "group_id": "note2",
+   "caption": "note2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：ocha】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ocha",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/ocha.jpg",
+   "asset_id": "ocha",
+   "group_id": "ocha",
+   "caption": "ocha"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：ocha2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ocha2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/ocha2.jpg",
+   "asset_id": "ocha2",
+   "group_id": "ocha2",
+   "caption": "ocha2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：page】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-page",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/page.jpg",
+   "asset_id": "page",
+   "group_id": "page",
+   "caption": "page"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：page2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-page2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/page2.jpg",
+   "asset_id": "page2",
+   "group_id": "page2",
+   "caption": "page2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：popular_ririkiki】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-popular_ririkiki",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/popular_ririkiki.jpg",
+   "asset_id": "popular_ririkiki",
+   "group_id": "popular_ririkiki",
+   "caption": "popular_ririkiki"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：popular_sou】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-popular_sou",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/popular_sou.jpg",
+   "asset_id": "popular_sou",
+   "group_id": "popular_sou",
+   "caption": "popular_sou"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：popular_yuri】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-popular_yuri",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/popular_yuri.jpg",
+   "asset_id": "popular_yuri",
+   "group_id": "popular_yuri",
+   "caption": "popular_yuri"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：r3_noteriri】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-r3",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/r3_noteriri.jpg",
+   "asset_id": "r3_noteriri",
+   "group_id": "r3",
+   "caption": "r3_noteriri"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：rakugaki_1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-rakugaki_1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/rakugaki_1.jpg",
+   "asset_id": "rakugaki_1",
+   "group_id": "rakugaki_1",
+   "caption": "rakugaki_1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：rakugaki_2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-rakugaki_2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/rakugaki_2.jpg",
+   "asset_id": "rakugaki_2",
+   "group_id": "rakugaki_2",
+   "caption": "rakugaki_2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：rakugaki_3】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-rakugaki_3",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/rakugaki_3.jpg",
+   "asset_id": "rakugaki_3",
+   "group_id": "rakugaki_3",
+   "caption": "rakugaki_3"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：ryoko01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ryoko01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/ryoko01.jpg",
+   "asset_id": "ryoko01",
+   "group_id": "ryoko01",
+   "caption": "ryoko01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：ryoko02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ryoko02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/ryoko02.jpg",
+   "asset_id": "ryoko02",
+   "group_id": "ryoko02",
+   "caption": "ryoko02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：simon_asi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-simon_asi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/simon_asi.jpg",
+   "asset_id": "simon_asi",
+   "group_id": "simon_asi",
+   "caption": "simon_asi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：simon_hon】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-simon_hon",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/simon_hon.jpg",
+   "asset_id": "simon_hon",
+   "group_id": "simon_hon",
+   "caption": "simon_hon"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：simon_hon2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-simon_hon2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/simon_hon2.jpg",
+   "asset_id": "simon_hon2",
+   "group_id": "simon_hon2",
+   "caption": "simon_hon2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：simonke】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-simonke",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/simonke.jpg",
+   "asset_id": "simonke",
+   "group_id": "simonke",
+   "caption": "simonke"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：sora_real】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora_real",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/sora_real.jpg",
+   "asset_id": "sora_real",
+   "group_id": "sora_real",
+   "caption": "sora_real"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：sora_real2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-sora_real2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/sora_real2.jpg",
+   "asset_id": "sora_real2",
+   "group_id": "sora_real2",
+   "caption": "sora_real2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：syoku_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_01.jpg",
+   "asset_id": "syoku_01",
+   "group_id": "syoku_01",
+   "caption": "syoku_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：syoku_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_02.jpg",
+   "asset_id": "syoku_02",
+   "group_id": "syoku_02",
+   "caption": "syoku_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：syoku_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_03.jpg",
+   "asset_id": "syoku_03",
+   "group_id": "syoku_03",
+   "caption": "syoku_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：syoku_04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_04.jpg",
+   "asset_id": "syoku_04",
+   "group_id": "syoku_04",
+   "caption": "syoku_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：syoku_05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_05.jpg",
+   "asset_id": "syoku_05",
+   "group_id": "syoku_05",
+   "caption": "syoku_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：syoku_06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_06.jpg",
+   "asset_id": "syoku_06",
+   "group_id": "syoku_06",
+   "caption": "syoku_06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：syoku_07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_07.jpg",
+   "asset_id": "syoku_07",
+   "group_id": "syoku_07",
+   "caption": "syoku_07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：syoku_08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_08.jpg",
+   "asset_id": "syoku_08",
+   "group_id": "syoku_08",
+   "caption": "syoku_08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：syoku_my】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_my",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_my.jpg",
+   "asset_id": "syoku_my",
+   "group_id": "syoku_my",
+   "caption": "syoku_my"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：syoku_my2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-syoku_my2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/syoku_my2.jpg",
+   "asset_id": "syoku_my2",
+   "group_id": "syoku_my2",
+   "caption": "syoku_my2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：tasogareyuri】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-tasogareyuri",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/tasogareyuri.jpg",
+   "asset_id": "tasogareyuri",
+   "group_id": "tasogareyuri",
+   "caption": "tasogareyuri"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：yuni_aka】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yuni_aka",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/yuni_aka.jpg",
+   "asset_id": "yuni_aka",
+   "group_id": "yuni_aka",
+   "caption": "yuni_aka"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：yuri2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-yuri2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/048-Myth/yuri2.jpg",
+   "asset_id": "yuri2",
+   "group_id": "yuri2",
+   "caption": "yuri2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "MYTH（简体中文版）"
+ "title": "MYTH（简体中文版）",
+ "cover": "data/cg_assets/048-Myth/cover.jpg"
 }

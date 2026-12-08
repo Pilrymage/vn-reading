@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一章　咒姬"
+   "text": "第一章　咒姬",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1081,7 +1084,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3831,7 +3835,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6391,7 +6396,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9244,14 +9250,29 @@
    "text": "对不起……小椿……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二章　幻姬」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二章　幻姬」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二章　幻姬"
+   "text": "第二章　幻姬",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00005",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10241,7 +10262,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12276,7 +12298,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14066,7 +14089,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17554,14 +17578,29 @@
    "text": "……将我……吞噬……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三章　歌姬」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三章　歌姬」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三章　歌姬"
+   "text": "第三章　歌姬",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00009",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -20316,7 +20355,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21471,7 +21511,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24356,7 +24397,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25799,14 +25841,29 @@
    "text": "又或者，是另一个人。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四章　痕姬」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四章　痕姬」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四章　痕姬"
+   "text": "第四章　痕姬",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00013",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28556,7 +28613,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31071,7 +31129,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32211,7 +32270,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35421,7 +35481,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 話"
+   "text": "【第 5 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36404,14 +36465,29 @@
    "text": "这里……正是我的归来之处……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五章　鹿神姬　其之一」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五章　鹿神姬　其之一」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五章　鹿神姬　其之一"
+   "text": "第五章　鹿神姬　其之一",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00018",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37616,7 +37692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38906,7 +38983,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41521,7 +41599,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43731,7 +43810,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 話"
+   "text": "【第 5 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45081,7 +45161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 話"
+   "text": "【第 6 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48389,14 +48470,29 @@
    "text": "「打破梵钟的！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五章　鹿神姬　其之二」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五章　鹿神姬　其之二」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五章　鹿神姬　其之二"
+   "text": "第五章　鹿神姬　其之二",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49599,14 +49695,29 @@
    "text": "「那家伙已经……觉醒了。」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五章　鹿神姬　其之三」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五章　鹿神姬　其之三」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五章　鹿神姬　其之三"
+   "text": "第五章　鹿神姬　其之三",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00025",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49974,14 +50085,29 @@
    "text": "「喝！！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五章　鹿神姬　其之四」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五章　鹿神姬　其之四」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五章　鹿神姬　其之四"
+   "text": "第五章　鹿神姬　其之四",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00026",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50579,14 +50705,29 @@
    "text": "那眼神无所畏惧，闪烁着焰色……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六章　美浓部鼎」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六章　美浓部鼎」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六章　美浓部鼎"
+   "text": "第六章　美浓部鼎",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00027",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51541,7 +51682,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54041,7 +54183,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55101,7 +55244,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58389,14 +58533,29 @@
    "text": "「………………」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七章　布川莉里杏」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七章　布川莉里杏」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七章　布川莉里杏"
+   "text": "第七章　布川莉里杏",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00031",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60271,7 +60430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62976,7 +63136,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64521,7 +64682,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66479,14 +66641,29 @@
    "text": "「……………………」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八章　春宫椿子」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八章　春宫椿子」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八章　春宫椿子"
+   "text": "第八章　春宫椿子",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00035",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68491,7 +68668,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70346,7 +70524,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73819,14 +73998,29 @@
    "text": "「……………………」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九章　黑神十重」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九章　黑神十重」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九章　黑神十重"
+   "text": "第九章　黑神十重",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00038",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74931,7 +75125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78936,7 +79131,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80579,14 +80775,29 @@
    "text": "「……诅咒乃是残酷的。」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十章　社仕社的美好一天」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十章　社仕社的美好一天」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十章　社仕社的美好一天"
+   "text": "第十章　社仕社的美好一天",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00041",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83586,7 +83797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84841,7 +85053,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86546,7 +86759,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88834,14 +89048,29 @@
    "text": "这个笑容……成为了雏形……最后的表情……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一章　祝姬　TRUE END」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一章　祝姬　TRUE END」",
+     "target": "part-part_014"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一章　祝姬　TRUE END"
+   "text": "第十一章　祝姬　TRUE END",
+   "anchor": "part-part_014"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00045",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90934,14 +91163,29 @@
    "text": "「喔呵呵呵呵呵呵呵呵呵呵呵…………」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二章　结姬」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二章　结姬」",
+     "target": "part-part_015"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二章　结姬"
+   "text": "第十二章　结姬",
+   "anchor": "part-part_015"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 話"
+   "text": "【第 1 話】",
+   "anchor": "node-n_00046",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -93796,7 +94040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 話"
+   "text": "【第 2 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96316,7 +96561,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 話"
+   "text": "【第 3 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -98551,7 +98797,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 話"
+   "text": "【第 4 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99971,7 +100218,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 話"
+   "text": "【第 5 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102466,7 +102714,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 話"
+   "text": "【第 6 話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103570,5 +103819,6 @@
   }
  ],
  "status": [],
- "title": "祝姬"
+ "title": "祝姬",
+ "cover": "data/cg_assets/037-Iwaihime/cover.jpg"
 }

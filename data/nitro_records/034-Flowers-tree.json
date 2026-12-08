@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章（プロローグ）"
+   "text": "序章（プロローグ）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_00001.s"
+   "text": "【▸ 03a_00001.s】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -474,14 +477,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第1章　ドロシーの旅立ち」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第1章　ドロシーの旅立ち」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第1章　ドロシーの旅立ち"
+   "text": "第1章　ドロシーの旅立ち",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01000.s"
+   "text": "【▸ 03a_01000.s】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1871,7 +1889,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01100.s"
+   "text": "【▸ 03a_01100.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -2471,7 +2490,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01200.s"
+   "text": "【▸ 03a_01200.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -3186,7 +3206,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01300.s"
+   "text": "【▸ 03a_01300.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -3956,7 +3977,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01400.s"
+   "text": "【▸ 03a_01400.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -4966,7 +4988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01500.s"
+   "text": "【▸ 03a_01500.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -5936,7 +5959,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01600.s"
+   "text": "【▸ 03a_01600.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -6956,7 +6980,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01700.s"
+   "text": "【▸ 03a_01700.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -7631,7 +7656,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01800.s"
+   "text": "【▸ 03a_01800.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -8061,7 +8087,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_01999.s"
+   "text": "【▸ 03a_01999.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -8279,14 +8306,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第2章　知恵を望むかかし」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第2章　知恵を望むかかし」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第2章　知恵を望むかかし"
+   "text": "第2章　知恵を望むかかし",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02000.s"
+   "text": "【▸ 03a_02000.s】",
+   "anchor": "node-n_00014",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9191,7 +9233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02100.s"
+   "text": "【▸ 03a_02100.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -10201,7 +10244,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02200.s"
+   "text": "【▸ 03a_02200.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -11236,7 +11280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02300.s"
+   "text": "【▸ 03a_02300.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -11861,7 +11906,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02400.s"
+   "text": "【▸ 03a_02400.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -12866,7 +12912,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02500.s"
+   "text": "【▸ 03a_02500.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -13501,7 +13548,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02600.s"
+   "text": "【▸ 03a_02600.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -14131,7 +14179,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02700.s"
+   "text": "【▸ 03a_02700.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -14811,7 +14860,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02800.s"
+   "text": "【▸ 03a_02800.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -16371,7 +16421,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02801.s"
+   "text": "【▸ 03a_02801.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -16491,7 +16542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02900.s"
+   "text": "【▸ 03a_02900.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -18056,7 +18108,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_02999.s"
+   "text": "【▸ 03a_02999.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -18314,14 +18367,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第3章　心のないブリキのきこり」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第3章　心のないブリキのきこり」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第3章　心のないブリキのきこり"
+   "text": "第3章　心のないブリキのきこり",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03000.s"
+   "text": "【▸ 03a_03000.s】",
+   "anchor": "node-n_00027",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19491,7 +19559,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03100.s"
+   "text": "【▸ 03a_03100.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -20241,7 +20310,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03200.s"
+   "text": "【▸ 03a_03200.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -20976,7 +21046,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03300.s"
+   "text": "【▸ 03a_03300.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -21706,7 +21777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03400.s"
+   "text": "【▸ 03a_03400.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -22641,7 +22713,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03500.s"
+   "text": "【▸ 03a_03500.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -23156,7 +23229,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03600.s"
+   "text": "【▸ 03a_03600.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -23686,7 +23760,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03700.s"
+   "text": "【▸ 03a_03700.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -24141,7 +24216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03800.s"
+   "text": "【▸ 03a_03800.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -24501,7 +24577,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03900.s"
+   "text": "【▸ 03a_03900.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -25201,7 +25278,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_03999.s"
+   "text": "【▸ 03a_03999.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -25514,14 +25592,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第4章　臆病ライオン」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第4章　臆病ライオン」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第4章　臆病ライオン"
+   "text": "第4章　臆病ライオン",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04000.s"
+   "text": "【▸ 03a_04000.s】",
+   "anchor": "node-n_00039",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26646,7 +26739,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04100.s"
+   "text": "【▸ 03a_04100.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -27391,7 +27485,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04200.s"
+   "text": "【▸ 03a_04200.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -28051,7 +28146,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04300.s"
+   "text": "【▸ 03a_04300.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -28946,7 +29042,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04400.s"
+   "text": "【▸ 03a_04400.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -29911,7 +30008,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04500.s"
+   "text": "【▸ 03a_04500.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -30921,7 +31019,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04600.s"
+   "text": "【▸ 03a_04600.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -31696,7 +31795,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04700.s"
+   "text": "【▸ 03a_04700.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -33091,7 +33191,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04701.s"
+   "text": "【▸ 03a_04701.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -33216,7 +33317,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04800.s"
+   "text": "【▸ 03a_04800.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -34391,7 +34493,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04900.s"
+   "text": "【▸ 03a_04900.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -34926,7 +35029,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_04999.s"
+   "text": "【▸ 03a_04999.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -35264,14 +35368,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第5章　エメラルドの街の主」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第5章　エメラルドの街の主」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第5章　エメラルドの街の主"
+   "text": "第5章　エメラルドの街の主",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05000.s"
+   "text": "【▸ 03a_05000.s】",
+   "anchor": "node-n_00052",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35731,7 +35850,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05100.s"
+   "text": "【▸ 03a_05100.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -37061,7 +37181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05200.s"
+   "text": "【▸ 03a_05200.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -37811,7 +37932,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05300.s"
+   "text": "【▸ 03a_05300.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -39606,7 +39728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05400.s"
+   "text": "【▸ 03a_05400.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -40256,7 +40379,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05500.s"
+   "text": "【▸ 03a_05500.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -40936,7 +41060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05600.s"
+   "text": "【▸ 03a_05600.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -42386,7 +42511,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05700.s"
+   "text": "【▸ 03a_05700.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -43506,7 +43632,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05800.s"
+   "text": "【▸ 03a_05800.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -46601,7 +46728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05801.s"
+   "text": "【▸ 03a_05801.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -46686,7 +46814,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05802.s"
+   "text": "【▸ 03a_05802.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -46776,7 +46905,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05900.s"
+   "text": "【▸ 03a_05900.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -47106,7 +47236,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_05999.s"
+   "text": "【▸ 03a_05999.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -47319,14 +47450,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第6章　銀の靴」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第6章　銀の靴」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第6章　銀の靴"
+   "text": "第6章　銀の靴",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_06000.s"
+   "text": "【▸ 03a_06000.s】",
+   "anchor": "node-n_00066",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48191,7 +48337,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_06100.s"
+   "text": "【▸ 03a_06100.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -49036,7 +49183,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_06200.s"
+   "text": "【▸ 03a_06200.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -50766,7 +50914,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_06300.s"
+   "text": "【▸ 03a_06300.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -51531,7 +51680,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_06500.s"
+   "text": "【▸ 03a_06500.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -52371,7 +52521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_06510.s"
+   "text": "【▸ 03a_06510.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -52571,7 +52722,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_06600.s"
+   "text": "【▸ 03a_06600.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -54671,7 +54823,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_06700.s"
+   "text": "【▸ 03a_06700.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -54914,14 +55067,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「終章　エンディング／EXTRA（07xx–08xx）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「終章　エンディング／EXTRA（07xx–08xx）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "終章　エンディング／EXTRA（07xx–08xx）"
+   "text": "終章　エンディング／EXTRA（07xx–08xx）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_07000.s"
+   "text": "【▸ 03a_07000.s】",
+   "anchor": "node-n_00075",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55666,7 +55834,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_07999.s"
+   "text": "【▸ 03a_07999.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -55966,7 +56135,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 03a_08000.s"
+   "text": "【▸ 03a_08000.s】",
+   "role": "branch_item"
   },
   {
    "kind": "pagebreak",
@@ -57609,5 +57779,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/034-Flowers/cover.jpg"
 }

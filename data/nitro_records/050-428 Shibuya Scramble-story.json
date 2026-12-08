@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第1部　加納慎也（渋谷署 刑事）"
+   "text": "第1部　加納慎也（渋谷署 刑事）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　10:00–11:00　（脚本 k01a）"
+   "text": "【第1章　10:00–11:00　（脚本 k01a）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2111,7 +2114,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　10:00–11:00　后篇　（脚本 k01b）"
+   "text": "【第1章　10:00–11:00　后篇　（脚本 k01b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3231,7 +3235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　（脚本 k02a）"
+   "text": "【第2章　11:00–12:00　（脚本 k02a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4976,7 +4981,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　后篇　（脚本 k02b）"
+   "text": "【第2章　11:00–12:00　后篇　（脚本 k02b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5471,7 +5477,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　（脚本 k03a）"
+   "text": "【第3章　12:00–13:00　（脚本 k03a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7231,7 +7238,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　后篇　（脚本 k03b）"
+   "text": "【第3章　12:00–13:00　后篇　（脚本 k03b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8041,7 +8049,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　（脚本 k04a）"
+   "text": "【第4章　13:00–14:00　（脚本 k04a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10066,7 +10075,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　后篇　（脚本 k04b）"
+   "text": "【第4章　13:00–14:00　后篇　（脚本 k04b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10996,7 +11006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　（脚本 k05a）"
+   "text": "【第5章　14:00–15:00　（脚本 k05a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12581,7 +12592,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　后篇　（脚本 k05b）"
+   "text": "【第5章　14:00–15:00　后篇　（脚本 k05b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13171,7 +13183,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　（脚本 k06a）"
+   "text": "【第6章　15:00–16:00　（脚本 k06a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16056,7 +16069,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　后篇　（脚本 k06b）"
+   "text": "【第6章　15:00–16:00　后篇　（脚本 k06b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16266,7 +16280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　（脚本 k07a）"
+   "text": "【第7章　16:00–17:00　（脚本 k07a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19006,7 +19021,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　后篇　（脚本 k07b）"
+   "text": "【第7章　16:00–17:00　后篇　（脚本 k07b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19791,7 +19807,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　17:00–18:00　（脚本 k08a）"
+   "text": "【第8章　17:00–18:00　（脚本 k08a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22376,7 +22393,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　17:00–18:00　后篇　（脚本 k08b）"
+   "text": "【第8章　17:00–18:00　后篇　（脚本 k08b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22801,7 +22819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　（脚本 k09a）"
+   "text": "【第9章　18:00–19:00　（脚本 k09a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27051,7 +27070,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　后篇　（脚本 k09b）"
+   "text": "【第9章　18:00–19:00　后篇　（脚本 k09b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28216,17 +28236,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 加納慎也（渋谷署 刑事） 篇时间线：第1章,第2章,第3章,第4章,第5章,第6章,第7章,第8章,第9章（共 9 章）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第2部　遠藤亜智（チンピラ）"
+   "text": "【※ 加納慎也（渋谷署 刑事） 篇时间线：第1章,第2章,第3章,第4章,第5章,第6章,第7章,第8章,第9章（共 9 章）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　10:00–11:00　（脚本 a01a）"
+   "text": "→ 进入「第2部　遠藤亜智（チンピラ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第2部　遠藤亜智（チンピラ）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第2部　遠藤亜智（チンピラ）",
+   "anchor": "part-part_002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【第1章　10:00–11:00　（脚本 a01a）】",
+   "anchor": "node-n_00020",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29821,7 +29857,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第1章　10:00–11:00　后篇　（脚本 a01b）"
+   "text": "【第1章　10:00–11:00　后篇　（脚本 a01b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30466,7 +30503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　（脚本 a02a）"
+   "text": "【第2章　11:00–12:00　（脚本 a02a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32546,7 +32584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　后篇　（脚本 a02b）"
+   "text": "【第2章　11:00–12:00　后篇　（脚本 a02b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32911,7 +32950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　（脚本 a03a）"
+   "text": "【第3章　12:00–13:00　（脚本 a03a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35266,7 +35306,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　后篇　（脚本 a03b）"
+   "text": "【第3章　12:00–13:00　后篇　（脚本 a03b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35521,7 +35562,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　（脚本 a04a）"
+   "text": "【第4章　13:00–14:00　（脚本 a04a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37806,7 +37848,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　后篇　（脚本 a04b）"
+   "text": "【第4章　13:00–14:00　后篇　（脚本 a04b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38561,7 +38604,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　（脚本 a05a）"
+   "text": "【第5章　14:00–15:00　（脚本 a05a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41306,7 +41350,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　后篇　（脚本 a05b）"
+   "text": "【第5章　14:00–15:00　后篇　（脚本 a05b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41811,7 +41856,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　（脚本 a06a）"
+   "text": "【第6章　15:00–16:00　（脚本 a06a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43546,7 +43592,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　后篇　（脚本 a06b）"
+   "text": "【第6章　15:00–16:00　后篇　（脚本 a06b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44171,7 +44218,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　（脚本 a07a）"
+   "text": "【第7章　16:00–17:00　（脚本 a07a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46306,7 +46354,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　后篇　（脚本 a07b）"
+   "text": "【第7章　16:00–17:00　后篇　（脚本 a07b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46571,7 +46620,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　17:00–18:00　（脚本 a08a）"
+   "text": "【第8章　17:00–18:00　（脚本 a08a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48851,7 +48901,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　17:00–18:00　后篇　（脚本 a08b）"
+   "text": "【第8章　17:00–18:00　后篇　（脚本 a08b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48956,7 +49007,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　（脚本 a09a）"
+   "text": "【第9章　18:00–19:00　（脚本 a09a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52486,7 +52538,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　后篇　（脚本 a09b）"
+   "text": "【第9章　18:00–19:00　后篇　（脚本 a09b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53256,17 +53309,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 遠藤亜智（チンピラ） 篇时间线：第1章,第2章,第3章,第4章,第5章,第6章,第7章,第8章,第9章（共 9 章）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第3部　大沢マリア（記憶を失った少女・「タマ」）"
+   "text": "【※ 遠藤亜智（チンピラ） 篇时间线：第1章,第2章,第3章,第4章,第5章,第6章,第7章,第8章,第9章（共 9 章）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　（脚本 m02a）"
+   "text": "→ 进入「第3部　大沢マリア（記憶を失った少女・「タマ」）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第3部　大沢マリア（記憶を失った少女・「タマ」）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第3部　大沢マリア（記憶を失った少女・「タマ」）",
+   "anchor": "part-part_003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【第2章　11:00–12:00　（脚本 m02a）】",
+   "anchor": "node-n_00039",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55631,7 +55700,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　后篇　（脚本 m02b）"
+   "text": "【第2章　11:00–12:00　后篇　（脚本 m02b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56276,7 +56346,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　（脚本 m03a）"
+   "text": "【第3章　12:00–13:00　（脚本 m03a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57656,7 +57727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　后篇　（脚本 m03b）"
+   "text": "【第3章　12:00–13:00　后篇　（脚本 m03b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58081,7 +58153,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　（脚本 m04a）"
+   "text": "【第4章　13:00–14:00　（脚本 m04a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60776,7 +60849,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　后篇　（脚本 m04b）"
+   "text": "【第4章　13:00–14:00　后篇　（脚本 m04b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61771,7 +61845,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　（脚本 m05a）"
+   "text": "【第5章　14:00–15:00　（脚本 m05a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64231,7 +64306,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　后篇　（脚本 m05b）"
+   "text": "【第5章　14:00–15:00　后篇　（脚本 m05b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64591,7 +64667,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　（脚本 m06a）"
+   "text": "【第6章　15:00–16:00　（脚本 m06a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65841,7 +65918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　后篇　（脚本 m06b）"
+   "text": "【第6章　15:00–16:00　后篇　（脚本 m06b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66826,7 +66904,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　（脚本 m07a）"
+   "text": "【第7章　16:00–17:00　（脚本 m07a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68356,7 +68435,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　后篇　（脚本 m07b）"
+   "text": "【第7章　16:00–17:00　后篇　（脚本 m07b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68551,17 +68631,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 大沢マリア（記憶を失った少女・「タマ」） 篇时间线：第2章,第3章,第4章,第5章,第6章,第7章（共 6 章）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第4部　大沢賢治（ウーア・ウイルス研究者）"
+   "text": "【※ 大沢マリア（記憶を失った少女・「タマ」） 篇时间线：第2章,第3章,第4章,第5章,第6章,第7章（共 6 章）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　（脚本 o02a）"
+   "text": "→ 进入「第4部　大沢賢治（ウーア・ウイルス研究者）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第4部　大沢賢治（ウーア・ウイルス研究者）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第4部　大沢賢治（ウーア・ウイルス研究者）",
+   "anchor": "part-part_004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【第2章　11:00–12:00　（脚本 o02a）】",
+   "anchor": "node-n_00052",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70961,7 +71057,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　后篇　（脚本 o02b）"
+   "text": "【第2章　11:00–12:00　后篇　（脚本 o02b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71401,7 +71498,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　（脚本 o03a）"
+   "text": "【第3章　12:00–13:00　（脚本 o03a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73846,7 +73944,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　后篇　（脚本 o03b）"
+   "text": "【第3章　12:00–13:00　后篇　（脚本 o03b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74486,7 +74585,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　（脚本 o04a）"
+   "text": "【第4章　13:00–14:00　（脚本 o04a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76831,7 +76931,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　后篇　（脚本 o04b）"
+   "text": "【第4章　13:00–14:00　后篇　（脚本 o04b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77541,7 +77642,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　（脚本 o05a）"
+   "text": "【第5章　14:00–15:00　（脚本 o05a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80166,7 +80268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　后篇　（脚本 o05b）"
+   "text": "【第5章　14:00–15:00　后篇　（脚本 o05b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80686,7 +80789,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　（脚本 o06a）"
+   "text": "【第6章　15:00–16:00　（脚本 o06a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -81936,7 +82040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　后篇　（脚本 o06b）"
+   "text": "【第6章　15:00–16:00　后篇　（脚本 o06b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82081,7 +82186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　（脚本 o07a）"
+   "text": "【第7章　16:00–17:00　（脚本 o07a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83671,7 +83777,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　后篇　（脚本 o07b）"
+   "text": "【第7章　16:00–17:00　后篇　（脚本 o07b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84241,7 +84348,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　17:00–18:00　（脚本 o08a）"
+   "text": "【第8章　17:00–18:00　（脚本 o08a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86211,7 +86319,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　17:00–18:00　后篇　（脚本 o08b）"
+   "text": "【第8章　17:00–18:00　后篇　（脚本 o08b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86296,17 +86405,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 大沢賢治（ウーア・ウイルス研究者） 篇时间线：第2章,第3章,第4章,第5章,第6章,第7章,第8章（共 7 章）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第5部　御法川実（フリーライター）"
+   "text": "【※ 大沢賢治（ウーア・ウイルス研究者） 篇时间线：第2章,第3章,第4章,第5章,第6章,第7章,第8章（共 7 章）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　（脚本 f02a）"
+   "text": "→ 进入「第5部　御法川実（フリーライター）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第5部　御法川実（フリーライター）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第5部　御法川実（フリーライター）",
+   "anchor": "part-part_005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【第2章　11:00–12:00　（脚本 f02a）】",
+   "anchor": "node-n_00067",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89351,7 +89476,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第2章　11:00–12:00　后篇　（脚本 f02b）"
+   "text": "【第2章　11:00–12:00　后篇　（脚本 f02b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89971,7 +90097,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　（脚本 f03a）"
+   "text": "【第3章　12:00–13:00　（脚本 f03a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92291,7 +92418,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第3章　12:00–13:00　后篇　（脚本 f03b）"
+   "text": "【第3章　12:00–13:00　后篇　（脚本 f03b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93186,7 +93314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　（脚本 f04a）"
+   "text": "【第4章　13:00–14:00　（脚本 f04a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95121,7 +95250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第4章　13:00–14:00　后篇　（脚本 f04b）"
+   "text": "【第4章　13:00–14:00　后篇　（脚本 f04b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96071,7 +96201,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　（脚本 f05a）"
+   "text": "【第5章　14:00–15:00　（脚本 f05a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99081,7 +99212,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第5章　14:00–15:00　后篇　（脚本 f05b）"
+   "text": "【第5章　14:00–15:00　后篇　（脚本 f05b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99641,7 +99773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　（脚本 f06a）"
+   "text": "【第6章　15:00–16:00　（脚本 f06a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102151,7 +102284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第6章　15:00–16:00　后篇　（脚本 f06b）"
+   "text": "【第6章　15:00–16:00　后篇　（脚本 f06b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102886,7 +103020,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　（脚本 f07a）"
+   "text": "【第7章　16:00–17:00　（脚本 f07a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105296,7 +105431,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第7章　16:00–17:00　后篇　（脚本 f07b）"
+   "text": "【第7章　16:00–17:00　后篇　（脚本 f07b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106686,7 +106822,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　17:00–18:00　（脚本 f08a）"
+   "text": "【第8章　17:00–18:00　（脚本 f08a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109131,7 +109268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第8章　17:00–18:00　后篇　（脚本 f08b）"
+   "text": "【第8章　17:00–18:00　后篇　（脚本 f08b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110061,7 +110199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　（脚本 f09a）"
+   "text": "【第9章　18:00–19:00　（脚本 f09a）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112746,7 +112885,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　后篇　（脚本 f09b）"
+   "text": "【第9章　18:00–19:00　后篇　（脚本 f09b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -115066,17 +115206,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 御法川実（フリーライター） 篇时间线：第2章,第3章,第4章,第5章,第6章,第7章,第8章,第9章（共 8 章）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第6部　ジャック・スタンリー（米国大使館 保安課）"
+   "text": "【※ 御法川実（フリーライター） 篇时间线：第2章,第3章,第4章,第5章,第6章,第7章,第8章,第9章（共 8 章）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　（脚本 j09a）"
+   "text": "→ 进入「第6部　ジャック・スタンリー（米国大使館 保安課）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第6部　ジャック・スタンリー（米国大使館 保安課）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第6部　ジャック・スタンリー（米国大使館 保安課）",
+   "anchor": "part-part_006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【第9章　18:00–19:00　（脚本 j09a）】",
+   "anchor": "node-n_00084",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -117571,7 +117727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　后篇　（脚本 j09b）"
+   "text": "【第9章　18:00–19:00　后篇　（脚本 j09b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118761,17 +118918,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ ジャック・スタンリー（米国大使館 保安課） 篇时间线：第9章（共 1 章）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第7部　建野京三（刑事）"
+   "text": "【※ ジャック・スタンリー（米国大使館 保安課） 篇时间线：第9章（共 1 章）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　（脚本 t09a）"
+   "text": "→ 进入「第7部　建野京三（刑事）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第7部　建野京三（刑事）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第7部　建野京三（刑事）",
+   "anchor": "part-part_007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【第9章　18:00–19:00　（脚本 t09a）】",
+   "anchor": "node-n_00087",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121251,7 +121424,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第9章　18:00–19:00　后篇　（脚本 t09b）"
+   "text": "【第9章　18:00–19:00　后篇　（脚本 t09b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122301,17 +122475,33 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ 建野京三（刑事） 篇时间线：第9章（共 1 章）"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第8部　番外篇（ボーナスシナリオ）"
+   "text": "【※ 建野京三（刑事） 篇时间线：第9章（共 1 章）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "カナン編　（脚本 c01a；开启条件：真END（NEVER ENDS）后开放）"
+   "text": "→ 进入「第8部　番外篇（ボーナスシナリオ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第8部　番外篇（ボーナスシナリオ）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "第8部　番外篇（ボーナスシナリオ）",
+   "anchor": "part-part_008"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【カナン編　（脚本 c01a；开启条件：真END（NEVER ENDS）后开放）】",
+   "anchor": "node-n_00090",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133171,7 +133361,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "鈴音編　（脚本 s01a；开启条件：通常END + BAD END 50 个后开放）"
+   "text": "【鈴音編　（脚本 s01a；开启条件：通常END + BAD END 50 个后开放）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136916,7 +137107,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "エコ吉編　（脚本 e01a；开启条件：读完カナン編与鈴音編后，从本篇特定 TIP 跳入）"
+   "text": "【エコ吉編　（脚本 e01a；开启条件：读完カナン編与鈴音編后，从本篇特定 TIP 跳入）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141041,7 +141233,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "陰謀編　（脚本 inbou；开启条件：全 22 个特别篇 + 85 个 BAD END 后开放）"
+   "text": "【陰謀編　（脚本 inbou；开启条件：全 22 个特别篇 + 85 个 BAD END 后开放）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141344,14 +141537,29 @@
    "text": "我々が勝利する日はそう遠くない。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第9部　终章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第9部　终章」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第9部　终章"
+   "text": "第9部　终章",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "终章 A（epi）　（脚本 epi）"
+   "text": "【终章 A（epi）　（脚本 epi）】",
+   "anchor": "node-n_00094",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143571,7 +143779,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "终章 B（epi_b）　（脚本 epi_b）"
+   "text": "【终章 B（epi_b）　（脚本 epi_b）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144669,14 +144878,29 @@
    "text": "暗闇に染まることを拒むような小さな光の群れだった。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　官方梗概・人物・TIPS」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　官方梗概・人物・TIPS」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　官方梗概・人物・TIPS"
+   "text": "附录　官方梗概・人物・TIPS",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "あらすじ（官方逐章梗概，37 条）"
+   "text": "【あらすじ（官方逐章梗概，37 条）】",
+   "anchor": "node-n_00096",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144871,7 +145095,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "人物介绍（sub）"
+   "text": "【人物介绍（sub）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156466,7 +156691,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "TIPS 用語集（tip）"
+   "text": "【TIPS 用語集（tip）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159710,5 +159936,6 @@
   }
  ],
  "status": [],
- "title": "428 渋谷スクランブル（主角×章节重排）"
+ "title": "428 渋谷スクランブル（主角×章节重排）",
+ "cover": "data/cg_assets/050-428 Shibuya Scramble/cover.jpg"
 }

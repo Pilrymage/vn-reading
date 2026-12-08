@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第九章　sc01（5 場）"
+   "text": "第二幕　第九章　sc01（5 場）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc01-001.ks"
+   "text": "【第 1 場　sc01-001.ks】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111,7 +114,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc01-002.ks"
+   "text": "【第 2 場　sc01-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -991,7 +995,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc01-003.ks"
+   "text": "【第 3 場　sc01-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2076,7 +2081,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc01-004.ks"
+   "text": "【第 4 場　sc01-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3566,7 +3572,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 場　sc01-005.ks"
+   "text": "【第 5 場　sc01-005.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5089,14 +5096,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十章　sc02（4 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十章　sc02（4 場）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十章　sc02（4 場）"
+   "text": "第二幕　第十章　sc02（4 場）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc02-001.ks"
+   "text": "【第 1 場　sc02-001.ks】",
+   "anchor": "node-n_00007",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5986,7 +6008,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc02-002.ks"
+   "text": "【第 2 場　sc02-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7491,7 +7514,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc02-003.ks"
+   "text": "【第 3 場　sc02-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8681,7 +8705,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc02-004.ks"
+   "text": "【第 4 場　sc02-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9549,14 +9574,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十一章　sc03（4 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十一章　sc03（4 場）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十一章　sc03（4 場）"
+   "text": "第二幕　第十一章　sc03（4 場）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc03-001.ks"
+   "text": "【第 1 場　sc03-001.ks】",
+   "anchor": "node-n_00012",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11006,7 +11046,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc03-002.ks"
+   "text": "【第 2 場　sc03-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12191,7 +12232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc03-003.ks"
+   "text": "【第 3 場　sc03-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12596,7 +12638,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc03-004.ks"
+   "text": "【第 4 場　sc03-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13534,14 +13577,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十二章　sc04（6 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十二章　sc04（6 場）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十二章　sc04（6 場）"
+   "text": "第二幕　第十二章　sc04（6 場）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc04-001.ks"
+   "text": "【第 1 場　sc04-001.ks】",
+   "anchor": "node-n_00017",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13786,7 +13844,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc04-002.ks"
+   "text": "【第 2 場　sc04-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14096,7 +14155,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc04-003.ks"
+   "text": "【第 3 場　sc04-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14331,7 +14391,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc04-004.ks"
+   "text": "【第 4 場　sc04-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15301,7 +15362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 場　sc04-005.ks"
+   "text": "【第 5 場　sc04-005.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16076,7 +16138,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 場　sc04-006.ks"
+   "text": "【第 6 場　sc04-006.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17259,14 +17322,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十三章　sc05（5 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十三章　sc05（5 場）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十三章　sc05（5 場）"
+   "text": "第二幕　第十三章　sc05（5 場）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc05-001.ks"
+   "text": "【第 1 場　sc05-001.ks】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18306,7 +18384,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc05-002.ks"
+   "text": "【第 2 場　sc05-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19921,7 +20000,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc05-003.ks"
+   "text": "【第 3 場　sc05-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20986,7 +21066,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc05-004.ks"
+   "text": "【第 4 場　sc05-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21351,7 +21432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 場　sc05-005.ks"
+   "text": "【第 5 場　sc05-005.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22454,14 +22536,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十四章　sc06（6 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十四章　sc06（6 場）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十四章　sc06（6 場）"
+   "text": "第二幕　第十四章　sc06（6 場）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc06-001.ks"
+   "text": "【第 1 場　sc06-001.ks】",
+   "anchor": "node-n_00030",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23226,7 +23323,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc06-002.ks"
+   "text": "【第 2 場　sc06-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23651,7 +23749,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc06-003.ks"
+   "text": "【第 3 場　sc06-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24696,7 +24795,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc06-004.ks"
+   "text": "【第 4 場　sc06-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25046,7 +25146,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 場　sc06-005.ks"
+   "text": "【第 5 場　sc06-005.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25856,7 +25957,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 場　sc06-006.ks"
+   "text": "【第 6 場　sc06-006.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26029,14 +26131,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十五章　sc07（3 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十五章　sc07（3 場）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十五章　sc07（3 場）"
+   "text": "第二幕　第十五章　sc07（3 場）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc07-001.ks"
+   "text": "【第 1 場　sc07-001.ks】",
+   "anchor": "node-n_00037",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27026,7 +27143,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc07-002.ks"
+   "text": "【第 2 場　sc07-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27766,7 +27884,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc07-003.ks"
+   "text": "【第 3 場　sc07-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29319,14 +29438,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十六章　sc08（4 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十六章　sc08（4 場）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十六章　sc08（4 場）"
+   "text": "第二幕　第十六章　sc08（4 場）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc08-001.ks"
+   "text": "【第 1 場　sc08-001.ks】",
+   "anchor": "node-n_00041",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30016,7 +30150,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc08-002.ks"
+   "text": "【第 2 場　sc08-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30881,7 +31016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc08-003.ks"
+   "text": "【第 3 場　sc08-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31441,7 +31577,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc08-004.ks"
+   "text": "【第 4 場　sc08-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32914,14 +33051,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十七章　sc09（5 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十七章　sc09（5 場）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十七章　sc09（5 場）"
+   "text": "第二幕　第十七章　sc09（5 場）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc09-001.ks"
+   "text": "【第 1 場　sc09-001.ks】",
+   "anchor": "node-n_00046",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33481,7 +33633,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc09-002.ks"
+   "text": "【第 2 場　sc09-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33881,7 +34034,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc09-003.ks"
+   "text": "【第 3 場　sc09-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34836,7 +34990,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc09-004.ks"
+   "text": "【第 4 場　sc09-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35036,7 +35191,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 場　sc09-005.ks"
+   "text": "【第 5 場　sc09-005.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36019,14 +36175,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十八章　sc10（6 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十八章　sc10（6 場）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十八章　sc10（6 場）"
+   "text": "第二幕　第十八章　sc10（6 場）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc10-001.ks"
+   "text": "【第 1 場　sc10-001.ks】",
+   "anchor": "node-n_00052",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37326,7 +37497,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc10-002.ks"
+   "text": "【第 2 場　sc10-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37861,7 +38033,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 3 場　sc10-003.ks"
+   "text": "【第 3 場　sc10-003.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38446,7 +38619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 4 場　sc10-004.ks"
+   "text": "【第 4 場　sc10-004.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38696,7 +38870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 5 場　sc10-005.ks"
+   "text": "【第 5 場　sc10-005.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39996,7 +40171,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 6 場　sc10-006.ks"
+   "text": "【第 6 場　sc10-006.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40339,14 +40515,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　第十九章　sc11（2 場）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　第十九章　sc11（2 場）」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　第十九章　sc11（2 場）"
+   "text": "第二幕　第十九章　sc11（2 場）",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 1 場　sc11-001.ks"
+   "text": "【第 1 場　sc11-001.ks】",
+   "anchor": "node-n_00059",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40951,7 +41142,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第 2 場　sc11-002.ks"
+   "text": "【第 2 場　sc11-002.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42902,8 +43094,1526 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：ev04_01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev04_01.jpg",
+   "asset_id": "ev04_01",
+   "group_id": "ev04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev04_02.jpg",
+   "asset_id": "ev04_02",
+   "group_id": "ev04",
+   "caption": "差分 2/2：ev04_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：ev05_01（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev05_01.jpg",
+   "asset_id": "ev05_01",
+   "group_id": "ev05",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev05_02.jpg",
+   "asset_id": "ev05_02",
+   "group_id": "ev05",
+   "caption": "差分 2/4：ev05_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev05_03.jpg",
+   "asset_id": "ev05_03",
+   "group_id": "ev05",
+   "caption": "差分 3/4：ev05_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev05_04.jpg",
+   "asset_id": "ev05_04",
+   "group_id": "ev05",
+   "caption": "差分 4/4：ev05_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：ev06_01（共 5 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev06_01.jpg",
+   "asset_id": "ev06_01",
+   "group_id": "ev06",
+   "caption": "差分 1/5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev06_02.jpg",
+   "asset_id": "ev06_02",
+   "group_id": "ev06",
+   "caption": "差分 2/5：ev06_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev06_03.jpg",
+   "asset_id": "ev06_03",
+   "group_id": "ev06",
+   "caption": "差分 3/5：ev06_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev06_04.jpg",
+   "asset_id": "ev06_04",
+   "group_id": "ev06",
+   "caption": "差分 4/5：ev06_04"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev06_05.jpg",
+   "asset_id": "ev06_05",
+   "group_id": "ev06",
+   "caption": "差分 5/5：ev06_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：ev07_01（共 9 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_01.jpg",
+   "asset_id": "ev07_01",
+   "group_id": "ev07",
+   "caption": "差分 1/9"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_02.jpg",
+   "asset_id": "ev07_02",
+   "group_id": "ev07",
+   "caption": "差分 2/9：ev07_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_03.jpg",
+   "asset_id": "ev07_03",
+   "group_id": "ev07",
+   "caption": "差分 3/9：ev07_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_04.jpg",
+   "asset_id": "ev07_04",
+   "group_id": "ev07",
+   "caption": "差分 4/9：ev07_04"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_05.jpg",
+   "asset_id": "ev07_05",
+   "group_id": "ev07",
+   "caption": "差分 5/9：ev07_05"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_06.jpg",
+   "asset_id": "ev07_06",
+   "group_id": "ev07",
+   "caption": "差分 6/9：ev07_06"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_07.jpg",
+   "asset_id": "ev07_07",
+   "group_id": "ev07",
+   "caption": "差分 7/9：ev07_07"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_08.jpg",
+   "asset_id": "ev07_08",
+   "group_id": "ev07",
+   "caption": "差分 8/9：ev07_08"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev07_09.jpg",
+   "asset_id": "ev07_09",
+   "group_id": "ev07",
+   "caption": "差分 9/9：ev07_09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：ev09_01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev09_01.jpg",
+   "asset_id": "ev09_01",
+   "group_id": "ev09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev09_02.jpg",
+   "asset_id": "ev09_02",
+   "group_id": "ev09",
+   "caption": "差分 2/2：ev09_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：ev12_01（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev12_01.jpg",
+   "asset_id": "ev12_01",
+   "group_id": "ev12",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev12_02.jpg",
+   "asset_id": "ev12_02",
+   "group_id": "ev12",
+   "caption": "差分 2/3：ev12_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev12_03.jpg",
+   "asset_id": "ev12_03",
+   "group_id": "ev12",
+   "caption": "差分 3/3：ev12_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：ev13_01（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev13_01.jpg",
+   "asset_id": "ev13_01",
+   "group_id": "ev13",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev13_02.jpg",
+   "asset_id": "ev13_02",
+   "group_id": "ev13",
+   "caption": "差分 2/3：ev13_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev13_03.jpg",
+   "asset_id": "ev13_03",
+   "group_id": "ev13",
+   "caption": "差分 3/3：ev13_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：ev14_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev14_01.jpg",
+   "asset_id": "ev14_01",
+   "group_id": "ev14",
+   "caption": "ev14_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：ev15_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev15_01.jpg",
+   "asset_id": "ev15_01",
+   "group_id": "ev15",
+   "caption": "ev15_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：ev17_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev17_01.jpg",
+   "asset_id": "ev17_01",
+   "group_id": "ev17",
+   "caption": "ev17_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：ev20_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev20",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev20_01.jpg",
+   "asset_id": "ev20_01",
+   "group_id": "ev20",
+   "caption": "ev20_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：ev21_01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev21",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev21_01.jpg",
+   "asset_id": "ev21_01",
+   "group_id": "ev21",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev21_02.jpg",
+   "asset_id": "ev21_02",
+   "group_id": "ev21",
+   "caption": "差分 2/2：ev21_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：ev23_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev23_01.jpg",
+   "asset_id": "ev23_01",
+   "group_id": "ev23",
+   "caption": "ev23_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：ev25_01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev25",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev25_01.jpg",
+   "asset_id": "ev25_01",
+   "group_id": "ev25",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev25_02.jpg",
+   "asset_id": "ev25_02",
+   "group_id": "ev25",
+   "caption": "差分 2/2：ev25_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：ev26_01（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev26",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev26_01.jpg",
+   "asset_id": "ev26_01",
+   "group_id": "ev26",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev26_02.jpg",
+   "asset_id": "ev26_02",
+   "group_id": "ev26",
+   "caption": "差分 2/4：ev26_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev26_03.jpg",
+   "asset_id": "ev26_03",
+   "group_id": "ev26",
+   "caption": "差分 3/4：ev26_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev26_04.jpg",
+   "asset_id": "ev26_04",
+   "group_id": "ev26",
+   "caption": "差分 4/4：ev26_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：ev27_01（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev27",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev27_01.jpg",
+   "asset_id": "ev27_01",
+   "group_id": "ev27",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev27_02.jpg",
+   "asset_id": "ev27_02",
+   "group_id": "ev27",
+   "caption": "差分 2/3：ev27_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev27_03.jpg",
+   "asset_id": "ev27_03",
+   "group_id": "ev27",
+   "caption": "差分 3/3：ev27_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：ev28_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev28",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev28_01.jpg",
+   "asset_id": "ev28_01",
+   "group_id": "ev28",
+   "caption": "ev28_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：ev31_01（共 6 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev31",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev31_01.jpg",
+   "asset_id": "ev31_01",
+   "group_id": "ev31",
+   "caption": "差分 1/6"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev31_02.jpg",
+   "asset_id": "ev31_02",
+   "group_id": "ev31",
+   "caption": "差分 2/6：ev31_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev31_03.jpg",
+   "asset_id": "ev31_03",
+   "group_id": "ev31",
+   "caption": "差分 3/6：ev31_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev31_04.jpg",
+   "asset_id": "ev31_04",
+   "group_id": "ev31",
+   "caption": "差分 4/6：ev31_04"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev31_05.jpg",
+   "asset_id": "ev31_05",
+   "group_id": "ev31",
+   "caption": "差分 5/6：ev31_05"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev31_06.jpg",
+   "asset_id": "ev31_06",
+   "group_id": "ev31",
+   "caption": "差分 6/6：ev31_06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：ev33_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev33",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev33_01.jpg",
+   "asset_id": "ev33_01",
+   "group_id": "ev33",
+   "caption": "ev33_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：ev34_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev34",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev34_01.jpg",
+   "asset_id": "ev34_01",
+   "group_id": "ev34",
+   "caption": "ev34_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：ev35_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev35",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev35_01.jpg",
+   "asset_id": "ev35_01",
+   "group_id": "ev35",
+   "caption": "ev35_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：ev36_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev36",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev36_01.jpg",
+   "asset_id": "ev36_01",
+   "group_id": "ev36",
+   "caption": "ev36_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：ev37_01（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev37",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev37_01.jpg",
+   "asset_id": "ev37_01",
+   "group_id": "ev37",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev37_02.jpg",
+   "asset_id": "ev37_02",
+   "group_id": "ev37",
+   "caption": "差分 2/4：ev37_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev37_03.jpg",
+   "asset_id": "ev37_03",
+   "group_id": "ev37",
+   "caption": "差分 3/4：ev37_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev37_04.jpg",
+   "asset_id": "ev37_04",
+   "group_id": "ev37",
+   "caption": "差分 4/4：ev37_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：ev39_01（共 5 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev39",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev39_01.jpg",
+   "asset_id": "ev39_01",
+   "group_id": "ev39",
+   "caption": "差分 1/5"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev39_02.jpg",
+   "asset_id": "ev39_02",
+   "group_id": "ev39",
+   "caption": "差分 2/5：ev39_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev39_03.jpg",
+   "asset_id": "ev39_03",
+   "group_id": "ev39",
+   "caption": "差分 3/5：ev39_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev39_04.jpg",
+   "asset_id": "ev39_04",
+   "group_id": "ev39",
+   "caption": "差分 4/5：ev39_04"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev39_05.jpg",
+   "asset_id": "ev39_05",
+   "group_id": "ev39",
+   "caption": "差分 5/5：ev39_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：ev40_01（共 9 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev40",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_01.jpg",
+   "asset_id": "ev40_01",
+   "group_id": "ev40",
+   "caption": "差分 1/9"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_02.jpg",
+   "asset_id": "ev40_02",
+   "group_id": "ev40",
+   "caption": "差分 2/9：ev40_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_03.jpg",
+   "asset_id": "ev40_03",
+   "group_id": "ev40",
+   "caption": "差分 3/9：ev40_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_04.jpg",
+   "asset_id": "ev40_04",
+   "group_id": "ev40",
+   "caption": "差分 4/9：ev40_04"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_05.jpg",
+   "asset_id": "ev40_05",
+   "group_id": "ev40",
+   "caption": "差分 5/9：ev40_05"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_06.jpg",
+   "asset_id": "ev40_06",
+   "group_id": "ev40",
+   "caption": "差分 6/9：ev40_06"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_07.jpg",
+   "asset_id": "ev40_07",
+   "group_id": "ev40",
+   "caption": "差分 7/9：ev40_07"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_08.jpg",
+   "asset_id": "ev40_08",
+   "group_id": "ev40",
+   "caption": "差分 8/9：ev40_08"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev40_09.jpg",
+   "asset_id": "ev40_09",
+   "group_id": "ev40",
+   "caption": "差分 9/9：ev40_09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：ev41_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev41",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev41_01.jpg",
+   "asset_id": "ev41_01",
+   "group_id": "ev41",
+   "caption": "ev41_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：ev42_01（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev42",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev42_01.jpg",
+   "asset_id": "ev42_01",
+   "group_id": "ev42",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev42_02.jpg",
+   "asset_id": "ev42_02",
+   "group_id": "ev42",
+   "caption": "差分 2/4：ev42_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev42_03.jpg",
+   "asset_id": "ev42_03",
+   "group_id": "ev42",
+   "caption": "差分 3/4：ev42_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev42_04.jpg",
+   "asset_id": "ev42_04",
+   "group_id": "ev42",
+   "caption": "差分 4/4：ev42_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：ev43_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev43",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev43_01.jpg",
+   "asset_id": "ev43_01",
+   "group_id": "ev43",
+   "caption": "ev43_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：ev45_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev45",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev45_01.jpg",
+   "asset_id": "ev45_01",
+   "group_id": "ev45",
+   "caption": "ev45_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：ev46_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev46",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev46_01.jpg",
+   "asset_id": "ev46_01",
+   "group_id": "ev46",
+   "caption": "ev46_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：ev47_01（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev47",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev47_01.jpg",
+   "asset_id": "ev47_01",
+   "group_id": "ev47",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev47_02.jpg",
+   "asset_id": "ev47_02",
+   "group_id": "ev47",
+   "caption": "差分 2/3：ev47_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev47_03.jpg",
+   "asset_id": "ev47_03",
+   "group_id": "ev47",
+   "caption": "差分 3/3：ev47_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：ev48_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev48",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev48_01.jpg",
+   "asset_id": "ev48_01",
+   "group_id": "ev48",
+   "caption": "ev48_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：ev49_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev49",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev49_01.jpg",
+   "asset_id": "ev49_01",
+   "group_id": "ev49",
+   "caption": "ev49_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：ev50_01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev50",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev50_01.jpg",
+   "asset_id": "ev50_01",
+   "group_id": "ev50",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev50_02.jpg",
+   "asset_id": "ev50_02",
+   "group_id": "ev50",
+   "caption": "差分 2/2：ev50_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：ev51_01（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev51",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev51_01.jpg",
+   "asset_id": "ev51_01",
+   "group_id": "ev51",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev51_02.jpg",
+   "asset_id": "ev51_02",
+   "group_id": "ev51",
+   "caption": "差分 2/4：ev51_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev51_03.jpg",
+   "asset_id": "ev51_03",
+   "group_id": "ev51",
+   "caption": "差分 3/4：ev51_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev51_04.jpg",
+   "asset_id": "ev51_04",
+   "group_id": "ev51",
+   "caption": "差分 4/4：ev51_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：ev53_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev53",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev53_01.jpg",
+   "asset_id": "ev53_01",
+   "group_id": "ev53",
+   "caption": "ev53_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：ev54_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev54",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev54_01.jpg",
+   "asset_id": "ev54_01",
+   "group_id": "ev54",
+   "caption": "ev54_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：ev55_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev55",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev55_01.jpg",
+   "asset_id": "ev55_01",
+   "group_id": "ev55",
+   "caption": "ev55_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：ev56_01（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev56",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev56_01.jpg",
+   "asset_id": "ev56_01",
+   "group_id": "ev56",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev56_02.jpg",
+   "asset_id": "ev56_02",
+   "group_id": "ev56",
+   "caption": "差分 2/2：ev56_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：ev58_01（共 6 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev58",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev58_01.jpg",
+   "asset_id": "ev58_01",
+   "group_id": "ev58",
+   "caption": "差分 1/6"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev58_02.jpg",
+   "asset_id": "ev58_02",
+   "group_id": "ev58",
+   "caption": "差分 2/6：ev58_02"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev58_03.jpg",
+   "asset_id": "ev58_03",
+   "group_id": "ev58",
+   "caption": "差分 3/6：ev58_03"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev58_04.jpg",
+   "asset_id": "ev58_04",
+   "group_id": "ev58",
+   "caption": "差分 4/6：ev58_04"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev58_05.jpg",
+   "asset_id": "ev58_05",
+   "group_id": "ev58",
+   "caption": "差分 5/6：ev58_05"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev58_06.jpg",
+   "asset_id": "ev58_06",
+   "group_id": "ev58",
+   "caption": "差分 6/6：ev58_06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：ev59_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev59",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/ev59_01.jpg",
+   "asset_id": "ev59_01",
+   "group_id": "ev59",
+   "caption": "ev59_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "WORLD END ECONOMiCA episode.02"
+ "title": "WORLD END ECONOMiCA episode.02",
+ "cover": "data/cg_assets/45002-WORLD END ECONOMiCA EP.02/cover.jpg"
 }

@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　本篇（四十景，archive 第一份脚本）"
+   "text": "第一部　本篇（四十景，archive 第一份脚本）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "第01景　DRAGON'S TAIL TALE -SIN-　（script\\dk0100.nps）"
+   "text": "【第01景　DRAGON'S TAIL TALE -SIN-　（script\\dk0100.nps）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66,7 +69,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第02景　BLUE LIMBO　（script\\dk0101.nps）"
+   "text": "【第02景　BLUE LIMBO　（script\\dk0101.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246,7 +250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第03景　FIRST SELECT　（script\\dk0102.nps）"
+   "text": "【第03景　FIRST SELECT　（script\\dk0102.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -501,7 +506,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第04景　BOY MEETS DRAGON　（script\\dk0103.nps）"
+   "text": "【第04景　BOY MEETS DRAGON　（script\\dk0103.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -816,7 +822,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第05景　DRAGON SLAYER　（script\\dk0104.nps）"
+   "text": "【第05景　DRAGON SLAYER　（script\\dk0104.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1101,7 +1108,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第06景　BOY MEETS GIRL　（script\\dk0105.nps）"
+   "text": "【第06景　BOY MEETS GIRL　（script\\dk0105.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1726,7 +1734,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第07景　GIRL EATS BOY　（script\\dk0106.nps）"
+   "text": "【第07景　GIRL EATS BOY　（script\\dk0106.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2271,7 +2280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第08景　SWEET HOME　（script\\dk0107.nps）"
+   "text": "【第08景　SWEET HOME　（script\\dk0107.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -2681,7 +2691,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第09景　DRAGON'S TAIL TALE -WHEEL-　（script\\dk0200.nps）"
+   "text": "【第09景　DRAGON'S TAIL TALE -WHEEL-　（script\\dk0200.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2706,7 +2717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第10景　SCHOOL RUMBLE　（script\\dk0201.nps）"
+   "text": "【第10景　SCHOOL RUMBLE　（script\\dk0201.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3086,7 +3098,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第11景　DRAGON RUMBLE　（script\\dk0202.nps）"
+   "text": "【第11景　DRAGON RUMBLE　（script\\dk0202.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3291,7 +3304,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第12景　KISS OF FIRE　（script\\dk0203.nps）"
+   "text": "【第12景　KISS OF FIRE　（script\\dk0203.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3656,7 +3670,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第13景　H01_VIRGIN SNOW　（script\\dk0204.nps）"
+   "text": "【第13景　H01_VIRGIN SNOW　（script\\dk0204.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5401,7 +5416,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第14景　GUNG HO MOM　（script\\dk0205.nps）"
+   "text": "【第14景　GUNG HO MOM　（script\\dk0205.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5696,7 +5712,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第15景　D vs M　（script\\dk0206.nps）"
+   "text": "【第15景　D vs M　（script\\dk0206.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6416,7 +6433,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第16景　SIEGFRIED　（script\\dk0207.nps）"
+   "text": "【第16景　SIEGFRIED　（script\\dk0207.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -6811,7 +6829,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第17景　LINDEN LEAF　（script\\dk0208.nps）"
+   "text": "【第17景　LINDEN LEAF　（script\\dk0208.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7476,7 +7495,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第18景　BLOOD OF FEFNIR　（script\\dk0209.nps）"
+   "text": "【第18景　BLOOD OF FEFNIR　（script\\dk0209.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7996,7 +8016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第19景　H02_SEXUAL LOLLIPOP　（script\\dk0210.nps）"
+   "text": "【第19景　H02_SEXUAL LOLLIPOP　（script\\dk0210.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8931,7 +8952,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第20景　DRAGON'S TAIL TALE -LEVIATHAN-　（script\\dk0300.nps）"
+   "text": "【第20景　DRAGON'S TAIL TALE -LEVIATHAN-　（script\\dk0300.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9041,7 +9063,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第21景　MORNING AFTER KILL　（script\\dk0301.nps）"
+   "text": "【第21景　MORNING AFTER KILL　（script\\dk0301.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9501,7 +9524,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第22景　MEN'S JUNAN　（script\\dk0302.nps）"
+   "text": "【第22景　MEN'S JUNAN　（script\\dk0302.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9696,7 +9720,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第23景　DATE AND DRAGON　（script\\dk0303.nps）"
+   "text": "【第23景　DATE AND DRAGON　（script\\dk0303.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10416,7 +10441,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第24景　DRAGON'S TAIL TALE -BASILISK-　（script\\dk0400.nps）"
+   "text": "【第24景　DRAGON'S TAIL TALE -BASILISK-　（script\\dk0400.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10431,7 +10457,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第25景　DRAGON CHARM　（script\\dk0401.nps）"
+   "text": "【第25景　DRAGON CHARM　（script\\dk0401.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10886,7 +10913,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第26景　HO3_BEAUTY DRAGON AND THE BEAST　（script\\dk0402.nps）"
+   "text": "【第26景　HO3_BEAUTY DRAGON AND THE BEAST　（script\\dk0402.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13096,7 +13124,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第27景　DRAGON'S TAIL TALE -HERO-　（script\\dk0500.nps）"
+   "text": "【第27景　DRAGON'S TAIL TALE -HERO-　（script\\dk0500.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13216,7 +13245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第28景　SHOW AGAIN　（script\\dk0501.nps）"
+   "text": "【第28景　SHOW AGAIN　（script\\dk0501.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -13551,7 +13581,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第29景　（无题・本篇终局）　（script\\dk0502a.nps）"
+   "text": "【第29景　（无题・本篇终局）　（script\\dk0502a.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14156,7 +14187,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第30景　ed01_JABBERWOCKY　（script\\dk0502b_ed.nps）"
+   "text": "【第30景　ed01_JABBERWOCKY　（script\\dk0502b_ed.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14191,7 +14223,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第31景　DRAGON SLAYER SLAYER　（script\\dk0503a.nps）"
+   "text": "【第31景　DRAGON SLAYER SLAYER　（script\\dk0503a.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14471,7 +14504,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第32景　ed02_HERO LOST　（script\\dk0503b_ed.nps）"
+   "text": "【第32景　ed02_HERO LOST　（script\\dk0503b_ed.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14561,7 +14595,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第33景　GOLDEN GENOME　（script\\dk0504.nps）"
+   "text": "【第33景　GOLDEN GENOME　（script\\dk0504.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14866,7 +14901,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第34景　AUTOMATIC HEROISM　（script\\dk0505.nps）"
+   "text": "【第34景　AUTOMATIC HEROISM　（script\\dk0505.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15161,7 +15197,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第35景　DANCING WITH DRAGON　（script\\dk0506.nps）"
+   "text": "【第35景　DANCING WITH DRAGON　（script\\dk0506.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16076,7 +16113,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第36景　DRAGON'S TAIL TALE -Dra+KoI-　（script\\dk0600.nps）"
+   "text": "【第36景　DRAGON'S TAIL TALE -Dra+KoI-　（script\\dk0600.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16441,7 +16479,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第37景　DRAGON ASH　（script\\dk0601a.nps）"
+   "text": "【第37景　DRAGON ASH　（script\\dk0601a.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16501,7 +16540,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第38景　HAPPY HAPPY PULP END　（script\\dk0601b.nps）"
+   "text": "【第38景　HAPPY HAPPY PULP END　（script\\dk0601b.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17126,7 +17166,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第39景　DRAGON'S TAIL TALE -MOTE IN EYE-　（script\\dk0701a_ed.nps）"
+   "text": "【第39景　DRAGON'S TAIL TALE -MOTE IN EYE-　（script\\dk0701a_ed.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17196,7 +17237,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "第40景　DRAGON'S TAIL TALE -LOVE SONG-　（script\\dk0701b_ed.nps）"
+   "text": "【第40景　DRAGON'S TAIL TALE -LOVE SONG-　（script\\dk0701b_ed.nps）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17239,14 +17281,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　回想（ex_rec01–04，四景）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　回想（ex_rec01–04，四景）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　回想（ex_rec01–04，四景）"
+   "text": "第二部　回想（ex_rec01–04，四景）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想一　script\\ex_rec01.nps"
+   "text": "【回想一　script\\ex_rec01.nps】",
+   "anchor": "node-n_00042",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18636,7 +18693,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想二　script\\ex_rec02.nps"
+   "text": "【回想二　script\\ex_rec02.nps】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19631,7 +19689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想三　script\\ex_rec03.nps"
+   "text": "【回想三　script\\ex_rec03.nps】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20891,7 +20950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "回想四　script\\ex_rec04.nps"
+   "text": "【回想四　script\\ex_rec04.nps】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22589,14 +22649,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　複製（archive 第二份脚本，与第一・二部逐字节相同）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　複製（archive 第二份脚本，与第一・二部逐字节相同）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　複製（archive 第二份脚本，与第一・二部逐字节相同）"
+   "text": "第三部　複製（archive 第二份脚本，与第一・二部逐字节相同）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "複製スクリプト一式（45 个文档，4424 段 / 77760 字；内容与第一・二部逐字节相同，仅存档冗余，可跳过）"
+   "text": "【複製スクリプト一式（45 个文档，4424 段 / 77760 字；内容与第一・二部逐字节相同，仅存档冗余，可跳过）】",
+   "anchor": "node-n_00047",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44724,14 +44799,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录　鉴赏模式・选单・引擎残留」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录　鉴赏模式・选单・引擎残留」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录　鉴赏模式・选单・引擎残留"
+   "text": "附录　鉴赏模式・选单・引擎残留",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "引擎残留（menu.nps 的 // 注释行漏进正文）"
+   "text": "【引擎残留（menu.nps 的 // 注释行漏进正文）】",
+   "anchor": "node-n_00049",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44742,8 +44832,1023 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：ev1_跳躍】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev1_跳躍",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev1.jpg",
+   "asset_id": "ev1",
+   "group_id": "ev1_跳躍",
+   "caption": "ev1_跳躍"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：ev2_キスシーン】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev2_キスシーン",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev2.jpg",
+   "asset_id": "ev2",
+   "group_id": "ev2_キスシーン",
+   "caption": "ev2_キスシーン"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：ev3_エンディング】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_エンディング",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3.jpg",
+   "asset_id": "ev3",
+   "group_id": "ev3_エンディング",
+   "caption": "ev3_エンディング"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：ev3_エンディング02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_エンディング02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3__02.jpg",
+   "asset_id": "ev3__02",
+   "group_id": "ev3_エンディング02",
+   "caption": "ev3_エンディング02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：ev3_ドラゴン_爆発01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_ドラゴン_爆発01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____01.jpg",
+   "asset_id": "ev3____01",
+   "group_id": "ev3_ドラゴン_爆発01",
+   "caption": "ev3_ドラゴン_爆発01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：ev3_ドラゴン_爆発02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_ドラゴン_爆発02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____02.jpg",
+   "asset_id": "ev3____02",
+   "group_id": "ev3_ドラゴン_爆発02",
+   "caption": "ev3_ドラゴン_爆発02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：ev3_並ぶ戦車隊_夕01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_並ぶ戦車隊_夕01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____01_0007.jpg",
+   "asset_id": "ev3____01_0007",
+   "group_id": "ev3_並ぶ戦車隊_夕01",
+   "caption": "ev3_並ぶ戦車隊_夕01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：ev3_並ぶ戦車隊_夕02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_並ぶ戦車隊_夕02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____02_0008.jpg",
+   "asset_id": "ev3____02_0008",
+   "group_id": "ev3_並ぶ戦車隊_夕02",
+   "caption": "ev3_並ぶ戦車隊_夕02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：ev3_並ぶ戦車隊_嵐01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_並ぶ戦車隊_嵐01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____01_0009.jpg",
+   "asset_id": "ev3____01_0009",
+   "group_id": "ev3_並ぶ戦車隊_嵐01",
+   "caption": "ev3_並ぶ戦車隊_嵐01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：ev3_並ぶ戦車隊_嵐02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_並ぶ戦車隊_嵐02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____02_0010.jpg",
+   "asset_id": "ev3____02_0010",
+   "group_id": "ev3_並ぶ戦車隊_嵐02",
+   "caption": "ev3_並ぶ戦車隊_嵐02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：ev3_並ぶ戦車隊_曇01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_並ぶ戦車隊_曇01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____01_0011.jpg",
+   "asset_id": "ev3____01_0011",
+   "group_id": "ev3_並ぶ戦車隊_曇01",
+   "caption": "ev3_並ぶ戦車隊_曇01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：ev3_並ぶ戦車隊_曇02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_並ぶ戦車隊_曇02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____02_0012.jpg",
+   "asset_id": "ev3____02_0012",
+   "group_id": "ev3_並ぶ戦車隊_曇02",
+   "caption": "ev3_並ぶ戦車隊_曇02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：ev3_戦闘機_夕01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機_夕01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____01_0013.jpg",
+   "asset_id": "ev3____01_0013",
+   "group_id": "ev3_戦闘機_夕01",
+   "caption": "ev3_戦闘機_夕01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：ev3_戦闘機_夕02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機_夕02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____02_0014.jpg",
+   "asset_id": "ev3____02_0014",
+   "group_id": "ev3_戦闘機_夕02",
+   "caption": "ev3_戦闘機_夕02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：ev3_戦闘機_嵐01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機_嵐01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____01_0015.jpg",
+   "asset_id": "ev3____01_0015",
+   "group_id": "ev3_戦闘機_嵐01",
+   "caption": "ev3_戦闘機_嵐01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：ev3_戦闘機_嵐02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機_嵐02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____02_0016.jpg",
+   "asset_id": "ev3____02_0016",
+   "group_id": "ev3_戦闘機_嵐02",
+   "caption": "ev3_戦闘機_嵐02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：ev3_戦闘機_曇01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機_曇01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____01_0017.jpg",
+   "asset_id": "ev3____01_0017",
+   "group_id": "ev3_戦闘機_曇01",
+   "caption": "ev3_戦闘機_曇01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：ev3_戦闘機_曇02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機_曇02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____02_0018.jpg",
+   "asset_id": "ev3____02_0018",
+   "group_id": "ev3_戦闘機_曇02",
+   "caption": "ev3_戦闘機_曇02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：ev3_戦闘機ミサイル発射_夕】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機ミサイル発射_夕",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3_0019.jpg",
+   "asset_id": "ev3_0019",
+   "group_id": "ev3_戦闘機ミサイル発射_夕",
+   "caption": "ev3_戦闘機ミサイル発射_夕"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：ev3_戦闘機ミサイル発射_嵐】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機ミサイル発射_嵐",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3_0020.jpg",
+   "asset_id": "ev3_0020",
+   "group_id": "ev3_戦闘機ミサイル発射_嵐",
+   "caption": "ev3_戦闘機ミサイル発射_嵐"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：ev3_戦闘機ミサイル発射_曇】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_戦闘機ミサイル発射_曇",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3_0021.jpg",
+   "asset_id": "ev3_0021",
+   "group_id": "ev3_戦闘機ミサイル発射_曇",
+   "caption": "ev3_戦闘機ミサイル発射_曇"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：ev3_竜殺しアップ_汎01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_竜殺しアップ_汎01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____01_0022.jpg",
+   "asset_id": "ev3____01_0022",
+   "group_id": "ev3_竜殺しアップ_汎01",
+   "caption": "ev3_竜殺しアップ_汎01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：ev3_竜殺しアップ_汎02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ev3_竜殺しアップ_汎02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/ev3____02_0023.jpg",
+   "asset_id": "ev3____02_0023",
+   "group_id": "ev3_竜殺しアップ_汎02",
+   "caption": "ev3_竜殺しアップ_汎02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：h_くぱぁa】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_くぱぁa",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h__a.jpg",
+   "asset_id": "h__a",
+   "group_id": "h_くぱぁa",
+   "caption": "h_くぱぁa"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：h_くぱぁb】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_くぱぁb",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h__b.jpg",
+   "asset_id": "h__b",
+   "group_id": "h_くぱぁb",
+   "caption": "h_くぱぁb"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：h_ふぇら】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_ふぇら",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h.jpg",
+   "asset_id": "h",
+   "group_id": "h_ふぇら",
+   "caption": "h_ふぇら"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：h_ふぇら_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_ふぇら_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___02.jpg",
+   "asset_id": "h___02",
+   "group_id": "h_ふぇら_02",
+   "caption": "h_ふぇら_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：h_パイズリ_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_パイズリ_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___01.jpg",
+   "asset_id": "h___01",
+   "group_id": "h_パイズリ_01",
+   "caption": "h_パイズリ_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：h_パイズリ_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_パイズリ_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___02_0029.jpg",
+   "asset_id": "h___02_0029",
+   "group_id": "h_パイズリ_02",
+   "caption": "h_パイズリ_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：h_フェラ】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_フェラ",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h_0030.jpg",
+   "asset_id": "h_0030",
+   "group_id": "h_フェラ",
+   "caption": "h_フェラ"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：h_後背位_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_後背位_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___01_0031.jpg",
+   "asset_id": "h___01_0031",
+   "group_id": "h_後背位_01",
+   "caption": "h_後背位_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：h_後背位_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_後背位_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___02_0032.jpg",
+   "asset_id": "h___02_0032",
+   "group_id": "h_後背位_02",
+   "caption": "h_後背位_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：h_後背位_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_後背位_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___03.jpg",
+   "asset_id": "h___03",
+   "group_id": "h_後背位_03",
+   "caption": "h_後背位_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：h_後背位_04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_後背位_04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___04.jpg",
+   "asset_id": "h___04",
+   "group_id": "h_後背位_04",
+   "caption": "h_後背位_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：h_後背位_05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_後背位_05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___05.jpg",
+   "asset_id": "h___05",
+   "group_id": "h_後背位_05",
+   "caption": "h_後背位_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：h_後背位_06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_後背位_06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___06.jpg",
+   "asset_id": "h___06",
+   "group_id": "h_後背位_06",
+   "caption": "h_後背位_06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：h_騎乗位_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_騎乗位_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___01_0037.jpg",
+   "asset_id": "h___01_0037",
+   "group_id": "h_騎乗位_01",
+   "caption": "h_騎乗位_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：h_騎乗位_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_騎乗位_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___02_0038.jpg",
+   "asset_id": "h___02_0038",
+   "group_id": "h_騎乗位_02",
+   "caption": "h_騎乗位_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：h_騎乗位_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_騎乗位_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___03_0039.jpg",
+   "asset_id": "h___03_0039",
+   "group_id": "h_騎乗位_03",
+   "caption": "h_騎乗位_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：h_騎乗位二回戦_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_騎乗位二回戦_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___01_0040.jpg",
+   "asset_id": "h___01_0040",
+   "group_id": "h_騎乗位二回戦_01",
+   "caption": "h_騎乗位二回戦_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：h_騎乗位二回戦_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_騎乗位二回戦_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___02_0041.jpg",
+   "asset_id": "h___02_0041",
+   "group_id": "h_騎乗位二回戦_02",
+   "caption": "h_騎乗位二回戦_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：h_騎乗位二回戦_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-h_騎乗位二回戦_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/h___03_0042.jpg",
+   "asset_id": "h___03_0042",
+   "group_id": "h_騎乗位二回戦_03",
+   "caption": "h_騎乗位二回戦_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：竜姫ブレス_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-竜姫ブレス_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/01.jpg",
+   "asset_id": "01",
+   "group_id": "竜姫ブレス_01",
+   "caption": "竜姫ブレス_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：竜姫ブレス_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-竜姫ブレス_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/02.jpg",
+   "asset_id": "02",
+   "group_id": "竜姫ブレス_02",
+   "caption": "竜姫ブレス_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：竜姫ブレス_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-竜姫ブレス_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/071-Dra+Koi/03.jpg",
+   "asset_id": "03",
+   "group_id": "竜姫ブレス_03",
+   "caption": "竜姫ブレス_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "竜†恋（Dra+Koi）　幕别编"
+ "title": "竜†恋（Dra+Koi）　幕别编",
+ "cover": "data/cg_assets/071-Dra+Koi/cover.jpg"
 }

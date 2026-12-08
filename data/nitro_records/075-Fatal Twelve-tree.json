@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　第一輪（001）"
+   "text": "第一部　第一輪（001）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "001：1 脚本 / 11 个 label / 910 段 / 28370 字"
+   "text": "【001：1 脚本 / 11 个 label / 910 段 / 28370 字】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001（307 段）"
+   "text": "【f001（307 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1571,12 +1575,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f001：① 開いてみよう → f001.s1_1　② 触らないでおこう → f001.s1_2（支线都印出，读完回到 f001.…_end）"
+   "text": "【▸ 分歧点 f001：① 開いてみよう → f001.s1_1　② 触らないでおこう → f001.s1_2（支线都印出，读完回到 f001.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s1_1（5 段）　· 分歧支"
+   "text": "【f001.s1_1（5 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1606,7 +1612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s1_2（2 段）　· 分歧支"
+   "text": "【f001.s1_2（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1621,7 +1628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s1_end（187 段）　· 合流"
+   "text": "【f001.s1_end（187 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2561,12 +2569,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f001：① 売っちゃおう。 → f001.s2_1　② 中を見てみよう。 → f001.s2_2（支线都印出，读完回到 f001.…_end）"
+   "text": "【▸ 分歧点 f001：① 売っちゃおう。 → f001.s2_1　② 中を見てみよう。 → f001.s2_2（支线都印出，读完回到 f001.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s2_1（2 段）　· 分歧支"
+   "text": "【f001.s2_1（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2581,7 +2591,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s2_2（2 段）　· 分歧支"
+   "text": "【f001.s2_2（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2596,7 +2607,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s2_end（137 段）　· 合流"
+   "text": "【f001.s2_end（137 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3286,12 +3298,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f001：① 「恥ずかしいから……離して」 → f001.s3_1　② 「わ、分かった」 → f001.s3_2（支线都印出，读完回到 f001.…_end）"
+   "text": "【▸ 分歧点 f001：① 「恥ずかしいから……離して」 → f001.s3_1　② 「わ、分かった」 → f001.s3_2（支线都印出，读完回到 f001.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s3_1（2 段）　· 分歧支"
+   "text": "【f001.s3_1（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3306,7 +3320,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s3_2（2 段）　· 分歧支"
+   "text": "【f001.s3_2（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3321,7 +3336,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f001.s3_end（66 段）　· 合流"
+   "text": "【f001.s3_end（66 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3656,7 +3672,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei1（198 段）　· 選定"
+   "text": "【sentei1（198 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4649,19 +4666,35 @@
    "text": "――何も、かも。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　第二輪（002）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　第二輪（002）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　第二輪（002）"
+   "text": "第二部　第二輪（002）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "002：1 脚本 / 5 个 label / 665 段 / 22137 字"
+   "text": "【002：1 脚本 / 5 个 label / 665 段 / 22137 字】",
+   "anchor": "node-n_00012",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f002（567 段）"
+   "text": "【f002（567 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7501,12 +7534,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f002：① 直未との関係は……。 → f002.s1_1　② 海晴との関係は……。 → f002.s1_2（支线都印出，读完回到 f002.…_end）"
+   "text": "【▸ 分歧点 f002：① 直未との関係は……。 → f002.s1_1　② 海晴との関係は……。 → f002.s1_2（支线都印出，读完回到 f002.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f002.s1_1（8 段）　· 分歧支"
+   "text": "【f002.s1_1（8 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7551,7 +7586,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f002.s1_2（8 段）　· 分歧支"
+   "text": "【f002.s1_2（8 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7596,7 +7632,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f002.s1_end（4 段）　· 合流"
+   "text": "【f002.s1_end（4 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7621,7 +7658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei2（78 段）　· 選定"
+   "text": "【sentei2（78 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8014,19 +8052,35 @@
    "text": "だがそれは私にとって、より大きな波乱を予感させるものでもあった。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　第三輪（003）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　第三輪（003）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　第三輪（003）"
+   "text": "第三部　第三輪（003）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "003：1 脚本 / 5 个 label / 1598 段 / 45183 字"
+   "text": "【003：1 脚本 / 5 个 label / 1598 段 / 45183 字】",
+   "anchor": "node-n_00017",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f003（312 段）"
+   "text": "【f003（312 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9591,12 +9645,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f003：① 「海晴も来る？」 → f003.s1_1　② 「海晴はバイト？」 → f003.s1_2（支线都印出，读完回到 f003.…_end）"
+   "text": "【▸ 分歧点 f003：① 「海晴も来る？」 → f003.s1_1　② 「海晴はバイト？」 → f003.s1_2（支线都印出，读完回到 f003.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f003.s1_1（10 段）　· 分歧支"
+   "text": "【f003.s1_1（10 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9651,7 +9707,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f003.s1_2（3 段）　· 分歧支"
+   "text": "【f003.s1_2（3 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9671,7 +9728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f003.s1_end（1161 段）　· 合流"
+   "text": "【f003.s1_end（1161 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15481,7 +15539,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei3（112 段）　· 選定"
+   "text": "【sentei3（112 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16044,19 +16103,35 @@
    "text": "程なくしてパルカが口を開き、選定の終了を告げた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　第四輪（004）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　第四輪（004）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　第四輪（004）"
+   "text": "第四部　第四輪（004）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "004：1 脚本 / 8 个 label / 1136 段 / 33435 字"
+   "text": "【004：1 脚本 / 8 个 label / 1136 段 / 33435 字】",
+   "anchor": "node-n_00022",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f004（146 段）"
+   "text": "【f004（146 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16791,12 +16866,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f004：① 声をかける → f004.s1_1　② 声をかけない → f004.s1_2（支线都印出，读完回到 f004.…_end）"
+   "text": "【▸ 分歧点 f004：① 声をかける → f004.s1_1　② 声をかけない → f004.s1_2（支线都印出，读完回到 f004.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f004.s1_1（6 段）　· 分歧支"
+   "text": "【f004.s1_1（6 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16831,7 +16908,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f004.s1_2（7 段）　· 分歧支"
+   "text": "【f004.s1_2（7 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16871,7 +16949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f004.s1_end（295 段）　· 合流"
+   "text": "【f004.s1_end（295 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18351,12 +18430,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f004：① 嬉しい → f004.s2_1　② 気まずい → f004.s2_2（支线都印出，读完回到 f004.…_end）"
+   "text": "【▸ 分歧点 f004：① 嬉しい → f004.s2_1　② 気まずい → f004.s2_2（支线都印出，读完回到 f004.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f004.s2_1（9 段）　· 分歧支"
+   "text": "【f004.s2_1（9 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18406,7 +18487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f004.s2_2（8 段）　· 分歧支"
+   "text": "【f004.s2_2（8 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18451,7 +18533,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f004.s2_end（462 段）　· 合流"
+   "text": "【f004.s2_end（462 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20766,7 +20849,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei4（203 段）　· 選定"
+   "text": "【sentei4（203 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21784,24 +21868,41 @@
    "text": "腹のところに蓄えた野心がこみ上げてくるのを、オレはどうにか抑えていた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　第五輪（005_1・005_2）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　第五輪（005_1・005_2）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　第五輪（005_1・005_2）"
+   "text": "第五部　第五輪（005_1・005_2）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "005：2 脚本 / 12 个 label / 2765 段 / 77528 字　（005_1 → 005_2）"
+   "text": "【005：2 脚本 / 12 个 label / 2765 段 / 77528 字　（005_1 → 005_2）】",
+   "anchor": "node-n_00030",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第五輪由两个脚本组成：005_1 → 005_2，選定 5 在 005_2。"
+   "text": "【▸ 第五輪由两个脚本组成：005_1 → 005_2，選定 5 在 005_2。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_1（466 段）"
+   "text": "【f005_1（466 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24136,12 +24237,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f005_1：① 「うん、じゃあまた明日学校で」 → f005_1.s1_1　② 「うん、じゃあ気を付けてね」 → f005_1.s1_2（支线都印出，读完回到 f005_1.…_end）"
+   "text": "【▸ 分歧点 f005_1：① 「うん、じゃあまた明日学校で」 → f005_1.s1_1　② 「うん、じゃあ気を付けてね」 → f005_1.s1_2（支线都印出，读完回到 f005_1.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_1.s1_1（2 段）　· 分歧支"
+   "text": "【f005_1.s1_1（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24156,7 +24259,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_1.s1_2（2 段）　· 分歧支"
+   "text": "【f005_1.s1_2（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24171,7 +24275,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_1.s1_end（1259 段）　· 合流"
+   "text": "【f005_1.s1_end（1259 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30471,7 +30576,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_2（10 段）"
+   "text": "【f005_2（10 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30526,12 +30632,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f005_2：① 声をかける → f005_2.s1_1　② 声をかけない → f005_2.s1_2（支线都印出，读完回到 f005_2.…_end）"
+   "text": "【▸ 分歧点 f005_2：① 声をかける → f005_2.s1_1　② 声をかけない → f005_2.s1_2（支线都印出，读完回到 f005_2.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_2.s1_1（9 段）　· 分歧支"
+   "text": "【f005_2.s1_1（9 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30581,7 +30689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_2.s1_2（8 段）　· 分歧支"
+   "text": "【f005_2.s1_2（8 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30626,7 +30735,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_2.s1_end（733 段）　· 合流"
+   "text": "【f005_2.s1_end（733 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34296,12 +34406,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f005_2：① 「一人で帰る」 → f005_2.s2_1　② 「一緒に帰る」 → f005_2.s2_2（支线都印出，读完回到 f005_2.…_end）"
+   "text": "【▸ 分歧点 f005_2：① 「一人で帰る」 → f005_2.s2_1　② 「一緒に帰る」 → f005_2.s2_2（支线都印出，读完回到 f005_2.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_2.s2_1（5 段）　· 分歧支"
+   "text": "【f005_2.s2_1（5 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34331,7 +34443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_2.s2_2（27 段）　· 分歧支"
+   "text": "【f005_2.s2_2（27 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34471,7 +34584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f005_2.s2_end（149 段）　· 合流"
+   "text": "【f005_2.s2_end（149 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35221,7 +35335,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei5（95 段）　· 選定"
+   "text": "【sentei5（95 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35699,19 +35814,35 @@
    "text": "私はまだ、その発端に触れたに過ぎなかった――。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　第六輪（006）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　第六輪（006）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　第六輪（006）"
+   "text": "第六部　第六輪（006）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "006：1 脚本 / 2 个 label / 755 段 / 20208 字"
+   "text": "【006：1 脚本 / 2 个 label / 755 段 / 20208 字】",
+   "anchor": "node-n_00042",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f006（714 段）"
+   "text": "【f006（714 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39286,7 +39417,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei6（41 段）　· 選定"
+   "text": "【sentei6（41 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -39494,24 +39626,41 @@
    "text": "いっそこれが夢なら醒めなければいいのにと、思っていたにもかかわらず――。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　第七輪（007_1・007_2）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　第七輪（007_1・007_2）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　第七輪（007_1・007_2）"
+   "text": "第七部　第七輪（007_1・007_2）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "007：2 脚本 / 7 个 label / 2531 段 / 71198 字　（007_1 → 007_2）"
+   "text": "【007：2 脚本 / 7 个 label / 2531 段 / 71198 字　（007_1 → 007_2）】",
+   "anchor": "node-n_00044",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第七輪由两个脚本组成：007_1 → 007_2，選定 7 在 007_2。"
+   "text": "【▸ 第七輪由两个脚本组成：007_1 → 007_2，選定 7 在 007_2。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f007_1（1024 段）"
+   "text": "【f007_1（1024 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44636,7 +44785,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f007_1.s1_1（1 段）"
+   "text": "【f007_1.s1_1（1 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44646,7 +44796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f007_1.s1_2（1 段）"
+   "text": "【f007_1.s1_2（1 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44656,12 +44807,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f007_1：① 条件を飲む。 → f007_1.s1_end_B　② 条件を飲まない → f007_1.s1_end_A（支线都印出，读完回到 f007_1.…_end）"
+   "text": "【▸ 分歧点 f007_1：① 条件を飲む。 → f007_1.s1_end_B　② 条件を飲まない → f007_1.s1_end_A（支线都印出，读完回到 f007_1.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f007_1.s1_end_A（22 段）　· 分歧支"
+   "text": "【f007_1.s1_end_A（22 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44776,7 +44929,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f007_1.s1_end_B（12 段）　· 分歧支"
+   "text": "【f007_1.s1_end_B（12 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44841,7 +44995,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f007_2（1120 段）"
+   "text": "【f007_2（1120 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50446,7 +50601,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei7（351 段）　· 選定"
+   "text": "【sentei7（351 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52204,19 +52360,35 @@
    "text": "その全てに、想いを馳せていた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　第八輪（008）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　第八輪（008）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　第八輪（008）"
+   "text": "第八部　第八輪（008）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "008：1 脚本 / 6 个 label / 1496 段 / 45397 字"
+   "text": "【008：1 脚本 / 6 个 label / 1496 段 / 45397 字】",
+   "anchor": "node-n_00051",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f008（1 段）"
+   "text": "【f008（1 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52226,12 +52398,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f008：① 「……直未？」 → f008.s1_1　② 「……海晴？」 → f008.s1_2　③ 「……真央？」 → f008.s1_3（支线都印出，读完回到 f008.…_end）"
+   "text": "【▸ 分歧点 f008：① 「……直未？」 → f008.s1_1　② 「……海晴？」 → f008.s1_2　③ 「……真央？」 → f008.s1_3（支线都印出，读完回到 f008.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f008.s1_1（3 段）　· 分歧支"
+   "text": "【f008.s1_1（3 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52251,7 +52425,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f008.s1_2（3 段）　· 分歧支"
+   "text": "【f008.s1_2（3 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52271,7 +52446,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f008.s1_3（3 段）　· 分歧支"
+   "text": "【f008.s1_3（3 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52291,7 +52467,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f008.s1_end（1264 段）　· 合流"
+   "text": "【f008.s1_end（1264 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58616,7 +58793,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei8（222 段）　· 選定"
+   "text": "【sentei8（222 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59729,19 +59907,35 @@
    "text": "一つの可能性、まだ思いつきに過ぎない一つの方法を抱いて。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　第九輪（009）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　第九輪（009）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　第九輪（009）"
+   "text": "第九部　第九輪（009）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "009：1 脚本 / 14 个 label / 1654 段 / 51904 字"
+   "text": "【009：1 脚本 / 14 个 label / 1654 段 / 51904 字】",
+   "anchor": "node-n_00057",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009（482 段）"
+   "text": "【f009（482 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62156,12 +62350,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f009：① 海晴に連絡をする → f009.s1_1　② 海晴に連絡をしない → f009.s1_2（支线都印出，读完回到 f009.…_end）"
+   "text": "【▸ 分歧点 f009：① 海晴に連絡をする → f009.s1_1　② 海晴に連絡をしない → f009.s1_2（支线都印出，读完回到 f009.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s1_1（6 段）　· 分歧支"
+   "text": "【f009.s1_1（6 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62196,7 +62392,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s1_2（9 段）　· 分歧支"
+   "text": "【f009.s1_2（9 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62246,7 +62443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s1_end_1（196 段）　· 合流"
+   "text": "【f009.s1_end_1（196 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63231,7 +63429,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s1_end_2（530 段）　· 合流"
+   "text": "【f009.s1_end_2（530 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65886,12 +66085,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f009：① 出ない → f009.s2_1　② 出る → f009.s2_2（支线都印出，读完回到 f009.…_end）"
+   "text": "【▸ 分歧点 f009：① 出ない → f009.s2_1　② 出る → f009.s2_2（支线都印出，读完回到 f009.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s2_1（2 段）　· 分歧支"
+   "text": "【f009.s2_1（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65906,7 +66107,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s2_2（4 段）　· 分歧支"
+   "text": "【f009.s2_2（4 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65931,7 +66133,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s2_end（7 段）　· 合流"
+   "text": "【f009.s2_end（7 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -65971,12 +66174,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f009：① 切る → f009.s3_1　② 切らない → f009.s3_2（支线都印出，读完回到 f009.…_end）"
+   "text": "【▸ 分歧点 f009：① 切る → f009.s3_1　② 切らない → f009.s3_2（支线都印出，读完回到 f009.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s3_1（6 段）　· 分歧支"
+   "text": "【f009.s3_1（6 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66011,7 +66216,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s3_2（10 段）　· 分歧支"
+   "text": "【f009.s3_2（10 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66066,7 +66272,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.s3_end（45 段）　· 合流"
+   "text": "【f009.s3_end（45 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66296,7 +66503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.root_E（109 段）　· 路线分歧"
+   "text": "【f009.root_E（109 段）　· 路线分歧】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66846,7 +67054,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f009.route_D（5 段）　· 路线分歧"
+   "text": "【f009.route_D（5 段）　· 路线分歧】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66876,7 +67085,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei9（243 段）　· 選定"
+   "text": "【sentei9（243 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -68094,19 +68304,35 @@
    "text": "ただ、私にはもう終わりの鐘は聞こえ始めていたのだった。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　第十輪（010）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　第十輪（010）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　第十輪（010）"
+   "text": "第十部　第十輪（010）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "010：1 脚本 / 2 个 label / 1337 段 / 42653 字"
+   "text": "【010：1 脚本 / 2 个 label / 1337 段 / 42653 字】",
+   "anchor": "node-n_00071",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f010（1095 段）"
+   "text": "【f010（1095 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73586,7 +73812,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei10（242 段）　· 選定"
+   "text": "【sentei10（242 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -74799,24 +75026,41 @@
    "text": "その残酷な儀式は、間違いなく、間もなく終わりを迎えるだろう。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一部　第十一輪（011）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一部　第十一輪（011）」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一部　第十一輪（011）"
+   "text": "第十一部　第十一輪（011）",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "011：6 脚本 / 11 个 label / 1398 段 / 40898 字　（011_01 → 011_01F → 011_01G → 011_01H → 011_02 → 011_02GH）"
+   "text": "【011：6 脚本 / 11 个 label / 1398 段 / 40898 字　（011_01 → 011_01F → 011_01G → 011_01H → 011_02 → 011_02GH）】",
+   "anchor": "node-n_00073",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第十一輪的分歧：f011_01 的菜单（返事をする／返事はできない）→ s1_1／s1_2 → 再一层菜单（海晴と付き合う／付き合えない）→ s2_1／s2_2，两条支线分别 jump 到 f011_01F／f011_01G／f011_01H（三条都印出），汇合到 f011_02 的 選定 11，再分出 f011_02GH。"
+   "text": "【▸ 第十一輪的分歧：f011_01 的菜单（返事をする／返事はできない）→ s1_1／s1_2 → 再一层菜单（海晴と付き合う／付き合えない）→ s2_1／s2_2，两条支线分别 jump 到 f011_01F／f011_01G／f011_01H（三条都印出），汇合到 f011_02 的 選定 11，再分出 f011_02GH。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01（302 段）"
+   "text": "【f011_01（302 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76331,12 +76575,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f011_01：① 返事をする → f011_01.s1_1　② 返事はできない → f011_01.s1_2（支线都印出，读完回到 f011_01.…_end）"
+   "text": "【▸ 分歧点 f011_01：① 返事をする → f011_01.s1_1　② 返事はできない → f011_01.s1_2（支线都印出，读完回到 f011_01.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01.s1_1（75 段）　· 分歧支"
+   "text": "【f011_01.s1_1（75 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76716,7 +76962,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01.s1_2（42 段）　· 分歧支"
+   "text": "【f011_01.s1_2（42 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76931,12 +77178,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f011_01：① 海晴と付き合う → f011_01.s2_1　② 海晴とは付き合えない → f011_01.s2_2（支线都印出，读完回到 f011_01.…_end）"
+   "text": "【▸ 分歧点 f011_01：① 海晴と付き合う → f011_01.s2_1　② 海晴とは付き合えない → f011_01.s2_2（支线都印出，读完回到 f011_01.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01.s2_1（20 段）　· 分歧支"
+   "text": "【f011_01.s2_1（20 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77041,7 +77290,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01.s2_2（14 段）　· 分歧支"
+   "text": "【f011_01.s2_2（14 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77116,7 +77366,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01.s2_end（24 段）　· 合流"
+   "text": "【f011_01.s2_end（24 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77241,12 +77492,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第十一輪第三层分歧：F 支（与 G／H 互斥，三支都印出）"
+   "text": "【▸ 第十一輪第三层分歧：F 支（与 G／H 互斥，三支都印出）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01F（210 段）"
+   "text": "【f011_01F（210 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78301,12 +78554,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第十一輪第三层分歧：G 支（与 F／H 互斥）"
+   "text": "【▸ 第十一輪第三层分歧：G 支（与 F／H 互斥）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01G（192 段）"
+   "text": "【f011_01G（192 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79271,12 +79526,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第十一輪第三层分歧：H 支（与 F／G 互斥）"
+   "text": "【▸ 第十一輪第三层分歧：H 支（与 F／G 互斥）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_01H（63 段）"
+   "text": "【f011_01H（63 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79596,7 +79853,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei11（131 段）　· 選定"
+   "text": "【sentei11（131 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80256,12 +80514,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 選定 11 之后的分支：GH 版（另一版在 f011_02 里）"
+   "text": "【▸ 選定 11 之后的分支：GH 版（另一版在 f011_02 里）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f011_02GH（325 段）"
+   "text": "【f011_02GH（325 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81889,24 +82149,41 @@
    "text": "Ⅰ番サマは、こうしてワタクシになりました。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二部　第十二輪（012）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二部　第十二輪（012）」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二部　第十二輪（012）"
+   "text": "第十二部　第十二輪（012）",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "012：3 脚本 / 9 个 label / 1781 段 / 49922 字　（012_01F → 012_01GH → 012_02）"
+   "text": "【012：3 脚本 / 9 个 label / 1781 段 / 49922 字　（012_01F → 012_01GH → 012_02）】",
+   "anchor": "node-n_00084",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第十二輪的分歧：f012_01F（凛火线，含 選定 12）与 f012_01GH（另一支，jump fBAD_04／fMIHARU／fUNHAPPY），两支都汇入 f012_02 → jump fTRUE。"
+   "text": "【▸ 第十二輪的分歧：f012_01F（凛火线，含 選定 12）与 f012_01GH（另一支，jump fBAD_04／fMIHARU／fUNHAPPY），两支都汇入 f012_02 → jump fTRUE。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f012_01F（792 段）"
+   "text": "【f012_01F（792 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -85871,7 +86148,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "sentei12（398 段）　· 選定"
+   "text": "【sentei12（398 段）　· 選定】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87866,12 +88144,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第十二輪的另一支：GH（与 f012_01F 互斥）"
+   "text": "【▸ 第十二輪的另一支：GH（与 f012_01F 互斥）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f012_01GH（331 段）"
+   "text": "【f012_01GH（331 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89531,12 +89811,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f012_01GH：① 気付いている → f012_01GH.s1_1　② 気付いていない → f012_01GH.s1_2（支线都印出，读完回到 f012_01GH.…_end）"
+   "text": "【▸ 分歧点 f012_01GH：① 気付いている → f012_01GH.s1_1　② 気付いていない → f012_01GH.s1_2（支线都印出，读完回到 f012_01GH.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f012_01GH.s1_1（2 段）　· 分歧支"
+   "text": "【f012_01GH.s1_1（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89551,7 +89833,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f012_01GH.s1_2（2 段）　· 分歧支"
+   "text": "【f012_01GH.s1_2（2 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89566,7 +89849,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f012_01GH.s1_end（23 段）　· 合流"
+   "text": "【f012_01GH.s1_end（23 段）　· 合流】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89686,12 +89970,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点 f012_01GH：① 運命を変える → f012_01GH.s2_1　② 何もしない → f012_01GH.s2_2（支线都印出，读完回到 f012_01GH.…_end）"
+   "text": "【▸ 分歧点 f012_01GH：① 運命を変える → f012_01GH.s2_1　② 何もしない → f012_01GH.s2_2（支线都印出，读完回到 f012_01GH.…_end）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "f012_01GH.s2_1（12 段）　· 分歧支"
+   "text": "【f012_01GH.s2_1（12 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89756,7 +90042,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f012_01GH.s2_2（12 段）　· 分歧支"
+   "text": "【f012_01GH.s2_2（12 段）　· 分歧支】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -89821,7 +90108,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "f012_02（209 段）"
+   "text": "【f012_02（209 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90869,24 +91157,41 @@
    "text": "これから待ち受ける日常を、ご褒美にさせてもらおう。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十三部　结局群与附加」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十三部　结局群与附加」",
+     "target": "part-part_013"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十三部　结局群与附加"
+   "text": "第十三部　结局群与附加",
+   "anchor": "part-part_013"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "结局群：8 脚本 / 8 个 label / 625 段 / 16139 字"
+   "text": "【结局群：8 脚本 / 8 个 label / 625 段 / 16139 字】",
+   "anchor": "node-n_00093",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 结局群：四个 BAD END、UNHAPPY／MIHARU／TRUE、以及 NG+ 开场，都只做 call set_replay + jump 收束，彼此没有上下游关系。"
+   "text": "【▸ 结局群：四个 BAD END、UNHAPPY／MIHARU／TRUE、以及 NG+ 开场，都只做 call set_replay + jump 收束，彼此没有上下游关系。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "fBAD_01（58 段）"
+   "text": "【fBAD_01（58 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91181,7 +91486,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "fBAD_02（80 段）"
+   "text": "【fBAD_02（80 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91586,7 +91892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "fBAD_03（21 段）"
+   "text": "【fBAD_03（21 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91696,7 +92003,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "fBAD_04（43 段）"
+   "text": "【fBAD_04（43 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91916,7 +92224,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "fUNHAPPY（87 段）"
+   "text": "【fUNHAPPY（87 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92356,7 +92665,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "fMIHARU（26 段）"
+   "text": "【fMIHARU（26 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -92491,7 +92801,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "fTRUE（125 段）"
+   "text": "【fTRUE（125 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93121,12 +93432,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ NG+ 开场：正文读完 jump f001，二周目从这里起"
+   "text": "【▸ NG+ 开场：正文读完 jump f001，二周目从这里起】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "fNG_plus（185 段）"
+   "text": "【fNG_plus（185 段）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94052,7 +94365,4002 @@
    "kind": "narration",
    "speaker": "",
    "text": "願うようにそう言って、真央は電車に乗り込んだ。"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：ecg alanbt gla】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_alanbt_gla",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_alanbt_gla.jpg",
+   "asset_id": "ecg_alanbt_gla",
+   "group_id": "ecg_alanbt_gla",
+   "caption": "ecg alanbt gla"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：ecg alanbt tre】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_alanbt_tre",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_alanbt_tre.jpg",
+   "asset_id": "ecg_alanbt_tre",
+   "group_id": "ecg_alanbt_tre",
+   "caption": "ecg alanbt tre"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：ecg alanspeak far】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_alanspeak_far",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_alanspeak_far.jpg",
+   "asset_id": "ecg_alanspeak_far",
+   "group_id": "ecg_alanspeak_far",
+   "caption": "ecg alanspeak far"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：ecg alanspeak normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_alanspeak_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_alanspeak_normal.jpg",
+   "asset_id": "ecg_alanspeak_normal",
+   "group_id": "ecg_alanspeak_normal",
+   "caption": "ecg alanspeak normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：ecg alantalk close】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_alantalk_close",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_alantalk_close.jpg",
+   "asset_id": "ecg_alantalk_close",
+   "group_id": "ecg_alantalk_close",
+   "caption": "ecg alantalk close"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：ecg alantalk normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_alantalk_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_alantalk_normal.jpg",
+   "asset_id": "ecg_alantalk_normal",
+   "group_id": "ecg_alantalk_normal",
+   "caption": "ecg alantalk normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：ecg alantalk smile】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_alantalk_smile",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_alantalk_smile.jpg",
+   "asset_id": "ecg_alantalk_smile",
+   "group_id": "ecg_alantalk_smile",
+   "caption": "ecg alantalk smile"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：ecg amrita hid】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_amrita_hid",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_amrita_hid.jpg",
+   "asset_id": "ecg_amrita_hid",
+   "group_id": "ecg_amrita_hid",
+   "caption": "ecg amrita hid"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：ecg amrita normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_amrita_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_amrita_normal.jpg",
+   "asset_id": "ecg_amrita_normal",
+   "group_id": "ecg_amrita_normal",
+   "caption": "ecg amrita normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：ecg amusement01 sad】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_amusement01_sad",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_amusement01_sad.jpg",
+   "asset_id": "ecg_amusement01_sad",
+   "group_id": "ecg_amusement01_sad",
+   "caption": "ecg amusement01 sad"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：ecg amusement01 se1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_amusement01_se1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_amusement01_se1.jpg",
+   "asset_id": "ecg_amusement01_se1",
+   "group_id": "ecg_amusement01_se1",
+   "caption": "ecg amusement01 se1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：ecg amusement01 se2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_amusement01_se2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_amusement01_se2.jpg",
+   "asset_id": "ecg_amusement01_se2",
+   "group_id": "ecg_amusement01_se2",
+   "caption": "ecg amusement01 se2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：ecg amusement01 smi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_amusement01_smi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_amusement01_smi.jpg",
+   "asset_id": "ecg_amusement01_smi",
+   "group_id": "ecg_amusement01_smi",
+   "caption": "ecg amusement01 smi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：ecg amusement02 smi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_amusement02_smi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_amusement02_smi.jpg",
+   "asset_id": "ecg_amusement02_smi",
+   "group_id": "ecg_amusement02_smi",
+   "caption": "ecg amusement02 smi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：ecg amusement02 sur】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_amusement02_sur",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_amusement02_sur.jpg",
+   "asset_id": "ecg_amusement02_sur",
+   "group_id": "ecg_amusement02_sur",
+   "caption": "ecg amusement02 sur"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：ecg barodefed a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_barodefed_a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_barodefed_a.jpg",
+   "asset_id": "ecg_barodefed_a",
+   "group_id": "ecg_barodefed_a",
+   "caption": "ecg barodefed a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：ecg barodefed b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_barodefed_b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_barodefed_b.jpg",
+   "asset_id": "ecg_barodefed_b",
+   "group_id": "ecg_barodefed_b",
+   "caption": "ecg barodefed b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：ecg barodefed c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_barodefed_c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_barodefed_c.jpg",
+   "asset_id": "ecg_barodefed_c",
+   "group_id": "ecg_barodefed_c",
+   "caption": "ecg barodefed c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：ecg barodefed d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_barodefed_d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_barodefed_d.jpg",
+   "asset_id": "ecg_barodefed_d",
+   "group_id": "ecg_barodefed_d",
+   "caption": "ecg barodefed d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：ecg barodefed e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_barodefed_e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_barodefed_e.jpg",
+   "asset_id": "ecg_barodefed_e",
+   "group_id": "ecg_barodefed_e",
+   "caption": "ecg barodefed e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：ecg barodefed f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_barodefed_f",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_barodefed_f.jpg",
+   "asset_id": "ecg_barodefed_f",
+   "group_id": "ecg_barodefed_f",
+   "caption": "ecg barodefed f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：ecg bomb nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_bomb_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_bomb_nor.jpg",
+   "asset_id": "ecg_bomb_nor",
+   "group_id": "ecg_bomb_nor",
+   "caption": "ecg bomb nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：ecg bomb sil】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_bomb_sil",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_bomb_sil.jpg",
+   "asset_id": "ecg_bomb_sil",
+   "group_id": "ecg_bomb_sil",
+   "caption": "ecg bomb sil"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：ecg cardapp nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_cardapp_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_cardapp_nor.jpg",
+   "asset_id": "ecg_cardapp_nor",
+   "group_id": "ecg_cardapp_nor",
+   "caption": "ecg cardapp nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：ecg cardbook bli】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_cardbook_bli",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_cardbook_bli.jpg",
+   "asset_id": "ecg_cardbook_bli",
+   "group_id": "ecg_cardbook_bli",
+   "caption": "ecg cardbook bli"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：ecg cardbook clo】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_cardbook_clo",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_cardbook_clo.jpg",
+   "asset_id": "ecg_cardbook_clo",
+   "group_id": "ecg_cardbook_clo",
+   "caption": "ecg cardbook clo"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：ecg cardbook op1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_cardbook_op1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_cardbook_op1.jpg",
+   "asset_id": "ecg_cardbook_op1",
+   "group_id": "ecg_cardbook_op1",
+   "caption": "ecg cardbook op1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：ecg cardbook op2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_cardbook_op2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_cardbook_op2.jpg",
+   "asset_id": "ecg_cardbook_op2",
+   "group_id": "ecg_cardbook_op2",
+   "caption": "ecg cardbook op2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：ecg cardbook op3】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_cardbook_op3",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_cardbook_op3.jpg",
+   "asset_id": "ecg_cardbook_op3",
+   "group_id": "ecg_cardbook_op3",
+   "caption": "ecg cardbook op3"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：ecg cardbreak】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_cardbreak",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_cardbreak.jpg",
+   "asset_id": "ecg_cardbreak",
+   "group_id": "ecg_cardbreak",
+   "caption": "ecg cardbreak"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：ecg chinarest federico ama】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_federico_ama",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_federico_ama.jpg",
+   "asset_id": "ecg_chinarest_federico_ama",
+   "group_id": "ecg_chinarest_federico_ama",
+   "caption": "ecg chinarest federico ama"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：ecg chinarest federico ave】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_federico_ave",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_federico_ave.jpg",
+   "asset_id": "ecg_chinarest_federico_ave",
+   "group_id": "ecg_chinarest_federico_ave",
+   "caption": "ecg chinarest federico ave"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：ecg chinarest federico boutou】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_federico_boutou",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_federico_boutou.jpg",
+   "asset_id": "ecg_chinarest_federico_boutou",
+   "group_id": "ecg_chinarest_federico_boutou",
+   "caption": "ecg chinarest federico boutou"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：ecg chinarest federico boutou large】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_federico_boutou_large",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_federico_boutou_large.jpg",
+   "asset_id": "ecg_chinarest_federico_boutou_large",
+   "group_id": "ecg_chinarest_federico_boutou_large",
+   "caption": "ecg chinarest federico boutou large"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：ecg chinarest federico nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_federico_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_federico_nor.jpg",
+   "asset_id": "ecg_chinarest_federico_nor",
+   "group_id": "ecg_chinarest_federico_nor",
+   "caption": "ecg chinarest federico nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：ecg chinarest federico ser】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_federico_ser",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_federico_ser.jpg",
+   "asset_id": "ecg_chinarest_federico_ser",
+   "group_id": "ecg_chinarest_federico_ser",
+   "caption": "ecg chinarest federico ser"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：ecg chinarest odetto ama】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_odetto_ama",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_odetto_ama.jpg",
+   "asset_id": "ecg_chinarest_odetto_ama",
+   "group_id": "ecg_chinarest_odetto_ama",
+   "caption": "ecg chinarest odetto ama"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：ecg chinarest odetto kno】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_odetto_kno",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_odetto_kno.jpg",
+   "asset_id": "ecg_chinarest_odetto_kno",
+   "group_id": "ecg_chinarest_odetto_kno",
+   "caption": "ecg chinarest odetto kno"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：ecg chinarest odetto lau】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_odetto_lau",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_odetto_lau.jpg",
+   "asset_id": "ecg_chinarest_odetto_lau",
+   "group_id": "ecg_chinarest_odetto_lau",
+   "caption": "ecg chinarest odetto lau"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：ecg chinarest odetto nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_odetto_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_odetto_nor.jpg",
+   "asset_id": "ecg_chinarest_odetto_nor",
+   "group_id": "ecg_chinarest_odetto_nor",
+   "caption": "ecg chinarest odetto nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：ecg chinarest odetto nor large】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_odetto_nor_large",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_odetto_nor_large.jpg",
+   "asset_id": "ecg_chinarest_odetto_nor_large",
+   "group_id": "ecg_chinarest_odetto_nor_large",
+   "caption": "ecg chinarest odetto nor large"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：ecg chinarest odetto ser】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_odetto_ser",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_odetto_ser.jpg",
+   "asset_id": "ecg_chinarest_odetto_ser",
+   "group_id": "ecg_chinarest_odetto_ser",
+   "caption": "ecg chinarest odetto ser"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：ecg chinarest odetto smi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_chinarest_odetto_smi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_chinarest_odetto_smi.jpg",
+   "asset_id": "ecg_chinarest_odetto_smi",
+   "group_id": "ecg_chinarest_odetto_smi",
+   "caption": "ecg chinarest odetto smi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：ecg citysky】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_citysky",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_citysky.jpg",
+   "asset_id": "ecg_citysky",
+   "group_id": "ecg_citysky",
+   "caption": "ecg citysky"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：ecg claimerrinka henso】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_claimerrinka_henso",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_claimerrinka_henso.jpg",
+   "asset_id": "ecg_claimerrinka_henso",
+   "group_id": "ecg_claimerrinka_henso",
+   "caption": "ecg claimerrinka henso"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：ecg claimerrinka nor2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_claimerrinka_nor2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_claimerrinka_nor2.jpg",
+   "asset_id": "ecg_claimerrinka_nor2",
+   "group_id": "ecg_claimerrinka_nor2",
+   "caption": "ecg claimerrinka nor2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：ecg claimerrinka normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_claimerrinka_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_claimerrinka_normal.jpg",
+   "asset_id": "ecg_claimerrinka_normal",
+   "group_id": "ecg_claimerrinka_normal",
+   "caption": "ecg claimerrinka normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：ecg coffee ole】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_coffee_ole",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_coffee_ole.jpg",
+   "asset_id": "ecg_coffee_ole",
+   "group_id": "ecg_coffee_ole",
+   "caption": "ecg coffee ole"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：ecg coffee sip】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_coffee_sip",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_coffee_sip.jpg",
+   "asset_id": "ecg_coffee_sip",
+   "group_id": "ecg_coffee_sip",
+   "caption": "ecg coffee sip"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：ecg croomcelling】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_croomcelling",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_croomcelling.jpg",
+   "asset_id": "ecg_croomcelling",
+   "group_id": "ecg_croomcelling",
+   "caption": "ecg croomcelling"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：ecg croomcelling hos】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_croomcelling_hos",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_croomcelling_hos.jpg",
+   "asset_id": "ecg_croomcelling_hos",
+   "group_id": "ecg_croomcelling_hos",
+   "caption": "ecg croomcelling hos"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：ecg dianafire lete】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_dianafire_lete",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_dianafire_lete.jpg",
+   "asset_id": "ecg_dianafire_lete",
+   "group_id": "ecg_dianafire_lete",
+   "caption": "ecg dianafire lete"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：ecg dianafire normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_dianafire_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_dianafire_normal.jpg",
+   "asset_id": "ecg_dianafire_normal",
+   "group_id": "ecg_dianafire_normal",
+   "caption": "ecg dianafire normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：ecg dianapicture normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_dianapicture_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_dianapicture_normal.jpg",
+   "asset_id": "ecg_dianapicture_normal",
+   "group_id": "ecg_dianapicture_normal",
+   "caption": "ecg dianapicture normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：ecg falllete die】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_falllete_die",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_falllete_die.jpg",
+   "asset_id": "ecg_falllete_die",
+   "group_id": "ecg_falllete_die",
+   "caption": "ecg falllete die"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：ecg falllete fall】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_falllete_fall",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_falllete_fall.jpg",
+   "asset_id": "ecg_falllete_fall",
+   "group_id": "ecg_falllete_fall",
+   "caption": "ecg falllete fall"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：ecg familyrestaurant back lef】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_familyrestaurant_back_lef",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_familyrestaurant_back_lef.jpg",
+   "asset_id": "ecg_familyrestaurant_back_lef",
+   "group_id": "ecg_familyrestaurant_back_lef",
+   "caption": "ecg familyrestaurant back lef"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：ecg familyrestaurant back rig】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_familyrestaurant_back_rig",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_familyrestaurant_back_rig.jpg",
+   "asset_id": "ecg_familyrestaurant_back_rig",
+   "group_id": "ecg_familyrestaurant_back_rig",
+   "caption": "ecg familyrestaurant back rig"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：ecg funeral】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_funeral",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_funeral.jpg",
+   "asset_id": "ecg_funeral",
+   "group_id": "ecg_funeral",
+   "caption": "ecg funeral"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：ecg funeral tear】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_funeral_tear",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_funeral_tear.jpg",
+   "asset_id": "ecg_funeral_tear",
+   "group_id": "ecg_funeral_tear",
+   "caption": "ecg funeral tear"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：ecg girlstalk back lef】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_girlstalk_back_lef",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_girlstalk_back_lef.jpg",
+   "asset_id": "ecg_girlstalk_back_lef",
+   "group_id": "ecg_girlstalk_back_lef",
+   "caption": "ecg girlstalk back lef"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：ecg girlstalk back lef02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_girlstalk_back_lef02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_girlstalk_back_lef02.jpg",
+   "asset_id": "ecg_girlstalk_back_lef02",
+   "group_id": "ecg_girlstalk_back_lef02",
+   "caption": "ecg girlstalk back lef02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：ecg girlstalk back rcen】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_girlstalk_back_rcen",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_girlstalk_back_rcen.jpg",
+   "asset_id": "ecg_girlstalk_back_rcen",
+   "group_id": "ecg_girlstalk_back_rcen",
+   "caption": "ecg girlstalk back rcen"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：ecg girlstalk back rig】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_girlstalk_back_rig",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_girlstalk_back_rig.jpg",
+   "asset_id": "ecg_girlstalk_back_rig",
+   "group_id": "ecg_girlstalk_back_rig",
+   "caption": "ecg girlstalk back rig"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：ecg hostage broadcast】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_hostage_broadcast",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_hostage_broadcast.jpg",
+   "asset_id": "ecg_hostage_broadcast",
+   "group_id": "ecg_hostage_broadcast",
+   "caption": "ecg hostage broadcast"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：ecg hostage normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_hostage_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_hostage_normal.jpg",
+   "asset_id": "ecg_hostage_normal",
+   "group_id": "ecg_hostage_normal",
+   "caption": "ecg hostage normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：ecg keikospeak】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_keikospeak",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_keikospeak.jpg",
+   "asset_id": "ecg_keikospeak",
+   "group_id": "ecg_keikospeak",
+   "caption": "ecg keikospeak"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：ecg komorebi normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_komorebi_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_komorebi_normal.jpg",
+   "asset_id": "ecg_komorebi_normal",
+   "group_id": "ecg_komorebi_normal",
+   "caption": "ecg komorebi normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：ecg lindadiary clo】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_lindadiary_clo",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_lindadiary_clo.jpg",
+   "asset_id": "ecg_lindadiary_clo",
+   "group_id": "ecg_lindadiary_clo",
+   "caption": "ecg lindadiary clo"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：ecg lindadiary op1】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_lindadiary_op1",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_lindadiary_op1.jpg",
+   "asset_id": "ecg_lindadiary_op1",
+   "group_id": "ecg_lindadiary_op1",
+   "caption": "ecg lindadiary op1"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：ecg maidcafe】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_maidcafe",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_maidcafe.jpg",
+   "asset_id": "ecg_maidcafe",
+   "group_id": "ecg_maidcafe",
+   "caption": "ecg maidcafe"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：ecg maidcafe large】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_maidcafe_large",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_maidcafe_large.jpg",
+   "asset_id": "ecg_maidcafe_large",
+   "group_id": "ecg_maidcafe_large",
+   "caption": "ecg maidcafe large"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：ecg maoandfed normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_maoandfed_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_maoandfed_normal.jpg",
+   "asset_id": "ecg_maoandfed_normal",
+   "group_id": "ecg_maoandfed_normal",
+   "caption": "ecg maoandfed normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：ecg maocomic normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_maocomic_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_maocomic_normal.jpg",
+   "asset_id": "ecg_maocomic_normal",
+   "group_id": "ecg_maocomic_normal",
+   "caption": "ecg maocomic normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：ecg miharu nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharu_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharu_nor.jpg",
+   "asset_id": "ecg_miharu_nor",
+   "group_id": "ecg_miharu_nor",
+   "caption": "ecg miharu nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：ecg miharubye light】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharubye_light",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharubye_light.jpg",
+   "asset_id": "ecg_miharubye_light",
+   "group_id": "ecg_miharubye_light",
+   "caption": "ecg miharubye light"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：ecg miharubye normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharubye_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharubye_normal.jpg",
+   "asset_id": "ecg_miharubye_normal",
+   "group_id": "ecg_miharubye_normal",
+   "caption": "ecg miharubye normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：ecg miharubye serious】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharubye_serious",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharubye_serious.jpg",
+   "asset_id": "ecg_miharubye_serious",
+   "group_id": "ecg_miharubye_serious",
+   "caption": "ecg miharubye serious"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：ecg miharudie blue】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharudie_blue",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharudie_blue.jpg",
+   "asset_id": "ecg_miharudie_blue",
+   "group_id": "ecg_miharudie_blue",
+   "caption": "ecg miharudie blue"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：ecg miharudie red】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharudie_red",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharudie_red.jpg",
+   "asset_id": "ecg_miharudie_red",
+   "group_id": "ecg_miharudie_red",
+   "caption": "ecg miharudie red"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：ecg miharuend normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharuend_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharuend_normal.jpg",
+   "asset_id": "ecg_miharuend_normal",
+   "group_id": "ecg_miharuend_normal",
+   "caption": "ecg miharuend normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：ecg miharukokuhaku gentle】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharukokuhaku_gentle",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharukokuhaku_gentle.jpg",
+   "asset_id": "ecg_miharukokuhaku_gentle",
+   "group_id": "ecg_miharukokuhaku_gentle",
+   "caption": "ecg miharukokuhaku gentle"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：ecg miharukokuhaku panic】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharukokuhaku_panic",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharukokuhaku_panic.jpg",
+   "asset_id": "ecg_miharukokuhaku_panic",
+   "group_id": "ecg_miharukokuhaku_panic",
+   "caption": "ecg miharukokuhaku panic"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：ecg miharukokuhaku serious】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharukokuhaku_serious",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharukokuhaku_serious.jpg",
+   "asset_id": "ecg_miharukokuhaku_serious",
+   "group_id": "ecg_miharukokuhaku_serious",
+   "caption": "ecg miharukokuhaku serious"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：ecg miharukokuhaku shy】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharukokuhaku_shy",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharukokuhaku_shy.jpg",
+   "asset_id": "ecg_miharukokuhaku_shy",
+   "group_id": "ecg_miharukokuhaku_shy",
+   "caption": "ecg miharukokuhaku shy"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：ecg miharumaid ama】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharumaid_ama",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharumaid_ama.jpg",
+   "asset_id": "ecg_miharumaid_ama",
+   "group_id": "ecg_miharumaid_ama",
+   "caption": "ecg miharumaid ama"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：ecg miharumaid bit】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharumaid_bit",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharumaid_bit.jpg",
+   "asset_id": "ecg_miharumaid_bit",
+   "group_id": "ecg_miharumaid_bit",
+   "caption": "ecg miharumaid bit"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：ecg miharumaid dis】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharumaid_dis",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharumaid_dis.jpg",
+   "asset_id": "ecg_miharumaid_dis",
+   "group_id": "ecg_miharumaid_dis",
+   "caption": "ecg miharumaid dis"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：ecg miharumaid dis large】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharumaid_dis_large",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharumaid_dis_large.jpg",
+   "asset_id": "ecg_miharumaid_dis_large",
+   "group_id": "ecg_miharumaid_dis_large",
+   "caption": "ecg miharumaid dis large"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：ecg miharumaid mag】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharumaid_mag",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharumaid_mag.jpg",
+   "asset_id": "ecg_miharumaid_mag",
+   "group_id": "ecg_miharumaid_mag",
+   "caption": "ecg miharumaid mag"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：ecg miharumaid nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharumaid_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharumaid_nor.jpg",
+   "asset_id": "ecg_miharumaid_nor",
+   "group_id": "ecg_miharumaid_nor",
+   "caption": "ecg miharumaid nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：ecg miharumaid shy】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharumaid_shy",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharumaid_shy.jpg",
+   "asset_id": "ecg_miharumaid_shy",
+   "group_id": "ecg_miharumaid_shy",
+   "caption": "ecg miharumaid shy"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：ecg miharupasttalk lie】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharupasttalk_lie",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharupasttalk_lie.jpg",
+   "asset_id": "ecg_miharupasttalk_lie",
+   "group_id": "ecg_miharupasttalk_lie",
+   "caption": "ecg miharupasttalk lie"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：ecg miharupasttalk sad】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharupasttalk_sad",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharupasttalk_sad.jpg",
+   "asset_id": "ecg_miharupasttalk_sad",
+   "group_id": "ecg_miharupasttalk_sad",
+   "caption": "ecg miharupasttalk sad"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：ecg miharupasttalk serious】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharupasttalk_serious",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharupasttalk_serious.jpg",
+   "asset_id": "ecg_miharupasttalk_serious",
+   "group_id": "ecg_miharupasttalk_serious",
+   "caption": "ecg miharupasttalk serious"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：ecg miharupasttalk shy】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_miharupasttalk_shy",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_miharupasttalk_shy.jpg",
+   "asset_id": "ecg_miharupasttalk_shy",
+   "group_id": "ecg_miharupasttalk_shy",
+   "caption": "ecg miharupasttalk shy"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：ecg mindbattle  climax】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_mindbattle_climax",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_mindbattle_climax.jpg",
+   "asset_id": "ecg_mindbattle_climax",
+   "group_id": "ecg_mindbattle_climax",
+   "caption": "ecg mindbattle  climax"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：ecg mindbattle  hand】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_mindbattle_hand",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_mindbattle_hand.jpg",
+   "asset_id": "ecg_mindbattle_hand",
+   "group_id": "ecg_mindbattle_hand",
+   "caption": "ecg mindbattle  hand"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：ecg mindbattle  light】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_mindbattle_light",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_mindbattle_light.jpg",
+   "asset_id": "ecg_mindbattle_light",
+   "group_id": "ecg_mindbattle_light",
+   "caption": "ecg mindbattle  light"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：ecg mindbattle  normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_mindbattle_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_mindbattle_normal.jpg",
+   "asset_id": "ecg_mindbattle_normal",
+   "group_id": "ecg_mindbattle_normal",
+   "caption": "ecg mindbattle  normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：ecg naomidetermination cry】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_naomidetermination_cry",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_naomidetermination_cry.jpg",
+   "asset_id": "ecg_naomidetermination_cry",
+   "group_id": "ecg_naomidetermination_cry",
+   "caption": "ecg naomidetermination cry"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：ecg naomidetermination ser】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_naomidetermination_ser",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_naomidetermination_ser.jpg",
+   "asset_id": "ecg_naomidetermination_ser",
+   "group_id": "ecg_naomidetermination_ser",
+   "caption": "ecg naomidetermination ser"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：ecg nighttalk accessories lef piz】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_nighttalk_accessories_lef_piz",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_nighttalk_accessories_lef_piz.jpg",
+   "asset_id": "ecg_nighttalk_accessories_lef_piz",
+   "group_id": "ecg_nighttalk_accessories_lef_piz",
+   "caption": "ecg nighttalk accessories lef piz"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：ecg nighttalk accessories rig piz】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_nighttalk_accessories_rig_piz",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_nighttalk_accessories_rig_piz.jpg",
+   "asset_id": "ecg_nighttalk_accessories_rig_piz",
+   "group_id": "ecg_nighttalk_accessories_rig_piz",
+   "caption": "ecg nighttalk accessories rig piz"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：ecg nighttalk back lef】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_nighttalk_back_lef",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_nighttalk_back_lef.jpg",
+   "asset_id": "ecg_nighttalk_back_lef",
+   "group_id": "ecg_nighttalk_back_lef",
+   "caption": "ecg nighttalk back lef"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：ecg nighttalk back lef02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_nighttalk_back_lef02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_nighttalk_back_lef02.jpg",
+   "asset_id": "ecg_nighttalk_back_lef02",
+   "group_id": "ecg_nighttalk_back_lef02",
+   "caption": "ecg nighttalk back lef02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：ecg nighttalk back rcen】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_nighttalk_back_rcen",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_nighttalk_back_rcen.jpg",
+   "asset_id": "ecg_nighttalk_back_rcen",
+   "group_id": "ecg_nighttalk_back_rcen",
+   "caption": "ecg nighttalk back rcen"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：ecg nighttalk back rig】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_nighttalk_back_rig",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_nighttalk_back_rig.jpg",
+   "asset_id": "ecg_nighttalk_back_rig",
+   "group_id": "ecg_nighttalk_back_rig",
+   "caption": "ecg nighttalk back rig"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：ecg nomdeath】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_nomdeath",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_nomdeath.jpg",
+   "asset_id": "ecg_nomdeath",
+   "group_id": "ecg_nomdeath",
+   "caption": "ecg nomdeath"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：ecg odettobt fun】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettobt_fun",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettobt_fun.jpg",
+   "asset_id": "ecg_odettobt_fun",
+   "group_id": "ecg_odettobt_fun",
+   "caption": "ecg odettobt fun"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：ecg odettobt mad】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettobt_mad",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettobt_mad.jpg",
+   "asset_id": "ecg_odettobt_mad",
+   "group_id": "ecg_odettobt_mad",
+   "caption": "ecg odettobt mad"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：ecg odettobt ser】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettobt_ser",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettobt_ser.jpg",
+   "asset_id": "ecg_odettobt_ser",
+   "group_id": "ecg_odettobt_ser",
+   "caption": "ecg odettobt ser"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：ecg odettomiharupark a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettomiharupark_a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettomiharupark_a.jpg",
+   "asset_id": "ecg_odettomiharupark_a",
+   "group_id": "ecg_odettomiharupark_a",
+   "caption": "ecg odettomiharupark a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：ecg odettomiharupark b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettomiharupark_b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettomiharupark_b.jpg",
+   "asset_id": "ecg_odettomiharupark_b",
+   "group_id": "ecg_odettomiharupark_b",
+   "caption": "ecg odettomiharupark b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：ecg odettomiharupark c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettomiharupark_c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettomiharupark_c.jpg",
+   "asset_id": "ecg_odettomiharupark_c",
+   "group_id": "ecg_odettomiharupark_c",
+   "caption": "ecg odettomiharupark c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：ecg odettomiharupark d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettomiharupark_d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettomiharupark_d.jpg",
+   "asset_id": "ecg_odettomiharupark_d",
+   "group_id": "ecg_odettomiharupark_d",
+   "caption": "ecg odettomiharupark d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：ecg odettomiharupark e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettomiharupark_e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettomiharupark_e.jpg",
+   "asset_id": "ecg_odettomiharupark_e",
+   "group_id": "ecg_odettomiharupark_e",
+   "caption": "ecg odettomiharupark e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：ecg odettomiharupark f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettomiharupark_f",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettomiharupark_f.jpg",
+   "asset_id": "ecg_odettomiharupark_f",
+   "group_id": "ecg_odettomiharupark_f",
+   "caption": "ecg odettomiharupark f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：ecg odettopast】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_odettopast",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_odettopast.jpg",
+   "asset_id": "ecg_odettopast",
+   "group_id": "ecg_odettopast",
+   "caption": "ecg odettopast"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：ecg ontheship a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_ontheship_a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_ontheship_a.jpg",
+   "asset_id": "ecg_ontheship_a",
+   "group_id": "ecg_ontheship_a",
+   "caption": "ecg ontheship a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：ecg ontheship b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_ontheship_b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_ontheship_b.jpg",
+   "asset_id": "ecg_ontheship_b",
+   "group_id": "ecg_ontheship_b",
+   "caption": "ecg ontheship b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：ecg ontheship c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_ontheship_c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_ontheship_c.jpg",
+   "asset_id": "ecg_ontheship_c",
+   "group_id": "ecg_ontheship_c",
+   "caption": "ecg ontheship c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：ecg parcadeclaration】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_parcadeclaration",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_parcadeclaration.jpg",
+   "asset_id": "ecg_parcadeclaration",
+   "group_id": "ecg_parcadeclaration",
+   "caption": "ecg parcadeclaration"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：ecg parcafire alone】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_parcafire_alone",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_parcafire_alone.jpg",
+   "asset_id": "ecg_parcafire_alone",
+   "group_id": "ecg_parcafire_alone",
+   "caption": "ecg parcafire alone"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：ecg parcafire rinka】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_parcafire_rinka",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_parcafire_rinka.jpg",
+   "asset_id": "ecg_parcafire_rinka",
+   "group_id": "ecg_parcafire_rinka",
+   "caption": "ecg parcafire rinka"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：ecg parcaindiana  close】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_parcaindiana_close",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_parcaindiana_close.jpg",
+   "asset_id": "ecg_parcaindiana_close",
+   "group_id": "ecg_parcaindiana_close",
+   "caption": "ecg parcaindiana  close"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：ecg parcaindiana  general】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_parcaindiana_general",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_parcaindiana_general.jpg",
+   "asset_id": "ecg_parcaindiana_general",
+   "group_id": "ecg_parcaindiana_general",
+   "caption": "ecg parcaindiana  general"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：ecg parcawalk nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_parcawalk_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_parcawalk_nor.jpg",
+   "asset_id": "ecg_parcawalk_nor",
+   "group_id": "ecg_parcawalk_nor",
+   "caption": "ecg parcawalk nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：ecg pasajiru nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_pasajiru_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_pasajiru_nor.jpg",
+   "asset_id": "ecg_pasajiru_nor",
+   "group_id": "ecg_pasajiru_nor",
+   "caption": "ecg pasajiru nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：ecg pasajiru pai】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_pasajiru_pai",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_pasajiru_pai.jpg",
+   "asset_id": "ecg_pasajiru_pai",
+   "group_id": "ecg_pasajiru_pai",
+   "caption": "ecg pasajiru pai"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：ecg pattern nor a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_pattern_nor_a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_pattern_nor_a.jpg",
+   "asset_id": "ecg_pattern_nor_a",
+   "group_id": "ecg_pattern_nor_a",
+   "caption": "ecg pattern nor a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：ecg pattern nor a large】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_pattern_nor_a_large",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_pattern_nor_a_large.jpg",
+   "asset_id": "ecg_pattern_nor_a_large",
+   "group_id": "ecg_pattern_nor_a_large",
+   "caption": "ecg pattern nor a large"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：ecg raintalk back lef】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_raintalk_back_lef",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_raintalk_back_lef.jpg",
+   "asset_id": "ecg_raintalk_back_lef",
+   "group_id": "ecg_raintalk_back_lef",
+   "caption": "ecg raintalk back lef"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：ecg raintalk back rig】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_raintalk_back_rig",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_raintalk_back_rig.jpg",
+   "asset_id": "ecg_raintalk_back_rig",
+   "group_id": "ecg_raintalk_back_rig",
+   "caption": "ecg raintalk back rig"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：ecg rinkaawate normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinkaawate_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinkaawate_normal.jpg",
+   "asset_id": "ecg_rinkaawate_normal",
+   "group_id": "ecg_rinkaawate_normal",
+   "caption": "ecg rinkaawate normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：ecg rinkaawate panic】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinkaawate_panic",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinkaawate_panic.jpg",
+   "asset_id": "ecg_rinkaawate_panic",
+   "group_id": "ecg_rinkaawate_panic",
+   "caption": "ecg rinkaawate panic"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：ecg rinkahug】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinkahug",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinkahug.jpg",
+   "asset_id": "ecg_rinkahug",
+   "group_id": "ecg_rinkahug",
+   "caption": "ecg rinkahug"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：ecg rinkaresurrection a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinkaresurrection_a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinkaresurrection_a.jpg",
+   "asset_id": "ecg_rinkaresurrection_a",
+   "group_id": "ecg_rinkaresurrection_a",
+   "caption": "ecg rinkaresurrection a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：ecg rinkaresurrection b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinkaresurrection_b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinkaresurrection_b.jpg",
+   "asset_id": "ecg_rinkaresurrection_b",
+   "group_id": "ecg_rinkaresurrection_b",
+   "caption": "ecg rinkaresurrection b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：ecg rinkasento lon】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinkasento_lon",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinkasento_lon.jpg",
+   "asset_id": "ecg_rinkasento_lon",
+   "group_id": "ecg_rinkasento_lon",
+   "caption": "ecg rinkasento lon"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：ecg rinkasento rel】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinkasento_rel",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinkasento_rel.jpg",
+   "asset_id": "ecg_rinkasento_rel",
+   "group_id": "ecg_rinkasento_rel",
+   "caption": "ecg rinkasento rel"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：ecg rinkasento smi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinkasento_smi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinkasento_smi.jpg",
+   "asset_id": "ecg_rinkasento_smi",
+   "group_id": "ecg_rinkasento_smi",
+   "caption": "ecg rinkasento smi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：ecg rinyuucooking a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinyuucooking_a",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinyuucooking_a.jpg",
+   "asset_id": "ecg_rinyuucooking_a",
+   "group_id": "ecg_rinyuucooking_a",
+   "caption": "ecg rinyuucooking a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：ecg rinyuucooking b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinyuucooking_b",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinyuucooking_b.jpg",
+   "asset_id": "ecg_rinyuucooking_b",
+   "group_id": "ecg_rinyuucooking_b",
+   "caption": "ecg rinyuucooking b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：ecg rinyuucooking c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinyuucooking_c",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinyuucooking_c.jpg",
+   "asset_id": "ecg_rinyuucooking_c",
+   "group_id": "ecg_rinyuucooking_c",
+   "caption": "ecg rinyuucooking c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：ecg rinyuucooking d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinyuucooking_d",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinyuucooking_d.jpg",
+   "asset_id": "ecg_rinyuucooking_d",
+   "group_id": "ecg_rinyuucooking_d",
+   "caption": "ecg rinyuucooking d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：ecg rinyuucooking e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinyuucooking_e",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinyuucooking_e.jpg",
+   "asset_id": "ecg_rinyuucooking_e",
+   "group_id": "ecg_rinyuucooking_e",
+   "caption": "ecg rinyuucooking e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：ecg rinyuucooking f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_rinyuucooking_f",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_rinyuucooking_f.jpg",
+   "asset_id": "ecg_rinyuucooking_f",
+   "group_id": "ecg_rinyuucooking_f",
+   "caption": "ecg rinyuucooking f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：ecg senteialan irr】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteialan_irr",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteialan_irr.jpg",
+   "asset_id": "ecg_senteialan_irr",
+   "group_id": "ecg_senteialan_irr",
+   "caption": "ecg senteialan irr"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：ecg senteialan nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteialan_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteialan_nor.jpg",
+   "asset_id": "ecg_senteialan_nor",
+   "group_id": "ecg_senteialan_nor",
+   "caption": "ecg senteialan nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：ecg senteimiharu bea】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteimiharu_bea",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteimiharu_bea.jpg",
+   "asset_id": "ecg_senteimiharu_bea",
+   "group_id": "ecg_senteimiharu_bea",
+   "caption": "ecg senteimiharu bea"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：ecg senteimiharu gen】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteimiharu_gen",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteimiharu_gen.jpg",
+   "asset_id": "ecg_senteimiharu_gen",
+   "group_id": "ecg_senteimiharu_gen",
+   "caption": "ecg senteimiharu gen"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：ecg senteimiharu ser】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteimiharu_ser",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteimiharu_ser.jpg",
+   "asset_id": "ecg_senteimiharu_ser",
+   "group_id": "ecg_senteimiharu_ser",
+   "caption": "ecg senteimiharu ser"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：ecg senteiodetto bor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteiodetto_bor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteiodetto_bor.jpg",
+   "asset_id": "ecg_senteiodetto_bor",
+   "group_id": "ecg_senteiodetto_bor",
+   "caption": "ecg senteiodetto bor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：ecg senteiodetto dow】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteiodetto_dow",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteiodetto_dow.jpg",
+   "asset_id": "ecg_senteiodetto_dow",
+   "group_id": "ecg_senteiodetto_dow",
+   "caption": "ecg senteiodetto dow"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：ecg senteiodetto nor】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteiodetto_nor",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteiodetto_nor.jpg",
+   "asset_id": "ecg_senteiodetto_nor",
+   "group_id": "ecg_senteiodetto_nor",
+   "caption": "ecg senteiodetto nor"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：ecg senteiodetto pin】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteiodetto_pin",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteiodetto_pin.jpg",
+   "asset_id": "ecg_senteiodetto_pin",
+   "group_id": "ecg_senteiodetto_pin",
+   "caption": "ecg senteiodetto pin"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：ecg senteiodetto reb】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteiodetto_reb",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteiodetto_reb.jpg",
+   "asset_id": "ecg_senteiodetto_reb",
+   "group_id": "ecg_senteiodetto_reb",
+   "caption": "ecg senteiodetto reb"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：ecg senteiodetto smi】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteiodetto_smi",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteiodetto_smi.jpg",
+   "asset_id": "ecg_senteiodetto_smi",
+   "group_id": "ecg_senteiodetto_smi",
+   "caption": "ecg senteiodetto smi"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：ecg senteirinka gentle】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteirinka_gentle",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteirinka_gentle.jpg",
+   "asset_id": "ecg_senteirinka_gentle",
+   "group_id": "ecg_senteirinka_gentle",
+   "caption": "ecg senteirinka gentle"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：ecg senteirinka gentle large】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteirinka_gentle_large",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteirinka_gentle_large.jpg",
+   "asset_id": "ecg_senteirinka_gentle_large",
+   "group_id": "ecg_senteirinka_gentle_large",
+   "caption": "ecg senteirinka gentle large"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：ecg senteirinka receive】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteirinka_receive",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteirinka_receive.jpg",
+   "asset_id": "ecg_senteirinka_receive",
+   "group_id": "ecg_senteirinka_receive",
+   "caption": "ecg senteirinka receive"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：ecg senteirinka serious】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_senteirinka_serious",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_senteirinka_serious.jpg",
+   "asset_id": "ecg_senteirinka_serious",
+   "group_id": "ecg_senteirinka_serious",
+   "caption": "ecg senteirinka serious"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：ecg sophiatear cla】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_sophiatear_cla",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_sophiatear_cla.jpg",
+   "asset_id": "ecg_sophiatear_cla",
+   "group_id": "ecg_sophiatear_cla",
+   "caption": "ecg sophiatear cla"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：ecg sophiatear cry】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_sophiatear_cry",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_sophiatear_cry.jpg",
+   "asset_id": "ecg_sophiatear_cry",
+   "group_id": "ecg_sophiatear_cry",
+   "caption": "ecg sophiatear cry"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：ecg sophiatear lau】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_sophiatear_lau",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_sophiatear_lau.jpg",
+   "asset_id": "ecg_sophiatear_lau",
+   "group_id": "ecg_sophiatear_lau",
+   "caption": "ecg sophiatear lau"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：ecg sophiatear pai】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_sophiatear_pai",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_sophiatear_pai.jpg",
+   "asset_id": "ecg_sophiatear_pai",
+   "group_id": "ecg_sophiatear_pai",
+   "caption": "ecg sophiatear pai"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：ecg trianglecard】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_trianglecard",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_trianglecard.jpg",
+   "asset_id": "ecg_trianglecard",
+   "group_id": "ecg_trianglecard",
+   "caption": "ecg trianglecard"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：ecg trianglecard cover】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_trianglecard_cover",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_trianglecard_cover.jpg",
+   "asset_id": "ecg_trianglecard_cover",
+   "group_id": "ecg_trianglecard_cover",
+   "caption": "ecg trianglecard cover"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：ecg trueend01 dark】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_trueend01_dark",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_trueend01_dark.jpg",
+   "asset_id": "ecg_trueend01_dark",
+   "group_id": "ecg_trueend01_dark",
+   "caption": "ecg trueend01 dark"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：ecg trueend01 light】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_trueend01_light",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_trueend01_light.jpg",
+   "asset_id": "ecg_trueend01_light",
+   "group_id": "ecg_trueend01_light",
+   "caption": "ecg trueend01 light"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：ecg trueend02 normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_trueend02_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_trueend02_normal.jpg",
+   "asset_id": "ecg_trueend02_normal",
+   "group_id": "ecg_trueend02_normal",
+   "caption": "ecg trueend02 normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：ecg trueend03 normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_trueend03_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_trueend03_normal.jpg",
+   "asset_id": "ecg_trueend03_normal",
+   "group_id": "ecg_trueend03_normal",
+   "caption": "ecg trueend03 normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：ecg unhappyend01 normal】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_unhappyend01_normal",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_unhappyend01_normal.jpg",
+   "asset_id": "ecg_unhappyend01_normal",
+   "group_id": "ecg_unhappyend01_normal",
+   "caption": "ecg unhappyend01 normal"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：ecg yuuburn】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_yuuburn",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_yuuburn.jpg",
+   "asset_id": "ecg_yuuburn",
+   "group_id": "ecg_yuuburn",
+   "caption": "ecg yuuburn"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：ecg yuuburn non】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_yuuburn_non",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_yuuburn_non.jpg",
+   "asset_id": "ecg_yuuburn_non",
+   "group_id": "ecg_yuuburn_non",
+   "caption": "ecg yuuburn non"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：ecg yuufire obscurity】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_yuufire_obscurity",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_yuufire_obscurity.jpg",
+   "asset_id": "ecg_yuufire_obscurity",
+   "group_id": "ecg_yuufire_obscurity",
+   "caption": "ecg yuufire obscurity"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：ecg yuufire sad】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ecg_yuufire_sad",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/075-Fatal Twelve/ecg_yuufire_sad.jpg",
+   "asset_id": "ecg_yuufire_sad",
+   "group_id": "ecg_yuufire_sad",
+   "caption": "ecg yuufire sad"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/075-Fatal Twelve/cover.jpg"
 }

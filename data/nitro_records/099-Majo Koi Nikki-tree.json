@@ -21,17 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "魔女恋爱日记"
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第1部　序章（プロローグ　主视角：少年／零／爱丽丝）"
+   "text": "第1部　序章（プロローグ　主视角：少年／零／爱丽丝）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 0–3,999　4,000 段 56,296 字　起：「呼啊——」"
+   "text": "【（1）段 0–3,999　4,000 段 56,296 字　起：「呼啊——」】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20039,14 +20037,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第2部　学园共通（主视角：拓海　四 heroine 的日常与选项）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第2部　学园共通（主视角：拓海　四 heroine 的日常与选项）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第2部　学园共通（主视角：拓海　四 heroine 的日常与选项）"
+   "text": "第2部　学园共通（主视角：拓海　四 heroine 的日常与选项）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 4,000–5,872　1,873 段 25,281 字　起：「所以……」　→ 块末为选择点"
+   "text": "【（1）段 4,000–5,872　1,873 段 25,281 字　起：「所以……」　→ 块末为选择点】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29421,7 +29434,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "（2）段 5,873–9,472　3,600 段 51,030 字　起：那是……。　→ 块末为选择点"
+   "text": "【（2）段 5,873–9,472　3,600 段 51,030 字　起：那是……。　→ 块末为选择点】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47431,7 +47445,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "（3）段 9,473–10,745　1,273 段 18,766 字　起：……　→ 块末为选择点"
+   "text": "【（3）段 9,473–10,745　1,273 段 18,766 字　起：……　→ 块末为选择点】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53806,7 +53821,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "（4）段 10,746–11,999　1,254 段 19,238 字　起：「悉索」"
+   "text": "【（4）段 10,746–11,999　1,254 段 19,238 字　起：「悉索」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60084,14 +60100,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第3部　爱丽丝编 Ⅰ（主视角：爱丽丝　巴拉贡／堀田的插话）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第3部　爱丽丝编 Ⅰ（主视角：爱丽丝　巴拉贡／堀田的插话）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第3部　爱丽丝编 Ⅰ（主视角：爱丽丝　巴拉贡／堀田的插话）"
+   "text": "第3部　爱丽丝编 Ⅰ（主视角：爱丽丝　巴拉贡／堀田的插话）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 12,000–14,049　2,050 段 27,807 字　起：「就请你被那齿轮碾碎吧」　→ 块末为选择点"
+   "text": "【（1）段 12,000–14,049　2,050 段 27,807 字　起：「就请你被那齿轮碾碎吧」　→ 块末为选择点】",
+   "anchor": "node-n_00008",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -70351,7 +70382,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "（2）段 14,050–15,999　1,950 段 26,020 字　起：这是，什么……"
+   "text": "【（2）段 14,050–15,999　1,950 段 26,020 字　起：这是，什么……】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80109,14 +80141,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第4部　爱丽丝编 Ⅱ（主视角：爱丽丝与拓海的双视角）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第4部　爱丽丝编 Ⅱ（主视角：爱丽丝与拓海的双视角）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第4部　爱丽丝编 Ⅱ（主视角：爱丽丝与拓海的双视角）"
+   "text": "第4部　爱丽丝编 Ⅱ（主视角：爱丽丝与拓海的双视角）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 16,000–21,336　5,337 段 70,390 字　起：同行的友谊？？"
+   "text": "【（1）段 16,000–21,336　5,337 段 70,390 字　起：同行的友谊？？】",
+   "anchor": "node-n_00011",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106809,14 +106856,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第5部　圣编（主视角：圣）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第5部　圣编（主视角：圣）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第5部　圣编（主视角：圣）"
+   "text": "第5部　圣编（主视角：圣）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 21,337–27,999　6,663 段 103,062 字　起：我猛地把嘴抽离前辈的大家伙。"
+   "text": "【（1）段 21,337–27,999　6,663 段 103,062 字　起：我猛地把嘴抽离前辈的大家伙。】",
+   "anchor": "node-n_00013",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140139,14 +140201,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第6部　插话　歌音与杰伯沃基（主视角：歌音／杰伯沃基）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第6部　插话　歌音与杰伯沃基（主视角：歌音／杰伯沃基）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第6部　插话　歌音与杰伯沃基（主视角：歌音／杰伯沃基）"
+   "text": "第6部　插话　歌音与杰伯沃基（主视角：歌音／杰伯沃基）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 28,000–29,999　2,000 段 29,262 字　起：「２位客人，这边请」"
+   "text": "【（1）段 28,000–29,999　2,000 段 29,262 字　起：「２位客人，这边请」】",
+   "anchor": "node-n_00015",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150154,14 +150231,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第7部　美衣编（主视角：美衣）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第7部　美衣编（主视角：美衣）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第7部　美衣编（主视角：美衣）"
+   "text": "第7部　美衣编（主视角：美衣）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 30,000–34,031　4,032 段 67,470 字　起：「作为父亲的人，如今成为了领主」"
+   "text": "【（1）段 30,000–34,031　4,032 段 67,470 字　起：「作为父亲的人，如今成为了领主」】",
+   "anchor": "node-n_00017",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -170329,14 +170421,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第8部　昆仑编（主视角：昆仑）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第8部　昆仑编（主视角：昆仑）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第8部　昆仑编（主视角：昆仑）"
+   "text": "第8部　昆仑编（主视角：昆仑）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 34,032–37,175　3,144 段 39,286 字　起：「不是的，王后陛下。樱花是开在树"
+   "text": "【（1）段 34,032–37,175　3,144 段 39,286 字　起：「不是的，王后陛下。樱花是开在树】",
+   "anchor": "node-n_00019",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -186064,14 +186171,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第9部　梢编（主视角：拓海↔梢　先生のエピソード）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第9部　梢编（主视角：拓海↔梢　先生のエピソード）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第9部　梢编（主视角：拓海↔梢　先生のエピソード）"
+   "text": "第9部　梢编（主视角：拓海↔梢　先生のエピソード）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 37,176–38,999　1,824 段 29,203 字　起：……"
+   "text": "【（1）段 37,176–38,999　1,824 段 29,203 字　起：……】",
+   "anchor": "node-n_00021",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -195199,14 +195321,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第10部　终章（主视角：杰伯沃基／Alice）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第10部　终章（主视角：杰伯沃基／Alice）」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第10部　终章（主视角：杰伯沃基／Alice）"
+   "text": "第10部　终章（主视角：杰伯沃基／Alice）",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "（1）段 39,000–40,207　1,208 段 15,267 字　起：「爱丽丝！！！」"
+   "text": "【（1）段 39,000–40,207　1,208 段 15,267 字　起：「爱丽丝！！！」】",
+   "anchor": "node-n_00023",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -201255,5 +201392,6 @@
   }
  ],
  "status": [],
- "title": "魔女恋爱日记（魔女こいにっき）· 女主块重排"
+ "title": "魔女恋爱日记（魔女こいにっき）· 女主块重排",
+ "cover": "data/cg_assets/099-Majo Koi Nikki/cover.jpg"
 }

@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　序章与共通线（Chapter Ⅰ–Ⅵ）"
+   "text": "第一部　序章与共通线（Chapter Ⅰ–Ⅵ）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "共通线：序章与 Chapter Ⅰ–Ⅵ，四条路线全部经过，只印一次。章号与章名取自剧本自带的章末卡（【Chapter Ⅵ　King of Hollow ―― END】 等），不是外部攻略推断。Chapter Ⅲ 与 Chapter Ⅵ 各有两个收束变体，Ⅵ 的两个收束正好是路线的分岔点。"
+   "text": "【共通线：序章与 Chapter Ⅰ–Ⅵ，四条路线全部经过，只印一次。章号与章名取自剧本自带的章末卡（【Chapter Ⅵ　King of Hollow ―― END】 等），不是外部攻略推断。Chapter Ⅲ 与 Chapter Ⅵ 各有两个收束变体，Ⅵ 的两个收束正好是路线的分岔点。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 序章　〔r_0〕　1 幕 / 464 段 / 11309 字"
+   "text": "【▸ 序章　〔r_0〕　1 幕 / 464 段 / 11309 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2356,7 +2360,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅰ L'enfant de la punition　〔r_1〕　16 幕 / 1618 段 / 42174 字"
+   "text": "【▸ Chapter Ⅰ L'enfant de la punition　〔r_1〕　16 幕 / 1618 段 / 42174 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10451,7 +10456,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅱ Xenophobia　〔r_2〕　15 幕 / 2089 段 / 60424 字"
+   "text": "【▸ Chapter Ⅱ Xenophobia　〔r_2〕　15 幕 / 2089 段 / 60424 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20901,12 +20907,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅲ End of Nightmare　〔r_3〕　25 幕 / 1927 段 / 56360 字"
+   "text": "【▸ Chapter Ⅲ End of Nightmare　〔r_3〕　25 幕 / 1927 段 / 56360 字】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第三章有两个收束：r_3_3_x_x（本章末，直接进第四章）与 r_3v2_h01（变体收束）。变体本身从 r_3_3_x 进入，r_3v2_3_x2 又跳回 r_3，是全树唯一的回环，见剧本结构说明。"
+   "text": "【▸ 第三章有两个收束：r_3_3_x_x（本章末，直接进第四章）与 r_3v2_h01（变体收束）。变体本身从 r_3_3_x 进入，r_3v2_3_x2 又跳回 r_3，是全树唯一的回环，见剧本结构说明。】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30546,7 +30554,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅲ End of Nightmare　〔r_3v2〕　2 幕 / 285 段 / 7488 字"
+   "text": "【▸ Chapter Ⅲ End of Nightmare　〔r_3v2〕　2 幕 / 285 段 / 7488 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31976,7 +31985,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅳ ODESSA　〔r_4〕　20 幕 / 2159 段 / 64884 字"
+   "text": "【▸ Chapter Ⅳ ODESSA　〔r_4〕　20 幕 / 2159 段 / 64884 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42776,7 +42786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅴ Holiday　〔r_5〕　11 幕 / 842 段 / 21130 字"
+   "text": "【▸ Chapter Ⅴ Holiday　〔r_5〕　11 幕 / 842 段 / 21130 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46991,17 +47002,20 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅵ King of Hollow　〔r_6〕　20 幕 / 1626 段 / 51309 字"
+   "text": "【▸ Chapter Ⅵ King of Hollow　〔r_6〕　20 幕 / 1626 段 / 51309 字】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章收束卡印了 2 次（两个出口各一次）：Chapter Ⅵ King of Hollow"
+   "text": "【本章收束卡印了 2 次（两个出口各一次）：Chapter Ⅵ King of Hollow】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 第六章的两个收束就是分岔点：r_6_6_r（本章末、跳第二部 ka_7）与 r_6_6_t（跳第五部 ma_7）。到此共通线结束。"
+   "text": "【▸ 第六章的两个收束就是分岔点：r_6_6_r（本章末、跳第二部 ka_7）与 r_6_6_t（跳第五部 ma_7）。到此共通线结束。】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55136,27 +55150,45 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分岔点（Chapter Ⅵ 末）：走 r_6_6_r 进第二部（Chapter Ⅶ Death Indra，香純／螢 共用段）；走 r_6_6_t 进第五部（Chapter Ⅶ Sakrament，マリィ／玲愛 共用段）。两条共用段各自再分一次，才是四条个人线。"
+   "text": "【▸ 分岔点（Chapter Ⅵ 末）：走 r_6_6_r 进第二部（Chapter Ⅶ Death Indra，香純／螢 共用段）；走 r_6_6_t 进第五部（Chapter Ⅶ Sakrament，マリィ／玲愛 共用段）。两条共用段各自再分一次，才是四条个人线。】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　Chapter Ⅶ　Death Indra（香純／螢 共用段）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　Chapter Ⅶ　Death Indra（香純／螢 共用段）」",
+     "target": "part-part_002"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　Chapter Ⅶ　Death Indra（香純／螢 共用段）"
+   "text": "第二部　Chapter Ⅶ　Death Indra（香純／螢 共用段）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本段是香純线与螢线共用的第七章，只印一次。段末有两个收束卡，对应两个出口：ka_7_kk_7o → 第三部（香純线），ka_7_kk_7p → 第四部（螢线）。"
+   "text": "【本段是香純线与螢线共用的第七章，只印一次。段末有两个收束卡，对应两个出口：ka_7_kk_7o → 第三部（香純线），ka_7_kk_7p → 第四部（螢线）。】",
+   "anchor": "node-n_00010",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅶ Death Indra　〔ka_7〕　18 幕 / 1956 段 / 65252 字"
+   "text": "【▸ Chapter Ⅶ Death Indra　〔ka_7〕　18 幕 / 1956 段 / 65252 字】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章收束卡印了 2 次（两个出口各一次）：Chapter Ⅶ Death Indra"
+   "text": "【本章收束卡印了 2 次（两个出口各一次）：Chapter Ⅶ Death Indra】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64941,22 +64973,39 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分岔点：ka_7_kk_7o → 第三部 香純线　／　ka_7_kk_7p → 第四部 螢线"
+   "text": "【▸ 分岔点：ka_7_kk_7o → 第三部 香純线　／　ka_7_kk_7p → 第四部 螢线】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　香純线（Chapter Ⅷ–Ⅻ ＋ 終章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　香純线（Chapter Ⅷ–Ⅻ ＋ 終章）」",
+     "target": "part-part_003"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　香純线（Chapter Ⅷ–Ⅻ ＋ 終章）"
+   "text": "第三部　香純线（Chapter Ⅷ–Ⅻ ＋ 終章）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "香純线：Chapter Ⅷ–Ⅻ 加 終章。章末卡证明章号，块 id 的数字与章号一一对应（块 8=Ⅷ … 块 12=Ⅻ，块 13 没有章末卡，即各线的 終章）。"
+   "text": "【香純线：Chapter Ⅷ–Ⅻ 加 終章。章末卡证明章号，块 id 的数字与章号一一对应（块 8=Ⅷ … 块 12=Ⅻ，块 13 没有章末卡，即各线的 終章）。】",
+   "anchor": "node-n_00012",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅷ Pied Piper　〔ka_8〕　8 幕 / 978 段 / 26262 字"
+   "text": "【▸ Chapter Ⅷ Pied Piper　〔ka_8〕　8 幕 / 978 段 / 26262 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69851,7 +69900,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅸ Muss Murderer　〔ka_9〕　5 幕 / 1220 段 / 38841 字"
+   "text": "【▸ Chapter Ⅸ Muss Murderer　〔ka_9〕　5 幕 / 1220 段 / 38841 字】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75956,7 +76006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅹ Pallida Mors　〔ka_10〕　2 幕 / 979 段 / 28474 字"
+   "text": "【▸ Chapter Ⅹ Pallida Mors　〔ka_10〕　2 幕 / 979 段 / 28474 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80856,7 +80907,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter ⅩⅠ Speculum Sine Macula　〔ka_11〕　4 幕 / 1079 段 / 27228 字"
+   "text": "【▸ Chapter ⅩⅠ Speculum Sine Macula　〔ka_11〕　4 幕 / 1079 段 / 27228 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86256,7 +86308,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter ⅩⅡ Skeleton in the closet　〔ka_12〕　5 幕 / 494 段 / 15255 字"
+   "text": "【▸ Chapter ⅩⅡ Skeleton in the closet　〔ka_12〕　5 幕 / 494 段 / 15255 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88731,7 +88784,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 終章　〔ka_13〕　16 幕 / 2567 段 / 72562 字"
+   "text": "【▸ 終章　〔ka_13〕　16 幕 / 2567 段 / 72562 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101569,19 +101623,35 @@
    "text": "黄昏の少女は眠ったまま、ただほんの刹那にすぎなかった日向の追憶に浸っていた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　螢线（Chapter Ⅷ–Ⅻ ＋ 終章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　螢线（Chapter Ⅷ–Ⅻ ＋ 終章）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　螢线（Chapter Ⅷ–Ⅻ ＋ 終章）"
+   "text": "第四部　螢线（Chapter Ⅷ–Ⅻ ＋ 終章）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "螢线：Chapter Ⅷ–Ⅻ 加 終章。章末卡证明章号，块 id 的数字与章号一一对应（块 8=Ⅷ … 块 12=Ⅻ，块 13 没有章末卡，即各线的 終章）。"
+   "text": "【螢线：Chapter Ⅷ–Ⅻ 加 終章。章末卡证明章号，块 id 的数字与章号一一对应（块 8=Ⅷ … 块 12=Ⅻ，块 13 没有章末卡，即各线的 終章）。】",
+   "anchor": "node-n_00018",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅷ Pied Piper　〔ke_8〕　10 幕 / 1205 段 / 36309 字"
+   "text": "【▸ Chapter Ⅷ Pied Piper　〔ke_8〕　10 幕 / 1205 段 / 36309 字】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -107611,7 +107681,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅸ Einherjar　〔ke_9〕　14 幕 / 1986 段 / 58162 字"
+   "text": "【▸ Chapter Ⅸ Einherjar　〔ke_9〕　14 幕 / 1986 段 / 58162 字】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117546,7 +117617,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅹ Vanalgand　〔ke_10〕　17 幕 / 2490 段 / 73974 字"
+   "text": "【▸ Chapter Ⅹ Vanalgand　〔ke_10〕　17 幕 / 2490 段 / 73974 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130001,7 +130073,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter ⅩⅠ Covenant　〔ke_11〕　7 幕 / 1050 段 / 33725 字"
+   "text": "【▸ Chapter ⅩⅠ Covenant　〔ke_11〕　7 幕 / 1050 段 / 33725 字】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -135256,7 +135329,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter ⅩⅡ Fortes fortuna juvat　〔ke_12〕　13 幕 / 1446 段 / 43610 字"
+   "text": "【▸ Chapter ⅩⅡ Fortes fortuna juvat　〔ke_12〕　13 幕 / 1446 段 / 43610 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142491,7 +142565,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 終章　〔ke_13〕　22 幕 / 2777 段 / 86582 字"
+   "text": "【▸ 終章　〔ke_13〕　22 幕 / 2777 段 / 86582 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -156379,24 +156454,41 @@
    "text": "護りたいと、そう願う。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　Chapter Ⅶ　Sakrament（マリィ／玲愛 共用段・含ルサルカ支线）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　Chapter Ⅶ　Sakrament（マリィ／玲愛 共用段・含ルサルカ支线）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　Chapter Ⅶ　Sakrament（マリィ／玲愛 共用段・含ルサルカ支线）"
+   "text": "第五部　Chapter Ⅶ　Sakrament（マリィ／玲愛 共用段・含ルサルカ支线）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本段是マリィ线与玲愛线共用的第七章，只印一次。段末两个收束卡对应两个出口：ma_7_ma_7n → 第六部（マリィ线），ma_7_ma_7o → 第七部（玲愛线）。其中 ma_7_ma_7n 的末尾还留着一行剧本调试标记「※玲愛ルート」，与该块的跳转目标（ma_8）相反，见存疑。"
+   "text": "【本段是マリィ线与玲愛线共用的第七章，只印一次。段末两个收束卡对应两个出口：ma_7_ma_7n → 第六部（マリィ线），ma_7_ma_7o → 第七部（玲愛线）。其中 ma_7_ma_7n 的末尾还留着一行剧本调试标记「※玲愛ルート」，与该块的跳转目标（ma_8）相反，见存疑。】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅶ Sakrament　〔ma_7〕　22 幕 / 1720 段 / 50320 字"
+   "text": "【▸ Chapter Ⅶ Sakrament　〔ma_7〕　22 幕 / 1720 段 / 50320 字】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "本章收束卡印了 2 次（两个出口各一次）：Chapter Ⅶ Sakrament"
+   "text": "【本章收束卡印了 2 次（两个出口各一次）：Chapter Ⅶ Sakrament】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -165001,12 +165093,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 支线：ma_7_ma_7b → r_ru（ルサルカ 场面，4 幕 1,349 条），r_ru_h09 跳回 ma_7。它是第七章内部的插段，不通向任何个人线，因此单独印在本部末尾，不并入マリィ线或玲愛线。"
+   "text": "【▸ 支线：ma_7_ma_7b → r_ru（ルサルカ 场面，4 幕 1,349 条），r_ru_h09 跳回 ma_7。它是第七章内部的插段，不通向任何个人线，因此单独印在本部末尾，不并入マリィ线或玲愛线。】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅶ 支线　〔r_ru〕　4 幕 / 1347 段 / 33761 字"
+   "text": "【▸ Chapter Ⅶ 支线　〔r_ru〕　4 幕 / 1347 段 / 33761 字】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -171746,22 +171840,39 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分岔点：ma_7_ma_7n → 第六部 マリィ线　／　ma_7_ma_7o → 第七部 玲愛线"
+   "text": "【▸ 分岔点：ma_7_ma_7n → 第六部 マリィ线　／　ma_7_ma_7o → 第七部 玲愛线】",
+   "role": "branch_item"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　マリィ线（Chapter Ⅷ–Ⅻ ＋ 終章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　マリィ线（Chapter Ⅷ–Ⅻ ＋ 終章）」",
+     "target": "part-part_006"
+    }
+   ]
   },
   {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　マリィ线（Chapter Ⅷ–Ⅻ ＋ 終章）"
+   "text": "第六部　マリィ线（Chapter Ⅷ–Ⅻ ＋ 終章）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "マリィ线：Chapter Ⅷ–Ⅻ 加 終章。"
+   "text": "【マリィ线：Chapter Ⅷ–Ⅻ 加 終章。】",
+   "anchor": "node-n_00027",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅷ Nachtzehrer　〔ma_8〕　11 幕 / 1189 段 / 36146 字"
+   "text": "【▸ Chapter Ⅷ Nachtzehrer　〔ma_8〕　11 幕 / 1189 段 / 36146 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -177711,7 +177822,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅸ Kreuzung　〔ma_9〕　12 幕 / 1325 段 / 44129 字"
+   "text": "【▸ Chapter Ⅸ Kreuzung　〔ma_9〕　12 幕 / 1325 段 / 44129 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -184341,7 +184453,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅹ Nigredo Albedo Rubedo　〔ma_10〕　8 幕 / 1026 段 / 33154 字"
+   "text": "【▸ Chapter Ⅹ Nigredo Albedo Rubedo　〔ma_10〕　8 幕 / 1026 段 / 33154 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -189476,7 +189589,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter ⅩⅠ Ghetto der Ewigkeit　〔ma_11〕　20 幕 / 2931 段 / 95051 字"
+   "text": "【▸ Chapter ⅩⅠ Ghetto der Ewigkeit　〔ma_11〕　20 幕 / 2931 段 / 95051 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -204136,7 +204250,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter ⅩⅡ Ring des Nibelungen　〔ma_12〕　6 幕 / 1168 段 / 32279 字"
+   "text": "【▸ Chapter ⅩⅡ Ring des Nibelungen　〔ma_12〕　6 幕 / 1168 段 / 32279 字】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -209981,7 +210096,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 終章　〔ma_13〕　28 幕 / 3566 段 / 93382 字"
+   "text": "【▸ 終章　〔ma_13〕　28 幕 / 3566 段 / 93382 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -227814,19 +227930,35 @@
    "text": "きっとそれは叶えられると、強く信じられる日向が俺を包んでいた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　玲愛线（Chapter Ⅷ–Ⅻ ＋ 終章）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　玲愛线（Chapter Ⅷ–Ⅻ ＋ 終章）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　玲愛线（Chapter Ⅷ–Ⅻ ＋ 終章）"
+   "text": "第七部　玲愛线（Chapter Ⅷ–Ⅻ ＋ 終章）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "玲愛线：Chapter Ⅷ–Ⅻ 加 終章。全剧最后一个场景 re_13_13_ed（1939 年 12 月柏林）即 ～Acta est Fabula～ 的收束，剧本里没有另外的共通终章块。"
+   "text": "【玲愛线：Chapter Ⅷ–Ⅻ 加 終章。全剧最后一个场景 re_13_13_ed（1939 年 12 月柏林）即 ～Acta est Fabula～ 的收束，剧本里没有另外的共通终章块。】",
+   "anchor": "node-n_00033",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅷ Memento mori　〔re_8〕　19 幕 / 1469 段 / 42974 字"
+   "text": "【▸ Chapter Ⅷ Memento mori　〔re_8〕　19 幕 / 1469 段 / 42974 字】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -235176,7 +235308,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅸ Non omnia possumus omnes　〔re_9〕　9 幕 / 1742 段 / 51746 字"
+   "text": "【▸ Chapter Ⅸ Non omnia possumus omnes　〔re_9〕　9 幕 / 1742 段 / 51746 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -243891,7 +244024,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter Ⅹ Sol lucet omnibus　〔re_10〕　22 幕 / 2689 段 / 85267 字"
+   "text": "【▸ Chapter Ⅹ Sol lucet omnibus　〔re_10〕　22 幕 / 2689 段 / 85267 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -257341,7 +257475,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter ⅩⅠ Xenogenesis　〔re_11〕　14 幕 / 1681 段 / 53514 字"
+   "text": "【▸ Chapter ⅩⅠ Xenogenesis　〔re_11〕　14 幕 / 1681 段 / 53514 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -265751,7 +265886,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Chapter ⅩⅡ Homo homini lupus　〔re_12〕　6 幕 / 1355 段 / 43584 字"
+   "text": "【▸ Chapter ⅩⅡ Homo homini lupus　〔re_12〕　6 幕 / 1355 段 / 43584 字】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -272531,7 +272667,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 終章　〔re_13〕　11 幕 / 2704 段 / 84148 字"
+   "text": "【▸ 終章　〔re_13〕　11 幕 / 2704 段 / 84148 字】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -286054,14 +286191,29 @@
    "text": "まだ見ぬその地に、俺はなぜか過ぎ去った日の誓いと記憶を想起していた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　附录　菜单选项表」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　附录　菜单选项表」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　附录　菜单选项表"
+   "text": "第八部　附录　菜单选项表",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "菜单选项 43 条：与原书一致，来自 EXEC 的字符串池（seg3）。Malie 的选择支没有把选项挂在某一条正文上，脚本里也没有恢复位置的手段，因此按原样整段附录，不强行插入剧情——不强猜。"
+   "text": "【菜单选项 43 条：与原书一致，来自 EXEC 的字符串池（seg3）。Malie 的选择支没有把选项挂在某一条正文上，脚本里也没有恢复位置的手段，因此按原样整段附录，不强行插入剧情——不强猜。】",
+   "anchor": "node-n_00039",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -286280,5 +286432,6 @@
   }
  ],
  "status": [],
- "title": "Dies irae ～Acta est Fabula～（路线树合订本）"
+ "title": "Dies irae ～Acta est Fabula～（路线树合订本）",
+ "cover": "data/cg_assets/057-Dies Irae/cover.jpg"
 }

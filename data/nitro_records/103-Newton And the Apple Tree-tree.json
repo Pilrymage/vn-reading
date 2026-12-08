@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通路（场景 001–033・途中下车式主线）"
+   "text": "第一部　共通路（场景 001–033・途中下车式主线）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 001　com（共通）"
+   "text": "【▸ 场景 001　com（共通）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10726,7 +10729,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 002　com（共通）"
+   "text": "【▸ 场景 002　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16546,7 +16550,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 003　com（共通）"
+   "text": "【▸ 场景 003　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18216,7 +18221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 004　com（共通）"
+   "text": "【▸ 场景 004　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22831,7 +22837,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 005　com（共通）"
+   "text": "【▸ 场景 005　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26911,7 +26918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 006　com（共通）"
+   "text": "【▸ 场景 006　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29761,7 +29769,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 007　com（共通）"
+   "text": "【▸ 场景 007　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32171,7 +32180,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 008　com（共通）"
+   "text": "【▸ 场景 008　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33826,7 +33836,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 009　com（共通）"
+   "text": "【▸ 场景 009　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -35546,7 +35557,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 012　com（共通）"
+   "text": "【▸ 场景 012　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37931,7 +37943,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 013　com（共通）"
+   "text": "【▸ 场景 013　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -40006,7 +40019,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 014　com（共通）"
+   "text": "【▸ 场景 014　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40256,7 +40270,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 015　com（共通）"
+   "text": "【▸ 场景 015　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41866,7 +41881,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 016　com（共通）"
+   "text": "【▸ 场景 016　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44201,7 +44217,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 017　com（共通）"
+   "text": "【▸ 场景 017　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45996,7 +46013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 020　com（共通）"
+   "text": "【▸ 场景 020　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47341,7 +47359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 021　com（共通）"
+   "text": "【▸ 场景 021　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47886,7 +47905,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 022　com（共通）"
+   "text": "【▸ 场景 022　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48801,7 +48821,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 023　com（共通）"
+   "text": "【▸ 场景 023　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49516,7 +49537,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 024　com（共通）"
+   "text": "【▸ 场景 024　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50776,7 +50798,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 025　com（共通）"
+   "text": "【▸ 场景 025　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51891,7 +51914,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 026　com（共通）"
+   "text": "【▸ 场景 026　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52301,7 +52325,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 027　com（共通）"
+   "text": "【▸ 场景 027　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53156,7 +53181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 028　com（共通）"
+   "text": "【▸ 场景 028　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53936,7 +53962,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 029　com（共通）"
+   "text": "【▸ 场景 029　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54391,7 +54418,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 032　com（共通）"
+   "text": "【▸ 场景 032　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55261,7 +55289,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 033　com（共通）"
+   "text": "【▸ 场景 033　com（共通）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -55889,14 +55918,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　艾米线（场景 001–007）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　艾米线（场景 001–007）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　艾米线（场景 001–007）"
+   "text": "第二部　艾米线（场景 001–007）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 001　emy（艾米）"
+   "text": "【▸ 场景 001　emy（艾米）】",
+   "anchor": "node-n_00139",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56116,7 +56160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 002　emy（艾米）"
+   "text": "【▸ 场景 002　emy（艾米）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56531,7 +56576,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 003　emy（艾米）"
+   "text": "【▸ 场景 003　emy（艾米）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57096,7 +57142,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 004　emy（艾米）"
+   "text": "【▸ 场景 004　emy（艾米）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57696,7 +57743,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 005　emy（艾米）"
+   "text": "【▸ 场景 005　emy（艾米）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57811,7 +57859,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 006　emy（艾米）"
+   "text": "【▸ 场景 006　emy（艾米）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58056,7 +58105,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 007　emy（艾米）"
+   "text": "【▸ 场景 007　emy（艾米）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58261,7 +58311,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 无编号场景　emy（艾米）"
+   "text": "【▸ 无编号场景　emy（艾米）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -63589,14 +63640,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　春线（场景 001–009）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　春线（场景 001–009）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　春线（场景 001–009）"
+   "text": "第三部　春线（场景 001–009）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 001　har（春）"
+   "text": "【▸ 场景 001　har（春）】",
+   "anchor": "node-n_00155",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63956,7 +64022,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 002　har（春）"
+   "text": "【▸ 场景 002　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65341,7 +65408,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 003　har（春）"
+   "text": "【▸ 场景 003　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66161,7 +66229,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 004　har（春）"
+   "text": "【▸ 场景 004　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66886,7 +66955,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 005　har（春）"
+   "text": "【▸ 场景 005　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67936,7 +68006,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 006　har（春）"
+   "text": "【▸ 场景 006　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68466,7 +68537,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 007　har（春）"
+   "text": "【▸ 场景 007　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -68646,7 +68718,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 008　har（春）"
+   "text": "【▸ 场景 008　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69461,7 +69534,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 009　har（春）"
+   "text": "【▸ 场景 009　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69651,7 +69725,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 无编号场景　har（春）"
+   "text": "【▸ 无编号场景　har（春）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -75669,14 +75744,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　拉维线（场景 001–008）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　拉维线（场景 001–008）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　拉维线（场景 001–008）"
+   "text": "第四部　拉维线（场景 001–008）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 01　lav（拉维）"
+   "text": "【▸ 场景 01　lav（拉维）】",
+   "anchor": "node-n_00197",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77836,7 +77926,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 001　lav（拉维）"
+   "text": "【▸ 场景 001　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78031,7 +78122,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 002　lav（拉维）"
+   "text": "【▸ 场景 002　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79391,7 +79483,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 003　lav（拉维）"
+   "text": "【▸ 场景 003　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -80121,7 +80214,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 004　lav（拉维）"
+   "text": "【▸ 场景 004　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -80846,7 +80940,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 005　lav（拉维）"
+   "text": "【▸ 场景 005　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -82521,7 +82616,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 006　lav（拉维）"
+   "text": "【▸ 场景 006　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -83551,7 +83647,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 007　lav（拉维）"
+   "text": "【▸ 场景 007　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -84321,7 +84418,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 008　lav（拉维）"
+   "text": "【▸ 场景 008　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85116,7 +85214,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 无编号场景　lav（拉维）"
+   "text": "【▸ 无编号场景　lav（拉维）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -91939,14 +92038,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　四五线（场景 002–006）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　四五线（场景 002–006）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　四五线（场景 002–006）"
+   "text": "第五部　四五线（场景 002–006）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 001　yts（四五）"
+   "text": "【▸ 场景 001　yts（四五）】",
+   "anchor": "node-n_00249",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92011,7 +92125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 002　yts（四五）"
+   "text": "【▸ 场景 002　yts（四五）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93956,7 +94071,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 003　yts（四五）"
+   "text": "【▸ 场景 003　yts（四五）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95621,7 +95737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 004　yts（四五）"
+   "text": "【▸ 场景 004　yts（四五）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96331,7 +96448,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 005　yts（四五）"
+   "text": "【▸ 场景 005　yts（四五）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99026,7 +99144,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 006　yts（四五）"
+   "text": "【▸ 场景 006　yts（四五）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100101,7 +100220,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 无编号场景　yts（四五）"
+   "text": "【▸ 无编号场景　yts（四五）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107454,14 +107574,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　爱丽丝线（场景 001–010・True）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　爱丽丝线（场景 001–010・True）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　爱丽丝线（场景 001–010・True）"
+   "text": "第六部　爱丽丝线（场景 001–010・True）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 001　ali（爱丽丝）"
+   "text": "【▸ 场景 001　ali（爱丽丝）】",
+   "anchor": "node-n_00268",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108476,7 +108611,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 002　ali（爱丽丝）"
+   "text": "【▸ 场景 002　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109621,7 +109757,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 003　ali（爱丽丝）"
+   "text": "【▸ 场景 003　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -110781,7 +110918,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 004　ali（爱丽丝）"
+   "text": "【▸ 场景 004　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111061,7 +111199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 005　ali（爱丽丝）"
+   "text": "【▸ 场景 005　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111476,7 +111615,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 006　ali（爱丽丝）"
+   "text": "【▸ 场景 006　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112436,7 +112576,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 007　ali（爱丽丝）"
+   "text": "【▸ 场景 007　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -113151,7 +113292,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 008　ali（爱丽丝）"
+   "text": "【▸ 场景 008　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113606,7 +113748,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 009　ali（爱丽丝）"
+   "text": "【▸ 场景 009　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -115251,7 +115394,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 010　ali（爱丽丝）"
+   "text": "【▸ 场景 010　ali（爱丽丝）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116609,14 +116753,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　短篇（无编号 .cst・小剧场）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　短篇（无编号 .cst・小剧场）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　短篇（无编号 .cst・小剧场）"
+   "text": "第七部　短篇（无编号 .cst・小剧场）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 无编号场景"
+   "text": "【▸ 无编号场景】",
+   "anchor": "node-n_00300",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117374,14 +117533,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　追加 H 剧情（各线通关后解锁）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　追加 H 剧情（各线通关后解锁）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　追加 H 剧情（各线通关后解锁）"
+   "text": "第八部　追加 H 剧情（各线通关后解锁）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 无编号场景"
+   "text": "【▸ 无编号场景】",
+   "anchor": "node-n_00323",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126312,7 +126486,789 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：1110b9e6ec77bda86f76ea1a8eeb46ec8d652b5ca2990857606b97365541f563】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1110b9e6ec77bda86f76ea1a8eeb46ec8d652b5ca2990857606b97365541f563",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/1110b9e6ec77bda86f76ea1a8eeb46ec8d652b5ca2990857606b97365541f563.jpg",
+   "asset_id": "1110b9e6ec77bda86f76ea1a8eeb46ec8d652b5ca2990857606b97365541f563",
+   "group_id": "1110b9e6ec77bda86f76ea1a8eeb46ec8d652b5ca2990857606b97365541f563",
+   "caption": "1110b9e6ec77bda86f76ea1a8eeb46ec8d652b5ca2990857606b97365541f563"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：1267c7df396e06fb773ecfc4670745e7a025a9424a84ab4a3615c2c3e3ee94dd】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1267c7df396e06fb773ecfc4670745e7a025a9424a84ab4a3615c2c3e3ee94",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/1267c7df396e06fb773ecfc4670745e7a025a9424a84ab4a3615c2c3e3ee94dd.jpg",
+   "asset_id": "1267c7df396e06fb773ecfc4670745e7a025a9424a84ab4a3615c2c3e3ee94dd",
+   "group_id": "1267c7df396e06fb773ecfc4670745e7a025a9424a84ab4a3615c2c3e3ee94",
+   "caption": "1267c7df396e06fb773ecfc4670745e7a025a9424a84ab4a3615c2c3e3ee94dd"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：1529bcbcba977181a0d893956eaae3e4178d2a12fbefbdaeea386dbd49ab0274】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1529bcbcba977181a0d893956eaae3e4178d2a12fbefbdaeea386dbd49ab0274",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/1529bcbcba977181a0d893956eaae3e4178d2a12fbefbdaeea386dbd49ab0274.jpg",
+   "asset_id": "1529bcbcba977181a0d893956eaae3e4178d2a12fbefbdaeea386dbd49ab0274",
+   "group_id": "1529bcbcba977181a0d893956eaae3e4178d2a12fbefbdaeea386dbd49ab0274",
+   "caption": "1529bcbcba977181a0d893956eaae3e4178d2a12fbefbdaeea386dbd49ab0274"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：1ed231bc3424e00efe5d8cf985072982a016b69de1e67a9b79bd4963d620c0d7】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-1ed231bc3424e00efe5d8cf985072982a016b69de1e67a9b79bd4963d620c0d7",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/1ed231bc3424e00efe5d8cf985072982a016b69de1e67a9b79bd4963d620c0d7.jpg",
+   "asset_id": "1ed231bc3424e00efe5d8cf985072982a016b69de1e67a9b79bd4963d620c0d7",
+   "group_id": "1ed231bc3424e00efe5d8cf985072982a016b69de1e67a9b79bd4963d620c0d7",
+   "caption": "1ed231bc3424e00efe5d8cf985072982a016b69de1e67a9b79bd4963d620c0d7"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：224ea6b9845da7d552e1e9ee2c84bc0db9d48384637e047aecde8879f5b835fb】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-224ea6b9845da7d552e1e9ee2c84bc0db9d48384637e047aecde8879f5b835",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/224ea6b9845da7d552e1e9ee2c84bc0db9d48384637e047aecde8879f5b835fb.jpg",
+   "asset_id": "224ea6b9845da7d552e1e9ee2c84bc0db9d48384637e047aecde8879f5b835fb",
+   "group_id": "224ea6b9845da7d552e1e9ee2c84bc0db9d48384637e047aecde8879f5b835",
+   "caption": "224ea6b9845da7d552e1e9ee2c84bc0db9d48384637e047aecde8879f5b835fb"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：26608262666bff11b0de5856a475bbc0386d7e75289b298f3ba4cfba6639a91f】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-26608262666bff11b0de5856a475bbc0386d7e75289b298f3ba4cfba6639a91",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/26608262666bff11b0de5856a475bbc0386d7e75289b298f3ba4cfba6639a91f.jpg",
+   "asset_id": "26608262666bff11b0de5856a475bbc0386d7e75289b298f3ba4cfba6639a91f",
+   "group_id": "26608262666bff11b0de5856a475bbc0386d7e75289b298f3ba4cfba6639a91",
+   "caption": "26608262666bff11b0de5856a475bbc0386d7e75289b298f3ba4cfba6639a91f"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：283175c5aeadad74f9a8585fcb9af4af9ad22cf3b1340de10c51c713669bed84】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-283175c5aeadad74f9a8585fcb9af4af9ad22cf3b1340de10c51c713669bed84",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/283175c5aeadad74f9a8585fcb9af4af9ad22cf3b1340de10c51c713669bed84.jpg",
+   "asset_id": "283175c5aeadad74f9a8585fcb9af4af9ad22cf3b1340de10c51c713669bed84",
+   "group_id": "283175c5aeadad74f9a8585fcb9af4af9ad22cf3b1340de10c51c713669bed84",
+   "caption": "283175c5aeadad74f9a8585fcb9af4af9ad22cf3b1340de10c51c713669bed84"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：3372da9036db56ccb2f60190264b479c8333189fa3add37e9d77e28bfe024920（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-3372da9036db56ccb2f60190264b479c8333189fa3add37e9d77e28bfe024920",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/3372da9036db56ccb2f60190264b479c8333189fa3add37e9d77e28bfe024920.jpg",
+   "asset_id": "3372da9036db56ccb2f60190264b479c8333189fa3add37e9d77e28bfe024920",
+   "group_id": "3372da9036db56ccb2f60190264b479c8333189fa3add37e9d77e28bfe024920",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/3372da9036db56ccb2f60190264b479c8333189fa3add37e9d77e28bfe024920_0035.jpg",
+   "asset_id": "3372da9036db56ccb2f60190264b479c8333189fa3add37e9d77e28bfe024920_0035",
+   "group_id": "3372da9036db56ccb2f60190264b479c8333189fa3add37e9d77e28bfe024920",
+   "caption": "差分 2/2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：417976ba5b1b3e2289ff9ca1cb19d09aa0e9816e4466b1473c85e0424097a54c】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-417976ba5b1b3e2289ff9ca1cb19d09aa0e9816e4466b1473c85e0424097a54",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/417976ba5b1b3e2289ff9ca1cb19d09aa0e9816e4466b1473c85e0424097a54c.jpg",
+   "asset_id": "417976ba5b1b3e2289ff9ca1cb19d09aa0e9816e4466b1473c85e0424097a54c",
+   "group_id": "417976ba5b1b3e2289ff9ca1cb19d09aa0e9816e4466b1473c85e0424097a54",
+   "caption": "417976ba5b1b3e2289ff9ca1cb19d09aa0e9816e4466b1473c85e0424097a54c"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：431580fc5cde7af7f1fe8a2b4df7448827546c63babaf48def7ff704975c6cf4】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-431580fc5cde7af7f1fe8a2b4df7448827546c63babaf48def7ff704975c6cf4",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/431580fc5cde7af7f1fe8a2b4df7448827546c63babaf48def7ff704975c6cf4.jpg",
+   "asset_id": "431580fc5cde7af7f1fe8a2b4df7448827546c63babaf48def7ff704975c6cf4",
+   "group_id": "431580fc5cde7af7f1fe8a2b4df7448827546c63babaf48def7ff704975c6cf4",
+   "caption": "431580fc5cde7af7f1fe8a2b4df7448827546c63babaf48def7ff704975c6cf4"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：453063c3ad46d12c9cc11a0e3c5a4beb64ff15a507852cdafa6334e34553ea9b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-453063c3ad46d12c9cc11a0e3c5a4beb64ff15a507852cdafa6334e34553ea9",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/453063c3ad46d12c9cc11a0e3c5a4beb64ff15a507852cdafa6334e34553ea9b.jpg",
+   "asset_id": "453063c3ad46d12c9cc11a0e3c5a4beb64ff15a507852cdafa6334e34553ea9b",
+   "group_id": "453063c3ad46d12c9cc11a0e3c5a4beb64ff15a507852cdafa6334e34553ea9",
+   "caption": "453063c3ad46d12c9cc11a0e3c5a4beb64ff15a507852cdafa6334e34553ea9b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：46aac4f639ec0b4dfdf45dfdbf08b3cf0d034e564b072bffd678c2f2457d0fa2】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-46aac4f639ec0b4dfdf45dfdbf08b3cf0d034e564b072bffd678c2f2457d0fa2",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/46aac4f639ec0b4dfdf45dfdbf08b3cf0d034e564b072bffd678c2f2457d0fa2.jpg",
+   "asset_id": "46aac4f639ec0b4dfdf45dfdbf08b3cf0d034e564b072bffd678c2f2457d0fa2",
+   "group_id": "46aac4f639ec0b4dfdf45dfdbf08b3cf0d034e564b072bffd678c2f2457d0fa2",
+   "caption": "46aac4f639ec0b4dfdf45dfdbf08b3cf0d034e564b072bffd678c2f2457d0fa2"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：477e2ed451205bd2b0c0f3de247d62c1a21dba983ad500bfc544ae30d7ca7629】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-477e2ed451205bd2b0c0f3de247d62c1a21dba983ad500bfc544ae30d7ca7629",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/477e2ed451205bd2b0c0f3de247d62c1a21dba983ad500bfc544ae30d7ca7629.jpg",
+   "asset_id": "477e2ed451205bd2b0c0f3de247d62c1a21dba983ad500bfc544ae30d7ca7629",
+   "group_id": "477e2ed451205bd2b0c0f3de247d62c1a21dba983ad500bfc544ae30d7ca7629",
+   "caption": "477e2ed451205bd2b0c0f3de247d62c1a21dba983ad500bfc544ae30d7ca7629"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：50f2dfc117c12e377d23a8286c6a4a270f3b2f05dd357b594d97ed7063aa2853】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-50f2dfc117c12e377d23a8286c6a4a270f3b2f05dd357b594d97ed7063aa2853",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/50f2dfc117c12e377d23a8286c6a4a270f3b2f05dd357b594d97ed7063aa2853.jpg",
+   "asset_id": "50f2dfc117c12e377d23a8286c6a4a270f3b2f05dd357b594d97ed7063aa2853",
+   "group_id": "50f2dfc117c12e377d23a8286c6a4a270f3b2f05dd357b594d97ed7063aa2853",
+   "caption": "50f2dfc117c12e377d23a8286c6a4a270f3b2f05dd357b594d97ed7063aa2853"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：5df7cb618a448bbf8f7c81e4cda310d778743dced82eb4db712e132e090c0998】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-5df7cb618a448bbf8f7c81e4cda310d778743dced82eb4db712e132e090c0998",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/5df7cb618a448bbf8f7c81e4cda310d778743dced82eb4db712e132e090c0998.jpg",
+   "asset_id": "5df7cb618a448bbf8f7c81e4cda310d778743dced82eb4db712e132e090c0998",
+   "group_id": "5df7cb618a448bbf8f7c81e4cda310d778743dced82eb4db712e132e090c0998",
+   "caption": "5df7cb618a448bbf8f7c81e4cda310d778743dced82eb4db712e132e090c0998"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：5efede56b51d13f3f3f0ea650843f6d9ef5004d8f5c873056e1bb95257229235】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-5efede56b51d13f3f3f0ea650843f6d9ef5004d8f5c873056e1bb95257229235",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/5efede56b51d13f3f3f0ea650843f6d9ef5004d8f5c873056e1bb95257229235.jpg",
+   "asset_id": "5efede56b51d13f3f3f0ea650843f6d9ef5004d8f5c873056e1bb95257229235",
+   "group_id": "5efede56b51d13f3f3f0ea650843f6d9ef5004d8f5c873056e1bb95257229235",
+   "caption": "5efede56b51d13f3f3f0ea650843f6d9ef5004d8f5c873056e1bb95257229235"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：693af9eece93d51dd9456275430da91afb698cb8d5b3403b4073370c9dd8408a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-693af9eece93d51dd9456275430da91afb698cb8d5b3403b4073370c9dd8408",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/693af9eece93d51dd9456275430da91afb698cb8d5b3403b4073370c9dd8408a.jpg",
+   "asset_id": "693af9eece93d51dd9456275430da91afb698cb8d5b3403b4073370c9dd8408a",
+   "group_id": "693af9eece93d51dd9456275430da91afb698cb8d5b3403b4073370c9dd8408",
+   "caption": "693af9eece93d51dd9456275430da91afb698cb8d5b3403b4073370c9dd8408a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：76278f207f7c70ad8e2b259b6caeec8ca7bc2893ebbd23bd9aa2f2a9a4431567】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-76278f207f7c70ad8e2b259b6caeec8ca7bc2893ebbd23bd9aa2f2a9a4431567",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/76278f207f7c70ad8e2b259b6caeec8ca7bc2893ebbd23bd9aa2f2a9a4431567.jpg",
+   "asset_id": "76278f207f7c70ad8e2b259b6caeec8ca7bc2893ebbd23bd9aa2f2a9a4431567",
+   "group_id": "76278f207f7c70ad8e2b259b6caeec8ca7bc2893ebbd23bd9aa2f2a9a4431567",
+   "caption": "76278f207f7c70ad8e2b259b6caeec8ca7bc2893ebbd23bd9aa2f2a9a4431567"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：7b4ba2ff09e8295555a57c9f121660aea3ab85761ccf0fd84e927f2d6d266e04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-7b4ba2ff09e8295555a57c9f121660aea3ab85761ccf0fd84e927f2d6d266e04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/7b4ba2ff09e8295555a57c9f121660aea3ab85761ccf0fd84e927f2d6d266e04.jpg",
+   "asset_id": "7b4ba2ff09e8295555a57c9f121660aea3ab85761ccf0fd84e927f2d6d266e04",
+   "group_id": "7b4ba2ff09e8295555a57c9f121660aea3ab85761ccf0fd84e927f2d6d266e04",
+   "caption": "7b4ba2ff09e8295555a57c9f121660aea3ab85761ccf0fd84e927f2d6d266e04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：806f9b5250ac981efffb91eb0a6eb3faae8e929def99de4bf73c78f2672e378d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-806f9b5250ac981efffb91eb0a6eb3faae8e929def99de4bf73c78f2672e378",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/806f9b5250ac981efffb91eb0a6eb3faae8e929def99de4bf73c78f2672e378d.jpg",
+   "asset_id": "806f9b5250ac981efffb91eb0a6eb3faae8e929def99de4bf73c78f2672e378d",
+   "group_id": "806f9b5250ac981efffb91eb0a6eb3faae8e929def99de4bf73c78f2672e378",
+   "caption": "806f9b5250ac981efffb91eb0a6eb3faae8e929def99de4bf73c78f2672e378d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：8751dda9de2301f8fde56e7bbd850474c675e4a81f583a9c7dc2018ecffae3fe】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-8751dda9de2301f8fde56e7bbd850474c675e4a81f583a9c7dc2018ecffae3",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/8751dda9de2301f8fde56e7bbd850474c675e4a81f583a9c7dc2018ecffae3fe.jpg",
+   "asset_id": "8751dda9de2301f8fde56e7bbd850474c675e4a81f583a9c7dc2018ecffae3fe",
+   "group_id": "8751dda9de2301f8fde56e7bbd850474c675e4a81f583a9c7dc2018ecffae3",
+   "caption": "8751dda9de2301f8fde56e7bbd850474c675e4a81f583a9c7dc2018ecffae3fe"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：8ade755aeb0bd02e3a207c1db1bab9ce5e68aaa7656ec4fad3492c30178b20d5】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-8ade755aeb0bd02e3a207c1db1bab9ce5e68aaa7656ec4fad3492c30178b20d5",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/8ade755aeb0bd02e3a207c1db1bab9ce5e68aaa7656ec4fad3492c30178b20d5.jpg",
+   "asset_id": "8ade755aeb0bd02e3a207c1db1bab9ce5e68aaa7656ec4fad3492c30178b20d5",
+   "group_id": "8ade755aeb0bd02e3a207c1db1bab9ce5e68aaa7656ec4fad3492c30178b20d5",
+   "caption": "8ade755aeb0bd02e3a207c1db1bab9ce5e68aaa7656ec4fad3492c30178b20d5"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：96c4852f517fb1fc41b2e9d8a6ebaf7c350a8b7f76ee4f4329d7c01529f215ac】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-96c4852f517fb1fc41b2e9d8a6ebaf7c350a8b7f76ee4f4329d7c01529f215",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/96c4852f517fb1fc41b2e9d8a6ebaf7c350a8b7f76ee4f4329d7c01529f215ac.jpg",
+   "asset_id": "96c4852f517fb1fc41b2e9d8a6ebaf7c350a8b7f76ee4f4329d7c01529f215ac",
+   "group_id": "96c4852f517fb1fc41b2e9d8a6ebaf7c350a8b7f76ee4f4329d7c01529f215",
+   "caption": "96c4852f517fb1fc41b2e9d8a6ebaf7c350a8b7f76ee4f4329d7c01529f215ac"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：aa0537715f9ec4912c01636186728d770e53677e8cfdc9072f03ea13c30b990e】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-aa0537715",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/aa0537715f9ec4912c01636186728d770e53677e8cfdc9072f03ea13c30b990e.jpg",
+   "asset_id": "aa0537715f9ec4912c01636186728d770e53677e8cfdc9072f03ea13c30b990e",
+   "group_id": "aa0537715",
+   "caption": "aa0537715f9ec4912c01636186728d770e53677e8cfdc9072f03ea13c30b990e"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：ace6ddb2a009a59aa476c0ddbcc510f163e1e2c7f67b8b02440a4a6ff4fce106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-ace6",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/ace6ddb2a009a59aa476c0ddbcc510f163e1e2c7f67b8b02440a4a6ff4fce106.jpg",
+   "asset_id": "ace6ddb2a009a59aa476c0ddbcc510f163e1e2c7f67b8b02440a4a6ff4fce106",
+   "group_id": "ace6",
+   "caption": "ace6ddb2a009a59aa476c0ddbcc510f163e1e2c7f67b8b02440a4a6ff4fce106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：b4fe9ad64f2666684f929b8a8b8157eb76c10b5989ca21239e6dac060ddb3f68】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-b4",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/b4fe9ad64f2666684f929b8a8b8157eb76c10b5989ca21239e6dac060ddb3f68.jpg",
+   "asset_id": "b4fe9ad64f2666684f929b8a8b8157eb76c10b5989ca21239e6dac060ddb3f68",
+   "group_id": "b4",
+   "caption": "b4fe9ad64f2666684f929b8a8b8157eb76c10b5989ca21239e6dac060ddb3f68"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：bbe63b2033904ab2c424d5ae1e00b4fcaf8cdd08939b3aa4893e777ffb085e6a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-bbe63",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/bbe63b2033904ab2c424d5ae1e00b4fcaf8cdd08939b3aa4893e777ffb085e6a.jpg",
+   "asset_id": "bbe63b2033904ab2c424d5ae1e00b4fcaf8cdd08939b3aa4893e777ffb085e6a",
+   "group_id": "bbe63",
+   "caption": "bbe63b2033904ab2c424d5ae1e00b4fcaf8cdd08939b3aa4893e777ffb085e6a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：c17f1304f044bb77277224df7915d68d566241d1fac346a0a1cdf3d5b3934339】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/c17f1304f044bb77277224df7915d68d566241d1fac346a0a1cdf3d5b3934339.jpg",
+   "asset_id": "c17f1304f044bb77277224df7915d68d566241d1fac346a0a1cdf3d5b3934339",
+   "group_id": "c17",
+   "caption": "c17f1304f044bb77277224df7915d68d566241d1fac346a0a1cdf3d5b3934339"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：c4a4a18129536f670e205f86cf2999dee38ef121aa7621ab3c5e68eaa780c37a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-c4",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/c4a4a18129536f670e205f86cf2999dee38ef121aa7621ab3c5e68eaa780c37a.jpg",
+   "asset_id": "c4a4a18129536f670e205f86cf2999dee38ef121aa7621ab3c5e68eaa780c37a",
+   "group_id": "c4",
+   "caption": "c4a4a18129536f670e205f86cf2999dee38ef121aa7621ab3c5e68eaa780c37a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：dd54c1fb76dd3857367767b605f6237a9170c7f3f2fe183dbfbd4f29757f02f4】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-dd54",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/dd54c1fb76dd3857367767b605f6237a9170c7f3f2fe183dbfbd4f29757f02f4.jpg",
+   "asset_id": "dd54c1fb76dd3857367767b605f6237a9170c7f3f2fe183dbfbd4f29757f02f4",
+   "group_id": "dd54",
+   "caption": "dd54c1fb76dd3857367767b605f6237a9170c7f3f2fe183dbfbd4f29757f02f4"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：e18f6ab8ab3ccf4203ecf94ff95bc68dee88eacc52ec484bfae4a1a120b1efd8】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-e18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/e18f6ab8ab3ccf4203ecf94ff95bc68dee88eacc52ec484bfae4a1a120b1efd8.jpg",
+   "asset_id": "e18f6ab8ab3ccf4203ecf94ff95bc68dee88eacc52ec484bfae4a1a120b1efd8",
+   "group_id": "e18",
+   "caption": "e18f6ab8ab3ccf4203ecf94ff95bc68dee88eacc52ec484bfae4a1a120b1efd8"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：eebbe82328639d963bf7b61e115ff56d3df15b39ee8b850c4cd3de4280bb4b5d】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-eebbe82328639",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/eebbe82328639d963bf7b61e115ff56d3df15b39ee8b850c4cd3de4280bb4b5d.jpg",
+   "asset_id": "eebbe82328639d963bf7b61e115ff56d3df15b39ee8b850c4cd3de4280bb4b5d",
+   "group_id": "eebbe82328639",
+   "caption": "eebbe82328639d963bf7b61e115ff56d3df15b39ee8b850c4cd3de4280bb4b5d"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：f0293ec63d428df74b4991fa97cec8cd352b3cf34b36beb328b9e512bdf6e13b】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-f0293",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/f0293ec63d428df74b4991fa97cec8cd352b3cf34b36beb328b9e512bdf6e13b.jpg",
+   "asset_id": "f0293ec63d428df74b4991fa97cec8cd352b3cf34b36beb328b9e512bdf6e13b",
+   "group_id": "f0293",
+   "caption": "f0293ec63d428df74b4991fa97cec8cd352b3cf34b36beb328b9e512bdf6e13b"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：fc62866695a7d7205eb56f30d1261625c1bf266894bb4472902b1ef59268be98】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fc62866695",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/103-Newton And the Apple Tree/fc62866695a7d7205eb56f30d1261625c1bf266894bb4472902b1ef59268be98.jpg",
+   "asset_id": "fc62866695a7d7205eb56f30d1261625c1bf266894bb4472902b1ef59268be98",
+   "group_id": "fc62866695",
+   "caption": "fc62866695a7d7205eb56f30d1261625c1bf266894bb4472902b1ef59268be98"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/103-Newton And the Apple Tree/cover.jpg"
 }

@@ -21,17 +21,20 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "卷首 · 素材与登场人物"
+   "text": "卷首 · 素材与登场人物",
+   "anchor": "part-part_001"
   },
   {
    "kind": "text",
    "speaker": "",
-   "text": "官方简体中文剧本，取自 data.arc 的 39 个 StringMap（UTF-16LE）。引擎为 GSIWin（Silky's Plus 系），详情见文末说明。"
+   "text": "官方简体中文剧本，取自 data.arc 的 39 个 StringMap（UTF-16LE）。引擎为 GSIWin（Silky's Plus 系），详情见文末说明。",
+   "anchor": "node-n_00001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "登场人物与用语"
+   "text": "【登场人物与用语】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -69,14 +72,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「序章 · 夜行列车与前史」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「序章 · 夜行列车与前史」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "序章 · 夜行列车与前史"
+   "text": "序章 · 夜行列车与前史",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 1 · 那是一场漫长的夜行列车之旅，漫长到几乎让人不（StringMap #146）"
+   "text": "【▸ 场景 1 · 那是一场漫长的夜行列车之旅，漫长到几乎让人不（StringMap #146）】",
+   "anchor": "node-n_00004",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -376,7 +394,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 2 · ──如同掉进了幽深的洞穴中。（StringMap #150）"
+   "text": "【▸ 场景 2 · ──如同掉进了幽深的洞穴中。（StringMap #150）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1086,7 +1105,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 3 · 就这样，两人从深秋的森林中一脚迈入了一处宛如（StringMap #154）"
+   "text": "【▸ 场景 3 · 就这样，两人从深秋的森林中一脚迈入了一处宛如（StringMap #154）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1694,14 +1714,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第一巻 · 开花爷爷」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第一巻 · 开花爷爷」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第一巻 · 开花爷爷"
+   "text": "第一巻 · 开花爷爷",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 4 · ──白姬花费了一些时间才弄清楚到底发生了什么（StringMap #158）"
+   "text": "【▸ 场景 4 · ──白姬花费了一些时间才弄清楚到底发生了什么（StringMap #158）】",
+   "anchor": "node-n_00008",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2901,7 +2936,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 5 · “过来，快点！”（StringMap #162）"
+   "text": "【▸ 场景 5 · “过来，快点！”（StringMap #162）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3441,7 +3477,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 6 · 白姬就这样默然垂着头，不知过了多久。（StringMap #166）"
+   "text": "【▸ 场景 6 · 白姬就这样默然垂着头，不知过了多久。（StringMap #166）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4806,7 +4843,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 7 · ──于是,放开自我意识的白姬就像断开脐带的婴（StringMap #170）"
+   "text": "【▸ 场景 7 · ──于是,放开自我意识的白姬就像断开脐带的婴（StringMap #170）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5136,7 +5174,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 8 · 白姬睁开眼睛，发现自己正在仓库里，而非《开花（StringMap #174）"
+   "text": "【▸ 场景 8 · 白姬睁开眼睛，发现自己正在仓库里，而非《开花（StringMap #174）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6156,7 +6195,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 9 · 于是，白姬和黑笔二人回到了和煦的早春景色中…（StringMap #178）"
+   "text": "【▸ 场景 9 · 于是，白姬和黑笔二人回到了和煦的早春景色中…（StringMap #178）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7246,7 +7286,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 10 · ──那是一种似曾相识的感觉【与第 11、18、19、26、27 场同一开场】（StringMap #182）"
+   "text": "【▸ 场景 10 · ──那是一种似曾相识的感觉【与第 11、18、19、26、27 场同一开场】（StringMap #182）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8141,7 +8182,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 11 · ──那是一种似曾相识的感觉。【与第 10、18、19、26、27 场同一开场】（StringMap #186）"
+   "text": "【▸ 场景 11 · ──那是一种似曾相识的感觉。【与第 10、18、19、26、27 场同一开场】（StringMap #186）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8859,14 +8901,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二巻 · 龙宫」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二巻 · 龙宫」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二巻 · 龙宫"
+   "text": "第二巻 · 龙宫",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 12 · 只听啪地一声轻响，白姬回过神来。（StringMap #190）"
+   "text": "【▸ 场景 12 · 只听啪地一声轻响，白姬回过神来。（StringMap #190）】",
+   "anchor": "node-n_00017",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9541,7 +9598,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 13 · ──第一个感觉，就是热。（StringMap #194）"
+   "text": "【▸ 场景 13 · ──第一个感觉，就是热。（StringMap #194）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10716,7 +10774,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 14 · 不知道是采取了什么处理，龙宫中没有满溢海水，（StringMap #198）"
+   "text": "【▸ 场景 14 · 不知道是采取了什么处理，龙宫中没有满溢海水，（StringMap #198）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11371,7 +11430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 15 · 从沉睡中慢慢醒来时，白姬展开了漫无边际的思索（StringMap #202）"
+   "text": "【▸ 场景 15 · 从沉睡中慢慢醒来时，白姬展开了漫无边际的思索（StringMap #202）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12376,7 +12436,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 16 · 将白姬的意识浸泡在内的冰水卷起漩涡，不知不觉（StringMap #206）"
+   "text": "【▸ 场景 16 · 将白姬的意识浸泡在内的冰水卷起漩涡，不知不觉（StringMap #206）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13151,7 +13212,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 17 · “……姬、白姬！”（StringMap #210）"
+   "text": "【▸ 场景 17 · “……姬、白姬！”（StringMap #210）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14416,7 +14478,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 18 · ──那是一种似曾相识的感觉。【与第 10、11、19、26、27 场同一开场】（StringMap #214）"
+   "text": "【▸ 场景 18 · ──那是一种似曾相识的感觉。【与第 10、11、19、26、27 场同一开场】（StringMap #214）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15926,7 +15989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 19 · ──那是一种似曾相识的感觉。【与第 10、11、18、26、27 场同一开场】（StringMap #218）"
+   "text": "【▸ 场景 19 · ──那是一种似曾相识的感觉。【与第 10、11、18、26、27 场同一开场】（StringMap #218）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16839,14 +16903,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三巻 · 瓜子姬」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三巻 · 瓜子姬」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三巻 · 瓜子姬"
+   "text": "第三巻 · 瓜子姬",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 20 · “……”（StringMap #222）"
+   "text": "【▸ 场景 20 · “……”（StringMap #222）】",
+   "anchor": "node-n_00026",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17321,7 +17400,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 21 · ──终于映入白姬眼帘的，是一番宛如大自然界所（StringMap #226）"
+   "text": "【▸ 场景 21 · ──终于映入白姬眼帘的，是一番宛如大自然界所（StringMap #226）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18431,7 +18511,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 22 · 【独自待在家里的瓜子姬，开始全神贯注地织起布（StringMap #230）"
+   "text": "【▸ 场景 22 · 【独自待在家里的瓜子姬，开始全神贯注地织起布（StringMap #230）】",
+   "role": "branch_item"
   },
   {
    "kind": "text",
@@ -19346,7 +19427,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 23 · 黑暗轻轻接住了白姬坠落的灵魂，并一如既往地将（StringMap #234）"
+   "text": "【▸ 场景 23 · 黑暗轻轻接住了白姬坠落的灵魂，并一如既往地将（StringMap #234）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20311,7 +20393,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 24 · 翻开绘本，舞台已变成了深山。（StringMap #238）"
+   "text": "【▸ 场景 24 · 翻开绘本，舞台已变成了深山。（StringMap #238）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20911,7 +20994,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 25 · “呼，呼，呼……”（StringMap #242）"
+   "text": "【▸ 场景 25 · “呼，呼，呼……”（StringMap #242）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21706,7 +21790,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 26 · ──那是一种似曾相识的感觉。【与第 10、11、18、19、27 场同一开场】（StringMap #246）"
+   "text": "【▸ 场景 26 · ──那是一种似曾相识的感觉。【与第 10、11、18、19、27 场同一开场】（StringMap #246）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23231,7 +23316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 27 · ──那是一种似曾相识的感觉。【与第 10、11、18、19、26 场同一开场】（StringMap #250）"
+   "text": "【▸ 场景 27 · ──那是一种似曾相识的感觉。【与第 10、11、18、19、26 场同一开场】（StringMap #250）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24224,14 +24310,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四巻 · 桃太郎」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四巻 · 桃太郎」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四巻 · 桃太郎"
+   "text": "第四巻 · 桃太郎",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 28 · “哎呀，这是什么。已经被虫蛀得不成样子了。太（StringMap #254）"
+   "text": "【▸ 场景 28 · “哎呀，这是什么。已经被虫蛀得不成样子了。太（StringMap #254）】",
+   "anchor": "node-n_00035",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24841,7 +24942,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 29 · ──以前都是被带到一个充满色彩、味道和声音的（StringMap #258）"
+   "text": "【▸ 场景 29 · ──以前都是被带到一个充满色彩、味道和声音的（StringMap #258）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25811,7 +25913,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 30 · 为了追寻桃太郎的“旅途”前景，白姬翻开了新的（StringMap #262）"
+   "text": "【▸ 场景 30 · 为了追寻桃太郎的“旅途”前景，白姬翻开了新的（StringMap #262）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26956,7 +27059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 31 · 海边的雪缓缓飘落，宛如碎片从裂开的华盖上剥落（StringMap #266）"
+   "text": "【▸ 场景 31 · 海边的雪缓缓飘落，宛如碎片从裂开的华盖上剥落（StringMap #266）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27781,7 +27885,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 32 · 即使拥有黑笔的身体能力、判断力和极其坚定的意（StringMap #270）"
+   "text": "【▸ 场景 32 · 即使拥有黑笔的身体能力、判断力和极其坚定的意（StringMap #270）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28421,7 +28526,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 33 · “……”【分歧点：夢（梦境）／現（现实）】（StringMap #274）"
+   "text": "【▸ 场景 33 · “……”【分歧点：夢（梦境）／現（现实）】（StringMap #274）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30346,7 +30452,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 34 · ──梦──【分支 A · 夢】（StringMap #278）"
+   "text": "【▸ 场景 34 · ──梦──【分支 A · 夢】（StringMap #278）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30771,7 +30878,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 35 · ──現──【分支 B · 現】（StringMap #282）"
+   "text": "【▸ 场景 35 · ──現──【分支 B · 現】（StringMap #282）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31316,7 +31424,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 36 · ──快逃。必须逃。（StringMap #286）"
+   "text": "【▸ 场景 36 · ──快逃。必须逃。（StringMap #286）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31759,14 +31868,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「終章 · 徒花」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「終章 · 徒花」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "終章 · 徒花"
+   "text": "終章 · 徒花",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 37 · ──宛如轻轻地从白色光芒中浮起一般，她醒了过（StringMap #290）"
+   "text": "【▸ 场景 37 · ──宛如轻轻地从白色光芒中浮起一般，她醒了过（StringMap #290）】",
+   "anchor": "node-n_00045",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32876,7 +33000,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 38 · ──待回过神来，她发现自己正身处漫无边际的大（StringMap #294）"
+   "text": "【▸ 场景 38 · ──待回过神来，她发现自己正身处漫无边际的大（StringMap #294）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34766,7 +34891,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 场景 39 · 这时，旅客的话语戛然而止。（StringMap #298）"
+   "text": "【▸ 场景 39 · 这时，旅客的话语戛然而止。（StringMap #298）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35024,5 +35150,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/038-Adabana Odd Tales/cover.jpg"
 }

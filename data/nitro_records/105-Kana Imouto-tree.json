@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章 · 回忆"
+   "text": "序章 · 回忆",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV01　偶尔，我会想起她来"
+   "text": "【▸ EV01　偶尔，我会想起她来】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1379,14 +1382,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第一章 · 妹妹」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第一章 · 妹妹」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第一章 · 妹妹"
+   "text": "第一章 · 妹妹",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV11　我有一个妹妹"
+   "text": "【▸ EV11　我有一个妹妹】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1989,14 +2007,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二章 · 远足的那个夏天」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二章 · 远足的那个夏天」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二章 · 远足的那个夏天"
+   "text": "第二章 · 远足的那个夏天",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV21　第一次失恋的那个夏天，全家去远足"
+   "text": "【▸ EV21　第一次失恋的那个夏天，全家去远足】",
+   "anchor": "node-n_00005",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4931,7 +4964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV22　加奈也到了入院期"
+   "text": "【▸ EV22　加奈也到了入院期】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5721,7 +5755,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV23　三人组闯进病房"
+   "text": "【▸ EV23　三人组闯进病房】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7596,7 +7631,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV24　512 号室"
+   "text": "【▸ EV24　512 号室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8126,7 +8162,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV242　理科课上的插曲（分歧变体）"
+   "text": "【▸ EV242　理科课上的插曲（分歧变体）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8606,7 +8643,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV25　加奈的手滑了"
+   "text": "【▸ EV25　加奈的手滑了】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9736,7 +9774,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV26　全校授业参观日"
+   "text": "【▸ EV26　全校授业参观日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11434,14 +11473,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三章 · 暑假」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三章 · 暑假」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三章 · 暑假"
+   "text": "第三章 · 暑假",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV31　积雨云与泳池"
+   "text": "【▸ EV31　积雨云与泳池】",
+   "anchor": "node-n_00013",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16261,7 +16315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV32　接送加奈上学的日子"
+   "text": "【▸ EV32　接送加奈上学的日子】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19106,7 +19161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV33　夏日阳光最盛的时候"
+   "text": "【▸ EV33　夏日阳光最盛的时候】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21256,7 +21312,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV341　少年：你是藤堂的哥哥吧"
+   "text": "【▸ EV341　少年：你是藤堂的哥哥吧】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21981,7 +22038,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV341A　勇太接送的第一天（变体）"
+   "text": "【▸ EV341A　勇太接送的第一天（变体）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23081,7 +23139,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV341B　暑假到了（变体）"
+   "text": "【▸ EV341B　暑假到了（变体）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23891,7 +23950,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV342　见到须摩子叔母的那一天"
+   "text": "【▸ EV342　见到须摩子叔母的那一天】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28736,7 +28796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV36　到了学期末"
+   "text": "【▸ EV36　到了学期末】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29451,7 +29512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV37　敲门，里面在翻箱倒柜"
+   "text": "【▸ EV37　敲门，里面在翻箱倒柜】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31769,14 +31831,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四章 · 毕业与手术」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四章 · 毕业与手术」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四章 · 毕业与手术"
+   "text": "第四章 · 毕业与手术",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV41　毕业典礼"
+   "text": "【▸ EV41　毕业典礼】",
+   "anchor": "node-n_00023",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35736,7 +35813,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV42　老实说并没有想来参加"
+   "text": "【▸ EV42　老实说并没有想来参加】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37546,7 +37624,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV43　出院与入院之间"
+   "text": "【▸ EV43　出院与入院之间】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37901,7 +37980,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV432　鹿岛夕美（变体）"
+   "text": "【▸ EV432　鹿岛夕美（变体）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39381,7 +39461,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV44　双亲回老家的夜里"
+   "text": "【▸ EV44　双亲回老家的夜里】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41586,7 +41667,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV45　病房前撞见勇太"
+   "text": "【▸ EV45　病房前撞见勇太】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43001,7 +43083,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV46　加奈今天出院"
+   "text": "【▸ EV46　加奈今天出院】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46341,7 +46424,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV462A　体操服（变体）"
+   "text": "【▸ EV462A　体操服（变体）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47381,7 +47465,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV462B　明天又要回医院（变体）"
+   "text": "【▸ EV462B　明天又要回医院（变体）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48416,7 +48501,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV463　加奈换好衣服回房间之后"
+   "text": "【▸ EV463　加奈换好衣服回房间之后】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49211,7 +49297,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV47A　哥哥，你来了"
+   "text": "【▸ EV47A　哥哥，你来了】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50391,7 +50478,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV47B　两周没去探望之后"
+   "text": "【▸ EV47B　两周没去探望之后】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50906,7 +50994,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV472　走廊上想起加奈的病"
+   "text": "【▸ EV472　走廊上想起加奈的病】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51266,7 +51355,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV473　加奈在哭"
+   "text": "【▸ EV473　加奈在哭】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52501,7 +52591,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV48　全家一起去看望加奈"
+   "text": "【▸ EV48　全家一起去看望加奈】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52896,7 +52987,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV482A　「欢迎回来」"
+   "text": "【▸ EV482A　「欢迎回来」】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53336,7 +53428,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV482B　「欢迎」——意外的沉着"
+   "text": "【▸ EV482B　「欢迎」——意外的沉着】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56181,7 +56274,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV49A　和加奈散步，黄昏时分"
+   "text": "【▸ EV49A　和加奈散步，黄昏时分】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58346,7 +58440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV49B　搬家的临时工"
+   "text": "【▸ EV49B　搬家的临时工】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59246,7 +59341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV49B2　波浪声传来"
+   "text": "【▸ EV49B2　波浪声传来】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60071,7 +60167,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV49B3　到家时天已经黑了"
+   "text": "【▸ EV49B3　到家时天已经黑了】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62741,7 +62838,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV494　加奈哭了"
+   "text": "【▸ EV494　加奈哭了】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62946,7 +63044,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV40A　医生与父亲的对话"
+   "text": "【▸ EV40A　医生与父亲的对话】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -64416,7 +64515,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV40B　盆栽能带回去吗"
+   "text": "【▸ EV40B　盆栽能带回去吗】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -65696,7 +65796,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ EV4A　结果——奇迹"
+   "text": "【▸ EV4A　结果——奇迹】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66749,14 +66850,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「结局 · 六种终幕」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「结局 · 六种终幕」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "结局 · 六种终幕"
+   "text": "结局 · 六种终幕",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ED1　移植成功，崭新的人生"
+   "text": "【▸ ED1　移植成功，崭新的人生】",
+   "anchor": "node-n_00049",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70926,7 +71042,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ED2　夏天"
+   "text": "【▸ ED2　夏天】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72126,7 +72243,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ED3　移植后三周，七周后"
+   "text": "【▸ ED3　移植后三周，七周后】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75731,7 +75849,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ED4　时间慢慢流逝"
+   "text": "【▸ ED4　时间慢慢流逝】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77426,7 +77545,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ED4B　三天后（ED4 补章）"
+   "text": "【▸ ED4B　三天后（ED4 补章）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77546,7 +77666,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ED5　生命宣告完结的十分钟后"
+   "text": "【▸ ED5　生命宣告完结的十分钟后】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80111,7 +80232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ED5B　短章（ED5 补章）"
+   "text": "【▸ ED5B　短章（ED5 补章）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80171,7 +80293,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ED6　靠在墙边的身影"
+   "text": "【▸ ED6　靠在墙边的身影】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80699,5 +80822,6 @@
    "text": ""
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/105-Kana Imouto/cover.jpg"
 }

@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一幕　PROLOGO（序曲）"
+   "text": "第一幕　PROLOGO（序曲）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa001.ks　イメージ・雪の空（夜）"
+   "text": "【▸ ssa001.ks　イメージ・雪の空（夜）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1086,7 +1089,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa002.ks　竹　sw_011　済"
+   "text": "【▸ ssa002.ks　竹　sw_011　済】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1271,7 +1275,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa003.ks　竹　sw_012　済"
+   "text": "【▸ ssa003.ks　竹　sw_012　済】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -1871,7 +1876,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa004.ks　上　seopt"
+   "text": "【▸ ssa004.ks　上　seopt】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2939,19 +2945,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二幕　ATTO PRIMO（第一幕）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二幕　ATTO PRIMO（第一幕）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二幕　ATTO PRIMO（第一幕）"
+   "text": "第二幕　ATTO PRIMO（第一幕）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO PRIMO SCENA1　（chapter no=2・3 本）"
+   "text": "【◆ ATTO PRIMO SCENA1　（chapter no=2・3 本）】",
+   "anchor": "node-n_00006",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa005.ks　背景　雪の空（昼）"
+   "text": "【▸ ssa005.ks　背景　雪の空（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3521,7 +3543,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa006.ks　イメージ・雪の空（昼・風雪強い）"
+   "text": "【▸ ssa006.ks　イメージ・雪の空（昼・風雪強い）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4191,7 +4214,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa007.ks　背景　礼拝堂（夜・焚き火付き）"
+   "text": "【▸ ssa007.ks　背景　礼拝堂（夜・焚き火付き）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5221,12 +5245,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO PRIMO SCENA2　（chapter no=3・3 本）"
+   "text": "【◆ ATTO PRIMO SCENA2　（chapter no=3・3 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa008.ks　イメージ・雪の空（昼）"
+   "text": "【▸ ssa008.ks　イメージ・雪の空（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5496,7 +5522,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa009.ks　evsw009　晩餐"
+   "text": "【▸ ssa009.ks　evsw009　晩餐】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6281,7 +6308,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa010.ks　背景　礼拝堂（夜）"
+   "text": "【▸ ssa010.ks　背景　礼拝堂（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -6896,12 +6924,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO PRIMO SCENA3　（chapter no=4・6 本）"
+   "text": "【◆ ATTO PRIMO SCENA3　（chapter no=4・6 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa011.ks　背景　礼拝堂（昼）"
+   "text": "【▸ ssa011.ks　背景　礼拝堂（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7266,7 +7296,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa012a.ks　【田能村】"
+   "text": "【▸ ssa012a.ks　【田能村】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7521,7 +7552,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa012b.ks　イメージ・雪の空"
+   "text": "【▸ ssa012b.ks　イメージ・雪の空】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7701,7 +7733,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa013.ks　evsw0011　病気の柚香"
+   "text": "【▸ ssa013.ks　evsw0011　病気の柚香】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -7931,7 +7964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa014.ks　背景　黒"
+   "text": "【▸ ssa014.ks　背景　黒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8171,7 +8205,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa015.ks　背景　黒"
+   "text": "【▸ ssa015.ks　背景　黒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9031,12 +9066,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO PRIMO SCENA4　（chapter no=5・5 本）"
+   "text": "【◆ ATTO PRIMO SCENA4　（chapter no=5・5 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa016.ks　背景　黒"
+   "text": "【▸ ssa016.ks　背景　黒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9616,7 +9653,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa017.ks　背景　礼拝堂（朝）"
+   "text": "【▸ ssa017.ks　背景　礼拝堂（朝）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10581,7 +10619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa018a.ks　【雲雀】"
+   "text": "【▸ ssa018a.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10606,7 +10645,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa018b.ks　【雲雀】"
+   "text": "【▸ ssa018b.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10636,7 +10676,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa019.ks　背景　警官たちの廃ビル"
+   "text": "【▸ ssa019.ks　背景　警官たちの廃ビル】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10914,19 +10955,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三幕　ATTO SECONDO（第二幕）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三幕　ATTO SECONDO（第二幕）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三幕　ATTO SECONDO（第二幕）"
+   "text": "第三幕　ATTO SECONDO（第二幕）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO SECONDO SCENA1　（chapter no=6・7 本）"
+   "text": "【◆ ATTO SECONDO SCENA1　（chapter no=6・7 本）】",
+   "anchor": "node-n_00024",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa020.ks　背景　警官たちの廃ビル"
+   "text": "【▸ ssa020.ks　背景　警官たちの廃ビル】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11931,7 +11988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa021a.ks　竹　ＳＥ　逃げる足音（６人）"
+   "text": "【▸ ssa021a.ks　竹　ＳＥ　逃げる足音（６人）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12071,7 +12129,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa021b.ks　TEXT1＜□ATTO SECONDO SCENA1＞より"
+   "text": "【▸ ssa021b.ks　TEXT1＜□ATTO SECONDO SCENA1＞より】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12376,7 +12435,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa022a.ks　【柚香】"
+   "text": "【▸ ssa022a.ks　【柚香】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12856,7 +12916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa023.ks　【柚香】"
+   "text": "【▸ ssa023.ks　【柚香】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13996,7 +14057,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa022b.ks　【司】（未収録→竹　収録済み"
+   "text": "【▸ ssa022b.ks　【司】（未収録→竹　収録済み】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14416,12 +14478,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO SECONDO SCENA2　（chapter no=7・6 本）"
+   "text": "【◆ ATTO SECONDO SCENA2　（chapter no=7・6 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa024.ks　イメージ・空"
+   "text": "【▸ ssa024.ks　イメージ・空】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15036,7 +15100,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa025.ks　E0001　病院（夜）"
+   "text": "【▸ ssa025.ks　E0001　病院（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15346,7 +15411,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa026.ks　E0005　学校外観（夜）"
+   "text": "【▸ ssa026.ks　E0005　学校外観（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16111,7 +16177,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa027a.ks　【雲雀】"
+   "text": "【▸ ssa027a.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16201,7 +16268,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa027b.ks　【雲雀】"
+   "text": "【▸ ssa027b.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16271,7 +16339,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa028.ks　【雲雀】"
+   "text": "【▸ ssa028.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16656,12 +16725,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO SECONDO SCENA3　（chapter no=8・4 本）"
+   "text": "【◆ ATTO SECONDO SCENA3　（chapter no=8・4 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa029.ks　イメージ・雪の空（昼）"
+   "text": "【▸ ssa029.ks　イメージ・雪の空（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17021,7 +17092,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa030.ks　イメージ・雪の空（夜）"
+   "text": "【▸ ssa030.ks　イメージ・雪の空（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17211,7 +17283,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa031.ks　E0006　体育館（夜）"
+   "text": "【▸ ssa031.ks　E0006　体育館（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -17671,7 +17744,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa032.ks　E0010　校庭（夜）"
+   "text": "【▸ ssa032.ks　E0010　校庭（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18001,12 +18075,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO SECONDO SCENA4　（chapter no=9・3 本）"
+   "text": "【◆ ATTO SECONDO SCENA4　（chapter no=9・3 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa033.ks　イメージ・暗闇"
+   "text": "【▸ ssa033.ks　イメージ・暗闇】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -18746,7 +18822,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa034.ks　E0005　学校外観（夜）"
+   "text": "【▸ ssa034.ks　E0005　学校外観（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19181,7 +19258,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa035.ks　E0006　体育館"
+   "text": "【▸ ssa035.ks　E0006　体育館】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20221,12 +20299,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO SECONDO SCENA5　（chapter no=10・4 本）"
+   "text": "【◆ ATTO SECONDO SCENA5　（chapter no=10・4 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa036.ks　E0017　成人式の様子"
+   "text": "【▸ ssa036.ks　E0017　成人式の様子】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20701,7 +20781,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa037.ks　E0006　体育館内部（夜、照明なし）"
+   "text": "【▸ ssa037.ks　E0006　体育館内部（夜、照明なし）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20951,7 +21032,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa038.ks　E0005　学校外観（夜）"
+   "text": "【▸ ssa038.ks　E0005　学校外観（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21256,7 +21338,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa039.ks　E0010　校庭（夜）"
+   "text": "【▸ ssa039.ks　E0010　校庭（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22376,12 +22459,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO SECONDO SCENA6　（chapter no=11・7 本）"
+   "text": "【◆ ATTO SECONDO SCENA6　（chapter no=11・7 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa040.ks　E0006　体育館内部（昼）"
+   "text": "【▸ ssa040.ks　E0006　体育館内部（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22666,7 +22751,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa041a.ks　【雲雀】"
+   "text": "【▸ ssa041a.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22701,7 +22787,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa041b.ks　【雲雀】"
+   "text": "【▸ ssa041b.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22761,7 +22848,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa041c.ks　【雲雀】"
+   "text": "【▸ ssa041c.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22796,7 +22884,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa041d.ks　【雲雀】"
+   "text": "【▸ ssa041d.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -22856,7 +22945,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa042.ks　【雲雀】"
+   "text": "【▸ ssa042.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -23476,7 +23566,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa043.ks　E0010　校庭（昼）"
+   "text": "【▸ ssa043.ks　E0010　校庭（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24191,12 +24282,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO SECONDO SCENA7　（chapter no=12・9 本）"
+   "text": "【◆ ATTO SECONDO SCENA7　（chapter no=12・9 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa044.ks　E0025　拓馬と希美"
+   "text": "【▸ ssa044.ks　E0025　拓馬と希美】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24866,7 +24959,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa045.ks　E0005　学校外観（夜）"
+   "text": "【▸ ssa045.ks　E0005　学校外観（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25066,7 +25160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa045b.ks"
+   "text": "【▸ ssa045b.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25091,7 +25186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa045c.ks　イメージ・体育館（夜）"
+   "text": "【▸ ssa045c.ks　イメージ・体育館（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25286,7 +25382,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa045a.ks"
+   "text": "【▸ ssa045a.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25321,7 +25418,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa046.ks　E0027　部室長屋の窓の下に潜む"
+   "text": "【▸ ssa046.ks　E0027　部室長屋の窓の下に潜む】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25621,7 +25719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa047.ks　イメージ・黒"
+   "text": "【▸ ssa047.ks　イメージ・黒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25876,7 +25975,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa048b.ks　E11　割れた壁掛け時計"
+   "text": "【▸ ssa048b.ks　E11　割れた壁掛け時計】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26076,7 +26176,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa048a.ks　イメージ・雪の空"
+   "text": "【▸ ssa048a.ks　イメージ・雪の空】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26769,14 +26870,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四幕　Intermezzo（間奏曲）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四幕　Intermezzo（間奏曲）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四幕　Intermezzo（間奏曲）"
+   "text": "第四幕　Intermezzo（間奏曲）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa049.ks　E　学校外観（昼）"
+   "text": "【▸ ssa049.ks　E　学校外観（昼）】",
+   "anchor": "node-n_00064",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26986,7 +27102,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa050a.ks　【司】"
+   "text": "【▸ ssa050a.ks　【司】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27096,7 +27213,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa051.ks　【飛騨】"
+   "text": "【▸ ssa051.ks　【飛騨】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27339,19 +27457,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五幕　ATTO TERZO（第三幕）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五幕　ATTO TERZO（第三幕）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五幕　ATTO TERZO（第三幕）"
+   "text": "第五幕　ATTO TERZO（第三幕）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA1　（chapter no=13・4 本）"
+   "text": "【◆ ATTO TERZO SCENA1　（chapter no=13・4 本）】",
+   "anchor": "node-n_00068",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa052.ks　E　校舎内（昼）"
+   "text": "【▸ ssa052.ks　E　校舎内（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27931,7 +28065,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa053.ks　E0038　寺外観"
+   "text": "【▸ ssa053.ks　E0038　寺外観】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28711,7 +28846,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa054.ks　E　学校外観（昼）"
+   "text": "【▸ ssa054.ks　E　学校外観（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29376,7 +29512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa055.ks　E　学校外観（夜）"
+   "text": "【▸ ssa055.ks　E　学校外観（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29761,12 +29898,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA2　（chapter no=14・3 本）"
+   "text": "【◆ ATTO TERZO SCENA2　（chapter no=14・3 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa056.ks　イメージ・校舎内"
+   "text": "【▸ ssa056.ks　イメージ・校舎内】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30901,7 +31040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa057.ks　イメージ・教室でのミーティング"
+   "text": "【▸ ssa057.ks　イメージ・教室でのミーティング】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -31271,7 +31411,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa058.ks　イメージ・校庭"
+   "text": "【▸ ssa058.ks　イメージ・校庭】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -31971,12 +32112,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA3　（chapter no=15・1 本）"
+   "text": "【◆ ATTO TERZO SCENA3　（chapter no=15・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa059.ks　イメージ・雪の空（夜）"
+   "text": "【▸ ssa059.ks　イメージ・雪の空（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32721,12 +32864,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA4　（chapter no=16・3 本）"
+   "text": "【◆ ATTO TERZO SCENA4　（chapter no=16・3 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa060.ks　【柚香】"
+   "text": "【▸ ssa060.ks　【柚香】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33381,7 +33526,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa061.ks　イメージ・校舎内"
+   "text": "【▸ ssa061.ks　イメージ・校舎内】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34301,7 +34447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa062.ks　イメージ・体育館"
+   "text": "【▸ ssa062.ks　イメージ・体育館】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34866,12 +35013,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA5　（chapter no=17・4 本）"
+   "text": "【◆ ATTO TERZO SCENA5　（chapter no=17・4 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa063.ks　イメージ・廃墟（夜）"
+   "text": "【▸ ssa063.ks　イメージ・廃墟（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -34991,7 +35140,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa064.ks　イメージ・黒"
+   "text": "【▸ ssa064.ks　イメージ・黒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35756,7 +35906,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa065.ks　イメージ・お寺の和室（朝）"
+   "text": "【▸ ssa065.ks　イメージ・お寺の和室（朝）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35941,7 +36092,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa066.ks　イメージ・黒"
+   "text": "【▸ ssa066.ks　イメージ・黒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36856,12 +37008,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA6　（chapter no=18・4 本）"
+   "text": "【◆ ATTO TERZO SCENA6　（chapter no=18・4 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa067.ks　イメージ・体育館"
+   "text": "【▸ ssa067.ks　イメージ・体育館】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37276,7 +37430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa068.ks　イメージ・雪の空"
+   "text": "【▸ ssa068.ks　イメージ・雪の空】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37946,7 +38101,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa069.ks　【田能村】"
+   "text": "【▸ ssa069.ks　【田能村】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38106,7 +38262,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa070.ks　イメージ・学校外観"
+   "text": "【▸ ssa070.ks　イメージ・学校外観】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38991,12 +39148,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA7　（chapter no=19・2 本）"
+   "text": "【◆ ATTO TERZO SCENA7　（chapter no=19・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa071.ks　【柚香母】"
+   "text": "【▸ ssa071.ks　【柚香母】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39871,7 +40030,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa072.ks　イメージ・学校外観（夜・照明なし）"
+   "text": "【▸ ssa072.ks　イメージ・学校外観（夜・照明なし）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40266,12 +40426,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA8　（chapter no=20・3 本）"
+   "text": "【◆ ATTO TERZO SCENA8　（chapter no=20・3 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa073.ks　イメージ・黒"
+   "text": "【▸ ssa073.ks　イメージ・黒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40666,7 +40828,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa074.ks　イメージ・和室（昼）"
+   "text": "【▸ ssa074.ks　イメージ・和室（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41586,7 +41749,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa075b.ks　TEXT3＜□ATTO TERZO SCENA7　より以下の選択肢＞"
+   "text": "【▸ ssa075b.ks　TEXT3＜□ATTO TERZO SCENA7　より以下の選択肢＞】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42716,12 +42880,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA9　（chapter no=21・2 本）"
+   "text": "【◆ ATTO TERZO SCENA9　（chapter no=21・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa075c.ks　イメージ・寺の境内"
+   "text": "【▸ ssa075c.ks　イメージ・寺の境内】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43711,7 +43877,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa075a.ks　【司】"
+   "text": "【▸ ssa075a.ks　【司】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44086,12 +44253,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA9　（chapter no=21・4 本）"
+   "text": "【◆ ATTO TERZO SCENA9　（chapter no=21・4 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa076.ks　イメージ・廃墟"
+   "text": "【▸ ssa076.ks　イメージ・廃墟】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44701,7 +44870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa077.ks　イメージ・学校外観"
+   "text": "【▸ ssa077.ks　イメージ・学校外観】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44931,7 +45101,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa078b.ks　【柚香】"
+   "text": "【▸ ssa078b.ks　【柚香】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45111,7 +45282,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa078a.ks　【拓馬】"
+   "text": "【▸ ssa078a.ks　【拓馬】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45201,12 +45373,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA10　（chapter no=22・1 本）"
+   "text": "【◆ ATTO TERZO SCENA10　（chapter no=22・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa079.ks　イメージ・和室"
+   "text": "【▸ ssa079.ks　イメージ・和室】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45251,12 +45425,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ The Grand Inquisitor　（chapter no=39・1 本）"
+   "text": "【◆ The Grand Inquisitor　（chapter no=39・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa079a.ks　【茜】"
+   "text": "【▸ ssa079a.ks　【茜】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45511,12 +45687,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA10　（chapter no=22・1 本）"
+   "text": "【◆ ATTO TERZO SCENA10　（chapter no=22・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa079b.ks　イメージ・本堂"
+   "text": "【▸ ssa079b.ks　イメージ・本堂】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45591,12 +45769,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA11　（chapter no=23・2 本）"
+   "text": "【◆ ATTO TERZO SCENA11　（chapter no=23・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa080.ks　イメージ・廃墟（夜）"
+   "text": "【▸ ssa080.ks　イメージ・廃墟（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46136,7 +46316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa088b.ks　【拓馬】"
+   "text": "【▸ ssa088b.ks　【拓馬】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -46591,12 +46772,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO TERZO SCENA12　（chapter no=49・2 本）"
+   "text": "【◆ ATTO TERZO SCENA12　（chapter no=49・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa088c.ks　イメージ・学校外観（夜）"
+   "text": "【▸ ssa088c.ks　イメージ・学校外観（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46876,7 +47059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa081a.ks　イメージ・寺の境内（炎上）"
+   "text": "【▸ ssa081a.ks　イメージ・寺の境内（炎上）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47094,19 +47278,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六幕　ATTO QUARTO（第四幕）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六幕　ATTO QUARTO（第四幕）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六幕　ATTO QUARTO（第四幕）"
+   "text": "第六幕　ATTO QUARTO（第四幕）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA1　（chapter no=24・2 本）"
+   "text": "【◆ ATTO QUARTO SCENA1　（chapter no=24・2 本）】",
+   "anchor": "node-n_00106",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa082.ks　イメージ・雪の空（夜）"
+   "text": "【▸ ssa082.ks　イメージ・雪の空（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47226,7 +47426,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa083b.ks　【司】"
+   "text": "【▸ ssa083b.ks　【司】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47491,12 +47692,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ A world which can be seen　（chapter no=41・2 本）"
+   "text": "【◆ A world which can be seen　（chapter no=41・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa083a.ks　【若者】"
+   "text": "【▸ ssa083a.ks　【若者】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47611,12 +47814,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA2　（chapter no=25・4 本）"
+   "text": "【◆ ATTO QUARTO SCENA2　（chapter no=25・4 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa084.ks　イメージ・礼拝堂（昼）"
+   "text": "【▸ ssa084.ks　イメージ・礼拝堂（昼）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -47806,7 +48011,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa085.ks　【雲雀】"
+   "text": "【▸ ssa085.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48521,7 +48727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa086.ks　イメージ・礼拝堂"
+   "text": "【▸ ssa086.ks　イメージ・礼拝堂】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48831,7 +49038,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa087.ks　【田能村】"
+   "text": "【▸ ssa087.ks　【田能村】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -49781,12 +49989,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA3　（chapter no=26・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA3　（chapter no=26・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa088.ks　イメージ・礼拝堂"
+   "text": "【▸ ssa088.ks　イメージ・礼拝堂】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49996,12 +50206,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA4　（chapter no=27・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA4　（chapter no=27・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa089.ks　イメージ・雪の空"
+   "text": "【▸ ssa089.ks　イメージ・雪の空】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50151,12 +50363,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ THE REVELATION　（chapter no=43・1 本）"
+   "text": "【◆ THE REVELATION　（chapter no=43・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa090.ks　イメージ・雪の廃墟"
+   "text": "【▸ ssa090.ks　イメージ・雪の廃墟】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50211,12 +50425,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA5　（chapter no=28・2 本）"
+   "text": "【◆ ATTO QUARTO SCENA5　（chapter no=28・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa090a.ks　イメージ・暗やみ"
+   "text": "【▸ ssa090a.ks　イメージ・暗やみ】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51126,7 +51342,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa091a.ks　【妙子】"
+   "text": "【▸ ssa091a.ks　【妙子】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51201,12 +51418,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA6　（chapter no=29・7 本）"
+   "text": "【◆ ATTO QUARTO SCENA6　（chapter no=29・7 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa092.ks　イメージ・吹雪の空"
+   "text": "【▸ ssa092.ks　イメージ・吹雪の空】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51756,7 +51975,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa093.ks　イメージ・夜の廃墟"
+   "text": "【▸ ssa093.ks　イメージ・夜の廃墟】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51881,7 +52101,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa094b.ks　【雲雀】"
+   "text": "【▸ ssa094b.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52311,7 +52532,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa094a.ks　【司】"
+   "text": "【▸ ssa094a.ks　【司】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52671,7 +52893,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa095b.ks　【雲雀】"
+   "text": "【▸ ssa095b.ks　【雲雀】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52976,7 +53199,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa095a.ks　【司】"
+   "text": "【▸ ssa095a.ks　【司】】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53166,7 +53390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa096.ks　イメージ・廃墟の町"
+   "text": "【▸ ssa096.ks　イメージ・廃墟の町】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -53601,12 +53826,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA7　（chapter no=30・2 本）"
+   "text": "【◆ ATTO QUARTO SCENA7　（chapter no=30・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa097.ks　イメージ・学校の廊下"
+   "text": "【▸ ssa097.ks　イメージ・学校の廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54171,7 +54398,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa098.ks　イメージ・体育館（夜、照明なし）"
+   "text": "【▸ ssa098.ks　イメージ・体育館（夜、照明なし）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54806,12 +55034,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA8　（chapter no=31・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA8　（chapter no=31・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa099.ks　イメージ・学校外観"
+   "text": "【▸ ssa099.ks　イメージ・学校外観】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55436,12 +55666,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA9　（chapter no=32・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA9　（chapter no=32・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa100.ks　イメージ・体育館夜"
+   "text": "【▸ ssa100.ks　イメージ・体育館夜】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55576,12 +55808,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA10　（chapter no=33・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA10　（chapter no=33・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa101.ks　イメージ・学校廊下"
+   "text": "【▸ ssa101.ks　イメージ・学校廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56146,12 +56380,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA11　（chapter no=34・7 本）"
+   "text": "【◆ ATTO QUARTO SCENA11　（chapter no=34・7 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa102.ks　イメージ・学校外観"
+   "text": "【▸ ssa102.ks　イメージ・学校外観】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56636,7 +56872,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa103b.ks　イメージ・赤"
+   "text": "【▸ ssa103b.ks　イメージ・赤】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56646,7 +56883,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa103a.ks　E15　襲撃者２（カットイン）"
+   "text": "【▸ ssa103a.ks　E15　襲撃者２（カットイン）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56671,7 +56909,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa104b.ks　イメージ・赤"
+   "text": "【▸ ssa104b.ks　イメージ・赤】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56681,7 +56920,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa104a.ks　E16　襲撃者３（カットイン）"
+   "text": "【▸ ssa104a.ks　E16　襲撃者３（カットイン）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56711,7 +56951,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa105b.ks　イメージ・赤"
+   "text": "【▸ ssa105b.ks　イメージ・赤】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56721,7 +56962,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa105a.ks　【女】"
+   "text": "【▸ ssa105a.ks　【女】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56941,12 +57183,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA12　（chapter no=35・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA12　（chapter no=35・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa106.ks　イメージ・暗やみ"
+   "text": "【▸ ssa106.ks　イメージ・暗やみ】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57671,12 +57915,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA13　（chapter no=36・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA13　（chapter no=36・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa107.ks　イメージ・廊下"
+   "text": "【▸ ssa107.ks　イメージ・廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58089,19 +58335,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七幕　EPILOGO（終曲）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七幕　EPILOGO（終曲）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七幕　EPILOGO（終曲）"
+   "text": "第七幕　EPILOGO（終曲）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ EPILOGO　（chapter no=38・1 本）"
+   "text": "【◆ EPILOGO　（chapter no=38・1 本）】",
+   "anchor": "node-n_00140",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa108.ks　【柚香】"
+   "text": "【▸ ssa108.ks　【柚香】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58186,12 +58448,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ A goal for the final　（chapter no=44・1 本）"
+   "text": "【◆ A goal for the final　（chapter no=44・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa108a.ks　E27　メトロノーム（イメージカット）"
+   "text": "【▸ ssa108a.ks　E27　メトロノーム（イメージカット）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -58406,12 +58670,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ EPILOGO　（chapter no=38・3 本）"
+   "text": "【◆ EPILOGO　（chapter no=38・3 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa108b.ks　【柚香】"
+   "text": "【▸ ssa108b.ks　【柚香】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59021,7 +59287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa108c.ks"
+   "text": "【▸ ssa108c.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59276,7 +59543,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ endinga.ks"
+   "text": "【▸ endinga.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59314,19 +59582,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八幕　第二の道（ROOT2・妙子視点）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八幕　第二の道（ROOT2・妙子視点）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八幕　第二の道（ROOT2・妙子視点）"
+   "text": "第八幕　第二の道（ROOT2・妙子視点）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第二の道　序　（1 本）"
+   "text": "【◆ 第二の道　序　（1 本）】",
+   "anchor": "node-n_00146",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb001.ks　イメージ・礼拝堂"
+   "text": "【▸ ssb001.ks　イメージ・礼拝堂】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59566,12 +59850,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA2　（chapter no=25・2 本）"
+   "text": "【◆ ATTO QUARTO SCENA2　（chapter no=25・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb002.ks　【田能村】"
+   "text": "【▸ ssb002.ks　【田能村】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59881,7 +60167,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb003.ks　イメージ・雪の空（夜）"
+   "text": "【▸ ssb003.ks　イメージ・雪の空（夜）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60131,12 +60418,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA3　（chapter no=51・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA3　（chapter no=51・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb004.ks　イメージ・雪の空"
+   "text": "【▸ ssb004.ks　イメージ・雪の空】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60456,12 +60745,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA4　（chapter no=52・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA4　（chapter no=52・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb005.ks　【妙子】"
+   "text": "【▸ ssb005.ks　【妙子】】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60621,12 +60912,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA5　（chapter no=53・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA5　（chapter no=53・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb006.ks　イメージ・雪の空"
+   "text": "【▸ ssb006.ks　イメージ・雪の空】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62176,12 +62469,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ ATTO QUARTO SCENA6　（chapter no=53・1 本）"
+   "text": "【◆ ATTO QUARTO SCENA6　（chapter no=53・1 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb007.ks　イメージ・学校外観"
+   "text": "【▸ ssb007.ks　イメージ・学校外観】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -62831,12 +63126,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ EPILOGO　（chapter no=38・2 本）"
+   "text": "【◆ EPILOGO　（chapter no=38・2 本）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb008.ks　イメージ・街の遠景（廃墟の絵でそれらしいものの、空を快晴に修正して）"
+   "text": "【▸ ssb008.ks　イメージ・街の遠景（廃墟の絵でそれらしいものの、空を快晴に修正して）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63736,7 +64033,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ endingb.ks"
+   "text": "【▸ endingb.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63784,19 +64082,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附録　未被剧本主表调用的脚本」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附録　未被剧本主表调用的脚本」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附録　未被剧本主表调用的脚本"
+   "text": "附録　未被剧本主表调用的脚本",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "※ scr.ks 没有 `call` 到这些文件，但它们在 data.xp3 里且已抽入正文；按「一字不删」原则整段保留。"
+   "text": "【※ scr.ks 没有 `call` 到这些文件，但它们在 data.xp3 里且已抽入正文；按「一字不删」原则整段保留。】",
+   "anchor": "node-n_00156",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ $~ssa037.ks　E0006　体育館内部（夜、照明なし）"
+   "text": "【▸ $~ssa037.ks　E0006　体育館内部（夜、照明なし）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64061,7 +64375,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssa101aa.ks　イメージ・学校廊下"
+   "text": "【▸ ssa101aa.ks　イメージ・学校廊下】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64626,7 +64941,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ssb002b.ks"
+   "text": "【▸ ssb002b.ks】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64645,5 +64961,6 @@
   }
  ],
  "status": [],
- "title": "Swan Song（幕×場×脚本 重排）"
+ "title": "Swan Song（幕×場×脚本 重排）",
+ "cover": "data/cg_assets/092-Swan Song/cover.jpg"
 }

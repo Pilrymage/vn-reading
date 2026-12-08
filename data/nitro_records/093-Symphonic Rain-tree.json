@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　Ａ章（a01–a07 共通 ＋ 四线插话 at/af/al/ax）"
+   "text": "第一部　Ａ章（a01–a07 共通 ＋ 四线插话 at/af/al/ax）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0001　a01　共通"
+   "text": "【scr0001　a01　共通】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -666,7 +669,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0002　a02　共通"
+   "text": "【scr0002　a02　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -3966,7 +3970,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0003　at01_1、at01_2、at01_3…　朵鲁妲链"
+   "text": "【scr0003　at01_1、at01_2、at01_3…　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -5591,7 +5596,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0004　af01_1、af01_2、af01_3…　法珞链"
+   "text": "【scr0004　af01_1、af01_2、af01_3…　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7126,7 +7132,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0005　al01_1、al01_2、al01_3…　黎瑟链"
+   "text": "【scr0005　al01_1、al01_2、al01_3…　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -8396,7 +8403,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0006　ax02_1、ax02_2、ax02_3…　共通"
+   "text": "【scr0006　ax02_1、ax02_2、ax02_3…　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9981,7 +9989,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0007　ax01_1、ax01_2、ax01_3…　共通"
+   "text": "【scr0007　ax01_1、ax01_2、ax01_3…　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10171,7 +10180,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0008　a03　共通"
+   "text": "【scr0008　a03　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10371,7 +10381,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0009　a04　共通"
+   "text": "【scr0009　a04　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10421,7 +10432,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0010　a05　共通"
+   "text": "【scr0010　a05　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10491,7 +10503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0011　a06　共通"
+   "text": "【scr0011　a06　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10616,7 +10629,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0012　a07　共通"
+   "text": "【scr0012　a07　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10994,14 +11008,29 @@
    "text": "就这样一如往常，开始和妖精一起合奏，宣告这一天的结束。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　Ｂ章（b01–b16 共通 ＋ 四线 bt/bf/bl/ba/bx 与 m 块）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　Ｂ章（b01–b16 共通 ＋ 四线 bt/bf/bl/ba/bx 与 m 块）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　Ｂ章（b01–b16 共通 ＋ 四线 bt/bf/bl/ba/bx 与 m 块）"
+   "text": "第二部　Ｂ章（b01–b16 共通 ＋ 四线 bt/bf/bl/ba/bx 与 m 块）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0013　btm01_1、btm01_2、btm01_3　朵鲁妲链"
+   "text": "【scr0013　btm01_1、btm01_2、btm01_3　朵鲁妲链】",
+   "anchor": "node-n_00013",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12001,7 +12030,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0014　btm02_1、btm02_2、btm02_3　朵鲁妲链"
+   "text": "【scr0014　btm02_1、btm02_2、btm02_3　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12376,7 +12406,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0015　btm03_1、btm03_2、btm03_3　朵鲁妲链"
+   "text": "【scr0015　btm03_1、btm03_2、btm03_3　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -12946,7 +12977,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0016　bt01　朵鲁妲链"
+   "text": "【scr0016　bt01　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13751,7 +13783,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0017　b05　共通"
+   "text": "【scr0017　b05　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14096,7 +14129,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0018　b06　共通"
+   "text": "【scr0018　b06　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14871,7 +14905,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0019　b07　共通"
+   "text": "【scr0019　b07　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15336,7 +15371,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0020　btm04_1、btm04_2、btm04_3　朵鲁妲链"
+   "text": "【scr0020　btm04_1、btm04_2、btm04_3　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -15856,7 +15892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0021　btm05_1、btm05_2　朵鲁妲链"
+   "text": "【scr0021　btm05_1、btm05_2　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -16791,7 +16828,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0022　btm06　朵鲁妲链"
+   "text": "【scr0022　btm06　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17756,7 +17794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0023　bt02　朵鲁妲链"
+   "text": "【scr0023　bt02　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19686,7 +19725,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0024　bt03　朵鲁妲链"
+   "text": "【scr0024　bt03　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19961,7 +20001,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0025　bt04　朵鲁妲链"
+   "text": "【scr0025　bt04　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -20701,7 +20742,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0026　bt05　朵鲁妲链"
+   "text": "【scr0026　bt05　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -21286,7 +21328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0027　bt06　朵鲁妲链"
+   "text": "【scr0027　bt06　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22956,7 +22999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0028　bt07　朵鲁妲链"
+   "text": "【scr0028　bt07　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -26586,7 +26630,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0029　bfm01_1、bfm01_2　法珞链"
+   "text": "【scr0029　bfm01_1、bfm01_2　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -27791,7 +27836,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0030　bfm02_1、bfm02_2　法珞链"
+   "text": "【scr0030　bfm02_1、bfm02_2　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28811,7 +28857,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0031　bf01　法珞链"
+   "text": "【scr0031　bf01　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29811,7 +29858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0032　bf02　法珞链"
+   "text": "【scr0032　bf02　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30821,7 +30869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0033　bfm03_1、bfm03_2　法珞链"
+   "text": "【scr0033　bfm03_1、bfm03_2　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31441,7 +31490,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0034　bf03　法珞链"
+   "text": "【scr0034　bf03　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32201,7 +32251,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0035　bfm04　法珞链"
+   "text": "【scr0035　bfm04　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32311,7 +32362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0036　b10　共通"
+   "text": "【scr0036　b10　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32781,7 +32833,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0037　bf04　法珞链"
+   "text": "【scr0037　bf04　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33511,7 +33564,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0038　bf05　法珞链"
+   "text": "【scr0038　bf05　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35436,7 +35490,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0039　bf06　法珞链"
+   "text": "【scr0039　bf06　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36666,7 +36721,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0040　bfm05　法珞链"
+   "text": "【scr0040　bfm05　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38026,7 +38082,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0041　b15　共通"
+   "text": "【scr0041　b15　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38536,7 +38593,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0042　bf07　法珞链"
+   "text": "【scr0042　bf07　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39411,7 +39469,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0043　bf08　法珞链"
+   "text": "【scr0043　bf08　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40066,7 +40125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0044　bf09　法珞链"
+   "text": "【scr0044　bf09　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42236,7 +42296,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0045　blm01_1、blm01_2　黎瑟链"
+   "text": "【scr0045　blm01_1、blm01_2　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43051,7 +43112,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0046　blm02_1、blm02_2　黎瑟链"
+   "text": "【scr0046　blm02_1、blm02_2　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43876,7 +43938,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0047　blm03　黎瑟链"
+   "text": "【scr0047　blm03　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44436,7 +44499,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0048　bl01　黎瑟链"
+   "text": "【scr0048　bl01　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46091,7 +46155,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0049　blm04　黎瑟链"
+   "text": "【scr0049　blm04　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47166,7 +47231,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0050　bl02　黎瑟链"
+   "text": "【scr0050　bl02　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48166,7 +48232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0051　bl03　黎瑟链"
+   "text": "【scr0051　bl03　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49326,7 +49393,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0052　bl04　黎瑟链"
+   "text": "【scr0052　bl04　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -50871,7 +50939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0053　bl06　黎瑟链"
+   "text": "【scr0053　bl06　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -51361,7 +51430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0054　bl07　黎瑟链"
+   "text": "【scr0054　bl07　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -52581,7 +52651,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0055　bl11　黎瑟链"
+   "text": "【scr0055　bl11　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54306,7 +54377,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0056　bam01　雅琍链"
+   "text": "【scr0056　bam01　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54491,7 +54563,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0057　bam02　雅琍链"
+   "text": "【scr0057　bam02　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54986,7 +55059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0058　bam03　雅琍链"
+   "text": "【scr0058　bam03　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55456,7 +55530,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0059　bxm01_1、bxm01_2、bxm01_3…　共通"
+   "text": "【scr0059　bxm01_1、bxm01_2、bxm01_3…　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55541,7 +55616,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0060　bxm02_1、bxm02_2　共通"
+   "text": "【scr0060　bxm02_1、bxm02_2　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -55631,7 +55707,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0061　ba01　雅琍链"
+   "text": "【scr0061　ba01　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56696,7 +56773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0062　z6"
+   "text": "【scr0062　z6】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56791,7 +56869,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0063　bxm04　共通"
+   "text": "【scr0063　bxm04　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56861,7 +56940,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0064　bam04　雅琍链"
+   "text": "【scr0064　bam04　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -57316,7 +57396,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0065　ba02　雅琍链"
+   "text": "【scr0065　ba02　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58611,7 +58692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0066　ba03　雅琍链"
+   "text": "【scr0066　ba03　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59441,7 +59523,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0067　ba04　雅琍链"
+   "text": "【scr0067　ba04　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59851,7 +59934,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0068　ba05　雅琍链"
+   "text": "【scr0068　ba05　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60416,7 +60500,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0069　ba06　雅琍链"
+   "text": "【scr0069　ba06　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60736,7 +60821,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0070　ba07　雅琍链"
+   "text": "【scr0070　ba07　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -61841,7 +61927,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0071　ba08　雅琍链"
+   "text": "【scr0071　ba08　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62241,7 +62328,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0072　ba09　雅琍链"
+   "text": "【scr0072　ba09　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64521,7 +64609,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0073　b01　共通"
+   "text": "【scr0073　b01　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65171,7 +65260,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0074　b02　共通"
+   "text": "【scr0074　b02　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65186,7 +65276,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0075　b03　共通"
+   "text": "【scr0075　b03　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65196,7 +65287,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0076　b04　共通"
+   "text": "【scr0076　b04　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65206,7 +65298,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0077　b08　共通"
+   "text": "【scr0077　b08　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65216,7 +65309,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0078　b09　共通"
+   "text": "【scr0078　b09　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65226,7 +65320,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0079　b11　共通"
+   "text": "【scr0079　b11　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65236,7 +65331,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0080　b12　共通"
+   "text": "【scr0080　b12　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65446,7 +65542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0081　b13　共通"
+   "text": "【scr0081　b13　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65631,7 +65728,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0082　b14　共通"
+   "text": "【scr0082　b14　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65661,7 +65759,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0083　b16　共通"
+   "text": "【scr0083　b16　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66324,14 +66423,29 @@
    "text": "也感觉到，那像是一种被嘲笑的错觉。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　Ｄ章・前半（dx 共通 ＋ dt 朵鲁妲链）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　Ｄ章・前半（dx 共通 ＋ dt 朵鲁妲链）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　Ｄ章・前半（dx 共通 ＋ dt 朵鲁妲链）"
+   "text": "第三部　Ｄ章・前半（dx 共通 ＋ dt 朵鲁妲链）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0084　dx01　共通"
+   "text": "【scr0084　dx01　共通】",
+   "anchor": "node-n_00084",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68471,7 +68585,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0085　dx02　共通"
+   "text": "【scr0085　dx02　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -68791,7 +68906,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0086　dx03　共通"
+   "text": "【scr0086　dx03　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69081,7 +69197,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0087　dx04　共通"
+   "text": "【scr0087　dx04　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69826,7 +69943,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0088　dx05　共通"
+   "text": "【scr0088　dx05　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -70016,7 +70134,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0089　dx06　共通"
+   "text": "【scr0089　dx06　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70231,7 +70350,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0090　dx07　共通"
+   "text": "【scr0090　dx07　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71076,7 +71196,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0091　dt01　朵鲁妲链"
+   "text": "【scr0091　dt01　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71811,7 +71932,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0092　dt02　朵鲁妲链"
+   "text": "【scr0092　dt02　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -72046,7 +72168,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0093　dt03　朵鲁妲链"
+   "text": "【scr0093　dt03　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75201,7 +75324,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0094　dt04　朵鲁妲链"
+   "text": "【scr0094　dt04　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75991,7 +76115,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0095　dt05　朵鲁妲链"
+   "text": "【scr0095　dt05　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76156,7 +76281,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0096　dt06　朵鲁妲链"
+   "text": "【scr0096　dt06　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77106,7 +77232,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0097　dt07　朵鲁妲链"
+   "text": "【scr0097　dt07　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77701,7 +77828,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0098　dt08　朵鲁妲链"
+   "text": "【scr0098　dt08　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79871,7 +79999,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0099　dt09　朵鲁妲链"
+   "text": "【scr0099　dt09　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80266,7 +80395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0100　dt10　朵鲁妲链"
+   "text": "【scr0100　dt10　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80816,7 +80946,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0101　dt11　朵鲁妲链"
+   "text": "【scr0101　dt11　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81221,7 +81352,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0102　dt12　朵鲁妲链"
+   "text": "【scr0102　dt12　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -81796,7 +81928,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0103　dt13　朵鲁妲链"
+   "text": "【scr0103　dt13　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82576,7 +82709,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0104　dt14　朵鲁妲链"
+   "text": "【scr0104　dt14　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84141,7 +84275,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0105　dt15　朵鲁妲链"
+   "text": "【scr0105　dt15　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84386,7 +84521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0106　dt16　朵鲁妲链"
+   "text": "【scr0106　dt16　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85621,7 +85757,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0107　dt17　朵鲁妲链"
+   "text": "【scr0107　dt17　朵鲁妲链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86309,14 +86446,29 @@
    "text": "我，正在呼唤的是现在我最重要的人。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　Ｂ章结局与Ｔ章・朵鲁妲編（bend, t01–t31, taend/tbend）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　Ｂ章结局与Ｔ章・朵鲁妲編（bend, t01–t31, taend/tbend）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　Ｂ章结局与Ｔ章・朵鲁妲編（bend, t01–t31, taend/tbend）"
+   "text": "第四部　Ｂ章结局与Ｔ章・朵鲁妲編（bend, t01–t31, taend/tbend）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0108　bend"
+   "text": "【scr0108　bend】",
+   "anchor": "node-n_00108",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86591,7 +86743,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0109　t01　朵鲁妲編"
+   "text": "【scr0109　t01　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86796,7 +86949,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0110　t02　朵鲁妲編"
+   "text": "【scr0110　t02　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86946,7 +87100,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0111　t03　朵鲁妲編"
+   "text": "【scr0111　t03　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -87196,7 +87351,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0112　t04　朵鲁妲編"
+   "text": "【scr0112　t04　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88246,7 +88402,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0113　t05　朵鲁妲編"
+   "text": "【scr0113　t05　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89831,7 +89988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0114　t06　朵鲁妲編"
+   "text": "【scr0114　t06　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90036,7 +90194,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0115　t07　朵鲁妲編"
+   "text": "【scr0115　t07　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90426,7 +90585,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0116　t08　朵鲁妲編"
+   "text": "【scr0116　t08　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91156,7 +91316,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0117　t09　朵鲁妲編"
+   "text": "【scr0117　t09　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91751,7 +91912,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0118　t10　朵鲁妲編"
+   "text": "【scr0118　t10　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92371,7 +92533,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0119　t11　朵鲁妲編"
+   "text": "【scr0119　t11　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92646,7 +92809,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0120　t12　朵鲁妲編"
+   "text": "【scr0120　t12　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93381,7 +93545,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0121　t13　朵鲁妲編"
+   "text": "【scr0121　t13　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94476,7 +94641,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0122　t14　朵鲁妲編"
+   "text": "【scr0122　t14　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -94826,7 +94992,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0123　t15　朵鲁妲編"
+   "text": "【scr0123　t15　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -94976,7 +95143,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0124　t16　朵鲁妲編"
+   "text": "【scr0124　t16　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -95736,7 +95904,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0125　t17　朵鲁妲編"
+   "text": "【scr0125　t17　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97111,7 +97280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0126　t18　朵鲁妲編"
+   "text": "【scr0126　t18　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -97361,7 +97531,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0127　t19　朵鲁妲編"
+   "text": "【scr0127　t19　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99916,7 +100087,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0128　t20　朵鲁妲編"
+   "text": "【scr0128　t20　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -100331,7 +100503,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0129　t21　朵鲁妲編"
+   "text": "【scr0129　t21　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -101886,7 +102059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0130　t22　朵鲁妲編"
+   "text": "【scr0130　t22　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -102246,7 +102420,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0131　t24　朵鲁妲編"
+   "text": "【scr0131　t24　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104081,7 +104256,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0132　t25　朵鲁妲編"
+   "text": "【scr0132　t25　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104341,7 +104517,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0133　t26　朵鲁妲編"
+   "text": "【scr0133　t26　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105176,7 +105353,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0134　t27　朵鲁妲編"
+   "text": "【scr0134　t27　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105641,7 +105819,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0135　t28　朵鲁妲編"
+   "text": "【scr0135　t28　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106066,7 +106245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0136　t29　朵鲁妲編"
+   "text": "【scr0136　t29　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106406,7 +106586,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0137　t30　朵鲁妲編"
+   "text": "【scr0137　t30　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107361,7 +107542,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0138　taend、taend_2"
+   "text": "【scr0138　taend、taend_2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110081,7 +110263,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0139　t31　朵鲁妲編"
+   "text": "【scr0139　t31　朵鲁妲編】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110731,7 +110914,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0140　tbend"
+   "text": "【scr0140　tbend】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111014,14 +111198,29 @@
    "text": "风停止了，我放下手与库里斯的视线交会。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　Ｄ章・法珞链与结局（df01–16, end）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　Ｄ章・法珞链与结局（df01–16, end）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　Ｄ章・法珞链与结局（df01–16, end）"
+   "text": "第五部　Ｄ章・法珞链与结局（df01–16, end）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0141　df01　法珞链"
+   "text": "【scr0141　df01　法珞链】",
+   "anchor": "node-n_00141",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111716,7 +111915,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0142　df02　法珞链"
+   "text": "【scr0142　df02　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112491,7 +112691,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0143　df03　法珞链"
+   "text": "【scr0143　df03　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113361,7 +113562,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0144　df04　法珞链"
+   "text": "【scr0144　df04　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114181,7 +114383,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0145　df05　法珞链"
+   "text": "【scr0145　df05　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -115111,7 +115314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0146　df06　法珞链"
+   "text": "【scr0146　df06　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116116,7 +116320,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0147　df07　法珞链"
+   "text": "【scr0147　df07　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116946,7 +117151,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0148　df08　法珞链"
+   "text": "【scr0148　df08　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117386,7 +117592,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0149　df09　法珞链"
+   "text": "【scr0149　df09　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118821,7 +119028,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0150　df10　法珞链"
+   "text": "【scr0150　df10　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119801,7 +120009,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0151　df11　法珞链"
+   "text": "【scr0151　df11　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120026,7 +120235,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0152　df12　法珞链"
+   "text": "【scr0152　df12　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -120736,7 +120946,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0153　df13　法珞链"
+   "text": "【scr0153　df13　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121461,7 +121672,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0154　df14　法珞链"
+   "text": "【scr0154　df14　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -122831,7 +123043,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0155　df15　法珞链"
+   "text": "【scr0155　df15　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125261,7 +125474,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0156　df16　法珞链"
+   "text": "【scr0156　df16　法珞链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126651,7 +126865,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0157　end"
+   "text": "【scr0157　end】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -127414,14 +127629,29 @@
    "text": "在耳边呢喃着，法珞开心地笑了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　Ｄ章・黎瑟／雅琍链与回顾场景（dl, da, bl05/08/09/10, dl06）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　Ｄ章・黎瑟／雅琍链与回顾场景（dl, da, bl05/08/09/10, dl06）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　Ｄ章・黎瑟／雅琍链与回顾场景（dl, da, bl05/08/09/10, dl06）"
+   "text": "第六部　Ｄ章・黎瑟／雅琍链与回顾场景（dl, da, bl05/08/09/10, dl06）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0158　dl01　黎瑟链"
+   "text": "【scr0158　dl01　黎瑟链】",
+   "anchor": "node-n_00158",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128111,7 +128341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0159　dl02　黎瑟链"
+   "text": "【scr0159　dl02　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128736,7 +128967,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0160　dl03　黎瑟链"
+   "text": "【scr0160　dl03　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129741,7 +129973,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0161　dl04　黎瑟链"
+   "text": "【scr0161　dl04　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130666,7 +130899,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0162　dl05　黎瑟链"
+   "text": "【scr0162　dl05　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131346,7 +131580,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0163　dl07　黎瑟链"
+   "text": "【scr0163　dl07　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132986,7 +133221,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0164　dl08　黎瑟链"
+   "text": "【scr0164　dl08　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133901,7 +134137,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0165　dl09　黎瑟链"
+   "text": "【scr0165　dl09　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134116,7 +134353,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0166　dl10　黎瑟链"
+   "text": "【scr0166　dl10　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -136451,7 +136689,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0167　dl11　黎瑟链"
+   "text": "【scr0167　dl11　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138566,7 +138805,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0168　da01　雅琍链"
+   "text": "【scr0168　da01　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138676,7 +138916,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0169　da02　雅琍链"
+   "text": "【scr0169　da02　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138886,7 +139127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0170　da03　雅琍链"
+   "text": "【scr0170　da03　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139706,7 +139948,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0171　da04　雅琍链"
+   "text": "【scr0171　da04　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140426,7 +140669,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0172　da05　雅琍链"
+   "text": "【scr0172　da05　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140891,7 +141135,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0173　da06　雅琍链"
+   "text": "【scr0173　da06　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141651,7 +141896,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0174　da07_1、da07_2、da07b_1…　雅琍链"
+   "text": "【scr0174　da07_1、da07_2、da07b_1…　雅琍链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142521,7 +142767,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0175　bl05　黎瑟链"
+   "text": "【scr0175　bl05　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144411,7 +144658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0176　bl08　黎瑟链"
+   "text": "【scr0176　bl08　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -145131,7 +145379,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0177　bl09　黎瑟链"
+   "text": "【scr0177　bl09　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -145981,7 +146230,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0178　bl10　黎瑟链"
+   "text": "【scr0178　bl10　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -146136,7 +146386,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0179　dl06　黎瑟链"
+   "text": "【scr0179　dl06　黎瑟链】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146486,7 +146737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "scr0181　bxm05　共通"
+   "text": "【scr0181　bxm05　共通】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146532,8 +146784,4477 @@
    "kind": "narration",
    "speaker": "",
    "text": "这样……就和以前一样不曾改变。"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：chr001】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr001",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr001.jpg",
+   "asset_id": "chr001",
+   "group_id": "chr001",
+   "caption": "chr001"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：chr002】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr002",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr002.jpg",
+   "asset_id": "chr002",
+   "group_id": "chr002",
+   "caption": "chr002"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：chr003】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr003",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr003.jpg",
+   "asset_id": "chr003",
+   "group_id": "chr003",
+   "caption": "chr003"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：chr004】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr004",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr004.jpg",
+   "asset_id": "chr004",
+   "group_id": "chr004",
+   "caption": "chr004"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：chr005】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr005",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr005.jpg",
+   "asset_id": "chr005",
+   "group_id": "chr005",
+   "caption": "chr005"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：chr006】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr006",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr006.jpg",
+   "asset_id": "chr006",
+   "group_id": "chr006",
+   "caption": "chr006"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：chr007】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr007",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr007.jpg",
+   "asset_id": "chr007",
+   "group_id": "chr007",
+   "caption": "chr007"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：chr008】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr008",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr008.jpg",
+   "asset_id": "chr008",
+   "group_id": "chr008",
+   "caption": "chr008"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：chr009】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr009",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr009.jpg",
+   "asset_id": "chr009",
+   "group_id": "chr009",
+   "caption": "chr009"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：chr010】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr010",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr010.jpg",
+   "asset_id": "chr010",
+   "group_id": "chr010",
+   "caption": "chr010"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：chr011】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr011",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr011.jpg",
+   "asset_id": "chr011",
+   "group_id": "chr011",
+   "caption": "chr011"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：chr012】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr012",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr012.jpg",
+   "asset_id": "chr012",
+   "group_id": "chr012",
+   "caption": "chr012"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：chr013】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr013",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr013.jpg",
+   "asset_id": "chr013",
+   "group_id": "chr013",
+   "caption": "chr013"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：chr014】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr014",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr014.jpg",
+   "asset_id": "chr014",
+   "group_id": "chr014",
+   "caption": "chr014"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：chr015】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr015",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr015.jpg",
+   "asset_id": "chr015",
+   "group_id": "chr015",
+   "caption": "chr015"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：chr016】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr016",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr016.jpg",
+   "asset_id": "chr016",
+   "group_id": "chr016",
+   "caption": "chr016"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：chr017】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr017",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr017.jpg",
+   "asset_id": "chr017",
+   "group_id": "chr017",
+   "caption": "chr017"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：chr018】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr018",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr018.jpg",
+   "asset_id": "chr018",
+   "group_id": "chr018",
+   "caption": "chr018"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：chr019】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr019",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr019.jpg",
+   "asset_id": "chr019",
+   "group_id": "chr019",
+   "caption": "chr019"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：chr020】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr020",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr020.jpg",
+   "asset_id": "chr020",
+   "group_id": "chr020",
+   "caption": "chr020"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：chr021】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr021",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr021.jpg",
+   "asset_id": "chr021",
+   "group_id": "chr021",
+   "caption": "chr021"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：chr022】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr022",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr022.jpg",
+   "asset_id": "chr022",
+   "group_id": "chr022",
+   "caption": "chr022"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：chr023】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr023",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr023.jpg",
+   "asset_id": "chr023",
+   "group_id": "chr023",
+   "caption": "chr023"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：chr024】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr024",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr024.jpg",
+   "asset_id": "chr024",
+   "group_id": "chr024",
+   "caption": "chr024"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：chr025】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr025",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr025.jpg",
+   "asset_id": "chr025",
+   "group_id": "chr025",
+   "caption": "chr025"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：chr026】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr026",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr026.jpg",
+   "asset_id": "chr026",
+   "group_id": "chr026",
+   "caption": "chr026"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：chr029】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr029",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr029.jpg",
+   "asset_id": "chr029",
+   "group_id": "chr029",
+   "caption": "chr029"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：chr030】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr030",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr030.jpg",
+   "asset_id": "chr030",
+   "group_id": "chr030",
+   "caption": "chr030"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：chr031】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr031",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr031.jpg",
+   "asset_id": "chr031",
+   "group_id": "chr031",
+   "caption": "chr031"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：chr032】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr032",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr032.jpg",
+   "asset_id": "chr032",
+   "group_id": "chr032",
+   "caption": "chr032"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：chr033】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr033",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr033.jpg",
+   "asset_id": "chr033",
+   "group_id": "chr033",
+   "caption": "chr033"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：chr034】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr034",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr034.jpg",
+   "asset_id": "chr034",
+   "group_id": "chr034",
+   "caption": "chr034"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：chr035】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr035",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr035.jpg",
+   "asset_id": "chr035",
+   "group_id": "chr035",
+   "caption": "chr035"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：chr036】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr036",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr036.jpg",
+   "asset_id": "chr036",
+   "group_id": "chr036",
+   "caption": "chr036"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：chr037】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr037",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr037.jpg",
+   "asset_id": "chr037",
+   "group_id": "chr037",
+   "caption": "chr037"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：chr040】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr040",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr040.jpg",
+   "asset_id": "chr040",
+   "group_id": "chr040",
+   "caption": "chr040"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：chr041】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr041",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr041.jpg",
+   "asset_id": "chr041",
+   "group_id": "chr041",
+   "caption": "chr041"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：chr042】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr042",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr042.jpg",
+   "asset_id": "chr042",
+   "group_id": "chr042",
+   "caption": "chr042"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：chr043】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr043",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr043.jpg",
+   "asset_id": "chr043",
+   "group_id": "chr043",
+   "caption": "chr043"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：chr044】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr044",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr044.jpg",
+   "asset_id": "chr044",
+   "group_id": "chr044",
+   "caption": "chr044"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：chr045】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr045",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr045.jpg",
+   "asset_id": "chr045",
+   "group_id": "chr045",
+   "caption": "chr045"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：chr046】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr046",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr046.jpg",
+   "asset_id": "chr046",
+   "group_id": "chr046",
+   "caption": "chr046"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：chr047】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr047",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr047.jpg",
+   "asset_id": "chr047",
+   "group_id": "chr047",
+   "caption": "chr047"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：chr050】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr050",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr050.jpg",
+   "asset_id": "chr050",
+   "group_id": "chr050",
+   "caption": "chr050"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：chr051】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr051",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr051.jpg",
+   "asset_id": "chr051",
+   "group_id": "chr051",
+   "caption": "chr051"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：chr052】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr052",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr052.jpg",
+   "asset_id": "chr052",
+   "group_id": "chr052",
+   "caption": "chr052"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：chr053】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr053",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr053.jpg",
+   "asset_id": "chr053",
+   "group_id": "chr053",
+   "caption": "chr053"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：chr054】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr054",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr054.jpg",
+   "asset_id": "chr054",
+   "group_id": "chr054",
+   "caption": "chr054"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：chr055】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr055",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr055.jpg",
+   "asset_id": "chr055",
+   "group_id": "chr055",
+   "caption": "chr055"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：chr056】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr056",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr056.jpg",
+   "asset_id": "chr056",
+   "group_id": "chr056",
+   "caption": "chr056"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：chr057】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr057",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr057.jpg",
+   "asset_id": "chr057",
+   "group_id": "chr057",
+   "caption": "chr057"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：chr058】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr058",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr058.jpg",
+   "asset_id": "chr058",
+   "group_id": "chr058",
+   "caption": "chr058"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：chr059】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr059",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr059.jpg",
+   "asset_id": "chr059",
+   "group_id": "chr059",
+   "caption": "chr059"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：chr060】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr060",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr060.jpg",
+   "asset_id": "chr060",
+   "group_id": "chr060",
+   "caption": "chr060"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：chr061】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr061",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr061.jpg",
+   "asset_id": "chr061",
+   "group_id": "chr061",
+   "caption": "chr061"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：chr062】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr062",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr062.jpg",
+   "asset_id": "chr062",
+   "group_id": "chr062",
+   "caption": "chr062"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：chr063】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr063",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr063.jpg",
+   "asset_id": "chr063",
+   "group_id": "chr063",
+   "caption": "chr063"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：chr064】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr064",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr064.jpg",
+   "asset_id": "chr064",
+   "group_id": "chr064",
+   "caption": "chr064"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：chr065】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr065",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr065.jpg",
+   "asset_id": "chr065",
+   "group_id": "chr065",
+   "caption": "chr065"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：chr066】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr066",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr066.jpg",
+   "asset_id": "chr066",
+   "group_id": "chr066",
+   "caption": "chr066"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：chr067】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr067",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr067.jpg",
+   "asset_id": "chr067",
+   "group_id": "chr067",
+   "caption": "chr067"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：chr068】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr068",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr068.jpg",
+   "asset_id": "chr068",
+   "group_id": "chr068",
+   "caption": "chr068"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：chr069】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr069",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr069.jpg",
+   "asset_id": "chr069",
+   "group_id": "chr069",
+   "caption": "chr069"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：chr070】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr070",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr070.jpg",
+   "asset_id": "chr070",
+   "group_id": "chr070",
+   "caption": "chr070"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：chr071】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr071",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr071.jpg",
+   "asset_id": "chr071",
+   "group_id": "chr071",
+   "caption": "chr071"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：chr072】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr072",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr072.jpg",
+   "asset_id": "chr072",
+   "group_id": "chr072",
+   "caption": "chr072"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：chr073】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr073",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr073.jpg",
+   "asset_id": "chr073",
+   "group_id": "chr073",
+   "caption": "chr073"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：chr074】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr074",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr074.jpg",
+   "asset_id": "chr074",
+   "group_id": "chr074",
+   "caption": "chr074"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：chr075】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr075",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr075.jpg",
+   "asset_id": "chr075",
+   "group_id": "chr075",
+   "caption": "chr075"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：chr076】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr076",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr076.jpg",
+   "asset_id": "chr076",
+   "group_id": "chr076",
+   "caption": "chr076"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：chr077】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr077",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr077.jpg",
+   "asset_id": "chr077",
+   "group_id": "chr077",
+   "caption": "chr077"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：chr078】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr078",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr078.jpg",
+   "asset_id": "chr078",
+   "group_id": "chr078",
+   "caption": "chr078"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：chr079】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr079",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr079.jpg",
+   "asset_id": "chr079",
+   "group_id": "chr079",
+   "caption": "chr079"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：chr080】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr080",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr080.jpg",
+   "asset_id": "chr080",
+   "group_id": "chr080",
+   "caption": "chr080"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：chr081】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr081",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr081.jpg",
+   "asset_id": "chr081",
+   "group_id": "chr081",
+   "caption": "chr081"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：chr082】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr082",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr082.jpg",
+   "asset_id": "chr082",
+   "group_id": "chr082",
+   "caption": "chr082"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：chr083】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr083",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr083.jpg",
+   "asset_id": "chr083",
+   "group_id": "chr083",
+   "caption": "chr083"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：chr084】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr084",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr084.jpg",
+   "asset_id": "chr084",
+   "group_id": "chr084",
+   "caption": "chr084"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：chr085】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr085",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr085.jpg",
+   "asset_id": "chr085",
+   "group_id": "chr085",
+   "caption": "chr085"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：chr086】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr086",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr086.jpg",
+   "asset_id": "chr086",
+   "group_id": "chr086",
+   "caption": "chr086"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：chr087】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr087",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr087.jpg",
+   "asset_id": "chr087",
+   "group_id": "chr087",
+   "caption": "chr087"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：chr088】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr088",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr088.jpg",
+   "asset_id": "chr088",
+   "group_id": "chr088",
+   "caption": "chr088"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：chr089】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr089",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr089.jpg",
+   "asset_id": "chr089",
+   "group_id": "chr089",
+   "caption": "chr089"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：chr090】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr090",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr090.jpg",
+   "asset_id": "chr090",
+   "group_id": "chr090",
+   "caption": "chr090"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：chr091】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr091",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr091.jpg",
+   "asset_id": "chr091",
+   "group_id": "chr091",
+   "caption": "chr091"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：chr092】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr092",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr092.jpg",
+   "asset_id": "chr092",
+   "group_id": "chr092",
+   "caption": "chr092"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：chr093】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr093",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr093.jpg",
+   "asset_id": "chr093",
+   "group_id": "chr093",
+   "caption": "chr093"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：chr094】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr094",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr094.jpg",
+   "asset_id": "chr094",
+   "group_id": "chr094",
+   "caption": "chr094"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：chr095】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr095",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr095.jpg",
+   "asset_id": "chr095",
+   "group_id": "chr095",
+   "caption": "chr095"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：chr096】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr096",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr096.jpg",
+   "asset_id": "chr096",
+   "group_id": "chr096",
+   "caption": "chr096"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：chr097】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr097",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr097.jpg",
+   "asset_id": "chr097",
+   "group_id": "chr097",
+   "caption": "chr097"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：chr100】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr100",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr100.jpg",
+   "asset_id": "chr100",
+   "group_id": "chr100",
+   "caption": "chr100"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：chr101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr101",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr101.jpg",
+   "asset_id": "chr101",
+   "group_id": "chr101",
+   "caption": "chr101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：chr102】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr102",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr102.jpg",
+   "asset_id": "chr102",
+   "group_id": "chr102",
+   "caption": "chr102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：chr103】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr103",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr103.jpg",
+   "asset_id": "chr103",
+   "group_id": "chr103",
+   "caption": "chr103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：chr104】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr104",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr104.jpg",
+   "asset_id": "chr104",
+   "group_id": "chr104",
+   "caption": "chr104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：chr105】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr105",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr105.jpg",
+   "asset_id": "chr105",
+   "group_id": "chr105",
+   "caption": "chr105"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：chr106】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr106",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr106.jpg",
+   "asset_id": "chr106",
+   "group_id": "chr106",
+   "caption": "chr106"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：chr107】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr107",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr107.jpg",
+   "asset_id": "chr107",
+   "group_id": "chr107",
+   "caption": "chr107"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：chr108】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr108",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr108.jpg",
+   "asset_id": "chr108",
+   "group_id": "chr108",
+   "caption": "chr108"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：chr109】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr109",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr109.jpg",
+   "asset_id": "chr109",
+   "group_id": "chr109",
+   "caption": "chr109"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：chr110】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr110",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr110.jpg",
+   "asset_id": "chr110",
+   "group_id": "chr110",
+   "caption": "chr110"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：chr111】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr111",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr111.jpg",
+   "asset_id": "chr111",
+   "group_id": "chr111",
+   "caption": "chr111"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：chr112】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr112",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr112.jpg",
+   "asset_id": "chr112",
+   "group_id": "chr112",
+   "caption": "chr112"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：chr113】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr113",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr113.jpg",
+   "asset_id": "chr113",
+   "group_id": "chr113",
+   "caption": "chr113"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：chr114】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr114",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr114.jpg",
+   "asset_id": "chr114",
+   "group_id": "chr114",
+   "caption": "chr114"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：chr115】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr115",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr115.jpg",
+   "asset_id": "chr115",
+   "group_id": "chr115",
+   "caption": "chr115"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：chr116】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr116",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr116.jpg",
+   "asset_id": "chr116",
+   "group_id": "chr116",
+   "caption": "chr116"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：chr117】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr117",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr117.jpg",
+   "asset_id": "chr117",
+   "group_id": "chr117",
+   "caption": "chr117"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：chr118】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr118",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr118.jpg",
+   "asset_id": "chr118",
+   "group_id": "chr118",
+   "caption": "chr118"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：chr119】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr119",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr119.jpg",
+   "asset_id": "chr119",
+   "group_id": "chr119",
+   "caption": "chr119"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：chr120】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr120",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr120.jpg",
+   "asset_id": "chr120",
+   "group_id": "chr120",
+   "caption": "chr120"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：chr121】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr121",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr121.jpg",
+   "asset_id": "chr121",
+   "group_id": "chr121",
+   "caption": "chr121"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：chr122】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr122",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr122.jpg",
+   "asset_id": "chr122",
+   "group_id": "chr122",
+   "caption": "chr122"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：chr123】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr123",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr123.jpg",
+   "asset_id": "chr123",
+   "group_id": "chr123",
+   "caption": "chr123"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：chr124】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr124",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr124.jpg",
+   "asset_id": "chr124",
+   "group_id": "chr124",
+   "caption": "chr124"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：chr125】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr125",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr125.jpg",
+   "asset_id": "chr125",
+   "group_id": "chr125",
+   "caption": "chr125"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：chr126】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr126",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr126.jpg",
+   "asset_id": "chr126",
+   "group_id": "chr126",
+   "caption": "chr126"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：chr127】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr127",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr127.jpg",
+   "asset_id": "chr127",
+   "group_id": "chr127",
+   "caption": "chr127"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：chr128】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr128",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr128.jpg",
+   "asset_id": "chr128",
+   "group_id": "chr128",
+   "caption": "chr128"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：chr129】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr129",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr129.jpg",
+   "asset_id": "chr129",
+   "group_id": "chr129",
+   "caption": "chr129"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：chr130】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr130",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr130.jpg",
+   "asset_id": "chr130",
+   "group_id": "chr130",
+   "caption": "chr130"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：chr131】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr131",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr131.jpg",
+   "asset_id": "chr131",
+   "group_id": "chr131",
+   "caption": "chr131"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：chr132】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr132",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr132.jpg",
+   "asset_id": "chr132",
+   "group_id": "chr132",
+   "caption": "chr132"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：chr133】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr133",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr133.jpg",
+   "asset_id": "chr133",
+   "group_id": "chr133",
+   "caption": "chr133"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：chr134】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr134",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr134.jpg",
+   "asset_id": "chr134",
+   "group_id": "chr134",
+   "caption": "chr134"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：chr135】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr135",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr135.jpg",
+   "asset_id": "chr135",
+   "group_id": "chr135",
+   "caption": "chr135"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：chr136】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr136",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr136.jpg",
+   "asset_id": "chr136",
+   "group_id": "chr136",
+   "caption": "chr136"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：chr137】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr137",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr137.jpg",
+   "asset_id": "chr137",
+   "group_id": "chr137",
+   "caption": "chr137"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：chr138】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr138",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr138.jpg",
+   "asset_id": "chr138",
+   "group_id": "chr138",
+   "caption": "chr138"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：chr139】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr139",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr139.jpg",
+   "asset_id": "chr139",
+   "group_id": "chr139",
+   "caption": "chr139"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：chr140】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr140",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr140.jpg",
+   "asset_id": "chr140",
+   "group_id": "chr140",
+   "caption": "chr140"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：chr141】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr141",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr141.jpg",
+   "asset_id": "chr141",
+   "group_id": "chr141",
+   "caption": "chr141"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：chr142】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr142",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr142.jpg",
+   "asset_id": "chr142",
+   "group_id": "chr142",
+   "caption": "chr142"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：chr143】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr143",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr143.jpg",
+   "asset_id": "chr143",
+   "group_id": "chr143",
+   "caption": "chr143"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：chr144】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr144",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr144.jpg",
+   "asset_id": "chr144",
+   "group_id": "chr144",
+   "caption": "chr144"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：chr145】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr145",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr145.jpg",
+   "asset_id": "chr145",
+   "group_id": "chr145",
+   "caption": "chr145"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：chr146】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr146",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr146.jpg",
+   "asset_id": "chr146",
+   "group_id": "chr146",
+   "caption": "chr146"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：chr147】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr147",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr147.jpg",
+   "asset_id": "chr147",
+   "group_id": "chr147",
+   "caption": "chr147"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：chr148】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr148",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr148.jpg",
+   "asset_id": "chr148",
+   "group_id": "chr148",
+   "caption": "chr148"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：chr149】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr149",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr149.jpg",
+   "asset_id": "chr149",
+   "group_id": "chr149",
+   "caption": "chr149"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 142：chr150】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr150",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr150.jpg",
+   "asset_id": "chr150",
+   "group_id": "chr150",
+   "caption": "chr150"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 143：chr151】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr151",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr151.jpg",
+   "asset_id": "chr151",
+   "group_id": "chr151",
+   "caption": "chr151"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 144：chr160】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr160",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr160.jpg",
+   "asset_id": "chr160",
+   "group_id": "chr160",
+   "caption": "chr160"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 145：chr161】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr161",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr161.jpg",
+   "asset_id": "chr161",
+   "group_id": "chr161",
+   "caption": "chr161"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 146：chr162】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr162",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr162.jpg",
+   "asset_id": "chr162",
+   "group_id": "chr162",
+   "caption": "chr162"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 147：chr163】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr163",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr163.jpg",
+   "asset_id": "chr163",
+   "group_id": "chr163",
+   "caption": "chr163"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 148：chr164】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr164",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr164.jpg",
+   "asset_id": "chr164",
+   "group_id": "chr164",
+   "caption": "chr164"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 149：chr165】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr165",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr165.jpg",
+   "asset_id": "chr165",
+   "group_id": "chr165",
+   "caption": "chr165"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 150：chr166】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr166",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr166.jpg",
+   "asset_id": "chr166",
+   "group_id": "chr166",
+   "caption": "chr166"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 151：chr167】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr167",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr167.jpg",
+   "asset_id": "chr167",
+   "group_id": "chr167",
+   "caption": "chr167"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 152：chr168】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr168",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr168.jpg",
+   "asset_id": "chr168",
+   "group_id": "chr168",
+   "caption": "chr168"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 153：chr169】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr169",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr169.jpg",
+   "asset_id": "chr169",
+   "group_id": "chr169",
+   "caption": "chr169"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 154：chr170】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr170",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr170.jpg",
+   "asset_id": "chr170",
+   "group_id": "chr170",
+   "caption": "chr170"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 155：chr171】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr171",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr171.jpg",
+   "asset_id": "chr171",
+   "group_id": "chr171",
+   "caption": "chr171"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 156：chr172】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr172",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr172.jpg",
+   "asset_id": "chr172",
+   "group_id": "chr172",
+   "caption": "chr172"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 157：chr173】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr173",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr173.jpg",
+   "asset_id": "chr173",
+   "group_id": "chr173",
+   "caption": "chr173"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 158：chr174】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr174",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr174.jpg",
+   "asset_id": "chr174",
+   "group_id": "chr174",
+   "caption": "chr174"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 159：chr175】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr175",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr175.jpg",
+   "asset_id": "chr175",
+   "group_id": "chr175",
+   "caption": "chr175"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 160：chr176】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr176",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr176.jpg",
+   "asset_id": "chr176",
+   "group_id": "chr176",
+   "caption": "chr176"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 161：chr177】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr177",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr177.jpg",
+   "asset_id": "chr177",
+   "group_id": "chr177",
+   "caption": "chr177"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 162：chr178】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr178",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr178.jpg",
+   "asset_id": "chr178",
+   "group_id": "chr178",
+   "caption": "chr178"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 163：chr179】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr179",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr179.jpg",
+   "asset_id": "chr179",
+   "group_id": "chr179",
+   "caption": "chr179"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 164：chr180】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr180",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr180.jpg",
+   "asset_id": "chr180",
+   "group_id": "chr180",
+   "caption": "chr180"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 165：chr181】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr181",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr181.jpg",
+   "asset_id": "chr181",
+   "group_id": "chr181",
+   "caption": "chr181"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 166：chr182】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr182",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr182.jpg",
+   "asset_id": "chr182",
+   "group_id": "chr182",
+   "caption": "chr182"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 167：chr183】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr183",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr183.jpg",
+   "asset_id": "chr183",
+   "group_id": "chr183",
+   "caption": "chr183"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 168：chr184】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr184",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr184.jpg",
+   "asset_id": "chr184",
+   "group_id": "chr184",
+   "caption": "chr184"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 169：chr185】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr185",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr185.jpg",
+   "asset_id": "chr185",
+   "group_id": "chr185",
+   "caption": "chr185"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 170：chr186】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr186",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr186.jpg",
+   "asset_id": "chr186",
+   "group_id": "chr186",
+   "caption": "chr186"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 171：chr187】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr187",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr187.jpg",
+   "asset_id": "chr187",
+   "group_id": "chr187",
+   "caption": "chr187"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 172：chr188】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr188",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr188.jpg",
+   "asset_id": "chr188",
+   "group_id": "chr188",
+   "caption": "chr188"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 173：chr189】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr189",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr189.jpg",
+   "asset_id": "chr189",
+   "group_id": "chr189",
+   "caption": "chr189"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 174：chr190】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr190",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr190.jpg",
+   "asset_id": "chr190",
+   "group_id": "chr190",
+   "caption": "chr190"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 175：chr191】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr191",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr191.jpg",
+   "asset_id": "chr191",
+   "group_id": "chr191",
+   "caption": "chr191"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 176：chr192】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr192",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr192.jpg",
+   "asset_id": "chr192",
+   "group_id": "chr192",
+   "caption": "chr192"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 177：chr193】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr193",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr193.jpg",
+   "asset_id": "chr193",
+   "group_id": "chr193",
+   "caption": "chr193"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 178：chr194】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr194",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr194.jpg",
+   "asset_id": "chr194",
+   "group_id": "chr194",
+   "caption": "chr194"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 179：chr195】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr195",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr195.jpg",
+   "asset_id": "chr195",
+   "group_id": "chr195",
+   "caption": "chr195"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 180：chr196】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr196",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr196.jpg",
+   "asset_id": "chr196",
+   "group_id": "chr196",
+   "caption": "chr196"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 181：chr197】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr197",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr197.jpg",
+   "asset_id": "chr197",
+   "group_id": "chr197",
+   "caption": "chr197"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 182：chr198】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr198",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr198.jpg",
+   "asset_id": "chr198",
+   "group_id": "chr198",
+   "caption": "chr198"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 183：chr199】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr199",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr199.jpg",
+   "asset_id": "chr199",
+   "group_id": "chr199",
+   "caption": "chr199"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 184：chr200】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr200",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr200.jpg",
+   "asset_id": "chr200",
+   "group_id": "chr200",
+   "caption": "chr200"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 185：chr201】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr201",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr201.jpg",
+   "asset_id": "chr201",
+   "group_id": "chr201",
+   "caption": "chr201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 186：chr202】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr202",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr202.jpg",
+   "asset_id": "chr202",
+   "group_id": "chr202",
+   "caption": "chr202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 187：chr203】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr203",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr203.jpg",
+   "asset_id": "chr203",
+   "group_id": "chr203",
+   "caption": "chr203"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 188：chr204】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr204",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr204.jpg",
+   "asset_id": "chr204",
+   "group_id": "chr204",
+   "caption": "chr204"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 189：chr205】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr205",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr205.jpg",
+   "asset_id": "chr205",
+   "group_id": "chr205",
+   "caption": "chr205"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 190：chr206】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr206",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr206.jpg",
+   "asset_id": "chr206",
+   "group_id": "chr206",
+   "caption": "chr206"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 191：chr207】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr207",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr207.jpg",
+   "asset_id": "chr207",
+   "group_id": "chr207",
+   "caption": "chr207"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 192：chr208】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr208",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr208.jpg",
+   "asset_id": "chr208",
+   "group_id": "chr208",
+   "caption": "chr208"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 193：chr209】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr209",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr209.jpg",
+   "asset_id": "chr209",
+   "group_id": "chr209",
+   "caption": "chr209"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 194：chr210】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr210",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr210.jpg",
+   "asset_id": "chr210",
+   "group_id": "chr210",
+   "caption": "chr210"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 195：chr211】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr211",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr211.jpg",
+   "asset_id": "chr211",
+   "group_id": "chr211",
+   "caption": "chr211"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 196：chr212】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr212",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr212.jpg",
+   "asset_id": "chr212",
+   "group_id": "chr212",
+   "caption": "chr212"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 197：chr213】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr213",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr213.jpg",
+   "asset_id": "chr213",
+   "group_id": "chr213",
+   "caption": "chr213"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 198：chr214】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr214",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr214.jpg",
+   "asset_id": "chr214",
+   "group_id": "chr214",
+   "caption": "chr214"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 199：chr215】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-chr215",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/093-Symphonic Rain/chr215.jpg",
+   "asset_id": "chr215",
+   "group_id": "chr215",
+   "caption": "chr215"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "交响乐之雨 Symphonic Rain（结构重排本）"
+ "title": "交响乐之雨 Symphonic Rain（结构重排本）",
+ "cover": "data/cg_assets/093-Symphonic Rain/cover.jpg"
 }

@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通线　学园生活（５月１３日〜５月２８日）"
+   "text": "第一部　共通线　学园生活（５月１３日〜５月２８日）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 本部分＝平铺本的 513〜528 十六幕，脚本里是一条直线：513→514→…→528，每幕一天，跳转由 module 1 opcode 11（jump）给出。"
+   "text": "【▸ 本部分＝平铺本的 513〜528 十六幕，脚本里是一条直线：513→514→…→528，每幕一天，跳转由 module 1 opcode 11（jump）给出。】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 513　５月１３日(日)　（1/21）"
+   "text": "【▸ 幕 513　５月１３日(日)　（1/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1236,7 +1240,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 514　５月１４日(月)　（2/21）"
+   "text": "【▸ 幕 514　５月１４日(月)　（2/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5691,7 +5696,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 515　５月１５日(火)　（3/21）"
+   "text": "【▸ 幕 515　５月１５日(火)　（3/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -11731,7 +11737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 516　５月１６日(水)　（4/21）"
+   "text": "【▸ 幕 516　５月１６日(水)　（4/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -25936,7 +25943,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2500　共通插话　真人（５月１６〜２４日 farcall 调起）　（5/21）"
+   "text": "【▸ 幕 2500　共通插话　真人（５月１６〜２４日 farcall 调起）　（5/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26676,7 +26684,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 517　５月１７日(木)　（6/21）"
+   "text": "【▸ 幕 517　５月１７日(木)　（6/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37281,12 +37290,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：５月１７日起，沙耶线（第十一部）的探索幕 2800／2801／2802／2803 从这里插入"
+   "text": "【▸ 分歧：５月１７日起，沙耶线（第十一部）的探索幕 2800／2801／2802／2803 从这里插入】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2005　共通插话　恭介问答（５月１７日 farcall 调起）　（7/21）"
+   "text": "【▸ 幕 2005　共通插话　恭介问答（５月１７日 farcall 调起）　（7/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42146,7 +42157,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 518　５月１８日(金)　（8/21）"
+   "text": "【▸ 幕 518　５月１８日(金)　（8/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56666,12 +56678,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：沙耶探索幕 2804 由此插入；共用短幕 4444 也可由上一天跳入"
+   "text": "【▸ 分歧：沙耶探索幕 2804 由此插入；共用短幕 4444 也可由上一天跳入】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6518　共通插话　謙吾（５月１８／１９日 farcall 调起）　（9/21）"
+   "text": "【▸ 幕 6518　共通插话　謙吾（５月１８／１９日 farcall 调起）　（9/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -56961,7 +56975,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 519　５月１９日(土)　（10/21）"
+   "text": "【▸ 幕 519　５月１９日(土)　（10/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -70276,12 +70291,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：沙耶探索幕 2805 由此插入"
+   "text": "【▸ 分歧：沙耶探索幕 2805 由此插入】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 520　５月２０日(日)　（11/21）"
+   "text": "【▸ 幕 520　５月２０日(日)　（11/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -75596,12 +75613,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：沙耶探索幕 2806 由此插入"
+   "text": "【▸ 分歧：沙耶探索幕 2806 由此插入】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 521　５月２１日(月)　（12/21）"
+   "text": "【▸ 幕 521　５月２１日(月)　（12/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95226,12 +95245,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：沙耶探索幕 2807 由此插入；共用插话 5522 由此调起"
+   "text": "【▸ 分歧：沙耶探索幕 2807 由此插入；共用插话 5522 由此调起】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 5522　共通插话　クド与来ヶ谷（５月２１〜２４日 farcall 调起）　（13/21）"
+   "text": "【▸ 幕 5522　共通插话　クド与来ヶ谷（５月２１〜２４日 farcall 调起）　（13/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -96561,7 +96582,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 522　５月２２日(火)　（14/21）"
+   "text": "【▸ 幕 522　５月２２日(火)　（14/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -112661,7 +112683,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 523　５月２３日(水)　（15/21）"
+   "text": "【▸ 幕 523　５月２３日(水)　（15/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129456,12 +129479,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：跳到 2808 即转沙耶线（スクレボ）；不转则继续 524"
+   "text": "【▸ 分歧：跳到 2808 即转沙耶线（スクレボ）；不转则继续 524】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 524　５月２４日(木)　（16/21）"
+   "text": "【▸ 幕 524　５月２４日(木)　（16/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142046,12 +142071,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：葉留佳线支线 3524 由此插入"
+   "text": "【▸ 分歧：葉留佳线支线 3524 由此插入】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 525　５月２５日(金)　（17/21）"
+   "text": "【▸ 幕 525　５月２５日(金)　（17/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -145986,7 +146013,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 526　５月２６日(土)　（18/21）"
+   "text": "【▸ 幕 526　５月２６日(土)　（18/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148296,12 +148324,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧：棒球小游戏播报 8030 由此调起（附录）"
+   "text": "【▸ 分歧：棒球小游戏播报 8030 由此调起（附录）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 527　５月２７日(日)　（19/21）"
+   "text": "【▸ 幕 527　５月２７日(日)　（19/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -153701,12 +153731,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：2000 鈴线 ／ 4000 クド线 ／ 528 共通线继续"
+   "text": "【▸ 分歧点：2000 鈴线 ／ 4000 クド线 ／ 528 共通线继续】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 528　５月２８日(月)　（20/21）"
+   "text": "【▸ 幕 528　５月２８日(月)　（20/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155306,12 +155338,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 分歧点：1000 小毬线 ／ 3000 葉留佳线 ／ 5000 来ヶ谷线 ／ 6000 美魚线 ／ 1200 佐々美线 ／ 3600 佳奈多线 ／ 4444 共用短幕"
+   "text": "【▸ 分歧点：1000 小毬线 ／ 3000 葉留佳线 ／ 5000 来ヶ谷线 ／ 6000 美魚线 ／ 1200 佐々美线 ／ 3600 佳奈多线 ／ 4444 共用短幕】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 4444　共用短幕（518・528・1001・3000・3600・3900・4000・5000 都会跳入，只印一次）　（21/21）"
+   "text": "【▸ 幕 4444　共用短幕（518・528・1001・3000・3600・3900・4000・5000 都会跳入，只印一次）　（21/21）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -155614,19 +155648,35 @@
    "text": "僕の『夢』はどこにいってしまったんだろう？"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　小毬线（神北小毬）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　小毬线（神北小毬）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　小毬线（神北小毬）"
+   "text": "第二部　小毬线（神北小毬）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：528（５月２８日）跳到 1000。五幕一封到底，中间无分岔。"
+   "text": "【▸ 入口：528（５月２８日）跳到 1000。五幕一封到底，中间无分岔。】",
+   "anchor": "node-n_00022",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1000　小毬　（1/5）"
+   "text": "【▸ 幕 1000　小毬　（1/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163451,7 +163501,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1001　（2/5）"
+   "text": "【▸ 幕 1001　（2/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -169561,7 +169612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1002　（3/5）"
+   "text": "【▸ 幕 1002　（3/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -172211,7 +172263,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1003　（4/5）"
+   "text": "【▸ 幕 1003　（4/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -179886,7 +179939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1004　（5/5）"
+   "text": "【▸ 幕 1004　（5/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -182109,19 +182163,35 @@
    "text": "それでも、しょうじょはいろんなしあわせをみつけて、しあわせにくらしましたとさ…。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　鈴线・Normal End（棗鈴）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　鈴线・Normal End（棗鈴）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　鈴线・Normal End（棗鈴）"
+   "text": "第三部　鈴线・Normal End（棗鈴）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：527（５月２７日）跳到 2000。2004 收尾即 Normal End；True End 在第八部 REFRAIN 之后。"
+   "text": "【▸ 入口：527（５月２７日）跳到 2000。2004 收尾即 Normal End；True End 在第八部 REFRAIN 之后。】",
+   "anchor": "node-n_00027",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2000　鈴　（1/3）"
+   "text": "【▸ 幕 2000　鈴　（1/3）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -190926,7 +190996,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2001　鈴　（2/3）"
+   "text": "【▸ 幕 2001　鈴　（2/3）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -203966,7 +204037,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2004　（3/3）"
+   "text": "【▸ 幕 2004　（3/3）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -206329,19 +206401,35 @@
    "text": "僕は最後に恐怖を覚えた。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　葉留佳线（三枝葉留佳）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　葉留佳线（三枝葉留佳）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　葉留佳线（三枝葉留佳）"
+   "text": "第四部　葉留佳线（三枝葉留佳）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：528 跳到 3000。3000 内有六处条件跳转到 3900（姐妹对决的 Bad 侧），3900 结束后并入共用短幕 4444。3524 是 524 里插进来的支线。"
+   "text": "【▸ 入口：528 跳到 3000。3000 内有六处条件跳转到 3900（姐妹对决的 Bad 侧），3900 结束后并入共用短幕 4444。3524 是 524 里插进来的支线。】",
+   "anchor": "node-n_00030",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 3000　葉留佳　（1/3）"
+   "text": "【▸ 幕 3000　葉留佳　（1/3）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -246061,7 +246149,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 3524　（2/3）"
+   "text": "【▸ 幕 3524　（2/3）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -246951,7 +247040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 3900　（3/3）"
+   "text": "【▸ 幕 3900　（3/3）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -250729,19 +250819,35 @@
    "text": "その言葉を聞いたのを最後に、僕は深い闇に落ちていった。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　クドリャフカ线（能美クドリャフカ）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　クドリャフカ线（能美クドリャフカ）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　クドリャフカ线（能美クドリャフカ）"
+   "text": "第五部　クドリャフカ线（能美クドリャフカ）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：527 跳到 4000。4002 之后分三支：4103（Good）、4102（另一侧）、4003（後日談）。"
+   "text": "【▸ 入口：527 跳到 4000。4002 之后分三支：4103（Good）、4102（另一侧）、4003（後日談）。】",
+   "anchor": "node-n_00033",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 4000　クドリャフカ・ファイナル筋肉　（1/6）"
+   "text": "【▸ 幕 4000　クドリャフカ・ファイナル筋肉　（1/6）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -267231,7 +267337,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 4001　クドリャフカ　（2/6）"
+   "text": "【▸ 幕 4001　クドリャフカ　（2/6）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -274916,7 +275023,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 4002　（3/6）"
+   "text": "【▸ 幕 4002　（3/6）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -283121,7 +283229,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 4003　（4/6）"
+   "text": "【▸ 幕 4003　（4/6）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -291461,7 +291570,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 4102　（5/6）"
+   "text": "【▸ 幕 4102　（5/6）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -293076,7 +293186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 4103　（6/6）"
+   "text": "【▸ 幕 4103　（6/6）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -303279,19 +303390,35 @@
    "text": "僕は、それを本当に愛しいと思ったのだった。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　来ヶ谷线（来ヶ谷唯湖）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　来ヶ谷线（来ヶ谷唯湖）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　来ヶ谷线（来ヶ谷唯湖）"
+   "text": "第六部　来ヶ谷线（来ヶ谷唯湖）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：528（两次）跳到 5000，5000→5001→…→5006 一条直线。"
+   "text": "【▸ 入口：528（两次）跳到 5000，5000→5001→…→5006 一条直线。】",
+   "anchor": "node-n_00039",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 5000　来ヶ谷　（1/7）"
+   "text": "【▸ 幕 5000　来ヶ谷　（1/7）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -309156,7 +309283,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 5001　（2/7）"
+   "text": "【▸ 幕 5001　（2/7）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -311881,7 +312009,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 5002　（3/7）"
+   "text": "【▸ 幕 5002　（3/7）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -313396,7 +313525,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 5003　（4/7）"
+   "text": "【▸ 幕 5003　（4/7）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -316461,7 +316591,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 5004　（5/7）"
+   "text": "【▸ 幕 5004　（5/7）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -319291,7 +319422,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 5005　（6/7）"
+   "text": "【▸ 幕 5005　（6/7）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -322216,7 +322348,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 5006　（7/7）"
+   "text": "【▸ 幕 5006　（7/7）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -331154,19 +331287,35 @@
    "text": "「恋してる、って方の、好きだ」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　美魚线（西園美魚）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　美魚线（西園美魚）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　美魚线（西園美魚）"
+   "text": "第七部　美魚线（西園美魚）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：528 跳到 6000，6000→6001→6002→6003。6010 由 6000 内的 farcall 调起。"
+   "text": "【▸ 入口：528 跳到 6000，6000→6001→6002→6003。6010 由 6000 内的 farcall 调起。】",
+   "anchor": "node-n_00046",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6000　美魚　（1/5）"
+   "text": "【▸ 幕 6000　美魚　（1/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -343896,7 +344045,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6001　（2/5）"
+   "text": "【▸ 幕 6001　（2/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -345031,7 +345181,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6002　美魚　（3/5）"
+   "text": "【▸ 幕 6002　美魚　（3/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -351511,7 +351662,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6003　（4/5）"
+   "text": "【▸ 幕 6003　（4/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -362991,7 +363143,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6010　（5/5）"
+   "text": "【▸ 幕 6010　（5/5）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -363419,19 +363572,35 @@
    "text": "…上手い逃げ方だ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　REFRAIN　核心解谜线（５月１３日〜５月２６日重跑）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　REFRAIN　核心解谜线（５月１３日〜５月２６日重跑）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　REFRAIN　核心解谜线（５月１３日〜５月２６日重跑）"
+   "text": "第八部　REFRAIN　核心解谜线（５月１３日〜５月２６日重跑）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：标题画面（9012／9013）跳到 2513，重跑５月１３日起的六天；2523 之后接 2603（Epilogue）。2602（最後のゆめ）由 2523 以 farcall 调起。"
+   "text": "【▸ 入口：标题画面（9012／9013）跳到 2513，重跑５月１３日起的六天；2523 之后接 2603（Epilogue）。2602（最後のゆめ）由 2523 以 farcall 调起。】",
+   "anchor": "node-n_00051",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2513　５月１３日(日)　（1/14）"
+   "text": "【▸ 幕 2513　５月１３日(日)　（1/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -364126,7 +364295,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2514　５月１４日(月)　（2/14）"
+   "text": "【▸ 幕 2514　５月１４日(月)　（2/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -366961,7 +367131,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2515　５月１５日(火)　（3/14）"
+   "text": "【▸ 幕 2515　５月１５日(火)　（3/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -368976,7 +369147,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2516　５月１６日(水)　（4/14）"
+   "text": "【▸ 幕 2516　５月１６日(水)　（4/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -369856,7 +370028,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2517　５月１７日(木)　（5/14）"
+   "text": "【▸ 幕 2517　５月１７日(木)　（5/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -370621,7 +370794,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2518　５月１８日(金)　（6/14）"
+   "text": "【▸ 幕 2518　５月１８日(金)　（6/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -372276,7 +372450,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2520　５月２１日(月)　Episode:真人　（7/14）"
+   "text": "【▸ 幕 2520　５月２１日(月)　Episode:真人　（7/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -379291,7 +379466,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2521　５月２２日(火)／５月２３日(水)／５月２４日(木)　Episode:謙吾　（8/14）"
+   "text": "【▸ 幕 2521　５月２２日(火)／５月２３日(水)／５月２４日(木)　Episode:謙吾　（8/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -391011,7 +391187,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2522　５月２６日(土)　Episode:恭介・Last Episode:Little Busters　（9/14）"
+   "text": "【▸ 幕 2522　５月２６日(土)　Episode:恭介・Last Episode:Little Busters　（9/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -397401,7 +397578,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2523　Epilogue・Episode:理樹・Episode:鈴・修学旅行　（10/14）"
+   "text": "【▸ 幕 2523　Epilogue・Episode:理樹・Episode:鈴・修学旅行　（10/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -400466,7 +400644,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2600　（11/14）"
+   "text": "【▸ 幕 2600　（11/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -403211,7 +403390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2601　（12/14）"
+   "text": "【▸ 幕 2601　（12/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -404981,7 +405161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2602　Episode:鈴・最後のゆめ　（13/14）"
+   "text": "【▸ 幕 2602　Episode:鈴・最後のゆめ　（13/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -407076,7 +407257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2603　Epilogue　（14/14）"
+   "text": "【▸ 幕 2603　Epilogue　（14/14）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -416664,19 +416846,35 @@
    "text": "「よし、それじゃあ、出発だ！！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第九部　佐々美线（EX 追加）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第九部　佐々美线（EX 追加）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第九部　佐々美线（EX 追加）"
+   "text": "第九部　佐々美线（EX 追加）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：528 跳到 1200。四幕一封到底。"
+   "text": "【▸ 入口：528 跳到 1200。四幕一封到底。】",
+   "anchor": "node-n_00065",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1200　１０月２３日(火)／５月２９日(火)　佐々美　（1/4）"
+   "text": "【▸ 幕 1200　１０月２３日(火)／５月２９日(火)　佐々美　（1/4）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -425211,7 +425409,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1201　（2/4）"
+   "text": "【▸ 幕 1201　（2/4）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -434106,7 +434305,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1202　（3/4）"
+   "text": "【▸ 幕 1202　（3/4）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -442026,7 +442226,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 1203　（4/4）"
+   "text": "【▸ 幕 1203　（4/4）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -450179,19 +450380,35 @@
    "text": "クロ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十部　佳奈多线（EX 追加）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十部　佳奈多线（EX 追加）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十部　佳奈多线（EX 追加）"
+   "text": "第十部　佳奈多线（EX 追加）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：528 跳到 3600。3800 是佳奈多第一人称的独白幕，脚本里查不到入边（见存疑第 4 条）。"
+   "text": "【▸ 入口：528 跳到 3600。3800 是佳奈多第一人称的独白幕，脚本里查不到入边（见存疑第 4 条）。】",
+   "anchor": "node-n_00069",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 3600　佳奈多　（1/2）"
+   "text": "【▸ 幕 3600　佳奈多　（1/2）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -490206,7 +490423,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 3800　（2/2）"
+   "text": "【▸ 幕 3800　（2/2）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -491014,19 +491232,35 @@
    "text": "こうやって呟くことぐらいは、認めてほしい、と、私は、思った。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十一部　沙耶线・スクレボ（EX 追加）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十一部　沙耶线・スクレボ（EX 追加）」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十一部　沙耶线・スクレボ（EX 追加）"
+   "text": "第十一部　沙耶线・スクレボ（EX 追加）",
+   "anchor": "part-part_011"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 入口：517〜523 的每个共通日以 farcall 插入探索幕（2801〜2807），523 跳到 2808 正式分岔，2819 之后到 2888（スクレボＥＮＤ）。"
+   "text": "【▸ 入口：517〜523 的每个共通日以 farcall 插入探索幕（2801〜2807），523 跳到 2808 正式分岔，2819 之后到 2888（スクレボＥＮＤ）。】",
+   "anchor": "node-n_00071",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2800　沙耶　（1/22）"
+   "text": "【▸ 幕 2800　沙耶　（1/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -494961,7 +495195,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2801　（2/22）"
+   "text": "【▸ 幕 2801　（2/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -498336,7 +498571,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2802　（3/22）"
+   "text": "【▸ 幕 2802　（3/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -499036,7 +499272,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2803　（4/22）"
+   "text": "【▸ 幕 2803　（4/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -499986,7 +500223,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2804　（5/22）"
+   "text": "【▸ 幕 2804　（5/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -502186,7 +502424,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2805　（6/22）"
+   "text": "【▸ 幕 2805　（6/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -505296,7 +505535,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2806　（7/22）"
+   "text": "【▸ 幕 2806　（7/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -507776,7 +508016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2807　（8/22）"
+   "text": "【▸ 幕 2807　（8/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -510336,7 +510577,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2808　５月２４日(木)　（9/22）"
+   "text": "【▸ 幕 2808　５月２４日(木)　（9/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -511816,7 +512058,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2809　（10/22）"
+   "text": "【▸ 幕 2809　（10/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -512111,7 +512354,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2810　（11/22）"
+   "text": "【▸ 幕 2810　（11/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -513071,7 +513315,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2811　（12/22）"
+   "text": "【▸ 幕 2811　（12/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -513831,7 +514076,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2812　（13/22）"
+   "text": "【▸ 幕 2812　（13/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -515321,7 +515567,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2813　（14/22）"
+   "text": "【▸ 幕 2813　（14/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -516496,7 +516743,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2814　（15/22）"
+   "text": "【▸ 幕 2814　（15/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -517246,7 +517494,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2815　（16/22）"
+   "text": "【▸ 幕 2815　（16/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -518506,7 +518755,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2816　（17/22）"
+   "text": "【▸ 幕 2816　（17/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -520241,7 +520491,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2817　（18/22）"
+   "text": "【▸ 幕 2817　（18/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -521481,7 +521732,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2818　（19/22）"
+   "text": "【▸ 幕 2818　（19/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -523531,7 +523783,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2819　（20/22）"
+   "text": "【▸ 幕 2819　（20/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -524261,7 +524514,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2830　あや　（21/22）"
+   "text": "【▸ 幕 2830　あや　（21/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -525831,7 +526085,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2888　スクレボＥＮＤ　（22/22）"
+   "text": "【▸ 幕 2888　スクレボＥＮＤ　（22/22）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -526064,24 +526319,41 @@
    "text": "「機関名は…学園革命スクレボよ」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第十二部　附录　小游戏・系统提示・共用短幕」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第十二部　附录　小游戏・系统提示・共用短幕」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第十二部　附录　小游戏・系统提示・共用短幕"
+   "text": "第十二部　附录　小游戏・系统提示・共用短幕",
+   "anchor": "part-part_012"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 小游戏（棒球・地下迷宫・スクレボ对战）的播报与 error 文案，以及若干查不到入边的共用短幕。全部原样保留，不删字。"
+   "text": "【▸ 小游戏（棒球・地下迷宫・スクレボ对战）的播报与 error 文案，以及若干查不到入边的共用短幕。全部原样保留，不删字。】",
+   "anchor": "node-n_00093",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 附录 A　小游戏杂项"
+   "text": "【▸ 附录 A　小游戏杂项】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 2100　猫球梗（バッティング練習 7030 farcall 调起）　（1/57）"
+   "text": "【▸ 幕 2100　猫球梗（バッティング練習 7030 farcall 调起）　（1/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -526371,12 +526643,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 附录 B　スクレボ（学園革命）对战幕"
+   "text": "【▸ 附录 B　スクレボ（学園革命）对战幕】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6100　スクレボ对战　西園（8737 调起）　（2/57）"
+   "text": "【▸ 幕 6100　スクレボ对战　西園（8737 调起）　（2/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -526786,7 +527060,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6101　スクレボ对战　西園／謎の男（8737 调起）　（3/57）"
+   "text": "【▸ 幕 6101　スクレボ对战　西園／謎の男（8737 调起）　（3/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -528076,7 +528351,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 6102　スクレボ对战　マスクザ斉藤（8737 调起）　（4/57）"
+   "text": "【▸ 幕 6102　スクレボ对战　マスクザ斉藤（8737 调起）　（4/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -528456,7 +528732,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 7501　地下迷宫／スクレボ　角色配置 error　（5/57）"
+   "text": "【▸ 幕 7501　地下迷宫／スクレボ　角色配置 error　（5/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -528466,12 +528743,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 附录 C　棒球小游戏（野球）播报与系统文案"
+   "text": "【▸ 附录 C　棒球小游戏（野球）播报与系统文案】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 7921　棒球播报　（6/57）"
+   "text": "【▸ 幕 7921　棒球播报　（6/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -531606,7 +531885,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 7922　棒球播报　（7/57）"
+   "text": "【▸ 幕 7922　棒球播报　（7/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -531736,7 +532016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8030　棒球小游戏　比赛结果播报　（8/57）"
+   "text": "【▸ 幕 8030　棒球小游戏　比赛结果播报　（8/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -534731,7 +535012,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8050　棒球小游戏　error 文案　（9/57）"
+   "text": "【▸ 幕 8050　棒球小游戏　error 文案　（9/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -534756,7 +535038,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8052　棒球小游戏　error 文案　（10/57）"
+   "text": "【▸ 幕 8052　棒球小游戏　error 文案　（10/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -534766,7 +535049,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8060　棒球小游戏　摸彩/角色删除　（11/57）"
+   "text": "【▸ 幕 8060　棒球小游戏　摸彩/角色删除　（11/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -534876,7 +535160,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8110　棒球小游戏　采配选项　（12/57）"
+   "text": "【▸ 幕 8110　棒球小游戏　采配选项　（12/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -534901,7 +535186,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8220　棒球小游戏　打順播报　（13/57）"
+   "text": "【▸ 幕 8220　棒球小游戏　打順播报　（13/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -534966,7 +535252,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8250　棒球小游戏　铃的状态提示　（14/57）"
+   "text": "【▸ 幕 8250　棒球小游戏　铃的状态提示　（14/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -534976,7 +535263,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8512　棒球小游戏　称号授与 error　（15/57）"
+   "text": "【▸ 幕 8512　棒球小游戏　称号授与 error　（15/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -537636,7 +537924,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8513　棒球小游戏　ランキング error　（16/57）"
+   "text": "【▸ 幕 8513　棒球小游戏　ランキング error　（16/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -537666,7 +537955,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8517　棒球小游戏　持ち物 error　（17/57）"
+   "text": "【▸ 幕 8517　棒球小游戏　持ち物 error　（17/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -537696,7 +537986,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8580　棒球小游戏　战斗播报（攻击／胜利）　（18/57）"
+   "text": "【▸ 幕 8580　棒球小游戏　战斗播报（攻击／胜利）　（18/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -537716,7 +538007,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8590　棒球小游戏　道具一览（球种）　（19/57）"
+   "text": "【▸ 幕 8590　棒球小游戏　道具一览（球种）　（19/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -542371,7 +542663,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8591　棒球小游戏　指令名（はたく／斬る）　（20/57）"
+   "text": "【▸ 幕 8591　棒球小游戏　指令名（はたく／斬る）　（20/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -542386,7 +542679,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8600　棒球小游戏　战斗播报（伤害／しゅこしゅこ）　（21/57）"
+   "text": "【▸ 幕 8600　棒球小游戏　战斗播报（伤害／しゅこしゅこ）　（21/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -542511,7 +542805,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8601　棒球小游戏　沙耶援护射击播报　（22/57）"
+   "text": "【▸ 幕 8601　棒球小游戏　沙耶援护射击播报　（22/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -542521,7 +542816,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8610　棒球小游戏　道具一览（消耗品）　（23/57）"
+   "text": "【▸ 幕 8610　棒球小游戏　道具一览（消耗品）　（23/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -544421,7 +544717,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8620　棒球小游戏　状态升降播报　（24/57）"
+   "text": "【▸ 幕 8620　棒球小游戏　状态升降播报　（24/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -544441,7 +544738,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8640　棒球小游戏　野次馬投掷播报　（25/57）"
+   "text": "【▸ 幕 8640　棒球小游戏　野次馬投掷播报　（25/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -544451,7 +544749,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8671　地下迷宫　敌角色名（謎の生命体）　（26/57）"
+   "text": "【▸ 幕 8671　地下迷宫　敌角色名（謎の生命体）　（26/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -544461,12 +544760,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 附录 D　地下迷宫与スクレボ系统文案"
+   "text": "【▸ 附录 D　地下迷宫与スクレボ系统文案】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8721　地下迷宫／スクレボ　持ち物界面　（27/57）"
+   "text": "【▸ 幕 8721　地下迷宫／スクレボ　持ち物界面　（27/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -544516,7 +544817,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8722　地下迷宫／スクレボ　条件分岐 error　（28/57）"
+   "text": "【▸ 幕 8722　地下迷宫／スクレボ　条件分岐 error　（28/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -544561,7 +544863,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8730　地下迷宫／スクレボ　探索地点名　（29/57）"
+   "text": "【▸ 幕 8730　地下迷宫／スクレボ　探索地点名　（29/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -544596,7 +544899,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8731　地下迷宫／スクレボ　校内探索　（30/57）"
+   "text": "【▸ 幕 8731　地下迷宫／スクレボ　校内探索　（30/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -544736,7 +545040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8733　スクレボ对战　铃的挑战（系统文本）　（31/57）"
+   "text": "【▸ 幕 8733　スクレボ对战　铃的挑战（系统文本）　（31/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -547836,7 +548141,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8734　スクレボ对战　称号　（32/57）"
+   "text": "【▸ 幕 8734　スクレボ对战　称号　（32/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -548141,7 +548447,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8735　スクレボ对战　交换　（33/57）"
+   "text": "【▸ 幕 8735　スクレボ对战　交换　（33/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -549231,7 +549538,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8736　スクレボ对战　恭介讲座　（34/57）"
+   "text": "【▸ 幕 8736　スクレボ对战　恭介讲座　（34/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -549281,7 +549589,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8737　スクレボ对战　覆面登场　（35/57）"
+   "text": "【▸ 幕 8737　スクレボ对战　覆面登场　（35/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -549306,7 +549615,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8750　スクレボ对战　謙吾战　（36/57）"
+   "text": "【▸ 幕 8750　スクレボ对战　謙吾战　（36/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -549461,7 +549771,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8751　スクレボ对战　鈴战　（37/57）"
+   "text": "【▸ 幕 8751　スクレボ对战　鈴战　（37/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -549556,7 +549867,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8753　スクレボ对战　猫使役战　（38/57）"
+   "text": "【▸ 幕 8753　スクレボ对战　猫使役战　（38/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -549776,7 +550088,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8755　スクレボ对战　真人战　（39/57）"
+   "text": "【▸ 幕 8755　スクレボ对战　真人战　（39/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550066,7 +550379,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8756　スクレボ对战　error 文案　（40/57）"
+   "text": "【▸ 幕 8756　スクレボ对战　error 文案　（40/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550081,7 +550395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8758　スクレボ对战　称号对话　（41/57）"
+   "text": "【▸ 幕 8758　スクレボ对战　称号对话　（41/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550281,7 +550596,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 8761　地下迷宫　道具取得播报　（42/57）"
+   "text": "【▸ 幕 8761　地下迷宫　道具取得播报　（42/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550296,7 +550612,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9010　启动时 Disc2 提示　（43/57）"
+   "text": "【▸ 幕 9010　启动时 Disc2 提示　（43/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550306,12 +550623,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 附录 E　系统播报与 error 文案"
+   "text": "【▸ 附录 E　系统播报与 error 文案】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9050　系统　弹出框 error　（44/57）"
+   "text": "【▸ 幕 9050　系统　弹出框 error　（44/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550331,7 +550650,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9071　系统　学生群聊（518 farcall 调起）　（45/57）"
+   "text": "【▸ 幕 9071　系统　学生群聊（518 farcall 调起）　（45/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -550926,7 +551246,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9103　地下迷宫　背景计算 error　（46/57）"
+   "text": "【▸ 幕 9103　地下迷宫　背景计算 error　（46/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550936,7 +551257,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9104　地下迷宫　地图描画 error　（47/57）"
+   "text": "【▸ 幕 9104　地下迷宫　地图描画 error　（47/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550951,7 +551273,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9105　地下迷宫　背景表示 error　（48/57）"
+   "text": "【▸ 幕 9105　地下迷宫　背景表示 error　（48/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550961,7 +551284,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9110　调试指令　（49/57）"
+   "text": "【▸ 幕 9110　调试指令　（49/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550986,7 +551310,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9113　沙耶线　事件台词　（50/57）"
+   "text": "【▸ 幕 9113　沙耶线　事件台词　（50/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -550996,7 +551321,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9202　地下迷宫　敌角色初始化 error　（51/57）"
+   "text": "【▸ 幕 9202　地下迷宫　敌角色初始化 error　（51/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -551006,7 +551332,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9230　地下迷宫　方向/配置 error　（52/57）"
+   "text": "【▸ 幕 9230　地下迷宫　方向/配置 error　（52/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -551021,7 +551348,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9241　地下迷宫　配置 error　（53/57）"
+   "text": "【▸ 幕 9241　地下迷宫　配置 error　（53/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -551031,7 +551359,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9510　地下迷宫　通过时 error　（54/57）"
+   "text": "【▸ 幕 9510　地下迷宫　通过时 error　（54/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -551051,7 +551380,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9517　シーン鑑賞　地下迷宫　胜负判定　（55/57）"
+   "text": "【▸ 幕 9517　シーン鑑賞　地下迷宫　胜负判定　（55/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -551066,7 +551396,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9600　系统　宏错误播报　（56/57）"
+   "text": "【▸ 幕 9600　系统　宏错误播报　（56/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -551076,7 +551407,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕 9700　系统　闲聊（机会があったら…）　（57/57）"
+   "text": "【▸ 幕 9700　系统　闲聊（机会があったら…）　（57/57）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -551087,8 +551419,3909 @@
    "kind": "narration",
    "speaker": "",
    "text": "機会があったら今度何かしてみよう。"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：FGAB01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgab01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGAB01.jpg",
+   "asset_id": "FGAB01",
+   "group_id": "fgab01",
+   "caption": "FGAB01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：FGAB02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgab02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGAB02.jpg",
+   "asset_id": "FGAB02",
+   "group_id": "fgab02",
+   "caption": "FGAB02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：FGAB03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgab03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGAB03.jpg",
+   "asset_id": "FGAB03",
+   "group_id": "fgab03",
+   "caption": "FGAB03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：FGAB04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgab04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGAB04.jpg",
+   "asset_id": "FGAB04",
+   "group_id": "fgab04",
+   "caption": "FGAB04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：FGAB05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgab05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGAB05.jpg",
+   "asset_id": "FGAB05",
+   "group_id": "fgab05",
+   "caption": "FGAB05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：FGAB06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgab06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGAB06.jpg",
+   "asset_id": "FGAB06",
+   "group_id": "fgab06",
+   "caption": "FGAB06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：FGAB07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgab07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGAB07.jpg",
+   "asset_id": "FGAB07",
+   "group_id": "fgab07",
+   "caption": "FGAB07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：FGHR01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR01A.jpg",
+   "asset_id": "FGHR01A",
+   "group_id": "fghr01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR01B.jpg",
+   "asset_id": "FGHR01B",
+   "group_id": "fghr01",
+   "caption": "差分 2/2：FGHR01B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：FGHR02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR02A.jpg",
+   "asset_id": "FGHR02A",
+   "group_id": "fghr02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR02B.jpg",
+   "asset_id": "FGHR02B",
+   "group_id": "fghr02",
+   "caption": "差分 2/2：FGHR02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：FGHR03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR03A.jpg",
+   "asset_id": "FGHR03A",
+   "group_id": "fghr03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR03B.jpg",
+   "asset_id": "FGHR03B",
+   "group_id": "fghr03",
+   "caption": "差分 2/2：FGHR03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：FGHR04A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR04A.jpg",
+   "asset_id": "FGHR04A",
+   "group_id": "fghr04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR04B.jpg",
+   "asset_id": "FGHR04B",
+   "group_id": "fghr04",
+   "caption": "差分 2/2：FGHR04B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：FGHR05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR05A.jpg",
+   "asset_id": "FGHR05A",
+   "group_id": "fghr05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR05B.jpg",
+   "asset_id": "FGHR05B",
+   "group_id": "fghr05",
+   "caption": "差分 2/2：FGHR05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：FGHR06A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR06A.jpg",
+   "asset_id": "FGHR06A",
+   "group_id": "fghr06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR06B.jpg",
+   "asset_id": "FGHR06B",
+   "group_id": "fghr06",
+   "caption": "差分 2/2：FGHR06B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：FGHR07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR07A.jpg",
+   "asset_id": "FGHR07A",
+   "group_id": "fghr07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR07B.jpg",
+   "asset_id": "FGHR07B",
+   "group_id": "fghr07",
+   "caption": "差分 2/2：FGHR07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：FGHR08A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR08A.jpg",
+   "asset_id": "FGHR08A",
+   "group_id": "fghr08",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR08B.jpg",
+   "asset_id": "FGHR08B",
+   "group_id": "fghr08",
+   "caption": "差分 2/2：FGHR08B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：FGHR09A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR09A.jpg",
+   "asset_id": "FGHR09A",
+   "group_id": "fghr09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR09B.jpg",
+   "asset_id": "FGHR09B",
+   "group_id": "fghr09",
+   "caption": "差分 2/2：FGHR09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：FGHR10A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR10A.jpg",
+   "asset_id": "FGHR10A",
+   "group_id": "fghr10",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR10B.jpg",
+   "asset_id": "FGHR10B",
+   "group_id": "fghr10",
+   "caption": "差分 2/2：FGHR10B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：FGHR11A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR11A.jpg",
+   "asset_id": "FGHR11A",
+   "group_id": "fghr11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR11B.jpg",
+   "asset_id": "FGHR11B",
+   "group_id": "fghr11",
+   "caption": "差分 2/2：FGHR11B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：FGHR12A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR12A.jpg",
+   "asset_id": "FGHR12A",
+   "group_id": "fghr12",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR12B.jpg",
+   "asset_id": "FGHR12B",
+   "group_id": "fghr12",
+   "caption": "差分 2/2：FGHR12B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：FGHR13A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR13A.jpg",
+   "asset_id": "FGHR13A",
+   "group_id": "fghr13",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR13B.jpg",
+   "asset_id": "FGHR13B",
+   "group_id": "fghr13",
+   "caption": "差分 2/2：FGHR13B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：FGHR14A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fghr14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR14A.jpg",
+   "asset_id": "FGHR14A",
+   "group_id": "fghr14",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGHR14B.jpg",
+   "asset_id": "FGHR14B",
+   "group_id": "fghr14",
+   "caption": "差分 2/2：FGHR14B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：FGKD01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD01A.jpg",
+   "asset_id": "FGKD01A",
+   "group_id": "fgkd01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD01B.jpg",
+   "asset_id": "FGKD01B",
+   "group_id": "fgkd01",
+   "caption": "差分 2/2：FGKD01B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：FGKD02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD02A.jpg",
+   "asset_id": "FGKD02A",
+   "group_id": "fgkd02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD02B.jpg",
+   "asset_id": "FGKD02B",
+   "group_id": "fgkd02",
+   "caption": "差分 2/2：FGKD02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：FGKD03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD03A.jpg",
+   "asset_id": "FGKD03A",
+   "group_id": "fgkd03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD03B.jpg",
+   "asset_id": "FGKD03B",
+   "group_id": "fgkd03",
+   "caption": "差分 2/2：FGKD03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：FGKD04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD04.jpg",
+   "asset_id": "FGKD04",
+   "group_id": "fgkd04",
+   "caption": "FGKD04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：FGKD05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD05A.jpg",
+   "asset_id": "FGKD05A",
+   "group_id": "fgkd05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD05B.jpg",
+   "asset_id": "FGKD05B",
+   "group_id": "fgkd05",
+   "caption": "差分 2/2：FGKD05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：FGKD06A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD06A.jpg",
+   "asset_id": "FGKD06A",
+   "group_id": "fgkd06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD06B.jpg",
+   "asset_id": "FGKD06B",
+   "group_id": "fgkd06",
+   "caption": "差分 2/2：FGKD06B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：FGKD07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD07A.jpg",
+   "asset_id": "FGKD07A",
+   "group_id": "fgkd07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD07B.jpg",
+   "asset_id": "FGKD07B",
+   "group_id": "fgkd07",
+   "caption": "差分 2/2：FGKD07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：FGKD08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD08.jpg",
+   "asset_id": "FGKD08",
+   "group_id": "fgkd08",
+   "caption": "FGKD08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：FGKD09A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD09A.jpg",
+   "asset_id": "FGKD09A",
+   "group_id": "fgkd09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD09B.jpg",
+   "asset_id": "FGKD09B",
+   "group_id": "fgkd09",
+   "caption": "差分 2/2：FGKD09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：FGKD10A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD10A.jpg",
+   "asset_id": "FGKD10A",
+   "group_id": "fgkd10",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD10B.jpg",
+   "asset_id": "FGKD10B",
+   "group_id": "fgkd10",
+   "caption": "差分 2/2：FGKD10B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：FGKD11A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD11A.jpg",
+   "asset_id": "FGKD11A",
+   "group_id": "fgkd11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD11B.jpg",
+   "asset_id": "FGKD11B",
+   "group_id": "fgkd11",
+   "caption": "差分 2/2：FGKD11B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：FGKD12A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD12A.jpg",
+   "asset_id": "FGKD12A",
+   "group_id": "fgkd12",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD12B.jpg",
+   "asset_id": "FGKD12B",
+   "group_id": "fgkd12",
+   "caption": "差分 2/2：FGKD12B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：FGKD13A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD13A.jpg",
+   "asset_id": "FGKD13A",
+   "group_id": "fgkd13",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD13B.jpg",
+   "asset_id": "FGKD13B",
+   "group_id": "fgkd13",
+   "caption": "差分 2/2：FGKD13B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：FGKD14A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkd14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD14A.jpg",
+   "asset_id": "FGKD14A",
+   "group_id": "fgkd14",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKD14B.jpg",
+   "asset_id": "FGKD14B",
+   "group_id": "fgkd14",
+   "caption": "差分 2/2：FGKD14B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：FGKG01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkg01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKG01.jpg",
+   "asset_id": "FGKG01",
+   "group_id": "fgkg01",
+   "caption": "FGKG01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：FGKG02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkg02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKG02.jpg",
+   "asset_id": "FGKG02",
+   "group_id": "fgkg02",
+   "caption": "FGKG02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：FGKG03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkg03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKG03A.jpg",
+   "asset_id": "FGKG03A",
+   "group_id": "fgkg03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKG03B.jpg",
+   "asset_id": "FGKG03B",
+   "group_id": "fgkg03",
+   "caption": "差分 2/2：FGKG03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：FGKG04A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkg04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKG04A.jpg",
+   "asset_id": "FGKG04A",
+   "group_id": "fgkg04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKG04B.jpg",
+   "asset_id": "FGKG04B",
+   "group_id": "fgkg04",
+   "caption": "差分 2/2：FGKG04B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：FGKM01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM01A.jpg",
+   "asset_id": "FGKM01A",
+   "group_id": "fgkm01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM01AH.jpg",
+   "asset_id": "FGKM01AH",
+   "group_id": "fgkm01",
+   "caption": "差分 2/2：FGKM01AH"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：FGKM02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM02A.jpg",
+   "asset_id": "FGKM02A",
+   "group_id": "fgkm02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM02B.jpg",
+   "asset_id": "FGKM02B",
+   "group_id": "fgkm02",
+   "caption": "差分 2/2：FGKM02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：FGKM03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM03A.jpg",
+   "asset_id": "FGKM03A",
+   "group_id": "fgkm03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM03B.jpg",
+   "asset_id": "FGKM03B",
+   "group_id": "fgkm03",
+   "caption": "差分 2/2：FGKM03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：FGKM04A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM04A.jpg",
+   "asset_id": "FGKM04A",
+   "group_id": "fgkm04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM04B.jpg",
+   "asset_id": "FGKM04B",
+   "group_id": "fgkm04",
+   "caption": "差分 2/2：FGKM04B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：FGKM05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM05.jpg",
+   "asset_id": "FGKM05",
+   "group_id": "fgkm05",
+   "caption": "FGKM05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：FGKM06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM06.jpg",
+   "asset_id": "FGKM06",
+   "group_id": "fgkm06",
+   "caption": "FGKM06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：FGKM07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM07A.jpg",
+   "asset_id": "FGKM07A",
+   "group_id": "fgkm07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM07B.jpg",
+   "asset_id": "FGKM07B",
+   "group_id": "fgkm07",
+   "caption": "差分 2/2：FGKM07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：FGKM08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM08.jpg",
+   "asset_id": "FGKM08",
+   "group_id": "fgkm08",
+   "caption": "FGKM08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：FGKM09A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM09A.jpg",
+   "asset_id": "FGKM09A",
+   "group_id": "fgkm09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM09B.jpg",
+   "asset_id": "FGKM09B",
+   "group_id": "fgkm09",
+   "caption": "差分 2/2：FGKM09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：FGKM10A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM10A.jpg",
+   "asset_id": "FGKM10A",
+   "group_id": "fgkm10",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM10B.jpg",
+   "asset_id": "FGKM10B",
+   "group_id": "fgkm10",
+   "caption": "差分 2/2：FGKM10B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：FGKM11A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM11A.jpg",
+   "asset_id": "FGKM11A",
+   "group_id": "fgkm11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM11B.jpg",
+   "asset_id": "FGKM11B",
+   "group_id": "fgkm11",
+   "caption": "差分 2/2：FGKM11B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：FGKM12A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM12A.jpg",
+   "asset_id": "FGKM12A",
+   "group_id": "fgkm12",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM12B.jpg",
+   "asset_id": "FGKM12B",
+   "group_id": "fgkm12",
+   "caption": "差分 2/2：FGKM12B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：FGKM13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM13.jpg",
+   "asset_id": "FGKM13",
+   "group_id": "fgkm13",
+   "caption": "FGKM13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：FGKM14A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM14A.jpg",
+   "asset_id": "FGKM14A",
+   "group_id": "fgkm14",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM14B.jpg",
+   "asset_id": "FGKM14B",
+   "group_id": "fgkm14",
+   "caption": "差分 2/2：FGKM14B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：FGKM15A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkm15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM15A.jpg",
+   "asset_id": "FGKM15A",
+   "group_id": "fgkm15",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKM15B.jpg",
+   "asset_id": "FGKM15B",
+   "group_id": "fgkm15",
+   "caption": "差分 2/2：FGKM15B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：FGKN01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkn01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN01A.jpg",
+   "asset_id": "FGKN01A",
+   "group_id": "fgkn01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN01B.jpg",
+   "asset_id": "FGKN01B",
+   "group_id": "fgkn01",
+   "caption": "差分 2/2：FGKN01B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：FGKN02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkn02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN02A.jpg",
+   "asset_id": "FGKN02A",
+   "group_id": "fgkn02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN02B.jpg",
+   "asset_id": "FGKN02B",
+   "group_id": "fgkn02",
+   "caption": "差分 2/2：FGKN02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：FGKN03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkn03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN03A.jpg",
+   "asset_id": "FGKN03A",
+   "group_id": "fgkn03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN03B.jpg",
+   "asset_id": "FGKN03B",
+   "group_id": "fgkn03",
+   "caption": "差分 2/2：FGKN03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：FGKN04B（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkn04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN04B.jpg",
+   "asset_id": "FGKN04B",
+   "group_id": "fgkn04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN04C.jpg",
+   "asset_id": "FGKN04C",
+   "group_id": "fgkn04",
+   "caption": "差分 2/2：FGKN04C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：FGKN05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkn05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN05A.jpg",
+   "asset_id": "FGKN05A",
+   "group_id": "fgkn05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN05B.jpg",
+   "asset_id": "FGKN05B",
+   "group_id": "fgkn05",
+   "caption": "差分 2/2：FGKN05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：FGKN06A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkn06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN06A.jpg",
+   "asset_id": "FGKN06A",
+   "group_id": "fgkn06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN06B.jpg",
+   "asset_id": "FGKN06B",
+   "group_id": "fgkn06",
+   "caption": "差分 2/2：FGKN06B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：FGKN07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkn07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN07A.jpg",
+   "asset_id": "FGKN07A",
+   "group_id": "fgkn07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN07B.jpg",
+   "asset_id": "FGKN07B",
+   "group_id": "fgkn07",
+   "caption": "差分 2/2：FGKN07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：FGKN08A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgkn08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN08A.jpg",
+   "asset_id": "FGKN08A",
+   "group_id": "fgkn08",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKN08B.jpg",
+   "asset_id": "FGKN08B",
+   "group_id": "fgkn08",
+   "caption": "差分 2/2：FGKN08B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：FGKY01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY01A.jpg",
+   "asset_id": "FGKY01A",
+   "group_id": "fgky01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY01B.jpg",
+   "asset_id": "FGKY01B",
+   "group_id": "fgky01",
+   "caption": "差分 2/2：FGKY01B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：FGKY02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY02A.jpg",
+   "asset_id": "FGKY02A",
+   "group_id": "fgky02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY02B.jpg",
+   "asset_id": "FGKY02B",
+   "group_id": "fgky02",
+   "caption": "差分 2/2：FGKY02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：FGKY03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY03.jpg",
+   "asset_id": "FGKY03",
+   "group_id": "fgky03",
+   "caption": "FGKY03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：FGKY04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY04.jpg",
+   "asset_id": "FGKY04",
+   "group_id": "fgky04",
+   "caption": "FGKY04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：FGKY05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY05A.jpg",
+   "asset_id": "FGKY05A",
+   "group_id": "fgky05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY05B.jpg",
+   "asset_id": "FGKY05B",
+   "group_id": "fgky05",
+   "caption": "差分 2/2：FGKY05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：FGKY06A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY06A.jpg",
+   "asset_id": "FGKY06A",
+   "group_id": "fgky06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY06B.jpg",
+   "asset_id": "FGKY06B",
+   "group_id": "fgky06",
+   "caption": "差分 2/2：FGKY06B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：FGKY07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY07.jpg",
+   "asset_id": "FGKY07",
+   "group_id": "fgky07",
+   "caption": "FGKY07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：FGKY08A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY08A.jpg",
+   "asset_id": "FGKY08A",
+   "group_id": "fgky08",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY08B.jpg",
+   "asset_id": "FGKY08B",
+   "group_id": "fgky08",
+   "caption": "差分 2/2：FGKY08B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：FGKY09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgky09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGKY09.jpg",
+   "asset_id": "FGKY09",
+   "group_id": "fgky09",
+   "caption": "FGKY09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：FGMO01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO01A.jpg",
+   "asset_id": "FGMO01A",
+   "group_id": "fgmo01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO01B.jpg",
+   "asset_id": "FGMO01B",
+   "group_id": "fgmo01",
+   "caption": "差分 2/2：FGMO01B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：FGMO02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO02A.jpg",
+   "asset_id": "FGMO02A",
+   "group_id": "fgmo02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO02B.jpg",
+   "asset_id": "FGMO02B",
+   "group_id": "fgmo02",
+   "caption": "差分 2/2：FGMO02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：FGMO03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO03A.jpg",
+   "asset_id": "FGMO03A",
+   "group_id": "fgmo03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO03B.jpg",
+   "asset_id": "FGMO03B",
+   "group_id": "fgmo03",
+   "caption": "差分 2/2：FGMO03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：FGMO04A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO04A.jpg",
+   "asset_id": "FGMO04A",
+   "group_id": "fgmo04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO04B.jpg",
+   "asset_id": "FGMO04B",
+   "group_id": "fgmo04",
+   "caption": "差分 2/2：FGMO04B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：FGMO05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO05A.jpg",
+   "asset_id": "FGMO05A",
+   "group_id": "fgmo05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO05B.jpg",
+   "asset_id": "FGMO05B",
+   "group_id": "fgmo05",
+   "caption": "差分 2/2：FGMO05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：FGMO06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO06.jpg",
+   "asset_id": "FGMO06",
+   "group_id": "fgmo06",
+   "caption": "FGMO06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：FGMO07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO07A.jpg",
+   "asset_id": "FGMO07A",
+   "group_id": "fgmo07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO07B.jpg",
+   "asset_id": "FGMO07B",
+   "group_id": "fgmo07",
+   "caption": "差分 2/2：FGMO07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：FGMO08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO08.jpg",
+   "asset_id": "FGMO08",
+   "group_id": "fgmo08",
+   "caption": "FGMO08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：FGMO09A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO09A.jpg",
+   "asset_id": "FGMO09A",
+   "group_id": "fgmo09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO09B.jpg",
+   "asset_id": "FGMO09B",
+   "group_id": "fgmo09",
+   "caption": "差分 2/2：FGMO09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：FGMO10A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO10A.jpg",
+   "asset_id": "FGMO10A",
+   "group_id": "fgmo10",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO10B.jpg",
+   "asset_id": "FGMO10B",
+   "group_id": "fgmo10",
+   "caption": "差分 2/2：FGMO10B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：FGMO11A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO11A.jpg",
+   "asset_id": "FGMO11A",
+   "group_id": "fgmo11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO11B.jpg",
+   "asset_id": "FGMO11B",
+   "group_id": "fgmo11",
+   "caption": "差分 2/2：FGMO11B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：FGMO12A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO12A.jpg",
+   "asset_id": "FGMO12A",
+   "group_id": "fgmo12",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO12B.jpg",
+   "asset_id": "FGMO12B",
+   "group_id": "fgmo12",
+   "caption": "差分 2/2：FGMO12B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：FGMO13A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO13A.jpg",
+   "asset_id": "FGMO13A",
+   "group_id": "fgmo13",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO13B.jpg",
+   "asset_id": "FGMO13B",
+   "group_id": "fgmo13",
+   "caption": "差分 2/2：FGMO13B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：FGMO14A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmo14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO14A.jpg",
+   "asset_id": "FGMO14A",
+   "group_id": "fgmo14",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMO14B.jpg",
+   "asset_id": "FGMO14B",
+   "group_id": "fgmo14",
+   "caption": "差分 2/2：FGMO14B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：FGMS01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMS01.jpg",
+   "asset_id": "FGMS01",
+   "group_id": "fgms01",
+   "caption": "FGMS01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：FGMS02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMS02.jpg",
+   "asset_id": "FGMS02",
+   "group_id": "fgms02",
+   "caption": "FGMS02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：FGMS03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMS03.jpg",
+   "asset_id": "FGMS03",
+   "group_id": "fgms03",
+   "caption": "FGMS03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：FGMS04A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMS04A.jpg",
+   "asset_id": "FGMS04A",
+   "group_id": "fgms04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGMS04B.jpg",
+   "asset_id": "FGMS04B",
+   "group_id": "fgms04",
+   "caption": "差分 2/2：FGMS04B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：FGRN01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN01A.jpg",
+   "asset_id": "FGRN01A",
+   "group_id": "fgrn01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN01B.jpg",
+   "asset_id": "FGRN01B",
+   "group_id": "fgrn01",
+   "caption": "差分 2/2：FGRN01B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：FGRN02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN02.jpg",
+   "asset_id": "FGRN02",
+   "group_id": "fgrn02",
+   "caption": "FGRN02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：FGRN03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN03A.jpg",
+   "asset_id": "FGRN03A",
+   "group_id": "fgrn03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN03B.jpg",
+   "asset_id": "FGRN03B",
+   "group_id": "fgrn03",
+   "caption": "差分 2/2：FGRN03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 093：FGRN04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN04.jpg",
+   "asset_id": "FGRN04",
+   "group_id": "fgrn04",
+   "caption": "FGRN04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 094：FGRN05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN05A.jpg",
+   "asset_id": "FGRN05A",
+   "group_id": "fgrn05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN05B.jpg",
+   "asset_id": "FGRN05B",
+   "group_id": "fgrn05",
+   "caption": "差分 2/2：FGRN05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 095：FGRN06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN06.jpg",
+   "asset_id": "FGRN06",
+   "group_id": "fgrn06",
+   "caption": "FGRN06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 096：FGRN07A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN07A.jpg",
+   "asset_id": "FGRN07A",
+   "group_id": "fgrn07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN07B.jpg",
+   "asset_id": "FGRN07B",
+   "group_id": "fgrn07",
+   "caption": "差分 2/2：FGRN07B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 097：FGRN08A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN08A.jpg",
+   "asset_id": "FGRN08A",
+   "group_id": "fgrn08",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN08B.jpg",
+   "asset_id": "FGRN08B",
+   "group_id": "fgrn08",
+   "caption": "差分 2/2：FGRN08B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 098：FGRN09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN09.jpg",
+   "asset_id": "FGRN09",
+   "group_id": "fgrn09",
+   "caption": "FGRN09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 099：FGRN10A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN10A.jpg",
+   "asset_id": "FGRN10A",
+   "group_id": "fgrn10",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN10B.jpg",
+   "asset_id": "FGRN10B",
+   "group_id": "fgrn10",
+   "caption": "差分 2/2：FGRN10B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 100：FGRN11A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN11A.jpg",
+   "asset_id": "FGRN11A",
+   "group_id": "fgrn11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN11B.jpg",
+   "asset_id": "FGRN11B",
+   "group_id": "fgrn11",
+   "caption": "差分 2/2：FGRN11B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 101：FGRN12A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN12A.jpg",
+   "asset_id": "FGRN12A",
+   "group_id": "fgrn12",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN12B.jpg",
+   "asset_id": "FGRN12B",
+   "group_id": "fgrn12",
+   "caption": "差分 2/2：FGRN12B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 102：FGRN13A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN13A.jpg",
+   "asset_id": "FGRN13A",
+   "group_id": "fgrn13",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN13B.jpg",
+   "asset_id": "FGRN13B",
+   "group_id": "fgrn13",
+   "caption": "差分 2/2：FGRN13B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 103：FGRN14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN14.jpg",
+   "asset_id": "FGRN14",
+   "group_id": "fgrn14",
+   "caption": "FGRN14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 104：FGRN15A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrn15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN15A.jpg",
+   "asset_id": "FGRN15A",
+   "group_id": "fgrn15",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGRN15B.jpg",
+   "asset_id": "FGRN15B",
+   "group_id": "fgrn15",
+   "caption": "差分 2/2：FGRN15B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 105：FGSB01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsb01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSB01.jpg",
+   "asset_id": "FGSB01",
+   "group_id": "fgsb01",
+   "caption": "FGSB01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 106：FGSB02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsb02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSB02.jpg",
+   "asset_id": "FGSB02",
+   "group_id": "fgsb02",
+   "caption": "FGSB02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 107：FGSB03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsb03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSB03A.jpg",
+   "asset_id": "FGSB03A",
+   "group_id": "fgsb03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSB03B.jpg",
+   "asset_id": "FGSB03B",
+   "group_id": "fgsb03",
+   "caption": "差分 2/2：FGSB03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 108：FGSS01A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgss01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS01A.jpg",
+   "asset_id": "FGSS01A",
+   "group_id": "fgss01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS01B.jpg",
+   "asset_id": "FGSS01B",
+   "group_id": "fgss01",
+   "caption": "差分 2/2：FGSS01B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 109：FGSS02A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgss02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS02A.jpg",
+   "asset_id": "FGSS02A",
+   "group_id": "fgss02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS02B.jpg",
+   "asset_id": "FGSS02B",
+   "group_id": "fgss02",
+   "caption": "差分 2/2：FGSS02B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 110：FGSS03A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgss03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS03A.jpg",
+   "asset_id": "FGSS03A",
+   "group_id": "fgss03",
+   "caption": "FGSS03A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 111：FGSS04A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgss04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS04A.jpg",
+   "asset_id": "FGSS04A",
+   "group_id": "fgss04",
+   "caption": "FGSS04A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 112：FGSS05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgss05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS05.jpg",
+   "asset_id": "FGSS05",
+   "group_id": "fgss05",
+   "caption": "FGSS05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 113：FGSS06A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgss06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS06A.jpg",
+   "asset_id": "FGSS06A",
+   "group_id": "fgss06",
+   "caption": "FGSS06A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 114：FGSS07A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgss07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS07A.jpg",
+   "asset_id": "FGSS07A",
+   "group_id": "fgss07",
+   "caption": "FGSS07A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 115：FGSS08A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgss08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSS08A.jpg",
+   "asset_id": "FGSS08A",
+   "group_id": "fgss08",
+   "caption": "FGSS08A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 116：FGSY01A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY01A.jpg",
+   "asset_id": "FGSY01A",
+   "group_id": "fgsy01",
+   "caption": "FGSY01A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 117：FGSY02A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY02A.jpg",
+   "asset_id": "FGSY02A",
+   "group_id": "fgsy02",
+   "caption": "FGSY02A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 118：FGSY03A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY03A.jpg",
+   "asset_id": "FGSY03A",
+   "group_id": "fgsy03",
+   "caption": "FGSY03A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 119：FGSY04A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY04A.jpg",
+   "asset_id": "FGSY04A",
+   "group_id": "fgsy04",
+   "caption": "FGSY04A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 120：FGSY06A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY06A.jpg",
+   "asset_id": "FGSY06A",
+   "group_id": "fgsy06",
+   "caption": "FGSY06A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 14 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 121：FGSY07A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY07A.jpg",
+   "asset_id": "FGSY07A",
+   "group_id": "fgsy07",
+   "caption": "FGSY07A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 122：FGSY08A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY08A.jpg",
+   "asset_id": "FGSY08A",
+   "group_id": "fgsy08",
+   "caption": "FGSY08A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 123：FGSY09B】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY09B.jpg",
+   "asset_id": "FGSY09B",
+   "group_id": "fgsy09",
+   "caption": "FGSY09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 124：FGSY10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY10.jpg",
+   "asset_id": "FGSY10",
+   "group_id": "fgsy10",
+   "caption": "FGSY10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 125：FGSY11A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY11A.jpg",
+   "asset_id": "FGSY11A",
+   "group_id": "fgsy11",
+   "caption": "FGSY11A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 126：FGSY12A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY12A.jpg",
+   "asset_id": "FGSY12A",
+   "group_id": "fgsy12",
+   "caption": "FGSY12A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 127：FGSY13a】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgsy13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGSY13a.jpg",
+   "asset_id": "FGSY13a",
+   "group_id": "fgsy13",
+   "caption": "FGSY13a"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 128：FGYK01A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK01A.jpg",
+   "asset_id": "FGYK01A",
+   "group_id": "fgyk01",
+   "caption": "FGYK01A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 129：FGYK02A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK02A.jpg",
+   "asset_id": "FGYK02A",
+   "group_id": "fgyk02",
+   "caption": "FGYK02A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 130：FGYK03A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK03A.jpg",
+   "asset_id": "FGYK03A",
+   "group_id": "fgyk03",
+   "caption": "FGYK03A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 131：FGYK04A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK04A.jpg",
+   "asset_id": "FGYK04A",
+   "group_id": "fgyk04",
+   "caption": "FGYK04A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 132：FGYK05A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK05A.jpg",
+   "asset_id": "FGYK05A",
+   "group_id": "fgyk05",
+   "caption": "FGYK05A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 133：FGYK06A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK06A.jpg",
+   "asset_id": "FGYK06A",
+   "group_id": "fgyk06",
+   "caption": "FGYK06A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 134：FGYK07A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK07A.jpg",
+   "asset_id": "FGYK07A",
+   "group_id": "fgyk07",
+   "caption": "FGYK07A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 135：FGYK08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK08.jpg",
+   "asset_id": "FGYK08",
+   "group_id": "fgyk08",
+   "caption": "FGYK08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 15 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 136：FGYK09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK09.jpg",
+   "asset_id": "FGYK09",
+   "group_id": "fgyk09",
+   "caption": "FGYK09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 137：FGYK10A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK10A.jpg",
+   "asset_id": "FGYK10A",
+   "group_id": "fgyk10",
+   "caption": "FGYK10A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 138：FGYK11A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK11A.jpg",
+   "asset_id": "FGYK11A",
+   "group_id": "fgyk11",
+   "caption": "FGYK11A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 139：FGYK12A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK12A.jpg",
+   "asset_id": "FGYK12A",
+   "group_id": "fgyk12",
+   "caption": "FGYK12A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 140：FGYK13A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK13A.jpg",
+   "asset_id": "FGYK13A",
+   "group_id": "fgyk13",
+   "caption": "FGYK13A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 141：FGYK14A】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgyk14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/078-Little Busters/FGYK14A.jpg",
+   "asset_id": "FGYK14A",
+   "group_id": "fgyk14",
+   "caption": "FGYK14A"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "リトルバスターズ！EX（樹状合訂）"
+ "title": "リトルバスターズ！EX（樹状合訂）",
+ "cover": "data/cg_assets/078-Little Busters/cover.jpg"
 }

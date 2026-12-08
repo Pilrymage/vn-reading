@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "序章　永遠の世界（SEEN1999）"
+   "text": "序章　永遠の世界（SEEN1999）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1999 · 永遠の世界"
+   "text": "【SEEN1999 · 永遠の世界】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2699,14 +2702,29 @@
    "text": "…オレは。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第一部　共通線　11月30日〜1月3日」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第一部　共通線　11月30日〜1月3日」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　共通線　11月30日〜1月3日"
+   "text": "第一部　共通線　11月30日〜1月3日",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1000 · １１月３０日"
+   "text": "【SEEN1000 · １１月３０日】",
+   "anchor": "node-n_00002",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5761,7 +5779,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1010 · １２月１日"
+   "text": "【SEEN1010 · １２月１日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7721,7 +7740,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1020 · １２月２日"
+   "text": "【SEEN1020 · １２月２日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10091,7 +10111,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1030 · １２月３日"
+   "text": "【SEEN1030 · １２月３日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -14641,7 +14662,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1040 · １２月４日"
+   "text": "【SEEN1040 · １２月４日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17836,7 +17858,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1050 · １２月５日"
+   "text": "【SEEN1050 · １２月５日】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19696,7 +19719,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1070 · １２月７日"
+   "text": "【SEEN1070 · １２月７日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23101,7 +23125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1080 · １２月８日"
+   "text": "【SEEN1080 · １２月８日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -25096,7 +25121,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1090 · １２月９日"
+   "text": "【SEEN1090 · １２月９日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -28961,7 +28987,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1100 · １２月１０日"
+   "text": "【SEEN1100 · １２月１０日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33111,7 +33138,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1101"
+   "text": "【SEEN1101】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33936,7 +33964,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1110 · １２月１１日"
+   "text": "【SEEN1110 · １２月１１日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36371,7 +36400,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1140 · １２月１４日"
+   "text": "【SEEN1140 · １２月１４日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37736,7 +37766,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1150 · １２月１５日"
+   "text": "【SEEN1150 · １２月１５日】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -38861,7 +38892,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1160 · １２月１６日"
+   "text": "【SEEN1160 · １２月１６日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40136,7 +40168,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1170 · １２月１７日"
+   "text": "【SEEN1170 · １２月１７日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40881,7 +40914,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1180 · １２月１８日"
+   "text": "【SEEN1180 · １２月１８日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -42411,7 +42445,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1190 · １２月１９日"
+   "text": "【SEEN1190 · １２月１９日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44466,7 +44501,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1220 · １２月２２日"
+   "text": "【SEEN1220 · １２月２２日】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -44776,7 +44812,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1240 · １２月２４日"
+   "text": "【SEEN1240 · １２月２４日】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -44981,7 +45018,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN1250 · １月３日"
+   "text": "【SEEN1250 · １月３日】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45124,14 +45162,29 @@
    "text": "ぼくはそれを知っていたんだ。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　上月澪線」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　上月澪線」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　上月澪線"
+   "text": "第二部　上月澪線",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN2000 · ２月２５日 · 上月澪線"
+   "text": "【SEEN2000 · ２月２５日 · 上月澪線】",
+   "anchor": "node-n_00023",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -45886,7 +45939,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN2001 · ３月３日 · 上月澪線"
+   "text": "【SEEN2001 · ３月３日 · 上月澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46286,7 +46340,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN2210 · １２月２１日 · 上月澪線"
+   "text": "【SEEN2210 · １２月２１日 · 上月澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47776,7 +47831,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN2211 · １２月２１日 · 上月澪線"
+   "text": "【SEEN2211 · １２月２１日 · 上月澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49266,7 +49322,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN2220 · １２月２２日 · 上月澪線"
+   "text": "【SEEN2220 · １２月２２日 · 上月澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49521,7 +49578,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN2240 · １２月２４日 · 上月澪線"
+   "text": "【SEEN2240 · １２月２４日 · 上月澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49866,7 +49924,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN2250 · １月６日 · 上月澪線"
+   "text": "【SEEN2250 · １月６日 · 上月澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54456,7 +54515,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN2260 · ２月２４日 · 上月澪線"
+   "text": "【SEEN2260 · ２月２４日 · 上月澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58679,14 +58739,29 @@
    "text": "『背中、あったかいの』"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　椎名繭線　12月21日〜1月3日」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　椎名繭線　12月21日〜1月3日」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　椎名繭線　12月21日〜1月3日"
+   "text": "第三部　椎名繭線　12月21日〜1月3日",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3211 · １２月２１日 · 椎名繭線"
+   "text": "【SEEN3211 · １２月２１日 · 椎名繭線】",
+   "anchor": "node-n_00031",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -59896,7 +59971,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3221 · １２月２２日 · 椎名繭線"
+   "text": "【SEEN3221 · １２月２２日 · 椎名繭線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -60651,7 +60727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3241 · １２月２４日 · 椎名繭線"
+   "text": "【SEEN3241 · １２月２４日 · 椎名繭線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -62366,7 +62443,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3251 · １月３日 · 椎名繭線"
+   "text": "【SEEN3251 · １月３日 · 椎名繭線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65849,14 +65927,29 @@
    "text": "ずっとみまもってくれるひと。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　長森瑞佳線　12月21日〜1月3日」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　長森瑞佳線　12月21日〜1月3日」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　長森瑞佳線　12月21日〜1月3日"
+   "text": "第四部　長森瑞佳線　12月21日〜1月3日",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3212 · １２月２１日 · 長森瑞佳線"
+   "text": "【SEEN3212 · １２月２１日 · 長森瑞佳線】",
+   "anchor": "node-n_00035",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67061,7 +67154,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3222 · １２月２２日 · 長森瑞佳線"
+   "text": "【SEEN3222 · １２月２２日 · 長森瑞佳線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -68296,7 +68390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3242 · １２月２４日 · 長森瑞佳線"
+   "text": "【SEEN3242 · １２月２４日 · 長森瑞佳線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69276,7 +69371,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3259 · １月３日 · 長森瑞佳線"
+   "text": "【SEEN3259 · １月３日 · 長森瑞佳線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74766,7 +74862,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3262 · 長森瑞佳線"
+   "text": "【SEEN3262 · 長森瑞佳線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -77149,14 +77246,29 @@
    "text": "「うん…いいよっ」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　川名みさき線　12月22日〜3月4日」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　川名みさき線　12月22日〜3月4日」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　川名みさき線　12月22日〜3月4日"
+   "text": "第五部　川名みさき線　12月22日〜3月4日",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3220 · １２月２２日 · 川名みさき線"
+   "text": "【SEEN3220 · １２月２２日 · 川名みさき線】",
+   "anchor": "node-n_00040",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77726,7 +77838,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3240 · １２月２４日 · 川名みさき線"
+   "text": "【SEEN3240 · １２月２４日 · 川名みさき線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -79946,7 +80059,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3250 · １月１日 · 川名みさき線"
+   "text": "【SEEN3250 · １月１日 · 川名みさき線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83511,7 +83625,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3260 · ２月１７日 · 川名みさき線"
+   "text": "【SEEN3260 · ２月１７日 · 川名みさき線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -85056,7 +85171,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3270 · ２月２４日 · 川名みさき線"
+   "text": "【SEEN3270 · ２月２４日 · 川名みさき線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88651,7 +88767,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN3280 · ３月４日 · 川名みさき線"
+   "text": "【SEEN3280 · ３月４日 · 川名みさき線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -93094,14 +93211,29 @@
    "text": "「浩平君、卒業おめでとう」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　七瀬留美線　12月14日〜3月22日」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　七瀬留美線　12月14日〜3月22日」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　七瀬留美線　12月14日〜3月22日"
+   "text": "第六部　七瀬留美線　12月14日〜3月22日",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4140 · １２月１４日 · 七瀬留美線"
+   "text": "【SEEN4140 · １２月１４日 · 七瀬留美線】",
+   "anchor": "node-n_00046",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -94246,7 +94378,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4150 · １２月１５日 · 七瀬留美線"
+   "text": "【SEEN4150 · １２月１５日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -94921,7 +95054,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4160 · １２月１６日 · 七瀬留美線"
+   "text": "【SEEN4160 · １２月１６日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96126,7 +96260,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4170 · １２月１７日 · 七瀬留美線"
+   "text": "【SEEN4170 · １２月１７日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96571,7 +96706,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4180 · １２月１８日 · 七瀬留美線"
+   "text": "【SEEN4180 · １２月１８日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97211,7 +97347,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4190 · １２月１９日 · 七瀬留美線"
+   "text": "【SEEN4190 · １２月１９日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98101,7 +98238,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4210 · １２月２１日 · 七瀬留美線"
+   "text": "【SEEN4210 · １２月２１日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -98596,7 +98734,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4220 · １２月２２日 · 七瀬留美線"
+   "text": "【SEEN4220 · １２月２２日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -99731,7 +99870,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4240 · １２月２４日 · 七瀬留美線"
+   "text": "【SEEN4240 · １２月２４日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -101126,7 +101266,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4250 · １月３日 · 七瀬留美線"
+   "text": "【SEEN4250 · １月３日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105041,7 +105182,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN4260 · ３月２２日 · 七瀬留美線"
+   "text": "【SEEN4260 · ３月２２日 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107986,7 +108128,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7146 · 七瀬留美線"
+   "text": "【SEEN7146 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108291,7 +108434,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7147 · 七瀬留美線"
+   "text": "【SEEN7147 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108401,7 +108545,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7156 · 七瀬留美線"
+   "text": "【SEEN7156 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108921,7 +109066,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7157 · 七瀬留美線"
+   "text": "【SEEN7157 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108981,7 +109127,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7158 · 七瀬留美線"
+   "text": "【SEEN7158 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109211,7 +109358,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7171 · 七瀬留美線"
+   "text": "【SEEN7171 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109306,7 +109454,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7266 · 七瀬留美線"
+   "text": "【SEEN7266 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109376,7 +109525,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7500 · 七瀬留美線"
+   "text": "【SEEN7500 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110636,7 +110786,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN7501 · 七瀬留美線"
+   "text": "【SEEN7501 · 七瀬留美線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110829,14 +110980,29 @@
    "text": "「そうだな」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　里村茜線　12月16日〜3月1日」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　里村茜線　12月16日〜3月1日」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　里村茜線　12月16日〜3月1日"
+   "text": "第七部　里村茜線　12月16日〜3月1日",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8001 · 里村茜線"
+   "text": "【SEEN8001 · 里村茜線】",
+   "anchor": "node-n_00066",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111076,7 +111242,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8002 · 里村茜線"
+   "text": "【SEEN8002 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -111491,7 +111658,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8003 · 里村茜線"
+   "text": "【SEEN8003 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "choice",
@@ -113691,7 +113859,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8004 · 里村茜線"
+   "text": "【SEEN8004 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -116516,7 +116685,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8006 · 里村茜線"
+   "text": "【SEEN8006 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116576,7 +116746,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8007 · 里村茜線"
+   "text": "【SEEN8007 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116756,7 +116927,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8211 · １２月２１日 · 里村茜線"
+   "text": "【SEEN8211 · １２月２１日 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118051,7 +118223,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8220 · １２月２２日 · 里村茜線"
+   "text": "【SEEN8220 · １２月２２日 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118091,7 +118264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8221 · １２月２２日 · 里村茜線"
+   "text": "【SEEN8221 · １２月２２日 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118331,7 +118505,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8240 · １２月２４日 · 里村茜線"
+   "text": "【SEEN8240 · １２月２４日 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -121936,7 +122111,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8250 · １月５日 · 里村茜線"
+   "text": "【SEEN8250 · １月５日 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126626,7 +126802,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8260 · ３月１日 · 里村茜線"
+   "text": "【SEEN8260 · ３月１日 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -130976,7 +131153,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8270 · １２月１６日 · 里村茜線"
+   "text": "【SEEN8270 · １２月１６日 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -134076,7 +134254,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8271 · 里村茜線"
+   "text": "【SEEN8271 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134291,7 +134470,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8600 · 里村茜線"
+   "text": "【SEEN8600 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136171,7 +136351,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8700 · 里村茜線"
+   "text": "【SEEN8700 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136546,7 +136727,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN8821 · 里村茜線"
+   "text": "【SEEN8821 · 里村茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137449,14 +137631,29 @@
    "text": "その言葉と同時に、昼休み終了を知らせるチャイムが鳴った。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附　挿話（各線の日付イベント・5xxx／6xxx）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附　挿話（各線の日付イベント・5xxx／6xxx）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附　挿話（各線の日付イベント・5xxx／6xxx）"
+   "text": "附　挿話（各線の日付イベント・5xxx／6xxx）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5046 · 長森線"
+   "text": "【SEEN5046 · 長森線】",
+   "anchor": "node-n_00083",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137596,7 +137793,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5116 · 椎名線"
+   "text": "【SEEN5116 · 椎名線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137691,7 +137889,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5117 · 七瀬線"
+   "text": "【SEEN5117 · 七瀬線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -137851,7 +138050,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5141 · 七瀬線"
+   "text": "【SEEN5141 · 七瀬線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138061,7 +138261,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5151 · 長森線"
+   "text": "【SEEN5151 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138176,7 +138377,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5171 · 茜線"
+   "text": "【SEEN5171 · 茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -138591,7 +138793,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5191 · 長森線"
+   "text": "【SEEN5191 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139071,7 +139274,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5211 · 長森線"
+   "text": "【SEEN5211 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139511,7 +139715,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5221 · 共通線"
+   "text": "【SEEN5221 · 共通線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139651,7 +139856,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5222 · 茜線"
+   "text": "【SEEN5222 · 茜線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -139931,7 +140137,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5226 · 長森線"
+   "text": "【SEEN5226 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140126,7 +140333,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5227 · 共通線"
+   "text": "【SEEN5227 · 共通線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140211,7 +140419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5241 · 長森線"
+   "text": "【SEEN5241 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140421,7 +140630,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5242 · 長森線"
+   "text": "【SEEN5242 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140581,7 +140791,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5243 · 長森線"
+   "text": "【SEEN5243 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140671,7 +140882,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5244 · 長森線"
+   "text": "【SEEN5244 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140756,7 +140968,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5246 · 長森線"
+   "text": "【SEEN5246 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140901,7 +141114,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5247 · 長森線"
+   "text": "【SEEN5247 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -140956,7 +141170,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5251 · 七瀬線"
+   "text": "【SEEN5251 · 七瀬線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141176,7 +141391,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5256 · 長森線"
+   "text": "【SEEN5256 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -141226,7 +141442,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5257 · 長森線"
+   "text": "【SEEN5257 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -141751,7 +141968,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5258 · 長森線"
+   "text": "【SEEN5258 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141851,7 +142069,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN5259 · 七瀬線"
+   "text": "【SEEN5259 · 七瀬線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -141906,7 +142125,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN6211 · 澪線"
+   "text": "【SEEN6211 · 澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142146,7 +142366,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN6212 · 澪線"
+   "text": "【SEEN6212 · 澪線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142666,7 +142887,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN6221 · みさき線"
+   "text": "【SEEN6221 · みさき線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143251,7 +143473,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN6311 · 七瀬線"
+   "text": "【SEEN6311 · 七瀬線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -143301,7 +143524,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN6501 · 長森線"
+   "text": "【SEEN6501 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -143601,7 +143825,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN6502 · 長森線"
+   "text": "【SEEN6502 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144311,7 +144536,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN6503 · 長森線"
+   "text": "【SEEN6503 · 長森線】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144636,7 +144862,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "SEEN6600 · 永遠線"
+   "text": "【SEEN6600 · 永遠線】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144797,8 +145024,2399 @@
    "kind": "narration",
    "speaker": "",
    "text": "それが、永遠のはじまり…。"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：FGAK01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK01.jpg",
+   "asset_id": "FGAK01",
+   "group_id": "fgak01",
+   "caption": "FGAK01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：FGAK02C（共 4 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK02C.jpg",
+   "asset_id": "FGAK02C",
+   "group_id": "fgak02",
+   "caption": "差分 1/4"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK02D.jpg",
+   "asset_id": "FGAK02D",
+   "group_id": "fgak02",
+   "caption": "差分 2/4：FGAK02D"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK02F.jpg",
+   "asset_id": "FGAK02F",
+   "group_id": "fgak02",
+   "caption": "差分 3/4：FGAK02F"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK02G.jpg",
+   "asset_id": "FGAK02G",
+   "group_id": "fgak02",
+   "caption": "差分 4/4：FGAK02G"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：FGAK03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK03.jpg",
+   "asset_id": "FGAK03",
+   "group_id": "fgak03",
+   "caption": "FGAK03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：FGAK04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK04.jpg",
+   "asset_id": "FGAK04",
+   "group_id": "fgak04",
+   "caption": "FGAK04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：FGAK05A（共 6 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK05A.jpg",
+   "asset_id": "FGAK05A",
+   "group_id": "fgak05",
+   "caption": "差分 1/6"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK05B.jpg",
+   "asset_id": "FGAK05B",
+   "group_id": "fgak05",
+   "caption": "差分 2/6：FGAK05B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK05C.jpg",
+   "asset_id": "FGAK05C",
+   "group_id": "fgak05",
+   "caption": "差分 3/6：FGAK05C"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK05D.jpg",
+   "asset_id": "FGAK05D",
+   "group_id": "fgak05",
+   "caption": "差分 4/6：FGAK05D"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK05E.jpg",
+   "asset_id": "FGAK05E",
+   "group_id": "fgak05",
+   "caption": "差分 5/6：FGAK05E"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK05F.jpg",
+   "asset_id": "FGAK05F",
+   "group_id": "fgak05",
+   "caption": "差分 6/6：FGAK05F"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：FGAK06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK06.jpg",
+   "asset_id": "FGAK06",
+   "group_id": "fgak06",
+   "caption": "FGAK06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：FGAK07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK07.jpg",
+   "asset_id": "FGAK07",
+   "group_id": "fgak07",
+   "caption": "FGAK07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：FGAK08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK08.jpg",
+   "asset_id": "FGAK08",
+   "group_id": "fgak08",
+   "caption": "FGAK08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：FGAK09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK09.jpg",
+   "asset_id": "FGAK09",
+   "group_id": "fgak09",
+   "caption": "FGAK09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：FGAK10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK10.jpg",
+   "asset_id": "FGAK10",
+   "group_id": "fgak10",
+   "caption": "FGAK10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：FGAK11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK11.jpg",
+   "asset_id": "FGAK11",
+   "group_id": "fgak11",
+   "caption": "FGAK11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：FGAK12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK12.jpg",
+   "asset_id": "FGAK12",
+   "group_id": "fgak12",
+   "caption": "FGAK12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：FGAK13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK13.jpg",
+   "asset_id": "FGAK13",
+   "group_id": "fgak13",
+   "caption": "FGAK13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：FGAK14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK14.jpg",
+   "asset_id": "FGAK14",
+   "group_id": "fgak14",
+   "caption": "FGAK14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：FGAK15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK15.jpg",
+   "asset_id": "FGAK15",
+   "group_id": "fgak15",
+   "caption": "FGAK15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：FGAK16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgak16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGAK16.jpg",
+   "asset_id": "FGAK16",
+   "group_id": "fgak16",
+   "caption": "FGAK16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：FGMI01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI01.jpg",
+   "asset_id": "FGMI01",
+   "group_id": "fgmi01",
+   "caption": "FGMI01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：FGMI02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI02.jpg",
+   "asset_id": "FGMI02",
+   "group_id": "fgmi02",
+   "caption": "FGMI02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：FGMI03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI03.jpg",
+   "asset_id": "FGMI03",
+   "group_id": "fgmi03",
+   "caption": "FGMI03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：FGMI04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI04.jpg",
+   "asset_id": "FGMI04",
+   "group_id": "fgmi04",
+   "caption": "FGMI04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：FGMI05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI05.jpg",
+   "asset_id": "FGMI05",
+   "group_id": "fgmi05",
+   "caption": "FGMI05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：FGMI06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI06.jpg",
+   "asset_id": "FGMI06",
+   "group_id": "fgmi06",
+   "caption": "FGMI06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：FGMI07A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI07A.jpg",
+   "asset_id": "FGMI07A",
+   "group_id": "fgmi07",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI07B.jpg",
+   "asset_id": "FGMI07B",
+   "group_id": "fgmi07",
+   "caption": "差分 2/3：FGMI07B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI07C.jpg",
+   "asset_id": "FGMI07C",
+   "group_id": "fgmi07",
+   "caption": "差分 3/3：FGMI07C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：FGMI08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI08.jpg",
+   "asset_id": "FGMI08",
+   "group_id": "fgmi08",
+   "caption": "FGMI08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：FGMI09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI09.jpg",
+   "asset_id": "FGMI09",
+   "group_id": "fgmi09",
+   "caption": "FGMI09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：FGMI10A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI10A.jpg",
+   "asset_id": "FGMI10A",
+   "group_id": "fgmi10",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI10B.jpg",
+   "asset_id": "FGMI10B",
+   "group_id": "fgmi10",
+   "caption": "差分 2/2：FGMI10B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：FGMI11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI11.jpg",
+   "asset_id": "FGMI11",
+   "group_id": "fgmi11",
+   "caption": "FGMI11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：FGMI12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI12.jpg",
+   "asset_id": "FGMI12",
+   "group_id": "fgmi12",
+   "caption": "FGMI12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：FGMI13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI13.jpg",
+   "asset_id": "FGMI13",
+   "group_id": "fgmi13",
+   "caption": "FGMI13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：FGMI14A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI14A.jpg",
+   "asset_id": "FGMI14A",
+   "group_id": "fgmi14",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI14B.jpg",
+   "asset_id": "FGMI14B",
+   "group_id": "fgmi14",
+   "caption": "差分 2/2：FGMI14B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：FGMI15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI15.jpg",
+   "asset_id": "FGMI15",
+   "group_id": "fgmi15",
+   "caption": "FGMI15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：FGMI16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmi16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMI16.jpg",
+   "asset_id": "FGMI16",
+   "group_id": "fgmi16",
+   "caption": "FGMI16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：FGMS01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS01.jpg",
+   "asset_id": "FGMS01",
+   "group_id": "fgms01",
+   "caption": "FGMS01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：FGMS02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS02.jpg",
+   "asset_id": "FGMS02",
+   "group_id": "fgms02",
+   "caption": "FGMS02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：FGMS03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS03.jpg",
+   "asset_id": "FGMS03",
+   "group_id": "fgms03",
+   "caption": "FGMS03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：FGMS04A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS04A.jpg",
+   "asset_id": "FGMS04A",
+   "group_id": "fgms04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS04B.jpg",
+   "asset_id": "FGMS04B",
+   "group_id": "fgms04",
+   "caption": "差分 2/2：FGMS04B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：FGMS05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS05A.jpg",
+   "asset_id": "FGMS05A",
+   "group_id": "fgms05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS05B.jpg",
+   "asset_id": "FGMS05B",
+   "group_id": "fgms05",
+   "caption": "差分 2/2：FGMS05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：FGMS06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS06.jpg",
+   "asset_id": "FGMS06",
+   "group_id": "fgms06",
+   "caption": "FGMS06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：FGMS07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS07.jpg",
+   "asset_id": "FGMS07",
+   "group_id": "fgms07",
+   "caption": "FGMS07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：FGMS08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS08.jpg",
+   "asset_id": "FGMS08",
+   "group_id": "fgms08",
+   "caption": "FGMS08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：FGMS09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS09.jpg",
+   "asset_id": "FGMS09",
+   "group_id": "fgms09",
+   "caption": "FGMS09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：FGMS10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS10.jpg",
+   "asset_id": "FGMS10",
+   "group_id": "fgms10",
+   "caption": "FGMS10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：FGMS11A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS11A.jpg",
+   "asset_id": "FGMS11A",
+   "group_id": "fgms11",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS11B.jpg",
+   "asset_id": "FGMS11B",
+   "group_id": "fgms11",
+   "caption": "差分 2/2：FGMS11B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：FGMS12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS12.jpg",
+   "asset_id": "FGMS12",
+   "group_id": "fgms12",
+   "caption": "FGMS12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：FGMS13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS13.jpg",
+   "asset_id": "FGMS13",
+   "group_id": "fgms13",
+   "caption": "FGMS13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：FGMS14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS14.jpg",
+   "asset_id": "FGMS14",
+   "group_id": "fgms14",
+   "caption": "FGMS14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：FGMS15A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS15A.jpg",
+   "asset_id": "FGMS15A",
+   "group_id": "fgms15",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS15B.jpg",
+   "asset_id": "FGMS15B",
+   "group_id": "fgms15",
+   "caption": "差分 2/2：FGMS15B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：FGMS16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS16.jpg",
+   "asset_id": "FGMS16",
+   "group_id": "fgms16",
+   "caption": "FGMS16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：FGMS17】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgms17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMS17.jpg",
+   "asset_id": "FGMS17",
+   "group_id": "fgms17",
+   "caption": "FGMS17"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：FGMY01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY01.jpg",
+   "asset_id": "FGMY01",
+   "group_id": "fgmy01",
+   "caption": "FGMY01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：FGMY03A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY03A.jpg",
+   "asset_id": "FGMY03A",
+   "group_id": "fgmy03",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY03B.jpg",
+   "asset_id": "FGMY03B",
+   "group_id": "fgmy03",
+   "caption": "差分 2/3：FGMY03B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY03C.jpg",
+   "asset_id": "FGMY03C",
+   "group_id": "fgmy03",
+   "caption": "差分 3/3：FGMY03C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：FGMY04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY04.jpg",
+   "asset_id": "FGMY04",
+   "group_id": "fgmy04",
+   "caption": "FGMY04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：FGMY05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY05.jpg",
+   "asset_id": "FGMY05",
+   "group_id": "fgmy05",
+   "caption": "FGMY05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：FGMY06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY06.jpg",
+   "asset_id": "FGMY06",
+   "group_id": "fgmy06",
+   "caption": "FGMY06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：FGMY07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY07.jpg",
+   "asset_id": "FGMY07",
+   "group_id": "fgmy07",
+   "caption": "FGMY07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：FGMY08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY08.jpg",
+   "asset_id": "FGMY08",
+   "group_id": "fgmy08",
+   "caption": "FGMY08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：FGMY09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY09.jpg",
+   "asset_id": "FGMY09",
+   "group_id": "fgmy09",
+   "caption": "FGMY09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：FGMY11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY11.jpg",
+   "asset_id": "FGMY11",
+   "group_id": "fgmy11",
+   "caption": "FGMY11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：FGMY12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY12.jpg",
+   "asset_id": "FGMY12",
+   "group_id": "fgmy12",
+   "caption": "FGMY12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：FGMY13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY13.jpg",
+   "asset_id": "FGMY13",
+   "group_id": "fgmy13",
+   "caption": "FGMY13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：FGMY14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY14.jpg",
+   "asset_id": "FGMY14",
+   "group_id": "fgmy14",
+   "caption": "FGMY14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：FGMY15A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmy15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY15A.jpg",
+   "asset_id": "FGMY15A",
+   "group_id": "fgmy15",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY15B.jpg",
+   "asset_id": "FGMY15B",
+   "group_id": "fgmy15",
+   "caption": "差分 2/3：FGMY15B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMY15C.jpg",
+   "asset_id": "FGMY15C",
+   "group_id": "fgmy15",
+   "caption": "差分 3/3：FGMY15C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：FGMZ01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ01.jpg",
+   "asset_id": "FGMZ01",
+   "group_id": "fgmz01",
+   "caption": "FGMZ01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：FGMZ02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ02.jpg",
+   "asset_id": "FGMZ02",
+   "group_id": "fgmz02",
+   "caption": "FGMZ02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：FGMZ03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ03.jpg",
+   "asset_id": "FGMZ03",
+   "group_id": "fgmz03",
+   "caption": "FGMZ03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：FGMZ04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ04.jpg",
+   "asset_id": "FGMZ04",
+   "group_id": "fgmz04",
+   "caption": "FGMZ04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：FGMZ05A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ05A.jpg",
+   "asset_id": "FGMZ05A",
+   "group_id": "fgmz05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ05B.jpg",
+   "asset_id": "FGMZ05B",
+   "group_id": "fgmz05",
+   "caption": "差分 2/2：FGMZ05B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：FGMZ06A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ06A.jpg",
+   "asset_id": "FGMZ06A",
+   "group_id": "fgmz06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ06B.jpg",
+   "asset_id": "FGMZ06B",
+   "group_id": "fgmz06",
+   "caption": "差分 2/2：FGMZ06B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：FGMZ07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ07.jpg",
+   "asset_id": "FGMZ07",
+   "group_id": "fgmz07",
+   "caption": "FGMZ07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：FGMZ08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ08.jpg",
+   "asset_id": "FGMZ08",
+   "group_id": "fgmz08",
+   "caption": "FGMZ08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：FGMZ09A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ09A.jpg",
+   "asset_id": "FGMZ09A",
+   "group_id": "fgmz09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ09B.jpg",
+   "asset_id": "FGMZ09B",
+   "group_id": "fgmz09",
+   "caption": "差分 2/2：FGMZ09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：FGMZ10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ10.jpg",
+   "asset_id": "FGMZ10",
+   "group_id": "fgmz10",
+   "caption": "FGMZ10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：FGMZ11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ11.jpg",
+   "asset_id": "FGMZ11",
+   "group_id": "fgmz11",
+   "caption": "FGMZ11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：FGMZ12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ12.jpg",
+   "asset_id": "FGMZ12",
+   "group_id": "fgmz12",
+   "caption": "FGMZ12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：FGMZ13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ13.jpg",
+   "asset_id": "FGMZ13",
+   "group_id": "fgmz13",
+   "caption": "FGMZ13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：FGMZ14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ14.jpg",
+   "asset_id": "FGMZ14",
+   "group_id": "fgmz14",
+   "caption": "FGMZ14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：FGMZ15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ15.jpg",
+   "asset_id": "FGMZ15",
+   "group_id": "fgmz15",
+   "caption": "FGMZ15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：FGMZ16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgmz16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGMZ16.jpg",
+   "asset_id": "FGMZ16",
+   "group_id": "fgmz16",
+   "caption": "FGMZ16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：FGRM01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM01.jpg",
+   "asset_id": "FGRM01",
+   "group_id": "fgrm01",
+   "caption": "FGRM01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：FGRM02A（共 7 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM02A.jpg",
+   "asset_id": "FGRM02A",
+   "group_id": "fgrm02",
+   "caption": "差分 1/7"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM02B.jpg",
+   "asset_id": "FGRM02B",
+   "group_id": "fgrm02",
+   "caption": "差分 2/7：FGRM02B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM02E.jpg",
+   "asset_id": "FGRM02E",
+   "group_id": "fgrm02",
+   "caption": "差分 3/7：FGRM02E"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM02G.jpg",
+   "asset_id": "FGRM02G",
+   "group_id": "fgrm02",
+   "caption": "差分 4/7：FGRM02G"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM02GN.jpg",
+   "asset_id": "FGRM02GN",
+   "group_id": "fgrm02",
+   "caption": "差分 5/7：FGRM02GN"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM02H.jpg",
+   "asset_id": "FGRM02H",
+   "group_id": "fgrm02",
+   "caption": "差分 6/7：FGRM02H"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM02V.jpg",
+   "asset_id": "FGRM02V",
+   "group_id": "fgrm02",
+   "caption": "差分 7/7：FGRM02V"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：FGRM03A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM03A.jpg",
+   "asset_id": "FGRM03A",
+   "group_id": "fgrm03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM03B.jpg",
+   "asset_id": "FGRM03B",
+   "group_id": "fgrm03",
+   "caption": "差分 2/2：FGRM03B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：FGRM04（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM04.jpg",
+   "asset_id": "FGRM04",
+   "group_id": "fgrm04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM04S.jpg",
+   "asset_id": "FGRM04S",
+   "group_id": "fgrm04",
+   "caption": "差分 2/2：FGRM04S"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：FGRM05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM05.jpg",
+   "asset_id": "FGRM05",
+   "group_id": "fgrm05",
+   "caption": "FGRM05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 084：FGRM07】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM07.jpg",
+   "asset_id": "FGRM07",
+   "group_id": "fgrm07",
+   "caption": "FGRM07"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 085：FGRM08A（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM08A.jpg",
+   "asset_id": "FGRM08A",
+   "group_id": "fgrm08",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM08B.jpg",
+   "asset_id": "FGRM08B",
+   "group_id": "fgrm08",
+   "caption": "差分 2/3：FGRM08B"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM08C.jpg",
+   "asset_id": "FGRM08C",
+   "group_id": "fgrm08",
+   "caption": "差分 3/3：FGRM08C"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 086：FGRM09A（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM09A.jpg",
+   "asset_id": "FGRM09A",
+   "group_id": "fgrm09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM09B.jpg",
+   "asset_id": "FGRM09B",
+   "group_id": "fgrm09",
+   "caption": "差分 2/2：FGRM09B"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 087：FGRM10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM10.jpg",
+   "asset_id": "FGRM10",
+   "group_id": "fgrm10",
+   "caption": "FGRM10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 088：FGRM11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM11.jpg",
+   "asset_id": "FGRM11",
+   "group_id": "fgrm11",
+   "caption": "FGRM11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 089：FGRM12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM12.jpg",
+   "asset_id": "FGRM12",
+   "group_id": "fgrm12",
+   "caption": "FGRM12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 090：FGRM13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM13.jpg",
+   "asset_id": "FGRM13",
+   "group_id": "fgrm13",
+   "caption": "FGRM13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 091：FGRM14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM14.jpg",
+   "asset_id": "FGRM14",
+   "group_id": "fgrm14",
+   "caption": "FGRM14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 092：FGRM15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-fgrm15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/096-One To the Radiant Season/FGRM15.jpg",
+   "asset_id": "FGRM15",
+   "group_id": "fgrm15",
+   "caption": "FGRM15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "ONE ～輝く季節へ～（路線樹）"
+ "title": "ONE ～輝く季節へ～（路線樹）",
+ "cover": "data/cg_assets/096-One To the Radiant Season/cover.jpg"
 }

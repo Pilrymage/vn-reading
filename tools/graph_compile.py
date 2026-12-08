@@ -1553,17 +1553,30 @@ def compile_book(
             emit_dead_triggers(cur, dead_edges)
 
             for e, target_p in div_edges:
-                label = _format_edge_label(e, default=f"进入{target_p['title']}")
-                records.append({
-                    "kind": "choice",
-                    "text": label,
-                    "links": [
-                        {
-                            "label": f"→ 进入「{target_p['title']}」",
-                            "target": target_p["_anchor"],
-                        }
-                    ],
-                })
+                if (
+                    e.get("edge_type") == "next"
+                    and not (e.get("choice_text") or "").strip()
+                    and not (e.get("condition") or "").strip()
+                ):
+                    lbl = f"→ 进入「{target_p['title']}」"
+                    records.append({
+                        "kind": "section",
+                        "role": "jump_only",
+                        "text": lbl,
+                        "links": [{"label": lbl, "target": target_p["_anchor"]}],
+                    })
+                else:
+                    label = _format_edge_label(e, default=f"进入{target_p['title']}")
+                    records.append({
+                        "kind": "choice",
+                        "text": label,
+                        "links": [
+                            {
+                                "label": f"→ 进入「{target_p['title']}」",
+                                "target": target_p["_anchor"],
+                            }
+                        ],
+                    })
 
             if not surv_edges:
                 break

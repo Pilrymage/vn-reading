@@ -21,17 +21,21 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一輪廻　第一章　教程　（5月11日(日)）"
+   "text": "第一輪廻　第一章　教程　（5月11日(日)）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◇ 教程　操作说明（剧情日期之前，非正文主线）"
+   "text": "【◇ 教程　操作说明（剧情日期之前，非正文主线）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 最初期オートセーブ"
+   "text": "【▸ 最初期オートセーブ】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76,7 +80,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ このゲームは"
+   "text": "【▸ このゲームは】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -151,7 +156,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 大きい機能"
+   "text": "【▸ 大きい機能】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -236,7 +242,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 小さい機能"
+   "text": "【▸ 小さい機能】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -301,7 +308,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 基本機能説明の途中"
+   "text": "【▸ 基本機能説明の途中】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -431,7 +439,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ シェアについて"
+   "text": "【▸ シェアについて】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -506,7 +515,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ＯＮにした"
+   "text": "【▸ ＯＮにした】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -521,7 +531,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ＯＦＦにした"
+   "text": "【▸ ＯＦＦにした】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -571,7 +582,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ネタバレについて"
+   "text": "【▸ ネタバレについて】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -606,7 +618,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ チュートリアルラスト"
+   "text": "【▸ チュートリアルラスト】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -661,12 +674,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第1日　5月11日(日)"
+   "text": "【◆ 第1日　5月11日(日)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ふりだし"
+   "text": "【▸ ふりだし】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -706,7 +721,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．想起せよ　〔選択〕"
+   "text": "【▸ Ｑ．想起せよ　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -719,19 +735,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二輪廻　第二章　犠牲者　（5月11日(日)〜5月12日(月)）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二輪廻　第二章　犠牲者　（5月11日(日)〜5月12日(月)）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二輪廻　第二章　犠牲者　（5月11日(日)〜5月12日(月)）"
+   "text": "第二輪廻　第二章　犠牲者　（5月11日(日)〜5月12日(月)）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第1日　5月11日(日)"
+   "text": "【◆ 第1日　5月11日(日)】",
+   "anchor": "node-n_00014",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 思い出すのをやめた"
+   "text": "【▸ 思い出すのをやめた】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -1731,7 +1763,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 山中異界"
+   "text": "【▸ 山中異界】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -2866,7 +2899,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 乙女と毒"
+   "text": "【▸ 乙女と毒】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3386,12 +3420,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月12日(月)"
+   "text": "【◆ 第2日　5月12日(月)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．彼女の目的は　〔選択〕"
+   "text": "【▸ Ｑ．彼女の目的は　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -3876,7 +3912,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 霞んだ異郷"
+   "text": "【▸ 霞んだ異郷】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -4566,7 +4603,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 寮生たち"
+   "text": "【▸ 寮生たち】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -5511,7 +5549,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 食堂にて"
+   "text": "【▸ 食堂にて】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7181,7 +7220,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 回収"
+   "text": "【▸ 回収】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -7871,7 +7911,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 面通し"
+   "text": "【▸ 面通し】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -8961,7 +9002,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 夕霧"
+   "text": "【▸ 夕霧】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -9641,7 +9683,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．便所泊するか　〔選択〕"
+   "text": "【▸ Ｑ．便所泊するか　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -9701,7 +9744,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 天岩戸にて"
+   "text": "【▸ 天岩戸にて】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -10396,7 +10440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．悲鳴を追うか　〔選択〕"
+   "text": "【▸ Ｑ．悲鳴を追うか　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10406,7 +10451,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 人狼との遭遇"
+   "text": "【▸ 人狼との遭遇】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10766,7 +10812,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 開宴　〔エンド K02〕"
+   "text": "【▸ 開宴　〔エンド K02〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -10916,7 +10963,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 襲撃を耐える"
+   "text": "【▸ 襲撃を耐える】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -11364,19 +11412,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三輪廻　第三章　千惠美　第一の宴　（5月13日(火)〜5月16日(金)）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三輪廻　第三章　千惠美　第一の宴　（5月13日(火)〜5月16日(金)）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三輪廻　第三章　千惠美　第一の宴　（5月13日(火)〜5月16日(金)）"
+   "text": "第三輪廻　第三章　千惠美　第一の宴　（5月13日(火)〜5月16日(金)）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第1日　5月13日(火)"
+   "text": "【◆ 第1日　5月13日(火)】",
+   "anchor": "node-n_00031",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 明暗"
+   "text": "【▸ 明暗】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -12391,7 +12455,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 集合"
+   "text": "【▸ 集合】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -13236,7 +13301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴1-1-1"
+   "text": "【▸ 宴1-1-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -14601,7 +14667,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ お開き"
+   "text": "【▸ お開き】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -15091,7 +15158,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 質疑応答"
+   "text": "【▸ 質疑応答】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16501,7 +16569,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．休水を出るか　〔選択〕"
+   "text": "【▸ Ｑ．休水を出るか　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -16526,7 +16595,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 昼食"
+   "text": "【▸ 昼食】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -17976,7 +18046,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 奇人"
+   "text": "【▸ 奇人】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -18861,7 +18932,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 増大する不安"
+   "text": "【▸ 増大する不安】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -19206,7 +19278,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 部外者の全力"
+   "text": "【▸ 部外者の全力】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -19751,7 +19824,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 部屋へ"
+   "text": "【▸ 部屋へ】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -20481,12 +20555,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月14日(水)"
+   "text": "【◆ 第2日　5月14日(水)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 急速な悪化"
+   "text": "【▸ 急速な悪化】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -21241,7 +21317,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 撲殺"
+   "text": "【▸ 撲殺】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22111,7 +22188,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 骨噛み"
+   "text": "【▸ 骨噛み】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -22236,7 +22314,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 捜索隊"
+   "text": "【▸ 捜索隊】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -23201,7 +23280,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 破綻"
+   "text": "【▸ 破綻】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -24166,7 +24246,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 軟禁"
+   "text": "【▸ 軟禁】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -24371,7 +24452,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴1-2-1"
+   "text": "【▸ 宴1-2-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -26206,7 +26288,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 異変"
+   "text": "【▸ 異変】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -27501,7 +27584,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 独房"
+   "text": "【▸ 独房】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -29021,12 +29105,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第3日　5月15日(木)"
+   "text": "【◆ 第3日　5月15日(木)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 悪夢"
+   "text": "【▸ 悪夢】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -29621,7 +29707,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 匠の死亡"
+   "text": "【▸ 匠の死亡】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -30306,7 +30393,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 埋葬"
+   "text": "【▸ 埋葬】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -30941,7 +31029,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 監禁"
+   "text": "【▸ 監禁】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -31156,7 +31245,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 質問"
+   "text": "【▸ 質問】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -32701,7 +32791,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 未遂"
+   "text": "【▸ 未遂】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -33646,7 +33737,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．毒殺を止めよ　〔選択〕"
+   "text": "【▸ Ｑ．毒殺を止めよ　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33696,7 +33788,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 機転"
+   "text": "【▸ 機転】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -33951,7 +34044,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴1-3-1"
+   "text": "【▸ 宴1-3-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -34901,7 +34995,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 執行"
+   "text": "【▸ 執行】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -35391,7 +35486,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 最後の夜"
+   "text": "【▸ 最後の夜】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36616,12 +36712,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第4日　5月16日(金)"
+   "text": "【◆ 第4日　5月16日(金)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 目覚め"
+   "text": "【▸ 目覚め】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -36981,7 +37079,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 詰み"
+   "text": "【▸ 詰み】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -37806,7 +37905,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 正典"
+   "text": "【▸ 正典】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -38866,7 +38966,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 逃走"
+   "text": "【▸ 逃走】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -39021,7 +39122,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 瘴気　〔エンド K04〕"
+   "text": "【▸ 瘴気　〔エンド K04〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -40374,19 +40476,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四輪廻　第四章　移民　（5月11日(日)〜5月12日(月)）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四輪廻　第四章　移民　（5月11日(日)〜5月12日(月)）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四輪廻　第四章　移民　（5月11日(日)〜5月12日(月)）"
+   "text": "第四輪廻　第四章　移民　（5月11日(日)〜5月12日(月)）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第1日　5月11日(日)"
+   "text": "【◆ 第1日　5月11日(日)】",
+   "anchor": "node-n_00068",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 惨劇前夜に戻った"
+   "text": "【▸ 惨劇前夜に戻った】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41001,7 +41119,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．進路を決めよ　〔選択〕"
+   "text": "【▸ Ｑ．進路を決めよ　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41081,7 +41200,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｕターン　〔エンド〕"
+   "text": "【▸ Ｕターン　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41161,7 +41281,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ スルー　〔エンド〕"
+   "text": "【▸ スルー　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41271,7 +41392,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 再潜入"
+   "text": "【▸ 再潜入】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -41506,7 +41628,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．入村方法は　〔選択〕"
+   "text": "【▸ Ｑ．入村方法は　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -41626,7 +41749,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ あえなく任意同行"
+   "text": "【▸ あえなく任意同行】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42451,7 +42575,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．尋問の回答は　〔選択〕"
+   "text": "【▸ Ｑ．尋問の回答は　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42476,7 +42601,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 親切な駐在　〔エンド K05〕"
+   "text": "【▸ 親切な駐在　〔エンド K05〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -42861,7 +42987,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 禁忌の名前　〔エンド K06〕"
+   "text": "【▸ 禁忌の名前　〔エンド K06〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43166,7 +43293,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ バーサーク　〔エンド K07〕"
+   "text": "【▸ バーサーク　〔エンド K07〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -43256,7 +43384,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 酔いどれ一泊"
+   "text": "【▸ 酔いどれ一泊】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -44626,12 +44755,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月12日(月)"
+   "text": "【◆ 第2日　5月12日(月)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 休水へ"
+   "text": "【▸ 休水へ】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -45231,7 +45362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 食堂勤務"
+   "text": "【▸ 食堂勤務】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -46746,7 +46878,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 千枝実との再会"
+   "text": "【▸ 千枝実との再会】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -47116,7 +47249,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 蜘蛛の助言"
+   "text": "【▸ 蜘蛛の助言】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48041,7 +48175,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 残りの2人は"
+   "text": "【▸ 残りの2人は】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -48356,7 +48491,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 多恵の説得"
+   "text": "【▸ 多恵の説得】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -48841,7 +48977,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 相変わらずの清之介"
+   "text": "【▸ 相変わらずの清之介】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49251,7 +49388,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．備えは十分か　〔選択〕"
+   "text": "【▸ Ｑ．備えは十分か　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49281,7 +49419,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 初仕事"
+   "text": "【▸ 初仕事】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49791,7 +49930,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 部屋割り"
+   "text": "【▸ 部屋割り】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -49976,7 +50116,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．住居を決めよ　〔選択〕"
+   "text": "【▸ Ｑ．住居を決めよ　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -50034,24 +50175,41 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五輪廻　第五章　理佳子　第二の宴　（5月12日(月)〜5月16日(金)・順不同）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五輪廻　第五章　理佳子　第二の宴　（5月12日(月)〜5月16日(金)・順不同）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五輪廻　第五章　理佳子　第二の宴　（5月12日(月)〜5月16日(金)・順不同）"
+   "text": "第五輪廻　第五章　理佳子　第二の宴　（5月12日(月)〜5月16日(金)・順不同）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◇ 本章构成：脚本把不同轮的结局分支连续排列，所以日期会回跳（本章结局键 2 个：K15(5月16日(金))・K16(5月16日(金))）"
+   "text": "【◇ 本章构成：脚本把不同轮的结局分支连续排列，所以日期会回跳（本章结局键 2 个：K15(5月16日(金))・K16(5月16日(金))）】",
+   "anchor": "node-n_00092",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第1日　5月12日(月)"
+   "text": "【◆ 第1日　5月12日(月)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 黄昏の……"
+   "text": "【▸ 黄昏の……】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -52351,7 +52509,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 陽明の現状整理"
+   "text": "【▸ 陽明の現状整理】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53081,12 +53240,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月13日(火)"
+   "text": "【◆ 第2日　5月13日(火)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 真の開幕"
+   "text": "【▸ 真の開幕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -53456,7 +53617,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 疑念"
+   "text": "【▸ 疑念】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -54401,7 +54563,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 信じなかった男の最後"
+   "text": "【▸ 信じなかった男の最後】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -54996,7 +55159,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 炊き出し"
+   "text": "【▸ 炊き出し】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -56141,7 +56305,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-1-1"
+   "text": "【▸ 宴2-1-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -57356,7 +57521,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-1-2"
+   "text": "【▸ 宴2-1-2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -58941,7 +59107,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-1-3"
+   "text": "【▸ 宴2-1-3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -59501,7 +59668,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-1-4"
+   "text": "【▸ 宴2-1-4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -60896,7 +61064,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 散会"
+   "text": "【▸ 散会】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -61871,7 +62040,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 伝承"
+   "text": "【▸ 伝承】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63121,7 +63291,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．過ごし方は　〔選択〕"
+   "text": "【▸ Ｑ．過ごし方は　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -63146,7 +63317,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 関係"
+   "text": "【▸ 関係】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64191,7 +64363,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 占術"
+   "text": "【▸ 占術】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -64506,7 +64679,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．加護の対象１　〔選択〕"
+   "text": "【▸ Ｑ．加護の対象１　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65211,12 +65385,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第3日　5月14日(水)"
+   "text": "【◆ 第3日　5月14日(水)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 救済"
+   "text": "【▸ 救済】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65516,7 +65692,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-2-1"
+   "text": "【▸ 宴2-2-1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65951,7 +66128,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．加護の開示は　〔選択〕"
+   "text": "【▸ Ｑ．加護の開示は　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -65996,7 +66174,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-2-2"
+   "text": "【▸ 宴2-2-2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -66261,7 +66440,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-2-3"
+   "text": "【▸ 宴2-2-3】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -66866,7 +67046,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-2-4"
+   "text": "【▸ 宴2-2-4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67396,7 +67577,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．投票の選択１　〔選択〕"
+   "text": "【▸ Ｑ．投票の選択１　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67421,7 +67603,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 室匠に投票した"
+   "text": "【▸ 室匠に投票した】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -67681,7 +67864,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 多恵の処刑"
+   "text": "【▸ 多恵の処刑】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -67926,7 +68110,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 停滞"
+   "text": "【▸ 停滞】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -69831,7 +70016,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 撤収"
+   "text": "【▸ 撤収】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71386,7 +71572,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 拒絶"
+   "text": "【▸ 拒絶】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71781,7 +71968,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 託宣"
+   "text": "【▸ 託宣】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -71876,7 +72064,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．加護の対象２　〔選択〕"
+   "text": "【▸ Ｑ．加護の対象２　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72771,12 +72960,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第4日　5月15日(木)"
+   "text": "【◆ 第4日　5月15日(木)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 来訪"
+   "text": "【▸ 来訪】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -72986,7 +73177,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 説得"
+   "text": "【▸ 説得】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -73281,7 +73473,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．匠を信じるか　〔選択〕"
+   "text": "【▸ Ｑ．匠を信じるか　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73316,7 +73509,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 信頼"
+   "text": "【▸ 信頼】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -73571,7 +73765,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 異常"
+   "text": "【▸ 異常】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74286,7 +74481,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 臨界"
+   "text": "【▸ 臨界】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -74956,7 +75152,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-3-1"
+   "text": "【▸ 宴2-3-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -76216,7 +76413,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．加護の提示は　〔選択〕"
+   "text": "【▸ Ｑ．加護の提示は　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -76261,7 +76459,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-3-2"
+   "text": "【▸ 宴2-3-2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77011,7 +77210,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-3-3"
+   "text": "【▸ 宴2-3-3】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77656,7 +77856,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．投票の選択２　〔選択〕"
+   "text": "【▸ Ｑ．投票の選択２　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -77671,7 +77872,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-3-4"
+   "text": "【▸ 宴2-3-4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -78586,7 +78788,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 処刑"
+   "text": "【▸ 処刑】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -78901,7 +79104,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 服毒"
+   "text": "【▸ 服毒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -80191,7 +80395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 生還"
+   "text": "【▸ 生還】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -81076,7 +81281,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 口論"
+   "text": "【▸ 口論】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -82631,7 +82837,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．心を決めよ　〔選択〕"
+   "text": "【▸ Ｑ．心を決めよ　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -82661,7 +82868,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 諦観"
+   "text": "【▸ 諦観】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -83501,12 +83709,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第5日　5月16日(金)"
+   "text": "【◆ 第5日　5月16日(金)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 遺言"
+   "text": "【▸ 遺言】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -84626,7 +84836,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴2-4-1"
+   "text": "【▸ 宴2-4-1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -86256,7 +86467,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 荒れ狂う狼　〔エンド K15〕"
+   "text": "【▸ 荒れ狂う狼　〔エンド K15〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -88216,12 +88428,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第4日　5月15日(木)（分岐の続き）"
+   "text": "【◆ 第4日　5月15日(木)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 和解と策略"
+   "text": "【▸ 和解と策略】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -89081,12 +89295,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第5日　5月16日(金)（分岐の続き）"
+   "text": "【◆ 第5日　5月16日(金)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 完勝"
+   "text": "【▸ 完勝】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -90086,7 +90302,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 決別"
+   "text": "【▸ 決別】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -90471,7 +90688,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 結末　〔エンド K16〕"
+   "text": "【▸ 結末　〔エンド K16〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -91879,19 +92097,35 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六輪廻　第六章　春　第三の宴　（5月12日(月)〜5月20日(火)）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六輪廻　第六章　春　第三の宴　（5月12日(月)〜5月20日(火)）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六輪廻　第六章　春　第三の宴　（5月12日(月)〜5月20日(火)）"
+   "text": "第六輪廻　第六章　春　第三の宴　（5月12日(月)〜5月20日(火)）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第1日　5月12日(月)"
+   "text": "【◆ 第1日　5月12日(月)】",
+   "anchor": "node-n_00148",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 欠けるな"
+   "text": "【▸ 欠けるな】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92156,7 +92390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 再分析"
+   "text": "【▸ 再分析】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -92656,7 +92891,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 巻島春"
+   "text": "【▸ 巻島春】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93311,7 +93547,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 夢待ち"
+   "text": "【▸ 夢待ち】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -93976,7 +94213,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 霧中の拝命"
+   "text": "【▸ 霧中の拝命】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -94761,12 +94999,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月13日(火)"
+   "text": "【◆ 第2日　5月13日(火)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ついにおおかみに"
+   "text": "【▸ ついにおおかみに】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95061,7 +95301,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 死人なき狼煙"
+   "text": "【▸ 死人なき狼煙】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -95761,7 +96002,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-1-1"
+   "text": "【▸ 宴3-1-1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -96516,7 +96758,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-1-2"
+   "text": "【▸ 宴3-1-2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -97651,7 +97894,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 黙考"
+   "text": "【▸ 黙考】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -98476,7 +98720,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 解散"
+   "text": "【▸ 解散】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -99931,7 +100176,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 変装"
+   "text": "【▸ 変装】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -100521,7 +100767,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 密議"
+   "text": "【▸ 密議】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -100941,7 +101188,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．全か無か選べ　〔選択〕"
+   "text": "【▸ Ｑ．全か無か選べ　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -100961,7 +101209,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 狂気の母性　〔エンド K17〕"
+   "text": "【▸ 狂気の母性　〔エンド K17〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101146,7 +101395,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 眷属の正義　〔エンド K18〕"
+   "text": "【▸ 眷属の正義　〔エンド K18〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -101366,7 +101616,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 徹底的な扇動"
+   "text": "【▸ 徹底的な扇動】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -102221,7 +102472,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 殉死"
+   "text": "【▸ 殉死】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -103421,12 +103673,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第3日　5月14日(水)"
+   "text": "【◆ 第3日　5月14日(水)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 惨劇の朝"
+   "text": "【▸ 惨劇の朝】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -104546,7 +104800,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 疑心暗鬼"
+   "text": "【▸ 疑心暗鬼】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -105381,7 +105636,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．罠を選べ　〔選択〕"
+   "text": "【▸ Ｑ．罠を選べ　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105411,7 +105667,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ クサビとヒビ"
+   "text": "【▸ クサビとヒビ】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -105626,7 +105883,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-2-1"
+   "text": "【▸ 宴3-2-1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -106911,7 +107169,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．挙手の是非は　〔選択〕"
+   "text": "【▸ Ｑ．挙手の是非は　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -106956,7 +107215,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-2-2"
+   "text": "【▸ 宴3-2-2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -107506,7 +107766,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-2-3"
+   "text": "【▸ 宴3-2-3】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -108246,7 +108507,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-2-4"
+   "text": "【▸ 宴3-2-4】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -108721,7 +108983,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 日没"
+   "text": "【▸ 日没】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109111,7 +109374,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．血祭り選択１　〔選択〕"
+   "text": "【▸ Ｑ．血祭り選択１　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -109166,7 +109430,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 若頭の最期"
+   "text": "【▸ 若頭の最期】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -109856,7 +110121,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ かみの訪問"
+   "text": "【▸ かみの訪問】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -110731,12 +110997,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第4日　5月15日(木)"
+   "text": "【◆ 第4日　5月15日(木)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 策謀"
+   "text": "【▸ 策謀】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -111541,7 +111809,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-3-1"
+   "text": "【▸ 宴3-3-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112016,7 +112285,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-3-2"
+   "text": "【▸ 宴3-3-2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -112811,7 +113081,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 自処"
+   "text": "【▸ 自処】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113091,7 +113362,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 天秤"
+   "text": "【▸ 天秤】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113381,7 +113653,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．血祭り選択２　〔選択〕"
+   "text": "【▸ Ｑ．血祭り選択２　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113411,7 +113684,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 妨害"
+   "text": "【▸ 妨害】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -113781,7 +114055,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 夜話"
+   "text": "【▸ 夜話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -114841,12 +115116,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第5日　5月16日(金)"
+   "text": "【◆ 第5日　5月16日(金)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-4-1"
+   "text": "【▸ 宴3-4-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -116591,7 +116868,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-4-2"
+   "text": "【▸ 宴3-4-2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117206,7 +117484,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 寂滅"
+   "text": "【▸ 寂滅】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -117566,7 +117845,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 配給"
+   "text": "【▸ 配給】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -118256,7 +118536,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．血祭り選択３　〔選択〕"
+   "text": "【▸ Ｑ．血祭り選択３　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -118736,7 +119017,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 交感"
+   "text": "【▸ 交感】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -119346,12 +119628,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第6日　5月17日(土)"
+   "text": "【◆ 第6日　5月17日(土)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-5-1"
+   "text": "【▸ 宴3-5-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -120246,7 +120530,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-5-2"
+   "text": "【▸ 宴3-5-2】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121056,7 +121341,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 尊い犠牲"
+   "text": "【▸ 尊い犠牲】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -121911,12 +122197,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第7日　5月18日(日)"
+   "text": "【◆ 第7日　5月18日(日)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ノイズ"
+   "text": "【▸ ノイズ】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122251,7 +122539,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-6-1"
+   "text": "【▸ 宴3-6-1】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -122636,7 +122925,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-6-2"
+   "text": "【▸ 宴3-6-2】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123001,7 +123291,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 盾"
+   "text": "【▸ 盾】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -123806,7 +124097,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 終の夜話"
+   "text": "【▸ 終の夜話】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124481,7 +124773,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．かみに答えよ　〔選択〕"
+   "text": "【▸ Ｑ．かみに答えよ　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124506,12 +124799,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第8日　5月19日(月)"
+   "text": "【◆ 第8日　5月19日(月)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 一撃"
+   "text": "【▸ 一撃】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -124786,7 +125081,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 宴3-7-1"
+   "text": "【▸ 宴3-7-1】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -125511,7 +125807,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 笑顔"
+   "text": "【▸ 笑顔】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -126171,7 +126468,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 安寧"
+   "text": "【▸ 安寧】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -126536,12 +126834,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第9日　5月20日(火)"
+   "text": "【◆ 第9日　5月20日(火)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 対決"
+   "text": "【▸ 対決】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127276,7 +127576,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 不滅"
+   "text": "【▸ 不滅】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -127641,7 +127942,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．絶望するか　〔選択〕"
+   "text": "【▸ Ｑ．絶望するか　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -127686,7 +127988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 最終警告　〔エンド K20〕"
+   "text": "【▸ 最終警告　〔エンド K20〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -128539,24 +128842,41 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七輪廻　第七章　最終　（5月10日(土)〜某日…・順不同）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七輪廻　第七章　最終　（5月10日(土)〜某日…・順不同）」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七輪廻　第七章　最終　（5月10日(土)〜某日…・順不同）"
+   "text": "第七輪廻　第七章　最終　（5月10日(土)〜某日…・順不同）",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◇ 本章构成：脚本把不同轮的结局分支连续排列，所以日期会回跳（本章结局键 5 个：K03(5月11日(日))・K19(5月14日(水))・K08(5月12日(月))・K01(5月12日(月))・K09(5月13日(火))）"
+   "text": "【◇ 本章构成：脚本把不同轮的结局分支连续排列，所以日期会回跳（本章结局键 5 个：K03(5月11日(日))・K19(5月14日(水))・K08(5月12日(月))・K01(5月12日(月))・K09(5月13日(火))）】",
+   "anchor": "node-n_00211",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月11日(日)"
+   "text": "【◆ 第2日　5月11日(日)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 涙と酒"
+   "text": "【▸ 涙と酒】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -129206,7 +129526,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 殺人鬼の憂鬱"
+   "text": "【▸ 殺人鬼の憂鬱】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131191,7 +131512,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 秘密の共有"
+   "text": "【▸ 秘密の共有】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -131606,12 +131928,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第7日　某日…"
+   "text": "【◆ 第7日　某日…】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 果てなき挑戦"
+   "text": "【▸ 果てなき挑戦】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -132176,12 +132500,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月11日(日)（分岐の続き）"
+   "text": "【◆ 第2日　5月11日(日)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 最後の約束　〔エンド K03〕"
+   "text": "【▸ 最後の約束　〔エンド K03〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133596,12 +133922,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第5日　5月14日(水)"
+   "text": "【◆ 第5日　5月14日(水)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 孫を語る祖父"
+   "text": "【▸ 孫を語る祖父】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -133936,7 +134264,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 昔語り"
+   "text": "【▸ 昔語り】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -134431,7 +134760,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ８年前　〔エンド K19〕"
+   "text": "【▸ ８年前　〔エンド K19〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135061,12 +135391,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第3日　5月12日(月)"
+   "text": "【◆ 第3日　5月12日(月)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 話せば分かる"
+   "text": "【▸ 話せば分かる】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135391,7 +135723,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 賓客"
+   "text": "【▸ 賓客】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -135806,7 +136139,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 過去"
+   "text": "【▸ 過去】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136056,7 +136390,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 書庫"
+   "text": "【▸ 書庫】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -136351,7 +136686,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ Ｑ．謎を解け　〔選択〕"
+   "text": "【▸ Ｑ．謎を解け　〔選択〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -136811,7 +137147,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 先先先代の足跡"
+   "text": "【▸ 先先先代の足跡】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -137776,7 +138113,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 継承"
+   "text": "【▸ 継承】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -138566,7 +138904,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ スクラップ"
+   "text": "【▸ スクラップ】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139316,7 +139655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 蛇の眼　〔エンド K08〕"
+   "text": "【▸ 蛇の眼　〔エンド K08〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -139921,7 +140261,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 狼の巣"
+   "text": "【▸ 狼の巣】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -140986,7 +141327,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 隠遁者"
+   "text": "【▸ 隠遁者】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -141646,7 +141988,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 共生"
+   "text": "【▸ 共生】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -142131,7 +142474,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 裏切り者　〔エンド K01〕"
+   "text": "【▸ 裏切り者　〔エンド K01〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -142711,12 +143055,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第4日　5月13日(火)"
+   "text": "【◆ 第4日　5月13日(火)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ オカルト雑談　〔エンド K09〕"
+   "text": "【▸ オカルト雑談　〔エンド K09〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -143711,12 +144057,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第6日　5月20日(火)"
+   "text": "【◆ 第6日　5月20日(火)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 最後の加速"
+   "text": "【▸ 最後の加速】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -144041,12 +144389,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第1日　5月10日(土)"
+   "text": "【◆ 第1日　5月10日(土)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 魔窟脱出"
+   "text": "【▸ 魔窟脱出】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144301,7 +144651,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 最終来店"
+   "text": "【▸ 最終来店】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -144651,7 +145002,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 皿永の夜"
+   "text": "【▸ 皿永の夜】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -145491,12 +145843,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月11日(日)（分岐の続き）"
+   "text": "【◆ 第2日　5月11日(日)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ めー子"
+   "text": "【▸ めー子】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -146371,7 +146725,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 授権"
+   "text": "【▸ 授権】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147001,7 +147356,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 発掘"
+   "text": "【▸ 発掘】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -147551,12 +147907,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第3日　5月12日(月)（分岐の続き）"
+   "text": "【◆ 第3日　5月12日(月)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 降臨"
+   "text": "【▸ 降臨】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -148236,7 +148594,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 在りし日の"
+   "text": "【▸ 在りし日の】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -148951,7 +149310,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 神の死"
+   "text": "【▸ 神の死】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -150106,7 +150466,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕間"
+   "text": "【▸ 幕間】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -150576,7 +150937,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 断罪"
+   "text": "【▸ 断罪】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -154226,7 +154588,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 始末"
+   "text": "【▸ 始末】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -156831,7 +157194,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 別れ"
+   "text": "【▸ 別れ】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157321,12 +157685,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第4日　5月13日(火)（分岐の続き）"
+   "text": "【◆ 第4日　5月13日(火)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 家路"
+   "text": "【▸ 家路】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -157441,12 +157807,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第7日　某日…（分岐の続き）"
+   "text": "【◆ 第7日　某日…（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 来襲"
+   "text": "【▸ 来襲】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158191,7 +158559,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ ＥＤ表示完了"
+   "text": "【▸ ＥＤ表示完了】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -158249,24 +158618,41 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八輪廻　第八章　BAD END　（5月13日(火)〜5月19日(月)・順不同）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八輪廻　第八章　BAD END　（5月13日(火)〜5月19日(月)・順不同）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八輪廻　第八章　BAD END　（5月13日(火)〜5月19日(月)・順不同）"
+   "text": "第八輪廻　第八章　BAD END　（5月13日(火)〜5月19日(月)・順不同）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◇ 本章构成：脚本把不同轮的结局分支连续排列，所以日期会回跳（本章结局节点没有 K 编号）"
+   "text": "【◇ 本章构成：脚本把不同轮的结局分支连续排列，所以日期会回跳（本章结局节点没有 K 编号）】",
+   "anchor": "node-n_00251",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第1日　5月13日(火)"
+   "text": "【◆ 第1日　5月13日(火)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 蒸発　〔エンド〕"
+   "text": "【▸ 蒸発　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158566,12 +158952,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第3日　5月15日(木)"
+   "text": "【◆ 第3日　5月15日(木)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 無謀　〔エンド〕"
+   "text": "【▸ 無謀　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -158671,12 +159059,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月14日(水)"
+   "text": "【◆ 第2日　5月14日(水)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 表明"
+   "text": "【▸ 表明】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -159596,7 +159986,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 清之介の処刑　〔エンド〕"
+   "text": "【▸ 清之介の処刑　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160096,7 +160487,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 告発"
+   "text": "【▸ 告発】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160541,7 +160933,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 予感　〔エンド〕"
+   "text": "【▸ 予感　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -160836,12 +161229,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第3日　5月15日(木)（分岐の続き）"
+   "text": "【◆ 第3日　5月15日(木)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 不信　〔エンド〕"
+   "text": "【▸ 不信　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161041,7 +161436,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 手詰まり"
+   "text": "【▸ 手詰まり】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161361,7 +161757,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 縊首　〔エンド〕"
+   "text": "【▸ 縊首　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -161756,7 +162153,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 慟哭"
+   "text": "【▸ 慟哭】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162426,7 +162824,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 不明　〔エンド〕"
+   "text": "【▸ 不明　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162691,7 +163090,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 生贄"
+   "text": "【▸ 生贄】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163186,7 +163586,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 渦　〔エンド〕"
+   "text": "【▸ 渦　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -163621,12 +164022,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第2日　5月14日(水)（分岐の続き）"
+   "text": "【◆ 第2日　5月14日(水)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 無言表明"
+   "text": "【▸ 無言表明】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164216,7 +164619,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 惨敗　〔エンド〕"
+   "text": "【▸ 惨敗　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -164346,7 +164750,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 巨漢の最期"
+   "text": "【▸ 巨漢の最期】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164756,7 +165161,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 誅殺　〔エンド〕"
+   "text": "【▸ 誅殺　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -164856,12 +165262,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第3日　5月15日(木)（分岐の続き）"
+   "text": "【◆ 第3日　5月15日(木)（分岐の続き）】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 子殺し"
+   "text": "【▸ 子殺し】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -165176,12 +165584,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第4日　5月16日(金)"
+   "text": "【◆ 第4日　5月16日(金)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 強行　〔エンド〕"
+   "text": "【▸ 強行　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -166341,12 +166751,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第5日　5月18日(日)"
+   "text": "【◆ 第5日　5月18日(日)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 決意"
+   "text": "【▸ 決意】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -166526,12 +166938,14 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 第6日　5月19日(月)"
+   "text": "【◆ 第6日　5月19日(月)】",
+   "role": "branch_item"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 咆哮　〔エンド〕"
+   "text": "【▸ 咆哮　〔エンド〕】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -167359,14 +167773,29 @@
    "text": ""
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「外伝（番外篇）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「外伝（番外篇）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "外伝（番外篇）"
+   "text": "外伝（番外篇）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 外伝一　（extra01_haruchie）"
+   "text": "【◆ 外伝一　（extra01_haruchie）】",
+   "anchor": "node-n_00273",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -170226,7 +170655,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 外伝二　（extra02_kiyorika）"
+   "text": "【◆ 外伝二　（extra02_kiyorika）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -173976,7 +174406,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 外伝三　（extra03_hisayasu）"
+   "text": "【◆ 外伝三　（extra03_hisayasu）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -179936,7 +180367,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 外伝四　（extra04_chikaharu）"
+   "text": "【◆ 外伝四　（extra04_chikaharu）】",
+   "role": "branch_item"
   },
   {
    "kind": "speech",
@@ -183246,7 +183678,8 @@
   {
    "kind": "section",
    "speaker": "",
-   "text": "◆ 外伝五　（extra05_mitsuji）"
+   "text": "【◆ 外伝五　（extra05_mitsuji）】",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -186482,8 +186915,1475 @@
    "kind": "pagebreak",
    "speaker": "",
    "text": ""
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：event_01】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_01.jpg",
+   "asset_id": "event_01",
+   "group_id": "event_01",
+   "caption": "event_01"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：event_02】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_02.jpg",
+   "asset_id": "event_02",
+   "group_id": "event_02",
+   "caption": "event_02"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：event_03】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_03.jpg",
+   "asset_id": "event_03",
+   "group_id": "event_03",
+   "caption": "event_03"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：event_04】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_04.jpg",
+   "asset_id": "event_04",
+   "group_id": "event_04",
+   "caption": "event_04"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：event_05】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_05.jpg",
+   "asset_id": "event_05",
+   "group_id": "event_05",
+   "caption": "event_05"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：event_06】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_06.jpg",
+   "asset_id": "event_06",
+   "group_id": "event_06",
+   "caption": "event_06"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：event_08】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_08.jpg",
+   "asset_id": "event_08",
+   "group_id": "event_08",
+   "caption": "event_08"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：event_09】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_09.jpg",
+   "asset_id": "event_09",
+   "group_id": "event_09",
+   "caption": "event_09"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：event_10】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_10.jpg",
+   "asset_id": "event_10",
+   "group_id": "event_10",
+   "caption": "event_10"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：event_11】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_11.jpg",
+   "asset_id": "event_11",
+   "group_id": "event_11",
+   "caption": "event_11"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：event_12】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_12.jpg",
+   "asset_id": "event_12",
+   "group_id": "event_12",
+   "caption": "event_12"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：event_13】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_13.jpg",
+   "asset_id": "event_13",
+   "group_id": "event_13",
+   "caption": "event_13"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：event_14】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_14",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_14.jpg",
+   "asset_id": "event_14",
+   "group_id": "event_14",
+   "caption": "event_14"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：event_15】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_15",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_15.jpg",
+   "asset_id": "event_15",
+   "group_id": "event_15",
+   "caption": "event_15"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：event_16】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_16",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_16.jpg",
+   "asset_id": "event_16",
+   "group_id": "event_16",
+   "caption": "event_16"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：event_17】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_17",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_17.jpg",
+   "asset_id": "event_17",
+   "group_id": "event_17",
+   "caption": "event_17"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：event_18】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_18",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_18.jpg",
+   "asset_id": "event_18",
+   "group_id": "event_18",
+   "caption": "event_18"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：event_23】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_23",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_23.jpg",
+   "asset_id": "event_23",
+   "group_id": "event_23",
+   "caption": "event_23"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：event_24】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_24",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_24.jpg",
+   "asset_id": "event_24",
+   "group_id": "event_24",
+   "caption": "event_24"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：event_25】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_25",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_25.jpg",
+   "asset_id": "event_25",
+   "group_id": "event_25",
+   "caption": "event_25"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：event_27】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_27",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_27.jpg",
+   "asset_id": "event_27",
+   "group_id": "event_27",
+   "caption": "event_27"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：event_28】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_28",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_28.jpg",
+   "asset_id": "event_28",
+   "group_id": "event_28",
+   "caption": "event_28"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：event_30】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_30",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_30.jpg",
+   "asset_id": "event_30",
+   "group_id": "event_30",
+   "caption": "event_30"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：event_31】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_31",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_31.jpg",
+   "asset_id": "event_31",
+   "group_id": "event_31",
+   "caption": "event_31"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：event_32】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_32",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_32.jpg",
+   "asset_id": "event_32",
+   "group_id": "event_32",
+   "caption": "event_32"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：event_33】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_33",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_33.jpg",
+   "asset_id": "event_33",
+   "group_id": "event_33",
+   "caption": "event_33"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：event_34】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_34",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_34.jpg",
+   "asset_id": "event_34",
+   "group_id": "event_34",
+   "caption": "event_34"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：event_35】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_35",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_35.jpg",
+   "asset_id": "event_35",
+   "group_id": "event_35",
+   "caption": "event_35"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：event_36】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_36",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_36.jpg",
+   "asset_id": "event_36",
+   "group_id": "event_36",
+   "caption": "event_36"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：event_37】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_37",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_37.jpg",
+   "asset_id": "event_37",
+   "group_id": "event_37",
+   "caption": "event_37"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：event_38】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_38",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_38.jpg",
+   "asset_id": "event_38",
+   "group_id": "event_38",
+   "caption": "event_38"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：event_39】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_39",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_39.jpg",
+   "asset_id": "event_39",
+   "group_id": "event_39",
+   "caption": "event_39"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：event_40】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_40",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_40.jpg",
+   "asset_id": "event_40",
+   "group_id": "event_40",
+   "caption": "event_40"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：event_41】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_41",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_41.jpg",
+   "asset_id": "event_41",
+   "group_id": "event_41",
+   "caption": "event_41"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：event_42】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_42",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_42.jpg",
+   "asset_id": "event_42",
+   "group_id": "event_42",
+   "caption": "event_42"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：event_43】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_43",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_43.jpg",
+   "asset_id": "event_43",
+   "group_id": "event_43",
+   "caption": "event_43"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：event_44】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_44",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_44.jpg",
+   "asset_id": "event_44",
+   "group_id": "event_44",
+   "caption": "event_44"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：event_45】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_45",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_45.jpg",
+   "asset_id": "event_45",
+   "group_id": "event_45",
+   "caption": "event_45"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：event_46】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_46",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_46.jpg",
+   "asset_id": "event_46",
+   "group_id": "event_46",
+   "caption": "event_46"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：event_47】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_47",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_47.jpg",
+   "asset_id": "event_47",
+   "group_id": "event_47",
+   "caption": "event_47"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：event_48】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_48",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_48.jpg",
+   "asset_id": "event_48",
+   "group_id": "event_48",
+   "caption": "event_48"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：event_49】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_49",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_49.jpg",
+   "asset_id": "event_49",
+   "group_id": "event_49",
+   "caption": "event_49"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：event_50】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_50",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_50.jpg",
+   "asset_id": "event_50",
+   "group_id": "event_50",
+   "caption": "event_50"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：event_51】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_51",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_51.jpg",
+   "asset_id": "event_51",
+   "group_id": "event_51",
+   "caption": "event_51"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：event_52】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_52",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_52.jpg",
+   "asset_id": "event_52",
+   "group_id": "event_52",
+   "caption": "event_52"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：event_53】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_53",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_53.jpg",
+   "asset_id": "event_53",
+   "group_id": "event_53",
+   "caption": "event_53"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：event_54】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_54",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_54.jpg",
+   "asset_id": "event_54",
+   "group_id": "event_54",
+   "caption": "event_54"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：event_55】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_55",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_55.jpg",
+   "asset_id": "event_55",
+   "group_id": "event_55",
+   "caption": "event_55"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：event_56】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_56",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_56.jpg",
+   "asset_id": "event_56",
+   "group_id": "event_56",
+   "caption": "event_56"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：event_57】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_57",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_57.jpg",
+   "asset_id": "event_57",
+   "group_id": "event_57",
+   "caption": "event_57"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：event_58】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_58",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_58.jpg",
+   "asset_id": "event_58",
+   "group_id": "event_58",
+   "caption": "event_58"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：event_59】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_59",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_59.jpg",
+   "asset_id": "event_59",
+   "group_id": "event_59",
+   "caption": "event_59"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：event_60】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_60",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_60.jpg",
+   "asset_id": "event_60",
+   "group_id": "event_60",
+   "caption": "event_60"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：event_61】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_61",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_61.jpg",
+   "asset_id": "event_61",
+   "group_id": "event_61",
+   "caption": "event_61"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：event_62】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_62",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_62.jpg",
+   "asset_id": "event_62",
+   "group_id": "event_62",
+   "caption": "event_62"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：event_63】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_63",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_63.jpg",
+   "asset_id": "event_63",
+   "group_id": "event_63",
+   "caption": "event_63"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：event_64】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_64",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_64.jpg",
+   "asset_id": "event_64",
+   "group_id": "event_64",
+   "caption": "event_64"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：event_65】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_65",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_65.jpg",
+   "asset_id": "event_65",
+   "group_id": "event_65",
+   "caption": "event_65"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：event_66】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_66",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_66.jpg",
+   "asset_id": "event_66",
+   "group_id": "event_66",
+   "caption": "event_66"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：event_67】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_67",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_67.jpg",
+   "asset_id": "event_67",
+   "group_id": "event_67",
+   "caption": "event_67"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：event_68】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_68",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_68.jpg",
+   "asset_id": "event_68",
+   "group_id": "event_68",
+   "caption": "event_68"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：event_69】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_69",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_69.jpg",
+   "asset_id": "event_69",
+   "group_id": "event_69",
+   "caption": "event_69"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：event_70】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_70",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_70.jpg",
+   "asset_id": "event_70",
+   "group_id": "event_70",
+   "caption": "event_70"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：event_71】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_71",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_71.jpg",
+   "asset_id": "event_71",
+   "group_id": "event_71",
+   "caption": "event_71"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：event_72】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-event_72",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/030-Raging Loop/event_72.jpg",
+   "asset_id": "event_72",
+   "group_id": "event_72",
+   "caption": "event_72"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
  "status": [],
- "title": "レイジングループ（輪廻×日×場景 重排）"
+ "title": "レイジングループ（輪廻×日×場景 重排）",
+ "cover": "data/cg_assets/030-Raging Loop/cover.jpg"
 }

@@ -21,12 +21,15 @@
   {
    "kind": "part",
    "speaker": "",
-   "text": "第一部　序章（七月二十五日～八月七日）"
+   "text": "第一部　序章（七月二十五日～八月七日）",
+   "anchor": "part-part_001"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕表 10_：プロローグ 0725–0728（4 幕）／日常 0729–0731・0801–0807（10 幕）；另有 _u7/_u9 变体 24 幕（羽未在场版本，共用正文）"
+   "text": "【▸ 幕表 10_：プロローグ 0725–0728（4 幕）／日常 0729–0731・0801–0807（10 幕）；另有 _u7/_u9 变体 24 幕（羽未在场版本，共用正文）】",
+   "anchor": "node-n_00001",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -43559,14 +43562,29 @@
    "text": "羽未心不在焉地看着漫画。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第二部　白羽（鳴瀬しろは）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第二部　白羽（鳴瀬しろは）」",
+     "target": "part-part_002"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第二部　白羽（鳴瀬しろは）"
+   "text": "第二部　白羽（鳴瀬しろは）",
+   "anchor": "part-part_002"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕表 20_：しろは 0729–0731・0801–0821・0823・0906（30 幕）；另有 _u7/_u9 变体 20 幕（羽未在场版本，共用正文）"
+   "text": "【▸ 幕表 20_：しろは 0729–0731・0801–0821・0823・0906（30 幕）；另有 _u7/_u9 变体 20 幕（羽未在场版本，共用正文）】",
+   "anchor": "node-n_00002",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -84764,14 +84782,29 @@
    "text": "获得风味独特的蘑菇"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第三部　蒼（空門蒼）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第三部　蒼（空門蒼）」",
+     "target": "part-part_003"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第三部　蒼（空門蒼）"
+   "text": "第三部　蒼（空門蒼）",
+   "anchor": "part-part_003"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕表 30_：蒼 0729–0731・0801–0826（29 幕）；另有 _u7/_u9 变体 12 幕（羽未在场版本，共用正文）"
+   "text": "【▸ 幕表 30_：蒼 0729–0731・0801–0826（29 幕）；另有 _u7/_u9 变体 12 幕（羽未在场版本，共用正文）】",
+   "anchor": "node-n_00003",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -124304,14 +124337,29 @@
    "text": "得到了『含氯消毒块』"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第四部　鴎（久島鴎）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第四部　鴎（久島鴎）」",
+     "target": "part-part_004"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第四部　鴎（久島鴎）"
+   "text": "第四部　鴎（久島鴎）",
+   "anchor": "part-part_004"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕表 40_：鴎 0001–0006・0808–0810・0815–0824・0829–0830・9999（22 幕）；另有 _u7/_u9 变体 20 幕（羽未在场版本，共用正文）"
+   "text": "【▸ 幕表 40_：鴎 0001–0006・0808–0810・0815–0824・0829–0830・9999（22 幕）；另有 _u7/_u9 变体 20 幕（羽未在场版本，共用正文）】",
+   "anchor": "node-n_00004",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -162299,14 +162347,29 @@
    "text": "「这些成员真的可以吗？」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第五部　紬（紬ヴェンダース）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第五部　紬（紬ヴェンダース）」",
+     "target": "part-part_005"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第五部　紬（紬ヴェンダース）"
+   "text": "第五部　紬（紬ヴェンダース）",
+   "anchor": "part-part_005"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕表 50_：紬 0001–0006・0807–0824・0830–0831・0901・0999（28 幕）"
+   "text": "【▸ 幕表 50_：紬 0001–0006・0807–0824・0830–0831・0901・0999（28 幕）】",
+   "anchor": "node-n_00005",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -205009,14 +205072,29 @@
    "text": "「欢迎回来。」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第六部　ALKA（海／羽未　轮回之夏）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第六部　ALKA（海／羽未　轮回之夏）」",
+     "target": "part-part_006"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第六部　ALKA（海／羽未　轮回之夏）"
+   "text": "第六部　ALKA（海／羽未　轮回之夏）",
+   "anchor": "part-part_006"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕表 60_：うみ 0725–0731・0801–0803・0805・0808・0810–0817・0821–0829（29 幕）"
+   "text": "【▸ 幕表 60_：うみ 0725–0731・0801–0803・0805・0808・0810–0817・0821–0829（29 幕）】",
+   "anchor": "node-n_00006",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -262809,14 +262887,29 @@
    "text": "一切，都逐渐被炫目光芒所笼罩——"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第七部　Pockets　终章」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第七部　Pockets　终章」",
+     "target": "part-part_007"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第七部　Pockets　终章"
+   "text": "第七部　Pockets　终章",
+   "anchor": "part-part_007"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕表 70_：終章 0001・0726–0727・0810–0812・0820–0822・0824・9999（11 幕）"
+   "text": "【▸ 幕表 70_：終章 0001・0726–0727・0810–0812・0820–0822・0824・9999（11 幕）】",
+   "anchor": "node-n_00007",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -280374,14 +280467,29 @@
    "text": "只是，那一天透过眼帘感受到的那份炫目，未曾忘却。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「第八部　番外（地图支线：幻想パート・神社・秘密基地・粗点心店）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「第八部　番外（地图支线：幻想パート・神社・秘密基地・粗点心店）」",
+     "target": "part-part_008"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "第八部　番外（地图支线：幻想パート・神社・秘密基地・粗点心店）"
+   "text": "第八部　番外（地图支线：幻想パート・神社・秘密基地・粗点心店）",
+   "anchor": "part-part_008"
   },
   {
    "kind": "section",
    "speaker": "",
-   "text": "▸ 幕表 80_：幻想パート 1 幕／神社 0001–0010・9999（11 幕）／秘密基地 0729–0731・0801–0807（11 幕）／駄菓子屋 0729・0731・0801–0807（9 幕）"
+   "text": "【▸ 幕表 80_：幻想パート 1 幕／神社 0001–0010・9999（11 幕）／秘密基地 0729–0731・0801–0807（11 幕）／駄菓子屋 0729・0731・0801–0807（9 幕）】",
+   "anchor": "node-n_00008",
+   "role": "branch_item"
   },
   {
    "kind": "narration",
@@ -295644,14 +295752,28 @@
    "text": "至少还是把这几本书备在秘密基地里吧。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录 A　岛民战斗（島キング・岛可梦对战）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录 A　岛民战斗（島キング・岛可梦对战）」",
+     "target": "part-part_009"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录 A　岛民战斗（島キング・岛可梦对战）"
+   "text": "附录 A　岛民战斗（島キング・岛可梦对战）",
+   "anchor": "part-part_009"
   },
   {
    "kind": "text",
    "speaker": "",
-   "text": "「首先，请打开我刚才给你的投饵地图。」"
+   "text": "「首先，请打开我刚才给你的投饵地图。」",
+   "anchor": "node-n_00009"
   },
   {
    "kind": "text",
@@ -309069,14 +309191,28 @@
    "text": "造成伤害:"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录 B　乒乓球（卓球ミニゲーム）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录 B　乒乓球（卓球ミニゲーム）」",
+     "target": "part-part_010"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录 B　乒乓球（卓球ミニゲーム）"
+   "text": "附录 B　乒乓球（卓球ミニゲーム）",
+   "anchor": "part-part_010"
   },
   {
    "kind": "text",
    "speaker": "",
-   "text": "「我还以为是什么呢，原来是乒乓球啊。」"
+   "text": "「我还以为是什么呢，原来是乒乓球啊。」",
+   "anchor": "node-n_00010"
   },
   {
    "kind": "text",
@@ -310389,14 +310525,28 @@
    "text": "天善"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录 C　记录（称号表）」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录 C　记录（称号表）」",
+     "target": "part-part_011"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录 C　记录（称号表）"
+   "text": "附录 C　记录（称号表）",
+   "anchor": "part-part_011"
   },
   {
    "kind": "text",
    "speaker": "",
-   "text": "获得称号「路西法」"
+   "text": "获得称号「路西法」",
+   "anchor": "node-n_00011"
   },
   {
    "kind": "text",
@@ -311399,14 +311549,28 @@
    "text": "成功获得成就！"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "→ 进入「附录 D　人物名表」",
+   "role": "jump_only",
+   "links": [
+    {
+     "label": "→ 进入「附录 D　人物名表」",
+     "target": "part-part_012"
+    }
+   ]
+  },
+  {
    "kind": "part",
    "speaker": "",
-   "text": "附录 D　人物名表"
+   "text": "附录 D　人物名表",
+   "anchor": "part-part_012"
   },
   {
    "kind": "text",
    "speaker": "",
-   "text": "羽未"
+   "text": "羽未",
+   "anchor": "node-n_00012"
   },
   {
    "kind": "text",
@@ -312547,7 +312711,2899 @@
    "kind": "text",
    "speaker": "",
    "text": "地图事件"
+  },
+  {
+   "kind": "part",
+   "speaker": "",
+   "text": "附录：CG 画廊",
+   "anchor": "appendix-cg-gallery"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 1 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 001：cg_ao01_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao01_0101.jpg",
+   "asset_id": "cg_ao01_0101",
+   "group_id": "cg_ao01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao01_0102.jpg",
+   "asset_id": "cg_ao01_0102",
+   "group_id": "cg_ao01",
+   "caption": "差分 2/3：cg_ao01_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao01_0103.jpg",
+   "asset_id": "cg_ao01_0103",
+   "group_id": "cg_ao01",
+   "caption": "差分 3/3：cg_ao01_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 002：cg_ao02_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao02_0101.jpg",
+   "asset_id": "cg_ao02_0101",
+   "group_id": "cg_ao02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao02_0102.jpg",
+   "asset_id": "cg_ao02_0102",
+   "group_id": "cg_ao02",
+   "caption": "差分 2/2：cg_ao02_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 003：CG_AO03_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_AO03_0101.jpg",
+   "asset_id": "CG_AO03_0101",
+   "group_id": "cg_ao03",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_AO03_0103.jpg",
+   "asset_id": "CG_AO03_0103",
+   "group_id": "cg_ao03",
+   "caption": "差分 2/3：CG_AO03_0103"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_AO03_0201.jpg",
+   "asset_id": "CG_AO03_0201",
+   "group_id": "cg_ao03",
+   "caption": "差分 3/3：CG_AO03_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 004：cg_ao04_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao04_0101.jpg",
+   "asset_id": "cg_ao04_0101",
+   "group_id": "cg_ao04",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao04_0102.jpg",
+   "asset_id": "cg_ao04_0102",
+   "group_id": "cg_ao04",
+   "caption": "差分 2/3：cg_ao04_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao04_0103.jpg",
+   "asset_id": "cg_ao04_0103",
+   "group_id": "cg_ao04",
+   "caption": "差分 3/3：cg_ao04_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 005：CG_AO05_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_AO05_0101.jpg",
+   "asset_id": "CG_AO05_0101",
+   "group_id": "cg_ao05",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_AO05_0102.jpg",
+   "asset_id": "CG_AO05_0102",
+   "group_id": "cg_ao05",
+   "caption": "差分 2/3：CG_AO05_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_AO05_0103.jpg",
+   "asset_id": "CG_AO05_0103",
+   "group_id": "cg_ao05",
+   "caption": "差分 3/3：CG_AO05_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 006：cg_ao06_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao06_0101.jpg",
+   "asset_id": "cg_ao06_0101",
+   "group_id": "cg_ao06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao06_0102.jpg",
+   "asset_id": "cg_ao06_0102",
+   "group_id": "cg_ao06",
+   "caption": "差分 2/2：cg_ao06_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 2 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 007：cg_ao07_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao07_0101.jpg",
+   "asset_id": "cg_ao07_0101",
+   "group_id": "cg_ao07",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao07_0102.jpg",
+   "asset_id": "cg_ao07_0102",
+   "group_id": "cg_ao07",
+   "caption": "差分 2/3：cg_ao07_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao07_0103.jpg",
+   "asset_id": "cg_ao07_0103",
+   "group_id": "cg_ao07",
+   "caption": "差分 3/3：cg_ao07_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 008：cg_ao08_0102（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao08_0102.jpg",
+   "asset_id": "cg_ao08_0102",
+   "group_id": "cg_ao08",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao08_0103.jpg",
+   "asset_id": "cg_ao08_0103",
+   "group_id": "cg_ao08",
+   "caption": "差分 2/3：cg_ao08_0103"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao08_0104.jpg",
+   "asset_id": "cg_ao08_0104",
+   "group_id": "cg_ao08",
+   "caption": "差分 3/3：cg_ao08_0104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 009：cg_ao09_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao09_0101.jpg",
+   "asset_id": "cg_ao09_0101",
+   "group_id": "cg_ao09",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao09_0102.jpg",
+   "asset_id": "cg_ao09_0102",
+   "group_id": "cg_ao09",
+   "caption": "差分 2/3：cg_ao09_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao09_0103.jpg",
+   "asset_id": "cg_ao09_0103",
+   "group_id": "cg_ao09",
+   "caption": "差分 3/3：cg_ao09_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 010：cg_ao10_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao10_0101.jpg",
+   "asset_id": "cg_ao10_0101",
+   "group_id": "cg_ao10",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao10_0102.jpg",
+   "asset_id": "cg_ao10_0102",
+   "group_id": "cg_ao10",
+   "caption": "差分 2/3：cg_ao10_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao10_0103.jpg",
+   "asset_id": "cg_ao10_0103",
+   "group_id": "cg_ao10",
+   "caption": "差分 3/3：cg_ao10_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 011：cg_ao11_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao11_0101.jpg",
+   "asset_id": "cg_ao11_0101",
+   "group_id": "cg_ao11",
+   "caption": "cg_ao11_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 012：cg_ao12_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao12_0101.jpg",
+   "asset_id": "cg_ao12_0101",
+   "group_id": "cg_ao12",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao12_0102.jpg",
+   "asset_id": "cg_ao12_0102",
+   "group_id": "cg_ao12",
+   "caption": "差分 2/3：cg_ao12_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao12_0103.jpg",
+   "asset_id": "cg_ao12_0103",
+   "group_id": "cg_ao12",
+   "caption": "差分 3/3：cg_ao12_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 3 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 013：cg_ao13_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ao13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao13_0101.jpg",
+   "asset_id": "cg_ao13_0101",
+   "group_id": "cg_ao13",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao13_0201.jpg",
+   "asset_id": "cg_ao13_0201",
+   "group_id": "cg_ao13",
+   "caption": "差分 2/3：cg_ao13_0201"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ao13_0202.jpg",
+   "asset_id": "cg_ao13_0202",
+   "group_id": "cg_ao13",
+   "caption": "差分 3/3：cg_ao13_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 014：cg_ed01_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed01_0101.jpg",
+   "asset_id": "cg_ed01_0101",
+   "group_id": "cg_ed01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed01_0102.jpg",
+   "asset_id": "cg_ed01_0102",
+   "group_id": "cg_ed01",
+   "caption": "差分 2/2：cg_ed01_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 015：cg_ed02_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed02_0101.jpg",
+   "asset_id": "cg_ed02_0101",
+   "group_id": "cg_ed02",
+   "caption": "cg_ed02_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 016：cg_ed03_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed03_0101.jpg",
+   "asset_id": "cg_ed03_0101",
+   "group_id": "cg_ed03",
+   "caption": "cg_ed03_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 017：cg_ed04_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed04_0101.jpg",
+   "asset_id": "cg_ed04_0101",
+   "group_id": "cg_ed04",
+   "caption": "cg_ed04_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 018：cg_ed05_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed05_0101.jpg",
+   "asset_id": "cg_ed05_0101",
+   "group_id": "cg_ed05",
+   "caption": "cg_ed05_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 019：cg_ed06_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed06_0101.jpg",
+   "asset_id": "cg_ed06_0101",
+   "group_id": "cg_ed06",
+   "caption": "cg_ed06_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 020：cg_ed07_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed07_0101.jpg",
+   "asset_id": "cg_ed07_0101",
+   "group_id": "cg_ed07",
+   "caption": "cg_ed07_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 021：cg_ed08_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed08_0101.jpg",
+   "asset_id": "cg_ed08_0101",
+   "group_id": "cg_ed08",
+   "caption": "cg_ed08_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 022：cg_ed09_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed09_0101.jpg",
+   "asset_id": "cg_ed09_0101",
+   "group_id": "cg_ed09",
+   "caption": "cg_ed09_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 023：cg_ed10_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed10_0101.jpg",
+   "asset_id": "cg_ed10_0101",
+   "group_id": "cg_ed10",
+   "caption": "cg_ed10_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 024：cg_ed11_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ed11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ed11_0101.jpg",
+   "asset_id": "cg_ed11_0101",
+   "group_id": "cg_ed11",
+   "caption": "cg_ed11_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 4 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 025：cg_ex01_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ex01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex01_0101.jpg",
+   "asset_id": "cg_ex01_0101",
+   "group_id": "cg_ex01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex01_0102.jpg",
+   "asset_id": "cg_ex01_0102",
+   "group_id": "cg_ex01",
+   "caption": "差分 2/3：cg_ex01_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex01_0103.jpg",
+   "asset_id": "cg_ex01_0103",
+   "group_id": "cg_ex01",
+   "caption": "差分 3/3：cg_ex01_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 026：cg_ex02_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ex02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex02_0101.jpg",
+   "asset_id": "cg_ex02_0101",
+   "group_id": "cg_ex02",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex02_0102.jpg",
+   "asset_id": "cg_ex02_0102",
+   "group_id": "cg_ex02",
+   "caption": "差分 2/3：cg_ex02_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex02_0103.jpg",
+   "asset_id": "cg_ex02_0103",
+   "group_id": "cg_ex02",
+   "caption": "差分 3/3：cg_ex02_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 027：cg_ex03_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ex03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex03_0101.jpg",
+   "asset_id": "cg_ex03_0101",
+   "group_id": "cg_ex03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex03_0102.jpg",
+   "asset_id": "cg_ex03_0102",
+   "group_id": "cg_ex03",
+   "caption": "差分 2/2：cg_ex03_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 028：cg_ex04_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_ex04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex04_0101.jpg",
+   "asset_id": "cg_ex04_0101",
+   "group_id": "cg_ex04",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex04_0103.jpg",
+   "asset_id": "cg_ex04_0103",
+   "group_id": "cg_ex04",
+   "caption": "差分 2/3：cg_ex04_0103"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_ex04_0104.jpg",
+   "asset_id": "cg_ex04_0104",
+   "group_id": "cg_ex04",
+   "caption": "差分 3/3：cg_ex04_0104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 029：cg_km01_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km01_0101.jpg",
+   "asset_id": "cg_km01_0101",
+   "group_id": "cg_km01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km01_0102.jpg",
+   "asset_id": "cg_km01_0102",
+   "group_id": "cg_km01",
+   "caption": "差分 2/3：cg_km01_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km01_0201.jpg",
+   "asset_id": "cg_km01_0201",
+   "group_id": "cg_km01",
+   "caption": "差分 3/3：cg_km01_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 030：cg_km02_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km02_0101.jpg",
+   "asset_id": "cg_km02_0101",
+   "group_id": "cg_km02",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km02_0102.jpg",
+   "asset_id": "cg_km02_0102",
+   "group_id": "cg_km02",
+   "caption": "差分 2/3：cg_km02_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km02_0201.jpg",
+   "asset_id": "cg_km02_0201",
+   "group_id": "cg_km02",
+   "caption": "差分 3/3：cg_km02_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 5 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 031：cg_km03_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km03_0101.jpg",
+   "asset_id": "cg_km03_0101",
+   "group_id": "cg_km03",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km03_0103.jpg",
+   "asset_id": "cg_km03_0103",
+   "group_id": "cg_km03",
+   "caption": "差分 2/3：cg_km03_0103"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km03_0201.jpg",
+   "asset_id": "cg_km03_0201",
+   "group_id": "cg_km03",
+   "caption": "差分 3/3：cg_km03_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 032：cg_km04_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km04_0101.jpg",
+   "asset_id": "cg_km04_0101",
+   "group_id": "cg_km04",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km04_0102.jpg",
+   "asset_id": "cg_km04_0102",
+   "group_id": "cg_km04",
+   "caption": "差分 2/3：cg_km04_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km04_0103.jpg",
+   "asset_id": "cg_km04_0103",
+   "group_id": "cg_km04",
+   "caption": "差分 3/3：cg_km04_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 033：cg_km05_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km05_0101.jpg",
+   "asset_id": "cg_km05_0101",
+   "group_id": "cg_km05",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km05_0102.jpg",
+   "asset_id": "cg_km05_0102",
+   "group_id": "cg_km05",
+   "caption": "差分 2/3：cg_km05_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km05_0103.jpg",
+   "asset_id": "cg_km05_0103",
+   "group_id": "cg_km05",
+   "caption": "差分 3/3：cg_km05_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 034：cg_km06_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km06_0101.jpg",
+   "asset_id": "cg_km06_0101",
+   "group_id": "cg_km06",
+   "caption": "cg_km06_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 035：CG_KM07_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_KM07_0101.jpg",
+   "asset_id": "CG_KM07_0101",
+   "group_id": "cg_km07",
+   "caption": "CG_KM07_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 036：cg_km08_0103（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km08_0103.jpg",
+   "asset_id": "cg_km08_0103",
+   "group_id": "cg_km08",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km08_0201.jpg",
+   "asset_id": "cg_km08_0201",
+   "group_id": "cg_km08",
+   "caption": "差分 2/3：cg_km08_0201"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km08_0202.jpg",
+   "asset_id": "cg_km08_0202",
+   "group_id": "cg_km08",
+   "caption": "差分 3/3：cg_km08_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 037：cg_km09_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km09_0101.jpg",
+   "asset_id": "cg_km09_0101",
+   "group_id": "cg_km09",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km09_0102.jpg",
+   "asset_id": "cg_km09_0102",
+   "group_id": "cg_km09",
+   "caption": "差分 2/3：cg_km09_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km09_0103.jpg",
+   "asset_id": "cg_km09_0103",
+   "group_id": "cg_km09",
+   "caption": "差分 3/3：cg_km09_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 6 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 038：cg_km10_0106（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km10_0106.jpg",
+   "asset_id": "cg_km10_0106",
+   "group_id": "cg_km10",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km10_0107.jpg",
+   "asset_id": "cg_km10_0107",
+   "group_id": "cg_km10",
+   "caption": "差分 2/3：cg_km10_0107"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km10_0202.jpg",
+   "asset_id": "cg_km10_0202",
+   "group_id": "cg_km10",
+   "caption": "差分 3/3：cg_km10_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 039：cg_km11_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km11_0101.jpg",
+   "asset_id": "cg_km11_0101",
+   "group_id": "cg_km11",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km11_0102.jpg",
+   "asset_id": "cg_km11_0102",
+   "group_id": "cg_km11",
+   "caption": "差分 2/3：cg_km11_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km11_0103.jpg",
+   "asset_id": "cg_km11_0103",
+   "group_id": "cg_km11",
+   "caption": "差分 3/3：cg_km11_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 040：cg_km12_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km12_0101.jpg",
+   "asset_id": "cg_km12_0101",
+   "group_id": "cg_km12",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km12_0102.jpg",
+   "asset_id": "cg_km12_0102",
+   "group_id": "cg_km12",
+   "caption": "差分 2/2：cg_km12_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 041：cg_km13_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_km13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_km13_0101.jpg",
+   "asset_id": "cg_km13_0101",
+   "group_id": "cg_km13",
+   "caption": "cg_km13_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 042：cg_na01_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na01_0101.jpg",
+   "asset_id": "cg_na01_0101",
+   "group_id": "cg_na01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na01_0102.jpg",
+   "asset_id": "cg_na01_0102",
+   "group_id": "cg_na01",
+   "caption": "差分 2/3：cg_na01_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na01_0201.jpg",
+   "asset_id": "cg_na01_0201",
+   "group_id": "cg_na01",
+   "caption": "差分 3/3：cg_na01_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 043：cg_na02_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na02_0101.jpg",
+   "asset_id": "cg_na02_0101",
+   "group_id": "cg_na02",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na02_0201.jpg",
+   "asset_id": "cg_na02_0201",
+   "group_id": "cg_na02",
+   "caption": "差分 2/3：cg_na02_0201"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na02_0202.jpg",
+   "asset_id": "cg_na02_0202",
+   "group_id": "cg_na02",
+   "caption": "差分 3/3：cg_na02_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 7 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 044：cg_na03_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na03_0101.jpg",
+   "asset_id": "cg_na03_0101",
+   "group_id": "cg_na03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na03_0102.jpg",
+   "asset_id": "cg_na03_0102",
+   "group_id": "cg_na03",
+   "caption": "差分 2/2：cg_na03_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 045：cg_na04_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na04_0101.jpg",
+   "asset_id": "cg_na04_0101",
+   "group_id": "cg_na04",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na04_0102.jpg",
+   "asset_id": "cg_na04_0102",
+   "group_id": "cg_na04",
+   "caption": "差分 2/3：cg_na04_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na04_0103.jpg",
+   "asset_id": "cg_na04_0103",
+   "group_id": "cg_na04",
+   "caption": "差分 3/3：cg_na04_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 046：cg_na05_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na05_0101.jpg",
+   "asset_id": "cg_na05_0101",
+   "group_id": "cg_na05",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na05_0102.jpg",
+   "asset_id": "cg_na05_0102",
+   "group_id": "cg_na05",
+   "caption": "差分 2/3：cg_na05_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na05_0103.jpg",
+   "asset_id": "cg_na05_0103",
+   "group_id": "cg_na05",
+   "caption": "差分 3/3：cg_na05_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 047：cg_na06_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na06_0101.jpg",
+   "asset_id": "cg_na06_0101",
+   "group_id": "cg_na06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na06_0102.jpg",
+   "asset_id": "cg_na06_0102",
+   "group_id": "cg_na06",
+   "caption": "差分 2/2：cg_na06_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 048：cg_na07_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na07_0101.jpg",
+   "asset_id": "cg_na07_0101",
+   "group_id": "cg_na07",
+   "caption": "cg_na07_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 049：cg_na08_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na08_0101.jpg",
+   "asset_id": "cg_na08_0101",
+   "group_id": "cg_na08",
+   "caption": "cg_na08_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 050：cg_na09_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_na09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_na09_0101.jpg",
+   "asset_id": "cg_na09_0101",
+   "group_id": "cg_na09",
+   "caption": "cg_na09_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 051：CG_SR01_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR01_0101.jpg",
+   "asset_id": "CG_SR01_0101",
+   "group_id": "cg_sr01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR01_0201.jpg",
+   "asset_id": "CG_SR01_0201",
+   "group_id": "cg_sr01",
+   "caption": "差分 2/3：CG_SR01_0201"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR01_0202.jpg",
+   "asset_id": "CG_SR01_0202",
+   "group_id": "cg_sr01",
+   "caption": "差分 3/3：CG_SR01_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 8 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 052：CG_SR02_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR02_0101.jpg",
+   "asset_id": "CG_SR02_0101",
+   "group_id": "cg_sr02",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR02_0102.jpg",
+   "asset_id": "CG_SR02_0102",
+   "group_id": "cg_sr02",
+   "caption": "差分 2/3：CG_SR02_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR02_0103.jpg",
+   "asset_id": "CG_SR02_0103",
+   "group_id": "cg_sr02",
+   "caption": "差分 3/3：CG_SR02_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 053：CG_SR03_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR03_0101.jpg",
+   "asset_id": "CG_SR03_0101",
+   "group_id": "cg_sr03",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR03_0102.jpg",
+   "asset_id": "CG_SR03_0102",
+   "group_id": "cg_sr03",
+   "caption": "差分 2/3：CG_SR03_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR03_0103.jpg",
+   "asset_id": "CG_SR03_0103",
+   "group_id": "cg_sr03",
+   "caption": "差分 3/3：CG_SR03_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 054：cg_sr04_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr04_0101.jpg",
+   "asset_id": "cg_sr04_0101",
+   "group_id": "cg_sr04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr04_0102.jpg",
+   "asset_id": "cg_sr04_0102",
+   "group_id": "cg_sr04",
+   "caption": "差分 2/2：cg_sr04_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 055：CG_SR05_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR05_0101.jpg",
+   "asset_id": "CG_SR05_0101",
+   "group_id": "cg_sr05",
+   "caption": "CG_SR05_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 056：cg_sr06_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr06_0101.jpg",
+   "asset_id": "cg_sr06_0101",
+   "group_id": "cg_sr06",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr06_0104.jpg",
+   "asset_id": "cg_sr06_0104",
+   "group_id": "cg_sr06",
+   "caption": "差分 2/3：cg_sr06_0104"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr06_0201.jpg",
+   "asset_id": "cg_sr06_0201",
+   "group_id": "cg_sr06",
+   "caption": "差分 3/3：cg_sr06_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 057：cg_sr07_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr07_0101.jpg",
+   "asset_id": "cg_sr07_0101",
+   "group_id": "cg_sr07",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr07_0103.jpg",
+   "asset_id": "cg_sr07_0103",
+   "group_id": "cg_sr07",
+   "caption": "差分 2/3：cg_sr07_0103"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr07_0201.jpg",
+   "asset_id": "cg_sr07_0201",
+   "group_id": "cg_sr07",
+   "caption": "差分 3/3：cg_sr07_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 9 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 058：cg_sr08_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr08_0101.jpg",
+   "asset_id": "cg_sr08_0101",
+   "group_id": "cg_sr08",
+   "caption": "cg_sr08_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 059：CG_SR09_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_SR09_0101.jpg",
+   "asset_id": "CG_SR09_0101",
+   "group_id": "cg_sr09",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr09_0102.jpg",
+   "asset_id": "cg_sr09_0102",
+   "group_id": "cg_sr09",
+   "caption": "差分 2/3：cg_sr09_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr09_0103.jpg",
+   "asset_id": "cg_sr09_0103",
+   "group_id": "cg_sr09",
+   "caption": "差分 3/3：cg_sr09_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 060：cg_sr10_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr10_0101.jpg",
+   "asset_id": "cg_sr10_0101",
+   "group_id": "cg_sr10",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr10_0201.jpg",
+   "asset_id": "cg_sr10_0201",
+   "group_id": "cg_sr10",
+   "caption": "差分 2/3：cg_sr10_0201"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr10_0202.jpg",
+   "asset_id": "cg_sr10_0202",
+   "group_id": "cg_sr10",
+   "caption": "差分 3/3：cg_sr10_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 061：cg_sr11_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr11_0101.jpg",
+   "asset_id": "cg_sr11_0101",
+   "group_id": "cg_sr11",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr11_0102.jpg",
+   "asset_id": "cg_sr11_0102",
+   "group_id": "cg_sr11",
+   "caption": "差分 2/3：cg_sr11_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr11_0103.jpg",
+   "asset_id": "cg_sr11_0103",
+   "group_id": "cg_sr11",
+   "caption": "差分 3/3：cg_sr11_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 062：cg_sr12_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr12_0101.jpg",
+   "asset_id": "cg_sr12_0101",
+   "group_id": "cg_sr12",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr12_0102.jpg",
+   "asset_id": "cg_sr12_0102",
+   "group_id": "cg_sr12",
+   "caption": "差分 2/3：cg_sr12_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr12_0104.jpg",
+   "asset_id": "cg_sr12_0104",
+   "group_id": "cg_sr12",
+   "caption": "差分 3/3：cg_sr12_0104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 063：cg_sr13_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_sr13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr13_0101.jpg",
+   "asset_id": "cg_sr13_0101",
+   "group_id": "cg_sr13",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr13_0102.jpg",
+   "asset_id": "cg_sr13_0102",
+   "group_id": "cg_sr13",
+   "caption": "差分 2/3：cg_sr13_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_sr13_0103.jpg",
+   "asset_id": "cg_sr13_0103",
+   "group_id": "cg_sr13",
+   "caption": "差分 3/3：cg_sr13_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 10 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 064：CG_TM01_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_TM01_0101.jpg",
+   "asset_id": "CG_TM01_0101",
+   "group_id": "cg_tm01",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_TM01_0102.jpg",
+   "asset_id": "CG_TM01_0102",
+   "group_id": "cg_tm01",
+   "caption": "差分 2/3：CG_TM01_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm01_0103.jpg",
+   "asset_id": "cg_tm01_0103",
+   "group_id": "cg_tm01",
+   "caption": "差分 3/3：cg_tm01_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 065：cg_tm02_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm02_0101.jpg",
+   "asset_id": "cg_tm02_0101",
+   "group_id": "cg_tm02",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm02_0102.jpg",
+   "asset_id": "cg_tm02_0102",
+   "group_id": "cg_tm02",
+   "caption": "差分 2/3：cg_tm02_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm02_0103.jpg",
+   "asset_id": "cg_tm02_0103",
+   "group_id": "cg_tm02",
+   "caption": "差分 3/3：cg_tm02_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 066：cg_tm03_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm03_0101.jpg",
+   "asset_id": "cg_tm03_0101",
+   "group_id": "cg_tm03",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm03_0102.jpg",
+   "asset_id": "cg_tm03_0102",
+   "group_id": "cg_tm03",
+   "caption": "差分 2/3：cg_tm03_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm03_0104.jpg",
+   "asset_id": "cg_tm03_0104",
+   "group_id": "cg_tm03",
+   "caption": "差分 3/3：cg_tm03_0104"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 067：CG_TM04_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_TM04_0101.jpg",
+   "asset_id": "CG_TM04_0101",
+   "group_id": "cg_tm04",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_TM04_0102.jpg",
+   "asset_id": "CG_TM04_0102",
+   "group_id": "cg_tm04",
+   "caption": "差分 2/3：CG_TM04_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_TM04_0201.jpg",
+   "asset_id": "CG_TM04_0201",
+   "group_id": "cg_tm04",
+   "caption": "差分 3/3：CG_TM04_0201"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 068：cg_tm05_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm05_0101.jpg",
+   "asset_id": "cg_tm05_0101",
+   "group_id": "cg_tm05",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm05_0201.jpg",
+   "asset_id": "cg_tm05_0201",
+   "group_id": "cg_tm05",
+   "caption": "差分 2/3：cg_tm05_0201"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm05_0202.jpg",
+   "asset_id": "cg_tm05_0202",
+   "group_id": "cg_tm05",
+   "caption": "差分 3/3：cg_tm05_0202"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 11 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 069：cg_tm06_0101】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm06_0101.jpg",
+   "asset_id": "cg_tm06_0101",
+   "group_id": "cg_tm06",
+   "caption": "cg_tm06_0101"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 070：cg_tm07_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm07_0101.jpg",
+   "asset_id": "cg_tm07_0101",
+   "group_id": "cg_tm07",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm07_0102.jpg",
+   "asset_id": "cg_tm07_0102",
+   "group_id": "cg_tm07",
+   "caption": "差分 2/3：cg_tm07_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm07_0103.jpg",
+   "asset_id": "cg_tm07_0103",
+   "group_id": "cg_tm07",
+   "caption": "差分 3/3：cg_tm07_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 071：cg_tm08_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm08",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm08_0101.jpg",
+   "asset_id": "cg_tm08_0101",
+   "group_id": "cg_tm08",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm08_0102.jpg",
+   "asset_id": "cg_tm08_0102",
+   "group_id": "cg_tm08",
+   "caption": "差分 2/3：cg_tm08_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm08_0103.jpg",
+   "asset_id": "cg_tm08_0103",
+   "group_id": "cg_tm08",
+   "caption": "差分 3/3：cg_tm08_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 072：cg_tm09_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm09",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm09_0101.jpg",
+   "asset_id": "cg_tm09_0101",
+   "group_id": "cg_tm09",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm09_0102.jpg",
+   "asset_id": "cg_tm09_0102",
+   "group_id": "cg_tm09",
+   "caption": "差分 2/2：cg_tm09_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 073：cg_tm10_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm10",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm10_0101.jpg",
+   "asset_id": "cg_tm10_0101",
+   "group_id": "cg_tm10",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm10_0102.jpg",
+   "asset_id": "cg_tm10_0102",
+   "group_id": "cg_tm10",
+   "caption": "差分 2/3：cg_tm10_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm10_0103.jpg",
+   "asset_id": "cg_tm10_0103",
+   "group_id": "cg_tm10",
+   "caption": "差分 3/3：cg_tm10_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 074：cg_tm11_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm11",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm11_0101.jpg",
+   "asset_id": "cg_tm11_0101",
+   "group_id": "cg_tm11",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm11_0102.jpg",
+   "asset_id": "cg_tm11_0102",
+   "group_id": "cg_tm11",
+   "caption": "差分 2/3：cg_tm11_0102"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm11_0103.jpg",
+   "asset_id": "cg_tm11_0103",
+   "group_id": "cg_tm11",
+   "caption": "差分 3/3：cg_tm11_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 12 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 075：cg_tm12_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm12",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm12_0101.jpg",
+   "asset_id": "cg_tm12_0101",
+   "group_id": "cg_tm12",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm12_0102.jpg",
+   "asset_id": "cg_tm12_0102",
+   "group_id": "cg_tm12",
+   "caption": "差分 2/2：cg_tm12_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 076：cg_tm13_0101（共 3 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_tm13",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm13_0101.jpg",
+   "asset_id": "cg_tm13_0101",
+   "group_id": "cg_tm13",
+   "caption": "差分 1/3"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm13_0201.jpg",
+   "asset_id": "cg_tm13_0201",
+   "group_id": "cg_tm13",
+   "caption": "差分 2/3：cg_tm13_0201"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_tm13_0301.jpg",
+   "asset_id": "cg_tm13_0301",
+   "group_id": "cg_tm13",
+   "caption": "差分 3/3：cg_tm13_0301"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 077：cg_um01_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_um01",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um01_0101.jpg",
+   "asset_id": "cg_um01_0101",
+   "group_id": "cg_um01",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um01_0102.jpg",
+   "asset_id": "cg_um01_0102",
+   "group_id": "cg_um01",
+   "caption": "差分 2/2：cg_um01_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 078：cg_um02_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_um02",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um02_0101.jpg",
+   "asset_id": "cg_um02_0101",
+   "group_id": "cg_um02",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um02_0103.jpg",
+   "asset_id": "cg_um02_0103",
+   "group_id": "cg_um02",
+   "caption": "差分 2/2：cg_um02_0103"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 079：CG_UM03_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_um03",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_UM03_0101.jpg",
+   "asset_id": "CG_UM03_0101",
+   "group_id": "cg_um03",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_UM03_0102.jpg",
+   "asset_id": "CG_UM03_0102",
+   "group_id": "cg_um03",
+   "caption": "差分 2/2：CG_UM03_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 080：cg_um04_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_um04",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um04_0101.jpg",
+   "asset_id": "cg_um04_0101",
+   "group_id": "cg_um04",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um04_0102.jpg",
+   "asset_id": "cg_um04_0102",
+   "group_id": "cg_um04",
+   "caption": "差分 2/2：cg_um04_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 081：CG_UM05_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_um05",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_UM05_0101.jpg",
+   "asset_id": "CG_UM05_0101",
+   "group_id": "cg_um05",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/CG_UM05_0102.jpg",
+   "asset_id": "CG_UM05_0102",
+   "group_id": "cg_um05",
+   "caption": "差分 2/2：CG_UM05_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "pagebreak",
+   "speaker": "",
+   "text": "",
+   "chapter_title": "CG 画廊（第 13 节）"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 082：cg_um06_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_um06",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um06_0101.jpg",
+   "asset_id": "cg_um06_0101",
+   "group_id": "cg_um06",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um06_0102.jpg",
+   "asset_id": "cg_um06_0102",
+   "group_id": "cg_um06",
+   "caption": "差分 2/2：cg_um06_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【CG 083：cg_um07_0101（共 2 张）】（未在本路径出场 / 隐藏 CG）",
+   "anchor": "cggroup-cg_um07",
+   "role": "branch_item"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um07_0101.jpg",
+   "asset_id": "cg_um07_0101",
+   "group_id": "cg_um07",
+   "caption": "差分 1/2"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/091-Summer Pockets/cg_um07_0102.jpg",
+   "asset_id": "cg_um07_0102",
+   "group_id": "cg_um07",
+   "caption": "差分 2/2：cg_um07_0102"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "【未在本路径出场 / 隐藏 CG】",
+   "role": "fork_note"
   }
  ],
- "status": []
+ "status": [],
+ "cover": "data/cg_assets/091-Summer Pockets/cover.jpg"
 }

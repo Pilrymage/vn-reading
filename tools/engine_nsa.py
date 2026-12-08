@@ -35,6 +35,112 @@ class NsaEntry:
     ulen: int
 
 
+def decode_spb(raw: bytes) -> bytes:
+    """Decode NScripter SPB (`comp=1`) bitstream into uncompressed 24-bit BMP bytes."""
+    if len(raw) < 5:
+        raise ValueError("Truncated SPB stream")
+    w, h = struct.unpack_from(">HH", raw, 0)
+    if w == 0 or h == 0:
+        raise ValueError(f"Invalid SPB dimensions {w}x{h}")
+    n = w * h
+    pos = 4
+    bb = 0
+    bc = 0
+    rl = len(raw)
+
+    planes: list[bytearray] = []
+    for _ in range(3):
+        buf = bytearray(n)
+        while bc < 8:
+            bb = ((bb << 8) | (raw[pos] if pos < rl else 0)) & 0xFFFF
+            pos += 1
+            bc += 8
+        bc -= 8
+        c = (bb >> bc) & 0xFF
+        bb &= (1 << bc) - 1
+        buf[0] = c
+        cnt = 1
+        while cnt < n:
+            while bc < 3:
+                bb = ((bb << 8) | (raw[pos] if pos < rl else 0)) & 0xFFFF
+                pos += 1
+                bc += 8
+            bc -= 3
+            t = (bb >> bc) & 7
+            bb &= (1 << bc) - 1
+            if t == 0:
+                end = cnt + 4
+                if end <= n:
+                    buf[cnt:end] = bytes([c]) * 4
+                else:
+                    buf[cnt:n] = bytes([c]) * (n - cnt)
+                cnt = end
+                continue
+            if t == 7:
+                while bc < 1:
+                    bb = ((bb << 8) | (raw[pos] if pos < rl else 0)) & 0xFFFF
+                    pos += 1
+                    bc += 8
+                bc -= 1
+                m = ((bb >> bc) & 1) + 1
+                bb &= (1 << bc) - 1
+            else:
+                m = t + 2
+            mask = (1 << m) - 1
+            if m == 8:
+                for _ in range(4):
+                    while bc < 8:
+                        bb = ((bb << 8) | (raw[pos] if pos < rl else 0)) & 0xFFFF
+                        pos += 1
+                        bc += 8
+                    bc -= 8
+                    c = (bb >> bc) & 0xFF
+                    bb &= (1 << bc) - 1
+                    if cnt < n:
+                        buf[cnt] = c
+                    cnt += 1
+            else:
+                for _ in range(4):
+                    while bc < m:
+                        bb = ((bb << 8) | (raw[pos] if pos < rl else 0)) & 0xFFFF
+                        pos += 1
+                        bc += 8
+                    bc -= m
+                    k = (bb >> bc) & mask
+                    bb &= (1 << bc) - 1
+                    c = (c + (k >> 1) + 1 if (k & 1) else c - (k >> 1)) & 0xFF
+                    if cnt < n:
+                        buf[cnt] = c
+                    cnt += 1
+        # Un-zigzag even (L->R) / odd (R->L) top-down rows
+        fixed = bytearray(n)
+        for y in range(h):
+            s = y * w
+            row = buf[s : s + w]
+            fixed[s : s + w] = row[::-1] if (y & 1) else row
+        planes.append(fixed)
+
+    # Assemble bottom-up 24-bit BGR BMP (planes are B, G, R top-down)
+    row_stride = (w * 3 + 3) & ~3
+    pad_len = row_stride - w * 3
+    img_size = row_stride * h
+    out = bytearray(54 + img_size)
+    struct.pack_into("<2sIHHI", out, 0, b"BM", 54 + img_size, 0, 0, 54)
+    struct.pack_into("<IIIHHIIIIII", out, 14, 40, w, h, 1, 24, 0, img_size, 0, 0, 0, 0)
+    b_pl, g_pl, r_pl = planes
+    # Interleave BGR per pixel using slice assignment for speed
+    bgr_top = bytearray(n * 3)
+    bgr_top[0::3] = b_pl
+    bgr_top[1::3] = g_pl
+    bgr_top[2::3] = r_pl
+    row_bytes = w * 3
+    for y in range(h):
+        src_off = (h - 1 - y) * row_bytes
+        dst_off = 54 + y * row_stride
+        out[dst_off : dst_off + row_bytes] = bgr_top[src_off : src_off + row_bytes]
+    return bytes(out)
+
+
 class StandardNsa:
     """Reader for standard big-endian NScripter `.nsa` archives.
 
@@ -95,6 +201,8 @@ class StandardNsa:
             raw = fh.read(entry.clen)
         if entry.comp == 0:
             return raw
+        if entry.comp == 1:
+            return decode_spb(raw)
         if entry.comp == 2:
             return zlib.decompress(raw)
         raise NotImplementedError(
