@@ -1,0 +1,41 @@
+{
+  "slug": "minori",
+  "engine": "minori PAZ / Musica (exef2paz-compatible)",
+  "titles": [
+    {
+      "root": "085-Ef A Fairy Tale of the Two",
+      "status": "failed",
+      "source": "天使的日曜日(精简版)（高质量）/scr_sc.paz (2712.6MB bg_sc.paz / 407MB mov_sc.paz / 223MB voice_sc.paz 一律未碰，只解脚本包)",
+      "codec": "",
+      "records": 0,
+      "chars": 0,
+      "chinese": true,
+      "notes": "确认为中文熟肉版（汉化组 galstars，子目录名「高质量」即汉化版；effd_cn.txt 为安装说明，简体中文）。引擎与 eden* 完全相同（minori PAZ，同样的 36 字节头 + Blowfish TOC + per-type PRGA），代码已能正确解 eden*/Trinoline，唯独本作的 per-title 32 字节密钥不在公开表里。",
+      "obstacle": "缺少 ef_fd（天使の日曜日）的 PAZ 密钥，字节级证据如下。\n\n[1] 头部：scr_sc.paz 前 0x24 字节 = cfccf5ccceaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa32abaaaa。tag[0..0x20]=cf cc f5 cc ce aa*27（18 字节高熵 + 26 字节 0xAA 填充，与 eden 的 'eden_main'+0 不同，本作 tag 被整体 XOR 过或本身就是随机 project id）。simple_key = b[0x23] = 0xAA。toc_len 字段 raw = 32 ab aa aa，XOR 0xAA 后 = 0x2C8 = 712（与 eden scr_cn 的 0x2C8 一致），且 0x24+0x2C8 < 文件长度 1133532，sizeof(PAZHDR)=0x24 与 exef2paz 的 struct 完全吻合 —— 头部结构判定无歧义。\n\n[2] TOC 确为密文：XOR 0xAA 后的 toc[0x00:0x20] = f85be2cc9dd0bc018c05fab3b5a05dccbbc296323166922ccd6b541e09f3a6bb，256 种字节全出现（unique=238），无任何 ASCII 串；全文扫描 1.13MB 只找到 2 段 >=12 字节的连续可打印串（b|d~@i$ji=2B 与 q?)Wxc6E=@49），即数据区同样已加密，不存在明文脚本旁路（对比：eden/Trinoline 的 .sc 解出即为明文）。\n\n[3] 已穷举的假设（全部返回 entry_count 不在 1..0x20000，即解密无效）：\n  - 密钥集合：本仓库 195 个候选密钥，来自 exef2paz GAME_INFO 的 ef-first-jp / ef-first-en / ef-first-en-steam / ef-latter-jp(en,NNL,steam) / eden*-jp / eden*-en-steam / eden*-PLUS+MOSAIC / Trinoline-jp / Trinoline-en-steam 的 32 个 archive 前缀（scr/bg/st/sys/mov/se/voice/pm*），toc_key 与 dat_key 两套都试。\n  - 每个密钥 × 2 种块字节序（<II / >II）× 2 种半块交换（decipher 返回是否 swap）= 4 种 Blowfish 变体。\n  - 2 个 toc_len 偏移（0x20 与 0x24）。\n  合计 195 × 4 × 2 ≈ 1560 次解密，零命中。\n\n[4] Blowfish 实现本身已用标准测试向量验证：key=0 时 encipher(0,0,0,0) = 4EF997456198DD78，且 decipher(encipher(x)) == x，解密器无误。同一份代码对 eden* scr_cn.paz（22 条目）与 Trinoline scr.paz（116 条目）均解出合法索引，说明格式判定与代码路径正确，问题只在密钥。\n\n[5] 密钥来源已排查：\n  - GARbro（morkt/GARbro ArcFormats/Musica/ArcPAZ.cs）根本不含密钥，运行时由 PazOptions 对话框问用户，ArcKeys 字典为空。\n  - Inori/FuckGalEngine 的 fuckpaz main.cpp 密钥表共 25 部作品，ef 系列只列了 first/latter tale，没有 ef_fd（天使の日曜日）。\n  - 论文/教程类来源（cnblogs Dir-A、coffeageno、cr173）只提到 exef2paz 需要 game index，未贴表。\n  - imKota/fuckpaz（适配好密钥的 fork）在 GitHub 上已被删除（api.github.com/repos/imKota/fuckpaz → 404），jsDelivr 亦 404。\n  - 本作自带 ef_fd_cn.exe / effd_sc.dll / ucidec.dll / ucadec.dll 中不含任何已知 32 字节密钥（用 eden 的已知密钥做子串比对，全部 False）。\n\n结论：这是纯密钥缺失，不是格式问题。拿到 ef_fd 的 32 字节 toc_key/dat_key 后，直接 python tools/extract_paz.py 085-... 即可出书，代码路径已在另两部上验证。"
+    },
+    {
+      "root": "086-Eden",
+      "status": "ok",
+      "source": "eden/scr_cn.paz（汉化补丁脚本包，22 个 .sc）+ 交叉核对 eden/scr.paz（日文原版 25 个 .sc）",
+      "codec": "gbk",
+      "records": 8858,
+      "chars": 154973,
+      "chinese": true,
+      "notes": "汉化补丁把整个 scr 包替换成 scr_cn.paz，但其内部 PAZ 是用 eden* PLUS+MOSAIC 的密钥封的（tag='eden_main'，index_key=3a49b4ff… 即 GAME_INFO 里 'eden* (jp)/pmscr' 和 'eden* PLUS+MOSAIC (en steam)/scr' 共用的那一把）。正文列是 GBK，而 .message 的「人名」列仍是 Shift-JIS —— 两列必须分别解码，混用会得到「僔僆儞」这类假汉字（正是之前踩的坑）。11 个说话人（エリカ/シオン/ナツメ/ラヴィ/亮/兵士Ａ…）已用 cp932 正确还原。",
+      "obstacle": ""
+    },
+    {
+      "root": "088-Trinoline",
+      "status": "ok",
+      "source": "088-Trinoline/scr.paz（116 个条目，其中 106 个 .sc，K00–K61 章节脚本）",
+      "codec": "cp932",
+      "records": 22564,
+      "chars": 1210448,
+      "chinese": false,
+      "notes": "本作为 trinoline_en_AA 英文版（tag 亦为 'trinoline_en_AA'），实测密钥命中 'Trinoline (en steam)' 那一组（version=1）。脚本是 cp932 编码的英文，不是日文，也没有中文——按用户定义（只有中文算熟肉）如实标生肉，未伪造。若日后要熟肉，需要 R18Patch/汉化补丁里的 scr 包，本目录没有。.sc 用 unobfuscate3（asmodean per-file PRGA，seed = '<name小写> %08X ' % length + crud['sc']）解出，ver=1 时跳过 CRC32 轮；用 ver=0 或 ver=1 结果相同，说明该作走的是 version<2 分支。",
+      "obstacle": ""
+    }
+  ],
+  "format_notes": "【minori PAZ 格式，实测总结】\n1) 头部固定 0x24 字节：+0x00 u8[32] project tag（如 'eden_main' / 'trinoline_en_AA'，直接当 ASCII 读），+0x20 u32 toc_len。整个 0x24 头 + TOC + 数据区全部 XOR simple_key，而 simple_key = (toc_len >> 24) & 0xFF —— 先按 b[0x23] 异或全部，才能读出 toc_len。\n2) TOC 用 **index_key** 做 Blowfish-ECB 解密（不是 data_key！GARbro 源码此处极易看错）。明文：u32 entry_count，然后每条 = NUL 结尾 Shift-JIS 文件名 + u64 offset(绝对) + u32 original_length + u32 length + u32 padded_length + u32 compressed。\n3) 正文：读 padded_length 字节 → XOR simple_key → 用 **data_key** Blowfish 解密；compressed=1 走 raw deflate（wbits=-15），compressed=0 且该 title 有 crud 串时再跑 unobfuscate3(seed='<name> %08X ' + crud['sc'], version)。Trinoline 的 .sc 全部 compressed=0，eden 的 .sc 也全部 compressed=0。\n4) 密钥是「按 title × 按 archive 前缀（scr/st/bg/sys/mov/se/voice/pm*）」的 32 字节表，出自 asmodean 的 exef2paz（Inori/FuckGalEngine 有转录，imKota 的 fork 已从 GitHub 删除）。GARbro 本身**不含**密钥，只在运行时问用户。\n5) 脚本是纯文本：.message<TAB>delay<TAB>voice<TAB>name<TAB>text，另有 .select/.label/.panel/.transition/.stage 等。\\n 分段、\\v\\a 丢弃、\\I..\\P 去标记保文本。\n6) 汉化包会整体替换 paz 文件但沿用日文 archive 前缀，所以 scr_cn.paz 要用父 title 的 'scr'（或 'pmscr'）密钥；文件名并不等于密钥名，需按密钥逐个试解并看 entry_count 是否落在合理区间来判定。\n7) 坑：中文汉化包常见「正文 GBK、人名列仍 SJIS」的混排，两列必须分别解码；用统一编码会把人名解成 '僔僆儞' 这类罕见汉字（GBK 读 SJIS 的典型症状），而正文完全正常，很容易漏过。",
+  "blocked": "085-Ef A Fairy Tale of the Two：仅缺 ef_fd 的 32 字节 PAZ 密钥（toc_key/dat_key），格式、代码、头部解析、XOR/Blowfish/PRGA 全部已通并在 eden*/Trinoline 上验证。证据见该条 obstacle：头部 cfccf5ccceaa…32abaaaa、simple_key=0xAA、toc_len=0x2C8、1560 次密钥×字节序×偏移穷举零命中、Blowfish 测试向量 4EF997456198DD78 通过。"
+}

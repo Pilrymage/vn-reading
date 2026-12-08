@@ -1,0 +1,138 @@
+[
+ {
+  "war": "AYAL_A0.WAR",
+  "index_offset": 145944250,
+  "avail": 1835,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid code lengths set"
+ },
+ {
+  "war": "AYAL_B0.WAR",
+  "index_offset": 308516773,
+  "avail": 11237,
+  "zlib_head": "75 8a",
+  "zlib_head_ok": false,
+  "inflate": null
+ },
+ {
+  "war": "AYAL_B1.WAR",
+  "index_offset": 219422789,
+  "avail": 19271,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid code lengths set"
+ },
+ {
+  "war": "AYAL_B2.WAR",
+  "index_offset": 11655483,
+  "avail": 1937,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid code lengths set"
+ },
+ {
+  "war": "AYAL_C0.WAR",
+  "index_offset": 10395432,
+  "avail": 957,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid block type"
+ },
+ {
+  "war": "AYAL_D0.WAR",
+  "index_offset": 12043094,
+  "avail": 482,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid code lengths set"
+ },
+ {
+  "war": "AYAL_E0.WAR",
+  "index_offset": 143499153,
+  "avail": 4284,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid block type"
+ },
+ {
+  "war": "AYAL_M0.WAR",
+  "index_offset": 45029699,
+  "avail": 498,
+  "zlib_head": "37 97",
+  "zlib_head_ok": false,
+  "inflate": null
+ },
+ {
+  "war": "AYAL_S0.WAR",
+  "index_offset": 17706148,
+  "avail": 7826,
+  "zlib_head": "38 da",
+  "zlib_head_ok": false,
+  "inflate": null
+ },
+ {
+  "war": "AYAL_T0.WAR",
+  "index_offset": 55671,
+  "avail": 133,
+  "zlib_head": "28 88",
+  "zlib_head_ok": false,
+  "inflate": null
+ },
+ {
+  "war": "AYAL_T1.WAR",
+  "index_offset": 3950703,
+  "avail": 3208,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid code lengths set"
+ },
+ {
+  "war": "AYAL_V0.WAR",
+  "index_offset": 187936236,
+  "avail": 60065,
+  "zlib_head": "8e 88",
+  "zlib_head_ok": false,
+  "inflate": null
+ },
+ {
+  "war": "AYAL_V1.WAR",
+  "index_offset": 183893186,
+  "avail": 59780,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid code lengths set"
+ },
+ {
+  "war": "AYAL_V2.WAR",
+  "index_offset": 202849694,
+  "avail": 60099,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid code lengths set"
+ },
+ {
+  "war": "AYAL_V3.WAR",
+  "index_offset": 204176467,
+  "avail": 60324,
+  "zlib_head": "73 11",
+  "zlib_head_ok": false,
+  "inflate": null
+ },
+ {
+  "war": "AYAL_V4.WAR",
+  "index_offset": 221064305,
+  "avail": 60665,
+  "zlib_head": "5d 5b",
+  "zlib_head_ok": false,
+  "inflate": null
+ },
+ {
+  "war": "AYAL_V5.WAR",
+  "index_offset": 111324484,
+  "avail": 33212,
+  "zlib_head": "78 da",
+  "zlib_head_ok": true,
+  "inflate": "ERR Error -3 while decompressing data: invalid code lengths set"
+ }
+]

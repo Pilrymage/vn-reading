@@ -1,0 +1,88 @@
+{
+ "root": "085-Ef A Fairy Tale of the Two",
+ "file": "天使的日曜日(精简版)（高质量）/scr_sc.paz (1,133,532 B) + ef_fd_cn.exe (663,040 B) + effd_sc.dll (11,776 B)",
+ "codec": "",
+ "engine": "minori PAZ (Musica) + 自家 `Amano` 两级 LZMA 壳",
+ "tag": "生肉",
+ "note": "第三轮：把壳彻底跑起来（LZMA stage-1 + stage-2 loader 都进了 unicorn），并解开了 exe 的整张字符串表（RC4 种子 = ascii \"ef_fd.chm\"），但 PAZ 的 TOC 仍解不开：0xbb150/0xbb290 那 64 字节在镜像里是密文，喂给该 exe 自己的（已核实为标准的）Blowfish 解任何一个 .paz 的 TOC 都是随机串（264 组组合 0 命中）。stage-2 loader 在 1,601,536 B 的 dump 镜像上第 27 条指令就撞到越界 thunk `jmp dword ptr [0x9e4fd1]`（地址 10.4 MB，超出 SizeOfImage 0x187000），说明真实进程映射远大于 PE 头声明，故 hook 不到运行时密钥。无正文可抽，按 failed 落盘。",
+ "stats": {
+  "records": 0,
+  "chars": 0,
+  "paz_archives": 8,
+  "key_combinations_tried": 264,
+  "key_hits": 0,
+  "rc4_string_seed": "ef_fd.chm",
+  "rc4_strings_decoded": 11,
+  "unpack_instr": 134394691,
+  "stage2_instr_before_crash": 27
+ },
+ "status": "failed",
+ "evidence": {
+  "rc4_string_layer": {
+   "ksa": "rva 0x1b28b (__thiscall: ecx=state, [esp+4]=keyptr, [esp+8]=keylen, len<1 -> strlen)",
+   "prga": "rva 0x1b327",
+   "string_decryptor": "rva 0x1aed2 (`mov bl,[esi]; call PRGA; xor bl,al; mov [esi],bl`, NUL-terminated)",
+   "seed_pointer_slot": "rva 0xbb038 -> dword 0x004bb464",
+   "seed": "ef_fd.chm (9 bytes, ascii, rva 0xbb464 after the game's own string table)",
+   "seed_usecount": "11 code references to [0x4bb038] (0x1394c 0x13975 0x13a18 0x13a2a 0x13a3d 0x13c73 0x13c86 0x13c9e 0x13cb6 0x1552c 0x15544)",
+   "decoded_strings": [
+    "SOFTWARE\\\\minori\\\\ef_fd (rva 0xbb728)",
+    "SerialCode (0xbb51c)",
+    "kernel32.dll (0xbb540)",
+    "GetLocalTime (0xbb550)",
+    "InstallKeyCode (0xbb50c)",
+    "31t2Edk4 / G4YS36o7 / umTkCwX7 / 97Hy2gfd (0xbb400/0xbb409/0xbb412/0xbb41b)"
+   ]
+  },
+  "blowfish_checks": {
+   "p_table_rva": "0x9b778 (18 dwords)",
+   "s_boxes_rva": ["0x9b7c0", "0x9bbc0", "0x9bfc0", "0x9c3c0"],
+   "identical_to_stock": true,
+   "key_schedule": "rva 0x1a32f (4 key bytes/word, index wraps at keylen, 18 P + 4x256 S)",
+   "decrypt_buf": "rva 0x1a4b8 (ECB over [obj+4]/8 blocks, xl=[block]^P[17], no chaining)"
+  },
+  "key_material": {
+   "index_key_source": "rva 0xbb150, 32 bytes, copied by Array<byte>::set at 0x13d43 into object 0x4d44b0 ([this+0x1b0])",
+   "data_key_source": "rva 0xbb290, 32 bytes, copied at 0x13d5a into object 0x4d17d8 ([this+0x1b4])",
+   "references_to_0x4bb150_in_whole_image": 1,
+   "references_to_0x4bb290_in_whole_image": 1,
+   "block0_hex": "bbd7c85c03534d81338ea42b60515d0127381dc599aa44f3bfe6a20438f4afd0",
+   "verdict": "not the final key: 264 (archive x key-slot x byte-order) Blowfish/TOC combinations gave 0 plausible entry counts"
+  },
+  "sweeps_all_negative": {
+   "all_archives_all_slots": "8 .paz x 11 slots(0xbb150+32*i) x {raw,rev,u32rev} = 264 combos, 0 hits (criterion 0<count<0x20000)",
+   "toc_variants_scr_sc": "ECB / dword-swapped / CBC(iv=0) / CBC(iv=first block) / encipher-direction, all garbage (count 0xcc5eef23 etc.)",
+   "key_slices": "0xbb150+{0,4,8,12} x len{32,40,48,56} and 0xbb290 likewise, 0 hits",
+   "string_keys": "ef_fd.chm / ef_fd / ef_fd_cn / SOFTWAARE-minori-ef_fd / SerialCode / scr_sc.paz / names.txt / system.dat / the 4 8-char codes, 0 hits",
+   "serial_codes_as_rc4_seeds": "4 codes x len{32,40,48,56} on both blocks, 0 hits",
+   "rc4_sliding_keystream": "RC4(\"ef_fd.chm\") keystream offsets 0..0x2000 for both blocks, 0 hits",
+   "direct_transforms": "RC4(key=block) / XOR(block repeated) / unobfuscate3 v1&v2 on the TOC itself, 0 hits"
+  },
+  "emulation": {
+   "tool": "tools/engine_amano_hook.py",
+   "stage1": "entry 0x14b2c0, LZMA decode, stops exactly at rva 0x99da5 after 134,394,691 instructions; snapshot state saved to out/085_ef/stage2_state.json (eax=0x54be20 ebx=0x148fff ecx=0x149000 esi=0x54a000 edi=0x54b2c5 ebp=0xffffa000 esp=0x13fffee0)",
+   "stage2": "rva 0x99da5 = packer stage-2 loader: 7-bit-delta relocation decoder, `call/pop` self-location, `add [eax+6],eax` in-place relocation of two `jmp dword ptr [abs]` thunks, `cmp byte [eax],'M'` MZ check, PE section-table walk",
+   "stage2_crash": "27 instructions in: `jmp dword ptr [0x9e4fd1]` -> slot 0x9e4fd1 (=10,375,121) is far outside SizeOfImage 0x187000; after the in-place relocation the operand becomes 0xE7EE9E. The real process obviously maps far more than the packed PE advertises, so the 1,601,536 B dump cannot run stage 2.",
+   "import_table_finding": "ef_fd_cn.exe keeps only 13 imports (one per DLL: effd_sc.dll!GetModuleHandleA/GetProcAddress, USER32!GetDC, SHELL32!SHGetMalloc, ole32!CoInitialize, IMM32!ImmGetContext, IMAGEHLP!MakeSureDirectoryPathExists, DDRAW!DirectDrawCreateEx, DSOUND!ord1, VERSION!VerQueryValueA, WINMM!timeSetEvent, GDI32!DeleteDC, ADVAPI32!RegCloseKey); the game's real IAT (rva 0x9a000..) is all zeros in the file and is rebuilt at runtime."
+  },
+  "chinese_patch": {
+   "dll": "effd_sc.dll (11,776 B)",
+   "kind": "kernel32 proxy DLL, exports GetModuleHandleA + GetProcAddress only, imported by ef_fd_cn.exe",
+   "strings": ["save_sc\\\\", "Software\\\\minori\\\\ef_fd", "SerialCode", "ucadec.dll", "ucidec.dll", "UCAFree/UCADecode2/UCIDecode/UCIFree"],
+   "implication": "the patch dumps already-decrypted scripts to save_sc\\ inside the game process; it carries no PAZ key material (no Blowfish tables, no .paz strings, .Amano section is plain code)"
+  },
+  "tools": [
+   "tools/engine_amano_ana.py",
+   "tools/engine_amano_hook.py",
+   "tools/engine_paz_ef3.py",
+   "tools/engine_paz_ef3_probe.py",
+   "tools/engine_paz_ef3_hypo.py",
+   "tools/engine_paz_ef3_hypo2.py",
+   "tools/engine_paz_ef3_hypo3.py",
+   "tools/engine_paz_ef3_hypo4.py",
+   "tools/engine_paz_ef3_rc4off.py"
+  ],
+  "trial_log": "data/engine_trials/ef3.json"
+ },
+ "blocked_reason": "PAZ TOC 的 32 字节密钥在镜像里是密文，而它唯一的静态消费点（0x13d43 的 Array<byte>::set）在拷贝时不做解密，全镜像对 0x4bb150 只有 1 处引用 —— 即明文只能由壳的 stage-2（或游戏自身更晚的代码）在运行时还原。stage-2 loader 需要比 dump 镜像（1,601,536 B）大得多的映射（要访问 rva 0x9e4fd1），本轮 unicorn 环境在第 27 条指令就撞越界 thunk，因此 KSA/Blowfish 的运行时密钥 hook 不到，无正文。"
+}

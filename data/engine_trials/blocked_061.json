@@ -1,0 +1,274 @@
+{
+  "root": "061-Ayakashibito",
+  "file": "Future-h\\AYAL_T0.WAR .. AYAL_V5.WAR (17 个 WARC 1.7 容器) + AYA.ISO",
+  "codec": "",
+  "engine": "ShiinaRio (Rio Shiina v2.37) / WARC 1.7 + Yoshikun crypt",
+  "tag": "生肉",
+  "note": "第四轮验证「数据不对」：AYA.ISO 内的 AYAL_T0.WAR 与解包目录里的同名文件逐字节相同（55804 字节，0 处差异，md5 182516641D98BEA13017BC1A92989B60），索引偏移 0xD977 之后的 133 字节也完全相同。所以不是安装器/汉化改写的数据。整条读取通路已从 Ayakasi.exe 机器码逐条复核（ReadFile→Decrypt(0x440de0,0xA0000)→全缓冲 dword^=index_offset→0x441640 先 ^0x55 再 inflate 且要求 Z_STREAM_END），中间没有第二次变换；Decrypt 循环、CryptKey(0x478a34, 64 字节)、0x400 钳位、len==0xA0000 跳过 fac 分支都与移植版逐指令一致。结果仍是 0/17 可 inflate：10/17 能解出合法 zlib 头 78 DA（含 mod-31 校验），但从第一个 deflate 字节（缓冲 +10）起就非法。",
+  "stats": {
+    "war_files_on_disk": 24,
+    "war_warc": 17,
+    "war_mpeg_ps_renamed": 7,
+    "decrypt_to_valid_zlib_header": 10,
+    "inflating": 0,
+    "records": 0,
+    "chars": 0
+  },
+  "records": [],
+  "status": "failed",
+  "evidence": {
+    "iso_member": {
+      "name": "AYAL_T0.WAR",
+      "lba": 886953,
+      "offset": "0x6c454800",
+      "bytes": 55804
+    },
+    "identical_to_installed": true,
+    "differing_bytes": 0,
+    "index_offset": "0xD977",
+    "index_bytes_available": 133,
+    "plain_index_first_16": "9c 92 fa c1 65 c2 e8 5d 28 88 44 30 00 8d 5e 5e",
+    "plain_index_byte8": "0x28",
+    "zlib_header_ok": false,
+    "per_file": [
+      {
+        "file": "AYAL_A0.WAR",
+        "bytes": 145946085,
+        "index_offset": "0x8b2eeba",
+        "index_avail": 1835,
+        "plain_index_8_11": "78da758b",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 7,
+          "error": "invalid code lengths set",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_B0.WAR",
+        "bytes": 308528010,
+        "index_offset": "0x126397a5",
+        "index_avail": 11237,
+        "plain_index_8_11": "758a7df6",
+        "valid_zlib_header": false
+      },
+      {
+        "file": "AYAL_B1.WAR",
+        "bytes": 219442060,
+        "index_offset": "0xd142045",
+        "index_avail": 19271,
+        "plain_index_8_11": "78da7dbd",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 10,
+          "error": "invalid code lengths set",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_B2.WAR",
+        "bytes": 11657420,
+        "index_offset": "0xb1d93b",
+        "index_avail": 1937,
+        "plain_index_8_11": "78da6d97",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 10,
+          "error": "invalid code lengths set",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_C0.WAR",
+        "bytes": 10396389,
+        "index_offset": "0x9e9f28",
+        "index_avail": 957,
+        "plain_index_8_11": "78da26f8",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 2,
+          "error": "invalid block type",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_D0.WAR",
+        "bytes": 12043576,
+        "index_offset": "0xb7c356",
+        "index_avail": 482,
+        "plain_index_8_11": "78da2ca9",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 7,
+          "error": "invalid code lengths set",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_E0.WAR",
+        "bytes": 143503437,
+        "index_offset": "0x88d9f91",
+        "index_avail": 4284,
+        "plain_index_8_11": "78da2628",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 2,
+          "error": "invalid block type",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_F.WAR",
+        "bytes": 67291140,
+        "kind": "not WARC"
+      },
+      {
+        "file": "AYAL_G.WAR",
+        "bytes": 130193412,
+        "kind": "not WARC"
+      },
+      {
+        "file": "AYAL_H.WAR",
+        "bytes": 165236740,
+        "kind": "not WARC"
+      },
+      {
+        "file": "AYAL_I.WAR",
+        "bytes": 146374660,
+        "kind": "not WARC"
+      },
+      {
+        "file": "AYAL_J.WAR",
+        "bytes": 130596868,
+        "kind": "not WARC"
+      },
+      {
+        "file": "AYAL_K.WAR",
+        "bytes": 130596868,
+        "kind": "not WARC"
+      },
+      {
+        "file": "AYAL_L.WAR",
+        "bytes": 130596868,
+        "kind": "not WARC"
+      },
+      {
+        "file": "AYAL_M0.WAR",
+        "bytes": 45030197,
+        "index_offset": "0x2af1943",
+        "index_avail": 498,
+        "plain_index_8_11": "37975925",
+        "valid_zlib_header": false
+      },
+      {
+        "file": "AYAL_S0.WAR",
+        "bytes": 17713974,
+        "index_offset": "0x10e2ca4",
+        "index_avail": 7826,
+        "plain_index_8_11": "38da759c",
+        "valid_zlib_header": false
+      },
+      {
+        "file": "AYAL_T0.WAR",
+        "bytes": 55804,
+        "index_offset": "0xd977",
+        "index_avail": 133,
+        "plain_index_8_11": "28884430",
+        "valid_zlib_header": false
+      },
+      {
+        "file": "AYAL_T1.WAR",
+        "bytes": 3953911,
+        "index_offset": "0x3c486f",
+        "index_avail": 3208,
+        "plain_index_8_11": "78da5d97",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 10,
+          "error": "invalid code lengths set",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_V0.WAR",
+        "bytes": 187996301,
+        "index_offset": "0xb33adec",
+        "index_avail": 60065,
+        "plain_index_8_11": "8e8873ef",
+        "valid_zlib_header": false
+      },
+      {
+        "file": "AYAL_V1.WAR",
+        "bytes": 183952966,
+        "index_offset": "0xaf5fcc2",
+        "index_avail": 59780,
+        "plain_index_8_11": "78da6c02",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 5,
+          "error": "invalid code lengths set",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_V2.WAR",
+        "bytes": 202909793,
+        "index_offset": "0xc173d9e",
+        "index_avail": 60099,
+        "plain_index_8_11": "78da6c5d",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 9,
+          "error": "invalid code lengths set",
+          "out_bytes": 0
+        }
+      },
+      {
+        "file": "AYAL_V3.WAR",
+        "bytes": 204236791,
+        "index_offset": "0xc2b7c53",
+        "index_avail": 60324,
+        "plain_index_8_11": "7311bb4f",
+        "valid_zlib_header": false
+      },
+      {
+        "file": "AYAL_V4.WAR",
+        "bytes": 221124970,
+        "index_offset": "0xd2d2c71",
+        "index_avail": 60665,
+        "plain_index_8_11": "5d5b7e24",
+        "valid_zlib_header": false
+      },
+      {
+        "file": "AYAL_V5.WAR",
+        "bytes": 111357696,
+        "index_offset": "0x6a2ad44",
+        "index_avail": 33212,
+        "plain_index_8_11": "78da6c5d",
+        "valid_zlib_header": true,
+        "inflate": {
+          "breaks_at_stream_byte": 6,
+          "error": "invalid code lengths set",
+          "out_bytes": 0
+        }
+      }
+    ],
+    "negative_sweeps": {
+      "cipher_x_post_variants": "70 组，0 组 inflate",
+      "x0_x_n_off_x_length": "64*64*3，0 组 inflate",
+      "single_byte_fix_at_plus10": "256 组/文件，0 组 inflate",
+      "alt_stream_starts": "zlib@+8 / raw@+10 / gzip@+8 / bitrev / zlib@+10 全灭"
+    },
+    "round3_correction": "78 9C 在正文中的命中率等于随机概率（T1: 71 次 / 3953911 字节 ≈ 60 次期望），且无一能 inflate —— 第三轮按签名 carve 的「条目」是巧合，不是真条目。",
+    "tools": [
+      "tools/engine_shiina_report.py",
+      "tools/engine_shiina_iso.py",
+      "tools/engine_shiina_dump.py",
+      "tools/engine_shiina_keyidx.py",
+      "tools/engine_shiina_variants.py",
+      "tools/engine_shiina_scan.py"
+    ],
+    "trial_log": "data/engine_trials/shiina.json"
+  },
+  "blocked_reason": "密码与容器结构已钉死到缓冲 +9（10/17 文件解出合法 78 DA），而 +10 起的 deflate 正文按密码链定义不可能再错，两者互斥：缺口在索引的容器结构（例如按 0x400 分块重新键控，或该 build 的索引另有包装），本轮未定位，故无正文。"
+}

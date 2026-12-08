@@ -1,0 +1,170 @@
+00441640  55                     push   ebp
+00441641  8b ec                  mov    ebp,esp
+00441643  83 ec 38               sub    esp,0x38
+00441646  8b 45 14               mov    eax,DWORD PTR [ebp+0x14]
+00441649  56                     push   esi
+0044164a  57                     push   edi
+0044164b  33 ff                  xor    edi,edi
+0044164d  3b c7                  cmp    eax,edi
+0044164f  74 2b                  je     0x44167c
+00441651  8b 45 14               mov    eax,DWORD PTR [ebp+0x14]
+00441654  8b 75 0c               mov    esi,DWORD PTR [ebp+0xc]
+00441657  c1 e0 10               shl    eax,0x10
+0044165a  8b 4d 10               mov    ecx,DWORD PTR [ebp+0x10]
+0044165d  0b 45 14               or     eax,DWORD PTR [ebp+0x14]
+00441660  8b d1                  mov    edx,ecx
+00441662  f7 d0                  not    eax
+00441664  c1 e9 02               shr    ecx,0x2
+00441667  74 08                  je     0x441671
+00441669  31 06                  xor    DWORD PTR [esi],eax
+0044166b  83 c6 04               add    esi,0x4
+0044166e  49                     dec    ecx
+0044166f  75 f8                  jne    0x441669
+00441671  83 e2 03               and    edx,0x3
+00441674  74 06                  je     0x44167c
+00441676  30 06                  xor    BYTE PTR [esi],al
+00441678  46                     inc    esi
+00441679  4a                     dec    edx
+0044167a  75 fa                  jne    0x441676
+0044167c  6a 38                  push   0x38
+0044167e  8d 45 c8               lea    eax,[ebp-0x38]
+00441681  68 a4 8a 47 00         push   0x478aa4
+00441686  50                     push   eax
+00441687  89 7d e8               mov    DWORD PTR [ebp-0x18],edi
+0044168a  89 7d ec               mov    DWORD PTR [ebp-0x14],edi
+0044168d  89 7d f0               mov    DWORD PTR [ebp-0x10],edi
+00441690  89 7d c8               mov    DWORD PTR [ebp-0x38],edi
+00441693  89 7d cc               mov    DWORD PTR [ebp-0x34],edi
+00441696  e8 45 57 00 00         call   0x446de0
+0044169b  83 c4 0c               add    esp,0xc
+0044169e  85 c0                  test   eax,eax
+004416a0  74 08                  je     0x4416aa
+004416a2  5f                     pop    edi
+004416a3  33 c0                  xor    eax,eax
+004416a5  5e                     pop    esi
+004416a6  8b e5                  mov    esp,ebp
+004416a8  5d                     pop    ebp
+004416a9  c3                     ret
+004416aa  8b 55 10               mov    edx,DWORD PTR [ebp+0x10]
+004416ad  8b 4d 0c               mov    ecx,DWORD PTR [ebp+0xc]
+004416b0  8b 75 18               mov    esi,DWORD PTR [ebp+0x18]
+004416b3  8b 45 08               mov    eax,DWORD PTR [ebp+0x8]
+004416b6  89 55 cc               mov    DWORD PTR [ebp-0x34],edx
+004416b9  89 4d c8               mov    DWORD PTR [ebp-0x38],ecx
+004416bc  8b 0e                  mov    ecx,DWORD PTR [esi]
+004416be  8d 55 c8               lea    edx,[ebp-0x38]
+004416c1  57                     push   edi
+004416c2  52                     push   edx
+004416c3  89 45 d4               mov    DWORD PTR [ebp-0x2c],eax
+004416c6  89 4d d8               mov    DWORD PTR [ebp-0x28],ecx
+004416c9  e8 32 57 00 00         call   0x446e00
+004416ce  83 c4 08               add    esp,0x8
+004416d1  83 f8 01               cmp    eax,0x1
+004416d4  74 08                  je     0x4416de
+004416d6  5f                     pop    edi
+004416d7  33 c0                  xor    eax,eax
+004416d9  5e                     pop    esi
+004416da  8b e5                  mov    esp,ebp
+004416dc  5d                     pop    ebp
+004416dd  c3                     ret
+004416de  8d 45 c8               lea    eax,[ebp-0x38]
+004416e1  50                     push   eax
+004416e2  e8 59 6f 00 00         call   0x448640
+004416e7  83 c4 04               add    esp,0x4
+004416ea  85 c0                  test   eax,eax
+004416ec  74 08                  je     0x4416f6
+004416ee  5f                     pop    edi
+004416ef  33 c0                  xor    eax,eax
+004416f1  5e                     pop    esi
+004416f2  8b e5                  mov    esp,ebp
+004416f4  5d                     pop    ebp
+004416f5  c3                     ret
+004416f6  8b 06                  mov    eax,DWORD PTR [esi]
+004416f8  8b 4d d8               mov    ecx,DWORD PTR [ebp-0x28]
+004416fb  2b c1                  sub    eax,ecx
+004416fd  89 06                  mov    DWORD PTR [esi],eax
+004416ff  5f                     pop    edi
+00441700  b8 01 00 00 00         mov    eax,0x1
+00441705  5e                     pop    esi
+00441706  8b e5                  mov    esp,ebp
+00441708  5d                     pop    ebp
+00441709  c3                     ret
+0044170a  90                     nop
+0044170b  90                     nop
+0044170c  90                     nop
+0044170d  90                     nop
+0044170e  90                     nop
+0044170f  90                     nop
+00441710  a1 ac 8a 47 00         mov    eax,ds:0x478aac
+00441715  85 c0                  test   eax,eax
+00441717  56                     push   esi
+00441718  57                     push   edi
+00441719  8b 7c 24 0c            mov    edi,DWORD PTR [esp+0xc]
+0044171d  74 2e                  je     0x44174d
+0044171f  33 d2                  xor    edx,edx
+00441721  b9 ac 8a 47 00         mov    ecx,0x478aac
+00441726  8b c2                  mov    eax,edx
+00441728  be 08 00 00 00         mov    esi,0x8
+0044172d  a8 01                  test   al,0x1
+0044172f  74 09                  je     0x44173a
+00441731  d1 e8                  shr    eax,1
+00441733  35 20 83 b8 ed         xor    eax,0xedb88320
+00441738  eb 02                  jmp    0x44173c
+0044173a  d1 e8                  shr    eax,1
+0044173c  4e                     dec    esi
+0044173d  75 ee                  jne    0x44172d
+0044173f  89 01                  mov    DWORD PTR [ecx],eax
+00441741  83 c1 04               add    ecx,0x4
+00441744  42                     inc    edx
+00441745  81 f9 ac 8e 47 00      cmp    ecx,0x478eac
+0044174b  72 d9                  jb     0x441726
+0044174d  8b 4c 24 10            mov    ecx,DWORD PTR [esp+0x10]
+00441751  83 c8 ff               or     eax,0xffffffff
+00441754  8b d1                  mov    edx,ecx
+00441756  49                     dec    ecx
+00441757  85 d2                  test   edx,edx
+00441759  74 1f                  je     0x44177a
+0044175b  41                     inc    ecx
+0044175c  33 d2                  xor    edx,edx
+0044175e  8a 17                  mov    dl,BYTE PTR [edi]
+00441760  8b f0                  mov    esi,eax
+00441762  81 e6 ff 00 00 00      and    esi,0xff
+00441768  c1 e8 08               shr    eax,0x8
+0044176b  33 d6                  xor    edx,esi
+0044176d  8b 14 95 ac 8a 47 00   mov    edx,DWORD PTR [edx*4+0x478aac]
+00441774  33 c2                  xor    eax,edx
+00441776  47                     inc    edi
+00441777  49                     dec    ecx
+00441778  75 e2                  jne    0x44175c
+0044177a  5f                     pop    edi
+0044177b  f7 d0                  not    eax
+0044177d  5e                     pop    esi
+0044177e  c3                     ret
+0044177f  90                     nop
+00441780  66 8b 44 24 04         mov    ax,WORD PTR [esp+0x4]
+00441785  88 64 24 04            mov    BYTE PTR [esp+0x4],ah
+00441789  88 44 24 05            mov    BYTE PTR [esp+0x5],al
+0044178d  66 8b 44 24 04         mov    ax,WORD PTR [esp+0x4]
+00441792  c3                     ret
+00441793  90                     nop
+00441794  90                     nop
+00441795  90                     nop
+00441796  90                     nop
+00441797  90                     nop
+00441798  90                     nop
+00441799  90                     nop
+0044179a  90                     nop
+0044179b  90                     nop
+0044179c  90                     nop
+0044179d  90                     nop
+0044179e  90                     nop
+0044179f  90                     nop
+004417a0  51                     push   ecx
+004417a1  8a 44 24 0b            mov    al,BYTE PTR [esp+0xb]
+004417a5  8a 4c 24 0a            mov    cl,BYTE PTR [esp+0xa]
+004417a9  88 44 24 00            mov    BYTE PTR [esp+0x0],al
+004417ad  8b 44 24 08            mov    eax,DWORD PTR [esp+0x8]
+004417b1  88 4c 24 01            mov    BYTE PTR [esp+0x1],cl
+004417b5  88 64 24 02            mov    BYTE PTR [esp+0x2],ah
+004417b9  88 44 24 03            mov    BYTE PTR [esp+0x3],al
+004417bd  8b 44 24 00            mov    eax,DWORD PTR [esp+0x0]

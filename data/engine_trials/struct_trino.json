@@ -1,0 +1,86 @@
+{
+ "root": "088-Trinoline-tree",
+ "source": "088-Trinoline",
+ "engine": "minori-paz / scr.paz (key 'Trinoline (en steam)' v1)",
+ "tree": [
+  {
+   "part": "第一部　共通线（K00–K16）",
+   "scenes": 18,
+   "records": 4380,
+   "chars": 247114
+  },
+  {
+   "part": "第二部　共通线后篇・新循环（K50–K55）",
+   "scenes": 6,
+   "records": 860,
+   "chars": 51843
+  },
+  {
+   "part": "第三部　沙羅线（A00–A17）",
+   "scenes": 21,
+   "records": 5849,
+   "chars": 311314
+  },
+  {
+   "part": "第四部　白音线（B00–B19）",
+   "scenes": 21,
+   "records": 5128,
+   "chars": 269244
+  },
+  {
+   "part": "第五部　結衣线（C01–C30）",
+   "scenes": 31,
+   "records": 5900,
+   "chars": 307680
+  },
+  {
+   "part": "第六部　附加・变体（无上游连接）",
+   "scenes": 9,
+   "records": 447,
+   "chars": 23253
+  }
+ ],
+ "routes": {
+  "K": "共通线 K00–K16 + 共通线后篇 K50–K55（.chain 顺序，K16 播 op.avi）",
+  "A": "沙羅线（ed_sara/ep_sara，A_CLEAR・ALL_CLEAR），入口 K09 菜单 AROUTE",
+  "B": "白音线（ed_shirone，B_CLEAR），入口 K55 菜单 label1（route=2）",
+  "C": "結衣线（ed_yuri，C_CLEAR），入口 K55 菜单 label2（route=3）"
+ },
+ "forks": [
+  "K09: .if BC_CLEAR == 0 KROUTE；.select Hear Sara's thoughts:AROUTE / Stay true to my feelings:KROUTE → AROUTE=.chain K09_2 → A00",
+  "K55: ALL_CLEAR/BC_CLEAR→label0，B_CLEAR→label2，C_CLEAR→label1；label1 置 route=2 #include K55_B .chain B00；label2 置 route=3 #include K55_C .chain C01"
+ ],
+ "chain_order_deviations": [
+  "K08 -> K09_PRE（K08 的 .chain=['K09']）",
+  "K09_PRE -> K09（K09_PRE 的 .chain=无）",
+  "K54 -> K55_PRE（K54 的 .chain=['K55']）",
+  "K55_B -> B00（K55_B 的 .chain=无）",
+  "K55_C -> C01（K55_C 的 .chain=无）",
+  "A17H_STEAM -> B09H_STEAM（A17H_STEAM 的 .chain=无）",
+  "B09H_STEAM -> B12H_STEAM（B09H_STEAM 的 .chain=无）",
+  "B12H_STEAM -> B17H_STEAM（B12H_STEAM 的 .chain=无）",
+  "B17H_STEAM -> C18H_STEAM（B17H_STEAM 的 .chain=无）",
+  "C18H_STEAM -> C29H_STEAM（C18H_STEAM 的 .chain=无）",
+  "C29H_STEAM -> K14H_STEAM（C29H_STEAM 的 .chain=无）",
+  "K14H_STEAM -> K60（K14H_STEAM 的 .chain=无）",
+  "K60 -> K61（K60 的 .chain=无）"
+ ],
+ "verification": {
+  "flat_records": 22564,
+  "flat_chars": 1210448,
+  "tree_records": 22564,
+  "tree_chars": 1210448,
+  "char_delta": 0,
+  "prose_multiset_equal": true,
+  "scenes_emitted_once": true,
+  "scene_count": 106
+ },
+ "doubts": [
+  "A50／B50／C50 是 .set route=1/2/3 + .chain A00/B00/C01 的入口 stub，没有任何 .sc 以 .chain 指向它们；K09 的 A 分歧是 K09_2 .chain A00，根本不经过 A50，所以 B／C 两线的启动点只能落在 .sc 之外（标题菜单或引擎配置），未验证。",
+  "K60_B（#include K60+K55_PRE+K55_B → .chain B50）与 K60_C 同样无上游连接，看起来是「看过某结局后重新进入 B／C 线」的桥；K60 正文是失忆收束，是否就是 B／C 结局的接续段，脚本里没有明写，未验证。",
+  "K50 与 K61 的首段几乎相同（K61 的 41 句有 31 句出现在 K50 的 67 句里），K50 结尾是「that ending had summoned forth a new beginning」，按「新循环开场」处理；K61 归入附加，二者谁在何时播放未验证。",
+  "7 个 *H_STEAM 场景没有任何 .chain 指向：目录里同时有 trinoline_en_R18Patch_setup.exe，推测安装补丁后由引擎按「XH_STEAM」命名挑用，未实测；本树把它们整体放进第六部，正文原样保留。",
+  "K09_PRE 与 K55_PRE／K55_B／K55_C 是被 #include 拉进来的子场景，平铺记录里排在宿主之后，本树按 include 语义移到宿主之前（仅次序，不改文字）。",
+  "K55 与 A18／K60_B／K60_C 没有 .message，故书中只有它们的标题／说明，没有正文；A18 只播 ep_sara 并置 A18_CLEAR／A_CLEAR／ALL_CLEAR。"
+ ]
+}

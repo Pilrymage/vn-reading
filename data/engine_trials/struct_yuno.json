@@ -1,0 +1,2441 @@
+{
+ "arc": "F:\\Galgame\\_extract\\014-YU-NO\\YU-NO\\vMES.ARC",
+ "scripts_with_prose": 885,
+ "verify": {
+  "flat_records": 92204,
+  "flat_chars": 1578621,
+  "tree_body_records": 91319,
+  "tree_body_chars": 1578621,
+  "char_diff": 0,
+  "multiset_equal": true,
+  "parts": 7,
+  "sections": 236
+ },
+ "parts": {
+  "P1": {
+   "title": "第一部　序章・第一世界（現代編：美月・絵里子）",
+   "chars": 332893,
+   "sections": [
+    {
+     "title": "▸ 開幕（OPEN）　母と父と赤ん坊",
+     "scripts": [
+      "OPEN.MES"
+     ]
+    },
+    {
+     "title": "▸ 01 自室",
+     "scripts": [
+      "01.MES",
+      "01_01.MES",
+      "01_01B.MES",
+      "01_01C.MES",
+      "01_01D.MES",
+      "01_01E.MES",
+      "01_01F.MES",
+      "01_01G.MES",
+      "01_02.MES",
+      "01_03.MES",
+      "01_04.MES",
+      "01I.MES",
+      "01I_2.MES",
+      "P01.MES",
+      "P01_1.MES",
+      "P01_2.MES",
+      "P01_3.MES",
+      "P01_4.MES"
+     ]
+    },
+    {
+     "title": "▸ 02 リビング",
+     "scripts": [
+      "02.MES",
+      "02_01.MES",
+      "02_02.MES",
+      "02_03.MES",
+      "02I.MES",
+      "P02.MES",
+      "P02_1.MES",
+      "P02_2.MES",
+      "P02_3.MES",
+      "P02_4.MES",
+      "P02_5.MES"
+     ]
+    },
+    {
+     "title": "▸ 03 亜由美の部屋",
+     "scripts": [
+      "03.MES",
+      "03_01.MES",
+      "03_01B.MES",
+      "03I.MES",
+      "P03.MES",
+      "P03_1.MES"
+     ]
+    },
+    {
+     "title": "▸ 04 自宅前",
+     "scripts": [
+      "04.MES",
+      "04_00.MES",
+      "04_01.MES",
+      "04I.MES",
+      "P04.MES",
+      "P04_1.MES",
+      "P04_2.MES",
+      "P04_3.MES"
+     ]
+    },
+    {
+     "title": "▸ 05 学校前",
+     "scripts": [
+      "05.MES",
+      "05_01.MES",
+      "05_02.MES",
+      "05_03.MES",
+      "05_04.MES",
+      "05_05.MES",
+      "05I.MES",
+      "P05.MES",
+      "P05_1.MES",
+      "P05_2.MES"
+     ]
+    },
+    {
+     "title": "▸ 06 1階ホール",
+     "scripts": [
+      "06.MES",
+      "06_01.MES",
+      "06_02.MES",
+      "06_03.MES",
+      "06I.MES",
+      "P06.MES",
+      "P06_1.MES",
+      "P06_2.MES"
+     ]
+    },
+    {
+     "title": "▸ 07 2階廊下",
+     "scripts": [
+      "07.MES",
+      "07_01.MES",
+      "07_02.MES",
+      "07I.MES",
+      "P07.MES",
+      "P07_1.MES",
+      "P07_2.MES",
+      "P07_3.MES",
+      "P07_4.MES",
+      "P07_5.MES",
+      "P07_6.MES"
+     ]
+    },
+    {
+     "title": "▸ 08 研究室",
+     "scripts": [
+      "08.MES",
+      "08_01.MES",
+      "08_02.MES",
+      "08_03.MES",
+      "08_04.MES",
+      "08_04I.MES",
+      "08_05.MES",
+      "08_06.MES",
+      "08I.MES",
+      "P08.MES",
+      "P08_1.MES",
+      "P08_2.MES",
+      "P08_3.MES"
+     ]
+    },
+    {
+     "title": "▸ 09 保健室",
+     "scripts": [
+      "09.MES",
+      "09_01.MES",
+      "09_02.MES",
+      "09_03.MES",
+      "09_04.MES",
+      "09_05.MES",
+      "09_05I.MES",
+      "09I.MES",
+      "P09.MES",
+      "P09_1.MES"
+     ]
+    },
+    {
+     "title": "▸ 10 屋上",
+     "scripts": [
+      "10.MES",
+      "10_01.MES",
+      "10_02.MES",
+      "10_03.MES",
+      "10_04.MES",
+      "10_05.MES",
+      "10I.MES",
+      "P10.MES",
+      "P10_1.MES",
+      "P10_2.MES"
+     ]
+    },
+    {
+     "title": "▸ 12",
+     "scripts": [
+      "12I.MES"
+     ]
+    },
+    {
+     "title": "▸ 13",
+     "scripts": [
+      "13I.MES"
+     ]
+    },
+    {
+     "title": "▸ 14",
+     "scripts": [
+      "14I.MES"
+     ]
+    },
+    {
+     "title": "▸ 15",
+     "scripts": [
+      "15I.MES"
+     ]
+    },
+    {
+     "title": "▸ 16 龍蔵寺の屋敷前",
+     "scripts": [
+      "16.MES",
+      "16_01.MES",
+      "16_02.MES",
+      "16_03.MES",
+      "16I.MES"
+     ]
+    },
+    {
+     "title": "▸ 17",
+     "scripts": [
+      "17.MES",
+      "17_01.MES",
+      "17_01I.MES",
+      "17_02.MES",
+      "17_03.MES",
+      "17I.MES"
+     ]
+    },
+    {
+     "title": "▸ 18 海岸",
+     "scripts": [
+      "18.MES",
+      "18_01.MES",
+      "18_01B.MES",
+      "18_02.MES",
+      "18_03.MES",
+      "18I.MES",
+      "P18.MES",
+      "P18_1.MES",
+      "P18_2.MES",
+      "P18_3.MES",
+      "P18_4.MES",
+      "P18_5.MES"
+     ]
+    },
+    {
+     "title": "▸ 19 シティホテル前",
+     "scripts": [
+      "19.MES",
+      "19_01.MES",
+      "19I.MES"
+     ]
+    },
+    {
+     "title": "▸ 20 1101号室",
+     "scripts": [
+      "20I.MES"
+     ]
+    },
+    {
+     "title": "▸ 21 セントラル街",
+     "scripts": [
+      "21.MES",
+      "21_01.MES",
+      "21I.MES"
+     ]
+    },
+    {
+     "title": "▸ 22 三角山",
+     "scripts": [
+      "22.MES",
+      "22_01.MES",
+      "22_01B.MES",
+      "22_02.MES",
+      "22I.MES",
+      "P22.MES",
+      "P22_1.MES",
+      "P22_2.MES",
+      "P22_3.MES",
+      "P22_4.MES"
+     ]
+    },
+    {
+     "title": "▸ 23",
+     "scripts": [
+      "23I.MES"
+     ]
+    },
+    {
+     "title": "▸ 24 ジオ・テクニクス前",
+     "scripts": [
+      "24.MES",
+      "24_01.MES",
+      "24_02.MES",
+      "24_03.MES",
+      "24I.MES"
+     ]
+    },
+    {
+     "title": "▸ 25 喫茶店EVENING",
+     "scripts": [
+      "25.MES",
+      "25_01.MES",
+      "25_02.MES",
+      "25_02I.MES",
+      "25_03.MES",
+      "25I.MES"
+     ]
+    },
+    {
+     "title": "▸ 26",
+     "scripts": [
+      "26I.MES"
+     ]
+    },
+    {
+     "title": "▸ 27 高台",
+     "scripts": [
+      "27.MES",
+      "27_01.MES",
+      "27I.MES"
+     ]
+    },
+    {
+     "title": "▸ 28 公園",
+     "scripts": [
+      "28.MES",
+      "28_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 29 中庭",
+     "scripts": [
+      "29.MES",
+      "29_01.MES",
+      "29_02.MES",
+      "29_03.MES",
+      "29_04.MES",
+      "29I.MES"
+     ]
+    },
+    {
+     "title": "▸ 30 枯れ井戸",
+     "scripts": [
+      "30.MES",
+      "30_01.MES",
+      "30_02.MES",
+      "30_03.MES",
+      "30_04.MES",
+      "30_05.MES",
+      "30_06.MES",
+      "30I.MES"
+     ]
+    },
+    {
+     "title": "▸ 31 土蔵前",
+     "scripts": [
+      "31.MES",
+      "31_01.MES",
+      "31_02.MES",
+      "31_02B.MES",
+      "31_03.MES",
+      "31_04.MES",
+      "31_05.MES",
+      "31_06.MES",
+      "31_07.MES",
+      "31I.MES"
+     ]
+    },
+    {
+     "title": "▸ 32",
+     "scripts": [
+      "32.MES",
+      "32_01.MES",
+      "32_02.MES",
+      "32_03.MES",
+      "32_04.MES",
+      "32I.MES"
+     ]
+    },
+    {
+     "title": "▸ 33 書斎のドアの前",
+     "scripts": [
+      "33.MES",
+      "33_01.MES",
+      "33_02.MES",
+      "33I.MES",
+      "P33.MES",
+      "P33_1.MES"
+     ]
+    },
+    {
+     "title": "▸ 34",
+     "scripts": [
+      "34I.MES"
+     ]
+    },
+    {
+     "title": "▸ 35 書斎",
+     "scripts": [
+      "35.MES",
+      "35_01.MES",
+      "35_02.MES",
+      "35I.MES"
+     ]
+    },
+    {
+     "title": "▸ 36 有馬のオフィス",
+     "scripts": [
+      "36I.MES"
+     ]
+    },
+    {
+     "title": "▸ 人物別・物品応答（B01I–B16I）",
+     "scripts": [
+      "B01I.MES",
+      "B03I.MES",
+      "B05I.MES",
+      "B07I.MES",
+      "B08I.MES",
+      "B09I.MES",
+      "B11I.MES",
+      "B12I.MES",
+      "B13I.MES",
+      "B16I.MES"
+     ]
+    },
+    {
+     "title": "▸ バッドエンド　龍蔵寺の屋敷（B2END／B2END2）",
+     "scripts": [
+      "B2END.MES",
+      "B2END2.MES"
+     ]
+    },
+    {
+     "title": "▸ その他の脚本",
+     "scripts": [
+      "0370I.MES",
+      "0960I.MES"
+     ]
+    }
+   ]
+  },
+  "P2": {
+   "title": "第二部　亜由美線（C 世界）",
+   "chars": 259627,
+   "sections": [
+    {
+     "title": "▸ C01 自室",
+     "scripts": [
+      "C01.MES",
+      "C01_01.MES",
+      "C01_01B.MES",
+      "C01_01C.MES",
+      "C01_02.MES"
+     ]
+    },
+    {
+     "title": "▸ C02 リビング",
+     "scripts": [
+      "C02.MES",
+      "C02_01.MES",
+      "C02_01B.MES",
+      "C02_01C.MES",
+      "C02_01D.MES",
+      "C02_01E.MES",
+      "C02_02.MES",
+      "C02_02I.MES",
+      "C02_03.MES",
+      "C02_04.MES",
+      "C02_05.MES",
+      "C02_06.MES",
+      "C02_06B.MES",
+      "C02_07.MES",
+      "C02_08.MES",
+      "C02_09.MES"
+     ]
+    },
+    {
+     "title": "▸ C03 亜由美の部屋",
+     "scripts": [
+      "C03.MES",
+      "C03_01.MES",
+      "C03_01B.MES",
+      "C03_01C.MES"
+     ]
+    },
+    {
+     "title": "▸ C04 自宅前",
+     "scripts": [
+      "C04.MES",
+      "C04_01.MES"
+     ]
+    },
+    {
+     "title": "▸ C05 学校前",
+     "scripts": [
+      "C05.MES",
+      "C05_01.MES",
+      "C05_02.MES"
+     ]
+    },
+    {
+     "title": "▸ C06 1階ホール",
+     "scripts": [
+      "C06.MES",
+      "C06_01.MES",
+      "C06_02.MES"
+     ]
+    },
+    {
+     "title": "▸ C07 2階廊下",
+     "scripts": [
+      "C07.MES",
+      "C07_01.MES",
+      "C07_02.MES",
+      "C07_03.MES"
+     ]
+    },
+    {
+     "title": "▸ C08 研究室",
+     "scripts": [
+      "C08.MES",
+      "C08_01.MES",
+      "C08_02.MES"
+     ]
+    },
+    {
+     "title": "▸ C09 保健室",
+     "scripts": [
+      "C09.MES",
+      "C09_01.MES",
+      "C09_02.MES",
+      "C09_03.MES",
+      "C09_04.MES",
+      "C09_04B.MES"
+     ]
+    },
+    {
+     "title": "▸ C10 屋上",
+     "scripts": [
+      "C10.MES",
+      "C10_01.MES",
+      "C10_02.MES"
+     ]
+    },
+    {
+     "title": "▸ C18 海岸",
+     "scripts": [
+      "C18.MES",
+      "C18_01.MES",
+      "C18_02.MES"
+     ]
+    },
+    {
+     "title": "▸ C19 シティホテル前",
+     "scripts": [
+      "C19.MES",
+      "C19_01.MES"
+     ]
+    },
+    {
+     "title": "▸ C20 1101号室",
+     "scripts": [
+      "C20_02.MES"
+     ]
+    },
+    {
+     "title": "▸ C21 セントラル街",
+     "scripts": [
+      "C21.MES",
+      "C21_01.MES"
+     ]
+    },
+    {
+     "title": "▸ C22 三角山",
+     "scripts": [
+      "C22.MES",
+      "C22_01.MES",
+      "C22_02.MES",
+      "C22_03.MES",
+      "C22_04.MES"
+     ]
+    },
+    {
+     "title": "▸ C24 ジオ・テクニクス前",
+     "scripts": [
+      "C24.MES",
+      "C24_01.MES",
+      "C24_02.MES",
+      "C24_03.MES",
+      "C24_04.MES",
+      "C24_05.MES",
+      "C24_06.MES"
+     ]
+    },
+    {
+     "title": "▸ C25 喫茶店EVENING",
+     "scripts": [
+      "C25.MES",
+      "C25_01.MES",
+      "C25_02.MES",
+      "C25_03.MES"
+     ]
+    },
+    {
+     "title": "▸ C26",
+     "scripts": [
+      "C26.MES",
+      "C26_01.MES",
+      "C26_02.MES",
+      "C26_03.MES"
+     ]
+    },
+    {
+     "title": "▸ C27 高台",
+     "scripts": [
+      "C27.MES",
+      "C27_01.MES",
+      "C27_02.MES",
+      "C27_03.MES",
+      "C27_04.MES"
+     ]
+    },
+    {
+     "title": "▸ C28 公園",
+     "scripts": [
+      "C28.MES",
+      "C28_01.MES",
+      "C28_02.MES",
+      "C28_03.MES",
+      "C28_04.MES"
+     ]
+    },
+    {
+     "title": "▸ C33 書斎のドアの前",
+     "scripts": [
+      "C33.MES",
+      "C33_01.MES"
+     ]
+    },
+    {
+     "title": "▸ C35 書斎",
+     "scripts": [
+      "C35.MES",
+      "C35_01.MES",
+      "C35_02.MES"
+     ]
+    },
+    {
+     "title": "▸ C36 有馬のオフィス",
+     "scripts": [
+      "C36.MES",
+      "C36_01.MES",
+      "C36_02.MES",
+      "C36_03.MES",
+      "C36_04.MES",
+      "C36_05.MES"
+     ]
+    },
+    {
+     "title": "▸ 結末　亜由美線の三つの幕切れ（C_END／C2_END／C3_END）",
+     "scripts": [
+      "C2_END.MES",
+      "C3_END.MES",
+      "C_END.MES"
+     ]
+    }
+   ]
+  },
+  "P3": {
+   "title": "第三部　澪線（D 世界・洞窟）",
+   "chars": 284454,
+   "sections": [
+    {
+     "title": "▸ D01 自室",
+     "scripts": [
+      "D01.MES",
+      "D01_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D02 リビング",
+     "scripts": [
+      "D02.MES",
+      "D02_01.MES",
+      "D02_02.MES"
+     ]
+    },
+    {
+     "title": "▸ D03 亜由美の部屋",
+     "scripts": [
+      "D03.MES",
+      "D03_01.MES",
+      "D03_01B.MES",
+      "D03_01C.MES"
+     ]
+    },
+    {
+     "title": "▸ D04 自宅前",
+     "scripts": [
+      "D04.MES",
+      "D04_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D05 学校前",
+     "scripts": [
+      "D05.MES",
+      "D05_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D06 1階ホール",
+     "scripts": [
+      "D06.MES",
+      "D06_01.MES",
+      "D06_02.MES"
+     ]
+    },
+    {
+     "title": "▸ D07 2階廊下",
+     "scripts": [
+      "D07.MES",
+      "D07_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D08 研究室",
+     "scripts": [
+      "D08.MES",
+      "D08_01.MES",
+      "D08_02.MES",
+      "D08_03.MES",
+      "D08_04.MES"
+     ]
+    },
+    {
+     "title": "▸ D09 保健室",
+     "scripts": [
+      "D09.MES",
+      "D09_01.MES",
+      "D09_02.MES",
+      "D09_02B.MES",
+      "D09_03.MES",
+      "D09_04.MES",
+      "D09_05.MES"
+     ]
+    },
+    {
+     "title": "▸ D10 屋上",
+     "scripts": [
+      "D10.MES",
+      "D10_01.MES",
+      "D10_02.MES"
+     ]
+    },
+    {
+     "title": "▸ D12",
+     "scripts": [
+      "D12.MES",
+      "D12B.MES",
+      "D12_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D13",
+     "scripts": [
+      "D13_01.MES",
+      "D13_02.MES"
+     ]
+    },
+    {
+     "title": "▸ D16 龍蔵寺の屋敷前",
+     "scripts": [
+      "D16.MES",
+      "D16_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D17",
+     "scripts": [
+      "D17_01.MES",
+      "D17_02.MES"
+     ]
+    },
+    {
+     "title": "▸ D18 海岸",
+     "scripts": [
+      "D18.MES",
+      "D18_01.MES",
+      "D18_02.MES"
+     ]
+    },
+    {
+     "title": "▸ D21 セントラル街",
+     "scripts": [
+      "D21.MES",
+      "D21_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D22 三角山",
+     "scripts": [
+      "D22.MES",
+      "D22_01.MES",
+      "D22_02.MES",
+      "D22_03.MES",
+      "D22_04.MES",
+      "D22_05.MES",
+      "D22_06.MES",
+      "D22_06B.MES",
+      "D22_06C.MES"
+     ]
+    },
+    {
+     "title": "▸ D24 ジオ・テクニクス前",
+     "scripts": [
+      "D24.MES",
+      "D24_01.MES",
+      "D24_02.MES"
+     ]
+    },
+    {
+     "title": "▸ D25 喫茶店EVENING",
+     "scripts": [
+      "D25.MES",
+      "D25_01.MES",
+      "D25_01B.MES",
+      "D25_01C.MES"
+     ]
+    },
+    {
+     "title": "▸ D27 高台",
+     "scripts": [
+      "D27.MES",
+      "D27_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D29 中庭",
+     "scripts": [
+      "D29.MES",
+      "D29_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D30 枯れ井戸",
+     "scripts": [
+      "D30.MES",
+      "D30_01.MES",
+      "D30_02.MES"
+     ]
+    },
+    {
+     "title": "▸ D31 土蔵前",
+     "scripts": [
+      "D31.MES",
+      "D31_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D32",
+     "scripts": [
+      "D32.MES",
+      "D32_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D33 書斎のドアの前",
+     "scripts": [
+      "D33.MES",
+      "D33_01.MES"
+     ]
+    },
+    {
+     "title": "▸ D35 書斎",
+     "scripts": [
+      "D35.MES",
+      "D35_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 D_A（分岐入口）",
+     "scripts": [
+      "D_A.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 00 封鎖された出口　（D_A）",
+     "scripts": [
+      "D_A00.MES",
+      "D_A00_01.MES",
+      "D_A00_02.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 01 奧へ進む　（D_A）",
+     "scripts": [
+      "D_A01.MES",
+      "D_A01_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 02 静かな通路　（D_A）",
+     "scripts": [
+      "D_A02.MES",
+      "D_A02_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 03 同じに見える道　（D_A）",
+     "scripts": [
+      "D_A03.MES",
+      "D_A03_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 04 一本道　（D_A）",
+     "scripts": [
+      "D_A04.MES",
+      "D_A04_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 05 続く道　（D_A）",
+     "scripts": [
+      "D_A05.MES",
+      "D_A05_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 06 二股　（D_A）",
+     "scripts": [
+      "D_A06.MES",
+      "D_A06_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 07 じめじめした場所　（D_A）",
+     "scripts": [
+      "D_A07.MES",
+      "D_A07_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 08 プレート　（D_A）",
+     "scripts": [
+      "D_A08.MES",
+      "D_A08_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 09 じめじめした場所　（D_A）",
+     "scripts": [
+      "D_A09.MES",
+      "D_A09_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 10 二股　（D_A）",
+     "scripts": [
+      "D_A10.MES",
+      "D_A10_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 11 じめじめした場所　（D_A）",
+     "scripts": [
+      "D_A11.MES",
+      "D_A11_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 12 一人　（D_A）",
+     "scripts": [
+      "D_A12.MES",
+      "D_A12_01.MES",
+      "D_A12_02.MES",
+      "D_A12_03.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 14 行き止まり　（D_A）",
+     "scripts": [
+      "D_A14.MES",
+      "D_A14_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 15 石の小部屋　（D_A）",
+     "scripts": [
+      "D_A15.MES",
+      "D_A15_01.MES",
+      "D_A15_02.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 16 暗闇　（D_A）",
+     "scripts": [
+      "D_A16.MES",
+      "D_A16_01.MES",
+      "D_A16_02.MES",
+      "D_A16_03.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 17 棺の下の階段　（D_A）",
+     "scripts": [
+      "D_A17.MES",
+      "DA1706_B.MES",
+      "D_A17_01.MES",
+      "D_A17_02.MES",
+      "D_A17_03.MES",
+      "D_A17_04.MES",
+      "D_A17_05.MES",
+      "D_A17_06.MES",
+      "D_A17_07.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 D_B（分岐入口）",
+     "scripts": [
+      "D_B.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 00 封鎖された出口　（D_B）",
+     "scripts": [
+      "D_B00.MES",
+      "D_B00_01.MES",
+      "D_B00_02.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 01 奧へ進む　（D_B）",
+     "scripts": [
+      "D_B01.MES",
+      "D_B01_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 02 静かな通路　（D_B）",
+     "scripts": [
+      "D_B02.MES",
+      "D_B02_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 03 同じに見える道　（D_B）",
+     "scripts": [
+      "D_B03.MES",
+      "D_B03_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 04 一本道　（D_B）",
+     "scripts": [
+      "D_B04.MES",
+      "D_B04_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 05 続く道　（D_B）",
+     "scripts": [
+      "D_B05.MES",
+      "D_B05_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 06 二股　（D_B）",
+     "scripts": [
+      "D_B06.MES",
+      "D_B06_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 07 じめじめした場所　（D_B）",
+     "scripts": [
+      "D_B07.MES",
+      "D_B07_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 08 プレート　（D_B）",
+     "scripts": [
+      "D_B08.MES",
+      "D_B08_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 09 じめじめした場所　（D_B）",
+     "scripts": [
+      "D_B09.MES",
+      "D_B09_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 10 二股　（D_B）",
+     "scripts": [
+      "D_B10.MES",
+      "D_B10_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 11 じめじめした場所　（D_B）",
+     "scripts": [
+      "D_B11.MES",
+      "D_B11_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 12 一人　（D_B）",
+     "scripts": [
+      "D_B12.MES",
+      "D_B12_01.MES",
+      "D_B12_02.MES",
+      "D_B12_03.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 14 行き止まり　（D_B）",
+     "scripts": [
+      "D_B14.MES",
+      "D_B14_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 15 石の小部屋　（D_B）",
+     "scripts": [
+      "D_B15.MES",
+      "D_B15_01.MES",
+      "D_B15_02.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 15 石の小部屋　（D_C）",
+     "scripts": [
+      "D_C15.MES",
+      "D_C15_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 16 暗闇　（D_C）",
+     "scripts": [
+      "D_C16.MES",
+      "D_C16_01.MES",
+      "D_C16_02.MES"
+     ]
+    },
+    {
+     "title": "▸ 洞窟 17 棺の下の階段　（D_C）",
+     "scripts": [
+      "D_C17.MES",
+      "D_C17_01.MES",
+      "D_C17_02.MES"
+     ]
+    },
+    {
+     "title": "▸ 結末　澪との日々（D3_END）",
+     "scripts": [
+      "D3_END.MES"
+     ]
+    }
+   ]
+  },
+  "P4": {
+   "title": "第四部　神奈線（E 世界）",
+   "chars": 165792,
+   "sections": [
+    {
+     "title": "▸ E01 自室",
+     "scripts": [
+      "E01.MES",
+      "E01_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E02 リビング",
+     "scripts": [
+      "E02.MES",
+      "E02_01.MES",
+      "E02_01B.MES"
+     ]
+    },
+    {
+     "title": "▸ E03 亜由美の部屋",
+     "scripts": [
+      "E03.MES",
+      "E03_01.MES",
+      "E03_01B.MES"
+     ]
+    },
+    {
+     "title": "▸ E04 自宅前",
+     "scripts": [
+      "E04.MES",
+      "E04_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E05 学校前",
+     "scripts": [
+      "E05.MES",
+      "E05_01.MES",
+      "E05_02.MES"
+     ]
+    },
+    {
+     "title": "▸ E06 1階ホール",
+     "scripts": [
+      "E06.MES",
+      "E06_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E07 2階廊下",
+     "scripts": [
+      "E07.MES",
+      "E07_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E08 研究室",
+     "scripts": [
+      "E08.MES",
+      "E08_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E09 保健室",
+     "scripts": [
+      "E09.MES",
+      "E09_01.MES",
+      "E09_02.MES",
+      "E09_03.MES",
+      "E09_04.MES",
+      "E09_05.MES"
+     ]
+    },
+    {
+     "title": "▸ E10 屋上",
+     "scripts": [
+      "E10.MES",
+      "E10_01.MES",
+      "E10_02.MES"
+     ]
+    },
+    {
+     "title": "▸ E14",
+     "scripts": [
+      "E14.MES",
+      "E14_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E15",
+     "scripts": [
+      "E15.MES",
+      "E15_01.MES",
+      "E15_02.MES",
+      "E15_03.MES",
+      "E15_04.MES",
+      "E15_05.MES",
+      "E15_06.MES",
+      "E15_07.MES",
+      "E15_08.MES",
+      "E15_09.MES",
+      "E15_10.MES"
+     ]
+    },
+    {
+     "title": "▸ E18 海岸",
+     "scripts": [
+      "E18.MES",
+      "E18_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E21 セントラル街",
+     "scripts": [
+      "E21.MES",
+      "E21_01.MES",
+      "E21_02.MES"
+     ]
+    },
+    {
+     "title": "▸ E22 三角山",
+     "scripts": [
+      "E22.MES",
+      "E22_01.MES",
+      "E22_02.MES",
+      "E22_03.MES"
+     ]
+    },
+    {
+     "title": "▸ E23",
+     "scripts": [
+      "E23.MES",
+      "E23_01.MES",
+      "E23_02.MES",
+      "E23_03.MES",
+      "E23_04.MES",
+      "E23_05.MES",
+      "E23_06.MES"
+     ]
+    },
+    {
+     "title": "▸ E24 ジオ・テクニクス前",
+     "scripts": [
+      "E24.MES",
+      "E24_01.MES",
+      "E24_02.MES"
+     ]
+    },
+    {
+     "title": "▸ E25 喫茶店EVENING",
+     "scripts": [
+      "E25.MES",
+      "E25_01.MES",
+      "E25_02.MES",
+      "E25_03.MES",
+      "E25_04.MES"
+     ]
+    },
+    {
+     "title": "▸ E27 高台",
+     "scripts": [
+      "E27.MES",
+      "E27_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E28 公園",
+     "scripts": [
+      "E28.MES",
+      "E28_01.MES",
+      "E28_02.MES",
+      "E28_03.MES",
+      "E28_04.MES",
+      "E28_05.MES",
+      "E28_05B.MES"
+     ]
+    },
+    {
+     "title": "▸ E33 書斎のドアの前",
+     "scripts": [
+      "E33.MES",
+      "E33_01.MES"
+     ]
+    },
+    {
+     "title": "▸ E35 書斎",
+     "scripts": [
+      "E35.MES",
+      "E35_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 結末　神奈との日々（E3_END）",
+     "scripts": [
+      "E3_END.MES"
+     ]
+    }
+   ]
+  },
+  "P5": {
+   "title": "第五部　香織線（F 世界）",
+   "chars": 205261,
+   "sections": [
+    {
+     "title": "▸ F01 自室",
+     "scripts": [
+      "F01.MES",
+      "F01_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F02 リビング",
+     "scripts": [
+      "F02.MES",
+      "F02_01.MES",
+      "F02_01B.MES"
+     ]
+    },
+    {
+     "title": "▸ F03 亜由美の部屋",
+     "scripts": [
+      "F03.MES",
+      "F03_01.MES",
+      "F03_01B.MES"
+     ]
+    },
+    {
+     "title": "▸ F04 自宅前",
+     "scripts": [
+      "F04.MES",
+      "F04_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F05 学校前",
+     "scripts": [
+      "F05.MES",
+      "F05_01.MES",
+      "F05_02.MES"
+     ]
+    },
+    {
+     "title": "▸ F06 1階ホール",
+     "scripts": [
+      "F06.MES",
+      "F06_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F07 2階廊下",
+     "scripts": [
+      "F07.MES",
+      "F07_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F08 研究室",
+     "scripts": [
+      "F08.MES",
+      "F08_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F09 保健室",
+     "scripts": [
+      "F09.MES",
+      "F09_01.MES",
+      "F09_02.MES",
+      "F09_03.MES",
+      "F09_04.MES",
+      "F09_05.MES"
+     ]
+    },
+    {
+     "title": "▸ F10 屋上",
+     "scripts": [
+      "F10.MES",
+      "F10_01.MES",
+      "F10_02.MES"
+     ]
+    },
+    {
+     "title": "▸ F14",
+     "scripts": [
+      "F14.MES",
+      "F14_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F15",
+     "scripts": [
+      "F15.MES",
+      "F15_01.MES",
+      "F15_02.MES",
+      "F15_03.MES",
+      "F15_04.MES",
+      "F15_05.MES",
+      "F15_06.MES",
+      "F15_07.MES",
+      "F15_08.MES",
+      "F15_09.MES",
+      "F15_10.MES"
+     ]
+    },
+    {
+     "title": "▸ F18 海岸",
+     "scripts": [
+      "F18.MES",
+      "F18_01.MES",
+      "F18_02.MES"
+     ]
+    },
+    {
+     "title": "▸ F19 シティホテル前",
+     "scripts": [
+      "F19.MES",
+      "F19_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F20 1101号室",
+     "scripts": [
+      "F20.MES",
+      "F20_01.MES",
+      "F20_02.MES",
+      "F20_03.MES"
+     ]
+    },
+    {
+     "title": "▸ F21 セントラル街",
+     "scripts": [
+      "F21.MES",
+      "F21_01.MES",
+      "F21_02.MES"
+     ]
+    },
+    {
+     "title": "▸ F22 三角山",
+     "scripts": [
+      "F22.MES",
+      "F22_01.MES",
+      "F22_02.MES",
+      "F22_03.MES"
+     ]
+    },
+    {
+     "title": "▸ F23",
+     "scripts": [
+      "F23.MES",
+      "F23_01.MES",
+      "F23_02.MES",
+      "F23_03.MES",
+      "F23_04.MES",
+      "F23_05.MES",
+      "F23_06.MES"
+     ]
+    },
+    {
+     "title": "▸ F24 ジオ・テクニクス前",
+     "scripts": [
+      "F24.MES",
+      "F24_01.MES",
+      "F24_02.MES",
+      "F24_03.MES"
+     ]
+    },
+    {
+     "title": "▸ F25 喫茶店EVENING",
+     "scripts": [
+      "F25.MES",
+      "F25_01.MES",
+      "F25_02.MES",
+      "F25_03.MES",
+      "F25_04.MES",
+      "F25_05.MES"
+     ]
+    },
+    {
+     "title": "▸ F26",
+     "scripts": [
+      "F26.MES",
+      "F26_01.MES",
+      "F26_02.MES"
+     ]
+    },
+    {
+     "title": "▸ F27 高台",
+     "scripts": [
+      "F27.MES",
+      "F27_01.MES",
+      "F27_02.MES",
+      "F27_03.MES"
+     ]
+    },
+    {
+     "title": "▸ F28 公園",
+     "scripts": [
+      "F28.MES",
+      "F28_01.MES",
+      "F28_01B.MES",
+      "F28_03.MES",
+      "F28_04.MES",
+      "F28_05.MES"
+     ]
+    },
+    {
+     "title": "▸ F33 書斎のドアの前",
+     "scripts": [
+      "F33.MES",
+      "F33_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F35 書斎",
+     "scripts": [
+      "F35.MES",
+      "F35_01.MES"
+     ]
+    },
+    {
+     "title": "▸ F36 有馬のオフィス",
+     "scripts": [
+      "F36_01.MES",
+      "F36_02.MES",
+      "F36_02B.MES"
+     ]
+    },
+    {
+     "title": "▸ F37",
+     "scripts": [
+      "F37_01.MES",
+      "F37_02.MES",
+      "F37_02B.MES",
+      "F37_03.MES",
+      "F37_03B.MES"
+     ]
+    }
+   ]
+  },
+  "P6": {
+   "title": "第六部　世界跳躍・異世界編（A／Z 世界・ユーノ）",
+   "chars": 281614,
+   "sections": [
+    {
+     "title": "▸ 世界跳躍（A.D.M.S.）",
+     "scripts": [
+      "WARP.MES",
+      "WARP2.MES",
+      "WARP3.MES",
+      "WARP4.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_01",
+     "scripts": [
+      "A_01.MES",
+      "A_01_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_02",
+     "scripts": [
+      "A_02.MES",
+      "A_02_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_03",
+     "scripts": [
+      "A_03.MES",
+      "A_03_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_04",
+     "scripts": [
+      "A_04.MES",
+      "A_04_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_05",
+     "scripts": [
+      "A_05.MES",
+      "A_05_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_06",
+     "scripts": [
+      "A_06.MES",
+      "A_06_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_07",
+     "scripts": [
+      "A_07.MES",
+      "A_07_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_08",
+     "scripts": [
+      "A_08.MES",
+      "A_08_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_09",
+     "scripts": [
+      "A_09.MES",
+      "A_09_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_10",
+     "scripts": [
+      "A_10.MES",
+      "A_10_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_11",
+     "scripts": [
+      "A_11.MES",
+      "A_11_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_12",
+     "scripts": [
+      "A_12.MES",
+      "A_12_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_13",
+     "scripts": [
+      "A_13.MES",
+      "A_13_01.MES",
+      "A_13_02.MES",
+      "A_13_03.MES",
+      "A_13_04.MES"
+     ]
+    },
+    {
+     "title": "▸ 宝玉の洞窟 A_14",
+     "scripts": [
+      "A_14.MES",
+      "A_14_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 並行世界 02 リビング",
+     "scripts": [
+      "A02.MES",
+      "A02_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 並行世界 04 自宅前",
+     "scripts": [
+      "A04.MES",
+      "A04_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 並行世界 05 学校前",
+     "scripts": [
+      "A05.MES",
+      "A05_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 並行世界 18 海岸",
+     "scripts": [
+      "A18.MES",
+      "A18_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 並行世界 22 三角山",
+     "scripts": [
+      "A22.MES",
+      "A22_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 並行世界 33 書斎のドアの前",
+     "scripts": [
+      "A33.MES",
+      "A33_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 並行世界 34",
+     "scripts": [
+      "A34_01.MES",
+      "A34_02.MES",
+      "A34_03.MES"
+     ]
+    },
+    {
+     "title": "▸ Z00",
+     "scripts": [
+      "Z00.MES",
+      "Z00_01.MES",
+      "Z00_02.MES",
+      "Z00_03.MES",
+      "Z00_04.MES",
+      "Z00_05.MES",
+      "Z00_05B.MES",
+      "Z00_06.MES"
+     ]
+    },
+    {
+     "title": "▸ Z50 森",
+     "scripts": [
+      "Z50.MES",
+      "Z50_01.MES",
+      "Z50_02.MES",
+      "Z50_03.MES",
+      "Z50_04.MES",
+      "Z50_05.MES",
+      "Z50_06.MES",
+      "Z50_07.MES",
+      "Z50_08.MES",
+      "Z50_09.MES"
+     ]
+    },
+    {
+     "title": "▸ Z51 ボーダー",
+     "scripts": [
+      "Z51.MES",
+      "Z51_01.MES",
+      "Z51_02.MES",
+      "Z51_03.MES"
+     ]
+    },
+    {
+     "title": "▸ Z52",
+     "scripts": [
+      "Z52.MES",
+      "Z52_01.MES",
+      "Z52_02.MES",
+      "Z52_03.MES",
+      "Z52_04.MES",
+      "Z52_05.MES",
+      "Z52_06.MES"
+     ]
+    },
+    {
+     "title": "▸ Z53 家の前",
+     "scripts": [
+      "Z53.MES",
+      "Z53_01.MES",
+      "Z53_02.MES",
+      "Z53_03.MES",
+      "Z53_04.MES",
+      "Z53_05.MES",
+      "Z53_06.MES"
+     ]
+    },
+    {
+     "title": "▸ Z54",
+     "scripts": [
+      "Z54.MES",
+      "Z54_01.MES",
+      "Z54_02.MES",
+      "Z54_03.MES",
+      "Z54_04.MES",
+      "Z54_05.MES",
+      "Z54_06.MES",
+      "Z54_07.MES"
+     ]
+    },
+    {
+     "title": "▸ Z55",
+     "scripts": [
+      "Z55.MES",
+      "Z55_01.MES",
+      "Z55_02.MES",
+      "Z55_03.MES"
+     ]
+    },
+    {
+     "title": "▸ Z56 砂漠",
+     "scripts": [
+      "Z56.MES",
+      "Z56_01.MES",
+      "Z56_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z57",
+     "scripts": [
+      "Z57_01.MES",
+      "Z57_02.MES",
+      "Z57_03.MES"
+     ]
+    },
+    {
+     "title": "▸ Z58 砂漠",
+     "scripts": [
+      "Z58.MES",
+      "Z58_01.MES"
+     ]
+    },
+    {
+     "title": "▸ Z59",
+     "scripts": [
+      "Z59.MES",
+      "Z59_01.MES"
+     ]
+    },
+    {
+     "title": "▸ Z60",
+     "scripts": [
+      "Z60.MES",
+      "Z60_01.MES",
+      "Z60_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z61",
+     "scripts": [
+      "Z61_01.MES",
+      "Z61_02.MES",
+      "Z61_03.MES"
+     ]
+    },
+    {
+     "title": "▸ Z64",
+     "scripts": [
+      "Z64_01.MES",
+      "Z64_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z67",
+     "scripts": [
+      "Z67_01.MES",
+      "Z67_02.MES",
+      "Z67_03.MES"
+     ]
+    },
+    {
+     "title": "▸ Z68 帝都",
+     "scripts": [
+      "Z68.MES",
+      "Z68_01.MES",
+      "Z68_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z71",
+     "scripts": [
+      "Z71.MES",
+      "Z71_01.MES"
+     ]
+    },
+    {
+     "title": "▸ Z71B",
+     "scripts": [
+      "Z71B.MES",
+      "Z71B_01.MES",
+      "Z71B_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z71C",
+     "scripts": [
+      "Z71C.MES",
+      "Z71C_01.MES",
+      "Z71C_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z71D",
+     "scripts": [
+      "Z71D.MES",
+      "Z71D_01.MES",
+      "Z71D_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z71E",
+     "scripts": [
+      "Z71E.MES",
+      "Z71E_01.MES",
+      "Z71E_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z71F",
+     "scripts": [
+      "Z71F.MES",
+      "Z71F_01.MES"
+     ]
+    },
+    {
+     "title": "▸ Z71G",
+     "scripts": [
+      "Z71G.MES",
+      "Z71G_01.MES",
+      "Z71G_02.MES"
+     ]
+    },
+    {
+     "title": "▸ Z72",
+     "scripts": [
+      "Z72.MES",
+      "Z72_01.MES",
+      "Z72_02.MES",
+      "Z72_03.MES",
+      "Z72_04.MES"
+     ]
+    },
+    {
+     "title": "▸ Z73 庭園",
+     "scripts": [
+      "Z73.MES",
+      "Z73_01.MES",
+      "Z73_02.MES",
+      "Z73_03.MES",
+      "Z73_04.MES",
+      "Z73_05.MES",
+      "Z73_06.MES",
+      "Z73_07.MES"
+     ]
+    },
+    {
+     "title": "▸ Z74",
+     "scripts": [
+      "Z74.MES",
+      "Z74_01.MES"
+     ]
+    },
+    {
+     "title": "▸ Z75",
+     "scripts": [
+      "Z75_01.MES",
+      "Z75_02.MES",
+      "Z75_02A.MES"
+     ]
+    },
+    {
+     "title": "▸ Z77",
+     "scripts": [
+      "Z77_01.MES",
+      "Z77_02.MES"
+     ]
+    },
+    {
+     "title": "▸ 真エンディング（END）",
+     "scripts": [
+      "END.MES"
+     ]
+    }
+   ]
+  },
+  "P7": {
+   "title": "第七部　附録（おまけ・コマンド表・システム）",
+   "chars": 48980,
+   "sections": [
+    {
+     "title": "▸ おまけ　スペシャル（SP00–SP56）",
+     "scripts": [
+      "SP00.MES",
+      "SP50.MES",
+      "SP52.MES",
+      "SP53.MES",
+      "SP54.MES",
+      "SP55.MES",
+      "SP56.MES",
+      "SP50_01.MES",
+      "SP52_01.MES",
+      "SP54_01.MES",
+      "SP55_01.MES",
+      "SP52_02.MES",
+      "SP53_02.MES",
+      "SP54_02.MES",
+      "SP55_02.MES",
+      "SP53_03.MES",
+      "SP54_03.MES",
+      "SP54_04.MES",
+      "SP54_05.MES",
+      "SP54_06.MES",
+      "SP54_07.MES"
+     ]
+    },
+    {
+     "title": "▸ おまけ　OMA",
+     "scripts": [
+      "OMA05.MES",
+      "OMA06.MES",
+      "OMA05_01.MES",
+      "OMA06_01.MES"
+     ]
+    },
+    {
+     "title": "▸ 番外　絵里子先生の追試（CROG）",
+     "scripts": [
+      "CROG.MES"
+     ]
+    },
+    {
+     "title": "▸ コマンド表（DEMO：使う・移動・調べる）",
+     "scripts": [
+      "DEMO01.MES",
+      "DEMO02.MES",
+      "DEMO03.MES",
+      "DEMO04.MES",
+      "DEMO01A.MES",
+      "DEMO01B.MES",
+      "DEMO.MES"
+     ]
+    },
+    {
+     "title": "▸ ヒント機能（神奈）",
+     "scripts": [
+      "HINT.MES"
+     ]
+    },
+    {
+     "title": "▸ 音楽モード（ONGAKU）",
+     "scripts": [
+      "ONGAKU.MES"
+     ]
+    },
+    {
+     "title": "▸ おまけ　CG モード解説（SP_CG）",
+     "scripts": [
+      "SP_CG1.MES",
+      "SP_CG2.MES",
+      "SP_CG3.MES",
+      "SP_CG4.MES",
+      "SP_CG1A.MES",
+      "SP_CG1B.MES",
+      "SP_CGDJO.MES"
+     ]
+    },
+    {
+     "title": "▸ システムテキスト",
+     "scripts": [
+      "CROSMAIN.MES",
+      "DEF.MES",
+      "KANJI.MES",
+      "LOGO.MES",
+      "MAP.MES",
+      "MENU.MES",
+      "SAVER.MES",
+      "START.MES"
+     ]
+    }
+   ]
+  }
+ },
+ "families": {
+  "C": {
+   "scripts": 101,
+   "chars": 259627
+  },
+  "NUM": {
+   "scripts": 159,
+   "chars": 248655
+  },
+  "Z": {
+   "scripts": 111,
+   "chars": 241756
+  },
+  "F": {
+   "scripts": 99,
+   "chars": 205261
+  },
+  "E": {
+   "scripts": 79,
+   "chars": 165792
+  },
+  "D": {
+   "scripts": 79,
+   "chars": 156801
+  },
+  "D_A": {
+   "scripts": 48,
+   "chars": 75189
+  },
+  "P": {
+   "scripts": 52,
+   "chars": 66159
+  },
+  "SP": {
+   "scripts": 28,
+   "chars": 29094
+  },
+  "D_C": {
+   "scripts": 8,
+   "chars": 26552
+  },
+  "D_B": {
+   "scripts": 35,
+   "chars": 25912
+  },
+  "A": {
+   "scripts": 46,
+   "chars": 25187
+  },
+  "WARP": {
+   "scripts": 4,
+   "chars": 11704
+  },
+  "B": {
+   "scripts": 12,
+   "chars": 10113
+  },
+  "OPEN": {
+   "scripts": 1,
+   "chars": 7966
+  },
+  "DEMO": {
+   "scripts": 7,
+   "chars": 7598
+  },
+  "END": {
+   "scripts": 1,
+   "chars": 2967
+  },
+  "CROG": {
+   "scripts": 1,
+   "chars": 2875
+  },
+  "OMA": {
+   "scripts": 4,
+   "chars": 2861
+  },
+  "HINT": {
+   "scripts": 1,
+   "chars": 1897
+  },
+  "MENU": {
+   "scripts": 1,
+   "chars": 1551
+  },
+  "ONGAKU": {
+   "scripts": 1,
+   "chars": 1482
+  },
+  "DEF": {
+   "scripts": 1,
+   "chars": 501
+  },
+  "LOGO": {
+   "scripts": 1,
+   "chars": 413
+  },
+  "CROSMAIN": {
+   "scripts": 1,
+   "chars": 314
+  },
+  "MAP": {
+   "scripts": 1,
+   "chars": 220
+  },
+  "KANJI": {
+   "scripts": 1,
+   "chars": 132
+  },
+  "START": {
+   "scripts": 1,
+   "chars": 25
+  },
+  "SAVER": {
+   "scripts": 1,
+   "chars": 17
+  }
+ },
+ "text_identical_twins": {
+  "total_groups": 34,
+  "by_family_pair": {
+   "C=NUM": 1,
+   "A=D=E=F": 1,
+   "B=C=E": 1,
+   "C=D": 1,
+   "D=E=F": 4,
+   "DEMO=LOGO": 1,
+   "E=F": 24,
+   "SP": 1
+  },
+  "groups": [
+   [
+    "33.MES",
+    "C33.MES"
+   ],
+   [
+    "A33.MES",
+    "D33.MES",
+    "E33.MES",
+    "F33.MES"
+   ],
+   [
+    "B2END2.MES",
+    "C02_06B.MES",
+    "E28_05B.MES"
+   ],
+   [
+    "C09_04.MES",
+    "D09_02.MES"
+   ],
+   [
+    "D03_01B.MES",
+    "D03_01C.MES",
+    "E03_01B.MES",
+    "F03_01B.MES"
+   ],
+   [
+    "D33_01.MES",
+    "E33_01.MES",
+    "F33_01.MES"
+   ],
+   [
+    "D35.MES",
+    "E35.MES",
+    "F35.MES"
+   ],
+   [
+    "D35_01.MES",
+    "E35_01.MES",
+    "F35_01.MES"
+   ],
+   [
+    "DEMO.MES",
+    "LOGO.MES"
+   ],
+   [
+    "E01_01.MES",
+    "F01_01.MES"
+   ],
+   [
+    "E02_01B.MES",
+    "F02_01B.MES"
+   ],
+   [
+    "E03.MES",
+    "F03.MES"
+   ],
+   [
+    "E03_01.MES",
+    "F03_01.MES"
+   ],
+   [
+    "E05_01.MES",
+    "F05_01.MES"
+   ],
+   [
+    "E07_01.MES",
+    "F07_01.MES"
+   ],
+   [
+    "E08.MES",
+    "F08.MES"
+   ],
+   [
+    "E08_01.MES",
+    "F08_01.MES"
+   ],
+   [
+    "E09_01.MES",
+    "F09_01.MES"
+   ],
+   [
+    "E09_05.MES",
+    "F09_05.MES"
+   ],
+   [
+    "E10.MES",
+    "F10.MES"
+   ],
+   [
+    "E15.MES",
+    "F15.MES"
+   ],
+   [
+    "E15_01.MES",
+    "F15_01.MES"
+   ],
+   [
+    "E15_03.MES",
+    "F15_03.MES"
+   ],
+   [
+    "E15_04.MES",
+    "F15_04.MES"
+   ],
+   [
+    "E15_06.MES",
+    "F15_06.MES"
+   ],
+   [
+    "E15_09.MES",
+    "F15_09.MES"
+   ],
+   [
+    "E21_02.MES",
+    "F21_02.MES"
+   ],
+   [
+    "E22.MES",
+    "F22.MES"
+   ],
+   [
+    "E22_02.MES",
+    "F22_02.MES"
+   ],
+   [
+    "E22_03.MES",
+    "F22_03.MES"
+   ],
+   [
+    "E23_04.MES",
+    "F23_04.MES"
+   ],
+   [
+    "E25_03.MES",
+    "F25_03.MES"
+   ],
+   [
+    "E28_01.MES",
+    "F28_01.MES"
+   ],
+   [
+    "SP_CG1.MES",
+    "SP_CG1A.MES",
+    "SP_CG1B.MES",
+    "SP_CG2.MES",
+    "SP_CG3.MES",
+    "SP_CG4.MES"
+   ]
+  ]
+ },
+ "room_names": {
+  "1": "自室",
+  "2": "リビング",
+  "3": "亜由美の部屋",
+  "4": "自宅前",
+  "5": "学校前",
+  "6": "1階ホール",
+  "7": "2階廊下",
+  "8": "研究室",
+  "9": "保健室",
+  "10": "屋上",
+  "16": "龍蔵寺の屋敷前",
+  "18": "海岸",
+  "19": "シティホテル前",
+  "20": "1101号室",
+  "21": "セントラル街",
+  "22": "三角山",
+  "24": "ジオ・テクニクス前",
+  "25": "喫茶店EVENING",
+  "27": "高台",
+  "28": "公園",
+  "29": "中庭",
+  "30": "枯れ井戸",
+  "31": "土蔵前",
+  "33": "書斎のドアの前",
+  "35": "書斎",
+  "36": "有馬のオフィス"
+ },
+ "z_room_names": {
+  "50": "森",
+  "51": "ボーダー",
+  "53": "家の前",
+  "56": "砂漠",
+  "58": "砂漠",
+  "68": "帝都",
+  "73": "庭園"
+ }
+}

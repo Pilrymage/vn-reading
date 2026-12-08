@@ -1,0 +1,30 @@
+{
+ "slug": "missing",
+ "engine": "多引擎（本轮只做「解包里没有剧本」两部）",
+ "titles": [
+  {
+   "root": "020-Remember 11",
+   "status": "failed",
+   "source": "原始包 F:\\Galgame\\020-Remember 11\\[080919][KID] Remember11-无限轮回的时光.rar（Rar5，1,841,434,246 B）",
+   "codec": "",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "剧本容器 File\\mac.afs 在**原始压缩包里就是 0 字节**，不是解包写空的：7z l 该条目 `2008-10-28 14:18:32 ....A 0 0 File\\mac.afs`（size=0，packed=0）；7z t 报 Files: 37 / Size: 2,275,923,877 / Compressed: 1,841,434,246，解包目录磁盘实测 37 个文件 / 2,275,923,877 字节，逐字节一致，无任何文件被截断。所以本包内的 R11 是残缺复刻版（剧本被抽掉），换源重下才有救。",
+   "obstacle": "【容器定位】File\\file.dir（71 B，CRLF 分隔）列出 8 个 afs：etc/bg/ev/chr/bgm/se/voice/**mac**.afs；R11_chs.exe 的宽字符文件名表 @0x09e134 是 `...bg.afs..ps2/r11/data/bg/bip/....HST:data/...` `mac.afs` `ps2/r11/data/macro/bip/`，即 mac.afs 挂 `data/macro/` —— KID SDR 的 macro（宏语言剧本），确认它就是剧本包，而它 0 字节。【其余 afs 全部排除】AFS 头 'AFS\\0' 解析：bg.afs 974 项/218,357,760 B、bgm.afs 74 项/45,000,704 B、bgmpc.afs 74 项/413,034,496 B（PCM）、chr.afs 1894 项/192,204,800 B、etc.afs 25 项/7,528,448 B、ev.afs 316 项/125,839,360 B、se.afs 468 项/29,992,960 B、voice.afs 12158 项/347,623,424 B；对 etc.afs 25 个成员逐个取样（每项首 4 KB 按 cp932 解、假名 >40 计为文本）文本条目 = 0，无一成员是 LNK/AFS/SDR 嵌套容器。【exe 也排除】R11_chs.exe 6,479,872 B：b'LNK\\0'/b'SDR\\0'/b'PACL'/b'Reallive'/b'\\x02\\x03\\x00\\x0e\\x05\\x80\\x00\\x00' 出现次数全为 0；节表 .text/.rdata/.data/.rsrc/Stext(3,653,632 B, 熵 8.00)/Sitext/Srdata/Sdata(610,304 B, 熵 8.00)/Sidata/.securom，最后一节末尾 0x62E000 = 文件长度，**无附加节/overlay**；全文件按 gbk 扫出的中文句子仅 32 条且全为补丁 UI（最长 13 字，如 `要改为逐行扫描显示方式吗？`、`要读取这个存档吗？`、`每个选项＋每个章节`），无双字节对白，故剧本不在 exe 正文里。r11_sc_beta.exe 1,822,932 B：节 dwing0/1/2 + .adata 只覆盖到 0x5A000，其后 1,454,292 B overlay 熵 8.00、无 MZ/PK/LNK/AFS/Seen/mac.afs 签名（Dwing 壳的加密负载）。另 File\\init.bin 同为 0 字节，进一步说明这是被抽过数据的复刻包。"
+  },
+  {
+   "root": "096-One To the Radiant Season",
+   "status": "ok",
+   "source": "g00\\SEEN####.TXT ×142（RealLive 1.x 单场景块，NLS+XOR）＋ Seen8211/Seen8221.TXT（GBK 汉化残留）",
+   "codec": "cp932（Seen8211/Seen8221 = gbk）",
+   "records": 28955,
+   "chars": 513457,
+   "chinese": false,
+   "notes": "上一轮的结论要更正：原包里**没有**丢子目录。7z l -ba 解析出 861 条 = 849 files + 12 dirs；解包目录磁盘实测 849 个文件，按顶层目录逐个比对 g00=658 / wav=86 / Omake=39 / koe=37 / bgm=20 / root=7 / 补丁=2，缺 0、多 0、大小不符 0（仅 4 条因顶层日文目录名在 7z 控制台被替换成 ? 造成肉眼差异，实为同名同大小）。剧本在 g00，不是根 Seen.txt。",
+   "obstacle": ""
+  }
+ ],
+ "format_notes": "1) 先比清单再解格式：`7z l -ba <包>` 的 861 条里 12 条是目录，`Get-ChildItem -Recurse` 的 849 是文件，两者对得上才说明解包没丢东西（PowerShell 传含 [] 的目录名必须 -LiteralPath，否则 [980626] 被当通配符）。2) ONE / RealLive 1.x（Tactics 1998）与 KEY 的 RealLive 不同点：根 Seen.txt 是 80,000 B 的 `Reallive` 头 + 10000 项全 0 索引（空表），剧本改成 g00 下每场景一个 `SEEN####.TXT`；这些文件整体就是一个块，头部 +0x20/+0x24/+0x28 = 码偏移/解压长/存储长（SEEN0001：491+245=736=文件长），直接喂 engine_reallive._scenario_body() 就能解。3) 老引擎的 msg 函数号不是 module 0x03/func 0x0070，按那个过滤会得到 0 条；改成「收全部字符串 + 按含假名/汉字筛」即可，字符串本身已被引擎拼成 `【\"長森\"】\"「ほらぁ、起きなさいよーっ！」\"`。4) 选项在 `0x23` 调用的 module 0x02 → select() 参数表里，靠给 ScenarioParser._select() 加深度计数、在 _quoted_string/_unquoted_string 里打标即可精确分离（565 条 choice，如「素直に起きる」「ねばる」）。5) 0xF8xx 落在 cp932 私用区（U+E000–F8FF），是填充字节，必须洗掉；不清会在正文里留 PUA 字符。6) 场景号后两位是分支变体（1010/1030/1070 都是同一个早晨的不同路线版），实测重复率只有 1.6%（512,446 字里仅 8,141 字字面重复），所以不需要激进去重，只按「整场景字符串序列相同」丢了一条 SEEN8272。7) KID SDR（R11）：mac.afs 挂 data/macro/，是剧本包；file.dir 的 8 个 afs 名可用来确认哪些包还在。",
+ "blocked": "020 需要换源（原版 PC 版 mac.afs 非空）；096 已完成。另：data/engine_trials/reallive.json 里 096 那条 failed 是上一轮误判（说「本压缩包内不带剧本容器」），应以本文件的 ok 为准，主 Agent 汇总时请覆盖/删除那条。"
+}

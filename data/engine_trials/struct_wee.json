@@ -1,0 +1,698 @@
+{
+ "45001-WEE1": {
+  "root": "45001-WEE1-tree",
+  "title": "WORLD END ECONOMiCA episode.01",
+  "act": 1,
+  "chapter_base": 1,
+  "chapters": [
+   {
+    "part": "第一幕　第一章　sc01（9 場）",
+    "batch": "sc01",
+    "chapter": 1,
+    "scenes": [
+     "sc01-801.ks",
+     "sc01-802.ks",
+     "sc01-803.ks",
+     "sc01-804.ks",
+     "sc01-805.ks",
+     "sc01-806.ks",
+     "sc01-807.ks",
+     "sc01-808.ks",
+     "sc01-809.ks"
+    ],
+    "records": 954,
+    "chars": 32659
+   },
+   {
+    "part": "第一幕　第二章　sc02（7 場）",
+    "batch": "sc02",
+    "chapter": 2,
+    "scenes": [
+     "sc02-801.ks",
+     "sc02-802.ks",
+     "sc02-803.ks",
+     "sc02-804.ks",
+     "sc02-805.ks",
+     "sc02-806.ks",
+     "sc02-807.ks"
+    ],
+    "records": 566,
+    "chars": 20423
+   },
+   {
+    "part": "第一幕　第三章　sc03（13 場）",
+    "batch": "sc03",
+    "chapter": 3,
+    "scenes": [
+     "sc03-801.ks",
+     "sc03-802.ks",
+     "sc03-803.ks",
+     "sc03-804.ks",
+     "sc03-805.ks",
+     "sc03-806.ks",
+     "sc03-807.ks",
+     "sc03-808.ks",
+     "sc03-809.ks",
+     "sc03-810.ks",
+     "sc03-811.ks",
+     "sc03-812.ks",
+     "sc03-813.ks"
+    ],
+    "records": 1939,
+    "chars": 55487
+   },
+   {
+    "part": "第一幕　第四章　sc04（8 場）",
+    "batch": "sc04",
+    "chapter": 4,
+    "scenes": [
+     "sc04-801.ks",
+     "sc04-802.ks",
+     "sc04-803.ks",
+     "sc04-804.ks",
+     "sc04-805.ks",
+     "sc04-806.ks",
+     "sc04-807.ks",
+     "sc04-808.ks"
+    ],
+    "records": 1167,
+    "chars": 32905
+   },
+   {
+    "part": "第一幕　第五章　sc05（19 場）",
+    "batch": "sc05",
+    "chapter": 5,
+    "scenes": [
+     "sc05-801.ks",
+     "sc05-802.ks",
+     "sc05-803.ks",
+     "sc05-804.ks",
+     "sc05-805.ks",
+     "sc05-806.ks",
+     "sc05-807.ks",
+     "sc05-808.ks",
+     "sc05-809.ks",
+     "sc05-810.ks",
+     "sc05-811.ks",
+     "sc05-812.ks",
+     "sc05-813.ks",
+     "sc05-814.ks",
+     "sc05-815.ks",
+     "sc05-816.ks",
+     "sc05-817.ks",
+     "sc05-818.ks",
+     "sc05-819.ks"
+    ],
+    "records": 2495,
+    "chars": 65287
+   },
+   {
+    "part": "第一幕　第六章　sc06（9 場）",
+    "batch": "sc06",
+    "chapter": 6,
+    "scenes": [
+     "sc06-801.ks",
+     "sc06-802.ks",
+     "sc06-803.ks",
+     "sc06-804.ks",
+     "sc06-805.ks",
+     "sc06-806.ks",
+     "sc06-807.ks",
+     "sc06-808.ks",
+     "sc06-809.ks"
+    ],
+    "records": 1560,
+    "chars": 43369
+   },
+   {
+    "part": "第一幕　第七章　sc07（7 場）",
+    "batch": "sc07",
+    "chapter": 7,
+    "scenes": [
+     "sc07-801.ks",
+     "sc07-802.ks",
+     "sc07-803.ks",
+     "sc07-804.ks",
+     "sc07-805.ks",
+     "sc07-806.ks",
+     "sc07-807.ks"
+    ],
+    "records": 1228,
+    "chars": 28189
+   },
+   {
+    "part": "第一幕　第八章　sc08（8 場）",
+    "batch": "sc08",
+    "chapter": 8,
+    "scenes": [
+     "sc08-801.ks",
+     "sc08-802.ks",
+     "sc08-803.ks",
+     "sc08-804.ks",
+     "sc08-805.ks",
+     "sc08-806.ks",
+     "sc08-807.ks",
+     "sc08-808.ks"
+    ],
+    "records": 1501,
+    "chars": 36950
+   }
+  ],
+  "records": 11410,
+  "chars": 331458,
+  "source_files": 81,
+  "speakers": {
+   "named_ratio": 0.9853,
+   "speech": 3750,
+   "named": 3695,
+   "converted": 3695,
+   "dropped": 0,
+   "markers": 16189,
+   "dropped_chars": 0,
+   "chars": 315269,
+   "records": 11410
+  }
+ },
+ "45002": {
+  "root": "45002-WORLD END ECONOMiCA EP.02-tree",
+  "title": "WORLD END ECONOMiCA episode.02",
+  "act": 2,
+  "chapter_base": 9,
+  "chapters": [
+   {
+    "part": "第二幕　第九章　sc01（5 場）",
+    "batch": "sc01",
+    "chapter": 9,
+    "scenes": [
+     "sc01-001.ks",
+     "sc01-002.ks",
+     "sc01-003.ks",
+     "sc01-004.ks",
+     "sc01-005.ks"
+    ],
+    "records": 1003,
+    "chars": 28737
+   },
+   {
+    "part": "第二幕　第十章　sc02（4 場）",
+    "batch": "sc02",
+    "chapter": 10,
+    "scenes": [
+     "sc02-001.ks",
+     "sc02-002.ks",
+     "sc02-003.ks",
+     "sc02-004.ks"
+    ],
+    "records": 883,
+    "chars": 24537
+   },
+   {
+    "part": "第二幕　第十一章　sc03（4 場）",
+    "batch": "sc03",
+    "chapter": 11,
+    "scenes": [
+     "sc03-001.ks",
+     "sc03-002.ks",
+     "sc03-003.ks",
+     "sc03-004.ks"
+    ],
+    "records": 788,
+    "chars": 21631
+   },
+   {
+    "part": "第二幕　第十二章　sc04（6 場）",
+    "batch": "sc04",
+    "chapter": 12,
+    "scenes": [
+     "sc04-001.ks",
+     "sc04-002.ks",
+     "sc04-003.ks",
+     "sc04-004.ks",
+     "sc04-005.ks",
+     "sc04-006.ks"
+    ],
+    "records": 732,
+    "chars": 24564
+   },
+   {
+    "part": "第二幕　第十三章　sc05（5 場）",
+    "batch": "sc05",
+    "chapter": 13,
+    "scenes": [
+     "sc05-001.ks",
+     "sc05-002.ks",
+     "sc05-003.ks",
+     "sc05-004.ks",
+     "sc05-005.ks"
+    ],
+    "records": 1028,
+    "chars": 31403
+   },
+   {
+    "part": "第二幕　第十四章　sc06（6 場）",
+    "batch": "sc06",
+    "chapter": 14,
+    "scenes": [
+     "sc06-001.ks",
+     "sc06-002.ks",
+     "sc06-003.ks",
+     "sc06-004.ks",
+     "sc06-005.ks",
+     "sc06-006.ks"
+    ],
+    "records": 702,
+    "chars": 24913
+   },
+   {
+    "part": "第二幕　第十五章　sc07（3 場）",
+    "batch": "sc07",
+    "chapter": 15,
+    "scenes": [
+     "sc07-001.ks",
+     "sc07-002.ks",
+     "sc07-003.ks"
+    ],
+    "records": 651,
+    "chars": 20911
+   },
+   {
+    "part": "第二幕　第十六章　sc08（4 場）",
+    "batch": "sc08",
+    "chapter": 16,
+    "scenes": [
+     "sc08-001.ks",
+     "sc08-002.ks",
+     "sc08-003.ks",
+     "sc08-004.ks"
+    ],
+    "records": 710,
+    "chars": 19121
+   },
+   {
+    "part": "第二幕　第十七章　sc09（5 場）",
+    "batch": "sc09",
+    "chapter": 17,
+    "scenes": [
+     "sc09-001.ks",
+     "sc09-002.ks",
+     "sc09-003.ks",
+     "sc09-004.ks",
+     "sc09-005.ks"
+    ],
+    "records": 610,
+    "chars": 17080
+   },
+   {
+    "part": "第二幕　第十八章　sc10（6 場）",
+    "batch": "sc10",
+    "chapter": 18,
+    "scenes": [
+     "sc10-001.ks",
+     "sc10-002.ks",
+     "sc10-003.ks",
+     "sc10-004.ks",
+     "sc10-005.ks",
+     "sc10-006.ks"
+    ],
+    "records": 851,
+    "chars": 24179
+   },
+   {
+    "part": "第二幕　第十九章　sc11（2 場）",
+    "batch": "sc11",
+    "chapter": 19,
+    "scenes": [
+     "sc11-001.ks",
+     "sc11-002.ks"
+    ],
+    "records": 508,
+    "chars": 13354
+   }
+  ],
+  "records": 8466,
+  "chars": 265495,
+  "source_files": 51,
+  "speakers": {
+   "named_ratio": 0.9902,
+   "speech": 3276,
+   "named": 3244,
+   "converted": 3244,
+   "dropped": 0,
+   "markers": 15065,
+   "dropped_chars": 0,
+   "chars": 250430,
+   "records": 8466
+  }
+ },
+ "45003": {
+  "root": "45003-WORLD END ECONOMiCA EP.03-tree",
+  "title": "WORLD END ECONOMiCA episode.03",
+  "act": 3,
+  "chapter_base": 20,
+  "chapters": [
+   {
+    "part": "第三幕　第二十章　sc01（7 場）",
+    "batch": "sc01",
+    "chapter": 20,
+    "scenes": [
+     "sc01-001.ks",
+     "sc01-002.ks",
+     "sc01-003.ks",
+     "sc01-004.ks",
+     "sc01-005.ks",
+     "sc01-006.ks",
+     "sc01-007.ks"
+    ],
+    "records": 1201,
+    "chars": 39007
+   },
+   {
+    "part": "第三幕　第二十一章　sc02（8 場）",
+    "batch": "sc02",
+    "chapter": 21,
+    "scenes": [
+     "sc02-001.ks",
+     "sc02-002.ks",
+     "sc02-003.ks",
+     "sc02-004.ks",
+     "sc02-005.ks",
+     "sc02-006.ks",
+     "sc02-007.ks",
+     "sc02-008.ks"
+    ],
+    "records": 998,
+    "chars": 33402
+   },
+   {
+    "part": "第三幕　第二十二章　sc03（7 場）",
+    "batch": "sc03",
+    "chapter": 22,
+    "scenes": [
+     "sc03-001.ks",
+     "sc03-002.ks",
+     "sc03-003.ks",
+     "sc03-004.ks",
+     "sc03-005.ks",
+     "sc03-006.ks",
+     "sc03-007.ks"
+    ],
+    "records": 506,
+    "chars": 16580
+   },
+   {
+    "part": "第三幕　第二十三章　sc04（5 場）",
+    "batch": "sc04",
+    "chapter": 23,
+    "scenes": [
+     "sc04-001.ks",
+     "sc04-002.ks",
+     "sc04-003.ks",
+     "sc04-004.ks",
+     "sc04-005.ks"
+    ],
+    "records": 577,
+    "chars": 15118
+   },
+   {
+    "part": "第三幕　第二十四章　sc05（9 場）",
+    "batch": "sc05",
+    "chapter": 24,
+    "scenes": [
+     "sc05-001.ks",
+     "sc05-002.ks",
+     "sc05-003.ks",
+     "sc05-004.ks",
+     "sc05-005.ks",
+     "sc05-006.ks",
+     "sc05-007.ks",
+     "sc05-008.ks",
+     "sc05-009.ks"
+    ],
+    "records": 1431,
+    "chars": 41329
+   },
+   {
+    "part": "第三幕　第二十五章　sc06（7 場）",
+    "batch": "sc06",
+    "chapter": 25,
+    "scenes": [
+     "sc06-001.ks",
+     "sc06-002.ks",
+     "sc06-003.ks",
+     "sc06-004.ks",
+     "sc06-005.ks",
+     "sc06-006.ks",
+     "sc06-007.ks"
+    ],
+    "records": 574,
+    "chars": 15779
+   },
+   {
+    "part": "第三幕　第二十六章　sc07（3 場）",
+    "batch": "sc07",
+    "chapter": 26,
+    "scenes": [
+     "sc07-001.ks",
+     "sc07-002.ks",
+     "sc07-003.ks"
+    ],
+    "records": 564,
+    "chars": 15953
+   },
+   {
+    "part": "第三幕　第二十七章　sc08（9 場）",
+    "batch": "sc08",
+    "chapter": 27,
+    "scenes": [
+     "sc08-001.ks",
+     "sc08-002.ks",
+     "sc08-003.ks",
+     "sc08-004.ks",
+     "sc08-005.ks",
+     "sc08-006.ks",
+     "sc08-007.ks",
+     "sc08-008.ks",
+     "sc08-009.ks"
+    ],
+    "records": 1508,
+    "chars": 44443
+   },
+   {
+    "part": "第三幕　第二十八章　sc09（3 場）",
+    "batch": "sc09",
+    "chapter": 28,
+    "scenes": [
+     "sc09-001.ks",
+     "sc09-002.ks",
+     "sc09-003.ks"
+    ],
+    "records": 638,
+    "chars": 20308
+   },
+   {
+    "part": "第三幕　第二十九章　sc10（6 場）",
+    "batch": "sc10",
+    "chapter": 29,
+    "scenes": [
+     "sc10-001.ks",
+     "sc10-002.ks",
+     "sc10-003.ks",
+     "sc10-004.ks",
+     "sc10-005.ks",
+     "sc10-006.ks"
+    ],
+    "records": 1225,
+    "chars": 29809
+   },
+   {
+    "part": "第三幕　第三十章　sc11（1 場）",
+    "batch": "sc11",
+    "chapter": 30,
+    "scenes": [
+     "sc11-001.ks"
+    ],
+    "records": 308,
+    "chars": 7992
+   }
+  ],
+  "records": 9530,
+  "chars": 297921,
+  "source_files": 66,
+  "speakers": {
+   "named_ratio": 0.9963,
+   "speech": 4109,
+   "named": 4094,
+   "converted": 4094,
+   "dropped": 0,
+   "markers": 18201,
+   "dropped_chars": 0,
+   "chars": 279720,
+   "records": 9530
+  }
+ },
+ "098-Narcissu": {
+  "root": "098-Narcissu-tree",
+  "parts": [
+   {
+    "part": "第一部　narcissu　（2005・シリーズ第1作）",
+    "family": "nar1",
+    "scripts": [
+     "nar1_00",
+     "nar1_01",
+     "nar1_02",
+     "nar1_03",
+     "nar1_04",
+     "nar1_05",
+     "nar1_06",
+     "nar1_07",
+     "nar1_08"
+    ],
+    "records": 2778,
+    "chars": 37534
+   },
+   {
+    "part": "第二部　narcissu SIDE 2nd　（2007・第2作）",
+    "family": "nar2",
+    "scripts": [
+     "nar2_01",
+     "nar2_02",
+     "nar2_03",
+     "nar2_04",
+     "nar2_05",
+     "nar2_06",
+     "nar2_07",
+     "nar2_08",
+     "nar2_09",
+     "nar2_10",
+     "nar2_11",
+     "nar2_12",
+     "nar2_13",
+     "nar2_14",
+     "nar2_15",
+     "nar2_16",
+     "nar2_17",
+     "nar2_18",
+     "nar2_19",
+     "nar2_20"
+    ],
+    "records": 5162,
+    "chars": 72062
+   },
+   {
+    "part": "外伝　narcissu 姬子终章　（Himeko's Epilogue）",
+    "family": "hime",
+    "scripts": [
+     "hime_ep"
+    ],
+    "records": 1222,
+    "chars": 18610
+   },
+   {
+    "part": "第三部①　死神の花嫁　（ごぉ）",
+    "family": "nara",
+    "scripts": [
+     "nara00",
+     "nara01",
+     "nara02",
+     "nara03",
+     "nara04",
+     "nara05",
+     "nara06",
+     "nara07",
+     "nara08",
+     "nara09",
+     "nara10"
+    ],
+    "records": 6613,
+    "chars": 99485
+   },
+   {
+    "part": "第三部②　メサイア　（早狩武志）",
+    "family": "narb",
+    "scripts": [
+     "narb00",
+     "narb01",
+     "narb02",
+     "narb03",
+     "narb04",
+     "narb05",
+     "narb06",
+     "narb07",
+     "narb08",
+     "narb09",
+     "narb10",
+     "narb11",
+     "narb12",
+     "narb13"
+    ],
+    "records": 5491,
+    "chars": 117903
+   },
+   {
+    "part": "第三部③　小さなイリス　（片岡とも）",
+    "family": "nar3",
+    "scripts": [
+     "nar3_00",
+     "nar3_01",
+     "nar3_02",
+     "nar3_03",
+     "nar3_04",
+     "nar3_05",
+     "nar3_06",
+     "nar3_07",
+     "nar3_08"
+    ],
+    "records": 3562,
+    "chars": 60676
+   },
+   {
+    "part": "第三部④　-Ci- シーラスの高さへ　（酸橙ひびき）",
+    "family": "nard",
+    "scripts": [
+     "nard00",
+     "nard01",
+     "nard02",
+     "nard03",
+     "nard04",
+     "nard05",
+     "nard06",
+     "nard07",
+     "nard08",
+     "nard09",
+     "nard10",
+     "nard11",
+     "nard12",
+     "nard13",
+     "nard14",
+     "nard15",
+     "nard16"
+    ],
+    "records": 6127,
+    "chars": 119607
+   },
+   {
+    "part": "附录　product　（片冈とも あとがき）",
+    "family": "product",
+    "scripts": [
+     "product"
+    ],
+    "records": 247,
+    "chars": 5590
+   }
+  ],
+  "records": 31207,
+  "chars": 531492,
+  "scripts": 82,
+  "speakers": {
+   "named_ratio": 1.0,
+   "speech": 836,
+   "named": 836,
+   "converted": 0,
+   "dropped": 5,
+   "markers": 0,
+   "dropped_chars": 25,
+   "chars": 531467,
+   "records": 31202
+  }
+ }
+}

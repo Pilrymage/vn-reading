@@ -1,0 +1,2894 @@
+{
+ "080-Kira Kira": {
+  "book": "080-Kira Kira",
+  "source_record": "data\\nitro_records\\080-Kira Kira.json",
+  "tree_record": "data/nitro_records/080-Kira Kira-tree.json",
+  "container": "F:\\Galgame\\_extract\\080-Kira Kira\\KIRA☆KIRA 煌煌舞台\\data01000.arc",
+  "scripts": 217,
+  "parts": [
+   {
+    "part": "第一部　共通線　第１章（1010〜1080）",
+    "note": "章号取自脚本号千位（1xxx/2xxx/3xxx），原作剧本无标题字段",
+    "scenes": [
+     {
+      "id": "1010",
+      "section": "01　1010",
+      "records": 208,
+      "chars": 7078
+     },
+     {
+      "id": "1020",
+      "section": "02　1020",
+      "records": 81,
+      "chars": 3328
+     },
+     {
+      "id": "1030",
+      "section": "03　1030",
+      "records": 160,
+      "chars": 5605
+     },
+     {
+      "id": "1040",
+      "section": "04　1040",
+      "records": 192,
+      "chars": 6097
+     },
+     {
+      "id": "1050",
+      "section": "05　1050",
+      "records": 89,
+      "chars": 2812
+     },
+     {
+      "id": "1060",
+      "section": "06　1060",
+      "records": 240,
+      "chars": 8351
+     },
+     {
+      "id": "1070",
+      "section": "07　1070",
+      "records": 247,
+      "chars": 6957
+     },
+     {
+      "id": "1080",
+      "section": "08　1080",
+      "records": 379,
+      "chars": 12727
+     },
+     {
+      "id": "live_1080",
+      "section": "▸ live_1080（ライブ演出）",
+      "records": 0,
+      "chars": 0
+     }
+    ],
+    "records": 1596,
+    "chars": 52955
+   },
+   {
+    "part": "第二部　共通線　第２章（2010〜2230）",
+    "note": "",
+    "scenes": [
+     {
+      "id": "2010",
+      "section": "01　2010",
+      "records": 121,
+      "chars": 2962
+     },
+     {
+      "id": "2021",
+      "section": "fork"
+     },
+     {
+      "id": "2021",
+      "section": "02　2021",
+      "records": 35,
+      "chars": 892
+     },
+     {
+      "id": "2022",
+      "section": "03　2022",
+      "records": 41,
+      "chars": 1057
+     },
+     {
+      "id": "2030",
+      "section": "04　2030",
+      "records": 318,
+      "chars": 11512
+     },
+     {
+      "id": "2040",
+      "section": "05　2040",
+      "records": 240,
+      "chars": 6640
+     },
+     {
+      "id": "2050",
+      "section": "06　2050",
+      "records": 240,
+      "chars": 7239
+     },
+     {
+      "id": "2060",
+      "section": "07　2060",
+      "records": 175,
+      "chars": 7034
+     },
+     {
+      "id": "2071",
+      "section": "fork"
+     },
+     {
+      "id": "2071",
+      "section": "08　2071",
+      "records": 18,
+      "chars": 714
+     },
+     {
+      "id": "2072",
+      "section": "09　2072",
+      "records": 36,
+      "chars": 1211
+     },
+     {
+      "id": "2080",
+      "section": "10　2080",
+      "records": 212,
+      "chars": 6843
+     },
+     {
+      "id": "2090",
+      "section": "11　2090",
+      "records": 233,
+      "chars": 9844
+     },
+     {
+      "id": "2100",
+      "section": "12　2100",
+      "records": 183,
+      "chars": 6525
+     },
+     {
+      "id": "2110",
+      "section": "13　2110",
+      "records": 7,
+      "chars": 287
+     },
+     {
+      "id": "2121",
+      "section": "fork"
+     },
+     {
+      "id": "2121",
+      "section": "14　2121",
+      "records": 25,
+      "chars": 1565
+     },
+     {
+      "id": "2122",
+      "section": "15　2122",
+      "records": 32,
+      "chars": 1721
+     },
+     {
+      "id": "2130",
+      "section": "16　2130",
+      "records": 21,
+      "chars": 581
+     },
+     {
+      "id": "2141",
+      "section": "fork"
+     },
+     {
+      "id": "2141",
+      "section": "17　2141",
+      "records": 338,
+      "chars": 10987
+     },
+     {
+      "id": "2142",
+      "section": "18　2142",
+      "records": 12,
+      "chars": 464
+     },
+     {
+      "id": "2150",
+      "section": "19　2150",
+      "records": 209,
+      "chars": 5778
+     },
+     {
+      "id": "2160",
+      "section": "20　2160",
+      "records": 371,
+      "chars": 12838
+     },
+     {
+      "id": "2170",
+      "section": "21　2170",
+      "records": 415,
+      "chars": 12624
+     },
+     {
+      "id": "2180",
+      "section": "22　2180",
+      "records": 247,
+      "chars": 7418
+     },
+     {
+      "id": "2190",
+      "section": "23　2190",
+      "records": 169,
+      "chars": 8661
+     },
+     {
+      "id": "2200",
+      "section": "24　2200",
+      "records": 216,
+      "chars": 6273
+     },
+     {
+      "id": "2210",
+      "section": "25　2210",
+      "records": 274,
+      "chars": 7038
+     },
+     {
+      "id": "2220",
+      "section": "26　2220",
+      "records": 326,
+      "chars": 8984
+     },
+     {
+      "id": "2230",
+      "section": "27　2230",
+      "records": 257,
+      "chars": 8539
+     },
+     {
+      "id": "live_2230",
+      "section": "▸ live_2230（ライブ演出）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "live_2231",
+      "section": "▸ live_2231（ライブ演出）",
+      "records": 0,
+      "chars": 0
+     }
+    ],
+    "records": 4771,
+    "chars": 156231
+   },
+   {
+    "part": "第三部　共通線　第３章（3010〜3300）",
+    "note": "e010 是 main 在 3150 与 3160 之间调用的幕間；e020/e021 是 3200 之后的恩田 END",
+    "scenes": [
+     {
+      "id": "3010",
+      "section": "01　3010",
+      "records": 104,
+      "chars": 3460
+     },
+     {
+      "id": "3021",
+      "section": "fork"
+     },
+     {
+      "id": "3021",
+      "section": "02　3021",
+      "records": 21,
+      "chars": 439
+     },
+     {
+      "id": "3022",
+      "section": "03　3022",
+      "records": 23,
+      "chars": 590
+     },
+     {
+      "id": "3030",
+      "section": "04　3030",
+      "records": 397,
+      "chars": 13140
+     },
+     {
+      "id": "3041",
+      "section": "fork"
+     },
+     {
+      "id": "3041",
+      "section": "05　3041",
+      "records": 78,
+      "chars": 1895
+     },
+     {
+      "id": "3042",
+      "section": "06　3042",
+      "records": 94,
+      "chars": 3119
+     },
+     {
+      "id": "3043",
+      "section": "07　3043",
+      "records": 97,
+      "chars": 2398
+     },
+     {
+      "id": "3050",
+      "section": "08　3050",
+      "records": 300,
+      "chars": 9679
+     },
+     {
+      "id": "3060",
+      "section": "09　3060",
+      "records": 464,
+      "chars": 15070
+     },
+     {
+      "id": "3070",
+      "section": "10　3070",
+      "records": 326,
+      "chars": 11396
+     },
+     {
+      "id": "3080",
+      "section": "11　3080",
+      "records": 444,
+      "chars": 13244
+     },
+     {
+      "id": "3090",
+      "section": "12　3090",
+      "records": 320,
+      "chars": 11139
+     },
+     {
+      "id": "3100",
+      "section": "13　3100",
+      "records": 324,
+      "chars": 11480
+     },
+     {
+      "id": "3110",
+      "section": "14　3110",
+      "records": 207,
+      "chars": 9670
+     },
+     {
+      "id": "3121",
+      "section": "fork"
+     },
+     {
+      "id": "3121",
+      "section": "15　3121",
+      "records": 39,
+      "chars": 1278
+     },
+     {
+      "id": "3131",
+      "section": "16　3131",
+      "records": 21,
+      "chars": 603
+     },
+     {
+      "id": "3132",
+      "section": "17　3132",
+      "records": 22,
+      "chars": 773
+     },
+     {
+      "id": "3122",
+      "section": "18　3122",
+      "records": 37,
+      "chars": 1177
+     },
+     {
+      "id": "3140",
+      "section": "19　3140",
+      "records": 189,
+      "chars": 6714
+     },
+     {
+      "id": "3150",
+      "section": "20　3150",
+      "records": 114,
+      "chars": 4648
+     },
+     {
+      "id": "e010",
+      "section": "21　e010",
+      "records": 102,
+      "chars": 4086
+     },
+     {
+      "id": "3160",
+      "section": "22　3160",
+      "records": 264,
+      "chars": 11064
+     },
+     {
+      "id": "3170",
+      "section": "23　3170",
+      "records": 304,
+      "chars": 10903
+     },
+     {
+      "id": "3181",
+      "section": "fork"
+     },
+     {
+      "id": "3181",
+      "section": "24　3181",
+      "records": 68,
+      "chars": 1664
+     },
+     {
+      "id": "3182",
+      "section": "25　3182",
+      "records": 85,
+      "chars": 2010
+     },
+     {
+      "id": "3183",
+      "section": "26　3183",
+      "records": 84,
+      "chars": 2278
+     },
+     {
+      "id": "3190",
+      "section": "27　3190",
+      "records": 213,
+      "chars": 6679
+     },
+     {
+      "id": "3200",
+      "section": "28　3200",
+      "records": 91,
+      "chars": 2665
+     },
+     {
+      "id": "e020",
+      "section": "fork"
+     },
+     {
+      "id": "e020",
+      "section": "29　e020",
+      "records": 112,
+      "chars": 4264
+     },
+     {
+      "id": "e021",
+      "section": "30　e021",
+      "records": 112,
+      "chars": 4264
+     },
+     {
+      "id": "3210",
+      "section": "31　3210",
+      "records": 249,
+      "chars": 8856
+     },
+     {
+      "id": "3220",
+      "section": "32　3220",
+      "records": 227,
+      "chars": 7761
+     },
+     {
+      "id": "3230",
+      "section": "33　3230",
+      "records": 79,
+      "chars": 3327
+     },
+     {
+      "id": "live_3230",
+      "section": "▸ live_3230（ライブ演出）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "3240",
+      "section": "34　3240",
+      "records": 195,
+      "chars": 6074
+     },
+     {
+      "id": "3250",
+      "section": "35　3250",
+      "records": 88,
+      "chars": 3968
+     },
+     {
+      "id": "3260",
+      "section": "36　3260",
+      "records": 326,
+      "chars": 9933
+     },
+     {
+      "id": "3270",
+      "section": "37　3270",
+      "records": 226,
+      "chars": 8172
+     },
+     {
+      "id": "live_3270",
+      "section": "▸ live_3270（ライブ演出）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "3280",
+      "section": "38　3280",
+      "records": 123,
+      "chars": 4462
+     },
+     {
+      "id": "3291",
+      "section": "fork"
+     },
+     {
+      "id": "3291",
+      "section": "39　3291",
+      "records": 28,
+      "chars": 1107
+     },
+     {
+      "id": "3292",
+      "section": "40　3292",
+      "records": 236,
+      "chars": 5093
+     },
+     {
+      "id": "3300",
+      "section": "41　3300",
+      "records": 14,
+      "chars": 558
+     }
+    ],
+    "records": 6847,
+    "chars": 231100
+   },
+   {
+    "part": "第四部　石動千絵ルート（b 系 36 幕）",
+    "note": "脚本字母 b → 千絵（场景正文 949 处点名，b 系最高）",
+    "scenes": [
+     {
+      "id": "b010",
+      "section": "01　b010",
+      "records": 19,
+      "chars": 783
+     },
+     {
+      "id": "b020",
+      "section": "02　b020",
+      "records": 375,
+      "chars": 11178
+     },
+     {
+      "id": "b030",
+      "section": "03　b030",
+      "records": 219,
+      "chars": 8172
+     },
+     {
+      "id": "b040",
+      "section": "04　b040",
+      "records": 421,
+      "chars": 12486
+     },
+     {
+      "id": "b050",
+      "section": "05　b050",
+      "records": 371,
+      "chars": 11620
+     },
+     {
+      "id": "b061",
+      "section": "06　b061",
+      "records": 2,
+      "chars": 74
+     },
+     {
+      "id": "b062",
+      "section": "07　b062",
+      "records": 15,
+      "chars": 382
+     },
+     {
+      "id": "b070",
+      "section": "08　b070",
+      "records": 144,
+      "chars": 5367
+     },
+     {
+      "id": "b080",
+      "section": "09　b080",
+      "records": 84,
+      "chars": 2850
+     },
+     {
+      "id": "b090",
+      "section": "10　b090",
+      "records": 162,
+      "chars": 4679
+     },
+     {
+      "id": "b100",
+      "section": "11　b100",
+      "records": 218,
+      "chars": 7894
+     },
+     {
+      "id": "b110",
+      "section": "12　b110",
+      "records": 271,
+      "chars": 9776
+     },
+     {
+      "id": "b120",
+      "section": "13　b120",
+      "records": 200,
+      "chars": 6945
+     },
+     {
+      "id": "b130",
+      "section": "14　b130",
+      "records": 294,
+      "chars": 9084
+     },
+     {
+      "id": "b140",
+      "section": "15　b140",
+      "records": 149,
+      "chars": 5065
+     },
+     {
+      "id": "b150",
+      "section": "16　b150",
+      "records": 234,
+      "chars": 8161
+     },
+     {
+      "id": "b160",
+      "section": "17　b160",
+      "records": 219,
+      "chars": 8151
+     },
+     {
+      "id": "b170",
+      "section": "18　b170",
+      "records": 207,
+      "chars": 8103
+     },
+     {
+      "id": "b180",
+      "section": "19　b180",
+      "records": 149,
+      "chars": 5695
+     },
+     {
+      "id": "b190",
+      "section": "20　b190",
+      "records": 84,
+      "chars": 3186
+     },
+     {
+      "id": "b200",
+      "section": "21　b200",
+      "records": 112,
+      "chars": 4980
+     },
+     {
+      "id": "b210",
+      "section": "22　b210",
+      "records": 287,
+      "chars": 10247
+     },
+     {
+      "id": "b220",
+      "section": "23　b220",
+      "records": 471,
+      "chars": 16882
+     },
+     {
+      "id": "b225",
+      "section": "24　b225",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "b230",
+      "section": "25　b230",
+      "records": 188,
+      "chars": 6616
+     },
+     {
+      "id": "b241",
+      "section": "26　b241",
+      "records": 166,
+      "chars": 4055
+     },
+     {
+      "id": "b242",
+      "section": "27　b242",
+      "records": 140,
+      "chars": 3918
+     },
+     {
+      "id": "b250",
+      "section": "28　b250",
+      "records": 18,
+      "chars": 322
+     },
+     {
+      "id": "b260",
+      "section": "29　b260",
+      "records": 122,
+      "chars": 4354
+     },
+     {
+      "id": "b270",
+      "section": "30　b270",
+      "records": 81,
+      "chars": 3717
+     },
+     {
+      "id": "b280",
+      "section": "31　b280",
+      "records": 146,
+      "chars": 4929
+     },
+     {
+      "id": "b290",
+      "section": "32　b290",
+      "records": 66,
+      "chars": 1888
+     },
+     {
+      "id": "b300",
+      "section": "33　b300",
+      "records": 238,
+      "chars": 6536
+     },
+     {
+      "id": "b310",
+      "section": "34　b310",
+      "records": 16,
+      "chars": 376
+     },
+     {
+      "id": "b320",
+      "section": "35　b320",
+      "records": 213,
+      "chars": 8618
+     },
+     {
+      "id": "b330",
+      "section": "36　b330",
+      "records": 100,
+      "chars": 3345
+     },
+     {
+      "id": "b340",
+      "section": "37　b340",
+      "records": 225,
+      "chars": 8532
+     },
+     {
+      "id": "live_b340",
+      "section": "▸ live_b340（ライブ演出）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "b350",
+      "section": "38　b350",
+      "records": 72,
+      "chars": 2018
+     },
+     {
+      "id": "b360",
+      "section": "39　b360",
+      "records": 231,
+      "chars": 6395
+     }
+    ],
+    "records": 6729,
+    "chars": 227379
+   },
+   {
+    "part": "第五部　樫原紗理奈ルート（c 系 36 幕）",
+    "note": "脚本字母 c → 樫原（＝紗理奈，976 处点名）；e040 由 cmain 在 c130 之后调用",
+    "scenes": [
+     {
+      "id": "c010",
+      "section": "01　c010",
+      "records": 18,
+      "chars": 558
+     },
+     {
+      "id": "c020",
+      "section": "02　c020",
+      "records": 161,
+      "chars": 5007
+     },
+     {
+      "id": "c030",
+      "section": "03　c030",
+      "records": 146,
+      "chars": 4655
+     },
+     {
+      "id": "c040",
+      "section": "04　c040",
+      "records": 217,
+      "chars": 7985
+     },
+     {
+      "id": "c051",
+      "section": "05　c051",
+      "records": 36,
+      "chars": 1128
+     },
+     {
+      "id": "c052",
+      "section": "06　c052",
+      "records": 88,
+      "chars": 2349
+     },
+     {
+      "id": "c060",
+      "section": "07　c060",
+      "records": 332,
+      "chars": 10360
+     },
+     {
+      "id": "c070",
+      "section": "08　c070",
+      "records": 155,
+      "chars": 5886
+     },
+     {
+      "id": "c080",
+      "section": "09　c080",
+      "records": 249,
+      "chars": 8042
+     },
+     {
+      "id": "c090",
+      "section": "10　c090",
+      "records": 147,
+      "chars": 6048
+     },
+     {
+      "id": "c100",
+      "section": "11　c100",
+      "records": 306,
+      "chars": 12034
+     },
+     {
+      "id": "c110",
+      "section": "12　c110",
+      "records": 326,
+      "chars": 11159
+     },
+     {
+      "id": "c120",
+      "section": "13　c120",
+      "records": 156,
+      "chars": 5497
+     },
+     {
+      "id": "c130",
+      "section": "14　c130",
+      "records": 225,
+      "chars": 8750
+     },
+     {
+      "id": "e040",
+      "section": "fork"
+     },
+     {
+      "id": "e040",
+      "section": "14b　e040（幕間）",
+      "records": 236,
+      "chars": 7617
+     },
+     {
+      "id": "c140",
+      "section": "15　c140",
+      "records": 83,
+      "chars": 2890
+     },
+     {
+      "id": "c150",
+      "section": "16　c150",
+      "records": 120,
+      "chars": 4788
+     },
+     {
+      "id": "c160",
+      "section": "17　c160",
+      "records": 162,
+      "chars": 6934
+     },
+     {
+      "id": "c170",
+      "section": "18　c170",
+      "records": 443,
+      "chars": 16176
+     },
+     {
+      "id": "c180",
+      "section": "19　c180",
+      "records": 238,
+      "chars": 8456
+     },
+     {
+      "id": "c190",
+      "section": "20　c190",
+      "records": 223,
+      "chars": 7508
+     },
+     {
+      "id": "c200",
+      "section": "21　c200",
+      "records": 147,
+      "chars": 6433
+     },
+     {
+      "id": "c210",
+      "section": "22　c210",
+      "records": 222,
+      "chars": 7180
+     },
+     {
+      "id": "c220",
+      "section": "23　c220",
+      "records": 145,
+      "chars": 4343
+     },
+     {
+      "id": "c230",
+      "section": "24　c230",
+      "records": 250,
+      "chars": 9880
+     },
+     {
+      "id": "c240",
+      "section": "25　c240",
+      "records": 395,
+      "chars": 12894
+     },
+     {
+      "id": "c250",
+      "section": "26　c250",
+      "records": 170,
+      "chars": 6739
+     },
+     {
+      "id": "c260",
+      "section": "27　c260",
+      "records": 195,
+      "chars": 7746
+     },
+     {
+      "id": "c270",
+      "section": "28　c270",
+      "records": 193,
+      "chars": 6836
+     },
+     {
+      "id": "c280",
+      "section": "29　c280",
+      "records": 370,
+      "chars": 13482
+     },
+     {
+      "id": "c290",
+      "section": "30　c290",
+      "records": 307,
+      "chars": 6862
+     },
+     {
+      "id": "c300",
+      "section": "31　c300",
+      "records": 267,
+      "chars": 8911
+     },
+     {
+      "id": "c310",
+      "section": "32　c310",
+      "records": 229,
+      "chars": 9328
+     },
+     {
+      "id": "c320",
+      "section": "33　c320",
+      "records": 121,
+      "chars": 3987
+     },
+     {
+      "id": "c330",
+      "section": "34　c330",
+      "records": 88,
+      "chars": 2274
+     },
+     {
+      "id": "c340",
+      "section": "35　c340",
+      "records": 243,
+      "chars": 5263
+     },
+     {
+      "id": "c350",
+      "section": "36　c350",
+      "records": 118,
+      "chars": 3048
+     }
+    ],
+    "records": 7527,
+    "chars": 259033
+   },
+   {
+    "part": "第六部　椎野きらりルート（a 系 41 幕・两结局）",
+    "note": "amain: a010..a180 →（分岐）dmain=a410..a490 ／ a190..a310",
+    "scenes": [
+     {
+      "id": "a010",
+      "section": "01　a010",
+      "records": 52,
+      "chars": 1714
+     },
+     {
+      "id": "a020",
+      "section": "02　a020",
+      "records": 176,
+      "chars": 5144
+     },
+     {
+      "id": "a030",
+      "section": "03　a030",
+      "records": 169,
+      "chars": 4590
+     },
+     {
+      "id": "a041",
+      "section": "04　a041",
+      "records": 10,
+      "chars": 263
+     },
+     {
+      "id": "a050",
+      "section": "05　a050",
+      "records": 155,
+      "chars": 4825
+     },
+     {
+      "id": "a060",
+      "section": "06　a060",
+      "records": 196,
+      "chars": 8076
+     },
+     {
+      "id": "a070",
+      "section": "07　a070",
+      "records": 287,
+      "chars": 8677
+     },
+     {
+      "id": "a080",
+      "section": "08　a080",
+      "records": 210,
+      "chars": 6771
+     },
+     {
+      "id": "live_a080",
+      "section": "▸ live_a080（ライブ演出）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "a090",
+      "section": "09　a090",
+      "records": 182,
+      "chars": 4548
+     },
+     {
+      "id": "a100",
+      "section": "10　a100",
+      "records": 107,
+      "chars": 2978
+     },
+     {
+      "id": "a110",
+      "section": "11　a110",
+      "records": 197,
+      "chars": 4793
+     },
+     {
+      "id": "a120",
+      "section": "12　a120",
+      "records": 144,
+      "chars": 4121
+     },
+     {
+      "id": "a130",
+      "section": "13　a130",
+      "records": 148,
+      "chars": 4763
+     },
+     {
+      "id": "a140",
+      "section": "14　a140",
+      "records": 155,
+      "chars": 5569
+     },
+     {
+      "id": "a150",
+      "section": "15　a150",
+      "records": 172,
+      "chars": 6544
+     },
+     {
+      "id": "a155",
+      "section": "16　a155",
+      "records": 6,
+      "chars": 198
+     },
+     {
+      "id": "a160",
+      "section": "17　a160",
+      "records": 141,
+      "chars": 3986
+     },
+     {
+      "id": "a170",
+      "section": "18　a170",
+      "records": 338,
+      "chars": 9364
+     },
+     {
+      "id": "a180",
+      "section": "19　a180",
+      "records": 304,
+      "chars": 10419
+     },
+     {
+      "id": "fork",
+      "section": "▸ 分歧点：きらり線在此分岔　① きらり ＥＮＤ１（a410〜a490：きらり 走上职业之路，广播里的声音）　② きらり ＥＮＤ２　ＴＲＵＥ（a190〜a310：最后一场演出。攻略称全结局后开放，建议最后读）"
+     },
+     {
+      "id": "end1",
+      "section": "▸ きらり ＥＮＤ１（dmain：a410〜a490）"
+     },
+     {
+      "id": "a410",
+      "section": "E1-01　a410",
+      "records": 245,
+      "chars": 7788
+     },
+     {
+      "id": "a420",
+      "section": "E1-02　a420",
+      "records": 124,
+      "chars": 5098
+     },
+     {
+      "id": "a430",
+      "section": "E1-03　a430",
+      "records": 241,
+      "chars": 8012
+     },
+     {
+      "id": "a440",
+      "section": "E1-04　a440",
+      "records": 410,
+      "chars": 13911
+     },
+     {
+      "id": "a450",
+      "section": "E1-05　a450",
+      "records": 76,
+      "chars": 2919
+     },
+     {
+      "id": "a460",
+      "section": "E1-06　a460",
+      "records": 215,
+      "chars": 6810
+     },
+     {
+      "id": "a470",
+      "section": "E1-07　a470",
+      "records": 236,
+      "chars": 8026
+     },
+     {
+      "id": "a480",
+      "section": "E1-08　a480",
+      "records": 279,
+      "chars": 9036
+     },
+     {
+      "id": "a490",
+      "section": "E1-09　a490",
+      "records": 331,
+      "chars": 11524
+     },
+     {
+      "id": "end2",
+      "section": "▸ きらり ＥＮＤ２　ＴＲＵＥ（a190〜a310）"
+     },
+     {
+      "id": "a190",
+      "section": "E2-01　a190",
+      "records": 45,
+      "chars": 1181
+     },
+     {
+      "id": "a200",
+      "section": "E2-02　a200",
+      "records": 190,
+      "chars": 6511
+     },
+     {
+      "id": "a210",
+      "section": "E2-03　a210",
+      "records": 297,
+      "chars": 10796
+     },
+     {
+      "id": "a220",
+      "section": "E2-04　a220",
+      "records": 48,
+      "chars": 1590
+     },
+     {
+      "id": "a230",
+      "section": "E2-05　a230",
+      "records": 130,
+      "chars": 4915
+     },
+     {
+      "id": "a240",
+      "section": "E2-06　a240",
+      "records": 254,
+      "chars": 9210
+     },
+     {
+      "id": "a250",
+      "section": "E2-07　a250",
+      "records": 294,
+      "chars": 10982
+     },
+     {
+      "id": "a260",
+      "section": "E2-08　a260",
+      "records": 162,
+      "chars": 5449
+     },
+     {
+      "id": "a270",
+      "section": "E2-09　a270",
+      "records": 159,
+      "chars": 6121
+     },
+     {
+      "id": "a280",
+      "section": "E2-10　a280",
+      "records": 268,
+      "chars": 10048
+     },
+     {
+      "id": "a290",
+      "section": "E2-11　a290",
+      "records": 448,
+      "chars": 16656
+     },
+     {
+      "id": "a300",
+      "section": "E2-12　a300",
+      "records": 506,
+      "chars": 16626
+     },
+     {
+      "id": "a310",
+      "section": "E2-13　a310",
+      "records": 76,
+      "chars": 3015
+     }
+    ],
+    "records": 8183,
+    "chars": 273567
+   },
+   {
+    "part": "第七部　ノーマルエンド／終幕（e030）",
+    "note": "main 在三个路线派发器之后调用；智さん 的收尾场景，判为未进任何线的结局",
+    "scenes": [
+     {
+      "id": "e030",
+      "section": "fork"
+     },
+     {
+      "id": "e030",
+      "section": "01　e030（終幕）",
+      "records": 134,
+      "chars": 4100
+     }
+    ],
+    "records": 134,
+    "chars": 4100
+   },
+   {
+    "part": "第八部　附録（回想・ギャラリー・デモ）",
+    "note": "9020 与 1080 的ライブ场景逐句重复（已核对），是回想用副本；gallery_*／setupfor*／makerlogo 为 0 段空壳或资源名",
+    "scenes": [
+     {
+      "id": "9020",
+      "section": "fork"
+     },
+     {
+      "id": "9020",
+      "section": "01　9020",
+      "records": 29,
+      "chars": 1292
+     },
+     {
+      "id": "gallery_02_04",
+      "section": "02　gallery_02_04",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "gallery_03_03",
+      "section": "03　gallery_03_03",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "gallery_03_04",
+      "section": "04　gallery_03_04",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "gallery_04_02",
+      "section": "05　gallery_04_02",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "gallery_08_01",
+      "section": "06　gallery_08_01",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "gallery_08_05",
+      "section": "07　gallery_08_05",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "gallery_10_07",
+      "section": "08　gallery_10_07",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "setupforgallery",
+      "section": "09　setupforgallery",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "setupforreplay",
+      "section": "10　setupforreplay",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "id": "makerlogo",
+      "section": "11　makerlogo",
+      "records": 0,
+      "chars": 0
+     }
+    ],
+    "records": 29,
+    "chars": 1292
+   }
+  ],
+  "conservation": {
+   "old_records": 35816,
+   "new_records": 35816,
+   "old_chars": 1205657,
+   "new_chars": 1205657,
+   "char_diff": 0,
+   "records_diff": 0,
+   "multiset_identical": true,
+   "missing_scenes": [],
+   "dispatchers_unprinted": [
+    "amain",
+    "bmain",
+    "cmain",
+    "dmain",
+    "main"
+   ],
+   "duplicated_scenes": [],
+   "parts": 8,
+   "sections": 228,
+   "order_ok": true
+  },
+  "structure": {
+   "dispatchers": {
+    "main": [
+     "9020",
+     "1010",
+     "1020",
+     "1030",
+     "1040",
+     "1050",
+     "1060",
+     "1070",
+     "1080",
+     "2010",
+     "2021",
+     "2022",
+     "2030",
+     "2040",
+     "2050",
+     "2060",
+     "2071",
+     "2072",
+     "2080",
+     "2090",
+     "2100",
+     "2110",
+     "2121",
+     "2122",
+     "2130",
+     "2141",
+     "2142",
+     "2150",
+     "2160",
+     "2170",
+     "2180",
+     "2190",
+     "2200",
+     "2210",
+     "2220",
+     "2230",
+     "3010",
+     "3021",
+     "3022",
+     "3030",
+     "3041",
+     "3042",
+     "3043",
+     "3050",
+     "3060",
+     "3070",
+     "3080",
+     "3090",
+     "3100",
+     "3110",
+     "3121",
+     "3131",
+     "3132",
+     "3122",
+     "3140",
+     "3150",
+     "e010",
+     "3160",
+     "3170",
+     "3181",
+     "3182",
+     "3183",
+     "3190",
+     "3200",
+     "e020",
+     "e021",
+     "3210",
+     "3220",
+     "3230",
+     "3240",
+     "3250",
+     "3260",
+     "3270",
+     "3280",
+     "3291",
+     "3292",
+     "3300",
+     "amain",
+     "bmain",
+     "cmain",
+     "e030"
+    ],
+    "amain": [
+     "a010",
+     "a020",
+     "a030",
+     "a041",
+     "a050",
+     "a060",
+     "a070",
+     "a080",
+     "a090",
+     "a100",
+     "a110",
+     "a120",
+     "a130",
+     "a140",
+     "a150",
+     "a155",
+     "a160",
+     "a170",
+     "a180",
+     "dmain",
+     "a190",
+     "a200",
+     "a210",
+     "a220",
+     "a230",
+     "a240",
+     "a250",
+     "a260",
+     "a270",
+     "a280",
+     "a290",
+     "a300",
+     "a310"
+    ],
+    "dmain": [
+     "a410",
+     "a420",
+     "a430",
+     "a440",
+     "a450",
+     "a460",
+     "a470",
+     "a480",
+     "a490"
+    ],
+    "bmain": [
+     "b010",
+     "b020",
+     "b030",
+     "b040",
+     "b050",
+     "b061",
+     "b062",
+     "b070",
+     "b080",
+     "b090",
+     "b100",
+     "b110",
+     "b120",
+     "b130",
+     "b140",
+     "b150",
+     "b160",
+     "b170",
+     "b180",
+     "b190",
+     "b200",
+     "b210",
+     "b220",
+     "b225",
+     "b250",
+     "b260",
+     "b270",
+     "b280",
+     "b290",
+     "b300",
+     "b310",
+     "b320",
+     "b330",
+     "b340",
+     "b350",
+     "b360"
+    ],
+    "b225": [
+     "b230"
+    ],
+    "b230": [
+     "b241",
+     "b242"
+    ],
+    "cmain": [
+     "c010",
+     "c020",
+     "c030",
+     "c040",
+     "c051",
+     "c052",
+     "c060",
+     "c070",
+     "c080",
+     "c090",
+     "c100",
+     "c110",
+     "c120",
+     "c130",
+     "e040",
+     "c140",
+     "c150",
+     "c160",
+     "c170",
+     "c180",
+     "c190",
+     "c200",
+     "c210",
+     "c220",
+     "c230",
+     "c240",
+     "c250",
+     "c260",
+     "c270",
+     "c280",
+     "c290",
+     "c300",
+     "c310",
+     "c320",
+     "c330",
+     "c340",
+     "c350"
+    ]
+   },
+   "route_letters": {
+    "a": "きらり（きらり 1,127 处点名 / 恩田 END 除外）",
+    "b": "千絵（949 处）",
+    "c": "樫原＝紗理奈（976 处）"
+   },
+   "endings": {
+    "きらり_END1": "a410〜a490 (dmain)",
+    "きらり_END2_TRUE": "a190〜a310",
+    "恩田_END": "e020 / e021（同文）",
+    "ノーマル": "e030"
+   },
+   "duplicates": {
+    "e020==e021": "4,715 字 ×2（原样保留）",
+    "9020⊂1080": "ライブ场景逐句重复（回想用）"
+   },
+   "live_scenes": {
+    "live_1080": "1080 后（0 段）",
+    "live_2230": "2230 后",
+    "live_2231": "2230 后",
+    "live_3230": "3230 后",
+    "live_3270": "3270 后（0 段）",
+    "live_a080": "a080 后",
+    "live_b340": "b340 后"
+   }
+  },
+  "open_questions": [
+   "9000 番台 9020 归附録：它与 1080 的ライブ场景逐句相同，判为回想副本；若它其实是游戏冷开场，只需前移一节。",
+   "きらり END1/END2 的判定依据是正文内容（END2 收在「この、くそったれな世界に、精一杯の愛をこめて。」＝官方宣传语）＋攻略的解锁顺序，没有从字节码读出条件本身（amain 的 if 段未反汇编）。",
+   "e030 判为ノーマルEND：main 在三个路线派发器之后才引用它，正文是智さん 的收尾场景；未实机验证。",
+   "3121/3131/3132/3122 的嵌套关系来自 main 的引用顺序，非反汇编。",
+   "部顺序采用攻略推荐（千絵→紗理奈→きらり END1→END2），与脚本字母顺序 a/b/c 不同；若要按字母，只需调换部标题，正文不动。"
+  ]
+ },
+ "026-Hapymaher": {
+  "book": "026-Hapymaher",
+  "source_record": "data\\nitro_records\\026-Hapymaher.json",
+  "tree_record": "data/nitro_records/026-Hapymaher-tree.json",
+  "scripts": 151,
+  "parts": [
+   {
+    "part": "第一部　共通線（sky01〜sky07620・64 場／第１話〜第７話）",
+    "note": "章标题取自脚本内的 第Ｎ話 見出し；第Ｎ巣 是同一章的「夢側」表题",
+    "prefixes": [
+     "sky"
+    ],
+    "files": [
+     {
+      "file": "sky01",
+      "records": 1033,
+      "chars": 31437,
+      "inner": [
+       "プロローグ",
+       "オープニング",
+       "第１話【夢見がちなリアリスト】",
+       "序言",
+       "饗幕"
+      ]
+     },
+     {
+      "file": "sky021",
+      "records": 1424,
+      "chars": 43474,
+      "inner": [
+       "第２話【イン・ワンダーランド】"
+      ]
+     },
+     {
+      "file": "sky022a",
+      "records": 241,
+      "chars": 6522,
+      "inner": []
+     },
+     {
+      "file": "sky022b",
+      "records": 41,
+      "chars": 799,
+      "inner": []
+     },
+     {
+      "file": "sky031",
+      "records": 1207,
+      "chars": 38003,
+      "inner": [
+       "第３話【Ｇｅｔｔｉｎｇ　ｅｎｔａｎｇｌｅｄ】",
+       "第３巣【Ｇｅｔｔｉｎｇ　ｅｎｔａｎｇｌｅｄ】"
+      ]
+     },
+     {
+      "file": "sky032",
+      "records": 504,
+      "chars": 15394,
+      "inner": []
+     },
+     {
+      "file": "sky033a",
+      "records": 197,
+      "chars": 6052,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "sky033b",
+      "records": 51,
+      "chars": 1464,
+      "inner": []
+     },
+     {
+      "file": "sky034",
+      "records": 160,
+      "chars": 4992,
+      "inner": []
+     },
+     {
+      "file": "sky041",
+      "records": 1815,
+      "chars": 54320,
+      "inner": [
+       "第４話【正反対の２人】"
+      ]
+     },
+     {
+      "file": "sky051",
+      "records": 623,
+      "chars": 17845,
+      "inner": [
+       "第５話【Ｒｅａｌ×Ｄｒｅａｍ】",
+       "第５巣【Ｒｅａｌ×Ｄｒｅａｍ】"
+      ]
+     },
+     {
+      "file": "sky052a",
+      "records": 234,
+      "chars": 7083,
+      "inner": []
+     },
+     {
+      "file": "sky052b",
+      "records": 204,
+      "chars": 6359,
+      "inner": []
+     },
+     {
+      "file": "sky052c",
+      "records": 211,
+      "chars": 6806,
+      "inner": []
+     },
+     {
+      "file": "sky052d",
+      "records": 261,
+      "chars": 7990,
+      "inner": []
+     },
+     {
+      "file": "sky053",
+      "records": 242,
+      "chars": 5785,
+      "inner": []
+     },
+     {
+      "file": "sky054a",
+      "records": 137,
+      "chars": 3271,
+      "inner": []
+     },
+     {
+      "file": "sky054b",
+      "records": 97,
+      "chars": 2345,
+      "inner": []
+     },
+     {
+      "file": "sky054c",
+      "records": 109,
+      "chars": 2772,
+      "inner": []
+     },
+     {
+      "file": "sky054d",
+      "records": 95,
+      "chars": 2488,
+      "inner": []
+     },
+     {
+      "file": "sky055",
+      "records": 109,
+      "chars": 2957,
+      "inner": []
+     },
+     {
+      "file": "sky056ab",
+      "records": 58,
+      "chars": 1323,
+      "inner": []
+     },
+     {
+      "file": "sky056c",
+      "records": 91,
+      "chars": 2437,
+      "inner": []
+     },
+     {
+      "file": "sky056d",
+      "records": 88,
+      "chars": 2396,
+      "inner": []
+     },
+     {
+      "file": "sky057",
+      "records": 104,
+      "chars": 2868,
+      "inner": []
+     },
+     {
+      "file": "sky0601",
+      "records": 470,
+      "chars": 14861,
+      "inner": [
+       "第６話【夢のようなクリスマス】"
+      ]
+     },
+     {
+      "file": "sky06010",
+      "records": 80,
+      "chars": 2178,
+      "inner": []
+     },
+     {
+      "file": "sky0602a",
+      "records": 33,
+      "chars": 894,
+      "inner": []
+     },
+     {
+      "file": "sky0602b",
+      "records": 31,
+      "chars": 753,
+      "inner": []
+     },
+     {
+      "file": "sky0603",
+      "records": 120,
+      "chars": 3920,
+      "inner": []
+     },
+     {
+      "file": "sky0604a",
+      "records": 103,
+      "chars": 2786,
+      "inner": []
+     },
+     {
+      "file": "sky0605",
+      "records": 147,
+      "chars": 4204,
+      "inner": []
+     },
+     {
+      "file": "sky0606",
+      "records": 377,
+      "chars": 11621,
+      "inner": []
+     },
+     {
+      "file": "sky0607a",
+      "records": 147,
+      "chars": 4437,
+      "inner": []
+     },
+     {
+      "file": "sky0607b",
+      "records": 66,
+      "chars": 1932,
+      "inner": []
+     },
+     {
+      "file": "sky0608",
+      "records": 403,
+      "chars": 11796,
+      "inner": []
+     },
+     {
+      "file": "sky0609a",
+      "records": 69,
+      "chars": 1784,
+      "inner": []
+     },
+     {
+      "file": "sky0609b",
+      "records": 51,
+      "chars": 1281,
+      "inner": []
+     },
+     {
+      "file": "sky06110",
+      "records": 1803,
+      "chars": 52458,
+      "inner": [
+       "第６話【街中はネバーランド】"
+      ]
+     },
+     {
+      "file": "sky07100",
+      "records": 935,
+      "chars": 27046,
+      "inner": [
+       "第７話【ラストリゾート】"
+      ]
+     },
+     {
+      "file": "sky07210",
+      "records": 95,
+      "chars": 2513,
+      "inner": []
+     },
+     {
+      "file": "sky07220",
+      "records": 93,
+      "chars": 2518,
+      "inner": []
+     },
+     {
+      "file": "sky07230",
+      "records": 106,
+      "chars": 3086,
+      "inner": []
+     },
+     {
+      "file": "sky07240",
+      "records": 108,
+      "chars": 3039,
+      "inner": []
+     },
+     {
+      "file": "sky07311",
+      "records": 279,
+      "chars": 8015,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "sky07312",
+      "records": 101,
+      "chars": 2897,
+      "inner": []
+     },
+     {
+      "file": "sky07320",
+      "records": 160,
+      "chars": 4627,
+      "inner": []
+     },
+     {
+      "file": "sky07400",
+      "records": 668,
+      "chars": 21062,
+      "inner": []
+     },
+     {
+      "file": "sky07511",
+      "records": 391,
+      "chars": 10652,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "sky07512",
+      "records": 136,
+      "chars": 4031,
+      "inner": []
+     },
+     {
+      "file": "sky07521",
+      "records": 339,
+      "chars": 9467,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "sky07522",
+      "records": 127,
+      "chars": 3759,
+      "inner": []
+     },
+     {
+      "file": "sky07531",
+      "records": 532,
+      "chars": 15696,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "sky07532",
+      "records": 104,
+      "chars": 3234,
+      "inner": []
+     },
+     {
+      "file": "sky07541",
+      "records": 177,
+      "chars": 4562,
+      "inner": []
+     },
+     {
+      "file": "sky07542",
+      "records": 72,
+      "chars": 1887,
+      "inner": []
+     },
+     {
+      "file": "sky07551",
+      "records": 94,
+      "chars": 2189,
+      "inner": []
+     },
+     {
+      "file": "sky07552",
+      "records": 38,
+      "chars": 858,
+      "inner": []
+     },
+     {
+      "file": "sky07611",
+      "records": 122,
+      "chars": 3152,
+      "inner": []
+     },
+     {
+      "file": "sky07612",
+      "records": 119,
+      "chars": 2683,
+      "inner": []
+     },
+     {
+      "file": "sky07613",
+      "records": 72,
+      "chars": 1887,
+      "inner": []
+     },
+     {
+      "file": "sky07614",
+      "records": 57,
+      "chars": 1784,
+      "inner": []
+     },
+     {
+      "file": "sky07615",
+      "records": 63,
+      "chars": 1797,
+      "inner": []
+     },
+     {
+      "file": "sky07620",
+      "records": 71,
+      "chars": 1828,
+      "inner": []
+     }
+    ],
+    "records": 18295,
+    "chars": 536356
+   },
+   {
+    "part": "第二部　幕間　インタールード１〜４（sir 26 場）",
+    "note": "sir02xx/03xx/04xx/06xx 接在第２・３・４・６話之后；a/b/c/e 是同一幕的按女主角变体（本树照游戏分组独立成部，未插进各章之间）",
+    "prefixes": [
+     "sir"
+    ],
+    "files": [
+     {
+      "file": "sir0200",
+      "section": "fork"
+     },
+     {
+      "file": "sir0200",
+      "records": 73,
+      "chars": 2118,
+      "inner": [
+       "インタールード１",
+       "インタールード１"
+      ]
+     },
+     {
+      "file": "sir0200a",
+      "records": 30,
+      "chars": 682,
+      "inner": []
+     },
+     {
+      "file": "sir0200b",
+      "records": 14,
+      "chars": 310,
+      "inner": []
+     },
+     {
+      "file": "sir0201",
+      "records": 34,
+      "chars": 1072,
+      "inner": [
+       "インタールード１",
+       "インタールード１"
+      ]
+     },
+     {
+      "file": "sir0202",
+      "records": 18,
+      "chars": 561,
+      "inner": []
+     },
+     {
+      "file": "sir0203",
+      "records": 38,
+      "chars": 1233,
+      "inner": []
+     },
+     {
+      "file": "sir0210a",
+      "section": "fork"
+     },
+     {
+      "file": "sir0210a",
+      "records": 236,
+      "chars": 6944,
+      "inner": []
+     },
+     {
+      "file": "sir0210b",
+      "records": 213,
+      "chars": 6703,
+      "inner": []
+     },
+     {
+      "file": "sir0210c",
+      "records": 154,
+      "chars": 4812,
+      "inner": []
+     },
+     {
+      "file": "sir0210e",
+      "records": 108,
+      "chars": 2486,
+      "inner": []
+     },
+     {
+      "file": "sir0300a",
+      "section": "fork"
+     },
+     {
+      "file": "sir0300a",
+      "records": 97,
+      "chars": 2400,
+      "inner": [
+       "インタールード２",
+       "インタールード２"
+      ]
+     },
+     {
+      "file": "sir0301",
+      "records": 50,
+      "chars": 1285,
+      "inner": [
+       "インタールード２",
+       "インタールード２"
+      ]
+     },
+     {
+      "file": "sir0310a",
+      "section": "fork"
+     },
+     {
+      "file": "sir0310a",
+      "records": 402,
+      "chars": 11065,
+      "inner": []
+     },
+     {
+      "file": "sir0310b",
+      "records": 498,
+      "chars": 13970,
+      "inner": []
+     },
+     {
+      "file": "sir0310c",
+      "records": 496,
+      "chars": 14893,
+      "inner": []
+     },
+     {
+      "file": "sir0310e",
+      "records": 125,
+      "chars": 3456,
+      "inner": []
+     },
+     {
+      "file": "sir0401",
+      "section": "fork"
+     },
+     {
+      "file": "sir0401",
+      "records": 69,
+      "chars": 1946,
+      "inner": [
+       "インタールード３",
+       "インタールード３"
+      ]
+     },
+     {
+      "file": "sir0410a",
+      "section": "fork"
+     },
+     {
+      "file": "sir0410a",
+      "records": 545,
+      "chars": 14894,
+      "inner": [
+       "回想モード実行中",
+       "その言葉は、何時か聞いたような",
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "sir0410b",
+      "records": 342,
+      "chars": 8712,
+      "inner": [
+       "そもそも、俺の呼び方が"
+      ]
+     },
+     {
+      "file": "sir0410c",
+      "records": 303,
+      "chars": 7832,
+      "inner": []
+     },
+     {
+      "file": "sir0410d",
+      "records": 215,
+      "chars": 5318,
+      "inner": []
+     },
+     {
+      "file": "sir0410e",
+      "records": 263,
+      "chars": 7212,
+      "inner": [
+       "回想モード実行中",
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "sir0610a",
+      "section": "fork"
+     },
+     {
+      "file": "sir0610a",
+      "records": 698,
+      "chars": 18405,
+      "inner": [
+       "回想モード実行中",
+       "インタールード４",
+       "ハッピーメリークリスマス♪",
+       "回想モード実行中",
+       "インタールード４"
+      ]
+     },
+     {
+      "file": "sir0610b",
+      "records": 706,
+      "chars": 20039,
+      "inner": [
+       "回想モード実行中",
+       "インタールード４",
+       "つぷんっ",
+       "回想モード実行中",
+       "インタールード４"
+      ]
+     },
+     {
+      "file": "sir0610c",
+      "records": 311,
+      "chars": 7979,
+      "inner": [
+       "インタールード４",
+       "インタールード４"
+      ]
+     },
+     {
+      "file": "sir0610d",
+      "records": 318,
+      "chars": 8112,
+      "inner": [
+       "インタールード４",
+       "インタールード４"
+      ]
+     }
+    ],
+    "records": 6356,
+    "chars": 174439
+   },
+   {
+    "part": "第三部　弥生・Ｂ・ルートウィッジ（szya 13 場）",
+    "note": "脚本前缀 Y＝弥生（本线 704 处点名）；szya13 含エンドロール与后日谈 szyaep",
+    "prefixes": [
+     "szya"
+    ],
+    "files": [
+     {
+      "file": "szya01",
+      "records": 196,
+      "chars": 6396,
+      "inner": [
+       "第８話【はじめてのおはなし】"
+      ]
+     },
+     {
+      "file": "szya02",
+      "records": 73,
+      "chars": 2145,
+      "inner": []
+     },
+     {
+      "file": "szya03",
+      "records": 224,
+      "chars": 6669,
+      "inner": []
+     },
+     {
+      "file": "szya05",
+      "records": 1206,
+      "chars": 33367,
+      "inner": []
+     },
+     {
+      "file": "szya06",
+      "records": 370,
+      "chars": 10029,
+      "inner": []
+     },
+     {
+      "file": "szya07",
+      "records": 321,
+      "chars": 8794,
+      "inner": [
+       "回想モード実行中",
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "szya08",
+      "records": 264,
+      "chars": 8089,
+      "inner": []
+     },
+     {
+      "file": "szya09",
+      "records": 216,
+      "chars": 5812,
+      "inner": []
+     },
+     {
+      "file": "szya10",
+      "records": 362,
+      "chars": 10653,
+      "inner": [
+       "回想モード実行中",
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "szya11",
+      "records": 251,
+      "chars": 6776,
+      "inner": []
+     },
+     {
+      "file": "szya12",
+      "records": 503,
+      "chars": 14206,
+      "inner": []
+     },
+     {
+      "file": "szya13",
+      "records": 232,
+      "chars": 5857,
+      "inner": [
+       "エンドロール",
+       "エンドロール"
+      ]
+     },
+     {
+      "file": "szyaep",
+      "records": 212,
+      "chars": 5672,
+      "inner": [
+       "エピローグ【これからのおはなし】"
+      ]
+     }
+    ],
+    "records": 4430,
+    "chars": 124465
+   },
+   {
+    "part": "第四部　平坂景子ルート（szke 16 場）",
+    "note": "脚本前缀 K＝景子（851 处点名）",
+    "prefixes": [
+     "szke"
+    ],
+    "files": [
+     {
+      "file": "szke01",
+      "records": 572,
+      "chars": 15082,
+      "inner": [
+       "第８話【ネヴァーネヴァーランド】"
+      ]
+     },
+     {
+      "file": "szke02",
+      "records": 278,
+      "chars": 8256,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "szke03",
+      "records": 471,
+      "chars": 14250,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "szke04",
+      "records": 188,
+      "chars": 5489,
+      "inner": []
+     },
+     {
+      "file": "szke05",
+      "records": 545,
+      "chars": 16002,
+      "inner": []
+     },
+     {
+      "file": "szke06",
+      "records": 635,
+      "chars": 17871,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "szke07",
+      "records": 225,
+      "chars": 6527,
+      "inner": []
+     },
+     {
+      "file": "szke08",
+      "records": 144,
+      "chars": 3930,
+      "inner": []
+     },
+     {
+      "file": "szke09",
+      "records": 165,
+      "chars": 5280,
+      "inner": []
+     },
+     {
+      "file": "szke10",
+      "records": 235,
+      "chars": 6391,
+      "inner": []
+     },
+     {
+      "file": "szke11",
+      "records": 92,
+      "chars": 2821,
+      "inner": []
+     },
+     {
+      "file": "szke12",
+      "records": 141,
+      "chars": 4015,
+      "inner": []
+     },
+     {
+      "file": "szke13",
+      "records": 137,
+      "chars": 4131,
+      "inner": []
+     },
+     {
+      "file": "szke14",
+      "records": 40,
+      "chars": 1137,
+      "inner": []
+     },
+     {
+      "file": "szke15",
+      "records": 251,
+      "chars": 6924,
+      "inner": [
+       "エンドロール"
+      ]
+     },
+     {
+      "file": "szkeep",
+      "records": 429,
+      "chars": 12254,
+      "inner": [
+       "回想モード実行中",
+       "エピローグ【家出好きの家猫】"
+      ]
+     }
+    ],
+    "records": 4548,
+    "chars": 130360
+   },
+   {
+    "part": "第五部　蓮乃咲ルート（szsa＋szsaep 17 場）",
+    "note": "szsa16 收本编，szsaep／szsaep2 是后日谈",
+    "prefixes": [
+     "szsa"
+    ],
+    "files": [
+     {
+      "file": "szsa01",
+      "records": 9,
+      "chars": 54,
+      "inner": []
+     },
+     {
+      "file": "szsa02",
+      "records": 779,
+      "chars": 22288,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "szsa04",
+      "records": 879,
+      "chars": 24972,
+      "inner": []
+     },
+     {
+      "file": "szsa05",
+      "records": 309,
+      "chars": 9035,
+      "inner": []
+     },
+     {
+      "file": "szsa06",
+      "records": 538,
+      "chars": 14437,
+      "inner": []
+     },
+     {
+      "file": "szsa07",
+      "records": 103,
+      "chars": 2918,
+      "inner": []
+     },
+     {
+      "file": "szsa08",
+      "records": 179,
+      "chars": 4807,
+      "inner": []
+     },
+     {
+      "file": "szsa09",
+      "records": 168,
+      "chars": 4923,
+      "inner": []
+     },
+     {
+      "file": "szsa10",
+      "records": 237,
+      "chars": 6591,
+      "inner": []
+     },
+     {
+      "file": "szsa11",
+      "records": 133,
+      "chars": 3626,
+      "inner": []
+     },
+     {
+      "file": "szsa12",
+      "records": 50,
+      "chars": 1575,
+      "inner": []
+     },
+     {
+      "file": "szsa13",
+      "records": 74,
+      "chars": 2076,
+      "inner": []
+     },
+     {
+      "file": "szsa14",
+      "records": 58,
+      "chars": 1589,
+      "inner": []
+     },
+     {
+      "file": "szsa15",
+      "records": 354,
+      "chars": 9629,
+      "inner": []
+     },
+     {
+      "file": "szsa16",
+      "records": 172,
+      "chars": 3833,
+      "inner": [
+       "エンドロール"
+      ]
+     },
+     {
+      "file": "szsaep",
+      "records": 158,
+      "chars": 4057,
+      "inner": [
+       "エピローグ【光差す森の中で】"
+      ]
+     },
+     {
+      "file": "szsaep2",
+      "records": 344,
+      "chars": 9681,
+      "inner": [
+       "回想モード実行中"
+      ]
+     }
+    ],
+    "records": 4544,
+    "chars": 126091
+   },
+   {
+    "part": "第六部　舞亜ルート（szma 1 場）",
+    "note": "脚本前缀 M＝舞亜（118 处点名）；本线只有一场，含エンドロール",
+    "prefixes": [
+     "szma"
+    ],
+    "files": [
+     {
+      "file": "szma01",
+      "records": 398,
+      "chars": 10857,
+      "inner": [
+       "回想モード実行中",
+       "第８話【おやすみ】",
+       "エンドロール",
+       "エンドロール"
+      ]
+     }
+    ],
+    "records": 398,
+    "chars": 10857
+   },
+   {
+    "part": "第七部　鳥海有栖ルート（szal 12 場・ＴＲＵＥ）",
+    "note": "有栖 ＴＲＵＥ ＥＮＤ 需先通其它线（攻略）；故排在最后",
+    "prefixes": [
+     "szal"
+    ],
+    "files": [
+     {
+      "file": "szal01",
+      "records": 464,
+      "chars": 13059,
+      "inner": [
+       "第８話【ｄｒｅａｍ　ｓｉｃｋ　ｄｉｓｅａｓｅｄ】",
+       "第８巣【ｄｒｅａｍ　ｓｉｃｋ　ｄｉｓｅａｓｅｄ】"
+      ]
+     },
+     {
+      "file": "szal01b",
+      "records": 66,
+      "chars": 1602,
+      "inner": []
+     },
+     {
+      "file": "szal02",
+      "records": 337,
+      "chars": 7918,
+      "inner": []
+     },
+     {
+      "file": "szal03",
+      "records": 309,
+      "chars": 8124,
+      "inner": []
+     },
+     {
+      "file": "szal04",
+      "records": 486,
+      "chars": 11413,
+      "inner": [
+       "回想モード実行中"
+      ]
+     },
+     {
+      "file": "szal05",
+      "records": 154,
+      "chars": 3523,
+      "inner": []
+     },
+     {
+      "file": "szal06",
+      "records": 161,
+      "chars": 4710,
+      "inner": []
+     },
+     {
+      "file": "szal07",
+      "records": 450,
+      "chars": 11285,
+      "inner": []
+     },
+     {
+      "file": "szal08",
+      "records": 294,
+      "chars": 7770,
+      "inner": []
+     },
+     {
+      "file": "szal09",
+      "records": 148,
+      "chars": 3109,
+      "inner": []
+     },
+     {
+      "file": "szal10",
+      "records": 121,
+      "chars": 2851,
+      "inner": [
+       "エンドロール"
+      ]
+     },
+     {
+      "file": "szalep",
+      "records": 305,
+      "chars": 7903,
+      "inner": [
+       "エピローグ【おはよう】"
+      ]
+     }
+    ],
+    "records": 3295,
+    "chars": 83267
+   },
+   {
+    "part": "第八部　デモ／その他（autodemo・cdemo）",
+    "note": "本编外的オートデモ",
+    "prefixes": [
+     "autodemo",
+     "cdemo"
+    ],
+    "files": [
+     {
+      "file": "autodemo",
+      "section": "fork"
+     },
+     {
+      "file": "autodemo",
+      "records": 252,
+      "chars": 7462,
+      "inner": [
+       "オートデモ実行中"
+      ]
+     },
+     {
+      "file": "cdemo",
+      "section": "fork"
+     },
+     {
+      "file": "cdemo",
+      "records": 252,
+      "chars": 7462,
+      "inner": [
+       "オートデモ"
+      ]
+     }
+    ],
+    "records": 504,
+    "chars": 14924
+   }
+  ],
+  "conservation": {
+   "old_records": 42370,
+   "new_records": 42370,
+   "old_chars": 1200759,
+   "new_chars": 1200759,
+   "char_diff": 0,
+   "multiset_identical": true,
+   "per_file_order_ok": true,
+   "files": 151,
+   "unique_files": 151,
+   "parts": 8,
+   "sections": 239
+  },
+  "structure": {
+   "file_prefixes": {
+    "sky": 64,
+    "sir": 26,
+    "szal": 12,
+    "szke": 16,
+    "szma": 1,
+    "szsa": 17,
+    "szya": 13,
+    "autodemo": 1,
+    "cdemo": 1
+   },
+   "chapters": {
+    "第１話": "sky01",
+    "第２話": "sky021",
+    "第３話": "sky031",
+    "第４話": "sky041",
+    "第５話": "sky051",
+    "第６話": "sky0601 / sky06110（两个标题）",
+    "第７話": "sky07100"
+   },
+   "dream_layer": "第Ｎ巣 标题（第３巣/第５巣/第８巣）是本编的夢側同章；说话人 透／とおる、有栖／有子 的切换是同一层机制",
+   "interludes": {
+    "sir02xx": "インタールード１（第２話後）",
+    "sir03xx": "インタールード２（第３話後）",
+    "sir04xx": "インタールード３（第４話後）",
+    "sir06xx": "インタールード４（第６話後）"
+   }
+  },
+  "open_questions": [
+   "幕間 的插入点：文件名 02/03/04/06 指向第２・３・４・６話之后，但游戏把它单独放在 sir 组；本树照游戏分组独立成第二部，没有插进各章之间（插进去只需移动 section，正文不动）。",
+   "sir0310a〜e / sir0410a〜e 是同一幕的按女主角变体；哪个变体对应哪条线只读出有栖/咲/弥生 三例，景子・舞亜 未定。",
+   "有栖线的 TRUE／NORMAL 分岐在文件层看不到（szal01 与 szal01b 是同一开场的两版，后段 szal09/szal10 内部分岔），未实机核对。",
+   "残留中文：部分记录是汉化补丁的有损中文（如「但是。」「哭了。」），已在 note 里声明，按「正文一字不删」保留。",
+   "部顺序用攻略推荐（弥生→景子→咲→舞亜→有栖），不是文件前缀字母序。"
+  ]
+ }
+}

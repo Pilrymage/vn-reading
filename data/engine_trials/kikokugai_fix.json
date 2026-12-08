@@ -1,0 +1,398 @@
+{
+ "book": "063-Kikokugai",
+ "source": "F:\\Galgame\\_extract\\063-Kikokugai\\script.chs",
+ "engine": "nitroplus ARCVE (INDX offset+size → <u24 size><0x5A> + zlib)",
+ "defect": {
+  "what": "engine_nitroplus._walk_records 靠 2/4 字节长度前缀猜边界",
+  "effect": "INDX 的 10 条记录只命中 4 条（[BOX0] + 脚本2_2 + 脚本4 + 脚本5_1）",
+  "old_book": {
+   "records": 1281,
+   "chars": 30039,
+   "indx_records_used": 4
+  }
+ },
+ "archive": {
+  "layout": "ARCVE + 8 字节头（名字表 zlib）；INDX = u32 first_offset + u32 flags + N×12B 行（4B 无意义标记 + u32 offset + u32 size）+ 4B 哨兵；DATA 各条为 <u24 原始长度><0x5A> + zlib",
+  "file_bytes": 197234,
+  "indx_records": 10,
+  "index_tiles_to_eof": true,
+  "names": [
+   "_SCRCHS.PK2",
+   "textbox.ini",
+   "脚本1.nps",
+   "脚本2.nps",
+   "脚本2_2.nps",
+   "脚本3.nps",
+   "脚本4.nps",
+   "脚本4_2.nps",
+   "脚本5_1.nps",
+   "脚本5_2.nps",
+   "脚本6.nps"
+  ],
+  "chain": [
+   "脚本1",
+   "脚本2",
+   "脚本2_2",
+   "脚本3",
+   "脚本4",
+   "脚本4_2",
+   "脚本5_1",
+   "脚本5_2",
+   "脚本6"
+  ],
+  "note": "行首 4 字节不能当 magic：script.chs 是 ZEAS，日文 SCRIPT.PK2 每行都不同；可靠不变量是 offset+size 铺满 DATA 段"
+ },
+ "before": {
+  "records": 1281,
+  "chars": 30039
+ },
+ "after": {
+  "records": 5443,
+  "chars": 133326,
+  "delta_chars": 103287,
+  "speech": 1518,
+  "narration": 3925,
+  "status": 25,
+  "named_speech": 847,
+  "chunks_with_text": 9,
+  "chunks_total": 10
+ },
+ "table": [
+  {
+   "record": 0,
+   "name": "textbox.ini",
+   "script_no": 0,
+   "play_order": 0,
+   "offset": 225,
+   "segment_bytes": 139,
+   "declared_bytes": 591,
+   "tag_byte": 90,
+   "raw_bytes": 591,
+   "records": 0,
+   "chars": 0,
+   "speech": 0,
+   "narration": 0,
+   "speakers": [],
+   "head": ""
+  },
+  {
+   "record": 1,
+   "name": "脚本1.nps",
+   "script_no": 1,
+   "play_order": 1,
+   "offset": 364,
+   "segment_bytes": 22406,
+   "declared_bytes": 58420,
+   "tag_byte": 90,
+   "raw_bytes": 58420,
+   "records": 707,
+   "chars": 15193,
+   "speech": 102,
+   "narration": 605,
+   "speakers": [
+    [
+     "ジャン",
+     26
+    ],
+    [
+     "タオロー空手",
+     22
+    ],
+    [
+     "タオロー",
+     7
+    ],
+    [
+     "マーチェ",
+     2
+    ]
+   ],
+   "head": "「啊……唔……」"
+  },
+  {
+   "record": 2,
+   "name": "脚本2.nps",
+   "script_no": 2,
+   "play_order": 2,
+   "offset": 22770,
+   "segment_bytes": 18982,
+   "declared_bytes": 54438,
+   "tag_byte": 90,
+   "raw_bytes": 54438,
+   "records": 515,
+   "chars": 12731,
+   "speech": 203,
+   "narration": 312,
+   "speakers": [
+    [
+     "リュウ",
+     51
+    ],
+    [
+     "ン",
+     29
+    ],
+    [
+     "ビン",
+     15
+    ],
+    [
+     "チュウコート",
+     12
+    ]
+   ],
+   "head": "那是一间，装饰已落伍的房间。"
+  },
+  {
+   "record": 3,
+   "name": "脚本2_2.nps",
+   "script_no": 3,
+   "play_order": 3,
+   "offset": 41752,
+   "segment_bytes": 18018,
+   "declared_bytes": 45807,
+   "tag_byte": 90,
+   "raw_bytes": 45807,
+   "records": 528,
+   "chars": 12001,
+   "speech": 85,
+   "narration": 443,
+   "speakers": [
+    [
+     "タオロー",
+     26
+    ],
+    [
+     "チュウ",
+     14
+    ],
+    [
+     "ベネトナシュ",
+     1
+    ],
+    [
+     "ルイリー",
+     1
+    ]
+   ],
+   "head": "同样的夜里，同样的举杯独饮，但朱笑嫣却完全笑不出来。"
+  },
+  {
+   "record": 4,
+   "name": "脚本3.nps",
+   "script_no": 4,
+   "play_order": 4,
+   "offset": 59770,
+   "segment_bytes": 25772,
+   "declared_bytes": 82037,
+   "tag_byte": 90,
+   "raw_bytes": 82037,
+   "records": 693,
+   "chars": 17515,
+   "speech": 284,
+   "narration": 409,
+   "speakers": [
+    [
+     "タオロー",
+     62
+    ],
+    [
+     "ツェイーター手無し",
+     19
+    ],
+    [
+     "リュウ",
+     18
+    ],
+    [
+     "昔タオロー",
+     17
+    ]
+   ],
+   "head": "闭上眼睛就会想起来。"
+  },
+  {
+   "record": 5,
+   "name": "脚本4.nps",
+   "script_no": 5,
+   "play_order": 5,
+   "offset": 85542,
+   "segment_bytes": 16295,
+   "declared_bytes": 51990,
+   "tag_byte": 90,
+   "raw_bytes": 51990,
+   "records": 443,
+   "chars": 10549,
+   "speech": 191,
+   "narration": 252,
+   "speakers": [
+    [
+     "タオロー",
+     22
+    ],
+    [
+     "ン",
+     19
+    ],
+    [
+     "ルイリー",
+     19
+    ],
+    [
+     "兄",
+     16
+    ]
+   ],
+   "head": "少女坐在对面的椅子上，吴荣成屏住呼吸，手持化妆刷的刷头靠近她的脸庞。"
+  },
+  {
+   "record": 6,
+   "name": "脚本4_2.nps",
+   "script_no": 6,
+   "play_order": 6,
+   "offset": 101837,
+   "segment_bytes": 29429,
+   "declared_bytes": 72818,
+   "tag_byte": 90,
+   "raw_bytes": 72818,
+   "records": 731,
+   "chars": 20001,
+   "speech": 88,
+   "narration": 643,
+   "speakers": [
+    [
+     "スチュグレフ",
+     9
+    ],
+    [
+     "タオロー",
+     6
+    ],
+    [
+     "タオロー銃",
+     6
+    ],
+    [
+     "兄",
+     3
+    ]
+   ],
+   "head": "虽然让斯求格列夫他们找车，可是罗斯人准备的推力悬浮车是那种让人坐上去就会感到担心的玩意。"
+  },
+  {
+   "record": 7,
+   "name": "脚本5_1.nps",
+   "script_no": 7,
+   "play_order": 7,
+   "offset": 131266,
+   "segment_bytes": 11617,
+   "declared_bytes": 31353,
+   "tag_byte": 90,
+   "raw_bytes": 31353,
+   "records": 310,
+   "chars": 7489,
+   "speech": 81,
+   "narration": 229,
+   "speakers": [
+    [
+     "昔リュウ",
+     15
+    ],
+    [
+     "昔タオロー",
+     14
+    ],
+    [
+     "タオロー",
+     10
+    ],
+    [
+     "ルイリー",
+     7
+    ]
+   ],
+   "head": "桃花飘舞之处，瑞丽优雅地抚着琴。"
+  },
+  {
+   "record": 8,
+   "name": "脚本5_2.nps",
+   "script_no": 8,
+   "play_order": 8,
+   "offset": 142883,
+   "segment_bytes": 23723,
+   "declared_bytes": 70667,
+   "tag_byte": 90,
+   "raw_bytes": 70667,
+   "records": 696,
+   "chars": 16109,
+   "speech": 196,
+   "narration": 500,
+   "speakers": [
+    [
+     "リュウ",
+     36
+    ],
+    [
+     "ビン",
+     22
+    ],
+    [
+     "タオロー",
+     18
+    ],
+    [
+     "リュウインナー",
+     10
+    ]
+   ],
+   "head": "涛罗从“四恶趣坊”砸下来的狼牙棒下逃脱，向他胸前跳去，在这电光石火的一刹那还不忘检查搂着自己脖子"
+  },
+  {
+   "record": 9,
+   "name": "脚本6.nps",
+   "script_no": 9,
+   "play_order": 9,
+   "offset": 166606,
+   "segment_bytes": 30628,
+   "declared_bytes": 84381,
+   "tag_byte": 90,
+   "raw_bytes": 84381,
+   "records": 820,
+   "chars": 21738,
+   "speech": 288,
+   "narration": 532,
+   "speakers": [
+    [
+     "タオロー",
+     32
+    ],
+    [
+     "リュウ刀下げインナー",
+     22
+    ],
+    [
+     "ルイリー",
+     17
+    ],
+    [
+     "リュウ刀下げ",
+     14
+    ]
+   ],
+   "head": "弥漫着死亡与灭绝的空气，时而吹过阵阵阴冷的微风。"
+  }
+ ],
+ "verification": {
+  "old_book_replayed_from_3_chunks": true,
+  "old_book_records": 1281,
+  "old_book_chars": 30039,
+  "index_tiles_to_eof": true,
+  "declared_bytes_match": true,
+  "per_record_sums_match_total": true
+ },
+ "notes": [
+  "正文按索引顺序（=href 链=9 块剧情顺序）排列，全局 merge_continuations 会把跨块断句接回，归属记在起始块上，因此逐块行数之和 == 总行数。",
+  "说话人沿用 engine_nitroplus 的 <VOICE>/<bustup>/【名字】约定；汉化补丁没翻立绘名，故人名仍是 cp932 原文，且带立绘姿势后缀（如 タオロー空手）——与旧书一致，非本轮引入。",
+  "063-Kikokugai-tree.json（结构版，1,281 段）本轮未动，现在落后于正文版约 9.9 万字，需要下一轮按 9 块重建。"
+ ]
+}

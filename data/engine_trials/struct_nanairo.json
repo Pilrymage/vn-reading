@@ -1,0 +1,573 @@
+{
+ "root": "090-Nanairo Reincarnation",
+ "container": {
+  "file": "chs.pck",
+  "bytes": 16033318,
+  "magic": "EVB\\0",
+  "nodes": 657,
+  "data_base": 61085,
+  "check": "base + sum(node sizes) == file size"
+ },
+ "why_sizes_work": "node record = UTF-16LE name + 00 00 + 70-byte tail; u64 size at tail+3; %DEFAULT FOLDER% is the one 42-byte folder record",
+ "mes_nodes": [
+  "CGMODE.MES",
+  "FLAGINI.MES",
+  "MAIN.MES",
+  "NANAIRO_01.MES",
+  "NANAIRO_02.MES",
+  "NANAIRO_03.MES",
+  "NANAIRO_04.MES",
+  "NANAIRO_05.MES",
+  "NANAIRO_06.MES",
+  "NANAIRO_07.MES",
+  "NANAIRO_08.MES",
+  "NANAIRO_09.MES",
+  "NANAIRO_10_1.MES",
+  "NANAIRO_10_2.MES",
+  "NANAIRO_10_3.MES",
+  "NANAIRO_11_1.MES",
+  "NANAIRO_11_2.MES",
+  "NANAIRO_11_3.MES",
+  "NANAIRO_12_1.MES",
+  "NANAIRO_12_2.MES",
+  "NANAIRO_12_3.MES",
+  "NANAIRO_13_1.MES",
+  "NANAIRO_13_2.MES",
+  "NANAIRO_13_3.MES",
+  "NANAIRO_14.MES",
+  "NANAIRO_15.MES",
+  "NANAIRO_16_1.MES",
+  "NANAIRO_16_2.MES",
+  "NANAIRO_17.MES",
+  "NANAIRO_18.MES",
+  "NANAIRO_19.MES",
+  "NANAIRO_20.MES",
+  "NANAIRO_21.MES",
+  "NANAIRO_22.MES",
+  "NANAIRO_23_1.MES",
+  "NANAIRO_23_2.MES",
+  "NANAIRO_23_3.MES",
+  "NANAIRO_24_1.MES",
+  "NANAIRO_24_2.MES",
+  "NANAIRO_24_3.MES",
+  "NANAIRO_25_1.MES",
+  "NANAIRO_25_2.MES",
+  "NANAIRO_SCENE000.MES",
+  "NANAIRO_SCENE001.MES",
+  "NANAIRO_SCENE002.MES",
+  "NANAIRO_SCENE003.MES",
+  "NANAIRO_SCENE004.MES",
+  "NANAIRO_SCENE005.MES",
+  "NANAIRO_SCENE006.MES",
+  "NANAIRO_SCENE007.MES",
+  "NANAIRO_SCENE008.MES",
+  "NANAIRO_SCENE009.MES",
+  "NANAIRO_SCENE010.MES",
+  "NANAIRO_SCENE011.MES",
+  "NANAIRO_SCENE012.MES",
+  "NANAIRO_SCENE013.MES",
+  "NANAIRO_SCENE014.MES",
+  "NANAIRO_SCENE015.MES",
+  "NANAIRO_SCENE016.MES",
+  "NANAIRO_SCENE017.MES",
+  "NANAIRO_SCENE018.MES",
+  "NANAIRO_SCENE019.MES",
+  "NANAIRO_SCENE020.MES",
+  "NANAIRO_SCENE021.MES",
+  "NANAIRO_SCENE022.MES",
+  "NANAIRO_SCENE023.MES",
+  "NANAIRO_SCENE024.MES",
+  "NANAIRO_SCENE025.MES",
+  "NANAIRO_SCENE026.MES",
+  "NANAIRO_SCENE027.MES",
+  "NANAIRO_SCENE028.MES",
+  "NANAIRO_SCENE029.MES",
+  "NANAIRO_SCENE030.MES",
+  "NANAIRO_SCENE031.MES",
+  "NANAIRO_SCENE032.MES",
+  "NANAIRO_SCENE033.MES",
+  "NANAIRO_SCENE034.MES",
+  "NANAIRO_SCENE035.MES",
+  "NANAIRO_SCENE036.MES",
+  "NANAIRO_SCENE037.MES",
+  "NANAIRO_SCENE038.MES",
+  "NANAIRO_SCENE039.MES",
+  "NANAIRO_SCENE040.MES",
+  "NANAIRO_SCENE041.MES",
+  "NANAIRO_SCENE042.MES",
+  "NANAIRO_SCENE043.MES",
+  "NANAIRO_SCENE044.MES",
+  "NANAIRO_SCENE045.MES",
+  "NANAIRO_SCENE046.MES",
+  "NANAIRO_SCENE047.MES",
+  "NANAIRO_SCENE048.MES",
+  "NANAIRO_SCENE049.MES",
+  "NANAIRO_SCENE050.MES",
+  "NANAIRO_SCENE051.MES",
+  "NANAIRO_SCENE052.MES",
+  "NANAIRO_SCENE053.MES",
+  "NANAIRO_SCENE054.MES",
+  "NANAIRO_SCENE055.MES",
+  "NANAIRO_SCENE056.MES",
+  "NANAIRO_SCENE057.MES",
+  "NANAIRO_SCENE058.MES",
+  "NANAIRO_SCENE059.MES",
+  "NANAIRO_SCENE060.MES",
+  "NANAIRO_SCENE061.MES",
+  "NANAIRO_SCENE062.MES",
+  "NANAIRO_SCENE063.MES",
+  "NANAIRO_SCENE064.MES",
+  "NANAIRO_SCENE065.MES",
+  "NANAIRO_SCENE066.MES",
+  "NANAIRO_SCENE067.MES",
+  "NANAIRO_SCENE068.MES",
+  "NANAIRO_SCENE069.MES",
+  "NANAIRO_SCENE070.MES",
+  "NANAIRO_SCENE071.MES",
+  "NANAIRO_SCENE072.MES",
+  "NANAIRO_SCENE073.MES",
+  "NANAIRO_SCENE074.MES",
+  "NANAIRO_SCENE075.MES",
+  "NANAIRO_SCENE076.MES",
+  "NANAIRO_SCENE077.MES",
+  "OMAKE.MES",
+  "SAMPLE.MES",
+  "SCMODE.MES",
+  "START.MES"
+ ],
+ "part_ledger": [
+  {
+   "part": "卷首　容器残余记录",
+   "files": 1,
+   "records": 1,
+   "chars": 342
+  },
+  {
+   "part": "第一部　共通线（第一章～第九章）",
+   "files": 9,
+   "records": 6509,
+   "chars": 101367
+  },
+  {
+   "part": "第二部　分卷章（第十章～第十三章，每章拆 2–3 个脚本）",
+   "files": 12,
+   "records": 5094,
+   "chars": 79230
+  },
+  {
+   "part": "第三部　终章（第十四章～第二十二章）",
+   "files": 10,
+   "records": 5600,
+   "chars": 85387
+  },
+  {
+   "part": "第四部　结局带（第二十三～二十五章，八段互斥归宿）",
+   "files": 8,
+   "records": 6129,
+   "chars": 91971
+  },
+  {
+   "part": "第五部　场景再演（NANAIRO_SCENE000～077）",
+   "files": 78,
+   "records": 13609,
+   "chars": 209301
+  }
+ ],
+ "scene_map": {
+  "NANAIRO_SCENE000.MES": {
+   "chapter": "NANAIRO_01.MES",
+   "common_lines": 228,
+   "lines": 240
+  },
+  "NANAIRO_SCENE001.MES": {
+   "chapter": "NANAIRO_02.MES",
+   "common_lines": 71,
+   "lines": 85
+  },
+  "NANAIRO_SCENE002.MES": {
+   "chapter": "NANAIRO_02.MES",
+   "common_lines": 158,
+   "lines": 277
+  },
+  "NANAIRO_SCENE003.MES": {
+   "chapter": "NANAIRO_03.MES",
+   "common_lines": 177,
+   "lines": 182
+  },
+  "NANAIRO_SCENE004.MES": {
+   "chapter": "NANAIRO_03.MES",
+   "common_lines": 119,
+   "lines": 131
+  },
+  "NANAIRO_SCENE005.MES": {
+   "chapter": "NANAIRO_03.MES",
+   "common_lines": 114,
+   "lines": 168
+  },
+  "NANAIRO_SCENE006.MES": {
+   "chapter": "NANAIRO_03.MES",
+   "common_lines": 102,
+   "lines": 115
+  },
+  "NANAIRO_SCENE007.MES": {
+   "chapter": "NANAIRO_03.MES",
+   "common_lines": 82,
+   "lines": 106
+  },
+  "NANAIRO_SCENE008.MES": {
+   "chapter": "NANAIRO_04.MES",
+   "common_lines": 67,
+   "lines": 67
+  },
+  "NANAIRO_SCENE009.MES": {
+   "chapter": "NANAIRO_05.MES",
+   "common_lines": 88,
+   "lines": 97
+  },
+  "NANAIRO_SCENE010.MES": {
+   "chapter": "NANAIRO_05.MES",
+   "common_lines": 237,
+   "lines": 293
+  },
+  "NANAIRO_SCENE011.MES": {
+   "chapter": "NANAIRO_06.MES",
+   "common_lines": 171,
+   "lines": 171
+  },
+  "NANAIRO_SCENE012.MES": {
+   "chapter": "NANAIRO_06.MES",
+   "common_lines": 165,
+   "lines": 185
+  },
+  "NANAIRO_SCENE013.MES": {
+   "chapter": "NANAIRO_06.MES",
+   "common_lines": 157,
+   "lines": 165
+  },
+  "NANAIRO_SCENE014.MES": {
+   "chapter": "NANAIRO_07.MES",
+   "common_lines": 111,
+   "lines": 128
+  },
+  "NANAIRO_SCENE015.MES": {
+   "chapter": "NANAIRO_07.MES",
+   "common_lines": 279,
+   "lines": 342
+  },
+  "NANAIRO_SCENE016.MES": {
+   "chapter": "NANAIRO_08.MES",
+   "common_lines": 250,
+   "lines": 250
+  },
+  "NANAIRO_SCENE017.MES": {
+   "chapter": "NANAIRO_08.MES",
+   "common_lines": 254,
+   "lines": 271
+  },
+  "NANAIRO_SCENE018.MES": {
+   "chapter": "NANAIRO_08.MES",
+   "common_lines": 71,
+   "lines": 78
+  },
+  "NANAIRO_SCENE019.MES": {
+   "chapter": "NANAIRO_09.MES",
+   "common_lines": 206,
+   "lines": 207
+  },
+  "NANAIRO_SCENE020.MES": {
+   "chapter": "NANAIRO_09.MES",
+   "common_lines": 94,
+   "lines": 99
+  },
+  "NANAIRO_SCENE021.MES": {
+   "chapter": "NANAIRO_09.MES",
+   "common_lines": 179,
+   "lines": 204
+  },
+  "NANAIRO_SCENE022.MES": {
+   "chapter": "NANAIRO_10_1.MES",
+   "common_lines": 78,
+   "lines": 89
+  },
+  "NANAIRO_SCENE023.MES": {
+   "chapter": "NANAIRO_10_1.MES",
+   "common_lines": 137,
+   "lines": 277
+  },
+  "NANAIRO_SCENE024.MES": {
+   "chapter": "NANAIRO_10_3.MES",
+   "common_lines": 81,
+   "lines": 117
+  },
+  "NANAIRO_SCENE025.MES": {
+   "chapter": "NANAIRO_11_1.MES",
+   "common_lines": 194,
+   "lines": 209
+  },
+  "NANAIRO_SCENE026.MES": {
+   "chapter": "NANAIRO_11_1.MES",
+   "common_lines": 386,
+   "lines": 465
+  },
+  "NANAIRO_SCENE027.MES": {
+   "chapter": "NANAIRO_11_2.MES",
+   "common_lines": 177,
+   "lines": 177
+  },
+  "NANAIRO_SCENE028.MES": {
+   "chapter": "NANAIRO_11_2.MES",
+   "common_lines": 284,
+   "lines": 290
+  },
+  "NANAIRO_SCENE029.MES": {
+   "chapter": "NANAIRO_11_3.MES",
+   "common_lines": 37,
+   "lines": 45
+  },
+  "NANAIRO_SCENE030.MES": {
+   "chapter": "NANAIRO_11_3.MES",
+   "common_lines": 128,
+   "lines": 129
+  },
+  "NANAIRO_SCENE031.MES": {
+   "chapter": "NANAIRO_11_3.MES",
+   "common_lines": 169,
+   "lines": 207
+  },
+  "NANAIRO_SCENE032.MES": {
+   "chapter": "NANAIRO_12_3.MES",
+   "common_lines": 317,
+   "lines": 317
+  },
+  "NANAIRO_SCENE033.MES": {
+   "chapter": "NANAIRO_12_2.MES",
+   "common_lines": 196,
+   "lines": 197
+  },
+  "NANAIRO_SCENE034.MES": {
+   "chapter": "NANAIRO_12_2.MES",
+   "common_lines": 46,
+   "lines": 52
+  },
+  "NANAIRO_SCENE035.MES": {
+   "chapter": "NANAIRO_13_3.MES",
+   "common_lines": 144,
+   "lines": 159
+  },
+  "NANAIRO_SCENE036.MES": {
+   "chapter": "NANAIRO_13_3.MES",
+   "common_lines": 182,
+   "lines": 187
+  },
+  "NANAIRO_SCENE037.MES": {
+   "chapter": "NANAIRO_13_2.MES",
+   "common_lines": 50,
+   "lines": 50
+  },
+  "NANAIRO_SCENE038.MES": {
+   "chapter": "NANAIRO_13_2.MES",
+   "common_lines": 114,
+   "lines": 128
+  },
+  "NANAIRO_SCENE039.MES": {
+   "chapter": "NANAIRO_13_2.MES",
+   "common_lines": 132,
+   "lines": 156
+  },
+  "NANAIRO_SCENE040.MES": {
+   "chapter": "NANAIRO_14.MES",
+   "common_lines": 209,
+   "lines": 211
+  },
+  "NANAIRO_SCENE041.MES": {
+   "chapter": "NANAIRO_15.MES",
+   "common_lines": 99,
+   "lines": 142
+  },
+  "NANAIRO_SCENE042.MES": {
+   "chapter": "NANAIRO_16_1.MES",
+   "common_lines": 188,
+   "lines": 196
+  },
+  "NANAIRO_SCENE043.MES": {
+   "chapter": "NANAIRO_17.MES",
+   "common_lines": 176,
+   "lines": 188
+  },
+  "NANAIRO_SCENE044.MES": {
+   "chapter": "NANAIRO_19.MES",
+   "common_lines": 90,
+   "lines": 118
+  },
+  "NANAIRO_SCENE045.MES": {
+   "chapter": "NANAIRO_20.MES",
+   "common_lines": 92,
+   "lines": 112
+  },
+  "NANAIRO_SCENE046.MES": {
+   "chapter": "NANAIRO_20.MES",
+   "common_lines": 50,
+   "lines": 64
+  },
+  "NANAIRO_SCENE047.MES": {
+   "chapter": "NANAIRO_21.MES",
+   "common_lines": 303,
+   "lines": 378
+  },
+  "NANAIRO_SCENE048.MES": {
+   "chapter": "NANAIRO_22.MES",
+   "common_lines": 208,
+   "lines": 237
+  },
+  "NANAIRO_SCENE049.MES": {
+   "chapter": "NANAIRO_22.MES",
+   "common_lines": 158,
+   "lines": 218
+  },
+  "NANAIRO_SCENE050.MES": {
+   "chapter": "NANAIRO_23_1.MES",
+   "common_lines": 156,
+   "lines": 164
+  },
+  "NANAIRO_SCENE051.MES": {
+   "chapter": "NANAIRO_23_1.MES",
+   "common_lines": 377,
+   "lines": 412
+  },
+  "NANAIRO_SCENE052.MES": {
+   "chapter": "NANAIRO_23_1.MES",
+   "common_lines": 120,
+   "lines": 124
+  },
+  "NANAIRO_SCENE053.MES": {
+   "chapter": "NANAIRO_23_1.MES",
+   "common_lines": 16,
+   "lines": 16
+  },
+  "NANAIRO_SCENE054.MES": {
+   "chapter": "NANAIRO_23_1.MES",
+   "common_lines": 62,
+   "lines": 79
+  },
+  "NANAIRO_SCENE055.MES": {
+   "chapter": "NANAIRO_23_1.MES",
+   "common_lines": 462,
+   "lines": 467
+  },
+  "NANAIRO_SCENE056.MES": {
+   "chapter": "NANAIRO_23_1.MES",
+   "common_lines": 62,
+   "lines": 66
+  },
+  "NANAIRO_SCENE057.MES": {
+   "chapter": "NANAIRO_24_1.MES",
+   "common_lines": 131,
+   "lines": 131
+  },
+  "NANAIRO_SCENE058.MES": {
+   "chapter": "NANAIRO_24_1.MES",
+   "common_lines": 195,
+   "lines": 223
+  },
+  "NANAIRO_SCENE059.MES": {
+   "chapter": "NANAIRO_24_1.MES",
+   "common_lines": 127,
+   "lines": 175
+  },
+  "NANAIRO_SCENE060.MES": {
+   "chapter": "NANAIRO_25_1.MES",
+   "common_lines": 174,
+   "lines": 182
+  },
+  "NANAIRO_SCENE061.MES": {
+   "chapter": "NANAIRO_25_1.MES",
+   "common_lines": 16,
+   "lines": 16
+  },
+  "NANAIRO_SCENE062.MES": {
+   "chapter": "NANAIRO_24_1.MES",
+   "common_lines": 142,
+   "lines": 187
+  },
+  "NANAIRO_SCENE063.MES": {
+   "chapter": "NANAIRO_24_1.MES",
+   "common_lines": 54,
+   "lines": 59
+  },
+  "NANAIRO_SCENE064.MES": {
+   "chapter": "NANAIRO_24_1.MES",
+   "common_lines": 170,
+   "lines": 214
+  },
+  "NANAIRO_SCENE065.MES": {
+   "chapter": "NANAIRO_24_1.MES",
+   "common_lines": 85,
+   "lines": 90
+  },
+  "NANAIRO_SCENE066.MES": {
+   "chapter": "NANAIRO_24_1.MES",
+   "common_lines": 52,
+   "lines": 52
+  },
+  "NANAIRO_SCENE067.MES": {
+   "chapter": "NANAIRO_23_2.MES",
+   "common_lines": 291,
+   "lines": 308
+  },
+  "NANAIRO_SCENE068.MES": {
+   "chapter": "NANAIRO_23_2.MES",
+   "common_lines": 98,
+   "lines": 98
+  },
+  "NANAIRO_SCENE069.MES": {
+   "chapter": "NANAIRO_25_2.MES",
+   "common_lines": 378,
+   "lines": 467
+  },
+  "NANAIRO_SCENE070.MES": {
+   "chapter": "NANAIRO_25_2.MES",
+   "common_lines": 118,
+   "lines": 131
+  },
+  "NANAIRO_SCENE071.MES": {
+   "chapter": "NANAIRO_25_2.MES",
+   "common_lines": 29,
+   "lines": 33
+  },
+  "NANAIRO_SCENE072.MES": {
+   "chapter": "NANAIRO_22.MES",
+   "common_lines": 230,
+   "lines": 240
+  },
+  "NANAIRO_SCENE073.MES": {
+   "chapter": "NANAIRO_23_3.MES",
+   "common_lines": 50,
+   "lines": 60
+  },
+  "NANAIRO_SCENE074.MES": {
+   "chapter": "NANAIRO_23_3.MES",
+   "common_lines": 103,
+   "lines": 103
+  },
+  "NANAIRO_SCENE075.MES": {
+   "chapter": "NANAIRO_23_3.MES",
+   "common_lines": 242,
+   "lines": 295
+  },
+  "NANAIRO_SCENE076.MES": {
+   "chapter": "NANAIRO_24_3.MES",
+   "common_lines": 165,
+   "lines": 166
+  },
+  "NANAIRO_SCENE077.MES": {
+   "chapter": "NANAIRO_24_3.MES",
+   "common_lines": 17,
+   "lines": 17
+  }
+ },
+ "record_check": {
+  "records": 36942,
+  "identical_to_flat": true,
+  "body_chars": 567598
+ }
+}

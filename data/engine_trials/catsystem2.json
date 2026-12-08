@@ -1,0 +1,52 @@
+{
+ "slug": "catsystem2",
+ "engine": "CatSystem2 / KIF (.int) + CatScene (.cst)",
+ "titles": [
+  {
+   "root": "024-Himawari",
+   "status": "ok",
+   "source": "update02.int（汉化补丁随包重打包的明文 KIF，464 个 .cst）",
+   "codec": "gbk",
+   "records": 53902,
+   "chars": 821926,
+   "chinese": true,
+   "notes": "汉化补丁 v1.5 只打两件东西：Himawari.exe + update02.int。后者是未加密 KIF（无 __key__.dat），464 个 .cst 正好与原版 scene.int 的 464 条目数相同 —— 它就是汉化组重打包的剧本全集。正文是 GBK 编码（cp932 解码会变成半角片假名+私用区，肉眼即知）。按文件名前缀分 7 段：AK/AO/AQ/AR/CO/EX/PA，主讲分别是阳一/明香、葵、Aqua、Aries、银河、大吾。另有 187 个 0 正文的 .cst（AK_05_KAISOU_END.cst 79B 这类纯标志位脚本），非丢文本。ci_text: 53902 段 / 821926 字，中 87% 日 0%，无硬错误。",
+   "obstacle": ""
+  },
+  {
+   "root": "025-Island",
+   "status": "failed",
+   "source": "cnscene.int / scene.int（500 条目，均加密）",
+   "codec": "gbk",
+   "records": 0,
+   "chars": 0,
+   "chinese": true,
+   "notes": "确认为 CatSystem2（kcs.int / kx2.int / fes.int / cs2conf.dll 齐全），汉化包为 ISLAND_CHS.exe + cnscene.int（3,142,412B）。cnscene.int 与 scene.int 的 entry0 八字节完全相同（54 E8 9E 32 A1 B2 98 04），说明同密钥、同结构，只是数据不同；两者都带 __key__.dat。",
+   "obstacle": "条目表解不开。字节证据：scene.int 头 `4B 49 46 00 F4 01 00 00 5F 5F 6B 65 79 5F 5F 2E 64 61 74`（count=500），entry0 八字节 `32 9E E8 54 04 98 B2 A1`；entry1 名 `UUQ_01.mVT`（Beaufort 混淆，数字与下划线不变），其 offset/length = `1f 5c e8 3?` 级随机值，远超文件大小 3,142,412。判据是 entry#1 明文 offset 必须 = 8+500*72 = 0x8CA8。已试 100+ 组密钥：MT19937 三种种子方案（mt19937int.c 991029 两次 69069 / 980409 一次 69069 / 现代 1812433253）× seed ∈ {length, offset, offset^length, tocSeed} × 4 种密钥形态（LE4/BE4/8B/ASCII dec/hex）× 4 种 offset 预处理（+i / -i / 原样 / length+i），命中 0。另以 V_CODE1（FW-L3EY8BDY）及其 TocSeed、以及 entry0 两个 dword 直接作 4 字节密钥，同样 0 命中。"
+  },
+  {
+   "root": "044-IO",
+   "status": "failed",
+   "source": "Rio.arc / fcxzzd.int（无任何 KIF 场景档案）",
+   "codec": "",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "这一部根本不是 CatSystem2 的 .int 系，被错分到本包。目录里唯一的 .int 是 fcxzzd.int，头 8 字节 `CD F2 D0 B0 D6 AE D7 F0`，不是 KIF。剧本载体是 Rio.arc（3,461,636B），头 `01 00 00 00 57 53 43 00`（小端版本号 + \"WSC\\0\" + u32 条目数 0x11F=287 + u32 0x10），条目名是 AA00/AA01… 的定长槽位名，属另一套引擎（Regista/WSC 系）的归档，不是 KIF 72 字节条目表。汉化包同一形态：io_r2_chs.exe + Rio.arc。",
+   "obstacle": "非本引擎。Rio.arc 头 `01 00 00 00 57 53 43 00 1F 01 00 00 10 00 00 00 41 41 30 30`：magic \"WSC\\0\"，条目名 AA00（8 字节定长槽），与 KIF 的 `KIF\\0`+64 字节 SJIS 名完全不同；目录内无 .cst 或任何 KIF 档案可读。要出书需另立 WSC/Rio.arc 解析器，不在 CatSystem2 包范围内。唯一可读中文是 tips.dat（76,161B，明文 GBK 词条，`J 1)虚数(imaginary)的…`），是游戏内用语词典而不是剧情。"
+  },
+  {
+   "root": "103-Newton And the Apple Tree",
+   "status": "failed",
+   "source": "scene.int（834 条目，加密）；update10.int（365 条目，未加密）",
+   "codec": "cp932",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "无中文剧本补丁（补丁目录只有 Steam 无码 / 全 CG 修复 / 原版备份 / 社保解锁，均是图像或原档）。language_cn.txt 名为 cn 实为日文 UI 覆盖表（UTF-8 BOM，`// 空にする場合 : $empty$`），不含剧情。update10.int 是未加密 KIF（entry0 = `evah02_a.hg3`，307MB，即「Steam 版无码补丁」），首条目为图像；全档扩展名普查因机器 IO 负载未跑完，未敢断言其中没有零星 .cst。",
+   "obstacle": "scene.int 带 __key__.dat，条目表同样解不开。字节证据：头 `4B 49 46 00 42 03 00 00 5F 5F 6B 65 79 5F 5F 2E 64 61 74`（count=834），entry0 八字节 `61 C9 C5 03 EC D6 85 CF`，entry1 名 `jXZ_001.ZIG`；判据 entry#1 明文 offset 必须 = 8+834*72 = 0xEA98，100+ 组密钥（含 V_CODE1=LAP-6P1EZE8H 派生）全部 0 命中。同结构在三部加密档上表现一致，说明卡点是同一处，不是单部特例。"
+  }
+ ],
+ "format_notes": "1) V_CODE 的真来源不是 exe 资源：`config/startup.xml` 里明文写着 `<v_code>`——Himawari=WM-E4ZLAL6S、Island=FW-L3EY8BDY、Newton=LAP-6P1EZE8H。这解释了上一轮为何三个 exe 的 V_CODE/V_CODE2 资源「完全一致且解不开」：那是引擎模板残留，运行期读的是 startup.xml。\n2) KIF 条目 = byte[64] SJIS 名 + u32 offset + u32 length，条目 72 字节；未加密档 `update02.int` 实测 entry0.offset = 8 + count*72 精确成立，可作为任何解密的判据。\n3) 有 `__key__.dat` 即加密档；它的那 8 字节是密钥材料而**不是**加密后的 offset —— 证据是同一 8 字节跨档甚至跨游戏重复（Himawari pcm_a 与 Newton pcm_c 都是 `c4 3d 68 57 21 52 0f 56`）。所以「用 length 当 MT 种子 → Blowfish 解条目表」这条路在本批档上不成立。\n4) 名字是 Beaufort 混淆（52 字母表 A-Za-z，shift 每字符 +1，数字/下划线不变），所以 `UUQ_01.mVT`、`jXZ_001.ZIG` 这种残留可读。\n5) .cst 正确结构（上一轮解析错了）：`CatScene` + u32 clen + u32 olen + zlib；ScriptData = u32 scriptLength, u32 inputCount, u32 offsetTable, u32 stringTable；entryCount = (stringTable - offsetTable)/4；行 = `0x01 type content\\0`，type 0x20=正文 0x21=人名 0x30=命令 0xF0/0xF1=调试。\n6) 汉化组把正文改写成 **GBK**：用 cp932 解会得到半角片假名(U+FF61-FF9F)+私用区乱码，用半角片假名计数做判据 100% 分得开（本批 464 档全判为 gbk）。\n7) 汉化补丁形态决定成败：Himawari 的补丁把剧本重打包成**未加密** update02.int（所以能读）；Island 的补丁 cnscene.int 仍加密（所以读不了）。拿到下一部时先开补丁包看它换掉的是哪个档案、是否带 __key__.dat。",
+ "blocked": "加密 KIF（带 __key__.dat 的 .int）的条目表密钥仍未解出：Island / Newton 两部的剧情因此不可达。已排除的方向见 titles 里的字节级清单；下一步应优先从内存/运行期取 FileKey（Cs2 在开档时会把 MT 种子解出的 Blowfish key 留在进程里），或改用能处理 64 字节密钥的 Blowfish 实现去复现 direct.dat 以确认 MT 链（pycryptodome 的 Blowfish 上限 56 字节，无法直接验 64 字节密钥的 direct.dat）。"
+}

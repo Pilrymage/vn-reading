@@ -1,0 +1,30 @@
+{
+  "slug": "sc3",
+  "engine": "MAGES. / 5pb. SC3（CRI CPK 容器 + MPK v2 档 + MES/MSB 讯息罐 + FNTB 字表）",
+  "titles": [
+    {
+      "root": "036-Robotics;Notes",
+      "status": "ok",
+      "source": "s00.cpk（CRI CPK，308 个 *.msb 讯息罐；容器解密沿上一轮的 engine_cpk.py）",
+      "codec": "sc3-glyph-code -> FONT_.bin FNTB 索引 -> Unicode（繁中字集）",
+      "records": 43461,
+      "chars": 879022,
+      "chinese": true,
+      "notes": "字表就装在 system.cpk 里：FONT_.bin（'FNTB' + 24B/条，4203 条）= 槽号->Unicode，脚本里每个 >=0x80 的字节开一个 2 字节码，code&0x7FFF 就是 FNTB 下标。s00.cpk 是繁中版（官方台湾本地化，附注音），s01.cpk 是同一批讯息罐换成 ASCII 字集，正文是英文，未采用。章节目录按 RN01–RN12 排序（_xxA 正篇 / _xxI 幕间），TIPS/Twipo/邮件/地标进附录，ZZ/ZZZ/MACROSYS 是除错与巨集库无正文。说话人直接写在讯息头的 0x01..0x02 块里（'88e7 8b78' = 海翔、'aa82' = 秋穂），138 个名字全部可读，speech 19,124 条。地雷：FNTB 把「一」那一槽标成 U+2014，导致 12,012 个破折号里有 7,167 个其实是「一」（唯—有興趣 / 第— / —切正常），已按「孤立 — 且两侧是汉字」还原；ci_text 报的 10 条『引擎残留』是 Twipo 的真实账号名（@ちゃんねる / @ｃｈ），不是残留。",
+      "obstacle": ""
+    },
+    {
+      "root": "022-Chaos;Child",
+      "status": "ok",
+      "source": "USRDIR\\script.mpk（MPK v2，216 个 *.scx）+ USRDIR\\system.mpk::font1_1.dds（DXT5 3072x4096 字形图集）",
+      "codec": "SC3 2-byte glyph slot（code & 0x7FFF）-> font1_1.dds 槽位 -> Unicode（字形按 Unicode 排序，OCR + 单调 DP 反推）",
+      "records": 46185,
+      "chars": 880696,
+      "chinese": true,
+      "notes": "码表找到了——**不在 exe 里，而是被换成了字形**：汉化把中文字形写进 system.mpk 的 font1_1.dds（DXT5 3072x4096 = 64x85 个 48px 格），槽位就是 `code & 0x7FFF`，字形按 **Unicode 排序**。铁证：0x1A1='…'(U+2026) < 0x1B6='。' < 0x1BC='「' < 0x1BD='」'；0x26A='不' < 0x2A1='了' < 0x75A='我' < 0x87C='是' < 0x8C5='来' < 0xB0C='的' < 0xEBD='这' < 0x1392='，'，与各码在全库的出现率（的 3.6%、… 3.7%、。3.1%、，3.1%、「」各 2.2%）完全对上。exe 里那两张日文表（+0x945300 8000 槽、+0x0B5D20 7251 槽）是**改字库前**的 slot->Unicode，所以用它们解 CJK 只会得到「侃渾湲湲湃坂」，这一点上轮的判断是对的，但结论（表被 crack 覆盖）错了：表一直在 .mpk 里，只是形式是位图。因此表由 OCR 得到：tools/extract_sc3_cc3.py 用 10 个系统 CJK 字体做模板系综（微軟正黑體Bold 最像，mean IoU 0.92）逐格匹配，再跑「Unicode 必须严格递增」的单调 DP，得到 4831 槽；表落在 tools/extract_sc3_cc_charmap.py。**残留缺陷**：本机没有汉化用的那款字体，逐格 OCR 仍有 ~10% 混淆（典型：这→跫、在→圯、箱→辊、题→鄯、面→邴），已试过 bigram 语言模型修复但会把对的格子改坏，故未启用；要彻底修好，只需把 font1_1.dds 的字体家族找出来（或人工校对 300 个高频槽）。说话人名字从 0x01..0x02 名字块直接解出，87 个。章节按 cc_NN_MM 归并（第一..第十一章 + 有村/香月/结衣/true/来栖 五线）。【LM 纠错，2026-11-29】错格都落在码位邻居上（这 U+8FD9→跫 U+8DEB、在 U+5728→圯 U+572F、道→蹶），所以每个槽位的候选只取 {charmap[s-2..s+2]} ∪ {图集 top-8 形状匹配}（5~15 字）；再用本库 45 本熟肉（2,188 万字，top-40 万 bigram）给每个槽位的*全部*出现位置打分：发射分 = 模板余弦／温度归一，转移分 = bigram 对数概率（加法平滑 + OOV 地板），按「用得多、证据强」整槽换字，同一个字归给用得最多的格子，迭代到稳定，共重标 519 槽。全书 bigram 平均对数似然 −5.398 → −4.363／字（+1.0347），改动 121,559 字 / 882,374 字 = 13.78%；35,750 行变好 / 315 行变差；30 个高频词净增 +6,715（这样 0→1630、知道 0→1100、还是 0→1021、现在 0→892、这里 0→671）；语料里从不出现的字 62,633→5,191。**两条被数据否掉的捷径**：a) 逐行 Viterbi（不做槽位一致性）在干净对照书 059-Tsukihime（未进 LM）上把 3.99% 的正确字改坏（跳→违、别→利、窗户→违户），弃用；b) 「码点严格递增」硬约束的单调 DP 只敢修 86 个槽，因为图集排序只是近似（0xEBD 那格用了 9,872 次、形状 top-1 正是「这」），硬约束把在／这／道 变成不可行解。残留（语料外字 533 种 / 5,191 次 = 0.59%）：图集空格子输出 ☒ 218 次；还有一类「两格互换」候选集盖不到（青↔邮：青只剩 2 次、邮 228 次，形状 top-8 里没有青），要修得把候选放到 top-16 重跑 scores；专有名词、日文行、生僻字仍偶错（『郅』『蹿』）。样张：python tools/fix_cc_lm.py sample 200。",
+      "obstacle": "三条新路各走到哪：(1) **安装程序不是 NSIS/Inno，是 RLPack 保护壳**：`7z l CC汉化补丁安装程序.exe` 只报 PE（.packed 512B + .RLPack 1,513,393B），全文件无 7z/zip/rar/xz/gzip/cab/NSIS/Inno 魔数，也无 `78 9C|78 DA|78 01`(zlib) 与 `5D 00 00`(LZMA props)；资源目录（274,633B）逐条枚举只有图标/位图/对话框/字符串表，没有自定义载荷。载荷被 RLPack 自研压缩器包住，本机没有对应 unpacker，静态解出 0 字节——这条路没有失败在识别上，失败在算法上。(2) **没有差分**：378 个 blob + 5 个压缩包里搜 `BSDIFF40`/`xdelta`/`VCDIFF` 全 0 命中；`chaos原crack.zip` 与 `ChaosChildHookpatch.rar` 里各是一整个 Game.exe（9,969,152B @2016-05-01 / 9,784,832B @2016-05-17），两者都早于汉化（2017-01），所以拿不到汉化后的 exe。(3) **Launcher_ch.exe 那段 23,482 槽确实是 UTF-16LE 文本，但内容是皮肤资源名**，已 dump：'STYLE_XML'、'AQUA_IDX_OFFICE2007_STYLE.PNG'、'AQUA_IDB_OFFICE2007_GRIPPER'、'AQUA_IDB_OFFICE2007_MAINBORDER'（AQUA 皮肤框架），里面没有任何 CJK 码表；GBK 搜「开始游戏/游戏设置/退出/安装/画廊」在 Launcher_ch 与 Launcher 里都是 -1。(4) 顺带解掉上轮的循环论证：`backup\\USRDIR` 的 5 个 mpk 与 USRDIR 现役 **md5 全同**（bg1/bg2/manual/script/system），说明安装程序从未改过 mpk——mpk 与 mpkup 两边都已是汉化后状态，文字本来就是中文，只是编码不是 Unicode。(5) 存档 SAVEDATA.DAT(10.6MB) 里也没有任何明文中文（u16/GBK/UTF-16 全 0 命中）。"
+    }
+  ],
+  "format_notes": "1) CRI CPK：段头 `magic(4)+u32 flag+u64 size`，flag=0 表示整段被 CRI LCG 流异或（k=0x655F，k*=0x4115，周期 64）。2) MPK v2：`MPK\\0` + u32 0x200 + u32 count，条目表在 0x40，步长 0x100，`+0x08 绝对偏移 / +0x10 size / +0x20 name[0x40]`。3) MPKUP 补丁：`MUP\\0` + u32 hdr_size + u32 count + u32 total + `\\USRDIR\\x.mpk\\0` + u64，随后 216 个名字，再逐条 `u32 pad, u32 packed, u32 0x033E0F0D, u32 unpacked` + zlib 流（packed 字段比真实流长 8，别拿它切；用 decompressobj().unused_data 走链）。4) MES/MSB：`MES\\0` + u32 ver + u32 count + u32 data_off，然后 count×8 的 (u32 id=index*100, u32 累计尾偏移)；count*8+0x10 == data_off 可作自检。5) 讯息体：>=0x80 开 2 字节字形码，<0x80 是单字节操作码（0x01 名字块起 / 0x02 名字块止 / 0x03 讯息止 / 0x09,0x0A,0x0B,0x1E 稀有控制）。6) FNTB（036 的字表，100,880B）：`FNTB` + u32 count，24B/条 = `unicode, x, y, w, h, class`，条序即槽号，所以 `unicode = rec[code & 0x7FFF][0]`；同目录 FONT_jp.png(3072×4800)/FONT2_jp.png 是位图，FONT_.bin 与 FONT2_.bin 是同一份表。7) 判语言：拿日文字集解出来假名占比 <10% 就说明码表被换过，别再多试偏移。 8) 022 的字表 = 字形图集本身：font1_1.dds 是 DXT5 3072x4096，64x85 格、格 48px，alpha 即墨迹；槽位 N 就是码 `code & 0x7FFF`，且从 0x1A1 起字形按 Unicode 递增（…。<「」< 不<了<我<是<来<的<这<，）。ASCII 走 0x80 页（0x80 0xXX = 半角 XX，恒等）。9) Game.exe +0x945300/+0x0B5D20 的两张日文 slot->Unicode 表只对**改字库前**的图集成立，别再用它们判断「编码对不对」——用码位频率匹配字形才是判据。 10) 022 的字形图集 OCR 可以用语言模型修，前提是抓住「图集按 Unicode 排序」这条：OCR 错格必然落在码位邻居上（这/跫 差 0x12、在/圯 差 7），所以把每个槽的候选限制为 charmap[s-2..s+2] ∪ 图集 top-8，用 bigram LM 对该槽全部出现位置打分后整槽收敛——比逐行 Viterbi 稳得多（后者没有槽位一致性，会为了单句流畅改坏正确字）。tools/build_cc_corpus.py 建语料（21,882,871 字 / 45 本熟肉 / 7,549 字 / 400,000 bigram），tools/fix_cc_lm.py 做纠错 + 三项自检（bigram 提升、改动率、30 个高频词），不达标就不写盘。",
+  "blocked": "022 已出书（46,185 段 / 880,696 字，ci_text 1/1 无硬错误），并用「码位邻域 + bigram LM」修掉 519 个 OCR 槽（+1.03 nat/字，13.78% 的字被换，高频词现在都在语料量级上）。再进一步需要二选一：a) 找到 font1_1.dds 那款字体家族做精确模板（4831 格里仍有 ~200 个低置信槽只能靠 LM 猜），b) 人工校对 300 个高频槽。被数据否掉的两种做法：逐行 Viterbi 会改坏 4% 的正确字；严格码点递增 DP 让真修复不可行。"
+}

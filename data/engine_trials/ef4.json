@@ -1,0 +1,47 @@
+{
+ "slug": "ef4",
+ "engine": "minori PAZ (Musica) + 自家 `Amano` LZMA 壳 + 壳 stage-2 loader + MSVC CRT",
+ "titles": [
+  {
+   "root": "085-Ef A Fairy Tale of the Two",
+   "status": "failed",
+   "source": "天使的日曜日(精简版)（高质量）/scr_sc.paz (1,133,532 B) + ef_fd_cn.exe (663,040 B) + effd_sc.dll (11,776 B)",
+   "codec": "",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "本轮把「映射不够大」这条假说彻底否掉，并让壳的 stage-2 **完整跑完**：放大到 0x1000000 后 rva 0x99da5 只用了 20,025 条指令就走完（自补丁 + 重定位两个 thunk + 重写段属性 + 往 rva 0x9A000 写 214 个 IAT 指针），末尾 `jmp 0x8329A`（游戏 MSVC 的 _start），期间没有任何越界访问。上一轮「`jmp [0x9e4fd1]`、真实映像至少 6 MB」是两处错误叠加：一是可执行文件里根本没有这个 dword（全镜像/原 exe 都搜不到），二是 engine_amano_hook.install_handlers 把 IAT 槽当成 RVA 写（`self.wr32(ft+i*4)`，少了 base），写入被 `wr()` 的 UcError 静默吞掉，于是 stage-2 第一次 `call 0x99ed1` 就跳进未绑定槽。修好 RVA→VA 后 stage-2 一次性通过。本轮还把游戏跑到了 WinMain：入口 0x8329A、WinMain 0x136F3，绕开 minori 的序列号/时区/试用校验（0x13A69 / 0x13A93 / 0x13B06 / 0x13B18 强制走成功分支，GetTimeZoneInformation 返回 Bias=-540 JST），并手工执行了 49 个 MSVC 动态初始化 thunk（`.CRT` 表被壳剥掉，只能按 `call $+5; jmp` 签名找），游戏因此打开了 `\\system.dat` 与 `test.tst`。但**三个 hook 点里只有 RC4 命中，Blowfish 密钥编排一次都没被调用**，PAZ 的 TOC 解密代码始终没执行到，32 字节密钥仍未取得，无正文可抽。",
+   "obstacle": "[A] 映射/脱壳（已彻底解决，且否掉上一轮结论）：0x1000000 映射下 stage-2 全程零缺页，说明真实进程映像**不需要** 6 MB。真相是三件事：(1) 入口 stub 0x14B2C0 先把压缩流从 0x401006 memmove 到 0x4E4C59，再 LzmaDecode 到 **0x401000、长度 0x14A000**（只覆盖 `.Amano\\x001`），段 2/3 是壳自己的 stub 与数据、原样保留；(2) 段 2（rva 0x14B000）里就是壳的 13 项导入表，槽位 rva 0x14B104（=VA 0x54B104）在真实进程里已由 Windows loader 绑定；(3) stage-2 的 26 条前导把 0x99ED3/0x99ED9 两个 `jmp [0xB1237/0xB123B]` 就地改成 `jmp [0x54B104]` / `jmp [0x54B108]` 后**立刻 call 它们**。所以伪造 IAT 必须写在 VA 上。上一轮的工具写成 RVA（被）→ stage-2 第一条 thunk 就飞。修好后 stage-2 完整产出：rva 0x40015F 与 0x400187 的段 Characteristics 由 0xE0 改 0x60（撤销段 1 的可写位）、0x99DA5 前 5 字节改成 `jmp 0x99EC8`（一次性前导）、214 个 IAT 指针写进 rva 0x9A000（名字表见 resolved names，含 GetModuleHandleA/GetProcAddress/RegQueryValueExA/DirectDrawCreateEx/CreateFileA/ReadFile…）。\n\n[B] 三个 hook 点的实测结果（本轮修掉了 hook 注册的第二个 bug：begin/end 传的是 RVA 而不是 base+RVA，所以上一轮「0 命中」有一部分是 hook 从未装上）：\n  · 0x1b28b RC4 KSA / 0x1aed2 RC4 解串器 —— **命中**。游戏在 WinMain 里用种子 `ef_fd.chm` 解了 5 个串：`kernel32.dll`、`GetLocalTime`、`Software\\\\minori\\\\ef_fd`、`SerialCode`、`InstallKeyCode`（本工具自己重算 RC4 复现明文，逐字节一致）。注意 0x1aed2 的实参顺序是 [esp+4]=buf、[esp+8]=keyptr、[esp+0xc]=len（len=0 退化 strlen），上一轮记的 esi=buf 是错的。\n  · 0x1a32f Blowfish key schedule —— **0 次命中**。游戏从未走到 TOC 解密。\n  · 0x1a4b8 Blowfish decryptBuf / 0x3ce73 PAZ TOC 解密点 —— **0 次命中**。\n  · 任务书里的 `0x440DE0` 不属于本作：它是 061-Ayakashibito 的 WARC `Decrypt`（见 data/engine_trials/shiina.json、tools/engine_shiina_warcemu.py）。085 的对应入口是 0x3CE73（TOC，`call 0x1a4b8`）与 0x1A4B8 本身。\n\n[C] 静态度量（本轮新增，针对「密钥块可能在 0xbb150 之下」）：PAZ 构造器在 0x13D23-0x13D3A 对 esi 做 `dec edi/dec edi/je`、`sub edi,6/jne`、`add esi,-0x20`，即 `lea eax,[esi+0x4bb150]` 的 esi 是**负**偏移，所以上一轮「0xbb150+32*i（i≥0）」的 264 组扫描在结构上就漏了下方。本轮把 0xBB000-0xBB200 的 32 字节窗口（每 4 字节滑一步）× {原样, 逆序, u32 逆序} = 360 组喂给标准 Blowfish 解 scr_sc.paz 的 TOC（tag=ef_fd、simple_key=0xAA、toc_len=0x198 已复核），**0 命中**。结合上一轮 1,601,505 个全镜像窗口也为零，结论：这两处 64 字节确实要在运行时被还原，不是静态数据。\n\n[D] 运行时卡点（下一步的起点，已定位到指令级）：游戏跑到 WinMain 后依次撞上 minori 的三道校验，本工具已全部旁路——(1) 日期：0x1399A `cmp word [ebp-0x8c],0x7da` 要求年份 > 2010；(2) 时区：0x139CF `cmp dword [ebp-0x1f4],0xFFFFFDE4` 要求 TIME_ZONE_INFORMATION.Bias = -540（JST）；(3) 序列号：0x13A69/0x13A93 读 HKLM\\Software\\minori\\ef_fd 的 SerialCode 并校验，0x13B06/0x13B18 校验 InstallKeyCode + ProductId 派生值。四道分支强制走后，游戏 CreateMutexA/CreateThread/GetSystemDirectoryA/SetCurrentDirectoryA 都通了，打开 `\\system.dat` 与 `test.tst`，然后停在窗口/DirectDraw 初始化，仍用 0x1ac90 的 MessageBox 报错退出（文字走 LoadStringA，壳剥掉了资源段，所以对话框正文是 0x10 这种垃圾）。也就是说 PAZ 管理器（在 WinMain 更后面）还没轮到构造。\n\n[E] 本轮工具与留档：tools/engine_amano_full.py（stage1/stage2/full/winmain/stage2only/scan 六模式，含 TEB/PEB@线性0、49 个 ctor、API 参数表补 100 项、时区/序列号旁路、RC4/Blowfish/PAZ 三个 hook + 越界访问日志 + 指令环形缓冲）、tools/engine_paz_ef4.py（候选密钥对 scr_sc.paz TOC 的判定器）。产出：out/085_ef/image_pre_stage2.bin（stage-1 快照，与上一轮 image.bin 逐字节相同）、image_stage2_done.bin（stage-2 完整跑完后的镜像）、image_stage2_full.bin（16 MB 全映射 dump）、ctors.txt、{stage1,stage2,full,winmain}*.log。",
+   "unpacked_image": "out/085_ef/image_stage2_full.bin (16,777,216 B mapping; image itself still SizeOfImage 0x187000, real code ends 0x14A000)"
+  }
+ ],
+ "key_32_bytes": null,
+ "key_search": {
+  "verdict": "not obtained",
+  "static_windows_tested": 360,
+  "static_window_range": "0xbb000-0xbb200 (below 0xbb150, negative esi of `lea eax,[esi+0x4bb150]` at rva 0x13d3a)",
+  "static_hits": 0,
+  "runtime_bf_key_schedule_calls": 0,
+  "runtime_bf_decryptbuf_calls": 0,
+  "runtime_paz_toc_calls": 0,
+  "rc4_strings_decrypted": [
+   "kernel32.dll",
+   "GetLocalTime",
+   "Software\\\\minori\\\\ef_fd",
+   "SerialCode",
+   "InstallKeyCode"
+  ],
+  "rc4_seed": "ef_fd.chm"
+ },
+ "paz": {
+  "opened": false,
+  "scr_sc.paz": {
+   "size": 1133532,
+   "tag": "ef_fd",
+   "simple_key": 170,
+   "toc_len": 408,
+   "toc_first16_xor": "f85be2cc9dd0bc018c05fab3b5a05dcc"
+  }
+ },
+ "format_notes": "【085 Amano 两级壳·本轮修正】1) 入口 stub 的 LZMA 输出只有 0x14A000（0x401000..0x54A000），段 2/3 不进压缩流；所以「dump 出 1,601,536 B 镜像」其实是 SizeOfImage 大小，不是解压长度。2) 壳的 13 项导入表在 rva 0x14B104（VA 0x54B104），stage-2 前导把它两个 thunk 的绝对操作数改成这两个槽后立刻 call；在 unicorn 里必须**按 VA** 重绑，且要在 LZMA 之后、跳 0x99DA5 之前做。3) stage-2 结束语是 `jmp 0x8329A`（游戏 _start），不是 jmp 到某个 OEP 常量；它同时把 rva 0x9A000.. 写成 214 项 IAT，并把 rva 0x40015F/0x400187 的段属性从 0xE0 改 0x60。4) 游戏入口 0x8329A = MSVC `_start`，WinMain = 0x136F3（`__tmainCRTStartup` 在 0x8336E 用 `call [0x49a06c]`=GetModuleHandleA 取 hInstance，0x83375 才 call WinMain）。5) 该 exe 的 `.CRT` 表被壳剥掉，但 51 个 MSVC 动态初始化 thunk 还在（签名 `e8 05 00 00 00 e9`），按序调用 49 个可让 C++ 全局对象带 vtable，否则第一个虚调用（rva 0x1F41D `call [eax+8]`，对象 0x4D1500）就跳 0。\n【校验】6) minori 本作的运行时门槛：年份 > 2010、TIME_ZONE_INFORMATION.Bias = -540、HKLM\\Software\\minori\\ef_fd 的 SerialCode、以及 InstallKeyCode/ProductId 派生校验。7) 报错对话框统一走 rva 0x1AC90（先 LoadStringA(id, hInstance) 再 MessageBoxA），壳剥掉资源段后正文为空/垃圾，只能靠 (push 0x10, push 0x7X) 的 id 反查：0x7B=日期、0x7C=时区、0x7D=SerialCode、0x7E=InstallKeyCode。\n【hook 注意】8) unicorn 的 hook begin/end 是**绝对地址**；上一轮把 0x1b28b/0x1a32f/0x1a4b8 当 RVA 传，hook 从来没装上。9) 0x1aed2 的参数是 [esp+4]=buf、[esp+8]=keyptr、[esp+0xc]=len（0→strlen），不是 esi=buf。10) unicorn 2.x 在 32 位模式下 FS_BASE 写入是 no-op，`mov eax,fs:[0]` 会读线性 0，所以要把假 TEB/PEB 映射在 0/0x1000。\n【下一步】11) 要让游戏走到 PAZ 管理器，只差窗口/DirectDraw 这一段：把 CreateWindowExA/RegisterClassExA/DirectDrawCreateEx 做成能返回非零对象，或直接在 0x136F3 之后单步到第一次 0x1a32F。12) 另一条更短的线：0x3CE73 是 TOC 解密点，可以先在 0x13D3A 之后断下，读 [0x4d44b0]/[0x4d17d8] 两个 Array<byte> 的堆内容 —— 那是壳喂给 Blowfish 的**运行时**密钥，一旦 WinMain 走到 PAZ 构造就有。13) 0x440DE0 是 061-Ayakashibito 的 WARC 函数，085 别再用。"
+}

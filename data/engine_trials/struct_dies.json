@@ -1,0 +1,1156 @@
+{
+ "slug": "struct_dies",
+ "root": "057-Dies Irae",
+ "engine": "malie (light) — EXEC as PE resource EXEC/EXEC in malie_chs.exe, zlib",
+ "source": "F:\\Galgame\\_extract\\057-Dies Irae\\Dies irae ～Acta est Fabula～\\malie_chs.exe",
+ "method": "解析 EXEC 的六段（ident/function/label/string/code/message），用公开的 FreeMalie 反汇编器宽度表（0x00-0x33）解码 code，本作需两处修正：CALL 只带 Int32 索引、LEAVE_FUNC_STD 只带 1 字节；修正后整段解码到 EOF，790 个 label 地址中 789 个正好落在指令起点。文本不是操作数：每一行都是一次 `CALL _ms_message`，调用次数 36,475 与消息表长度完全相等，因此消息表顺序＝调用序，每条消息归属包含该调用的 label。独立验证：443 个归属 label 各自拿到连续且互不重叠的序号区间，36475 条无缺口。",
+ "evidence": {
+  "exec_bytes": 7980042,
+  "messages": 36475,
+  "scene_labels_with_messages": 443,
+  "label_addresses": 575,
+  "labels_on_instruction_start": 789,
+  "instructions": 967318,
+  "ms_message_calls": 36475,
+  "contiguous_ownership": true,
+  "scene_self_label": "每个场景函数开头 `MALIE_LABLE \"<场景 id>\"`，与 label 表名一致（496 处）"
+ },
+ "route_rule": {
+  "split_point": "r_6_6_r -> ka_7 / r_6_6_t -> ma_7（Chapter Ⅵ 的两个章末收束）",
+  "l1_ka_7": "ka_7_kk_7o -> ka_8（香純）／ ka_7_kk_7p -> ke_8（螢）",
+  "l1_ma_7": "ma_7_ma_7n -> ma_8（マリィ）／ ma_7_ma_7o -> re_8（玲愛）",
+  "rusalka_detour": "ma_7_ma_7b -> r_ru -> r_ru_h09 -> ma_7",
+  "chapter_3_loop": "r_3_3_x -> r_3v2 ->（r_3v2_3_x2 -> r_3 ／ r_3v2_h01 -> r_4）",
+  "progression": "每条线 ka/ke/ma/re_8 → 9 → 10 → 11 → 12 → 13（終章），由各块末场景的 JUMP 逐一连成单链"
+ },
+ "blocks": [
+  {
+   "block": "r_0",
+   "part": "common",
+   "chapter": "序章",
+   "chapter_cards": [],
+   "scenes": 1,
+   "messages": 134,
+   "msg_first": 0,
+   "msg_last": 133,
+   "records": 464,
+   "chars": 11309,
+   "jumped_from": [
+    "a0"
+   ],
+   "scene_ids": [
+    "r_0_1_pro"
+   ]
+  },
+  {
+   "block": "r_1",
+   "part": "common",
+   "chapter": "Chapter Ⅰ L'enfant de la punition",
+   "chapter_cards": [
+    "Chapter Ⅰ L'enfant de la punition"
+   ],
+   "scenes": 16,
+   "messages": 1350,
+   "msg_first": 134,
+   "msg_last": 1483,
+   "records": 1618,
+   "chars": 42174,
+   "jumped_from": [
+    "r_0"
+   ],
+   "scene_ids": [
+    "r_1_1_a",
+    "r_1_1_b",
+    "r_1_1b_a",
+    "r_1_1b_b1",
+    "r_1_1b_c",
+    "r_1_1_c",
+    "r_1_1_d",
+    "r_1_1_e",
+    "r_1_1_f",
+    "r_1_1_f_a",
+    "r_1_1_f_b",
+    "r_1_1_f_c",
+    "r_1_1_g",
+    "r_1_1_h1",
+    "r_1_1_i",
+    "r_1_1_j"
+   ]
+  },
+  {
+   "block": "r_2",
+   "part": "common",
+   "chapter": "Chapter Ⅱ Xenophobia",
+   "chapter_cards": [
+    "Chapter Ⅱ Xenophobia"
+   ],
+   "scenes": 15,
+   "messages": 1819,
+   "msg_first": 1484,
+   "msg_last": 3302,
+   "records": 2089,
+   "chars": 60424,
+   "jumped_from": [
+    "r_1_1_j"
+   ],
+   "scene_ids": [
+    "r_2_2_a",
+    "r_2_2_b",
+    "r_2_2_c",
+    "r_2_2_d",
+    "r_2_2_e",
+    "r_2_2_f1",
+    "r_2_2_g",
+    "r_2_2_g1",
+    "r_2_2_h",
+    "r_2_2_i",
+    "r_2_2_i1",
+    "r_2_2_i2",
+    "r_2_2_j",
+    "r_2_2_k",
+    "r_2_2_l"
+   ]
+  },
+  {
+   "block": "r_3",
+   "part": "common",
+   "chapter": "Chapter Ⅲ End of Nightmare",
+   "chapter_cards": [
+    "Chapter Ⅲ End of Nightmare"
+   ],
+   "scenes": 25,
+   "messages": 1575,
+   "msg_first": 3303,
+   "msg_last": 4877,
+   "records": 1927,
+   "chars": 56360,
+   "jumped_from": [
+    "r_2_2_l",
+    "r_3v2_3_x2"
+   ],
+   "scene_ids": [
+    "r_3_3_a",
+    "r_3_3_b",
+    "r_3_3_c1",
+    "r_3_3_d",
+    "r_3_3_e",
+    "r_3_3_f",
+    "r_3_3_g",
+    "r_3_3_h",
+    "r_3_3_i",
+    "r_3_3_j",
+    "r_3_3_k",
+    "r_3_3_l",
+    "r_3_3_m",
+    "r_3_3n",
+    "r_3_3_o",
+    "r_3_3_p",
+    "r_3_3_q",
+    "r_3_3_r",
+    "r_3_3_s",
+    "r_3_3_t",
+    "r_3_3_u",
+    "r_3_3_v",
+    "r_3_3_w",
+    "r_3_3_x1",
+    "r_3_3_x_x"
+   ]
+  },
+  {
+   "block": "r_3v2",
+   "part": "common",
+   "chapter": "Chapter Ⅲ End of Nightmare（变体）",
+   "chapter_cards": [
+    "Chapter Ⅲ End of Nightmare"
+   ],
+   "scenes": 2,
+   "messages": 283,
+   "msg_first": 4878,
+   "msg_last": 5160,
+   "records": 285,
+   "chars": 7488,
+   "jumped_from": [
+    "r_3_3_x"
+   ],
+   "scene_ids": [
+    "r_3v2_3_x",
+    "r_3v2_h01"
+   ]
+  },
+  {
+   "block": "r_4",
+   "part": "common",
+   "chapter": "Chapter Ⅳ ODESSA",
+   "chapter_cards": [
+    "Chapter Ⅳ ODESSA"
+   ],
+   "scenes": 20,
+   "messages": 1849,
+   "msg_first": 5161,
+   "msg_last": 7009,
+   "records": 2159,
+   "chars": 64884,
+   "jumped_from": [
+    "r_3_3_x_x",
+    "r_3v2_h01"
+   ],
+   "scene_ids": [
+    "r_4_4_a",
+    "r_4_4_b",
+    "r_4_4_c",
+    "r_4_4_c_a",
+    "r_4_4_c_b",
+    "r_4_4_d",
+    "r_4_4_e",
+    "r_4_4_e_a1",
+    "r_4_4_e_b",
+    "r_4_4_f",
+    "r_4_4_g",
+    "r_4_4_h",
+    "r_4_4_i",
+    "r_4_4_j",
+    "r_4_4_k",
+    "r_4_4_l",
+    "r_4_4_m",
+    "r_4_4_n",
+    "r_4_4_o",
+    "r_4_4_p"
+   ]
+  },
+  {
+   "block": "r_5",
+   "part": "common",
+   "chapter": "Chapter Ⅴ Holiday",
+   "chapter_cards": [
+    "Chapter Ⅴ Holiday"
+   ],
+   "scenes": 11,
+   "messages": 715,
+   "msg_first": 7010,
+   "msg_last": 7724,
+   "records": 842,
+   "chars": 21130,
+   "jumped_from": [
+    "r_4_4_p"
+   ],
+   "scene_ids": [
+    "r_5_5_a",
+    "r_5_5_b",
+    "r_5_5_c",
+    "r_5_5_d",
+    "r_5_5_e",
+    "r_5_5_f",
+    "r_5_5_g",
+    "r_5_5_h",
+    "r_5_5_i",
+    "r_5_5_j",
+    "r_5_5_k"
+   ]
+  },
+  {
+   "block": "r_6",
+   "part": "common",
+   "chapter": "Chapter Ⅵ King of Hollow",
+   "chapter_cards": [
+    "Chapter Ⅵ King of Hollow",
+    "Chapter Ⅵ King of Hollow"
+   ],
+   "scenes": 20,
+   "messages": 1252,
+   "msg_first": 7725,
+   "msg_last": 8976,
+   "records": 1626,
+   "chars": 51309,
+   "jumped_from": [
+    "r_5_5_k"
+   ],
+   "scene_ids": [
+    "r_6_6_p",
+    "r_6_6_b",
+    "r_6_6_c",
+    "r_6_6_d",
+    "r_6_6_e",
+    "r_6_6_f",
+    "r_6_6_g",
+    "r_6_6_h",
+    "r_6_6_i",
+    "r_6_6_j",
+    "r_6_6_k",
+    "r_6_6_l",
+    "r_6_6_m",
+    "r_6_6_n",
+    "r_6_6_o",
+    "r_6_6_z",
+    "r_6_6_q",
+    "r_6_6_r",
+    "r_6_6_s",
+    "r_6_6_t"
+   ]
+  },
+  {
+   "block": "ka_7",
+   "part": "l1a",
+   "chapter": "Chapter Ⅶ Death Indra",
+   "chapter_cards": [
+    "Chapter Ⅶ Death Indra",
+    "Chapter Ⅶ Death Indra"
+   ],
+   "scenes": 18,
+   "messages": 1318,
+   "msg_first": 8977,
+   "msg_last": 10294,
+   "records": 1956,
+   "chars": 65252,
+   "jumped_from": [
+    "r_6_6_r"
+   ],
+   "scene_ids": [
+    "ka_7_kk_7a",
+    "ka_7_kk_7b",
+    "ka_7_h02",
+    "ka_7_kk_7c",
+    "ka_7_kk_7d",
+    "ka_7_kk_7f",
+    "ka_7_kk_7c2",
+    "ka_7_kk_7g",
+    "ka_7_kk_7h",
+    "ka_7_kk_7i",
+    "ka_7_kk_7j",
+    "ka_7_kk_7k",
+    "ka_7_kk_7k2",
+    "ka_7_kk_7m",
+    "ka_7_h12",
+    "ka_7_kk_7n",
+    "ka_7_kk_7o",
+    "ka_7_kk_7p"
+   ]
+  },
+  {
+   "block": "ma_7",
+   "part": "l1b",
+   "chapter": "Chapter Ⅶ Sakrament",
+   "chapter_cards": [
+    "Chapter Ⅶ Sakrament",
+    "Chapter Ⅶ Sakrament"
+   ],
+   "scenes": 22,
+   "messages": 1439,
+   "msg_first": 10295,
+   "msg_last": 11733,
+   "records": 1720,
+   "chars": 50320,
+   "jumped_from": [
+    "r_6_6_t",
+    "r_ru_h09"
+   ],
+   "scene_ids": [
+    "ma_7_ma_7a",
+    "ma_7_ma_7a1",
+    "ma_7_ma_7b",
+    "ma_7_7_b",
+    "ma_7_h07",
+    "ma_7_h13",
+    "ma_7_ma_7d",
+    "ma_7_ma_7e",
+    "ma_7_ma_7f",
+    "ma_7_ma_7f2",
+    "ma_7_ma_7f3",
+    "ma_7_ma_7g",
+    "ma_7_ma_7h",
+    "ma_7_ma_7i",
+    "ma_7_ma_7i2",
+    "ma_7_ma_7i3",
+    "ma_7_ma_7j",
+    "ma_7_ma_7k",
+    "ma_7_ma_7l",
+    "ma_7_ma_7m",
+    "ma_7_ma_7n",
+    "ma_7_ma_7o"
+   ]
+  },
+  {
+   "block": "r_ru",
+   "part": "l1b",
+   "chapter": "Chapter Ⅶ 支线（ルサルカ 场面）",
+   "chapter_cards": [],
+   "scenes": 4,
+   "messages": 1349,
+   "msg_first": 13410,
+   "msg_last": 14758,
+   "records": 1347,
+   "chars": 33761,
+   "jumped_from": [
+    "ma_7_ma_7b"
+   ],
+   "scene_ids": [
+    "r_ru_ru_a",
+    "r_ru_h08",
+    "r_ru_ru_h01",
+    "r_ru_h09"
+   ]
+  },
+  {
+   "block": "ka_8",
+   "part": "kasumi",
+   "chapter": "Chapter Ⅷ",
+   "chapter_cards": [
+    "Chapter Ⅷ Pied Piper"
+   ],
+   "scenes": 8,
+   "messages": 792,
+   "msg_first": 11734,
+   "msg_last": 12525,
+   "records": 978,
+   "chars": 26262,
+   "jumped_from": [
+    "ka_7_kk_7o"
+   ],
+   "scene_ids": [
+    "ka_8_ka_08a",
+    "ka_8_ka_08b",
+    "ka_8_ka_08_01",
+    "ka_8_ka_08c",
+    "ka_8_ka_8e",
+    "ka_8_ka_8i",
+    "ka_8_h03",
+    "ka_8_ke_8k"
+   ]
+  },
+  {
+   "block": "ka_9",
+   "part": "kasumi",
+   "chapter": "Chapter Ⅸ",
+   "chapter_cards": [
+    "Chapter Ⅸ Muss Murderer"
+   ],
+   "scenes": 5,
+   "messages": 810,
+   "msg_first": 16338,
+   "msg_last": 17147,
+   "records": 1220,
+   "chars": 38841,
+   "jumped_from": [
+    "ka_8_ke_8k"
+   ],
+   "scene_ids": [
+    "ka_9_ka_9a",
+    "ka_9_ka_9b",
+    "ka_9_ka_9c",
+    "ka_9_ka_09_d",
+    "ka_9_h04"
+   ]
+  },
+  {
+   "block": "ka_10",
+   "part": "kasumi",
+   "chapter": "Chapter Ⅹ",
+   "chapter_cards": [
+    "Chapter Ⅹ Pallida Mors"
+   ],
+   "scenes": 2,
+   "messages": 845,
+   "msg_first": 19944,
+   "msg_last": 20788,
+   "records": 979,
+   "chars": 28474,
+   "jumped_from": [
+    "ka_9_h04"
+   ],
+   "scene_ids": [
+    "ka_10",
+    "ka_10_10_z"
+   ]
+  },
+  {
+   "block": "ka_11",
+   "part": "kasumi",
+   "chapter": "Chapter Ⅺ",
+   "chapter_cards": [
+    "Chapter ⅩⅠ Speculum Sine Macula"
+   ],
+   "scenes": 4,
+   "messages": 988,
+   "msg_first": 23998,
+   "msg_last": 24985,
+   "records": 1079,
+   "chars": 27228,
+   "jumped_from": [
+    "ka_10_10_z"
+   ],
+   "scene_ids": [
+    "ka_11",
+    "ka_11_h05",
+    "ka_11_kah2007",
+    "ka_11_ka11_end"
+   ]
+  },
+  {
+   "block": "ka_12",
+   "part": "kasumi",
+   "chapter": "Chapter Ⅻ",
+   "chapter_cards": [
+    "Chapter ⅩⅡ Skeleton in the closet"
+   ],
+   "scenes": 5,
+   "messages": 161,
+   "msg_first": 27760,
+   "msg_last": 27920,
+   "records": 494,
+   "chars": 15255,
+   "jumped_from": [
+    "ka_11_ka11_end"
+   ],
+   "scene_ids": [
+    "ka_12_12_a",
+    "ka_12_12_b",
+    "ka_12_12_c",
+    "ka_12_12_d",
+    "ka_12_12_e"
+   ]
+  },
+  {
+   "block": "ka_13",
+   "part": "kasumi",
+   "chapter": "終章",
+   "chapter_cards": [],
+   "scenes": 16,
+   "messages": 1391,
+   "msg_first": 30160,
+   "msg_last": 31550,
+   "records": 2567,
+   "chars": 72562,
+   "jumped_from": [
+    "ka_12_12_e"
+   ],
+   "scene_ids": [
+    "ka_13_13_c",
+    "ka_13_13_b",
+    "ka_13_13_c2",
+    "ka_13_13_c3",
+    "ka_13_13_d",
+    "ka_13_13_e",
+    "ka_13_13_f",
+    "ka_13_13_g",
+    "ka_13_13_h",
+    "ka_13_13_i",
+    "ka_13_13_j",
+    "ka_13_13_k",
+    "ka_13_13_l",
+    "ka_13_13_m",
+    "ka_13_h_end",
+    "ka_13_13_x"
+   ]
+  },
+  {
+   "block": "ke_8",
+   "part": "kei",
+   "chapter": "Chapter Ⅷ",
+   "chapter_cards": [
+    "Chapter Ⅷ Pied Piper"
+   ],
+   "scenes": 10,
+   "messages": 884,
+   "msg_first": 12526,
+   "msg_last": 13409,
+   "records": 1205,
+   "chars": 36309,
+   "jumped_from": [
+    "ka_7_kk_7p"
+   ],
+   "scene_ids": [
+    "ke_8_ke_8a",
+    "ke_8_ke_8b",
+    "ke_8_ke_8c",
+    "ke_8_ke_8e",
+    "ke_8_ke_8f",
+    "ke_8_ke_8g",
+    "ke_8_ke_8h",
+    "ke_8_ke_8i",
+    "ke_8_ke_8j",
+    "ke_8_ke_8k"
+   ]
+  },
+  {
+   "block": "ke_9",
+   "part": "kei",
+   "chapter": "Chapter Ⅸ",
+   "chapter_cards": [
+    "Chapter Ⅸ Einherjar"
+   ],
+   "scenes": 14,
+   "messages": 1129,
+   "msg_first": 17148,
+   "msg_last": 18276,
+   "records": 1986,
+   "chars": 58162,
+   "jumped_from": [
+    "ke_8_ke_8k"
+   ],
+   "scene_ids": [
+    "ke_9_ke_9a",
+    "ke_9_ke_9b",
+    "ke_9_ke_9c",
+    "ke_9_ke_9d",
+    "ke_9_ke_9e",
+    "ke_9_ke_9f",
+    "ke_9_ke_9h",
+    "ke_9_ke_9i",
+    "ke_9_ke_9j",
+    "ke_9_ke_9j2",
+    "ke_9_ke_9k",
+    "ke_9_ke_9l",
+    "ke_9_ke_9l1",
+    "ke_9_ke_9m"
+   ]
+  },
+  {
+   "block": "ke_10",
+   "part": "kei",
+   "chapter": "Chapter Ⅹ",
+   "chapter_cards": [
+    "Chapter Ⅹ Vanalgand"
+   ],
+   "scenes": 17,
+   "messages": 2000,
+   "msg_first": 20789,
+   "msg_last": 22788,
+   "records": 2490,
+   "chars": 73974,
+   "jumped_from": [
+    "ke_9_ke_9m"
+   ],
+   "scene_ids": [
+    "ke_10_ke_10a",
+    "ke_10_ke_10b",
+    "ke_10_ke_10c",
+    "ke_10_ke_10d",
+    "ke_10_ke10_e",
+    "ke_10_ke_10e2",
+    "ke_10_ke_10e3",
+    "ke_10_h12",
+    "ke_10_ke_10f",
+    "ke_10_ke_10g",
+    "ke_10_ke_10h",
+    "ke_10_ke_10i",
+    "ke_10_ke_10j",
+    "ke_10_ke_10k",
+    "ke_10_ke_10l",
+    "ke_10_ke_10m",
+    "ke_10_ke_10n"
+   ]
+  },
+  {
+   "block": "ke_11",
+   "part": "kei",
+   "chapter": "Chapter Ⅺ",
+   "chapter_cards": [
+    "Chapter ⅩⅠ Covenant"
+   ],
+   "scenes": 7,
+   "messages": 533,
+   "msg_first": 24986,
+   "msg_last": 25518,
+   "records": 1050,
+   "chars": 33725,
+   "jumped_from": [
+    "ke_10_ke_10n"
+   ],
+   "scene_ids": [
+    "ke_11_ke_11a",
+    "ke_11_ke_11b",
+    "ke_11_ke_11c",
+    "ke_11_ke_11d",
+    "ke_11_ke_11e",
+    "ke_11_ke_11f",
+    "ke_11_ke_11g"
+   ]
+  },
+  {
+   "block": "ke_12",
+   "part": "kei",
+   "chapter": "Chapter Ⅻ",
+   "chapter_cards": [
+    "Chapter ⅩⅡ Fortes fortuna juvat"
+   ],
+   "scenes": 13,
+   "messages": 668,
+   "msg_first": 27921,
+   "msg_last": 28588,
+   "records": 1446,
+   "chars": 43610,
+   "jumped_from": [
+    "ke_11_ke_11g"
+   ],
+   "scene_ids": [
+    "ke_12_ke_12a",
+    "ke_12_ke_12b",
+    "ke_12_ke_12c",
+    "ke_12_ke_12d",
+    "ke_12_ke_12e",
+    "ke_12_ke_12f",
+    "ke_12_ke_12f1",
+    "ke_12_ke_12g",
+    "ke_12_ke_12h",
+    "ke_12_ke_12j",
+    "ke_12_ke_12k",
+    "ke_12_ke_12l",
+    "ke_12_ke_12m"
+   ]
+  },
+  {
+   "block": "ke_13",
+   "part": "kei",
+   "chapter": "終章",
+   "chapter_cards": [],
+   "scenes": 22,
+   "messages": 1691,
+   "msg_first": 31551,
+   "msg_last": 33241,
+   "records": 2777,
+   "chars": 86582,
+   "jumped_from": [
+    "ke_12_ke_12m"
+   ],
+   "scene_ids": [
+    "ke_13_ke_13a",
+    "ke_13_ke_13b",
+    "ke_13_ke_13zz",
+    "ke_13_ke_13c",
+    "ke_13_ke_13d",
+    "ke_13_ke_13e",
+    "ke_13_ke_13f",
+    "ke_13_ke_13g",
+    "ke_13_ke_13h",
+    "ke_13_ke_13i",
+    "ke_13_ke_13j",
+    "ke_13_ke_13k",
+    "ke_13_ke_13l",
+    "ke_13_ke_13m",
+    "ke_13_ke_13n",
+    "ke_13_ke_13o",
+    "ke_13_ke_13p",
+    "ke_13_ke_13q",
+    "ke_13_ke_13r",
+    "ke_13_ke_13s",
+    "ke_13_ke_13t",
+    "ke_13_ke_13u"
+   ]
+  },
+  {
+   "block": "ma_8",
+   "part": "marie",
+   "chapter": "Chapter Ⅷ",
+   "chapter_cards": [
+    "Chapter Ⅷ Nachtzehrer"
+   ],
+   "scenes": 11,
+   "messages": 702,
+   "msg_first": 14759,
+   "msg_last": 15460,
+   "records": 1189,
+   "chars": 36146,
+   "jumped_from": [
+    "ma_7_ma_7n"
+   ],
+   "scene_ids": [
+    "ma_8_8_a",
+    "ma_8_8_b",
+    "ma_8_8_c",
+    "ma_8_8_d",
+    "ma_8_8_e",
+    "ma_8_8_f",
+    "ma_8_8_g",
+    "ma_8_8_h",
+    "ma_8_8_i",
+    "ma_8_8_j",
+    "ma_8_8_k"
+   ]
+  },
+  {
+   "block": "ma_9",
+   "part": "marie",
+   "chapter": "Chapter Ⅸ",
+   "chapter_cards": [
+    "Chapter Ⅸ Kreuzung"
+   ],
+   "scenes": 12,
+   "messages": 732,
+   "msg_first": 18277,
+   "msg_last": 19008,
+   "records": 1325,
+   "chars": 44129,
+   "jumped_from": [
+    "ma_8_8_k"
+   ],
+   "scene_ids": [
+    "ma_9_9_a",
+    "ma_9_9_b",
+    "ma_9_9_c",
+    "ma_9_9_d",
+    "ma_9_9_e",
+    "ma_9_9_f",
+    "ma_9_9_g",
+    "ma_9_9_h",
+    "ma_9_9_i",
+    "ma_9_9_j",
+    "ma_9_9_k",
+    "ma_9_9_l"
+   ]
+  },
+  {
+   "block": "ma_10",
+   "part": "marie",
+   "chapter": "Chapter Ⅹ",
+   "chapter_cards": [
+    "Chapter Ⅹ Nigredo Albedo Rubedo"
+   ],
+   "scenes": 8,
+   "messages": 224,
+   "msg_first": 22789,
+   "msg_last": 23012,
+   "records": 1026,
+   "chars": 33154,
+   "jumped_from": [
+    "ma_9_9_l"
+   ],
+   "scene_ids": [
+    "ma_10_m_10a",
+    "ma_10_m_10b",
+    "ma_10_m_10c",
+    "ma_10_m_10d",
+    "ma_10_m_10e",
+    "ma_10_m_10f",
+    "ma_10_m_10g",
+    "ma_10_m_10h"
+   ]
+  },
+  {
+   "block": "ma_11",
+   "part": "marie",
+   "chapter": "Chapter Ⅺ",
+   "chapter_cards": [
+    "Chapter ⅩⅠ Ghetto der Ewigkeit"
+   ],
+   "scenes": 20,
+   "messages": 1590,
+   "msg_first": 25519,
+   "msg_last": 27108,
+   "records": 2931,
+   "chars": 95051,
+   "jumped_from": [
+    "ma_10_m_10h"
+   ],
+   "scene_ids": [
+    "ma_11_11_a",
+    "ma_11_11_b",
+    "ma_11_11_c",
+    "ma_11_11_d",
+    "ma_11_11_e",
+    "ma_11_11_f",
+    "ma_11_11_g",
+    "ma_11_11_h",
+    "ma_11_11_i",
+    "ma_11_11_j",
+    "ma_11_h10",
+    "ma_11_12_a",
+    "ma_11_12_b",
+    "ma_11_12_j",
+    "ma_11_12_k",
+    "ma_11_12_l",
+    "ma_11_12_m",
+    "ma_11_12_n",
+    "ma_11_12_o",
+    "ma_11_11_p"
+   ]
+  },
+  {
+   "block": "ma_12",
+   "part": "marie",
+   "chapter": "Chapter Ⅻ",
+   "chapter_cards": [
+    "Chapter ⅩⅡ Ring des Nibelungen"
+   ],
+   "scenes": 6,
+   "messages": 747,
+   "msg_first": 28589,
+   "msg_last": 29335,
+   "records": 1168,
+   "chars": 32279,
+   "jumped_from": [
+    "ma_11_11_p"
+   ],
+   "scene_ids": [
+    "ma_12_13_a",
+    "ma_12_13_b",
+    "ma_12_13_c",
+    "ma_12_13_d",
+    "ma_12_13_e",
+    "ma_12_13_f"
+   ]
+  },
+  {
+   "block": "ma_13",
+   "part": "marie",
+   "chapter": "終章",
+   "chapter_cards": [],
+   "scenes": 28,
+   "messages": 2011,
+   "msg_first": 33242,
+   "msg_last": 35252,
+   "records": 3566,
+   "chars": 93382,
+   "jumped_from": [
+    "ma_12_13_f"
+   ],
+   "scene_ids": [
+    "ma_13_13_g",
+    "ma_13_13_h",
+    "ma_13_13_i",
+    "ma_13_13_j2",
+    "ma_13_13_k",
+    "ma_13_13_l",
+    "ma_13_13_l1",
+    "ma_13_13_m",
+    "ma_13_13_n",
+    "ma_13_13_o",
+    "ma_13_13_q",
+    "ma_13_13_r",
+    "ma_13_13_r2",
+    "ma_13_13_s",
+    "ma_13_13_t",
+    "ma_13_13_u",
+    "ma_13_13_v1",
+    "ma_13_13_v2",
+    "ma_13_13_w",
+    "ma_13_13_x",
+    "ma_13_13_y",
+    "ma_13_13_z",
+    "ma_13_13_y1",
+    "ma_13_13_y2",
+    "ma_13_13_z1",
+    "ma_13_13_z2",
+    "ma_13_13_z3",
+    "ma_13_13_ed"
+   ]
+  },
+  {
+   "block": "re_8",
+   "part": "rea",
+   "chapter": "Chapter Ⅷ",
+   "chapter_cards": [
+    "Chapter Ⅷ Memento mori"
+   ],
+   "scenes": 19,
+   "messages": 877,
+   "msg_first": 15461,
+   "msg_last": 16337,
+   "records": 1469,
+   "chars": 42974,
+   "jumped_from": [
+    "ma_7_ma_7o"
+   ],
+   "scene_ids": [
+    "re_8_8_a",
+    "re_8_8_b",
+    "re_8_8_c",
+    "re_8_8_d",
+    "re_8_8_e",
+    "re_8_8_f",
+    "re_8_8_g",
+    "re_8_8_h",
+    "re_8_8_i",
+    "re_8_8_j",
+    "re_8_8_k",
+    "re_8_8_l",
+    "re_8_8_m",
+    "re_8_8_n",
+    "re_8_8_o",
+    "re_8_8_p",
+    "re_8_8_q",
+    "re_8_8_r",
+    "re_8_8_s"
+   ]
+  },
+  {
+   "block": "re_9",
+   "part": "rea",
+   "chapter": "Chapter Ⅸ",
+   "chapter_cards": [
+    "Chapter Ⅸ Non omnia possumus omnes"
+   ],
+   "scenes": 9,
+   "messages": 935,
+   "msg_first": 19009,
+   "msg_last": 19943,
+   "records": 1742,
+   "chars": 51746,
+   "jumped_from": [
+    "re_8_8_s"
+   ],
+   "scene_ids": [
+    "re_9_9_a",
+    "re_9_9_b",
+    "re_9_9_c",
+    "re_9_9_d",
+    "re_9_9_e",
+    "re_9_9_f",
+    "re_9_9_g",
+    "re_9_9_h",
+    "re_9_9_i"
+   ]
+  },
+  {
+   "block": "re_10",
+   "part": "rea",
+   "chapter": "Chapter Ⅹ",
+   "chapter_cards": [
+    "Chapter Ⅹ Sol lucet omnibus"
+   ],
+   "scenes": 22,
+   "messages": 985,
+   "msg_first": 23013,
+   "msg_last": 23997,
+   "records": 2689,
+   "chars": 85267,
+   "jumped_from": [
+    "re_9_9_i"
+   ],
+   "scene_ids": [
+    "re_10_re_10a",
+    "re_10_re_10b",
+    "re_10_re_10c",
+    "re_10_10_d2",
+    "re_10_10_d",
+    "re_10_re_10d",
+    "re_10_re_10f",
+    "re_10_re_10g",
+    "re_10_re_10h",
+    "re_10_re_10i",
+    "re_10_re_10j",
+    "re_10_10_i",
+    "re_10_10_j",
+    "re_10_10_k",
+    "re_10_10_l",
+    "re_10_test",
+    "re_10_10_m",
+    "re_10_10_n1",
+    "re_10_10_n2",
+    "re_10_10_n3",
+    "re_10_10_o",
+    "re_10_10_p"
+   ]
+  },
+  {
+   "block": "re_11",
+   "part": "rea",
+   "chapter": "Chapter Ⅺ",
+   "chapter_cards": [
+    "Chapter ⅩⅠ Xenogenesis"
+   ],
+   "scenes": 14,
+   "messages": 651,
+   "msg_first": 27109,
+   "msg_last": 27759,
+   "records": 1681,
+   "chars": 53514,
+   "jumped_from": [
+    "re_10_10_p"
+   ],
+   "scene_ids": [
+    "re_11_11_a",
+    "re_11_11_b",
+    "re_11_h11",
+    "re_11_re_h203_a",
+    "re_11_re_h203_b",
+    "re_11_re_h203_c",
+    "re_11_re_h203_d",
+    "re_11_re_h203_1",
+    "re_11_re_h203_2",
+    "re_11_11_c",
+    "re_11_11_d",
+    "re_11_11_e",
+    "re_11_11_f",
+    "re_11_11_f2"
+   ]
+  },
+  {
+   "block": "re_12",
+   "part": "rea",
+   "chapter": "Chapter Ⅻ",
+   "chapter_cards": [
+    "Chapter ⅩⅡ Homo homini lupus"
+   ],
+   "scenes": 6,
+   "messages": 824,
+   "msg_first": 29336,
+   "msg_last": 30159,
+   "records": 1355,
+   "chars": 43584,
+   "jumped_from": [
+    "re_11_11_f2"
+   ],
+   "scene_ids": [
+    "re_12_12_a",
+    "re_12_12_b",
+    "re_12_12_c",
+    "re_12_12_d",
+    "re_12_12_e",
+    "re_12_12_f"
+   ]
+  },
+  {
+   "block": "re_13",
+   "part": "rea",
+   "chapter": "終章",
+   "chapter_cards": [],
+   "scenes": 11,
+   "messages": 1222,
+   "msg_first": 35253,
+   "msg_last": 36474,
+   "records": 2704,
+   "chars": 84148,
+   "jumped_from": [
+    "re_12_12_f"
+   ],
+   "scene_ids": [
+    "re_13_13_a",
+    "re_13_13_b",
+    "re_13_13_o",
+    "re_13_13_p",
+    "re_13_13_q",
+    "re_13_13_d",
+    "re_13_13_e",
+    "re_13_13_d2",
+    "re_13_13_e2",
+    "re_13_13_f",
+    "re_13_13_ed"
+   ]
+  }
+ ],
+ "counts": {
+  "parts": 8,
+  "blocks": 35,
+  "scene_functions": 443,
+  "messages": 36475,
+  "records": 57149,
+  "chars": 1700769,
+  "choices_appendix": 43
+ },
+ "verification": {
+  "flat_records": 57192,
+  "flat_chars": 1701121,
+  "char_delta": 0,
+  "prose_multiset_equal": true,
+  "records_rebuilt_from_messages_equal_flat_body": true
+ },
+ "doubts": [
+  "r_3v2 是 Chapter Ⅲ 的第二个收束：它由 r_3_3_x 进入，r_3v2_3_x2 又跳回 r_3，r_3v2_h01 才进 r_4。这是全树唯一的回环，究竟是二周目追加还是另一条分支，剧本没有注释，未实机验证。",
+  "r_ru（ルサルカ 场面）只从 ma_7_ma_7b 进入、由 r_ru_h09 跳回 ma_7；ident 里 l_ru / ru_flug 与 l_ka/l_ma/l_ke/l_re 并列，像是第五条线的槽位，但它没有自己的 Chapter Ⅷ 及以后，故按支线处理。",
+  "ma_7_ma_7n 末尾留有调试标记「※玲愛ルート」，而该块 JUMP 到 ma_8（マリィ）；标记与跳转目标相反，判不准是标记写错还是跳转不是唯一出口。",
+  "r_6 与 r_3 各有两个章末卡（King of Hollow ×2 / End of Nightmare ×2），说明这两章各有两条收束；第六章的两条正好是路线分岔，第三章的两条都进 r_4，只是过程不同。哪条算「正」由选项决定，选项位置未能恢复。",
+  "43 条菜单选项只存在于字符串池（seg3），Malie 没有把选项绑定到正文位置，因此按原书做法整段放附录，未强行插入。",
+  "起始入口：a0 -> r_0（序章），a0 本身无正文；main/system/cg_mode 等系统函数不含任何消息，全 36,475 条消息都在剧情 label 内。",
+  "本作的 終章 是四条线各自的块 13（ka_13/ke_13/ma_13/re_13），没有共通的终章块；～Acta est Fabula～ 的收束落在 re_13_13_ed（1939 年柏林）。",
+  "汉化补丁 malie_chs.exe 只译了序章与 Chapter Ⅰ（消息 0–1483 为中文），其余为日文原文；书仍标 生肉。"
+ ]
+}

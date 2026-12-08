@@ -1,0 +1,52 @@
+{
+ "slug": "misc",
+ "engine": "YU-RIS / Majiro / HyPack / IGA0 / SM2MPX10 / WSC / BGI 杂项",
+ "titles": [
+  {
+   "root": "101-Maggot Baits",
+   "status": "ok",
+   "source": "pac/bn.ypf -> ysbin/yst*.ybn (YSTB 0x1E1, 178 个剧本)",
+   "codec": "cp932",
+   "records": 18760,
+   "chars": 749866,
+   "chinese": false,
+   "notes": "YU-RIS。sn.ypf 其实是 BGM 不是剧本；正文在 bn.ypf 的 340 个 .ybn 里的 WORD(0x6A) 指令 Raw 属性。汉化补丁只含 maggotbaits_cn.exe + op/ed_A.ypf(视频)，无中文剧本 -> 生肉。",
+   "obstacle": ""
+  },
+  {
+   "root": "098-Narcissu",
+   "status": "ok",
+   "source": "update.arc -> 122 个 .mjo (MajiroObjX1.000)",
+   "codec": "gbk",
+   "records": 31207,
+   "chars": 531492,
+   "chinese": true,
+   "notes": "Majiro。update.arc 是风铃汉化组 V2，GBK 中文。MajiroObjX 用固定密钥(CRC32 LUT 1024B)异或，非每游戏不同；正文=0x840 text 指令的字符串。",
+   "obstacle": ""
+  },
+  {
+   "root": "093-Symphonic Rain",
+   "status": "failed",
+   "source": "*.pak (HyPack 0x03) / Game.pak",
+   "codec": "",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "工画堂 Symphonic Rain(Steam)。",
+   "obstacle": "HyPack 目录项布局未能定死：Game.pak 头部 48 79 50 61 63 6b 00 03 | u32 0x01568220 | u32 0xE0，数据 0x14 处直接是 PNG 头 89 50 4E 47；目录在文件尾，条目形态为 char[?]name + 高熵 4B + u64/偏移 + u32 size，试过 name 宽 8/9/10/11/12/14/15/16/32/48/64/128、条目步长 20/22/37/40/44/50/52/57，只有 TitleStart 一项能对齐，下一项必然错位，说明条目里还有变长字段（3D 网格/动画资源的 bin 块）。未解。备选路径：SR.exe/BGI 引擎的 .bgm/.ogg 是音频，剧本应在 Game.pak 的 .bin 里。"
+  },
+  {
+   "root": "034-Flowers",
+   "status": "failed",
+   "source": "script.iga (IGA0)",
+   "codec": "",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "Innocent Grey 秋篇。",
+   "obstacle": "script.iga 1,321,539 字节，头 IGA0 | u32 | u32 2 | u32 2，其后 0x10 起熵 7.994 全程高熵，zlib(python) 在 0x10/0x11/0x12 偏移解码全部 'incorrect header check'，无任何 cp932 可读片段；汉化版 FLOWERS_CHS.exe 36.5MB 带 .enigma1/.enigma2 段（Enigma 虚拟化壳），无法从中取明文。IGA0 为加密索引+加密数据，密钥未知，未解。"
+  }
+ ],
+ "format_notes": "YU-RIS YPF: 'YPF\\0'+u32 ver+u32 count+u32 dir_size，条目 u32 hash + u8 (len^0xFF 经 SwapTable00 交换) + name(XOR 0xFF, key 由 name[-4]^'.' 猜出) + u8 type + u8 packed + 4*u32(usize,psize,off,adler)；ver>=0x1D9 额外 4 字节; YU-RIS YSTB: 头部 7*u32(ver,nins,insz,descsz,valsz,linesz,pad)，descriptor 12B=(i16 id,i16 type,i32 size,i32 off)；前 0x18 字节与 key 异或，key=desc_off+8 处的 u32; YSTB 正文=Maggot Baits 的 WORD(106) 指令第一条属性(声明 type=0 的 cp932 Raw)，名字+「台词」；_ (110) 是控制符不是台词；YSTL 的 numTexts 与 WORD 数一致(18975 vs 19061 RETURNCODE); Majiro arc: 'MajiroArcV2.000\\0'+u32 count+u32 name_off+u32 data_off，表项(i32 hash,u32 off,u32 size)，off 是绝对偏移；名字 NUL 分隔按表序; MajiroObjX: 'MajiroObjX1.000' 头部 u32 entry, u32 skip, u32 n_offsets, (u32,u32)*n, u32 bc_size, bytecode；解密 = 与 CRC32(0xEDB88320) LUT 序列化成的 1024 字节固定密钥逐位异或（每文件同密钥，无 start.mjo 依赖）; Majiro 指令: u16 opcode + 操作数；0x840 text 后跟 u16 size(含 NUL) 的 cp932/GBK 字符串。中文版 update.arc 大部分是 GBK，少数行沿用 cp932 的 「」(0x81 0x75/0x76)，GBK 会解成 乽/乿，需按行择优",
+ "blocked": "093-Symphonic Rain: HyPack 条目含变长字段，未定位；034-Flowers: IGA0 索引与数据均加密，密钥未知"
+}

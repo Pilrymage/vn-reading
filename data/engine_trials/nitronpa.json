@@ -1,0 +1,41 @@
+{
+  "slug": "nitronpa",
+  "engine": "Nitro+ N2System .npa / 07th Expansion PONScripter",
+  "titles": [
+    {
+      "root": "029-Totono",
+      "status": "ok",
+      "source": "nss.npa (NPA\\x01, 676 .nss, compress=1 + encrypt=1)",
+      "codec": "cp932",
+      "records": 18227,
+      "chars": 295839,
+      "chinese": false,
+      "notes": "正文在 nss.npa 的 676 个 .nss 里，全部是 N2System 脚本；cg/cg2/voice/sound/system 各 .npa 只有媒体与字体(system.npa 里是 fot-newrodinpro-l.otf + system.ini)，没有文本。nss-1.npa 是同一批文件的补丁覆盖版(676 同名)，内容仍是日文。原作 CP932，无汉化脚本，标生肉。",
+      "obstacle": ""
+    },
+    {
+      "root": "058-Demonbane",
+      "status": "ok",
+      "source": "nss.npa (NPA\\x01, 581 .nss, compress=0 + encrypt=0 = 明文)",
+      "codec": "gbk",
+      "records": 65981,
+      "chars": 1179744,
+      "chinese": true,
+      "notes": "nss.npa 是 db_cn.exe 用的汉化版，正文 GBK；<voice>/@class 属性里的角色名仍是 CP932，复用 engine_nitroplus.decode_mixed_gbk() 逐 span 修复(エセルドレーダ 等)。cg/sound/voice 三个 .npa 全为媒体。",
+      "obstacle": ""
+    },
+    {
+      "root": "033-Ciconia",
+      "status": "ok",
+      "source": "pscript.dat (PONScripter 脚本, XOR 0x84, UTF-8)",
+      "codec": "utf-8 (xor 0x84)",
+      "records": 9683,
+      "chars": 327340,
+      "chinese": true,
+      "notes": "pscript.dat 是全部剧情；langjp 槽位被汉化补丁填成繁体中文，langen 是英文同页文本(已跳过)。arc.nsa/arc1.nsa/arc2.nsa 只含图片影片(扫描 8MiB 索引: png/jpg/bmp/mpg，零 .txt)，与文本无关。汉化补丁 rar 内的 pscript.dat 同为 5,320,025 字节，与现盘文件一致 = 已打过补丁。",
+      "obstacle": ""
+    }
+  ],
+  "format_notes": "1) .npa 头部 0x29 字节: 'NPA\\x01\\0\\0\\0'(7) + key1(u32) + key2(u32) + compress(u8) + encrypt(u8) + total(u32) + folders(u32) + files(u32) + null(8) + start(u32)。注意 npadoc.html 声称 compress/encrypt 是 u16 且在 key 后面——那是错的，按 nipa.c 的 u8 才对得上 Totono/Demonbane。\n2) 条目 = nlen(u32) + name[nlen] + type(u8, 1=目录 2=文件) + fileid(u32) + offset(u32) + compsize(u32) + origsize(u32)，共 21+nlen 字节；数据基址 = 0x29 + start。nipa.c 与文档都把这个 type 写成 word，实际是 1 字节。\n3) 文件名加密: name[i] += crypt(i, index)，crypt = 0xFC*pos - 逐字节减 (key1*key2 的 4 个字节) - 逐字节减 index。Lamento 系列用 key1+key2 而非乘积。\n4) 数据加密只覆盖前 0x1000+len(name) 字节；Demonbane 完全不加密不压缩(enc=0/comp=0)可直接读，Totono 是 zlib+专用表密码(key1=0x12345678，查 keytbl 三次→取反→减 key 减偏移)，表见 tools/engine_npa_keytbl.py。\n5) N2System 正文只在 <PRE @boxNN>...</PRE> 里；<k>=翻页、<RUBY text=\"读\">本</RUBY> 取本体、<voice name=X> 与 { Fw(\"nwX\"); } / { DeleteFw(); } 构成说话人状态机(不是行首前缀)。\n6) 汉化版判定: 用 cp932 解出来的半角片假名(｡｡ﾉ靍)就是 GBK 被当 CP932 读的特征；真正的 CP932 文本不会出现成片 U+FF61-FF9F。\n7) 07th/PONScripter 的 pscript.dat 与 nscript.dat 同族(XOR 0x84)但编码是 UTF-8 不是 CP932，按 CP932 解会得到 繧ｨ繝ｩ繝ｼ 这种典型乱码。\n8) Ciconia 的 .nsa 不是 NScripter NSA，索引里没有长度字段可用；但反正不含剧本，不必解——省掉一次 1.1GB 误判。",
+  "blocked": ""
+}

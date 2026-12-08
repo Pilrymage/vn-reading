@@ -1,0 +1,19 @@
+{
+  "slug": "ruf",
+  "engine": "ruf / Will-AdvHD WSC (rio.arc, per-byte ROTR2 + Big5/cp950)",
+  "titles": [
+    {
+      "root": "106-Yume Miru Kusuri",
+      "status": "ok",
+      "source": "F:\\Galgame\\_extract\\106-Yume Miru Kusuri\\梦见之药\\rio.arc  →  164 条 WSC 脚本，其中 136 条含正文（T001 共通 65 / A002 亞繪香 16 / N003 喵子 22 / M004 彌津紀 33），另 27 个系统脚本无正文、1 个 TITLE 只有 EVMODE/MAINMENU",
+      "codec": "cp950 (Big5)",
+      "records": 22096,
+      "chars": 430555,
+      "chinese": true,
+      "notes": "繁体中文（Big5），非日文生肉。本作在 F:\\Galgame 里就是中文版（目录名 梦见之药 + 双击这个.reg），脚本正文全部是 Big5 繁体：公平／亞繪香／彌津紀／喵子 等 106 个说话人。汉化痕迹与 WSC 容器无关，正文本身就是中文，故 tag=熟肉（kana_ratio=0.0，han_ratio=0.843）。章节按引擎自身脚本编号排：第一部 共通線(T001,13章)、第二部 亞繪香線(A002,15章)、第三部 喵子線(N003,15章)、第四部 彌津紀線(M004,13章)；同章多場面按字母序接续，之间插 pagebreak（共 80 个）。\\n 为文本框换行，已与后随全角空格一并并入段落；「」外层引号剥离；唯一的选项菜单在脚本里存成单串「１．…２．…３．…」，已拆成 3 条 choice（▷）。系统脚本（BGM/EV/CG/MENU/NOTICE/EXTRA 等）无正文，跳过。ci_text.py 106 → ✓ 22156 段 / 430773 字 / 中95% 符号5%。",
+      "obstacle": ""
+    }
+  ],
+  "format_notes": "【关键：不是编码问题，是逐字节位旋转】rio.arc 头 u32 ver=1 + 'WSC\\0' + u32 count=164 + u32 index_off=16，条目 17 字节 = name[9](NUL 补) + u32 size + u32 offset；index_end = 16+164*17 = 2804 = 首个数据偏移，max(offset+size) = 1658736 = 文件长度（双重自洽，无压缩）。（1）每个脚本载荷整段 ROTR2：plain[i] = ((raw[i]>>2)|(raw[i]<<6))&0xFF，等价 GARbro ArcFormats/Will/ArcWILL.cs 的 DecodeScript → Binary.RotByteR(data[i],2)（经 api.github.com 取源码核对，原文：for(i..) data[i]=Binary.RotByteR(data[i],2);）。同族 044-IO 的 Rio.arc 就是这一层保护，tools/extract_io.py 已用过。（2）字节级证据：A002_01 载荷 raw 头 '32 00 00 00 04 10 8f 0c 00 00 44 00 00 00 00 04 0c 62 0c 18' → rotr2 '8c 00 00 00 01 04 e3 03 00 00 11 00 00 00 00 01 03 98 03 06'；偏移 0x4b 处 raw '81 9d bf ff a6 41' → rotr2 '62 67 6d 30 31 00' = 'bgm01'；0xd9 处 → 'SE_055.ogg'；TITLE 载荷 rotr2 得 '07 45 56 4d 4f 44 45 00 07 4d 41 49 4e 4d 45 4e 55 00' = 'EVMODE'/'MAINMENU'。只有 2 位旋转能让这些标识符成词。（3）上一轮「首字节几乎都 ≡2 (mod 4)」是旋转的副产品：右旋两位把每字节低 2 位搬到高位，类别字节因此聚簇；也解释了「530 种 XOR / 位逆变换全失败」——XOR 与 bit-reverse 都不会产生这种位移。（4）解保护后是 opcode + NUL 分隔字符串流：41 <u16 id> 00 + 旁白正文\\0；42 <u16 id> 00 00 + 说话人名\\0 + 正文\\0。因此只需两条规则：前 6 字节含 0x42 的短纯汉字串 = 说话人（收 10085 处），前 6 字节含 0x42 的正文 = 台词（9481 条）。资源名（bgm01/SE_*.ogg/BG_*/EV31a/TEFMSK_07/PL_* 等，均为 ASCII）由「严格 cp950 解码 + 必须含汉字」过滤掉，无需完整 opcode VM。（5）编码判定用逐 run 严格解码计数：cp950 成功 32186 run / 385783 汉字（样本 'a1 75 a6 5d ac b0 a4 bd a5 ad aa ba c0 b0 a6 a3 a1 41' = '「因為公平的幫忙，'）对 cp932 7579 run / 12344 汉字、gbk 5367 run（其「平假名」只是 GB2312 A4/A5 区误撞）、euc_jp 5084 run，cp950 高一个数量级。\n【踩坑登记】① Rio.arc 的条目无压缩、无加密，别去猜 LZSS；先做「raw 与 rotrN 的 ASCII 命中率」对比，5 分钟就能定性。② 同一容器在 044-IO 上已有结论（wsc.json），换作品时先查同族引擎试验档。③ 不要把 2 字节控制码 run 当正文：cp950 里 0xa1 0x41 之类是标点，但 0x41 0x0x 会解成 ASCII+控制符，会被「含汉字」条件自然剔除。④ 「（…）」= 主角心声，即使 0x42 带了名字也按旁白落盘；单字无名 run 一律丢弃（6 条）。\n【调查脚本】tools/engine_ruf_probe.py（容器/字节统计/ROTR 假设评分）、probe2（逐 run 严格解码）、probe3/4（结构视图与 hexdump）、probe5/6（记录框架聚合、说话人/转义清单）、engine_ruf.py（正式解码器，python tools/engine_ruf.py 直接重跑）。",
+  "blocked": ""
+}

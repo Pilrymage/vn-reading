@@ -1,0 +1,41 @@
+{
+ "slug": "reallive",
+ "engine": "RealLive / AVG32 (KEY, Tactics)",
+ "titles": [
+  {
+   "root": "078-Little Busters",
+   "status": "ok",
+   "source": "SEEN.TXT (RealLive, per-block NLS; second-level XOR = LB EX mask)",
+   "codec": "cp932",
+   "records": 106271,
+   "chars": 1805196,
+   "chinese": false,
+   "notes": "131 幕。容器=10000 项 (i32 off,len) 表；块头 +0x20 负载偏移 / +0x24 解压长 / +0x28 存储长，判定式 src_off+src_len==len(block)。第二层 XOR 经 10 场景双解对比自动选中（plain .+1.535 vs xored .+1.711）。中文版在 seen_sc.bin（自研加密），本次未解。",
+   "obstacle": ""
+  },
+  {
+   "root": "083-Kanon",
+   "status": "failed",
+   "source": "DAT\\SEEN.TXT (AVG32 PACL + PACK + LZ)",
+   "codec": "",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "容器层已解：81 个 SEEN0xx.TXT 全部展开，解压总量 4,004,404 字节，TPC32 等 ASCII 正常。卡在文本编码层。",
+   "obstacle": "解出的对白串既不是 CP932 也不是 GBK。样本 `A7 DA A5 CE B4 D6 B3 51 BB 5C A6 9A 59 A1 41` 以 cp932 解为 `ｧﾚ･ﾎｴﾖｳQｻ\\ｦ暲Y｡A`（半角片假名乱码）。穷举 255 个单字节 XOR、±0x20/±1/±0x80 位移、置/清高位，假名占比最高仅 4.5%（xor 0x97），排除简单混淆。最可能是汉化组自绘字体的双字节码位表（运行时由 avg32_cn.dll 换字），需从 avg32_cn.dll（10 KB）或字体资源抠映射表。"
+  },
+  {
+   "root": "096-One To the Radiant Season",
+   "status": "ok",
+   "source": "g00\\SEEN####.TXT ×142（每文件一个场景块，+0x20/+0x24/+0x28 = 码偏移/解压长/存储长，NLS + XOR）",
+   "codec": "cp932",
+   "records": 28955,
+   "chars": 513457,
+   "chinese": false,
+   "notes": "由子代理 eng-missing 于 2026-11-29 补解。根 Seen.txt 是 10000 项全 0 的空索引，真剧本散在 g00\\SEEN####.TXT。字符串已被引擎拼成 `【\"長森\"】\"「…」\"`；老引擎 msg 号不是 3/0x70，故全收字符串再筛；select() 参数表分出 565 条 choice。Seen8211/8221 有 GBK 中文残留。",
+   "obstacle": ""
+  }
+ ],
+ "format_notes": "RealLive：SEEN.TXT = 10000×(i32 off,i32 len)；0 表示空。块头 +0x08 kidoku 表偏移、+0x0c 长度、+0x20 负载偏移、+0x24 解压长、+0x28 存储长；src_off+src_len==块长 是判定式。src_len==dlen 为原样存，否则 NLS（256 字节 XOR 掩码，索引从 8 起无符号回绕；回溯对 count=(t&0xF)+2, distance=(t>>4)+1）。LB/LB EX 额外有第二层 XOR（偏移 256/384/512/528，长 257/128/16/113）。字节码取文本按 VNTextPatch：字符串只在「不在函数调用中」或「模块 0x03/功能 0x0070」时算正文，说话人约定 【名字】台词。编码必须整文件判一次（逐条判会被 `鈴「……」` 这类纯符号行带走）。AVG32：PACL 头 0x20 + 条目 0x20（name[16], offset, packed, unpacked），packed==unpacked 原样，否则 PACK 头 + MSB-first LZ（count=(t&0xF)+2, distance=(t>>4)+1）。",
+ "blocked": "083 Kanon：PACL/PACK/LZ 三层全通，但对白不是 CP932/GBK/UTF-16，也不是任何单字节 XOR/位移/位旋转（假名占比最高 4.5%），判断为自绘字体的双字节码位，`avg32_cn.dll`(7.6 KB) 内无映射表。091 Summer Pockets：Scene 元表已解出 363/363 合法头，但剧情正文不在包里（字符串池只有人名与资源名），走外部文本库。020 Remember 11 与 096 的不同：020 的 mac.afs 在原压缩包里就是 0 字节（37 文件清单已核），属源缺失，需换源。"
+}

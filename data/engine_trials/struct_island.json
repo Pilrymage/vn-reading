@@ -1,0 +1,4788 @@
+{
+ "work": "025-Island",
+ "engine": "CatSystem2 + Frontwing Blowfish (KIF)",
+ "source": "ISLAND\\cnscene.int（汉化补丁），499 条目 / 220 个有中文正文",
+ "record": "data/nitro_records/025-Island.json",
+ "tree": "data/nitro_records/025-Island-tree.json",
+ "walkthrough": "https://seiya-saiga.com/game/frontwing/island.html",
+ "arcs": [
+  {
+   "title": "第一部　序章",
+   "span": "SCENE 018–028",
+   "scenes": 11,
+   "recs": 229,
+   "chars": 3372,
+   "speakers": [
+    [
+     "？",
+     11
+    ],
+    [
+     "镇长",
+     6
+    ],
+    [
+     "熊孩子A",
+     5
+    ],
+    [
+     "熊孩子C",
+     5
+    ],
+    [
+     "熊孩子B",
+     4
+    ],
+    [
+     "声音",
+     4
+    ]
+   ],
+   "scene_numbers": [
+    18,
+    28
+   ]
+  },
+  {
+   "title": "第二部　夏编　共通路线",
+   "span": "SCENE 029–065",
+   "scenes": 37,
+   "recs": 6928,
+   "chars": 118021,
+   "speakers": [
+    [
+     "切那",
+     1373
+    ],
+    [
+     "夏莲",
+     558
+    ],
+    [
+     "凛音",
+     554
+    ],
+    [
+     "纱罗",
+     372
+    ],
+    [
+     "玖音",
+     200
+    ],
+    [
+     "桃香",
+     77
+    ]
+   ],
+   "scene_numbers": [
+    29,
+    65
+   ]
+  },
+  {
+   "title": "第三部　夏莲线",
+   "span": "SCENE 066–107",
+   "scenes": 42,
+   "recs": 5876,
+   "chars": 101112,
+   "speakers": [
+    [
+     "切那",
+     1383
+    ],
+    [
+     "夏莲",
+     890
+    ],
+    [
+     "巡警",
+     277
+    ],
+    [
+     "凛音",
+     181
+    ],
+    [
+     "纱罗",
+     153
+    ],
+    [
+     "镇长",
+     106
+    ]
+   ],
+   "scene_numbers": [
+    66,
+    107
+   ]
+  },
+  {
+   "title": "第四部　纱罗线",
+   "span": "SCENE 146–163",
+   "scenes": 18,
+   "recs": 6338,
+   "chars": 98343,
+   "speakers": [
+    [
+     "切那",
+     1288
+    ],
+    [
+     "纱罗",
+     1089
+    ],
+    [
+     "夏莲",
+     264
+    ],
+    [
+     "巡警",
+     119
+    ],
+    [
+     "雨兰",
+     117
+    ],
+    [
+     "凛音",
+     97
+    ]
+   ],
+   "scene_numbers": [
+    146,
+    163
+   ]
+  },
+  {
+   "title": "第五部　凛音线",
+   "span": "SCENE 108–142",
+   "scenes": 35,
+   "recs": 7044,
+   "chars": 118306,
+   "speakers": [
+    [
+     "切那",
+     1220
+    ],
+    [
+     "凛音",
+     1167
+    ],
+    [
+     "纱罗",
+     347
+    ],
+    [
+     "夏莲",
+     223
+    ],
+    [
+     "桃香",
+     166
+    ],
+    [
+     "巡警",
+     136
+    ]
+   ],
+   "scene_numbers": [
+    108,
+    142
+   ]
+  },
+  {
+   "title": "第六部　真夏编（1999 年・真相）",
+   "span": "SCENE 164–198",
+   "scenes": 35,
+   "recs": 4725,
+   "chars": 85933,
+   "speakers": [
+    [
+     "切那",
+     844
+    ],
+    [
+     "凛音",
+     513
+    ],
+    [
+     "雨兰",
+     197
+    ],
+    [
+     "桃香",
+     192
+    ],
+    [
+     "纱罗",
+     171
+    ],
+    [
+     "夏莲",
+     158
+    ]
+   ],
+   "scene_numbers": [
+    164,
+    198
+   ]
+  },
+  {
+   "title": "第七部　幕间（纯白世界序幕・短篇与台词集）",
+   "span": "SCENE 143–145",
+   "scenes": 3,
+   "recs": 404,
+   "chars": 6274,
+   "speakers": [
+    [
+     "巡警",
+     36
+    ],
+    [
+     "镇长",
+     31
+    ],
+    [
+     "女子",
+     16
+    ],
+    [
+     "夏莲",
+     7
+    ],
+    [
+     "Rinne",
+     7
+    ],
+    [
+     "Karen",
+     5
+    ]
+   ],
+   "scene_numbers": [
+    143,
+    145
+   ]
+  },
+  {
+   "title": "第八部　冬编「NEVER ISLAND」",
+   "span": "SCENE 199–220",
+   "scenes": 22,
+   "recs": 11010,
+   "chars": 197602,
+   "speakers": [
+    [
+     "Setsuna",
+     2204
+    ],
+    [
+     "Rinne",
+     1593
+    ],
+    [
+     "Sarah",
+     767
+    ],
+    [
+     "Karen",
+     570
+    ],
+    [
+     "涅槃",
+     272
+    ],
+    [
+     "男人",
+     78
+    ]
+   ],
+   "scene_numbers": [
+    199,
+    220
+   ]
+  },
+  {
+   "title": "附录　BAD END 回收短篇",
+   "span": "SCENE 001–017",
+   "scenes": 17,
+   "recs": 903,
+   "chars": 13903,
+   "speakers": [
+    [
+     "切那",
+     146
+    ],
+    [
+     "纱罗",
+     117
+    ],
+    [
+     "镇长",
+     24
+    ],
+    [
+     "夏莲",
+     22
+    ],
+    [
+     "女孩",
+     17
+    ],
+    [
+     "少女",
+     13
+    ]
+   ],
+   "scene_numbers": [
+    1,
+    17
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "scene": 1,
+   "entry": "UUQ_01.mVT",
+   "recs": 72,
+   "chars": 1131,
+   "speakers": [
+    [
+     "少女",
+     7
+    ],
+    [
+     "莉恩",
+     6
+    ],
+    [
+     "镇长",
+     5
+    ],
+    [
+     "？",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「这不是刚才的地方吗！」",
+   "last": "ＥＮＤ　『蝴蝶效应』"
+  },
+  {
+   "scene": 2,
+   "entry": "HHD_02.ZIG",
+   "recs": 38,
+   "chars": 512,
+   "speakers": [
+    [
+     "少女",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……你的目的是钱？」",
+   "last": "ＥＮＤ　『轮回的终结』"
+  },
+  {
+   "scene": 3,
+   "entry": "KKG_03.cLJ",
+   "recs": 21,
+   "chars": 304,
+   "speakers": [
+    [
+     "切那",
+     3
+    ],
+    [
+     "？",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "太荒唐了，怎么可能会有从未来来的刺客。",
+   "last": "ＥＮＤ　『第二位时间旅行者』"
+  },
+  {
+   "scene": 4,
+   "entry": "yyu_04.Qzx",
+   "recs": 36,
+   "chars": 700,
+   "speakers": [
+    [
+     "切那",
+     4
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……如果。",
+   "last": "ＥＮＤ『新的世界，真正的自己』"
+  },
+  {
+   "scene": 5,
+   "entry": "wws_05.Oxv",
+   "recs": 99,
+   "chars": 1653,
+   "speakers": [
+    [
+     "切那",
+     27
+    ],
+    [
+     "女孩",
+     17
+    ],
+    [
+     "玖音",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "那家伙曾经救过我。",
+   "last": "ＥＮＤ　『未来预想图』"
+  },
+  {
+   "scene": 6,
+   "entry": "DDz_06.VEC",
+   "recs": 80,
+   "chars": 1310,
+   "speakers": [
+    [
+     "切那",
+     19
+    ],
+    [
+     "纱罗",
+     13
+    ],
+    [
+     "夏莲",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「换个思路如何。」",
+   "last": "ＥＮＤ　『让梦一直延续』"
+  },
+  {
+   "scene": 7,
+   "entry": "KKG_07.cLJ",
+   "recs": 30,
+   "chars": 388,
+   "speakers": [
+    [
+     "切那",
+     8
+    ],
+    [
+     "夏莲",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……明明说什么都行。",
+   "last": "因为我还什么都没和她说呢。"
+  },
+  {
+   "scene": 8,
+   "entry": "EEA_07y.VEC",
+   "recs": 6,
+   "chars": 74,
+   "speakers": [
+    [
+     "切那",
+     2
+    ],
+    [
+     "夏莲",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……这样下去怎么行……！」",
+   "last": "——玄关传来的声音！"
+  },
+  {
+   "scene": 9,
+   "entry": "AAw_07t.RAy",
+   "recs": 78,
+   "chars": 1401,
+   "speakers": [
+    [
+     "镇长",
+     19
+    ],
+    [
+     "夏莲",
+     12
+    ],
+    [
+     "切那",
+     7
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「我不同！我一个人也能活下去！」",
+   "last": "ＥＮＤ　『继承人』"
+  },
+  {
+   "scene": 10,
+   "entry": "jjf_08.Bki",
+   "recs": 199,
+   "chars": 3056,
+   "speakers": [
+    [
+     "纱罗",
+     64
+    ],
+    [
+     "切那",
+     26
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "转移视线也无法逃离真实。",
+   "last": "ＥＮＤ　『第三位时间旅行者』"
+  },
+  {
+   "scene": 11,
+   "entry": "IIE_09.aJH",
+   "recs": 66,
+   "chars": 1008,
+   "speakers": [
+    [
+     "切那",
+     17
+    ],
+    [
+     "纱罗",
+     15
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……第一次见面的时候，我险些为纱罗所杀。",
+   "last": "ＥＮＤ『妥协的终点』"
+  },
+  {
+   "scene": 12,
+   "entry": "qqm_10.Irp",
+   "recs": 18,
+   "chars": 291,
+   "speakers": [
+    [
+     "纱罗",
+     5
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……即使擦拭掉纱罗的眼泪，她也还是会哭。",
+   "last": "我————"
+  },
+  {
+   "scene": 13,
+   "entry": "RRN_10L.iRP",
+   "recs": 33,
+   "chars": 380,
+   "speakers": [
+    [
+     "切那",
+     9
+    ],
+    [
+     "纱罗",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "但——",
+   "last": "ＥＮＤ『被蛇缠住的男人』"
+  },
+  {
+   "scene": 14,
+   "entry": "kkg_11.Clj",
+   "recs": 9,
+   "chars": 142,
+   "speakers": [
+    [
+     "切那",
+     2
+    ],
+    [
+     "巡警",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "不……那些只是鸡毛蒜皮。",
+   "last": "无视巡警先生的低语，我向神社走去——"
+  },
+  {
+   "scene": 15,
+   "entry": "XXT_11R.oXV",
+   "recs": 44,
+   "chars": 608,
+   "speakers": [
+    [
+     "切那",
+     14
+    ],
+    [
+     "纱罗",
+     9
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——啪。",
+   "last": "ＥＮＤ『她是哪里的孩子』"
+  },
+  {
+   "scene": 16,
+   "entry": "IIE_12.aJH",
+   "recs": 42,
+   "chars": 557,
+   "speakers": [
+    [
+     "纱罗",
+     7
+    ],
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……结束那条流浪狗性命时，纱罗是什么心情？",
+   "last": "ＥＮＤ『Think about her』"
+  },
+  {
+   "scene": 17,
+   "entry": "nnj_13.Fom",
+   "recs": 32,
+   "chars": 388,
+   "speakers": [
+    [
+     "切那",
+     7
+    ],
+    [
+     "纱罗",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——这是我承担责任的方式。",
+   "last": "ＥＮＤ『谢谢你，再见』"
+  },
+  {
+   "scene": 18,
+   "entry": "iVW01.cLJ",
+   "recs": 122,
+   "chars": 1765,
+   "speakers": [
+    [
+     "？",
+     11
+    ],
+    [
+     "熊孩子A",
+     5
+    ],
+    [
+     "熊孩子C",
+     5
+    ],
+    [
+     "熊孩子B",
+     4
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "起初，听到了一丝声响。",
+   "last": "将CD贴在胯部，我踏出了第一步——"
+  },
+  {
+   "scene": 19,
+   "entry": "mZa01I.fOM",
+   "recs": 13,
+   "chars": 286,
+   "speakers": [
+    [
+     "镇长",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——等等，要往哪边走才好呢？」",
+   "last": "顺、顺风是哪个方向来着————！？"
+  },
+  {
+   "scene": 20,
+   "entry": "Huv01_yrneZ.vec",
+   "recs": 3,
+   "chars": 39,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "嘴里自然地发出声音。",
+   "last": "我想要拯救的那个少女的名字是——"
+  },
+  {
+   "scene": 21,
+   "entry": "Lyz01_Cvrid_1.xge",
+   "recs": 1,
+   "chars": 5,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "“凛……”",
+   "last": "“凛……”"
+  },
+  {
+   "scene": 22,
+   "entry": "vij01_mfbSN_2.hQO",
+   "recs": 1,
+   "chars": 7,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "“RIN……”",
+   "last": "“RIN……”"
+  },
+  {
+   "scene": 23,
+   "entry": "MzA01_Dwsjd_1.yhf",
+   "recs": 1,
+   "chars": 20,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "已经无法再次拯救的，那个少女的名字是——",
+   "last": "已经无法再次拯救的，那个少女的名字是——"
+  },
+  {
+   "scene": 24,
+   "entry": "eRS01_VOKBv_2.Qzx",
+   "recs": 1,
+   "chars": 19,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "已经无法再次拯救的，那家伙的名字是——",
+   "last": "已经无法再次拯救的，那家伙的名字是——"
+  },
+  {
+   "scene": 25,
+   "entry": "Lyz01_pCue_1.yhf",
+   "recs": 23,
+   "chars": 298,
+   "speakers": [
+    [
+     "镇长",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「哈……哈……」",
+   "last": "——我已经到极限了吗？"
+  },
+  {
+   "scene": 26,
+   "entry": "kXY01_ObTC_1.XGE",
+   "recs": 52,
+   "chars": 767,
+   "speakers": [
+    [
+     "声音",
+     4
+    ],
+    [
+     "镇长",
+     4
+    ],
+    [
+     "少女",
+     2
+    ],
+    [
+     "夏莲",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……凛音……！」",
+   "last": "————我，是谁？"
+  },
+  {
+   "scene": 27,
+   "entry": "SFG01_wJBj_1.Fom",
+   "recs": 6,
+   "chars": 89,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "我是谁，现在已经无所谓了。",
+   "last": "但是我现在已经没有退路了。"
+  },
+  {
+   "scene": 28,
+   "entry": "cPQ01_GTLt_2.Pyw",
+   "recs": 6,
+   "chars": 77,
+   "speakers": [
+    [
+     "少女",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「不知道……但是请相信我！」",
+   "last": "现在要逃离如今的处境，这才是最优先的事项。"
+  },
+  {
+   "scene": 29,
+   "entry": "Ano01_erjR_3.nWU",
+   "recs": 252,
+   "chars": 4095,
+   "speakers": [
+    [
+     "凛音",
+     52
+    ],
+    [
+     "切那",
+     35
+    ],
+    [
+     "少女",
+     12
+    ],
+    [
+     "镇长",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……切那。」",
+   "last": "既然这个人是一家之主——被讨厌的话，就完蛋了。"
+  },
+  {
+   "scene": 30,
+   "entry": "zmn01_dqiP_1.mVT",
+   "recs": 11,
+   "chars": 165,
+   "speakers": [
+    [
+     "切那",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「那个，我的名字是切那，三千界切那，请多指教。」",
+   "last": "……嘛，虽然是笔谈。"
+  },
+  {
+   "scene": 31,
+   "entry": "eRS01_IVNu_2.RAy",
+   "recs": 22,
+   "chars": 219,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "是啊，首先应该确认一下。",
+   "last": "为什么连这都知道！？"
+  },
+  {
+   "scene": 32,
+   "entry": "sfg01_WjbI_3.fOM",
+   "recs": 11,
+   "chars": 160,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「我是三千界切那，请不要对我抱有恋慕之心。」",
+   "last": "不对，我在考虑些什么啊！"
+  },
+  {
+   "scene": 33,
+   "entry": "REF01_vIAh_rDn.Clj",
+   "recs": 171,
+   "chars": 2852,
+   "speakers": [
+    [
+     "切那",
+     37
+    ],
+    [
+     "凛音",
+     31
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「那、那玖音小姐，我把餐具拿走了。」",
+   "last": "对，那仅仅是低声的喃语罢了。"
+  },
+  {
+   "scene": 34,
+   "entry": "Gtu02.Ajh",
+   "recs": 74,
+   "chars": 1048,
+   "speakers": [
+    [
+     "切那",
+     18
+    ],
+    [
+     "凛音",
+     9
+    ],
+    [
+     "男",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "做了一个不可思议的梦。",
+   "last": "等等，不是刚刚才下定决心要小心谨慎的吗。"
+  },
+  {
+   "scene": 35,
+   "entry": "kXY02G.dMK",
+   "recs": 234,
+   "chars": 3826,
+   "speakers": [
+    [
+     "凛音",
+     41
+    ],
+    [
+     "切那",
+     38
+    ],
+    [
+     "夏蓮",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗屼尨檢壒丅",
+   "last": "首先，必须要知道自己的事才行。"
+  },
+  {
+   "scene": 36,
+   "entry": "xkl02_kYfb.mVT",
+   "recs": 118,
+   "chars": 2003,
+   "speakers": [
+    [
+     "切那",
+     25
+    ],
+    [
+     "凛音",
+     12
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「非常抱歉，作为佣人，管得太多了，以后我不会对你的作息指手画脚了。」",
+   "last": "——执行使命的时机已经到来。"
+  },
+  {
+   "scene": 37,
+   "entry": "Fst02_jwoY_1.sbZ",
+   "recs": 399,
+   "chars": 6607,
+   "speakers": [
+    [
+     "切那",
+     77
+    ],
+    [
+     "凛音",
+     59
+    ],
+    [
+     "纱罗",
+     54
+    ],
+    [
+     "少女",
+     10
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "慜尵揚夞両両",
+   "last": "那个……必须得选吗……？"
+  },
+  {
+   "scene": 38,
+   "entry": "UHI02_yLDm_1.Hqo",
+   "recs": 5,
+   "chars": 62,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "唦",
+   "last": "话说我结婚什么的……总觉得无法想象。"
+  },
+  {
+   "scene": 39,
+   "entry": "SFG02_wJBk_2.Fom",
+   "recs": 5,
+   "chars": 52,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "唦",
+   "last": "不过这的确有可能……下次再去见那孩子的时候要慎重一点。"
+  },
+  {
+   "scene": 40,
+   "entry": "VIJ02_zMEn_3.Irp",
+   "recs": 5,
+   "chars": 53,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "唦",
+   "last": "话说还真是残酷……反正再也不会和那孩子见面了吧。"
+  },
+  {
+   "scene": 41,
+   "entry": "nab02_ReWF_NZJ.YHF",
+   "recs": 345,
+   "chars": 6100,
+   "speakers": [
+    [
+     "切那",
+     74
+    ],
+    [
+     "夏莲",
+     74
+    ],
+    [
+     "凛音",
+     36
+    ],
+    [
+     "女学生",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "就这样，和玖音一起诡异的用餐结束后，我满身创伤地返回自己的房间。",
+   "last": "「那家伙，根本就没有上高中啊。」"
+  },
+  {
+   "scene": 42,
+   "entry": "REF02_vIAi_1.Enl",
+   "recs": 25,
+   "chars": 411,
+   "speakers": [
+    [
+     "切那",
+     4
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——为了拯救世界而自杀？",
+   "last": "——这次，一定。"
+  },
+  {
+   "scene": 43,
+   "entry": "jWX03.dMK",
+   "recs": 61,
+   "chars": 998,
+   "speakers": [
+    [
+     "切那",
+     7
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "做了一个不可思议的梦。",
+   "last": "呵呵呵——人生真是太简单了。"
+  },
+  {
+   "scene": 44,
+   "entry": "Dqr03Z.wfd",
+   "recs": 547,
+   "chars": 10287,
+   "speakers": [
+    [
+     "切那",
+     123
+    ],
+    [
+     "玖音",
+     105
+    ],
+    [
+     "巡警",
+     19
+    ],
+    [
+     "凛音",
+     8
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "结束了和玖音的隔门共餐，一天的工作总算要落下帷幕的时候——",
+   "last": "难道说难道说，以今天的日子为契机，不断提升好感度云云？"
+  },
+  {
+   "scene": 45,
+   "entry": "SFG03_FtAw.Hqo",
+   "recs": 357,
+   "chars": 6060,
+   "speakers": [
+    [
+     "切那",
+     68
+    ],
+    [
+     "夏莲",
+     67
+    ],
+    [
+     "纱罗",
+     52
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗擇廫悽婭枛丅",
+   "last": "是呢，要是从开头讲起会有点长——"
+  },
+  {
+   "scene": 46,
+   "entry": "fST03_JWOy_1.SBz",
+   "recs": 11,
+   "chars": 169,
+   "speakers": [
+    [
+     "切那",
+     5
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "时间就是金钱，想好了就要立刻行动！",
+   "last": "还有，时间旅行实际上存在着各种各样的方式。"
+  },
+  {
+   "scene": 47,
+   "entry": "Ivw03_mzrb_2.vec",
+   "recs": 8,
+   "chars": 158,
+   "speakers": [
+    [
+     "切那",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……老老实实去找胶水吧。」",
+   "last": "但是，时间旅行实际上存在着各种各样的方式。"
+  },
+  {
+   "scene": 48,
+   "entry": "fST03_JWOy_FRB.Qzx",
+   "recs": 228,
+   "chars": 4339,
+   "speakers": [
+    [
+     "切那",
+     37
+    ],
+    [
+     "纱罗",
+     19
+    ],
+    [
+     "凛音",
+     9
+    ],
+    [
+     "女孩子",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗柍怑丅",
+   "last": "——我是，那样想的。"
+  },
+  {
+   "scene": 49,
+   "entry": "Fst03_jwoX_frb.qZX",
+   "recs": 373,
+   "chars": 6604,
+   "speakers": [
+    [
+     "夏莲",
+     102
+    ],
+    [
+     "切那",
+     97
+    ],
+    [
+     "凛音",
+     19
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「在很久很久的从前，有一名叫切那的——」",
+   "last": "直到看着夏莲的背影消失在下坡路上的转角，我才沿着过来的路折回去。"
+  },
+  {
+   "scene": 50,
+   "entry": "uhi03_YldL_1.hQO",
+   "recs": 8,
+   "chars": 129,
+   "speakers": [
+    [
+     "玖音",
+     2
+    ],
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……对，现在正是机会啊。",
+   "last": "唔，果然不存在什么人妻路线啊……"
+  },
+  {
+   "scene": 51,
+   "entry": "Cpq03_gtlT_2.pYW",
+   "recs": 9,
+   "chars": 184,
+   "speakers": [
+    [
+     "玖音",
+     3
+    ],
+    [
+     "切那",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "真是的，我到底在想些什么。",
+   "last": "唔啊，总感觉做了什么可惜的事呢……？"
+  },
+  {
+   "scene": 52,
+   "entry": "Dqr03_humU_dpZ.oXV",
+   "recs": 279,
+   "chars": 4572,
+   "speakers": [
+    [
+     "切那",
+     60
+    ],
+    [
+     "凛音",
+     51
+    ],
+    [
+     "玖音",
+     27
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「今天辛苦了，切那。」",
+   "last": "现在的我，还什么都不知道——"
+  },
+  {
+   "scene": 53,
+   "entry": "zmn04.tca",
+   "recs": 422,
+   "chars": 6870,
+   "speakers": [
+    [
+     "切那",
+     83
+    ],
+    [
+     "纱罗",
+     74
+    ],
+    [
+     "夏莲",
+     56
+    ],
+    [
+     "老婆婆",
+     23
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "做了不可思议的梦。",
+   "last": "这家伙……还以为她安静了，原来在一心一意的吃东西啊。"
+  },
+  {
+   "scene": 54,
+   "entry": "gTU04C.ZIG",
+   "recs": 506,
+   "chars": 9393,
+   "speakers": [
+    [
+     "纱罗",
+     99
+    ],
+    [
+     "切那",
+     91
+    ],
+    [
+     "夏莲",
+     68
+    ],
+    [
+     "玖音",
+     19
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……头好疼……」",
+   "last": "但是——这样的我能够做到的事情，说不定也是有的。"
+  },
+  {
+   "scene": 55,
+   "entry": "Kxy04_oBtd_1.xge",
+   "recs": 195,
+   "chars": 3285,
+   "speakers": [
+    [
+     "切那",
+     52
+    ],
+    [
+     "凛音",
+     30
+    ],
+    [
+     "玖音",
+     15
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……说不定，这只是从责任的重压之下逃脱而已。",
+   "last": "……当然，就算是我……"
+  },
+  {
+   "scene": 56,
+   "entry": "YLM05.SBz",
+   "recs": 325,
+   "chars": 5009,
+   "speakers": [
+    [
+     "切那",
+     68
+    ],
+    [
+     "夏莲",
+     46
+    ],
+    [
+     "纱罗",
+     27
+    ],
+    [
+     "凛音",
+     18
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "做了一个不可思议的梦。",
+   "last": "「但是——」"
+  },
+  {
+   "scene": 57,
+   "entry": "Ers05_ivnX_1.raY",
+   "recs": 212,
+   "chars": 3210,
+   "speakers": [
+    [
+     "切那",
+     43
+    ],
+    [
+     "纱罗",
+     24
+    ],
+    [
+     "夏莲",
+     17
+    ],
+    [
+     "凛音",
+     10
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "我的旅行一定会永远持续下去吧。",
+   "last": "是的，我是————"
+  },
+  {
+   "scene": 58,
+   "entry": "ooebTfi2_fVeWfN.Ajh",
+   "recs": 246,
+   "chars": 4009,
+   "speakers": [
+    [
+     "切那",
+     52
+    ],
+    [
+     "夏莲",
+     37
+    ],
+    [
+     "桃香",
+     24
+    ],
+    [
+     "看守",
+     9
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "抱歉，能让我稍微讲讲吗。",
+   "last": "「——所以，这样就好。」"
+  },
+  {
+   "scene": 59,
+   "entry": "ooebTfi2_fVeVXR.Ajh",
+   "recs": 350,
+   "chars": 7480,
+   "speakers": [
+    [
+     "切那",
+     68
+    ],
+    [
+     "凛音",
+     41
+    ],
+    [
+     "玖音",
+     29
+    ],
+    [
+     "桃香",
+     18
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "于是这般，找回失物的切那和凛音永远幸福地生活了在一起。",
+   "last": "必须用我自己的话，传达出来——"
+  },
+  {
+   "scene": 60,
+   "entry": "UUKHzLO2_LBKuLt.gPN",
+   "recs": 128,
+   "chars": 2183,
+   "speakers": [
+    [
+     "切那",
+     26
+    ],
+    [
+     "纱罗",
+     23
+    ],
+    [
+     "声音",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——自那之后已经两个月。",
+   "last": "我的选择，当然是——"
+  },
+  {
+   "scene": 61,
+   "entry": "eeURJVY3_VLU.tca",
+   "recs": 50,
+   "chars": 533,
+   "speakers": [
+    [
+     "切那",
+     11
+    ],
+    [
+     "女孩",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——那里是纯白的世界。",
+   "last": "你，是——…………"
+  },
+  {
+   "scene": 62,
+   "entry": "ffVSKWZ_XNWOXF.sbZ",
+   "recs": 436,
+   "chars": 7405,
+   "speakers": [
+    [
+     "夏莲",
+     88
+    ],
+    [
+     "切那",
+     74
+    ],
+    [
+     "桃香",
+     35
+    ],
+    [
+     "女性",
+     17
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "第一次踏上了本土的陆地——",
+   "last": "为了终将到来的那一天，全力地奔跑——"
+  },
+  {
+   "scene": 63,
+   "entry": "XXNKCOR_PFOFHB.kTR",
+   "recs": 441,
+   "chars": 6588,
+   "speakers": [
+    [
+     "凛音",
+     127
+    ],
+    [
+     "切那",
+     88
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "悈拰丅",
+   "last": "「凛音————————！！」"
+  },
+  {
+   "scene": 64,
+   "entry": "wwmjbnq_oenTga.Jsq",
+   "recs": 46,
+   "chars": 673,
+   "speakers": [
+    [
+     "Setsuna",
+     8
+    ],
+    [
+     "女孩",
+     1
+    ],
+    [
+     "凛音",
+     1
+    ]
+   ],
+   "latin_share": 0.8,
+   "first": "…………梦。",
+   "last": "「……切那……？」"
+  },
+  {
+   "scene": 65,
+   "entry": "zIq01.Bki",
+   "recs": 13,
+   "chars": 230,
+   "speakers": [
+    [
+     "切那",
+     2
+    ],
+    [
+     "夏莲",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「…………」",
+   "last": "我——能否定『现在』吗？"
+  },
+  {
+   "scene": 66,
+   "entry": "zIq01_lyqa_1.udb",
+   "recs": 688,
+   "chars": 11894,
+   "speakers": [
+    [
+     "切那",
+     168
+    ],
+    [
+     "夏莲",
+     138
+    ],
+    [
+     "纱罗",
+     19
+    ],
+    [
+     "凛音",
+     14
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「啊啊就该这样！我要尽情享受！夏天！大海！泳装！！」",
+   "last": "……——算了。"
+  },
+  {
+   "scene": 67,
+   "entry": "luc02.nWU",
+   "recs": 440,
+   "chars": 7684,
+   "speakers": [
+    [
+     "切那",
+     110
+    ],
+    [
+     "夏莲",
+     87
+    ],
+    [
+     "玖音",
+     28
+    ],
+    [
+     "凛音",
+     23
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——乍一看是个坟墓。",
+   "last": "…………哈？"
+  },
+  {
+   "scene": 68,
+   "entry": "tCk02X.udb",
+   "recs": 721,
+   "chars": 14120,
+   "speakers": [
+    [
+     "切那",
+     202
+    ],
+    [
+     "夏莲",
+     141
+    ],
+    [
+     "纱罗",
+     47
+    ],
+    [
+     "镇长",
+     21
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "————好。",
+   "last": "难道就让我的双手，一直这样——空空如也下去吗？"
+  },
+  {
+   "scene": 69,
+   "entry": "PYG03.RAy",
+   "recs": 369,
+   "chars": 6765,
+   "speakers": [
+    [
+     "切那",
+     115
+    ],
+    [
+     "夏莲",
+     94
+    ],
+    [
+     "？",
+     2
+    ],
+    [
+     "凛音",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗敧寧擇廫堦擔丅",
+   "last": "我能负起这个责任吗——？"
+  },
+  {
+   "scene": 70,
+   "entry": "VeM03z.WFD",
+   "recs": 579,
+   "chars": 9297,
+   "speakers": [
+    [
+     "夏莲",
+     130
+    ],
+    [
+     "切那",
+     130
+    ],
+    [
+     "纱罗",
+     85
+    ],
+    [
+     "声",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「啊——，不明白……完全搞不明白……」",
+   "last": "「解放姐姐的任务——就让给切那了。」"
+  },
+  {
+   "scene": 71,
+   "entry": "sBj04.udb",
+   "recs": 340,
+   "chars": 5387,
+   "speakers": [
+    [
+     "切那",
+     60
+    ],
+    [
+     "凛音",
+     47
+    ],
+    [
+     "夏莲",
+     43
+    ],
+    [
+     "玖音",
+     28
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——那是个让人冻僵的夜晚。",
+   "last": "————永别了，夏莲。"
+  },
+  {
+   "scene": 72,
+   "entry": "foW04J.gPN",
+   "recs": 685,
+   "chars": 11838,
+   "speakers": [
+    [
+     "巡警",
+     173
+    ],
+    [
+     "切那",
+     163
+    ],
+    [
+     "凛音",
+     27
+    ],
+    [
+     "玖音",
+     15
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「…………」",
+   "last": "到底，人能不能做出改变呢————"
+  },
+  {
+   "scene": 73,
+   "entry": "OXF05.Qzx",
+   "recs": 173,
+   "chars": 2630,
+   "speakers": [
+    [
+     "切那",
+     32
+    ],
+    [
+     "凛音",
+     11
+    ],
+    [
+     "夏莲",
+     4
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——那一天，革命开始了。",
+   "last": "现在这个瞬间的——最初的一句话。"
+  },
+  {
+   "scene": 74,
+   "entry": "BKs05_nAsc_1.wfd",
+   "recs": 1,
+   "chars": 5,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「抱歉。」",
+   "last": "「抱歉。」"
+  },
+  {
+   "scene": 75,
+   "entry": "rAi05_dqiS_2.mVT",
+   "recs": 1,
+   "chars": 6,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「我的错。」",
+   "last": "「我的错。」"
+  },
+  {
+   "scene": 76,
+   "entry": "FOw05_rEwg_3.Ajh",
+   "recs": 1,
+   "chars": 6,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「对不起。」",
+   "last": "「对不起。」"
+  },
+  {
+   "scene": 77,
+   "entry": "nwe05_ZmeO_VhR.gPN",
+   "recs": 1,
+   "chars": 7,
+   "speakers": [
+    [
+     "夏莲",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……什么？」",
+   "last": "「……什么？」"
+  },
+  {
+   "scene": 78,
+   "entry": "CLt05_oBtcc_1.wfd",
+   "recs": 1,
+   "chars": 11,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为我喜欢你。」",
+   "last": "「——因为我喜欢你。」"
+  },
+  {
+   "scene": 79,
+   "entry": "vEm05_humVV_2.pYW",
+   "recs": 1,
+   "chars": 11,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为迷上你了。」",
+   "last": "「——因为迷上你了。」"
+  },
+  {
+   "scene": 80,
+   "entry": "bkS05_NaSBB_3.VEC",
+   "recs": 1,
+   "chars": 11,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为爱上你了。」",
+   "last": "「——因为爱上你了。」"
+  },
+  {
+   "scene": 81,
+   "entry": "hqY05_TgYHH_OaK.ZIG",
+   "recs": 12,
+   "chars": 202,
+   "speakers": [
+    [
+     "切那",
+     5
+    ],
+    [
+     "夏莲",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……什……！？」",
+   "last": "「因此夏莲，和我——」"
+  },
+  {
+   "scene": 82,
+   "entry": "jsa05_ViaJI_1.dMK",
+   "recs": 1,
+   "chars": 12,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为喜欢上你了。」",
+   "last": "「——因为喜欢上你了。」"
+  },
+  {
+   "scene": 83,
+   "entry": "YhP05_KXPyx_2.SBz",
+   "recs": 1,
+   "chars": 11,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为迷上你了。」",
+   "last": "「——因为迷上你了。」"
+  },
+  {
+   "scene": 84,
+   "entry": "ENv05_qDved_3.yhf",
+   "recs": 1,
+   "chars": 11,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为爱上你了。」",
+   "last": "「——因为爱上你了。」"
+  },
+  {
+   "scene": 85,
+   "entry": "mvd05_YldML_TfP.eNL",
+   "recs": 14,
+   "chars": 224,
+   "speakers": [
+    [
+     "切那",
+     5
+    ],
+    [
+     "夏莲",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……什……！？」",
+   "last": "「所以，夏莲，和我——」"
+  },
+  {
+   "scene": 86,
+   "entry": "rAi05_dqiRP_1.lUS",
+   "recs": 1,
+   "chars": 12,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为喜欢上你了。」",
+   "last": "「——因为喜欢上你了。」"
+  },
+  {
+   "scene": 87,
+   "entry": "rAi05_dqiRP_2.lUS",
+   "recs": 1,
+   "chars": 11,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为迷上你了。」",
+   "last": "「——因为迷上你了。」"
+  },
+  {
+   "scene": 88,
+   "entry": "CLt05_oBtca_3.wfd",
+   "recs": 1,
+   "chars": 11,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——因为爱上你了。」",
+   "last": "「——因为爱上你了。」"
+  },
+  {
+   "scene": 89,
+   "entry": "UdL05_GTLus_BNx.Mvt",
+   "recs": 10,
+   "chars": 176,
+   "speakers": [
+    [
+     "切那",
+     3
+    ],
+    [
+     "夏莲",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……什……！？」",
+   "last": "「因此夏莲，和我——」"
+  },
+  {
+   "scene": 90,
+   "entry": "QZH05_CPHq_p.Lus",
+   "recs": 17,
+   "chars": 264,
+   "speakers": [
+    [
+     "夏莲",
+     7
+    ],
+    [
+     "切那",
+     4
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「关于昨天的事。」",
+   "last": "「那是——……」"
+  },
+  {
+   "scene": 91,
+   "entry": "ktb05_WjbK_I.fOM",
+   "recs": 30,
+   "chars": 467,
+   "speakers": [
+    [
+     "夏莲",
+     10
+    ],
+    [
+     "切那",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「关于昨天的事。」",
+   "last": "「因为——……」"
+  },
+  {
+   "scene": 92,
+   "entry": "foW05_ReWF_C.aJH",
+   "recs": 31,
+   "chars": 473,
+   "speakers": [
+    [
+     "切那",
+     9
+    ],
+    [
+     "夏莲",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「至今为止的事情，一切。」",
+   "last": "「因为——」"
+  },
+  {
+   "scene": 93,
+   "entry": "tCk05_fskST_1.nWU",
+   "recs": 5,
+   "chars": 77,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——和我交往吧。」",
+   "last": "但是，如果夏莲接受我——"
+  },
+  {
+   "scene": 94,
+   "entry": "IRz05_uHzhi_2.Clj",
+   "recs": 6,
+   "chars": 108,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——和我一起离开岛吧。」",
+   "last": "而且，不管是怎样的世界，只要是两个人一起——"
+  },
+  {
+   "scene": 95,
+   "entry": "clT05_ObTBC_3.WFD",
+   "recs": 6,
+   "chars": 126,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——一起去说服你的父亲吧。」",
+   "last": "这座岛的未来也好，夏莲的将来也罢——"
+  },
+  {
+   "scene": 96,
+   "entry": "LUC05_xKCkk_1.Fom",
+   "recs": 7,
+   "chars": 111,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——和我交往吧。」",
+   "last": "这样的话我——不，我们——"
+  },
+  {
+   "scene": 97,
+   "entry": "vEm05_humUU_2.pYW",
+   "recs": 7,
+   "chars": 119,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——和我一起离开岛吧。」",
+   "last": "那不如干脆在事情恶化之前——"
+  },
+  {
+   "scene": 98,
+   "entry": "clT05_ObTBB_3.WFD",
+   "recs": 6,
+   "chars": 126,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——一起去说服你的父亲吧。」",
+   "last": "没错，只要是两个人——"
+  },
+  {
+   "scene": 99,
+   "entry": "uDl05_gtlTS_1.oXV",
+   "recs": 7,
+   "chars": 92,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——和我交往吧。」",
+   "last": "因为，越过这道难关的前方是——"
+  },
+  {
+   "scene": 100,
+   "entry": "TcK05_FSKsr_2.Nwu",
+   "recs": 7,
+   "chars": 123,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——和我一起离开岛吧。」",
+   "last": "但是，要是是我和夏莲——"
+  },
+  {
+   "scene": 101,
+   "entry": "JSA05_vIAih_3.Dmk",
+   "recs": 6,
+   "chars": 102,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——一起去说服你的父亲吧。」",
+   "last": "不管是多么困难的事情，我——"
+  },
+  {
+   "scene": 102,
+   "entry": "pyg05_bogO_XjT.iRP",
+   "recs": 53,
+   "chars": 856,
+   "speakers": [
+    [
+     "夏莲",
+     10
+    ],
+    [
+     "切那",
+     5
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「…………哈？你在说什么？」",
+   "last": "正是因为如此，不管多少次，我都要将那句话说出口——"
+  },
+  {
+   "scene": 103,
+   "entry": "xGo05_jwoV_1.sbZ",
+   "recs": 41,
+   "chars": 559,
+   "speakers": [
+    [
+     "切那",
+     7
+    ],
+    [
+     "夏莲",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——我喜欢夏莲。」",
+   "last": "「……这样怎么能行呢……！」"
+  },
+  {
+   "scene": 104,
+   "entry": "KTB05_wJBi_sEo.Dmk",
+   "recs": 18,
+   "chars": 371,
+   "speakers": [
+    [
+     "镇长",
+     6
+    ],
+    [
+     "夏莲",
+     5
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "推开半开的大门，冲出门去。",
+   "last": "…………从那以来我们，有改变吗？"
+  },
+  {
+   "scene": 105,
+   "entry": "ENv05_qDvc_myi2.wfd",
+   "recs": 523,
+   "chars": 9006,
+   "speakers": [
+    [
+     "切那",
+     123
+    ],
+    [
+     "夏莲",
+     58
+    ],
+    [
+     "凛音",
+     58
+    ],
+    [
+     "镇长",
+     37
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「！？切那……？」",
+   "last": "等待新的早晨到访的，那个瞬间——"
+  },
+  {
+   "scene": 106,
+   "entry": "ktb06.mVT",
+   "recs": 681,
+   "chars": 11332,
+   "speakers": [
+    [
+     "切那",
+     148
+    ],
+    [
+     "夏莲",
+     96
+    ],
+    [
+     "巡警",
+     41
+    ],
+    [
+     "守春",
+     27
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "那一天，我直接去了约定好的地方。",
+   "last": "虽然我什么都没做。"
+  },
+  {
+   "scene": 107,
+   "entry": "NWE07.Pyw",
+   "recs": 381,
+   "chars": 6458,
+   "speakers": [
+    [
+     "切那",
+     67
+    ],
+    [
+     "巡警",
+     52
+    ],
+    [
+     "夏莲",
+     49
+    ],
+    [
+     "镇长",
+     30
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "那是个让人神清气爽的早晨。",
+   "last": "——曾几何时，两人共同宣誓的未来。"
+  },
+  {
+   "scene": 108,
+   "entry": "FHB01.Irp",
+   "recs": 371,
+   "chars": 6123,
+   "speakers": [
+    [
+     "切那",
+     49
+    ],
+    [
+     "凛音",
+     43
+    ],
+    [
+     "纱罗",
+     41
+    ],
+    [
+     "夏莲",
+     28
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "柍尵丅",
+   "last": "说不定，我并没有得到真正要寻找的东西——"
+  },
+  {
+   "scene": 109,
+   "entry": "prl01U.raY",
+   "recs": 517,
+   "chars": 9078,
+   "speakers": [
+    [
+     "凛音",
+     164
+    ],
+    [
+     "切那",
+     55
+    ],
+    [
+     "巡警",
+     54
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "柌丅",
+   "last": "对着的不是其他人，而是我。"
+  },
+  {
+   "scene": 110,
+   "entry": "wys01_jwoY_1.sbZ",
+   "recs": 22,
+   "chars": 378,
+   "speakers": [
+    [
+     "凛音",
+     5
+    ],
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……确实，我就是切那。",
+   "last": "…………咦？"
+  },
+  {
+   "scene": 111,
+   "entry": "qsm01_dqiS_2.mVT",
+   "recs": 22,
+   "chars": 257,
+   "speakers": [
+    [
+     "凛音",
+     6
+    ],
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "说不定，『切那』这个人是存在过的。",
+   "last": "…………咦？"
+  },
+  {
+   "scene": 112,
+   "entry": "QSM01_DQIs_zLv.Ktr",
+   "recs": 50,
+   "chars": 805,
+   "speakers": [
+    [
+     "切那",
+     8
+    ],
+    [
+     "凛音",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "我来到这座岛上的理由是什么来着？",
+   "last": "只有这个女孩子，不要再让她————"
+  },
+  {
+   "scene": 113,
+   "entry": "oqk02.raY",
+   "recs": 187,
+   "chars": 3169,
+   "speakers": [
+    [
+     "切那",
+     45
+    ],
+    [
+     "凛音",
+     39
+    ],
+    [
+     "？",
+     1
+    ],
+    [
+     "声音",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "那是个噩梦。",
+   "last": "——神是存在的吗？"
+  },
+  {
+   "scene": 114,
+   "entry": "tvp02Y.vec",
+   "recs": 730,
+   "chars": 12400,
+   "speakers": [
+    [
+     "凛音",
+     294
+    ],
+    [
+     "切那",
+     73
+    ],
+    [
+     "夏莲",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗乗乗攣栦昦丅",
+   "last": "仅仅如此——我们就能变得无所畏惧。"
+  },
+  {
+   "scene": 115,
+   "entry": "zBv02_zsofa_1.udb",
+   "recs": 1,
+   "chars": 12,
+   "speakers": [
+    [
+     "凛音",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "『……不高兴，是切那？』",
+   "last": "『……不高兴，是切那？』"
+  },
+  {
+   "scene": 116,
+   "entry": "yAu02_yrneZ_2.tca",
+   "recs": 1,
+   "chars": 15,
+   "speakers": [
+    [
+     "凛音",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "『——你一定，能成为切那的。』",
+   "last": "『——你一定，能成为切那的。』"
+  },
+  {
+   "scene": 117,
+   "entry": "MOI02_MFBsn_uGq.Fom",
+   "recs": 80,
+   "chars": 1264,
+   "speakers": [
+    [
+     "夏莲",
+     23
+    ],
+    [
+     "切那",
+     21
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "因为是在扮演真切那。",
+   "last": "「凛音……！！」"
+  },
+  {
+   "scene": 118,
+   "entry": "yAu02_lyqa_1.udb",
+   "recs": 2,
+   "chars": 34,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "是的，概念上的神明并不存在。",
+   "last": "神确实在这个世界上出现了——以人的姿态。"
+  },
+  {
+   "scene": 119,
+   "entry": "acW02_NaSC_2.WFD",
+   "recs": 3,
+   "chars": 45,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "……我不知道。",
+   "last": "但即使无法理解，还是能够感受到它的存在的。"
+  },
+  {
+   "scene": 120,
+   "entry": "kmg02_XkcM_3.gPN",
+   "recs": 3,
+   "chars": 47,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "那天的体验，我在之后这样称呼它。",
+   "last": "它会成为这个信仰不断丧失的世界上，一束希望之光的吧。"
+  },
+  {
+   "scene": 121,
+   "entry": "suo02_fskU_bnX.mVT",
+   "recs": 256,
+   "chars": 4633,
+   "speakers": [
+    [
+     "切那",
+     57
+    ],
+    [
+     "纱罗",
+     50
+    ],
+    [
+     "夏莲",
+     44
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「那个，这个是……？」",
+   "last": "因为凛音向我寻求的，并不是真切那这件事——"
+  },
+  {
+   "scene": 122,
+   "entry": "kmg03.nWU",
+   "recs": 554,
+   "chars": 8721,
+   "speakers": [
+    [
+     "切那",
+     130
+    ],
+    [
+     "凛音",
+     118
+    ],
+    [
+     "夏莲",
+     74
+    ],
+    [
+     "老婆婆",
+     9
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……那是一个不可思议的梦。",
+   "last": "「我啊，那么——」"
+  },
+  {
+   "scene": 123,
+   "entry": "tvp03_gtlV_1.pYW",
+   "recs": 20,
+   "chars": 296,
+   "speakers": [
+    [
+     "凛音",
+     7
+    ],
+    [
+     "切那",
+     6
+    ],
+    [
+     "老婆",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「我要一样的。」",
+   "last": "为啥会这样！？"
+  },
+  {
+   "scene": 124,
+   "entry": "npj03_anfP_2.jSQ",
+   "recs": 14,
+   "chars": 182,
+   "speakers": [
+    [
+     "切那",
+     5
+    ],
+    [
+     "老婆婆",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「要一个柠檬味的。」",
+   "last": "嘛，无所谓……反正之后还有机会。"
+  },
+  {
+   "scene": 125,
+   "entry": "LNH03_yLDn_3.Hqo",
+   "recs": 7,
+   "chars": 98,
+   "speakers": [
+    [
+     "切那",
+     3
+    ],
+    [
+     "凛音",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「烤玉米。」",
+   "last": "唔——真是一刻也不能掉以轻心啊……"
+  },
+  {
+   "scene": 126,
+   "entry": "wys03_jwoY_frb.qZX",
+   "recs": 232,
+   "chars": 4150,
+   "speakers": [
+    [
+     "切那",
+     55
+    ],
+    [
+     "巡警",
+     44
+    ],
+    [
+     "凛音",
+     32
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗怷恵恌椕強丅",
+   "last": "『已确认突发强离岸流袭击了失踪的御原凛音小姐（时年17岁）最后被目击时所处的自宅"
+  },
+  {
+   "scene": 127,
+   "entry": "uwq03_humV_1.qZX",
+   "recs": 9,
+   "chars": 168,
+   "speakers": [
+    [
+     "切那",
+     2
+    ],
+    [
+     "巡警",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "赶忙俯下视线，想要把报道从视野中赶出去。",
+   "last": "「——23岁。报道这里，写得很清楚。」"
+  },
+  {
+   "scene": 128,
+   "entry": "zBv03_mzra_2.vec",
+   "recs": 11,
+   "chars": 220,
+   "speakers": [
+    [
+     "切那",
+     3
+    ],
+    [
+     "巡警",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……『御原凛音（当时17岁）』……？",
+   "last": "「——23岁。报道这里，写得很清楚。」"
+  },
+  {
+   "scene": 129,
+   "entry": "VXR03_IVNw_EQA.Pyw",
+   "recs": 92,
+   "chars": 1520,
+   "speakers": [
+    [
+     "巡警",
+     18
+    ],
+    [
+     "切那",
+     17
+    ],
+    [
+     "凛音",
+     4
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "视线随着巡警的手指追过去。",
+   "last": "……一定能找到的，我伤害了那家伙这件事的免罪符。"
+  },
+  {
+   "scene": 130,
+   "entry": "lnh03_YldL_UgQ.fOM",
+   "recs": 622,
+   "chars": 10485,
+   "speakers": [
+    [
+     "切那",
+     138
+    ],
+    [
+     "凛音",
+     109
+    ],
+    [
+     "纱罗",
+     78
+    ],
+    [
+     "巡警",
+     16
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……那样的东西…………",
+   "last": "什么——"
+  },
+  {
+   "scene": 131,
+   "entry": "xzt04.Ajh",
+   "recs": 288,
+   "chars": 4819,
+   "speakers": [
+    [
+     "切那",
+     65
+    ],
+    [
+     "纱罗",
+     53
+    ],
+    [
+     "凛音",
+     31
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "那天从梦中清醒的过程，绝不是什么爽快的体验。",
+   "last": "「人生有很多的分叉口，其有时也会依托于我们的选择。」"
+  },
+  {
+   "scene": 132,
+   "entry": "rtn04W.tca",
+   "recs": 648,
+   "chars": 10600,
+   "speakers": [
+    [
+     "切那",
+     133
+    ],
+    [
+     "夏莲",
+     53
+    ],
+    [
+     "雨兰",
+     49
+    ],
+    [
+     "纱罗",
+     29
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……切那先生。」",
+   "last": "轮回之轮，开始旋转————"
+  },
+  {
+   "scene": 133,
+   "entry": "FHB04_sFxh_1.Bki",
+   "recs": 3,
+   "chars": 41,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "没错，我们是有权选择的。",
+   "last": "但重要时刻，是一定会被允许做选择的。"
+  },
+  {
+   "scene": 134,
+   "entry": "tvp04_gtlV_2.pYW",
+   "recs": 3,
+   "chars": 77,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "不，人能左右命运什么的，这想法太过傲慢。",
+   "last": "但是，在心里考虑一下选择的自由总归还是有的。"
+  },
+  {
+   "scene": 135,
+   "entry": "uwq04_humW_3.qZX",
+   "recs": 3,
+   "chars": 62,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "对于纱罗的话，我无法肯定也无法否定。",
+   "last": "但既不肯定也不否定，无疑也是一种选择。"
+  },
+  {
+   "scene": 136,
+   "entry": "BDx04_oBtd_kwg.vec",
+   "recs": 62,
+   "chars": 1162,
+   "speakers": [
+    [
+     "纱罗",
+     24
+    ],
+    [
+     "切那",
+     12
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「当然，那个选择也可能不会给未来带来影响。」",
+   "last": "「请回答我。」"
+  },
+  {
+   "scene": 137,
+   "entry": "gic04_TgYH_1.cLJ",
+   "recs": 5,
+   "chars": 124,
+   "speakers": [
+    [
+     "切那",
+     3
+    ],
+    [
+     "纱罗",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……是，胸部。」",
+   "last": "「…………还是后一项吧。」"
+  },
+  {
+   "scene": 138,
+   "entry": "OQK04_BOGp_2.Ktr",
+   "recs": 4,
+   "chars": 57,
+   "speakers": [
+    [
+     "切那",
+     2
+    ],
+    [
+     "纱罗",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……是屁……屁股。」",
+   "last": "「那就当做是这么一回事吧。」"
+  },
+  {
+   "scene": 139,
+   "entry": "DFz04_qDve_myi.xge",
+   "recs": 271,
+   "chars": 5204,
+   "speakers": [
+    [
+     "纱罗",
+     67
+    ],
+    [
+     "凛音",
+     51
+    ],
+    [
+     "切那",
+     28
+    ],
+    [
+     "男人",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "纱罗叹了口气继续说到。",
+   "last": "……我已经，没法拯救凛音了吗……"
+  },
+  {
+   "scene": 140,
+   "entry": "rtn05.udb",
+   "recs": 1010,
+   "chars": 15054,
+   "speakers": [
+    [
+     "凛音",
+     254
+    ],
+    [
+     "切那",
+     192
+    ],
+    [
+     "？",
+     11
+    ],
+    [
+     "声音",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "起初，听到了一丝声响。",
+   "last": "——将一直，活在这个，美好的世界——"
+  },
+  {
+   "scene": 141,
+   "entry": "wys06.zig",
+   "recs": 424,
+   "chars": 7646,
+   "speakers": [
+    [
+     "桃香",
+     73
+    ],
+    [
+     "切那",
+     41
+    ],
+    [
+     "玖音",
+     39
+    ],
+    [
+     "森须",
+     14
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——那之后的事情，姑且也记下来吧。",
+   "last": "这一切到底，是要干什么啊——"
+  },
+  {
+   "scene": 142,
+   "entry": "gic06L.iRP",
+   "recs": 517,
+   "chars": 9360,
+   "speakers": [
+    [
+     "桃香",
+     93
+    ],
+    [
+     "玖音",
+     91
+    ],
+    [
+     "切那",
+     75
+    ],
+    [
+     "森须",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗朶棿搰丅",
+   "last": "充满噪音的世界，慢慢被纯白所覆盖——"
+  },
+  {
+   "scene": 143,
+   "entry": "GIC06k.Irp",
+   "recs": 50,
+   "chars": 583,
+   "speakers": [
+    [
+     "少女",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——那里是，纯白的世界。",
+   "last": "你、是…………"
+  },
+  {
+   "scene": 144,
+   "entry": "WUWTLXa_YOX.wfd",
+   "recs": 334,
+   "chars": 5293,
+   "speakers": [
+    [
+     "巡警",
+     36
+    ],
+    [
+     "镇长",
+     31
+    ],
+    [
+     "女子",
+     16
+    ],
+    [
+     "夏莲",
+     7
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗乗乗恖恎攧攦丅",
+   "last": "呀呼，我自由了！"
+  },
+  {
+   "scene": 145,
+   "entry": "MKMJBNQ_OENtGA.jSQ",
+   "recs": 20,
+   "chars": 398,
+   "speakers": [
+    [
+     "Rinne",
+     7
+    ],
+    [
+     "Karen",
+     5
+    ],
+    [
+     "Sarah",
+     5
+    ],
+    [
+     "Setsuna",
+     3
+    ]
+   ],
+   "latin_share": 1.0,
+   "first": "「Rinne。我的名字是Rinne哦。」",
+   "last": "「时光机器——一定要完成。」"
+  },
+  {
+   "scene": 146,
+   "entry": "kBj01.udb",
+   "recs": 631,
+   "chars": 9635,
+   "speakers": [
+    [
+     "切那",
+     140
+    ],
+    [
+     "纱罗",
+     107
+    ],
+    [
+     "夏莲",
+     81
+    ],
+    [
+     "凛音",
+     18
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗柍尵丅",
+   "last": "凛音那强硬的做法，可能多少有些值得学习之处呢。"
+  },
+  {
+   "scene": 147,
+   "entry": "tKs01f.Clj",
+   "recs": 631,
+   "chars": 9017,
+   "speakers": [
+    [
+     "纱罗",
+     172
+    ],
+    [
+     "切那",
+     147
+    ],
+    [
+     "凛音",
+     12
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……怎么回事啊？」",
+   "last": "这样做的话明天一定，比起今天离期望的未来更近一步吧——"
+  },
+  {
+   "scene": 148,
+   "entry": "hyg02.raY",
+   "recs": 740,
+   "chars": 11340,
+   "speakers": [
+    [
+     "切那",
+     152
+    ],
+    [
+     "纱罗",
+     125
+    ],
+    [
+     "巡警",
+     44
+    ],
+    [
+     "玖音",
+     11
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "做了一个不可思议的梦。",
+   "last": "而且我连当事人都不是，有资格说那种话吗——"
+  },
+  {
+   "scene": 149,
+   "entry": "ZqY02_TgYI_1.cLJ",
+   "recs": 155,
+   "chars": 2270,
+   "speakers": [
+    [
+     "凛音",
+     34
+    ],
+    [
+     "切那",
+     28
+    ],
+    [
+     "纱罗",
+     11
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……抱歉，没什么。」",
+   "last": "那就是——凛音风格的『预言』。"
+  },
+  {
+   "scene": 150,
+   "entry": "arZ03.kTR",
+   "recs": 586,
+   "chars": 9203,
+   "speakers": [
+    [
+     "纱罗",
+     130
+    ],
+    [
+     "切那",
+     126
+    ],
+    [
+     "夏莲",
+     41
+    ],
+    [
+     "切那纱罗",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——我做了个和平时不太一样的梦。",
+   "last": "——也许我该担心的是，钓不到海蛇时，该怎么说服纱罗带她回去吧。"
+  },
+  {
+   "scene": 151,
+   "entry": "qHp03c.zig",
+   "recs": 426,
+   "chars": 6453,
+   "speakers": [
+    [
+     "纱罗",
+     100
+    ],
+    [
+     "切那",
+     90
+    ],
+    [
+     "鱼屋",
+     1
+    ],
+    [
+     "凛音",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……………………」",
+   "last": "我可以为了纱罗而死吗，那个问题——"
+  },
+  {
+   "scene": 152,
+   "entry": "CTB03_wJBl_1.Fom",
+   "recs": 281,
+   "chars": 5030,
+   "speakers": [
+    [
+     "纱罗",
+     51
+    ],
+    [
+     "切那",
+     37
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「…………」",
+   "last": "我是为了什么——才在纱罗身边的呢。"
+  },
+  {
+   "scene": 153,
+   "entry": "XoW03_ReWF_1.aJH",
+   "recs": 281,
+   "chars": 4488,
+   "speakers": [
+    [
+     "切那",
+     58
+    ],
+    [
+     "纱罗",
+     47
+    ],
+    [
+     "森须",
+     28
+    ],
+    [
+     "？",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "对，至少我应该帮纱罗擦掉的眼泪。",
+   "last": "我也好，纱罗也好，因此才能活下去——"
+  },
+  {
+   "scene": 154,
+   "entry": "UlT04.eNL",
+   "recs": 590,
+   "chars": 9872,
+   "speakers": [
+    [
+     "夏莲",
+     125
+    ],
+    [
+     "切那",
+     94
+    ],
+    [
+     "纱罗",
+     80
+    ],
+    [
+     "凛音",
+     18
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗敧寧擇廫擇擔丄擔梛擔丅",
+   "last": "委身在那人力所不及的巨大波涛中，小岛的夜渐深——"
+  },
+  {
+   "scene": 155,
+   "entry": "arZ05.kTR",
+   "recs": 177,
+   "chars": 2850,
+   "speakers": [
+    [
+     "巡警",
+     42
+    ],
+    [
+     "切那",
+     40
+    ],
+    [
+     "凛音",
+     13
+    ],
+    [
+     "？",
+     3
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "人类最初获得的力量，据说是火。",
+   "last": "这条狗和纱罗，有联系这件事——"
+  },
+  {
+   "scene": 156,
+   "entry": "qHp05_kxpZ_1.tca",
+   "recs": 103,
+   "chars": 1780,
+   "speakers": [
+    [
+     "巡警",
+     28
+    ],
+    [
+     "切那",
+     20
+    ],
+    [
+     "纱罗",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……我，见过这条狗。」",
+   "last": "那里，并不是你该当作目标的地方，纱罗——"
+  },
+  {
+   "scene": 157,
+   "entry": "GXF05_ANFp_wIs.Hqo",
+   "recs": 86,
+   "chars": 1179,
+   "speakers": [
+    [
+     "纱罗",
+     26
+    ],
+    [
+     "切那",
+     16
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "走入神社境内的瞬间，我感觉到非常违和。",
+   "last": "「嗯，是我啊。」"
+  },
+  {
+   "scene": 158,
+   "entry": "zQy05_tGyi_pBl2.zig",
+   "recs": 453,
+   "chars": 7047,
+   "speakers": [
+    [
+     "纱罗",
+     123
+    ],
+    [
+     "切那",
+     87
+    ],
+    [
+     "巡警",
+     5
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……骗人。",
+   "last": "——那么，干脆，此时此刻，就将她——"
+  },
+  {
+   "scene": 159,
+   "entry": "BSA05_vIAj_1.Enl",
+   "recs": 284,
+   "chars": 4008,
+   "speakers": [
+    [
+     "切那",
+     57
+    ],
+    [
+     "纱罗",
+     29
+    ],
+    [
+     "夏莲",
+     17
+    ],
+    [
+     "声音",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗嬍庤敔丅",
+   "last": "「我————」"
+  },
+  {
+   "scene": 160,
+   "entry": "WnV05_QdVD_MYI.XGE",
+   "recs": 64,
+   "chars": 950,
+   "speakers": [
+    [
+     "纱罗",
+     24
+    ],
+    [
+     "切那",
+     4
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——开玩笑的，我不会这么说的。」",
+   "last": "那么，我的责任，是什么呢——"
+  },
+  {
+   "scene": 161,
+   "entry": "qHp05_kxpW_1.tca",
+   "recs": 173,
+   "chars": 2315,
+   "speakers": [
+    [
+     "切那",
+     45
+    ],
+    [
+     "纱罗",
+     25
+    ],
+    [
+     "切那＆纱罗",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……我对杀了狗的纱罗表示肯定。",
+   "last": "授予罪孽深重的二人的是，天真无邪的孩子——"
+  },
+  {
+   "scene": 162,
+   "entry": "lCk06.vec",
+   "recs": 587,
+   "chars": 9476,
+   "speakers": [
+    [
+     "切那",
+     124
+    ],
+    [
+     "雨兰",
+     117
+    ],
+    [
+     "万里爱",
+     43
+    ],
+    [
+     "森须",
+     13
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "……时间是不可思议的东西。",
+   "last": "「————纱罗，17岁生日快乐。」"
+  },
+  {
+   "scene": 163,
+   "entry": "DUC06_xKCm_1.Gpn",
+   "recs": 90,
+   "chars": 1430,
+   "speakers": [
+    [
+     "切那",
+     23
+    ],
+    [
+     "纱罗",
+     23
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「纱罗——」",
+   "last": "因为相信着——所以我们才在这里。"
+  },
+  {
+   "scene": 164,
+   "entry": "AxE01.Ktr",
+   "recs": 445,
+   "chars": 7267,
+   "speakers": [
+    [
+     "凛音",
+     122
+    ],
+    [
+     "切那",
+     96
+    ],
+    [
+     "巡警",
+     1
+    ],
+    [
+     "镇长",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……Rinne……」",
+   "last": "慢慢来就好，再也不误入歧途，一步一步走向实现梦想的路——"
+  },
+  {
+   "scene": 165,
+   "entry": "aXe02.kTR",
+   "recs": 273,
+   "chars": 4598,
+   "speakers": [
+    [
+     "切那",
+     68
+    ],
+    [
+     "凛音",
+     47
+    ],
+    [
+     "纱罗",
+     37
+    ],
+    [
+     "女孩子",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "乗乗侾俋俋俋擭俉寧侾俇擔丅",
+   "last": "超认真脸地这么回答道。"
+  },
+  {
+   "scene": 166,
+   "entry": "EBI02q.Nwu",
+   "recs": 490,
+   "chars": 8958,
+   "speakers": [
+    [
+     "切那",
+     146
+    ],
+    [
+     "雨兰",
+     57
+    ],
+    [
+     "凛音",
+     47
+    ],
+    [
+     "夏莲",
+     43
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「搞定，必须要马上回去准备呢。」",
+   "last": "接下来，就只剩下等待那个时刻了——"
+  },
+  {
+   "scene": 167,
+   "entry": "FCJ02q.Oxv",
+   "recs": 302,
+   "chars": 5544,
+   "speakers": [
+    [
+     "切那",
+     71
+    ],
+    [
+     "夏莲",
+     44
+    ],
+    [
+     "纱罗",
+     36
+    ],
+    [
+     "凛音",
+     35
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「十分感谢今天的邀请。微不足道的东西请收下吧。」",
+   "last": "因为这是，宣告长久的旅行结束的宴席——"
+  },
+  {
+   "scene": 168,
+   "entry": "HEL02r.Qzx",
+   "recs": 390,
+   "chars": 6820,
+   "speakers": [
+    [
+     "切那",
+     71
+    ],
+    [
+     "雨兰",
+     44
+    ],
+    [
+     "凛音",
+     42
+    ],
+    [
+     "玖音",
+     35
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「呼……」",
+   "last": "世界，终于开始围绕着我旋转了——"
+  },
+  {
+   "scene": 169,
+   "entry": "DAH03.Nwu",
+   "recs": 470,
+   "chars": 9269,
+   "speakers": [
+    [
+     "切那",
+     93
+    ],
+    [
+     "雨兰",
+     67
+    ],
+    [
+     "凛音",
+     57
+    ],
+    [
+     "纱罗",
+     25
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「性、性、性……性染色体……？」",
+   "last": "但是——答案，已经在眼前了。"
+  },
+  {
+   "scene": 170,
+   "entry": "GDK03s.Pyw",
+   "recs": 53,
+   "chars": 831,
+   "speakers": [
+    [
+     "凛音",
+     10
+    ],
+    [
+     "切那",
+     7
+    ],
+    [
+     "？？？",
+     2
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——那是一个炎热的夜晚。",
+   "last": "「…………」"
+  },
+  {
+   "scene": 171,
+   "entry": "zwD03_tGyi_1.Clj",
+   "recs": 3,
+   "chars": 68,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "这家伙的确是比谁都麻烦的女孩。",
+   "last": "麻烦的并不是这家伙本身，而是她拥有的过去。"
+  },
+  {
+   "scene": 172,
+   "entry": "nkr03_humW_2.qZX",
+   "recs": 3,
+   "chars": 56,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "这家伙变成这样，是有原因的。",
+   "last": "在昨晚，玖音说了——这家伙仅仅是有着比别人稍稍复杂的过去而已。"
+  },
+  {
+   "scene": 173,
+   "entry": "hel03_bogQ_3.kTR",
+   "recs": 5,
+   "chars": 87,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "——有怎样的原因呢？",
+   "last": "而是我是否能够接受她的过去，仅此而已。"
+  },
+  {
+   "scene": 174,
+   "entry": "HEL03_BOGq_xJt.Irp",
+   "recs": 18,
+   "chars": 357,
+   "speakers": [
+    [
+     "凛音",
+     8
+    ],
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「喂……你最早的记忆是到什么时候的？」",
+   "last": "也就是说，当时这家伙的年龄是——"
+  },
+  {
+   "scene": 175,
+   "entry": "nkr03_humV_1.qZX",
+   "recs": 6,
+   "chars": 104,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "这家伙现在是17岁。",
+   "last": "在遭遇神隐的五年半里，这家伙的时间是停止的。"
+  },
+  {
+   "scene": 176,
+   "entry": "OLS03_IVNw_2.RAy",
+   "recs": 5,
+   "chars": 73,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "这家伙现在是17岁。",
+   "last": "在遭遇神隐的五年半里，这家伙的时间是停止的。"
+  },
+  {
+   "scene": 177,
+   "entry": "CzG03_wJBk_3.Fom",
+   "recs": 3,
+   "chars": 58,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "这家伙现在是17岁。",
+   "last": "就像我，曾经为了去未来而进行冷冻睡眠的时候一样。"
+  },
+  {
+   "scene": 178,
+   "entry": "FCJ03_zMEn_vHr.Gpn",
+   "recs": 15,
+   "chars": 371,
+   "speakers": [
+    [
+     "凛音",
+     5
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "也就是说，对这家伙而言，十年前发生的事情，实质上发生在四年半前。",
+   "last": "你在最开始说的是————"
+  },
+  {
+   "scene": 179,
+   "entry": "TQX03_NaSA_1.WFD",
+   "recs": 3,
+   "chars": 78,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "——Setsuna。",
+   "last": "就算超越了成千上万的时间跨度，就算相遇的事实也被抛在了遥远的未来，只有这个名字不"
+  },
+  {
+   "scene": 180,
+   "entry": "IFM03_CPHp_2.Lus",
+   "recs": 5,
+   "chars": 64,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "——切那。",
+   "last": "你口中之人的名字是——Setsuna，对吧？"
+  },
+  {
+   "scene": 181,
+   "entry": "pmt03_jwoW_3.sbZ",
+   "recs": 4,
+   "chars": 82,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "辛苦的时候，困难的时候，在年幼孩子脑海中浮现的一定是母亲的面庞。",
+   "last": "你口中的人的名字是——Setsuna，对吧？"
+  },
+  {
+   "scene": 182,
+   "entry": "gdk03_anfN_WiS.hQO",
+   "recs": 4,
+   "chars": 88,
+   "speakers": [
+    [
+     "凛音",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「然后，那个男孩子笑着回答我——我是切那。」",
+   "last": "是的，那名自称是切那的少年的真面目是——"
+  },
+  {
+   "scene": 183,
+   "entry": "GDK03_ANFm_1.Jsq",
+   "recs": 8,
+   "chars": 120,
+   "speakers": [
+    [
+     "切那",
+     1
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "——是我。",
+   "last": "对了……，——御原家的长子。"
+  },
+  {
+   "scene": 184,
+   "entry": "YVc03_SfXE_2.bKI",
+   "recs": 6,
+   "chars": 135,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "那是，出自这个岛的传说中人物的名字。",
+   "last": "从年龄来讲，应该考虑是御原典正的儿子吧。"
+  },
+  {
+   "scene": 185,
+   "entry": "ByF03_vIAh_3.Enl",
+   "recs": 3,
+   "chars": 50,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "这只是我的推测。",
+   "last": "——御原切那就是，作为御原家的长子出生在这个世界上的人。"
+  },
+  {
+   "scene": 186,
+   "entry": "EBI03_yLDk_uGq.Fom",
+   "recs": 19,
+   "chars": 440,
+   "speakers": [
+    [
+     "凛音",
+     9
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "可是他不仅仅继承了御原家的血脉而且还继承了煤纹病，只能远离世人的眼光。",
+   "last": "凛音其实是——"
+  },
+  {
+   "scene": 187,
+   "entry": "ebi03_YldJ_1.hQO",
+   "recs": 6,
+   "chars": 112,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "煤纹病是由于X染色体导致的遗传病。",
+   "last": "那也就是说明——凛音并不是御原家的女儿。"
+  },
+  {
+   "scene": 188,
+   "entry": "rov03_lyqW_2.udb",
+   "recs": 4,
+   "chars": 98,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "女儿会从父亲和母亲双方各继承一条X染色体。",
+   "last": "——所以没有煤纹病的凛音，不会是御原家的女儿。"
+  },
+  {
+   "scene": 189,
+   "entry": "bYf03_ViaG_3.eNL",
+   "recs": 7,
+   "chars": 162,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "……没有父母？",
+   "last": "——所以没有煤纹病的凛音，不会是御原家的女儿。"
+  },
+  {
+   "scene": 190,
+   "entry": "jgn03_dqiO_ZlV.kTR",
+   "recs": 75,
+   "chars": 1296,
+   "speakers": [
+    [
+     "凛音",
+     21
+    ],
+    [
+     "切那",
+     15
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「……仿佛整个世界都在欺骗我……」",
+   "last": "——我们两个人的，异想天开的冒险故事——"
+  },
+  {
+   "scene": 191,
+   "entry": "mjq03_gtlQ_coY.nWU",
+   "recs": 170,
+   "chars": 3076,
+   "speakers": [
+    [
+     "切那",
+     42
+    ],
+    [
+     "凛音",
+     34
+    ],
+    [
+     "纱罗",
+     20
+    ],
+    [
+     "夏莲",
+     19
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「一定，会让凛音幸福。」",
+   "last": "「——时间旅行者啊。」"
+  },
+  {
+   "scene": 192,
+   "entry": "GDK04.Qzx",
+   "recs": 84,
+   "chars": 1425,
+   "speakers": [
+    [
+     "玖音",
+     26
+    ],
+    [
+     "切那",
+     20
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "闭上眼，回顾到现在为止所走过的长长的旅途。",
+   "last": "……但是，真的是这样吗？"
+  },
+  {
+   "scene": 193,
+   "entry": "QNU04C.ZIG",
+   "recs": 348,
+   "chars": 5863,
+   "speakers": [
+    [
+     "Rinne",
+     43
+    ],
+    [
+     "切那",
+     40
+    ],
+    [
+     "玖音",
+     34
+    ],
+    [
+     "凛音",
+     28
+    ]
+   ],
+   "latin_share": 0.34,
+   "first": "那样闷热的天气不知不觉间已经消失，只穿短袖会觉得有些寒冷。",
+   "last": "——因为这是，我们的梦想——"
+  },
+  {
+   "scene": 194,
+   "entry": "PMT04A.YHF",
+   "recs": 529,
+   "chars": 9618,
+   "speakers": [
+    [
+     "切那",
+     96
+    ],
+    [
+     "桃香",
+     63
+    ],
+    [
+     "凛音",
+     47
+    ],
+    [
+     "夏莲",
+     25
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "「——哦，天气很晴朗嘛，昨天的暴风雨就像不存在了一样。」",
+   "last": "——我和你的，真正的故事——"
+  },
+  {
+   "scene": 195,
+   "entry": "YVc04_SfXH_1.bKI",
+   "recs": 1,
+   "chars": 14,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "是啊，否则是不会那么相似的。",
+   "last": "是啊，否则是不会那么相似的。"
+  },
+  {
+   "scene": 196,
+   "entry": "DAH04_xKCl_1.Gpn",
+   "recs": 1,
+   "chars": 19,
+   "speakers": [],
+   "latin_share": 0.0,
+   "first": "是啊，正因为如此，玖音的觉悟是必要的。",
+   "last": "是啊，正因为如此，玖音的觉悟是必要的。"
+  },
+  {
+   "scene": 197,
+   "entry": "bYf04_ViaI_1.eNL",
+   "recs": 636,
+   "chars": 13506,
+   "speakers": [
+    [
+     "万里爱",
+     155
+    ],
+    [
+     "桃香",
+     129
+    ],
+    [
+     "切那",
+     77
+    ],
+    [
+     "船长",
+     6
+    ]
+   ],
+   "latin_share": 0.0,
+   "first": "是啊，说不定我一直——",
+   "last": "所以你也不要再逃避了，等待着吧，Rinne——"
+  },
+  {
+   "scene": 198,
+   "entry": "JWQ01.XGE",
+   "recs": 331,
+   "chars": 5226,
+   "speakers": [
+    [
+     "女孩",
+     43
+    ],
+    [
+     "Rinne",
+     35
+    ],
+    [
+     "涅槃",
+     11
+    ],
+    [
+     "老人",
+     6
+    ]
+   ],
+   "latin_share": 0.34,
+   "first": "…………梦。",
+   "last": "这就是，我新旅途的开端——"
+  },
+  {
+   "scene": 199,
+   "entry": "JWQ01z.WFD",
+   "recs": 603,
+   "chars": 10691,
+   "speakers": [
+    [
+     "Rinne",
+     134
+    ],
+    [
+     "Setsuna",
+     72
+    ],
+    [
+     "Sarah",
+     43
+    ],
+    [
+     "女性",
+     22
+    ]
+   ],
+   "latin_share": 0.84,
+   "first": "「啊，小心那里，毕竟年代已经很久远了。」",
+   "last": "多么让人喜欢的女孩子啊……特别是她的胸部。"
+  },
+  {
+   "scene": 200,
+   "entry": "DQK01s.Qzx",
+   "recs": 591,
+   "chars": 10027,
+   "speakers": [
+    [
+     "Rinne",
+     120
+    ],
+    [
+     "Setsuna",
+     109
+    ],
+    [
+     "涅槃",
+     57
+    ],
+    [
+     "女孩",
+     27
+    ]
+   ],
+   "latin_share": 0.68,
+   "first": "「唔……」",
+   "last": "比如说，由那些唯有失去才会在意到的细小的事物——所编织交错着。"
+  },
+  {
+   "scene": 201,
+   "entry": "rEy01f.Enl",
+   "recs": 459,
+   "chars": 7695,
+   "speakers": [
+    [
+     "Rinne",
+     109
+    ],
+    [
+     "Setsuna",
+     87
+    ],
+    [
+     "头盖骨？",
+     2
+    ],
+    [
+     "声音",
+     1
+    ]
+   ],
+   "latin_share": 0.98,
+   "first": "……突然在半夜醒来。",
+   "last": "我感觉我已经明白了我必须要做的事是什么——"
+  },
+  {
+   "scene": 202,
+   "entry": "Vic02.jSQ",
+   "recs": 557,
+   "chars": 11031,
+   "speakers": [
+    [
+     "Setsuna",
+     125
+    ],
+    [
+     "Sarah",
+     125
+    ],
+    [
+     "Rinne",
+     44
+    ],
+    [
+     "男人",
+     8
+    ]
+   ],
+   "latin_share": 0.95,
+   "first": "有『薛定谔的猫』这一思考实验。",
+   "last": "「等等Sarah，胸不是没用的东西！不是没用的东西哦——！」"
+  },
+  {
+   "scene": 203,
+   "entry": "oBv02e.Bki",
+   "recs": 382,
+   "chars": 7863,
+   "speakers": [
+    [
+     "Sarah",
+     98
+    ],
+    [
+     "Setsuna",
+     70
+    ],
+    [
+     "男孩子",
+     6
+    ],
+    [
+     "小孩",
+     3
+    ]
+   ],
+   "latin_share": 0.94,
+   "first": "跟在Sarah的后面，在路上走了一会儿。",
+   "last": "哈哈哈……１亿元啊……啊哈哈哈哈哈哈哈哈哈哈……"
+  },
+  {
+   "scene": 204,
+   "entry": "jwq02Y.wfd",
+   "recs": 479,
+   "chars": 9096,
+   "speakers": [
+    [
+     "Setsuna",
+     104
+    ],
+    [
+     "Karen",
+     72
+    ],
+    [
+     "涅槃",
+     49
+    ],
+    [
+     "Rinne",
+     32
+    ]
+   ],
+   "latin_share": 0.75,
+   "first": "乗乗栺侾侽暘屻丅",
+   "last": "「不要担心，肯定会帮你找到的。」"
+  },
+  {
+   "scene": 205,
+   "entry": "IVP02w.VEC",
+   "recs": 558,
+   "chars": 9501,
+   "speakers": [
+    [
+     "Rinne",
+     157
+    ],
+    [
+     "Setsuna",
+     115
+    ],
+    [
+     "——",
+     9
+    ]
+   ],
+   "latin_share": 0.97,
+   "first": "悈拰丅",
+   "last": "————Rinne/凛音。"
+  },
+  {
+   "scene": 206,
+   "entry": "kxr03.yhf",
+   "recs": 448,
+   "chars": 8285,
+   "speakers": [
+    [
+     "Setsuna",
+     90
+    ],
+    [
+     "Sarah",
+     75
+    ],
+    [
+     "Rinne",
+     34
+    ],
+    [
+     "声音",
+     4
+    ]
+   ],
+   "latin_share": 0.98,
+   "first": "曾经听说过『阿卡西记录』。",
+   "last": "……什么的。"
+  },
+  {
+   "scene": 207,
+   "entry": "Ylf03O.lUS",
+   "recs": 557,
+   "chars": 9766,
+   "speakers": [
+    [
+     "Karen",
+     165
+    ],
+    [
+     "Setsuna",
+     114
+    ],
+    [
+     "Sarah",
+     26
+    ],
+    [
+     "女孩",
+     3
+    ]
+   ],
+   "latin_share": 0.97,
+   "first": "在如同迷宫一般的废墟之中，在之前的那个广场上，我和Sarah给孩子们分配着三明治",
+   "last": "——对这个世界什么也做不了的我。"
+  },
+  {
+   "scene": 208,
+   "entry": "Tga03I.gPN",
+   "recs": 443,
+   "chars": 7461,
+   "speakers": [
+    [
+     "Setsuna",
+     92
+    ],
+    [
+     "Rinne",
+     78
+    ],
+    [
+     "Sarah",
+     25
+    ],
+    [
+     "男人",
+     21
+    ]
+   ],
+   "latin_share": 0.9,
+   "first": "把我们往上送的电梯的速度，感觉特别慢。",
+   "last": "「休息结束！重新开始找东西。」"
+  },
+  {
+   "scene": 209,
+   "entry": "cpj03Q.pYW",
+   "recs": 620,
+   "chars": 11381,
+   "speakers": [
+    [
+     "Setsuna",
+     151
+    ],
+    [
+     "Rinne",
+     128
+    ],
+    [
+     "Karen",
+     93
+    ],
+    [
+     "二人",
+     2
+    ]
+   ],
+   "latin_share": 0.99,
+   "first": "「嗯，这里是这样接上，然后这个放在这里——」",
+   "last": "这次，一定不能再————"
+  },
+  {
+   "scene": 210,
+   "entry": "qDx03d.Dmk",
+   "recs": 168,
+   "chars": 2736,
+   "speakers": [
+    [
+     "Setsuna",
+     49
+    ],
+    [
+     "Rinne",
+     42
+    ],
+    [
+     "——",
+     2
+    ]
+   ],
+   "latin_share": 0.98,
+   "first": "钻进铺在地板上的毛毯里，深深地叹了口气。",
+   "last": "就像穿着白色的靴子在海边和波浪嬉戏玩耍一样——"
+  },
+  {
+   "scene": 211,
+   "entry": "wJD04.Ktr",
+   "recs": 401,
+   "chars": 8286,
+   "speakers": [
+    [
+     "Setsuna",
+     75
+    ],
+    [
+     "Sarah",
+     57
+    ],
+    [
+     "Rinne",
+     38
+    ],
+    [
+     "涅槃",
+     9
+    ]
+   ],
+   "latin_share": 0.95,
+   "first": "有一种被称为『超光速粒子』的粒子。",
+   "last": "「——可以再当一段时间的Setsuna吗？」"
+  },
+  {
+   "scene": 212,
+   "entry": "KXR04A.XGE",
+   "recs": 674,
+   "chars": 13035,
+   "speakers": [
+    [
+     "Sarah",
+     201
+    ],
+    [
+     "Setsuna",
+     134
+    ],
+    [
+     "涅槃",
+     45
+    ],
+    [
+     "女性",
+     15
+    ]
+   ],
+   "latin_share": 0.84,
+   "first": "乗乗柍壒丅",
+   "last": "不伤害任何人，不让任何人悲伤——我要成为那样的男人。"
+  },
+  {
+   "scene": 213,
+   "entry": "qDx04f.Dmk",
+   "recs": 485,
+   "chars": 8741,
+   "speakers": [
+    [
+     "Setsuna",
+     110
+    ],
+    [
+     "Rinne",
+     77
+    ],
+    [
+     "Karen",
+     54
+    ],
+    [
+     "声音",
+     1
+    ]
+   ],
+   "latin_share": 1.0,
+   "first": "「——Setsuna！！」",
+   "last": "呐，是这样的吧——"
+  },
+  {
+   "scene": 214,
+   "entry": "LYS05.ZIG",
+   "recs": 661,
+   "chars": 12659,
+   "speakers": [
+    [
+     "Setsuna",
+     105
+    ],
+    [
+     "Rinne",
+     84
+    ],
+    [
+     "Sarah",
+     60
+    ],
+    [
+     "Karen",
+     52
+    ]
+   ],
+   "latin_share": 0.93,
+   "first": "社会上，经常会陷入被称为『囚徒困境』的这种现象。",
+   "last": "……很明显，是以没有名环的人为目标的警戒网。"
+  },
+  {
+   "scene": 215,
+   "entry": "DQK05t.Qzx",
+   "recs": 411,
+   "chars": 7391,
+   "speakers": [
+    [
+     "Rinne",
+     76
+    ],
+    [
+     "Karen",
+     65
+    ],
+    [
+     "Setsuna",
+     56
+    ],
+    [
+     "涅槃",
+     11
+    ]
+   ],
+   "latin_share": 0.94,
+   "first": "「Rinne，你先回家。」",
+   "last": "轻轻地摸了摸头，一瞬间，好像看到了Rinne落寞的样子……我如此感觉到。"
+  },
+  {
+   "scene": 216,
+   "entry": "rEy05g.Enl",
+   "recs": 652,
+   "chars": 11581,
+   "speakers": [
+    [
+     "Setsuna",
+     138
+    ],
+    [
+     "Sarah",
+     55
+    ],
+    [
+     "Karen",
+     41
+    ],
+    [
+     "Rinne",
+     40
+    ]
+   ],
+   "latin_share": 0.83,
+   "first": "乗乗杺彈乗乗丅",
+   "last": "太阳什么全部毁灭，这个相求，永远笼罩在黑夜的帷幕下就好了——"
+  },
+  {
+   "scene": 217,
+   "entry": "xKE06.Lus",
+   "recs": 608,
+   "chars": 10113,
+   "speakers": [
+    [
+     "Setsuna",
+     124
+    ],
+    [
+     "Rinne",
+     110
+    ],
+    [
+     "Karen",
+     25
+    ],
+    [
+     "卫兵",
+     23
+    ]
+   ],
+   "latin_share": 0.85,
+   "first": "那么，差不多该开始介绍一下这句话了。",
+   "last": "「……不要以为会原谅你，绝对……」"
+  },
+  {
+   "scene": 218,
+   "entry": "ERL06u.RAy",
+   "recs": 271,
+   "chars": 4379,
+   "speakers": [
+    [
+     "Setsuna",
+     62
+    ],
+    [
+     "涅槃",
+     57
+    ],
+    [
+     "？",
+     1
+    ]
+   ],
+   "latin_share": 0.52,
+   "first": "「……涅槃，来，抓着我。」",
+   "last": "——没有相信她的话呢——"
+  },
+  {
+   "scene": 219,
+   "entry": "vIC06k.Irp",
+   "recs": 425,
+   "chars": 6873,
+   "speakers": [
+    [
+     "Rinne",
+     137
+    ],
+    [
+     "Setsuna",
+     108
+    ],
+    [
+     "？",
+     5
+    ]
+   ],
+   "latin_share": 0.98,
+   "first": "「——那个那个，这里和这边连起来……」",
+   "last": "——而是一直寻找着的，SAM-505型电池。"
+  },
+  {
+   "scene": 220,
+   "entry": "ERL06s.RAy",
+   "recs": 557,
+   "chars": 9011,
+   "speakers": [
+    [
+     "Rinne",
+     153
+    ],
+    [
+     "Setsuna",
+     114
+    ]
+   ],
+   "latin_share": 1.0,
+   "first": "「呜啊……噢噢，还真是早啊Rinne。」",
+   "last": "去往，那个夏天——————"
+  }
+ ],
+ "conservation": {
+  "body_records": 43457,
+  "body_chars": 742866,
+  "tree_body_records": 43457,
+  "tree_body_chars": 742866,
+  "char_diff": 0,
+  "multiset_equal": true,
+  "arc_order_preserved": true,
+  "duplicate_body_lines": 2650
+ }
+}

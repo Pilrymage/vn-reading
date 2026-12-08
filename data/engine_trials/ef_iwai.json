@@ -1,0 +1,30 @@
+{
+ "slug": "ef_iwai",
+ "engine": "iw2 (07th Expansion / Ryukishi07, Steam worldwide) + minori PAZ (Musica)",
+ "titles": [
+  {
+   "root": "037-Iwaihime",
+   "status": "ok",
+   "source": "data/l/2.m (LZSS 749,413 B -> 1,409,984 B); 0.m/1.m/3.m 为同剧本的日/英/繁三语版本",
+   "codec": "utf-8",
+   "records": 20650,
+   "chars": 436401,
+   "chinese": true,
+   "notes": "Steam 全球版（AppID 1372300，ds.ini Language=schinese）。data/l/0..3.m 是同一剧本的四种语言版本：0.m=日文(Shift-JIS)、1.m=英文、2.m=简体中文(UTF-8)、3.m=繁体中文(UTF-8)，各文件 4 块、每块约 10,240 行，四语行数一致（19,336±）。抽 2.m 简体：20,650 段 / 436,401 字 / 汉字占比 93%，已过 ci_text 无硬错误。章节标题在文本内（咒姬/幻姬/歌姬/痕姬/祝姬/结姬），已落成 part。",
+   "obstacle": ""
+  },
+  {
+   "root": "085-Ef A Fairy Tale of the Two",
+   "status": "failed",
+   "source": "天使的日曜日(精简版)（高质量）/scr_sc.paz (1,133,532 B)；bgm.paz / se.paz / st_sc.paz / sys_sc.paz 同样卡在同一层",
+   "codec": "",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "本作是 ef 的 FD「天使の日曜日」，汉化来自 galstars.音羽教会（effd_cn.txt 明载）。格式与 eden*/Trinoline 完全同构，代码路径已在 eden* 上验证；唯一缺口是 ef_fd 自己的 32 字节 PAZ 索引密钥。",
+   "obstacle": "缺 ef_fd 的 32 字节 PAZ 索引密钥（index_key），且唯一可能的载体 ef_fd_cn.exe 被 minori 自家 Amano 壳加密。本轮把上一轮的三处判断修正了，证据如下。\n\n[1] 头部此前被误判为「tag 高熵、toc_len=0x2C8」。实测：raw 0x00..0x24 = cf cc f5 cc ce aa*27 32 ab aa aa，按 simple_key=0xAA 整体异或后 = \"ef_fd\" + 27 个 0x00 + toc_len 0x198(408)。cf^AA=0x65 'e'、cc^AA='f'、f5^AA='_'、ce^AA='d'，5 字节全中（1/2^40 的巧合概率），故 tag 就是 \"ef_fd\"，不是随机 project id。simple_key 规则同 eden*：simple_key = (raw_u32@0x20 >> 24) & 0xFF = 0xAA；eden 的 raw 高字节为 0 所以看上去「没有异或」。0x24+408=0x1BC << 1,133,532，sizeof(PAZHDR)=0x24 吻合。\n\n[2] 穷举代码先自证再用于 ef：同一份 Blowfish+解析代码在 086-Eden 的 eden/scr_cn.paz 上解出 entry_count=22 与 'A001.sc'…，在 bg.paz(4126)/bgm.paz(38)/sys.paz(477)/voice.paz(5056) 上全部命中，说明块字节序、半块交换、tag/simple_key 处理都正确。\n\n[3] 用 [2] 的代码对 ef_fd 重扫：tools/engine_paz_tables.py 的 12 个 title × 8 前缀 × {toc_key,dat_key} = 217 个候选 × 4 种密钥变形（原样/反转/u32 反转/u32 同序）× 2 种块序 ≈ 1,736 次解密，entry_count 全部落在 1..0x8000 之外，零命中。5 个 paz（scr_sc 408 / bgm 2400 / se 2824 / st_sc 1232 / sys_sc 24200，toc_len 全为 8 的倍数、全部 tag=\"ef_fd\"）同样零命中。注意 bgm.paz / se.paz 没有 _sc 后缀，是 minori 原始未改包，它们也解不开 —— 所以这不是汉化组重打包引入的问题，是本作密钥从未公开。\n\n[4] 密钥不在任何随包文件的明文里：用 C 写的扫描器（tools/engine_paz_ef_scan.c，Blowfish 全实现）把 ef_fd_cn.exe(663,040) / effd_sc.dll(11,776) / ucidec.dll(331,776) / ucadec.dll(185,344) / ef_fd.chm(1,112,070) 的**每一个字节偏移**上的 32 字节窗口（×3 种密钥变形）当候选密钥试解 TOC，共约 6.9M 次，零命中。判据是 entry_count∈1..0x8000 且第 4 字节起为 [a-z0-9_.-]+ 的 NUL 结尾文件名。\n\n[5] 根因：ef_fd_cn.exe 被 minori 自家的 **Amano** 保护壳加壳 —— PE 只有 3 个段：'.Amano 1'(va 0x1000, rsz 418,816, 熵 8.000)、'.Amano 2'(rsz 4,096, 熵 5.586)、'.Amano'(rsz 239,616, 熵 4.337)；全文件无 'ef_fd'、无 '.paz'、无 Blowfish P-array 常量(88 6a 3f 24)、无 S-box 常量。引擎的密钥表在加密段内，静态读不出；effd_sc.dll 是 galstars 的汉化支持模块（字符串 \"Software\\\\minori\\\\ef_fd\" / \"SerialCode\" / UCI 解码），全文不含 \".paz\"，不参与 PAZ 解密，故它也不是钥匙载体。\n\n[6] 无明文旁路：scr_sc.paz 整体 XOR 0xAA 后熵 8.000，1.13 MB 内仅 33 段 ≥10 字节可打印串且都是噪音（'A0Q/D\"s9Dc' 之类），不存在未加密的 .sc 脚本可绕过索引。\n\n结论：ef_fd 的 PAZ 索引密钥只能靠脱 Amano 壳（或拿到别人已脱壳的 ef_fd.exe / 公开的 32 字节 hex）才能取得；拿到后直接 python tools/extract_paz.py 085-... 即可出书，格式与代码已在 eden*/Trinoline 上验证。上一轮记录里「195×4×2=1560 次零命中」的结论方向正确，但 toc_len 与 tag 的判断有误，本轮已更正。"
+  }
+ ],
+ "format_notes": "【037 iw2】1) data/l/N.m = u32 解压长度 + LZSS 位流；LZSS 参数：标志寄存器 LSB 优先、bit==1 为字面量、回溯索引 = b0 | ((b1 & 0xF0) << 4)（12 位绝对环形下标）、长度 = (b1 & 0x0F) + 3、环 0x1000、写指针从 0xFEE 起。参数是用「干净日文串条数」当目标函数在 80 组组合里选出来的：正确组 19,967 条/545,313 字，次优 857 条/30,978 字。\n2) 解压后 = 头部 [N×16 字节：u32 块偏移 + 12 个 0] + N 块；块 = u32 表字节数 + u32 块内绝对偏移表（表正好占 u32 表字节数 这么多，池从表尾开始）+ NUL 结尾字符串池。0.m/1.m/2.m/3.m 分别是 日/英/简/繁，行数一致，用来做平行校验。\n3) 说话人：块 0 开头有 91 条连续的 【人名】= 名字表（不是行内标记）；块 1 里出现的 【人名】才是行内说话人标记，立刻作用于后一行。其余台词无归属（引擎用操作码设说话人，池里查不到），按 narration/text 落盘。\n4) 坑：网上流传的 YuriSizuku iwaihime_sn.c 就是这套算法，但若把「4 字节长度前缀」当成位流起点（我第一版就这样），长度仍能对上、结构全错——长度匹配不能当作解码正确的判据，要用文本干净度打分。\n5) GARbro 无此引擎支持（morkt/GARbro 树 1,795 个文件，iwai/Mware/iwaihime 零命中），'Mware' 是误记。\n【085 PAZ】6) minori PAZ 头 0x24：tag[32] + u32 toc_len，整个文件异或 simple_key = (raw_u32@0x20 >> 24) & 0xFF；TOC 用 index_key 做 Blowfish-ECB，数据用 data_key。eden 的 raw 高字节为 0，所以看起来「没异或」，容易被误判成「无 simple_key」。\n7) 判断密钥是否命中：解出的第一个 u32 是 entry_count，紧跟 NUL 结尾的小写文件名；只判 entry_count 落在区间里会有假阳性。\n8) ef_fd 的 exe 是 Amano 壳（段名 .Amano/.Amano 1/.Amano 2），随包的 dll 都不含 PAZ 代码，密钥只能脱壳取。",
+ "blocked": "085-Ef 仅缺 ef_fd 的 32 字节 PAZ 索引密钥；密钥在 Amano 加壳的 ef_fd_cn.exe 加密段内，6.9M 次窗口穷举 + 217 个公开候选密钥全部零命中。037-Iwaihime 已出书（20,650 段 / 436,401 字 / 简体中文）。"
+}

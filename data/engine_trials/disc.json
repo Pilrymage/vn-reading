@@ -1,0 +1,31 @@
+{
+  "slug": "disc",
+  "engine": "propeller / ShiinaRio  (WARC 1.7 资源包 + MPK 资源包)",
+  "titles": [
+    {
+      "root": "076-Pygmalion of Overlapping Shadows",
+      "status": "ok",
+      "source": "Scenario.mpk -> 115 个 Scenario\\*.msc (取 90 个有正文的)",
+      "codec": "shift_jis",
+      "records": 17654,
+      "chars": 527508,
+      "chinese": false,
+      "notes": "MPK 容器已完全解开：头部 u32=表偏移、u32=条目数，名字表在文件尾，40 字节/条（char[32] 名 + u32 偏移 + u32 大小，全部逐字节 XOR 0x58）。载荷本身不加密（BMP/OggS 明文）。.msc 为字节码，字符串=u32 长度+Shift-JIS，对白由 05 00 00 操作码标记；_r/_n 为换行，[,*N,,] 为排版标签，<汉字,注音> 为 ruby。本书语料为日文原版。",
+      "obstacle": ""
+    },
+    {
+      "root": "061-Ayakashibito",
+      "status": "failed",
+      "source": "Future-h\\AYAL_*.WAR (17 个 WARC 1.7 容器)",
+      "codec": "",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "上一轮把它标成 disc-image 是误判：包里 3.49 GiB 的 AYA.ISO 只是安装盘，用原始 ISO9660 扫描（PVD @0x8000，volume size 1831965）读出根目录，里面就是同一批 AYAL_*.WAR + DirectX CAB，没有任何额外明文脚本，所以镜像这条线可以永久排除。真正的墙是 ShiinaRio WARC 1.7 的按作品加密。",
+      "obstacle": "容器结构已确认且与 GARbro ArcFormats/ShiinaRio/ArcWARC.cs 一致：index_offset = 0xF182AD82 ^ u32@8，17 个 WAR 全部落在文件内（AYAL_T0: 0xF182AD82^0xF18274F5=0x0000D977=55671，文件 55804，尾部 133 字节；AYAL_V0 尾部 60065 字节），version>=170 时该区间解密后 +8 处应为 0x78（zlib）。但解密需要按作品的 CryptKey / HelperKey / ShiinaImage 三张表，定位不到：AYAL_T0.WAR 尾部 133 字节全无结构，示例 0xd977: be 1e 03 28 de d6 6b 80 2c fb 73 d5 ...（熵 7.96-8.00，无明文文件名、无 ASCII 可读串、IOC 无重复周期，排除单字节 XOR/换行密钥）。WarcEncryption.cs 的 Decrypt() 只用 CryptKey[n]^CryptKey[x] 加 RotByteR(1) 和 NextRand()=1566083941*Rand+1 的 LCG 流，x 由 acos/sqrt 的 token 决定，即整个方案的种子全在 CryptKey 表里；该表不在游戏目录内，GARbro 也是把它放在数据资源里按标题手动选（其 supported.html 的 ShiinaRio 清单里没有本作）。Ayakasi.exe 只给出间接线索：0x07875c 有字面量 'WARC 1.7'，紧邻 'Crypt Type Yoshikun - Copyright(C) 2000 Y.Yamada/STUDIO'、'sequencer'、'cdaudio'，另有 .riox 段与 'Script Error.(SetVar)' VM 字符串，说明引擎侧带解密例程，要拿到表必须反汇编 exe（本轮 45 分钟内没做到）。附带结论：本作发行包里没有汉化补丁，即使解开也只能是生肉。",
+      "next_step": "用 Ghidra 载入 Ayakasi.exe，从 'WARC 1.7' 引用点往上找调用方，抓 CryptKey/ShiinaImage 的静态表（.data rsize=176128、.riox rsize=4096 是候选），再照 WarcEncryption.cs 的 Decoder.DecryptIndex/Decrypt 移植到 Python。"
+    }
+  ],
+  "format_notes": "1) MPK(propeller/ShiinaRio 同名不同物)：u32 表偏移 + u32 条目数 + 载荷，表在文件尾，40 字节/条 = name[32]+u32 off+u32 size，整体 XOR 0x58；EOF 必须等于 表偏移+条目数*40，可直接当校验。\n2) .msc 是编译字节码，不是文本文件；字符串一律 u32 长度前缀 + Shift-JIS 原始字节，只有前面 3 字节为 05 00 00 的才是显示文本，其余是资源名(bg\\/v\\/se\\/im\\/ef\\)与标签。\n3) .msc 里的 [,*5,,] 是排版标签、<漢字,よみ> 是 ruby、_r/_n 是硬换行，三者必须清掉否则算引擎残留。\n4) WARC 1.7 是另一种东西（ShiinaRio 的资源包），magic 后第 7 字节是版本号-0x30；索引在文件尾并 zlib 压缩，索引与正文都用按作品 CryptKey 加密，没有表就只能读头。\n5) 认引擎别只看最大文件：061 的最大文件是安装盘 ISO，真正的游戏在 Future-h\\ 已安装目录里。\n6) StarForce 的 protect.dll 是 UPX 壳（UPX0/UPX1 段），汉化补丁 Agreement_chs.exe 的 10.3 MiB overlay 熵 8.000 是加密载荷，两种情况都别指望直接 grep 到中文。",
+  "blocked": "061-Ayakashibito：ShiinaRio WARC 1.7 的按作品 CryptKey/HelperKey/ShiinaImage 表无法在不反汇编 Ayakasi.exe 的前提下取得，故未产出记录（未伪造空壳）。"
+}

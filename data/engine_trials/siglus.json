@@ -1,0 +1,30 @@
+{
+  "slug": "siglus",
+  "engine": "SiglusEngine (Key) - Scene container",
+  "titles": [
+    {
+      "root": "087-Angel Beats! First Beat",
+      "status": "ok",
+      "source": "Angel Beats! -1st beat- v1.03/Scene.chs",
+      "codec": "utf-16le",
+      "records": 33387,
+      "chars": 540463,
+      "chinese": true,
+      "notes": "183 个场景全部解压校验通过；139 个场景含正文，50 part + 139 section。ci_text 087 -> 33,576 段 / 542,326 字，中 90% / 日 0% / 符号 9%，无硬错误。说话人：CD_NAME 必须按执行序配对（编译器常在 NAME 后紧跟 0x10 GOTO 跳到共享消息块，线性扫描会把 NAME/TEXT 拆段），跟随 GOTO 到 label_list 目标后 NAME->TEXT 指令间距稳定为 7，按窗口<=16 配对；未配对的对白行按 \\name 语义继承上次名字，但继承连续上限 3 条、旁白即重置（宁可少标不误标）。结果 speech=20,030，named=16,358（81.7%），45 个名字。残余：脚本里另有大量「名字标志注册」用的 NAME 成簇出现（实测长度>=2 的 NAME 连续簇 13,468 个，长度 9 的最多 2,315 个），簇尾有时会与首条消息配对，导致日向 7,085 条偏高；把多 NAME 簇整段丢弃后只剩 1,005 个孤立 NAME，覆盖率会崩，故保留窗口规则。",
+      "obstacle": ""
+    },
+    {
+      "root": "091-Summer Pockets",
+      "status": "failed",
+      "source": "Summer Pockets/SceneZH.pck",
+      "codec": "utf-16le",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "元表已完全解开：element = cc cf 57 c8 6b 92 14 90 93 2d b7 16 88 57 15 30，363/363 个场景全部解出合法 S_tnm_scn_header。解法：先用 arc_size==索引 size 定出前 4 字节；再用「整条数据流按 j%16 分余数取 masked 众数」得到 16 字节初值（1093 万采样，前 4 字节与精确值完全一致，自校验成立）；最后按「解出的前缀越长越好、且 header[0]==132 的场次数最多」做逐字节爬山，两轮收敛。容器与字符串池均已解通（codec=xor，28807 递增键）。",
+      "obstacle": "SceneZH.pck 里没有剧本正文。证据：1) 剧情场景（10_プロローグ0725 等）的字符串池 985~3578 条，全是说话人名、SE 名与 ___sp_text_<id> 标记，最长正文级字符串只有 91 条且均为 SE 资源名；2) 解压后整段按 UTF-16LE 扫 CJK 连续串，scene1/scene100/scene277 分别只有 61/52/439 段，且全是代码字节误读的乱码（如 妲妲妞妔妞妲妏妆）；3) SceneZH.pck 与 SceneEN.pck 仅差 26,798 字节（363 场景中只有 17 个场景块不同，全部是 __sys_* / 90_島キングシステムテキスト / ___for_summerpockets_language 这类 UI 场景；剧情场景字符串逐一比对差异 0 条）；4) CD_TEXT(0x31) 在 292KB 剧情代码里只有 40 次随机命中，消息走 ___sp_text_<id> 间接寻址。即正文存放在本安装缺失的外部文本库，Scene 包只有逻辑与标记。"
+    }
+  ],
+  "format_notes": "1) Scene.pck / Scene.chs / SceneZH.pck 的头部是 S_tnm_pack_scn_header（23 个 i32，header[0]==92），不是记录表；早期探针看到的「tag 三连」只是 inc_prop/inc_cmd/scn_name 三组 (ofs,cnt) 对。字段 17..20 = scn_data_index_list_ofs / _cnt / scn_data_list_ofs / _cnt，21 = scn_data_exe_angou_mod，22 = original_source_header_size。\n2) 所有 *_index_list 是 8 字节 (i32 char_offset, i32 char_size)，字符串池 UTF-16LE、以「字符」计数，byte = base + offset*2。场景名表（scn_name_*）与 prop/cmd 名表都不加密，可直接读。\n3) 场景块 = chunk XOR(SCENE_KEY[256]) XOR(每作 16 字节 angou 元表)，之后是 Siglus LZSS：[u32 arc_size][u32 org_size] + 每 ≤8 个 token 一个标志字节，bit1=字面量(1B)，bit0=16 位 token（offset=tok>>4，len=(tok&0xF)+2）。arc_size 含 8 字节头，且对所有场景恒等于索引里的 size —— 这就是定出元表前 4 字节的把手（element[0:4]=masked[0:4]^arc_size）。\n4) 元表其余字节可用「逐源位置多数表决」恢复：场景头大量 0 字节，plaintext=0 处 masked[j] 即 element[j%16]；同一余数跨多个位置互相印证（AB 每个字节有 8-12 票）。剩下 element[4]（org 低字节）与 element[8]（LZSS 标志字节）用 256x256 穷举、以 header_size==132 且 str_index_cnt==str_cnt 为判据定值。Angel Beats 元表 = dd e0 2e f6 de 30 ef 64 07 8b 19 a8 4e d3 bb 14。\n5) 解压后的场景是 S_tnm_scn_header（33 个 i32，header[0]==132）：scn_ofs/scn_size 指字节码，str_index_list_ofs 通常就是 132，str_list_ofs 指 UTF-16LE 池，str_cnt==str_index_cnt。字符串按逻辑序号 XOR (28807*i)&0xFFFF。\n6) 字节码：0x02 PUSH(f32 form, f32 value) 且 form==20 表示字符串索引；0x31 TEXT(i32 read_flag) 弹出一条正文；0x32 NAME 弹出说话人；0x30 COMMAND(arg_list_id, argforms, named_cnt, named ids, ret form)。线性反汇编会被内联数据打断，须用 label_list / z_label_list 的偏移做重新同步（本包 183 场景全部解通）。\n7) Gameexe.dat/Gameexe*.dat = [i32 ver][i32 exe_angou_mode] + XOR(GAMEEXE_KEY[256]) + 同一 16 字节元表 + LZSS；exe_angou_mode==0 时不含元表（087 的 gameexe.chs 即是），可用 GAMEEXE_KEY 单独解出。\n8) 权威实现参考：github.com/xmoezzz/siglus_rs（crates/siglus_assets/src/{scene_pck,lzss,keys}.rs、crates/siglus_ss_decompiler/src/{scene,disasm,emit,constants}.rs、crates/siglus_key_recovery/src/lib.rs）。GARbro / VNTextPatch 均不支持此容器。",
+  "blocked": "091-Summer Pockets：元表已解开、容器 100% 可解（363/363），但剧本正文不在 SceneZH.pck 内（ZH/EN 剧情场景字符串完全一致，正文走 ___sp_text_<id> 外部文本库，本目录只有 Scene*.pck + Gameexe*.dat + exe，无该库）。故无正文产出，未产出空壳。"
+}

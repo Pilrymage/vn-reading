@@ -1,0 +1,2167 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""Generic directed-multigraph -> standard VN records compiler.
+
+Compiles a book loaded from `StoryGraphDB` into a flat list of `emit.py`
+records suitable for `emit.write_book()` and `make_epub.build()`.
+
+All branching logic is driven purely by graph topology and the book's
+declarative `config` (no title-specific hardcoding):
+  1. Parallel edges between the same (src, dst) list all choices/conditions
+     without duplicating the target node body.
+  2. Dead-end / Bad-End subgraphs (marked `is_dead_end=1`, `node_type='end_bad'`,
+     or unable to reach any non-bad terminal) are extracted into an appendix
+     with bidirectional jump links.
+  3. Reconverging bubbles are classified by character budget (`long_fork_chars`)
+     or explicit `long_forks` config:
+       - Short bubbles expand inline (with SequenceMatcher variant diffing for
+         highly similar 2-way branches).
+       - Long mid-story forks (Plan A) stay in-place as a dedicated TOC chapter
+         (`pagebreak` + `chapter_title`) with per-branch anchors and automatic
+         cross-links to/from downstream routes.
+  4. Irreversible divergence points split cleanly into `part`s with jump links.
+  5. Every reachable surviving node is emitted at most once (zero duplication).
+"""
+from __future__ import annotations
+
+import argparse
+import difflib
+import json
+import re
+import sys
+from collections import Counter, defaultdict, deque
+from pathlib import Path
+from typing import Any
+
+TOOLS_DIR = Path(__file__).resolve().parent
+if str(TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(TOOLS_DIR))
+
+import branch_judger  # noqa: E402
+import emit  # noqa: E402
+import make_epub  # noqa: E402
+from story_graph import DEFAULT_DB_PATH, StoryGraphDB  # noqa: E402
+
+
+def _format_edge_label(edge: dict[str, Any], default: str = "继续") -> str:
+    choice = (edge.get("choice_text") or "").strip()
+    cond = (edge.get("condition") or "").strip()
+    effects = edge.get("effects") or {}
+    eff_parts = []
+    if isinstance(effects, dict):
+        for k, v in effects.items():
+            eff_parts.append(f"{k}:{v}")
+    elif isinstance(effects, list):
+        eff_parts.extend(str(x) for x in effects)
+
+    if choice:
+        tags = []
+        if cond:
+            tags.append(f"条件: {cond}")
+        if eff_parts:
+            tags.append(f"效果: {', '.join(eff_parts)}")
+        return f"{choice}（{'；'.join(tags)}）" if tags else choice
+
+    if cond:
+        if eff_parts:
+            return f"{cond}（效果: {', '.join(eff_parts)}）"
+        return cond
+
+    if eff_parts:
+        return f"{default}（效果: {', '.join(eff_parts)}）"
+    return default
+
+
+def _format_edges_summary(edges: list[dict[str, Any]], default: str) -> str:
+    labels = [_format_edge_label(e, default=default) for e in edges]
+    seen: list[str] = []
+    for lb in labels:
+        if lb not in seen:
+            seen.append(lb)
+    return " / ".join(seen) if seen else default
+
+
+def _compute_reachability(
+    entry_node: str,
+    nodes: dict[str, dict[str, Any]],
+    out_edges: dict[str, list[dict[str, Any]]],
+    in_edges: dict[str, list[dict[str, Any]]],
+) -> tuple[set[str], set[str], set[str]]:
+    """Return (reachable, surviving_nodes, dead_end_nodes)."""
+    if not entry_node or entry_node not in nodes:
+        return set(), set(), set()
+
+    reachable: set[str] = set()
+    q = deque([entry_node])
+    while q:
+        u = q.popleft()
+        if u in reachable or u not in nodes:
+            continue
+        reachable.add(u)
+        for e in out_edges.get(u, []):
+            v = e["dst_node"]
+            if v in nodes and v not in reachable:
+                q.append(v)
+
+    good_terminals = {
+        n
+        for n in reachable
+        if nodes[n]["node_type"] in ("end_true", "end_good")
+        or (len(out_edges.get(n, [])) == 0 and nodes[n]["node_type"] != "end_bad")
+    }
+
+    if not good_terminals:
+        surviving = {n for n in reachable if nodes[n]["node_type"] != "end_bad"}
+    else:
+        surviving = set(good_terminals)
+        rq = deque(good_terminals)
+        while rq:
+            v = rq.popleft()
+            for e in in_edges.get(v, []):
+                if e.get("is_dead_end"):
+                    continue
+                u = e["src_node"]
+                if u in reachable and u not in surviving and nodes[u]["node_type"] != "end_bad":
+                    surviving.add(u)
+                    rq.append(u)
+
+    dead_ends = reachable - surviving
+    return reachable, surviving, dead_ends
+
+
+def _reachable_within(
+    start: str,
+    out_edges: dict[str, list[dict[str, Any]]],
+    allowed: set[str],
+    stop_nodes: set[str],
+) -> tuple[set[str], dict[str, int]]:
+    """BFS from `start` within `allowed`, stopping when hitting `stop_nodes`."""
+    dist: dict[str, int] = {}
+    if start not in allowed:
+        return set(), dist
+    q = deque([(start, 0)])
+    dist[start] = 0
+    while q:
+        u, d = q.popleft()
+        if u in stop_nodes and u != start:
+            continue
+        for e in out_edges.get(u, []):
+            if e.get("is_dead_end"):
+                continue
+            v = e["dst_node"]
+            if v in allowed and v not in dist:
+                dist[v] = d + 1
+                q.append((v, d + 1))
+    return set(dist.keys()), dist
+
+
+def _find_reconvergence(
+    branch_dsts: list[str],
+    out_edges: dict[str, list[dict[str, Any]]],
+    allowed: set[str],
+    stop_nodes: set[str],
+    already_emitted: set[str],
+) -> str | None:
+    """Find the earliest common descendant of all `branch_dsts`."""
+    reach_sets: list[set[str]] = []
+    dists: list[dict[str, int]] = []
+    for dst in branch_dsts:
+        rset, dmap = _reachable_within(dst, out_edges, allowed, stop_nodes)
+        reach_sets.append(rset)
+        dists.append(dmap)
+
+    if not reach_sets:
+        return None
+    common = set.intersection(*reach_sets)
+    common -= already_emitted
+    # A merge point cannot be inside stop_nodes unless it's a valid convergence target,
+    # Wait: if branches stop AT stop_nodes, a stop_node itself is not part of the bubble interior.
+    common -= stop_nodes
+    if not common:
+        return None
+
+    # Prefer true reconvergence points (post-dominators that cannot be bypassed
+    # by any branch to reach nodes strictly downstream of `m`).
+    true_merges: set[str] = set()
+    for m in common:
+        after_m, _ = _reachable_within(m, out_edges, allowed, stop_nodes)
+        after_m -= {m}
+        if not after_m:
+            true_merges.add(m)
+            continue
+        bypassed = False
+        allowed_wo = allowed - {m}
+        for dst in branch_dsts:
+            r_wo, _ = _reachable_within(dst, out_edges, allowed_wo, stop_nodes)
+            if r_wo & after_m:
+                bypassed = True
+                break
+        if not bypassed:
+            true_merges.add(m)
+
+    pool = true_merges if true_merges else common
+
+    # Prefer a pool node not reachable from any other pool node (earliest in topological order)
+    # Tie-break by minimum total BFS distance from branch entries.
+    candidates = sorted(
+        pool,
+        key=lambda m: (sum(d.get(m, 10**6) for d in dists), m),
+    )
+    for m in candidates:
+        # Check if any other pool node c can reach m without passing through m
+        is_earliest = True
+        for c in pool:
+            if c == m:
+                continue
+            r_c, _ = _reachable_within(c, out_edges, allowed, stop_nodes | {m})
+            if m in r_c:
+                is_earliest = False
+                break
+        if is_earliest:
+            return m
+    return candidates[0]
+
+
+def _collect_bubble_interior(
+    start: str,
+    merge_node: str | None,
+    out_edges: dict[str, list[dict[str, Any]]],
+    allowed: set[str],
+    stop_nodes: set[str],
+    already_emitted: set[str],
+) -> set[str]:
+    """Nodes reachable from `start` strictly before `merge_node` and `stop_nodes`."""
+    stops = set(stop_nodes)
+    if merge_node:
+        stops.add(merge_node)
+    if start in stops:
+        return set()
+    rset, _ = _reachable_within(start, out_edges, allowed, stops)
+    return {x for x in rset if x not in stops and x not in already_emitted}
+
+
+_TEXT_KINDS = {"speech", "narration", "choice", "text"}
+
+
+def _norm_text(txt: str) -> str:
+    return re.sub(r"\s+", " ", (txt or "").strip())
+
+
+def _char_bigrams(txt: str) -> set[str]:
+    if len(txt) < 2:
+        return {txt} if txt else set()
+    return {txt[i : i + 2] for i in range(len(txt) - 1)}
+
+
+def _bigram_jaccard(bg_a: set[str], bg_b: set[str]) -> float:
+    if not bg_a or not bg_b:
+        return 0.0
+    inter = len(bg_a & bg_b)
+    if not inter:
+        return 0.0
+    return inter / (len(bg_a) + len(bg_b) - inter)
+
+
+def _text_fuzzy_sim(ta: str, tb: str, bg_a: set[str] | None = None, bg_b: set[str] | None = None) -> float:
+    if not ta or not tb:
+        return 0.0
+    if ta == tb:
+        return 1.0
+    bga = bg_a if bg_a is not None else _char_bigrams(ta)
+    bgb = bg_b if bg_b is not None else _char_bigrams(tb)
+    jacc = _bigram_jaccard(bga, bgb)
+    # Fast reject for clearly unrelated strings of non-trivial length
+    if jacc < 0.15 and len(ta) > 6 and len(tb) > 6:
+        return jacc
+    seq = difflib.SequenceMatcher(None, ta, tb).ratio()
+    return max(jacc, seq)
+
+
+def _img_group_key(rec: dict[str, Any]) -> str:
+    return str(rec.get("group_id") or rec.get("asset_id") or rec.get("src") or "").strip()
+
+
+def _record_fuzzy_sim(
+    ra: dict[str, Any],
+    rb: dict[str, Any],
+    ta: str,
+    tb: str,
+    bga: set[str],
+    bgb: set[str],
+) -> float:
+    ka = ra.get("kind", "text")
+    kb = rb.get("kind", "text")
+    if ka == "image" or kb == "image":
+        if ka == "image" and kb == "image":
+            ga = _img_group_key(ra)
+            gb = _img_group_key(rb)
+            return 1.0 if (ga and ga == gb) else 0.0
+        return 0.0
+    if ka not in _TEXT_KINDS or kb not in _TEXT_KINDS:
+        return 1.0 if (ka == kb and ta == tb) else 0.0
+    sa = (ra.get("speaker") or "").strip()
+    sb = (rb.get("speaker") or "").strip()
+    if sa and sb and sa != sb:
+        if _text_fuzzy_sim(sa, sb) < 0.5:
+            return 0.0
+    return _text_fuzzy_sim(ta, tb, bga, bgb)
+
+
+def _fuzzy_align_opcodes(
+    recs_a: list[dict[str, Any]],
+    recs_b: list[dict[str, Any]],
+    sim_threshold: float = 0.45,
+) -> list[tuple[str, int, int, int, int]]:
+    """Banded DP alignment using character-level fuzzy similarity.
+
+    Returns SequenceMatcher-style opcodes: ("equal"|"diff", i1, i2, j1, j2).
+    """
+    m, n = len(recs_a), len(recs_b)
+    if m == 0 and n == 0:
+        return []
+    if m == 0:
+        return [("diff", 0, 0, 0, n)]
+    if n == 0:
+        return [("diff", 0, m, 0, 0)]
+
+    ta_list = [_norm_text(r.get("text") or "") for r in recs_a]
+    tb_list = [_norm_text(r.get("text") or "") for r in recs_b]
+    bga_list = [_char_bigrams(t) for t in ta_list]
+    bgb_list = [_char_bigrams(t) for t in tb_list]
+
+    band = max(80, abs(m - n) + 50)
+    # dp[(i, j)] stored per row as dict for banded O(m * band) memory/time
+    dp: list[dict[int, float]] = [dict() for _ in range(m + 1)]
+    bt: list[dict[int, int]] = [dict() for _ in range(m + 1)]  # 0=diag, 1=up(skip a), 2=left(skip b)
+
+    dp[0][0] = 0.0
+    for j in range(1, min(n, band) + 1):
+        dp[0][j] = 0.0
+        bt[0][j] = 2
+
+    for i in range(1, m + 1):
+        center = round(i * n / max(m, 1))
+        j_lo = max(0, center - band)
+        j_hi = min(n, center + band)
+        row_prev = dp[i - 1]
+        row_cur = dp[i]
+        bt_cur = bt[i]
+        ra = recs_a[i - 1]
+        ta = ta_list[i - 1]
+        bga = bga_list[i - 1]
+
+        for j in range(j_lo, j_hi + 1):
+            best_score = -1e18
+            best_op = 1
+
+            # Skip a[i-1]
+            if j in row_prev:
+                s_up = row_prev[j]
+                if s_up > best_score:
+                    best_score = s_up
+                    best_op = 1
+
+            # Skip b[j-1]
+            if (j - 1) in row_cur:
+                s_left = row_cur[j - 1]
+                if s_left > best_score:
+                    best_score = s_left
+                    best_op = 2
+
+            # Match a[i-1] with b[j-1]
+            if j > 0 and (j - 1) in row_prev:
+                sim = _record_fuzzy_sim(ra, recs_b[j - 1], ta, tb_list[j - 1], bga, bgb_list[j - 1])
+                if sim >= sim_threshold:
+                    s_diag = row_prev[j - 1] + 1.0 + 0.5 * sim
+                    if s_diag > best_score:
+                        best_score = s_diag
+                        best_op = 0
+
+            row_cur[j] = best_score
+            bt_cur[j] = best_op
+
+    # Backtrack from (m, n)
+    matched_pairs: list[tuple[int, int]] = []
+    i, j = m, n
+    while i > 0 or j > 0:
+        op = bt[i].get(j)
+        if op is None:
+            if i > 0 and (j in dp[i - 1]):
+                op = 1
+            elif j > 0 and ((j - 1) in dp[i]):
+                op = 2
+            else:
+                if i > 0:
+                    i -= 1
+                elif j > 0:
+                    j -= 1
+                continue
+        if op == 0:
+            matched_pairs.append((i - 1, j - 1))
+            i -= 1
+            j -= 1
+        elif op == 1:
+            i -= 1
+        else:
+            j -= 1
+    matched_pairs.reverse()
+
+    raw_ops: list[tuple[str, int, int, int, int]] = []
+    cur_i, cur_j = 0, 0
+    for mi, mj in matched_pairs:
+        if mi > cur_i or mj > cur_j:
+            raw_ops.append(("diff", cur_i, mi, cur_j, mj))
+        if raw_ops and raw_ops[-1][0] == "equal" and raw_ops[-1][2] == mi and raw_ops[-1][4] == mj:
+            _, si1, _, sj1, _ = raw_ops[-1]
+            raw_ops[-1] = ("equal", si1, mi + 1, sj1, mj + 1)
+        else:
+            raw_ops.append(("equal", mi, mi + 1, mj, mj + 1))
+        cur_i, cur_j = mi + 1, mj + 1
+    if cur_i < m or cur_j < n:
+        raw_ops.append(("diff", cur_i, m, cur_j, n))
+
+    # Post-pass: absorb sentence splits/merges (e.g. 1 line in A == 2 lines in B)
+    merged_ops: list[tuple[str, int, int, int, int]] = []
+    for tag, i1, i2, j1, j2 in raw_ops:
+        if tag == "diff" and i2 > i1 and j2 > j1:
+            has_img = any(r.get("kind") == "image" for r in recs_a[i1:i2]) or any(
+                r.get("kind") == "image" for r in recs_b[j1:j2]
+            )
+            if not has_img:
+                ca = "".join(ta_list[i1:i2])
+                cb = "".join(tb_list[j1:j2])
+                if ca and cb and _text_fuzzy_sim(ca, cb) >= 0.50:
+                    tag = "equal"
+        if merged_ops and merged_ops[-1][0] == tag and merged_ops[-1][2] == i1 and merged_ops[-1][4] == j1:
+            _, pi1, _, pj1, _ = merged_ops[-1]
+            merged_ops[-1] = (tag, pi1, i2, pj1, j2)
+        else:
+            merged_ops.append((tag, i1, i2, j1, j2))
+    return merged_ops
+
+
+def _format_diff_hunk(
+    hunk: list[dict[str, Any]],
+    label: str,
+    *,
+    links: list[dict[str, str]] | None = None,
+) -> list[dict[str, Any]]:
+    """Format a contiguous diff hunk into compact EPUB-friendly records without per-line spam."""
+    if not hunk:
+        return []
+    if len(hunk) == 1 and hunk[0].get("kind") != "image":
+        r = dict(hunk[0])
+        if not r.get("variant"):
+            r["variant"] = label
+        if links:
+            r["links"] = list(r.get("links") or []) + links
+        return [r]
+
+    out: list[dict[str, Any]] = [
+        {
+            "kind": "section",
+            "role": "branch_item",
+            "text": f"【条件差分：{label}】",
+            **({"links": links} if links else {}),
+        }
+    ]
+    for rec in hunk:
+        out.append(dict(rec))
+    return out
+
+
+def _records_to_judge_lines(recs: list[dict[str, Any]]) -> list[str]:
+    """Extract normalized non-empty text lines matching branch_judger.extract_node_lines."""
+    lines: list[str] = []
+    for r in recs:
+        if r.get("kind", "text") not in _TEXT_KINDS:
+            continue
+        txt = _norm_text(r.get("text") or "")
+        if not txt:
+            continue
+        spk = (r.get("speaker") or "").strip()
+        lines.append(f"{spk}：{txt}" if spk else txt)
+    return lines
+
+
+def _node_has_substantive_body(node: dict[str, Any]) -> bool:
+    """Return True if the node contains any readable body text or image records."""
+    for r in node.get("records") or []:
+        kind = r.get("kind", "text")
+        if kind == "image" and (r.get("src") or "").strip():
+            return True
+        if kind in _TEXT_KINDS and (r.get("text") or "").strip():
+            return True
+    return False
+
+
+def _extract_variant_diff_hunks(
+    base_recs: list[dict[str, Any]],
+    var_recs: list[dict[str, Any]],
+    *,
+    sim_threshold: float = 0.45,
+    book_id: str = "",
+    base_node: str = "",
+    var_node: str = "",
+    db: StoryGraphDB | Path | str | None = None,
+    use_llm: bool = False,
+    bridge_max_lines: int = 4,
+) -> tuple[list[list[dict[str, Any]]], int]:
+    """Return (contiguous diff hunks from var_recs, skipped_count) relative to base_recs.
+
+    1. Extracts aligned raw diff/equal segments.
+    2. Merges adjacent diff segments separated by <= `bridge_max_lines` shared lines.
+    3. Filters synonymous replace hunks via `branch_judger.judge_diff_hunks`.
+    """
+    opcodes = _fuzzy_align_opcodes(base_recs, var_recs, sim_threshold=sim_threshold)
+    base_img_groups = {
+        _img_group_key(r) for r in base_recs if r.get("kind") == "image" and _img_group_key(r)
+    }
+
+    total_meaningful = sum(
+        1
+        for r in var_recs
+        if r.get("kind") == "image" or (r.get("text") or "").strip()
+    )
+
+    segments: list[dict[str, Any]] = []
+    for tag, i1, i2, j1, j2 in opcodes:
+        if tag == "equal":
+            eq_recs: list[dict[str, Any]] = []
+            eq_has_img = False
+            for rec in var_recs[j1:j2]:
+                if rec.get("kind") == "image":
+                    eq_has_img = True
+                    gk = _img_group_key(rec)
+                    if gk and gk in base_img_groups:
+                        continue
+                    eq_recs.append(dict(rec))
+                elif (rec.get("text") or "").strip():
+                    eq_recs.append(dict(rec))
+            segments.append({
+                "kind": "eq",
+                "i1": i1,
+                "i2": i2,
+                "j1": j1,
+                "j2": j2,
+                "recs": eq_recs,
+                "has_img": eq_has_img,
+            })
+            continue
+
+        cur_hunk: list[dict[str, Any]] = []
+        has_uniq_img = False
+        for rec in var_recs[j1:j2]:
+            if rec.get("kind") == "image":
+                gk = _img_group_key(rec)
+                if gk and gk in base_img_groups:
+                    continue
+                has_uniq_img = True
+                cur_hunk.append(dict(rec))
+            elif (rec.get("text") or "").strip():
+                cur_hunk.append(dict(rec))
+        if cur_hunk:
+            segments.append({
+                "kind": "diff",
+                "i1": i1,
+                "i2": i2,
+                "j1": j1,
+                "j2": j2,
+                "recs": cur_hunk,
+                "has_uniq_img": has_uniq_img,
+            })
+
+    # Merge adjacent diff segments separated by <= bridge_max_lines shared body lines
+    merged_segs: list[dict[str, Any]] = []
+    idx = 0
+    while idx < len(segments):
+        seg = segments[idx]
+        if seg["kind"] == "diff":
+            while (
+                idx + 2 < len(segments)
+                and segments[idx + 1]["kind"] == "eq"
+                and segments[idx + 2]["kind"] == "diff"
+                and not segments[idx + 1]["has_img"]
+                and len(segments[idx + 1]["recs"]) <= bridge_max_lines
+            ):
+                nxt_diff = segments[idx + 2]
+                seg = {
+                    "kind": "diff",
+                    "i1": seg["i1"],
+                    "i2": nxt_diff["i2"],
+                    "j1": seg["j1"],
+                    "j2": nxt_diff["j2"],
+                    "recs": seg["recs"] + segments[idx + 1]["recs"] + nxt_diff["recs"],
+                    "has_uniq_img": seg["has_uniq_img"] or nxt_diff["has_uniq_img"],
+                }
+                idx += 2
+            merged_segs.append(seg)
+        else:
+            merged_segs.append(seg)
+        idx += 1
+
+    diff_segs = [s for s in merged_segs if s["kind"] == "diff"]
+    candidate_hunks: list[dict[str, Any]] = []
+    seg_hashes: dict[int, str] = {}
+    for d_idx, seg in enumerate(diff_segs):
+        if seg["has_uniq_img"]:
+            continue
+        base_lines = _records_to_judge_lines(base_recs[seg["i1"] : seg["i2"]])
+        var_lines = _records_to_judge_lines(seg["recs"])
+        if base_lines and var_lines:
+            hhash = branch_judger.compute_hunk_hash(base_lines, var_lines)
+            seg_hashes[d_idx] = hhash
+            candidate_hunks.append({
+                "hunk_hash": hhash,
+                "base_lines": base_lines,
+                "var_lines": var_lines,
+            })
+
+    sm_map: dict[str, bool] = {}
+    if candidate_hunks:
+        sm_map = branch_judger.judge_diff_hunks(
+            book_id or "_anon_",
+            base_node or "_base_",
+            var_node or "_var_",
+            candidate_hunks,
+            db=db,
+            use_llm=use_llm,
+        )
+
+    hunks: list[list[dict[str, Any]]] = []
+    for d_idx, seg in enumerate(diff_segs):
+        hhash = seg_hashes.get(d_idx)
+        if hhash and sm_map.get(hhash, False):
+            continue
+        hunks.append(seg["recs"])
+
+    kept_count = sum(len(h) for h in hunks)
+    skipped = max(0, total_meaningful - kept_count)
+    return hunks, skipped
+
+
+def _hunk_signature_text(hunk: list[dict[str, Any]]) -> str:
+    return "".join(
+        _norm_text(r.get("text") or "") or _img_group_key(r)
+        for r in hunk
+    )
+
+
+def _build_nway_inline_diff(
+    branch_items: list[tuple[list[dict[str, Any]], str]],
+    sim_threshold: float = 0.45,
+    *,
+    book_id: str = "",
+    branch_node_ids: list[str] | None = None,
+    db: StoryGraphDB | Path | str | None = None,
+    use_llm: bool = False,
+    bridge_max_lines: int = 4,
+) -> tuple[list[dict[str, Any]], int] | None:
+    """Build inline fuzzy diff records across N >= 2 single-node branches.
+
+    Returns (compiled_records, deduped_record_count) or None if no shared trunk.
+    """
+    if len(branch_items) < 2:
+        return None
+    recs_0, lbl_0 = branch_items[0]
+    if not recs_0 or any(not recs for recs, _ in branch_items[1:]):
+        return None
+
+    m = len(recs_0)
+    n_branches = len(branch_items)
+    base_img_groups = {
+        _img_group_key(r) for r in recs_0 if r.get("kind") == "image" and _img_group_key(r)
+    }
+    base_nid = branch_node_ids[0] if branch_node_ids and len(branch_node_ids) > 0 else "_base_"
+    matched_0: list[list[bool]] = [[False] * m for _ in range(n_branches)]
+    # Map anchor pos i in [0..m] -> list of (branch_idx, i1, i2, hunk_recs)
+    branch_hunks_at: dict[int, list[tuple[int, int, int, list[dict[str, Any]]]]] = defaultdict(list)
+    any_shared = False
+
+    for b_idx in range(1, n_branches):
+        recs_k, _ = branch_items[b_idx]
+        var_nid = (
+            branch_node_ids[b_idx]
+            if branch_node_ids and b_idx < len(branch_node_ids)
+            else f"_var_{b_idx}"
+        )
+        raw_ops = _fuzzy_align_opcodes(recs_0, recs_k, sim_threshold=sim_threshold)
+        has_eq = any(tag == "equal" and i2 > i1 for tag, i1, i2, _, _ in raw_ops)
+        if not has_eq:
+            return None
+        any_shared = True
+
+        # First batch-judge raw replace diff ops for synonymous phrasing so they
+        # turn into "equal" before merging adjacent genuine diff blocks.
+        cand_hunks: list[dict[str, Any]] = []
+        op_hashes: dict[int, str] = {}
+        for idx_op, (tag, i1, i2, j1, j2) in enumerate(raw_ops):
+            if tag != "diff" or i2 <= i1 or j2 <= j1:
+                continue
+            has_uniq_img = any(
+                r.get("kind") == "image" and _img_group_key(r) not in base_img_groups
+                for r in recs_k[j1:j2]
+            )
+            if has_uniq_img:
+                continue
+            b_lines = _records_to_judge_lines(recs_0[i1:i2])
+            v_lines = _records_to_judge_lines(recs_k[j1:j2])
+            if b_lines and v_lines:
+                hhash = branch_judger.compute_hunk_hash(b_lines, v_lines)
+                op_hashes[idx_op] = hhash
+                cand_hunks.append({
+                    "hunk_hash": hhash,
+                    "base_lines": b_lines,
+                    "var_lines": v_lines,
+                })
+
+        sm_map: dict[str, bool] = {}
+        if cand_hunks:
+            sm_map = branch_judger.judge_diff_hunks(
+                book_id or "_anon_",
+                base_nid,
+                var_nid,
+                cand_hunks,
+                db=db,
+                use_llm=use_llm,
+            )
+
+        filtered_ops: list[tuple[str, int, int, int, int]] = []
+        for idx_op, (tag, i1, i2, j1, j2) in enumerate(raw_ops):
+            hhash = op_hashes.get(idx_op)
+            eff_tag = "equal" if (tag == "equal" or (hhash and sm_map.get(hhash, False))) else "diff"
+            if filtered_ops and filtered_ops[-1][0] == eff_tag and filtered_ops[-1][2] == i1 and filtered_ops[-1][4] == j1:
+                _, pi1, _, pj1, _ = filtered_ops[-1]
+                filtered_ops[-1] = (eff_tag, pi1, i2, pj1, j2)
+            else:
+                filtered_ops.append((eff_tag, i1, i2, j1, j2))
+
+        # Merge remaining adjacent diff opcodes separated by <= bridge_max_lines shared lines
+        ops: list[tuple[str, int, int, int, int]] = []
+        op_idx = 0
+        while op_idx < len(filtered_ops):
+            op = filtered_ops[op_idx]
+            if op[0] == "diff":
+                cur_tag, ci1, ci2, cj1, cj2 = op
+                while (
+                    op_idx + 2 < len(filtered_ops)
+                    and filtered_ops[op_idx + 1][0] == "equal"
+                    and filtered_ops[op_idx + 2][0] == "diff"
+                ):
+                    _, ei1, ei2, ej1, ej2 = filtered_ops[op_idx + 1]
+                    eq_has_img = any(
+                        r.get("kind") == "image" for r in recs_0[ei1:ei2]
+                    ) or any(r.get("kind") == "image" for r in recs_k[ej1:ej2])
+                    if eq_has_img or (ei2 - ei1) > bridge_max_lines or (ej2 - ej1) > bridge_max_lines:
+                        break
+                    _, _, ni2, _, nj2 = filtered_ops[op_idx + 2]
+                    ci2, cj2 = ni2, nj2
+                    op_idx += 2
+                ops.append((cur_tag, ci1, ci2, cj1, cj2))
+            else:
+                ops.append(op)
+            op_idx += 1
+
+        for tag, i1, i2, j1, j2 in ops:
+            if tag == "equal":
+                for i in range(i1, i2):
+                    matched_0[b_idx][i] = True
+            else:
+                hunk = [dict(r) for r in recs_k[j1:j2]]
+                if hunk:
+                    branch_hunks_at[i1].append((b_idx, i1, i2, hunk))
+
+    if not any_shared:
+        return None
+
+    all_matched = [
+        all(matched_0[b_idx][i] for b_idx in range(1, n_branches))
+        for i in range(m)
+    ]
+
+    out: list[dict[str, Any]] = []
+    emitted_hunks: set[tuple[int, int]] = set()  # (b_idx, idx_in_list)
+
+    def _flush_branch_hunks_for_span(span_start: int, span_end: int) -> None:
+        # Collect all pending branch hunks anchored in [span_start, span_end]
+        raw_entries: list[tuple[str, list[dict[str, Any]]]] = []
+        for pos in range(span_start, span_end + 1):
+            for entry_idx, (b_idx, _i1, _i2, hunk) in enumerate(branch_hunks_at.get(pos, [])):
+                if (b_idx, pos * 10000 + entry_idx) in emitted_hunks:
+                    continue
+                emitted_hunks.add((b_idx, pos * 10000 + entry_idx))
+                raw_entries.append((branch_items[b_idx][1], hunk))
+        # Coalesce identical/nearly-identical hunks from multiple branches
+        grouped: list[tuple[list[str], list[dict[str, Any]]]] = []
+        for lbl, hunk in raw_entries:
+            sig = _hunk_signature_text(hunk)
+            placed = False
+            for glbls, ghunk in grouped:
+                gsig = _hunk_signature_text(ghunk)
+                if sig == gsig or (sig and gsig and _text_fuzzy_sim(sig, gsig) >= 0.85):
+                    if lbl not in glbls:
+                        glbls.append(lbl)
+                    placed = True
+                    break
+            if not placed:
+                grouped.append(([lbl], hunk))
+        for glbls, hunk in grouped:
+            out.extend(_format_diff_hunk(hunk, " / ".join(glbls)))
+
+    i = 0
+    while i < m:
+        # Flush pure insertions anchored right before i (when i is shared)
+        if all_matched[i]:
+            pure_ins = [
+                (b_idx, i1, i2, h)
+                for b_idx, i1, i2, h in branch_hunks_at.get(i, [])
+                if i1 == i2
+            ]
+            if pure_ins:
+                _flush_branch_hunks_for_span(i, i)
+            out.append(dict(recs_0[i]))
+            i += 1
+            continue
+
+        # Contiguous region in recs_0 where at least one branch differs
+        start_i = i
+        while i < m and not all_matched[i]:
+            i += 1
+        end_i = i
+
+        # Determine which branches share recs_0[start_i:end_i]
+        sharing_lbls = [lbl_0]
+        for b_idx in range(1, n_branches):
+            if all(matched_0[b_idx][k] for k in range(start_i, end_i)):
+                lbl_k = branch_items[b_idx][1]
+                if lbl_k not in sharing_lbls:
+                    sharing_lbls.append(lbl_k)
+        out.extend(_format_diff_hunk([dict(r) for r in recs_0[start_i:end_i]], " / ".join(sharing_lbls)))
+        _flush_branch_hunks_for_span(start_i, end_i - 1)
+
+    # Trailing pure insertions at pos == m
+    if m in branch_hunks_at:
+        _flush_branch_hunks_for_span(m, m)
+
+    total_other = sum(len(recs) for recs, _ in branch_items[1:])
+    extra_emitted = max(0, len(out) - m)
+    deduped = max(0, total_other - extra_emitted)
+    return out, deduped
+
+
+def compile_book(
+    book: dict[str, Any],
+    *,
+    db_path: Path | str | None = DEFAULT_DB_PATH,
+    use_llm: bool = True,
+    judgments: dict[tuple[str, str], dict[str, Any]] | None = None,
+) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Compile a StoryGraphDB book dict into standard `emit` records + report."""
+    book_id = book["book_id"]
+    title = book.get("title") or book_id
+    entry_node = book.get("entry_node") or ""
+    config = book.get("config") or {}
+    nodes: dict[str, dict[str, Any]] = book.get("nodes") or {}
+    edges: list[dict[str, Any]] = sorted(
+        book.get("edges") or [],
+        key=lambda e: (e["src_node"], e.get("order_idx", 0), e.get("edge_id", 0)),
+    )
+
+    out_edges: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    in_edges: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for e in edges:
+        out_edges[e["src_node"]].append(e)
+        in_edges[e["dst_node"]].append(e)
+
+    reachable, surviving_nodes, dead_end_nodes = _compute_reachability(
+        entry_node, nodes, out_edges, in_edges
+    )
+
+    long_fork_chars = int(config.get("long_fork_chars", 3000))
+
+    raw_parts = config.get("parts") or []
+    if not raw_parts:
+        parts_cfg = [{"id": "main", "title": title, "entry": entry_node}]
+    else:
+        parts_cfg = list(raw_parts)
+
+    part_by_entry: dict[str, dict[str, Any]] = {}
+    part_by_id: dict[str, dict[str, Any]] = {}
+    for p in parts_cfg:
+        pid = str(p.get("id") or p.get("title") or p.get("entry") or "part")
+        p_norm = dict(p)
+        p_norm["_id"] = pid
+        p_norm["_anchor"] = p.get("anchor") or f"part-{pid}"
+        part_by_id[pid] = p_norm
+        if p.get("entry"):
+            part_by_entry[p["entry"]] = p_norm
+
+    divergences_cfg: dict[str, dict[str, Any]] = {}
+    for d in config.get("divergences") or []:
+        if d.get("node_id"):
+            divergences_cfg[d["node_id"]] = d
+
+    long_forks_cfg: dict[str, dict[str, Any]] = {}
+    raw_lf = config.get("long_forks") or []
+    if isinstance(raw_lf, dict):
+        long_forks_cfg = dict(raw_lf)
+    else:
+        for lf in raw_lf:
+            if lf.get("src_node"):
+                long_forks_cfg[lf["src_node"]] = lf
+
+    # Asset / CG index for inline dedup and gallery compilation
+    asset_map: dict[str, dict[str, Any]] = {}
+    group_map: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    cover_path = ""
+    for a in book.get("assets") or []:
+        aid = str(a.get("asset_id") or "").strip()
+        rel_path = str(a.get("rel_path") or "").strip()
+        if not aid or not rel_path:
+            continue
+        a_copy = dict(a)
+        asset_map[aid] = a_copy
+        if a_copy.get("is_cover"):
+            if not cover_path:
+                cover_path = rel_path
+        else:
+            gid = str(a_copy.get("group_id") or aid).strip()
+            group_map[gid].append(a_copy)
+    for gid in group_map:
+        group_map[gid].sort(key=lambda x: (int(x.get("variant_idx", 0)), str(x.get("asset_id", ""))))
+
+    occ_counter = 0
+    l1_deduped_count = 0
+    folded_count = 0
+    merged_nodes_count = 0
+    deduped_records_count = 0
+    short_window_cg_refs_count = 0
+    group_occurrences: dict[str, list[tuple[str, str, str]]] = defaultdict(list)
+    group_first_seen_order: list[str] = []
+    seen_group_set: set[str] = set()
+    # group_id -> (record_pos, occ_anchor, bubble_id, label)
+    last_cg_info: dict[str, tuple[int, str, str, str]] = {}
+
+    # Resolve branch judgments (LLM cached in branch_judgments or heuristic fallback)
+    if judgments is not None:
+        active_judgments: dict[tuple[str, str], dict[str, Any]] = {
+            (min(a, b), max(a, b)): dict(v) for (a, b), v in judgments.items() if a != b
+        }
+    else:
+        sibling_pairs: list[tuple[str, str]] = []
+        for u, elist in out_edges.items():
+            dsts = list(dict.fromkeys(
+                e["dst_node"] for e in elist if not e.get("is_dead_end") and e["dst_node"] in nodes
+            ))
+            if len(dsts) >= 2:
+                for idx_a in range(len(dsts)):
+                    for idx_b in range(idx_a + 1, len(dsts)):
+                        sibling_pairs.append((dsts[idx_a], dsts[idx_b]))
+        active_judgments = branch_judger.judge_book(
+            book,
+            db_path=db_path,
+            use_llm=use_llm,
+            extra_pairs=sibling_pairs,
+        )
+
+    merge_diff_nodes: set[str] = set()
+    for (na, nb), jinfo in active_judgments.items():
+        if jinfo.get("merge_mode") == "merge_diff":
+            merge_diff_nodes.add(na)
+            merge_diff_nodes.add(nb)
+
+    def _is_merge_diff(nid_a: str, nid_b: str, *, allow_small_heuristic: bool = False) -> bool:
+        if nid_a == nid_b:
+            return False
+        key = (nid_a, nid_b) if nid_a < nid_b else (nid_b, nid_a)
+        j = active_judgments.get(key)
+        if j is not None:
+            return j.get("merge_mode") == "merge_diff"
+        if allow_small_heuristic:
+            la = branch_judger.extract_node_lines(nodes[nid_a])
+            lb = branch_judger.extract_node_lines(nodes[nid_b])
+            if la and lb:
+                bga = branch_judger._char_bigrams("".join(la))
+                bgb = branch_judger._char_bigrams("".join(lb))
+                lsim, csim = branch_judger.compute_pair_similarity(la, bga, lb, bgb)
+                return (lsim >= 0.45) or (csim >= 0.55)
+        return False
+
+    records: list[dict[str, Any]] = []
+    emitted_main: set[str] = set()
+    emitted_dead: set[str] = set()
+    emitted_in_part: dict[str, list[str]] = defaultdict(list)
+    node_anchor_map: dict[str, str] = {}
+    pending_node_anchors: dict[str, str] = {}
+    emission_counts: dict[str, int] = defaultdict(int)
+    current_bubble_id = ""
+
+    # Dead-end tracking: entry_node -> list of (src_node, src_title, src_anchor)
+    dead_end_queue: list[str] = []
+    dead_backlinks: dict[str, list[tuple[str, str]]] = defaultdict(list)
+
+    # Long-fork -> downstream route backlinks: part_id -> list of (branch_anchor, branch_title)
+    route_backlinks: dict[str, list[tuple[str, str]]] = defaultdict(list)
+
+    report: dict[str, Any] = {
+        "book_id": book_id,
+        "total_nodes": len(nodes),
+        "reachable_nodes": len(reachable),
+        "surviving_nodes": len(surviving_nodes),
+        "dead_end_nodes_count": len(dead_end_nodes),
+        "parallel_edge_groups": 0,
+        "short_bubbles": 0,
+        "long_forks": 0,
+        "dead_ends": 0,
+        "superset_collapsed": 0,
+    }
+    superset_unlock_hints: dict[tuple[str, str], str] = {}
+
+    title_counts = Counter(
+        (nodes[n].get("title") or n).strip() for n in reachable if n in nodes
+    )
+
+    def display_title(nid: str) -> str:
+        if nid not in nodes:
+            return nid
+        raw_t = (nodes[nid].get("title") or nid).strip()
+        if title_counts.get(raw_t, 0) > 1:
+            return f"{raw_t}（{nid}）"
+        return raw_t
+
+    def _bracket_heading(title_txt: str) -> str:
+        t = title_txt.strip()
+        if t.startswith("【") and t.endswith("】"):
+            return t
+        return f"【{t}】"
+
+    def _process_node_images(
+        node_recs: list[dict[str, Any]],
+        part_title: str,
+        scene_title: str,
+        bubble_id: str = "",
+    ) -> list[dict[str, Any]]:
+        """Apply L1 consecutive dedup, L2 same-group folding, and short-window/same-bubble anti-spam."""
+        nonlocal occ_counter, l1_deduped_count, folded_count, short_window_cg_refs_count
+
+        # L1: collapse consecutive identical image records
+        l1_recs: list[dict[str, Any]] = []
+        prev_img_key: str | None = None
+        for r in node_recs:
+            if r.get("kind") == "image":
+                img_key = str(r.get("asset_id") or r.get("src") or "").strip()
+                if img_key and img_key == prev_img_key:
+                    l1_deduped_count += 1
+                    continue
+                prev_img_key = img_key
+            else:
+                prev_img_key = None
+            l1_recs.append(r)
+
+        # L2: keep at most 1 representative image per group_id within this node
+        out_recs: list[dict[str, Any]] = []
+        seen_groups_in_node: set[str] = set()
+        active_bubble = bubble_id or current_bubble_id
+        for r in l1_recs:
+            if r.get("kind") != "image":
+                out_recs.append(r)
+                continue
+            aid = str(r.get("asset_id") or "").strip()
+            asset = asset_map.get(aid) if aid else None
+            src = str(r.get("src") or (asset.get("rel_path") if asset else "") or "").strip()
+            if not src:
+                continue
+            gid = str(r.get("group_id") or (asset.get("group_id") if asset else "") or aid or src).strip()
+            if gid in seen_groups_in_node:
+                folded_count += 1
+                continue
+            seen_groups_in_node.add(gid)
+
+            caption = str(r.get("caption") or r.get("text") or (asset.get("caption") if asset else "") or "").strip()
+            cur_pos = len(records) + len(out_recs)
+
+            # Short-window (<80 records) or same-bubble CG anti-spam
+            prev_info = last_cg_info.get(gid)
+            if prev_info is not None:
+                prev_pos, prev_anchor, prev_bubble, prev_label = prev_info
+                in_same_bubble = bool(active_bubble and prev_bubble == active_bubble)
+                in_short_window = (cur_pos - prev_pos) < 80
+                if in_same_bubble or in_short_window:
+                    short_window_cg_refs_count += 1
+                    lbl = caption or prev_label or gid
+                    ref_links: list[dict[str, str]] = [
+                        {"label": f"↩ 查看前图：{lbl}", "target": prev_anchor}
+                    ]
+                    if gid in group_map and len(group_map[gid]) > 1:
+                        total_n = len(group_map[gid])
+                        ref_links.append({
+                            "label": f"→ 查看本组全部 {total_n} 张差分 CG（画廊）",
+                            "target": f"cggroup-{gid}",
+                        })
+                    out_recs.append({
+                        "kind": "section",
+                        "role": "jump_note",
+                        "text": f"【配图同前：{lbl}】",
+                        "links": ref_links,
+                    })
+                    continue
+
+            occ_counter += 1
+            occ_anchor = str(r.get("anchor") or "").strip() or f"cgocc-{occ_counter}"
+
+            out_r = dict(r)
+            out_r["kind"] = "image"
+            out_r["src"] = src
+            if aid:
+                out_r["asset_id"] = aid
+            if gid:
+                out_r["group_id"] = gid
+            if caption:
+                out_r["caption"] = caption
+            out_r["anchor"] = occ_anchor
+
+            last_cg_info[gid] = (cur_pos, occ_anchor, active_bubble, caption or gid)
+            group_occurrences[gid].append((occ_anchor, part_title, scene_title))
+            if gid not in seen_group_set:
+                seen_group_set.add(gid)
+                group_first_seen_order.append(gid)
+
+            if gid in group_map and len(group_map[gid]) > 1:
+                total_n = len(group_map[gid])
+                links = list(out_r.get("links") or [])
+                links.append({
+                    "label": f"→ 查看本组全部 {total_n} 张差分 CG（画廊）",
+                    "target": f"cggroup-{gid}",
+                })
+                out_r["links"] = links
+
+            out_recs.append(out_r)
+        return out_recs
+
+    def _find_emitted_merge_base(nid: str, part_key: str) -> str | None:
+        if not part_key:
+            return None
+        for base_nid in emitted_in_part.get(part_key, []):
+            if _is_merge_diff(base_nid, nid):
+                return base_nid
+        return None
+
+    def emit_node_body(
+        nid: str,
+        preferred_anchor: str | None = None,
+        part_title: str = "",
+        part_key: str = "",
+    ) -> str:
+        """Emit records of node `nid` once (or compact fuzzy diff if merge_diff with prior node)."""
+        nonlocal merged_nodes_count, deduped_records_count
+        node = nodes[nid]
+        anchor = (
+            preferred_anchor
+            or pending_node_anchors.pop(nid, None)
+            or node_anchor_map.get(nid)
+        )
+        if not anchor and (
+            len(in_edges.get(nid, [])) > 1
+            or nid in part_by_entry
+            or nid in merge_diff_nodes
+        ):
+            anchor = f"node-{nid}"
+
+        # Cross-branch subsequent node deduplication within the same part/bubble
+        base_nid = _find_emitted_merge_base(nid, part_key)
+        if base_nid is not None:
+            merged_nodes_count += 1
+            base_recs = [dict(r) for r in (nodes[base_nid].get("records") or [])]
+            var_recs = [dict(r) for r in (node.get("records") or [])]
+            diff_hunks, skipped_cnt = _extract_variant_diff_hunks(
+                base_recs,
+                var_recs,
+                book_id=book_id,
+                base_node=base_nid,
+                var_node=nid,
+                db=db_path,
+                use_llm=use_llm,
+            )
+            deduped_records_count += skipped_cnt
+
+            base_title = display_title(base_nid)
+            base_anchor = node_anchor_map.get(base_nid) or f"node-{base_nid}"
+            if not anchor:
+                anchor = f"node-{nid}"
+
+            if not diff_hunks:
+                lbl = f"↩ 本分支与前文「{base_title}」一致，无新增差分"
+                records.append({
+                    "kind": "section",
+                    "role": "jump_only",
+                    "anchor": anchor,
+                    "text": lbl,
+                    "links": [{"label": lbl, "target": base_anchor}],
+                })
+            else:
+                lbl = f"【条件差分（基于前文「{base_title}」）】↩ 回看基准剧情"
+                records.append({
+                    "kind": "section",
+                    "role": "jump_only",
+                    "anchor": anchor,
+                    "text": lbl,
+                    "links": [{"label": lbl, "target": base_anchor}],
+                })
+                for h_idx, hunk in enumerate(diff_hunks):
+                    proc_hunk = _process_node_images(
+                        hunk, part_title, display_title(nid), bubble_id=current_bubble_id
+                    )
+                    if h_idx > 0 and proc_hunk:
+                        records.append({
+                            "kind": "section",
+                            "role": "diff_sep",
+                            "text": "· · ·",
+                        })
+                    records.extend(proc_hunk)
+
+            node_anchor_map[nid] = anchor
+            emission_counts[nid] += 1
+            return anchor
+
+        raw_recs = [dict(r) for r in (node.get("records") or [])]
+        node_recs = _process_node_images(
+            raw_recs, part_title, display_title(nid), bubble_id=current_bubble_id
+        )
+        if not node_recs:
+            title_txt = _bracket_heading(node.get("title") or nid)
+            rec: dict[str, Any] = {"kind": "section", "text": title_txt}
+            if anchor:
+                rec["anchor"] = anchor
+            records.append(rec)
+        else:
+            first_anchored = False
+            for r in node_recs:
+                if not first_anchored and anchor and r.get("kind") != "pagebreak":
+                    if not r.get("anchor"):
+                        r["anchor"] = anchor
+                    else:
+                        # Record already has an anchor; keep it and map node to it if needed
+                        anchor = r["anchor"]
+                    first_anchored = True
+                records.append(r)
+            if anchor and not first_anchored:
+                title_txt = _bracket_heading(node.get("title") or nid)
+                records.append({"kind": "section", "text": title_txt, "anchor": anchor})
+
+        if anchor:
+            node_anchor_map[nid] = anchor
+        if part_key:
+            emitted_in_part[part_key].append(nid)
+        emission_counts[nid] += 1
+        return anchor or ""
+
+    def emit_dead_triggers(u: str, dead_edges: list[dict[str, Any]]) -> None:
+        if not dead_edges:
+            return
+        u_title = display_title(u)
+        # Group by dst_node so multiple parallel dead-end edges share one appendix backlink
+        for idx, de in enumerate(dead_edges):
+            dst = de["dst_node"]
+            src_anchor = f"deadsrc-{u}-{dst}"
+            bad_anchor = f"badend-{dst}"
+            dst_title = display_title(dst)
+            label = _format_edge_label(de, default=f"分支：{dst_title}")
+            rec: dict[str, Any] = {
+                "kind": "choice",
+                "text": f"{label}（Bad End / 死胡同）",
+                "links": [
+                    {
+                        "label": f"→ 查看附录：{dst_title}",
+                        "target": bad_anchor,
+                    }
+                ],
+            }
+            if idx == 0 or all(prev["dst_node"] != dst for prev in dead_edges[:idx]):
+                rec["anchor"] = src_anchor
+                pending_node_anchors.setdefault(dst, bad_anchor)
+                dead_backlinks[dst].append((u_title, src_anchor))
+                if dst not in dead_end_queue:
+                    dead_end_queue.append(dst)
+            records.append(rec)
+
+    def resolve_divergence_target(u: str, edge: dict[str, Any]) -> dict[str, Any] | None:
+        dst = edge["dst_node"]
+        if u in divergences_cfg:
+            for br in divergences_cfg[u].get("branches") or []:
+                if br.get("dst_node") == dst:
+                    pid = br.get("part_id")
+                    if pid and pid in part_by_id:
+                        return part_by_id[pid]
+        if dst in part_by_entry:
+            return part_by_entry[dst]
+        return None
+
+    def compile_segment(
+        start: str,
+        cur_part: dict[str, Any],
+        stop_nodes: set[str],
+        merge_stop: str | None = None,
+    ) -> None:
+        nonlocal current_bubble_id, merged_nodes_count, deduped_records_count
+        cur: str | None = start
+        part_key = str(cur_part.get("_id") or cur_part.get("id") or "main")
+        other_part_entries = set(part_by_entry.keys()) - {cur_part.get("entry")}
+
+        def _format_src_edge(src_nid: str, edge: dict[str, Any], default: str = "继续") -> str:
+            lbl = _format_edge_label(edge, default=default)
+            hint = superset_unlock_hints.get((src_nid, edge["dst_node"]))
+            if hint and not (edge.get("condition") or "").strip() and hint not in lbl:
+                return f"{lbl}（{hint}）"
+            return lbl
+
+        def _format_src_edges_summary(src_nid: str, elist: list[dict[str, Any]], default: str) -> str:
+            labels = [_format_src_edge(src_nid, e, default=default) for e in elist]
+            seen: list[str] = []
+            for lb in labels:
+                if lb not in seen:
+                    seen.append(lb)
+            return " / ".join(seen) if seen else default
+
+        def _classify_surv_edges(u: str) -> tuple[list[dict[str, Any]], list[tuple[dict[str, Any], dict[str, Any]]], list[dict[str, Any]]]:
+            dead_edges: list[dict[str, Any]] = []
+            div_edges: list[tuple[dict[str, Any], dict[str, Any]]] = []
+            surv_edges: list[dict[str, Any]] = []
+            for e in out_edges.get(u, []):
+                dst = e["dst_node"]
+                if e.get("is_dead_end") or dst in dead_end_nodes:
+                    if dst in nodes:
+                        dead_edges.append(e)
+                    continue
+                if dst not in surviving_nodes:
+                    continue
+                target_p = resolve_divergence_target(u, e)
+                if target_p is not None and target_p["_id"] != cur_part["_id"]:
+                    div_edges.append((e, target_p))
+                    continue
+                if dst in other_part_entries:
+                    continue
+                surv_edges.append(e)
+            return dead_edges, div_edges, surv_edges
+
+        def _try_collapse_superset_gate(gate_nid: str) -> str | None:
+            """Collapse a conditional gate (including nested gates) into its superset child `S`."""
+            if (
+                gate_nid not in nodes
+                or gate_nid not in surviving_nodes
+                or gate_nid in emitted_main
+                or gate_nid in stop_nodes
+                or gate_nid == merge_stop
+            ):
+                return None
+            if _node_has_substantive_body(nodes[gate_nid]):
+                return None
+
+            dead_e, div_e, surv_e = _classify_surv_edges(gate_nid)
+            if dead_e or div_e or not surv_e:
+                return None
+            if any((e.get("choice_text") or "").strip() for e in surv_e):
+                return None
+            distinct_dsts = list(dict.fromkeys(e["dst_node"] for e in surv_e))
+            if len(distinct_dsts) < 2:
+                return None
+
+            # Unfold nested gate nodes recursively
+            collapsed_gates: list[str] = [gate_nid]
+            visited_gates: set[str] = {gate_nid}
+            leaf_children: list[str] = []
+            leaf_seen: set[str] = set()
+            leaf_in_conds: dict[str, list[str]] = defaultdict(list)
+
+            def _expand_gate(g_nid: str, inherited_conds: list[str]) -> bool:
+                _, _, g_surv = _classify_surv_edges(g_nid)
+                for e in g_surv:
+                    d = e["dst_node"]
+                    c_txt = (e.get("condition") or "").strip()
+                    next_conds = inherited_conds + ([c_txt] if c_txt else [])
+                    if d in visited_gates:
+                        return False
+                    # Check if `d` is itself an empty conditional gate
+                    if (
+                        d in nodes
+                        and d in surviving_nodes
+                        and d not in emitted_main
+                        and d not in stop_nodes
+                        and d != merge_stop
+                        and not _node_has_substantive_body(nodes[d])
+                    ):
+                        d_dead, d_div, d_surv = _classify_surv_edges(d)
+                        d_dsts = list(dict.fromkeys(se["dst_node"] for se in d_surv))
+                        if (
+                            not d_dead
+                            and not d_div
+                            and len(d_dsts) >= 2
+                            and not any((se.get("choice_text") or "").strip() for se in d_surv)
+                        ):
+                            visited_gates.add(d)
+                            collapsed_gates.append(d)
+                            if not _expand_gate(d, next_conds):
+                                return False
+                            continue
+                    if d not in leaf_seen:
+                        leaf_seen.add(d)
+                        leaf_children.append(d)
+                    for nc in next_conds:
+                        if nc not in leaf_in_conds[d]:
+                            leaf_in_conds[d].append(nc)
+                return True
+
+            if not _expand_gate(gate_nid, []):
+                return None
+            if len(leaf_children) < 2:
+                return None
+            if any(
+                c not in nodes
+                or c not in surviving_nodes
+                or c in emitted_main
+                or c in stop_nodes
+                or c == merge_stop
+                for c in leaf_children
+            ):
+                return None
+
+            def _direct_targets(nid_x: str) -> set[str]:
+                _, _, sx = _classify_surv_edges(nid_x)
+                return {se["dst_node"] for se in sx}
+
+            direct_map = {c: _direct_targets(c) for c in leaf_children}
+            order_map = {c: idx for idx, c in enumerate(leaf_children)}
+            candidates = sorted(
+                leaf_children,
+                key=lambda c: (-len(direct_map[c]), -nodes[c].get("char_count", 0), order_map[c]),
+            )
+
+            chosen_superset: str | None = None
+            for cand in candidates:
+                s_direct = direct_map[cand]
+                if not s_direct:
+                    continue
+                s_one_step = set(s_direct)
+                for t in s_direct:
+                    for e2 in out_edges.get(t, []):
+                        if not e2.get("is_dead_end") and e2["dst_node"] in surviving_nodes:
+                            s_one_step.add(e2["dst_node"])
+
+                ok = True
+                for other in leaf_children:
+                    if other == cand:
+                        continue
+                    if not (direct_map[other] <= s_one_step):
+                        ok = False
+                        break
+                    if _node_has_substantive_body(nodes[other]) and not _is_merge_diff(
+                        cand, other, allow_small_heuristic=True
+                    ):
+                        ok = False
+                        break
+                if ok:
+                    chosen_superset = cand
+                    break
+
+            if chosen_superset is None:
+                return None
+
+            s_node = chosen_superset
+            common_targets = set.intersection(*(direct_map[c] for c in leaf_children))
+            s_conds = [c for c in leaf_in_conds.get(s_node, []) if c]
+            short_cond = " / ".join(s_conds)
+            unlock_hint = short_cond if (short_cond and len(short_cond) <= 28) else "条件解锁"
+            for t in direct_map[s_node] - common_targets:
+                superset_unlock_hints.setdefault((s_node, t), unlock_hint)
+
+            s_anchor = (
+                pending_node_anchors.pop(gate_nid, None)
+                or pending_node_anchors.get(s_node)
+                or node_anchor_map.get(s_node)
+                or f"node-{s_node}"
+            )
+            pending_node_anchors[s_node] = s_anchor
+
+            collapsed_count = 0
+            for nid_c in collapsed_gates + [c for c in leaf_children if c != s_node]:
+                pending_node_anchors.pop(nid_c, None)
+                if nid_c not in emitted_main:
+                    emitted_main.add(nid_c)
+                    emission_counts[nid_c] += 1
+                    collapsed_count += 1
+                node_anchor_map[nid_c] = s_anchor
+            report["superset_collapsed"] += collapsed_count
+            return s_node
+
+        def emit_stop_jump(dst: str) -> None:
+            dst_title = display_title(dst)
+            if dst in emitted_main:
+                target_a = node_anchor_map.get(dst)
+                if target_a:
+                    lbl = f"→ 合流至「{dst_title}」"
+                    records.append({
+                        "kind": "section",
+                        "role": "jump_only",
+                        "text": lbl,
+                        "links": [{"label": lbl, "target": target_a}],
+                    })
+                return
+            if dst in surviving_nodes and dst not in other_part_entries:
+                target_a = node_anchor_map.get(dst) or pending_node_anchors.setdefault(dst, f"node-{dst}")
+                lbl = f"→ 衔接至「{dst_title}」"
+                records.append({
+                    "kind": "section",
+                    "role": "jump_only",
+                    "text": lbl,
+                    "links": [{"label": lbl, "target": target_a}],
+                })
+
+        while cur is not None:
+            if cur not in nodes or cur not in surviving_nodes:
+                break
+            if cur == merge_stop:
+                break
+            if cur in stop_nodes:
+                emit_stop_jump(cur)
+                break
+            if cur in emitted_main:
+                target_a = node_anchor_map.get(cur)
+                if target_a:
+                    cur_title = display_title(cur)
+                    lbl = f"→ 合流至「{cur_title}」"
+                    records.append({
+                        "kind": "section",
+                        "role": "jump_only",
+                        "text": lbl,
+                        "links": [{"label": lbl, "target": target_a}],
+                    })
+                break
+
+            superset_next = _try_collapse_superset_gate(cur)
+            if superset_next is not None:
+                cur = superset_next
+                continue
+
+            emitted_main.add(cur)
+            emit_node_body(
+                cur,
+                part_title=cur_part.get("title") or "",
+                part_key=part_key,
+            )
+
+            dead_edges, div_edges, surv_edges = _classify_surv_edges(cur)
+
+            emit_dead_triggers(cur, dead_edges)
+
+            for e, target_p in div_edges:
+                label = _format_edge_label(e, default=f"进入{target_p['title']}")
+                records.append({
+                    "kind": "choice",
+                    "text": label,
+                    "links": [
+                        {
+                            "label": f"→ 进入「{target_p['title']}」",
+                            "target": target_p["_anchor"],
+                        }
+                    ],
+                })
+
+            if not surv_edges:
+                break
+
+            # Group surviving intra-part edges by dst_node in first-seen order
+            dst_groups: list[tuple[str, list[dict[str, Any]]]] = []
+            group_idx: dict[str, int] = {}
+            for e in surv_edges:
+                d = e["dst_node"]
+                if d not in group_idx:
+                    group_idx[d] = len(dst_groups)
+                    dst_groups.append((d, [e]))
+                else:
+                    dst_groups[group_idx[d]][1].append(e)
+
+            if len(dst_groups) == 1:
+                dst, elist = dst_groups[0]
+                if len(elist) > 1:
+                    report["parallel_edge_groups"] += 1
+                    for e in elist:
+                        records.append({
+                            "kind": "choice",
+                            "text": _format_src_edge(cur, e, default=display_title(dst)),
+                        })
+                elif elist[0].get("choice_text") or elist[0].get("condition") or (cur, dst) in superset_unlock_hints:
+                    records.append({
+                        "kind": "choice",
+                        "text": _format_src_edge(cur, elist[0]),
+                    })
+
+                if dst == merge_stop:
+                    break
+                if dst in stop_nodes:
+                    emit_stop_jump(dst)
+                    break
+                cur = dst
+                continue
+
+            # Multiple distinct destinations -> Fork!
+            branch_dsts = [d for d, _ in dst_groups]
+            allowed = surviving_nodes - other_part_entries - stop_nodes
+            merge_node = _find_reconvergence(
+                branch_dsts, out_edges, allowed, stop_nodes, emitted_main
+            )
+
+            interiors = [
+                _collect_bubble_interior(
+                    d, merge_node, out_edges, allowed, stop_nodes, emitted_main
+                )
+                for d in branch_dsts
+            ]
+            bubble_chars = sum(
+                nodes[x]["char_count"] for bset in interiors for x in bset
+            )
+            lf_cfg = long_forks_cfg.get(cur)
+            is_long_fork = (lf_cfg is not None) or (
+                merge_node is not None and bubble_chars > long_fork_chars
+            )
+
+            if is_long_fork:
+                report["long_forks"] += 1
+                lf_cfg = lf_cfg or {}
+                fork_title = (
+                    lf_cfg.get("chapter_title")
+                    or f"【选项分歧点：{display_title(cur)}】"
+                )
+                fork_anchor = f"fork-{cur}"
+                records.append({
+                    "kind": "pagebreak",
+                    "chapter_title": fork_title,
+                    "anchor": fork_anchor,
+                })
+
+                merge_anchor = f"merge-{merge_node}" if merge_node else ""
+                if merge_node:
+                    pending_node_anchors[merge_node] = merge_anchor
+                    node_anchor_map[merge_node] = merge_anchor
+
+                backlinks_cfg = lf_cfg.get("backlinks") or {}
+                branch_titles_cfg = lf_cfg.get("branch_titles") or {}
+
+                for dst, elist in dst_groups:
+                    if len(elist) > 1:
+                        report["parallel_edge_groups"] += 1
+                    b_anchor = f"fork-{cur}-{dst}"
+                    b_title = branch_titles_cfg.get(dst) or _format_src_edges_summary(
+                        cur, elist, display_title(dst)
+                    )
+                    records.append({
+                        "kind": "section",
+                        "role": "branch_item",
+                        "text": f"【分支：{b_title}】",
+                        "anchor": b_anchor,
+                    })
+                    if dst in branch_titles_cfg and len(elist) > 1:
+                        for e in elist:
+                            records.append({
+                                "kind": "choice",
+                                "text": _format_src_edge(cur, e, default=b_title),
+                            })
+
+                    compile_segment(dst, cur_part, stop_nodes, merge_stop=merge_node)
+
+                    end_links: list[dict[str, str]] = []
+                    if merge_node:
+                        m_title = display_title(merge_node)
+                        end_links.append({
+                            "label": f"→ 合流继续主线：{m_title}",
+                            "target": merge_anchor,
+                        })
+
+                    linked_pids = backlinks_cfg.get(dst)
+                    if isinstance(linked_pids, str):
+                        linked_pids = [linked_pids]
+                    for pid in linked_pids or []:
+                        if pid in part_by_id:
+                            tp = part_by_id[pid]
+                            route_backlinks[pid].append((b_anchor, b_title))
+                            end_links.append({
+                                "label": f"→ 前往「{tp['title']}」",
+                                "target": tp["_anchor"],
+                            })
+
+                    if end_links:
+                        records.append({
+                            "kind": "section",
+                            "role": "fork_note",
+                            "text": f"【分歧「{b_title}」结束】",
+                            "links": end_links,
+                        })
+
+                if merge_node:
+                    m_title = (
+                        lf_cfg.get("merge_title")
+                        or display_title(merge_node)
+                        or f"合流：{merge_node}"
+                    )
+                    records.append({
+                        "kind": "pagebreak",
+                        "chapter_title": m_title,
+                        "anchor": merge_anchor,
+                    })
+                    records.append({
+                        "kind": "section",
+                        "role": "branch_end",
+                        "text": "【长分流结束·合流】",
+                    })
+                    cur = merge_node
+                    continue
+                break
+
+            # Short reconverging bubble (or inline non-reconverging short branches)
+            report["short_bubbles"] += 1
+            prev_bubble_id = current_bubble_id
+            current_bubble_id = f"bubble-{cur}"
+            has_choice = any(
+                (e.get("choice_text") or "").strip()
+                for _, elist in dst_groups
+                for e in elist
+            )
+            start_text = "【选项分支开始】" if has_choice else "【条件分支开始】"
+            end_text = "【选项结束】" if has_choice else "【条件分支结束】"
+            records.append({
+                "kind": "section",
+                "role": "branch_start",
+                "text": start_text,
+            })
+
+            # General N-way inline fuzzy diff on reconverging single-node bubbles
+            did_inline_diff = False
+            if (
+                merge_node is not None
+                and len(dst_groups) >= 2
+                and all(len(interiors[idx]) == 1 for idx in range(len(dst_groups)))
+                and all(dst not in emitted_main for dst, _ in dst_groups)
+            ):
+                all_single_exit = all(
+                    {
+                        e["dst_node"]
+                        for e in out_edges.get(dst, [])
+                        if not e.get("is_dead_end")
+                    }
+                    <= {merge_node}
+                    for dst, _ in dst_groups
+                )
+                if all_single_exit:
+                    base_d = dst_groups[0][0]
+                    all_mergeable = all(
+                        _is_merge_diff(base_d, dst_groups[k][0], allow_small_heuristic=True)
+                        for k in range(1, len(dst_groups))
+                    )
+                    if all_mergeable:
+                        branch_items = [
+                            (
+                                nodes[dst].get("records") or [],
+                                _format_src_edges_summary(cur, elist, display_title(dst)),
+                            )
+                            for dst, elist in dst_groups
+                        ]
+                        nway_res = _build_nway_inline_diff(
+                            branch_items,
+                            book_id=book_id,
+                            branch_node_ids=[dst for dst, _ in dst_groups],
+                            db=db_path,
+                            use_llm=use_llm,
+                        )
+                        if nway_res is not None:
+                            diff_recs, nway_deduped = nway_res
+                            if has_choice:
+                                for (dst, elist), (_, lbl) in zip(dst_groups, branch_items):
+                                    for e in elist:
+                                        records.append({
+                                            "kind": "choice",
+                                            "text": _format_src_edge(cur, e, default=lbl),
+                                        })
+                            for _, elist in dst_groups:
+                                if len(elist) > 1:
+                                    report["parallel_edge_groups"] += 1
+                            for dst, _ in dst_groups:
+                                emitted_main.add(dst)
+                                emission_counts[dst] += 1
+                            if base_d in merge_diff_nodes and not node_anchor_map.get(base_d):
+                                base_anchor = f"node-{base_d}"
+                                for r in diff_recs:
+                                    if r.get("kind") != "pagebreak":
+                                        r.setdefault("anchor", base_anchor)
+                                        node_anchor_map[base_d] = r["anchor"]
+                                        break
+                            emitted_in_part[part_key].append(base_d)
+                            merged_nodes_count += len(dst_groups) - 1
+                            deduped_records_count += nway_deduped
+
+                            diff_recs = _process_node_images(
+                                diff_recs,
+                                cur_part.get("title") or "",
+                                " / ".join(display_title(d) for d, _ in dst_groups),
+                                bubble_id=current_bubble_id,
+                            )
+                            records.extend(diff_recs)
+                            did_inline_diff = True
+
+            if not did_inline_diff:
+                for b_idx, (dst, elist) in enumerate(dst_groups, 1):
+                    if len(elist) > 1:
+                        report["parallel_edge_groups"] += 1
+                    branch_label = _format_src_edges_summary(cur, elist, display_title(dst))
+
+                    if dst in emitted_main and node_anchor_map.get(dst):
+                        lbl = f"【分支 {b_idx}：{branch_label} → 合流至「{display_title(dst)}」】"
+                        records.append({
+                            "kind": "section",
+                            "role": "jump_only",
+                            "text": lbl,
+                            "links": [{"label": lbl, "target": node_anchor_map[dst]}],
+                        })
+                        continue
+                    if dst in stop_nodes and dst in surviving_nodes and dst not in other_part_entries:
+                        target_a = node_anchor_map.get(dst) or pending_node_anchors.setdefault(dst, f"node-{dst}")
+                        lbl = f"【分支 {b_idx}：{branch_label} → 衔接至「{display_title(dst)}」】"
+                        records.append({
+                            "kind": "section",
+                            "role": "jump_only",
+                            "text": lbl,
+                            "links": [{"label": lbl, "target": target_a}],
+                        })
+                        continue
+                    if dst == merge_node:
+                        records.append({
+                            "kind": "section",
+                            "role": "branch_item",
+                            "text": f"【分支 {b_idx}：{branch_label} → 直接合流】",
+                        })
+                        continue
+
+                    branch_header_idx = len(records)
+                    records.append({
+                        "kind": "section",
+                        "role": "branch_item",
+                        "text": f"【分支 {b_idx}：{branch_label}】",
+                    })
+                    compile_segment(dst, cur_part, stop_nodes, merge_stop=merge_node)
+                    emitted_slice = records[branch_header_idx + 1 :]
+                    if (
+                        len(emitted_slice) == 1
+                        and emitted_slice[0].get("kind") == "section"
+                        and emitted_slice[0].get("role") == "jump_only"
+                        and emitted_slice[0].get("links")
+                    ):
+                        jrec = emitted_slice[0]
+                        jtxt = (jrec.get("text") or "").lstrip("→↩ ").strip()
+                        lbl = f"【分支 {b_idx}：{branch_label} → {jtxt}】"
+                        collapsed_rec: dict[str, Any] = {
+                            "kind": "section",
+                            "role": "jump_only",
+                            "text": lbl,
+                            "links": [{"label": lbl, "target": jrec["links"][0]["target"]}],
+                        }
+                        if jrec.get("anchor"):
+                            collapsed_rec["anchor"] = jrec["anchor"]
+                        records[branch_header_idx:] = [collapsed_rec]
+
+            current_bubble_id = prev_bubble_id
+
+            if merge_node and merge_node not in stop_nodes:
+                records.append({
+                    "kind": "section",
+                    "role": "branch_end",
+                    "text": end_text,
+                })
+                cur = merge_node
+                continue
+            break
+
+    # Compile all configured parts in order
+    for p in parts_cfg:
+        pid = str(p.get("id") or p.get("title") or p.get("entry") or "part")
+        p_norm = part_by_id[pid]
+        p_entry = p_norm.get("entry") or entry_node
+        if not p_entry or p_entry not in nodes:
+            continue
+
+        part_rec: dict[str, Any] = {
+            "kind": "part",
+            "text": p_norm.get("title") or pid,
+            "anchor": p_norm["_anchor"],
+        }
+        # Attach automatic backlinks from long forks + any static related_forks
+        back_links: list[dict[str, str]] = []
+        seen_targets: set[str] = set()
+        for b_anchor, b_title in route_backlinks.get(pid, []):
+            if b_anchor not in seen_targets:
+                seen_targets.add(b_anchor)
+                back_links.append({
+                    "label": f"↩ 回看前情分歧点：{b_title}",
+                    "target": b_anchor,
+                })
+        for rf in p_norm.get("related_forks") or []:
+            if isinstance(rf, dict) and rf.get("target") and rf["target"] not in seen_targets:
+                seen_targets.add(rf["target"])
+                back_links.append({
+                    "label": rf.get("label") or f"↩ 回看前情分歧点：{rf['target']}",
+                    "target": rf["target"],
+                })
+            elif isinstance(rf, str) and rf not in seen_targets:
+                seen_targets.add(rf)
+                back_links.append({"label": f"↩ 回看前情分歧点：{rf}", "target": rf})
+        if back_links:
+            part_rec["links"] = back_links
+
+        records.append(part_rec)
+        p_stops = set(p_norm.get("stop_nodes") or [])
+        compile_segment(p_entry, p_norm, p_stops)
+
+    # Safety sweep: if any surviving reachable nodes were not reached by configured parts
+    unemitted_surviving = sorted(surviving_nodes - emitted_main)
+    if unemitted_surviving:
+        extra_part = {"_id": "extra", "title": "其他未归类分支", "entry": "", "_anchor": "part-extra"}
+        records.append({"kind": "part", "text": extra_part["title"], "anchor": extra_part["_anchor"]})
+        for nid in unemitted_surviving:
+            if nid not in emitted_main:
+                compile_segment(nid, extra_part, set())
+
+    # Emit Dead-End / Bad-End Appendix
+    # Also sweep any dead_end_nodes not explicitly queued (if any)
+    for dnid in sorted(dead_end_nodes):
+        if dnid not in dead_end_queue and any(e["src_node"] in surviving_nodes for e in in_edges.get(dnid, [])):
+            dead_end_queue.append(dnid)
+
+    if dead_end_queue:
+        records.append({
+            "kind": "part",
+            "text": "附录：Bad End 与死胡同分支",
+            "anchor": "appendix-badends",
+        })
+        for entry_dead in dead_end_queue:
+            if entry_dead in emitted_dead or entry_dead not in nodes:
+                continue
+            report["dead_ends"] += 1
+            bad_anchor = f"badend-{entry_dead}"
+            pending_node_anchors.pop(entry_dead, None)
+            node_anchor_map[entry_dead] = bad_anchor
+            records.append({
+                "kind": "section",
+                "role": "badend_head",
+                "text": f"【Bad End：{display_title(entry_dead)}】",
+                "anchor": bad_anchor,
+            })
+
+            # Traverse this dead-end subgraph in BFS order
+            dq = deque([entry_dead])
+            subgraph_nodes: list[str] = []
+            while dq:
+                dn = dq.popleft()
+                if dn in emitted_dead or dn not in dead_end_nodes:
+                    continue
+                emitted_dead.add(dn)
+                subgraph_nodes.append(dn)
+                emit_node_body(
+                    dn,
+                    preferred_anchor=bad_anchor if dn == entry_dead else None,
+                    part_title="附录：Bad End 与死胡同分支",
+                    part_key="__dead__",
+                )
+                for e in out_edges.get(dn, []):
+                    nxt = e["dst_node"]
+                    if nxt in dead_end_nodes:
+                        if nxt not in emitted_dead:
+                            if e.get("choice_text") or e.get("condition"):
+                                records.append({
+                                    "kind": "choice",
+                                    "text": _format_edge_label(e),
+                                })
+                            dq.append(nxt)
+                        else:
+                            nxt_anchor = node_anchor_map.get(nxt) or f"badend-{nxt}"
+                            nxt_title = display_title(nxt)
+                            lbl = f"→ 后续同附录「{nxt_title}」"
+                            records.append({
+                                "kind": "section",
+                                "role": "jump_only",
+                                "text": lbl,
+                                "links": [{"label": lbl, "target": nxt_anchor}],
+                            })
+
+            ret_links: list[dict[str, str]] = []
+            seen_ret: set[str] = set()
+            for dn in subgraph_nodes:
+                for src_title, src_anchor in dead_backlinks.get(dn, []):
+                    if src_anchor not in seen_ret:
+                        seen_ret.add(src_anchor)
+                        ret_links.append({"label": f"↩ 返回正文分歧点：{src_title}", "target": src_anchor})
+            records.append({
+                "kind": "section",
+                "role": "badend_end",
+                "text": "【Bad End 结束】",
+                **({"links": ret_links} if ret_links else {}),
+            })
+
+    # Emit Event CG Gallery Appendix if non-cover assets exist
+    if group_map:
+        seen_order = [gid for gid in group_first_seen_order if gid in group_map]
+        unseen_order = sorted(gid for gid in group_map if gid not in seen_group_set)
+        ordered_gids = seen_order + unseen_order
+
+        records.append({
+            "kind": "part",
+            "text": "附录：CG 画廊",
+            "anchor": "appendix-cg-gallery",
+        })
+        gallery_chunk_imgs = 18
+        gallery_imgs_in_chap = 0
+        gallery_sec_idx = 1
+        records.append({
+            "kind": "pagebreak",
+            "chapter_title": f"CG 画廊（第 {gallery_sec_idx} 节）",
+        })
+
+        for g_idx, gid in enumerate(ordered_gids, 1):
+            variants = group_map[gid]
+            if gallery_imgs_in_chap > 0 and (
+                gallery_imgs_in_chap >= 15 or gallery_imgs_in_chap + len(variants) > gallery_chunk_imgs
+            ):
+                gallery_sec_idx += 1
+                records.append({
+                    "kind": "pagebreak",
+                    "chapter_title": f"CG 画廊（第 {gallery_sec_idx} 节）",
+                })
+                gallery_imgs_in_chap = 0
+
+            n_vars = len(variants)
+            group_caption = (
+                next(
+                    ((v.get("caption") or "").strip() for v in variants if (v.get("caption") or "").strip()),
+                    "",
+                )
+                or gid
+            )
+            occs = group_occurrences.get(gid, [])
+            count_suffix = f"（共 {n_vars} 张）" if n_vars > 1 else ""
+            unseen_suffix = "（未在本路径出场 / 隐藏 CG）" if not occs else ""
+            records.append({
+                "kind": "section",
+                "role": "branch_item",
+                "anchor": f"cggroup-{gid}",
+                "text": f"【CG {g_idx:03d}：{group_caption}{count_suffix}】{unseen_suffix}",
+            })
+
+            for v_idx, v in enumerate(variants, 1):
+                v_cap = (v.get("caption") or "").strip()
+                if n_vars > 1:
+                    img_cap = f"差分 {v_idx}/{n_vars}" + (
+                        f"：{v_cap}" if v_cap and v_cap != group_caption else ""
+                    )
+                else:
+                    img_cap = v_cap
+                records.append({
+                    "kind": "image",
+                    "asset_id": v["asset_id"],
+                    "group_id": gid,
+                    "src": v["rel_path"],
+                    "caption": img_cap,
+                })
+                gallery_imgs_in_chap += 1
+
+            if occs:
+                back_links: list[dict[str, str]] = []
+                for occ_a, p_title, s_title in occs[:5]:
+                    loc = (
+                        f"{p_title} · {s_title}"
+                        if p_title and s_title
+                        else (s_title or p_title or occ_a)
+                    )
+                    back_links.append({
+                        "label": f"↩ 跳转至出场剧情：{loc}",
+                        "target": occ_a,
+                    })
+                note_txt = (
+                    f"【本组 CG 共在正文出场 {len(occs)} 处（仅列出前 5 处）】"
+                    if len(occs) > 5
+                    else "【出场剧情回跳】"
+                )
+                records.append({
+                    "kind": "section",
+                    "role": "fork_note",
+                    "text": note_txt,
+                    "links": back_links,
+                })
+            else:
+                records.append({
+                    "kind": "section",
+                    "role": "fork_note",
+                    "text": "【未在本路径出场 / 隐藏 CG】",
+                })
+
+    unique_emitted = set(emission_counts.keys())
+    duplicates = [nid for nid, cnt in emission_counts.items() if cnt > 1]
+    missing_reachable = sorted(reachable - unique_emitted)
+    report.update({
+        "emitted_main_nodes": len(emitted_main),
+        "emitted_dead_nodes": len(emitted_dead),
+        "unique_emitted_nodes": len(unique_emitted),
+        "duplicate_emissions": len(duplicates),
+        "duplicate_node_ids": duplicates,
+        "missing_reachable_nodes": missing_reachable,
+        "coverage_pct": round(100.0 * len(unique_emitted) / max(len(reachable), 1), 2),
+        "emitted_record_count": len(records),
+        "cover": cover_path,
+        "gallery_stats": {
+            "total_assets": len(asset_map),
+            "non_cover_assets": sum(len(vs) for vs in group_map.values()),
+            "total_groups": len(group_map),
+            "appeared_groups": sum(1 for gid in group_map if gid in group_occurrences),
+            "unseen_groups": sum(1 for gid in group_map if gid not in group_occurrences),
+            "inline_occurrences": occ_counter,
+            "folded_variants": folded_count,
+            "l1_deduped": l1_deduped_count,
+            "merged_nodes": merged_nodes_count,
+            "deduped_records": deduped_records_count,
+            "short_window_cg_refs": short_window_cg_refs_count,
+        },
+    })
+    return records, report
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Compile a StoryGraphDB book to records/EPUB")
+    parser.add_argument("book_id", help="Book ID in StoryGraphDB")
+    parser.add_argument("--db", type=Path, default=DEFAULT_DB_PATH, help="SQLite DB path")
+    parser.add_argument("--emit", action="store_true", help="Write compiled records via emit.write_book")
+    parser.add_argument("--epub", type=Path, help="Build EPUB directly to this path")
+    parser.add_argument("--no-llm", action="store_true", help="Disable live magpie LLM calls (use cache + heuristic)")
+    args = parser.parse_args(argv)
+
+    db = StoryGraphDB(args.db)
+    book = db.load_book(args.book_id)
+    records, report = compile_book(book, db_path=args.db, use_llm=not args.no_llm)
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+    if args.emit:
+        emit.write_book(
+            root=book["book_id"],
+            records=records,
+            file=f"story_graph:{book['book_id']}",
+            engine=book.get("engine") or "",
+            title=book.get("title") or "",
+            cover=report.get("cover") or None,
+        )
+    if args.epub:
+        body, status = emit.normalise(records)
+        make_epub.build(
+            body + status,
+            args.epub,
+            title=book.get("title") or book["book_id"],
+            cover=report.get("cover") or None,
+        )
+        print(f"Built EPUB: {args.epub}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,77 @@
+[
+ {
+  "dir": "歌月十夜",
+  "root": "F:\\Galgame\\_extract\\059-Tsukihime\\歌月十夜",
+  "engine": "nscripter",
+  "nscript": [
+   "F:\\Galgame\\_extract\\059-Tsukihime\\歌月十夜\\nscript.dat"
+  ],
+  "pak": [],
+  "xp3": [],
+  "nsa": [
+   "F:\\Galgame\\_extract\\059-Tsukihime\\歌月十夜\\arc.nsa",
+   "F:\\Galgame\\_extract\\059-Tsukihime\\歌月十夜\\arc1.nsa"
+  ],
+  "exe": [
+   "歌月十夜汉化测试版.exe"
+  ],
+  "file_count": 29,
+  "extract": {
+   "script": "F:\\Galgame\\_extract\\059-Tsukihime\\歌月十夜\\nscript.dat",
+   "records": 22718,
+   "text_lines": 22163,
+   "chars": 446773,
+   "names": [],
+   "name_source": "none in script (name shown by game UI)",
+   "sample": [
+    "调试信息，见到此为游戏出错",
+    "跳过吗？",
+    "————在朦胧中醒来。",
+    "不知不觉，清晨已然来到了。",
+    "在温柔的阳光中睁开双眼。"
+   ]
+  }
+ },
+ {
+  "dir": "064-Hanachirasu",
+  "root": "F:\\Galgame\\_extract\\064-Hanachirasu",
+  "engine": "nitroplus",
+  "nscript": [],
+  "pak": [
+   "F:\\Galgame\\_extract\\064-Hanachirasu\\cg.pak",
+   "F:\\Galgame\\_extract\\064-Hanachirasu\\data.pak",
+   "F:\\Galgame\\_extract\\064-Hanachirasu\\mpeg.pak",
+   "F:\\Galgame\\_extract\\064-Hanachirasu\\script.pak",
+   "F:\\Galgame\\_extract\\064-Hanachirasu\\sound.pak",
+   "F:\\Galgame\\_extract\\064-Hanachirasu\\system.pak",
+   "F:\\Galgame\\_extract\\064-Hanachirasu\\voice.pak"
+  ],
+  "xp3": [],
+  "nsa": [],
+  "exe": [
+   "HanaChirasu.exe",
+   "HanaChirasu_cn.exe"
+  ],
+  "file_count": 202
+ },
+ {
+  "dir": "071-DraKoi",
+  "root": "F:\\Galgame\\_extract\\071-DraKoi",
+  "engine": "nitroplus",
+  "nscript": [],
+  "pak": [
+   "F:\\Galgame\\_extract\\071-DraKoi\\Dra+KoI v1.2\\cg.pak",
+   "F:\\Galgame\\_extract\\071-DraKoi\\Dra+KoI v1.2\\data.pak",
+   "F:\\Galgame\\_extract\\071-DraKoi\\Dra+KoI v1.2\\script.pak",
+   "F:\\Galgame\\_extract\\071-DraKoi\\Dra+KoI v1.2\\sound.pak",
+   "F:\\Galgame\\_extract\\071-DraKoi\\Dra+KoI v1.2\\system.pak"
+  ],
+  "xp3": [],
+  "nsa": [],
+  "exe": [
+   "DraKoICHSv1.2.exe",
+   "DraKoI原版.exe"
+  ],
+  "file_count": 8
+ }
+]

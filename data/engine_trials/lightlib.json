@@ -1,0 +1,63 @@
+{
+ "slug": "lightlib",
+ "engine": "light/Malie + Ikura GDL + CatSystem2 KIF",
+ "titles": [
+  {
+   "root": "057-Dies Irae",
+   "status": "ok",
+   "source": "malie_chs.exe#EXEC (PE-resource + zlib, 8,165,884 B) -> seg5 messages",
+   "codec": "utf-16le",
+   "records": 57192,
+   "chars": 1701121,
+   "chinese": false,
+   "notes": "汉化测试补丁仅序章+第一章部分中文（1,378 行），其余日文；按实抽取，tag=生肉；16 个语音前缀已映射，未确证前缀保留原名。",
+   "obstacle": ""
+  },
+  {
+   "root": "066-Ikabey",
+   "status": "ok",
+   "source": "data/system/exec.dat (1,488,798 B, EXEC v2)",
+   "codec": "utf-16le",
+   "records": 6158,
+   "chars": 169830,
+   "chinese": true,
+   "notes": "汉化版 exec.dat 全中文（6,024/6,154 行）；10 个语音前缀已映射。",
+   "obstacle": ""
+  },
+  {
+   "root": "025-Island",
+   "status": "ok",
+   "source": "ISLAND/cnscene.int (499 KIF entries) -> CatScene zlib",
+   "codec": "gbk",
+   "records": 43457,
+   "chars": 742866,
+   "chinese": true,
+   "notes": "汉化补丁 cnscene.int；逐串按 cp932 假名剔除日文副本，保留 44,715 行中文；1,188 行残留乱码为未译/未识别串。",
+   "obstacle": ""
+  },
+  {
+   "root": "105-Kana Imouto",
+   "status": "ok",
+   "source": "ISC (SM2MPX10, 60 entries) -> ED*.ISF (SECRETFILTER100a)",
+   "codec": "gbk",
+   "records": 16028,
+   "chars": 230375,
+   "chinese": true,
+   "notes": "汉化版 ISC 的 51 个 ISF；密钥表在 KANACHS.EXE 0x96A28；说话人取自正文“名字：「台词」”。",
+   "obstacle": ""
+  },
+  {
+   "root": "037-Iwaihime",
+   "status": "failed",
+   "source": "data/l/0.m..3.m (2.86 MB), data/sn.bin (447 KB)",
+   "codec": "",
+   "records": 0,
+   "chars": 0,
+   "chinese": false,
+   "notes": "CPK 为 CRI 素材包（bg/bgs/bgm/vo/se/sys），树内无明文脚本；exe 18.9 MB 无内嵌文本。",
+   "obstacle": "data/l/0.m 头 40 6e 12 00 dd 40 df fc：首 u32=1,208,896≈文件 664,095 的 1.82 倍，疑似“解压长度+自定义 LZSS”；整文件熵 7.727，无 zlib/gzip 魔数；cp932 与 UTF-16LE 解码假名仅 2,382/2,559 且无可读句（UTF-16LE 汉字 122,844 是二进制落 CJK 区间的伪命中）；sn.bin 熵 7.724 同样无魔数。sys.cpk 头 43 50 4b 20 ff ... 40 55 54 46，是明文 CRI @UTF 目录，只含素材。需先解 .m 的 LZSS/VM 字节码，本轮 40 分钟止损。"
+  }
+ ],
+ "format_notes": "1) light 系 .lib（picture/voice/bgm/se/screen/extra/as）只是媒体包，脚本不在里面：057 的剧本是 malie_chs.exe 的 PE 资源 EXEC（type/name 均 EXEC，zlib 78 9c，解压 8,165,884 B）；066 是 data/system/exec.dat 明文。EXEC=段0 ident 表 + seg3 字符串池（NUL 分隔 UTF-16LE）+ seg5 消息池 + seg6 偏移表。\n2) 消息 token：0007 引导 voice/ruby/pause/page；裸 0001-0006 为变色/样式/表情；000A 硬换行；说话人取首个 voice 前缀 v_xxx。\n3) 057 汉化=malie_chs.exe（仅序章+第一章 1,378 行）；066 汉化=exec.dat 全量中文。\n4) Island：KIF 目录用 __key__.dat 的 length 作 MT 种子（CatSystem2 用 69069-LCG 旧式 MT）；Blowfish 用 GARbro 镜像轮序 + LE u32；V_CODE2 的 16 字节需按 u32 字节反序才解出 ASCII。cnscene.int 内日/中两份，按 cp932 假名逐串剔除日文。\n5) Kana：SM2MPX10 头 8B + u32 count + u32 hdr_size，条目 12B 名 + u32 off + u32 size；ISF 尾 SECRETFILTER100a，密钥由 EXE 内 UOB0 后 0x800 字节表两阶段 XOR；正文在 op 0x2B/0x2C，GBK 编码。",
+ "blocked": "037-Iwaihime 未解（.m 自定义压缩/VM），其余 4 部已出书。"
+}

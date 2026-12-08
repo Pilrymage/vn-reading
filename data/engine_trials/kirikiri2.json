@@ -1,0 +1,41 @@
+{
+  "slug": "kirikiri2",
+  "engine": "KiriKiri2 / KiriKiriZ (XP3 链式索引 + PSB/.scn 两段常量 XOR + PSB 树还原说话人)",
+  "titles": [
+    {
+      "root": "068-11 Eyes",
+      "status": "ok",
+      "source": "补丁/解密补丁/11eyes_chs.xp3（2,807,856 B，731 条全真名）内的 385 个 scenario/*.txt；data.xp3（1,770,308,259 B，3825 条真名）为日文原版",
+      "codec": "utf-16le",
+      "records": 49351,
+      "chars": 927719,
+      "chinese": true,
+      "notes": "三层全通。索引=普通 KiriKiri2 XP3（真实 UTF-16 文件名 + adlr=adler32）；内容层是真 CXDEC/EarlyDynamicXcode，参数不必从 exe 反推——汉化补丁自带 补丁/解密补丁/xp3filter.tjs，里面就是完整的 4096 字节控制块 + TJS 版算法，逐行移植即可。hash 用索引里的 adlr 值。中文来自 11eyes_chs.xp3 的 scenario/*.txt（Lass 方言，UTF-16LE，【ゆか/由佳】双语说话人、[seladd text=\"…\"] 选项）。ci_text 中89% 日0% 无硬错误。",
+      "obstacle": ""
+    },
+    {
+      "root": "094-Atri My Dear Moments",
+      "status": "ok",
+      "source": "vol1.xp3（1,665,410,081 B，4984 条）内 34 个 b*.ks.scn + data.xp3 的 34 个 .ks",
+      "codec": "utf-8",
+      "records": 8645,
+      "chars": 126899,
+      "chinese": true,
+      "notes": "官方多语言 Steam 版。对白是 PSB 树节点：[说话人, null, [[槽内名字, 槽内文本], ...], null, 行号, {命令}]，槽位顺序为 日/英/简/繁，narration 是短形式 [null, [[…]]]。按内容打分选槽（简3/中2/繁1/日0），因此简体与繁体不会混在一句里，说话人取所选槽自带的名字（夏生/亚托莉/水菜萌/龙司…）。这一步同时修复了上一版的两个缺陷：字符串池是按字典序排的（旧书等于按字母序排句），且没有 speaker（旧 speech 只有 84 条）。ci_text 中95% 日0%，speech 4,076 条 = 47.3%，47 个说话人。",
+      "obstacle": ""
+    },
+    {
+      "root": "069-9 Nine",
+      "status": "partial",
+      "source": "data.xp3（527,268,664 B，1227 条）内 49 个 scn/*.txt.scn",
+      "codec": "cp932",
+      "records": 10753,
+      "chars": 233149,
+      "chinese": false,
+      "notes": "对白节点是 [说话人, 头衔, 文本, 附加, 行号, {命令}]（长形节点有 9 个字段，末尾两格是去标记后的同文本副本，只取第 2 格）。说话人直接取节点首字段：翔 2,281 / 春風 2,123 / 天 653 / ソフィーティア 448 / 希亜 396…，连头衔字段（如 蓮夜 的「司令官」）也在。speech 7,165 条 = 66.6%，13 个说话人；ci_text 日79% 生肉、无硬错误。中文仍不可得，见 blocked。",
+      "obstacle": "中文在 Enigma 壳内，实测无可读明文：nine_haruiro_CHS.exe 45,768,192 B，PE 段 .enigma1 raw_off=0x00435E00 raw_size=0x0272D000（41,078,784 B）。整段 dump 后字节熵 7.660 bits/byte（8.0=压缩/加密），GBK 扫描得 44,401 条 ≥12 字游程、31,653 条“汉字占比>40%”候选，但其中含 ≥2 个中文虚词（的了是我你在不这会…）的仅 60 条，且全部是乱码或「耽担丹郸胆旦氮但淡弹…」这类按码位排序的字符表；UTF-16LE 侧 38,526 条 ≥8 字游程、72 条含虚词，同样全是「亜唖娃阿哀愛…」JIS 排序表。样例 hex（文件 0x435FEB）：b7e1b1d4 ac4ae540 ×3 + 00000000 00040000 03000000 06000000 —— 8 字节周期串，不是文本。结论：段内无明文中文，需脱壳（Enigma Protector）才能取。"
+    }
+  ],
+  "format_notes": "1) 【核心纠正】9-nine 与 ATRI 的 XP3 **内容层没有加密**：xp3brute inspect 报 plain=true，read_entry() 取 startup.tjs 直接是 'TJS2100\\0<..DATA'。上一轮把明文当密文再解密，才得出『key3 随位置漂移』这种自相矛盾的结论，31 分钟 unpack 零产出也是因为在一个不存在的内容密钥上爆破。\n2) 真正加密的是 **.scn 载荷（PSB）**，两段常量 XOR：mask1 = raw[0]^'P'（解开即 'PSB\\0'+u32 ver 3），第一段 [0,boundary)、第二段 [boundary,EOF)；boundary = (索引 adlr 的 adler32 & 0x1EB) + 0x1EF（508..1002）。实测 atri b101: adler=0x681d71f8 → 983, mask1=0x13, mask2=0x81；nine c01a: adler=0x530866ec → 727, mask1=0x88。mask2 用文件尾部多窗口 × 256 键暴力恢复。\n3) 打分必须用**平假名**加权并惩罚半角片假名（U+FF61..FF9F）：CP932 下随机字节极易凑出全角片假名，用“假名总数”打分会把乱码判成日文——这是本轮最费时间的坑。编码也要按 title 分：ATRI 池是 UTF-8，9-nine 池是 CP932。\n4) **说话人在 PSB 树节点里，不在字符串表里**。字符串表是 NUL 分隔且按字典序排序（所以只扫字符串表会得到“按字母序排的句子”）+ 全部语言混在一池。正确做法是走树：\n   · 9-nine: [说话人, 头衔, 文本, 附加, 行号, {命令}]，长形 9 字段（末尾两格是去标记副本）\n   · ATRI: [说话人, null, [[槽内名, 槽内文本], …], null, 行号, {命令}]，槽位固定为 日/英/简/繁；narration 是短形式 [null, [[…]]]\n   节点形状按结构判定（语言表 = 全是 [str|None, str] 对的列表；9-nine 行 = [2] 是 str 且 [4] 是 int），**不要按 name-table 的 key id 硬编码**——两个 title 的 key id 不一样（atri 用 #21/#22，nine 用 #19/#20）。\n5) PSB 二进制布局（权威来源是本机 cargo 里的 emote-psb 0.8.0，xp3-brute 也链接它）：44 字节头 = 'PSB\\0' + u16 ver + u16 enc + u32 hdrlen + name_off + string_off + string_data_start + resource_off + resource_lengths + resource_data_start + entrypoint + u32 checksum。容器 = uint 数组(offsets[, names]) + 负载，子偏移相对负载起点；tag: 0x01 null / 0x04+N int / 0x0D+N uint 数组 / 0x15+N 字符串索引 / 0x20 list / 0x21 object。名字表 btree 的 id 可到 3 万级而数组只有 383 项，解析要容错跳过（lenient），否则整棵树崩。\n6) 11 Eyes（KiriKiri2）内容层才是真 CXDEC：**别反推参数**，汉化补丁的 补丁/解密补丁/xp3filter.tjs 就是完整实现（4096B 控制块 → 1024 个 u32；LCG 1103515245；17 指令 xcode VM；bondary=(hash&0x1EB)+0x1EF，第二段 hash=(hash>>16)^hash），hash 用索引 adlr。读取顺序是 **先 inflate 再解密**（arc=288 → 646 = info 原始大小）。\n7) F: 是 14.9TB 机械盘：被用户 robocopy（F:→E: 三套美剧 /MT:8）占满时实测读 8 KB 要 110 秒、4 MB 要 2,230 秒；空闲时 1 MB 只要 119 ms。任何“按条随机读”的方案必须先整批缓存到 %TEMP%（extract_kkz_cache.py）再本地迭代，否则会假死。",
+  "blocked": "9 Nine 的中文：nine_haruiro_CHS.exe 为 Enigma Protector 壳，.enigma1 段 41,078,784 B 熵 7.660，GBK/UTF-16 两侧均扫不出散文（含虚词的候选全是字符表或周期串），需脱壳。日文原文已抽出 233,149 字并带说话人。"
+}

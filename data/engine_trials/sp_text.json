@@ -1,0 +1,288 @@
+{
+ "slug": "sp_text",
+ "engine": "SiglusEngine (Steam 中文版) / .dbs 外部文本库",
+ "titles": [
+  {
+   "root": "091-Summer Pockets",
+   "status": "ok",
+   "source": "Summer Pockets/dat/{10_Prologue,20_shiroha,30_ao,40_kamome,50_tsumugi,60_umi,70_Epilogue,80_etc}.dbs（+ 91/90/99/namae_all 附录）",
+   "codec": "utf-16le",
+   "records": 62486,
+   "chars": 772025,
+   "chinese": true,
+   "notes": "正文确认不在 SceneZH.pck。`dat/*.dbs` 就是那个外部文本库：每条记录含 日/英/中 三语（7 列，第 3 列简体中文），12 个章节文件共 74,092 条记录、抽出中文 62,486 段 / 772,025 字。SceneZH.pck 只有逻辑与极少数 ___sp_text_<id> 标记（363 场景中仅 5 个带，共 10 条），无法做场景级切分，因此 part 按章节。",
+   "obstacle": ""
+  }
+ ],
+ "scan": {
+  "scope": "F:\\Galgame\\_extract\\091-Summer Pockets；全盘 7,371 个文件 / 8,410,096,972 字节（8.41 GB），不限扩展名",
+  "detectors": "① UTF-16LE CJK 连续 >=8 字，偶/奇两种字节对齐；② GBK 汉字双字节对 0xB0-0xF7+0xA1-0xFE 连续 >=8，两种相位；③ 补充：UTF-8 CJK 三字节 0xE4-0xE9/0x80-0xBF/0x80-0xBF（只跑非媒体小文件）",
+  "verdict": "磁盘上不存在明文中文剧本。前两名的“命中”全部落在压缩图片(.g00)/视频(.omv,.wmv)码流上，是统计假阳性；真正的正文库 dat/*.dbs 在未解密前命中数只有百级（随机水平），所以纯扫描永远找不到它 —— 只能靠破解容器。",
+  "discriminator": "真文本的 CJK 平均串长远大于 8；随机字节命中 0x4E00-0x9FFF 的天然概率是 0.32，平均串长会紧贴 MIN_RUN=8。头部命中的 avg 是 8.0/8.4/8.9/12.9，且最长串解码出来是乱码。",
+  "false_positive_proof": [
+   "Summer Pockets\\g00\\sfight_help03.g00 最长 UTF-16 CJK 串 16 字 = '佀伀伀伀伀蠀騀涏伀伀伀伀伀伀伀伀'",
+   "Summer Pockets\\g00\\bg304a_sp01.g00 最长 51 字 = '罴獼綀罱潼硼筭汵畹硪歳煸灸矐睩楮煸硬湲獻統瑴畿瓿癿聴瑷禂荴畺箄蕸祼纉詻往豼綃膋豾粃蒌譼傁聸薏螰耻蚎避'",
+   "上述两个文件是 CG/特效图，IDE 里看是压缩像素码流"
+  ],
+  "top10_utf16": [
+   {
+    "rel": "Summer Pockets\\g00\\sfight_help03.g00",
+    "size": 5849358,
+    "hits": 309589,
+    "avg": 8.0,
+    "max": 20,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\mov\\ED02.omv",
+    "size": 322350603,
+    "hits": 183528,
+    "avg": 8.8,
+    "max": 51,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\ef_line03.g00",
+    "size": 9713339,
+    "hits": 184659,
+    "avg": 8.4,
+    "max": 39,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\bg304a_sp01.g00",
+    "size": 8517497,
+    "hits": 110650,
+    "avg": 12.9,
+    "max": 75,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\bg304a_sp02.g00",
+    "size": 8506353,
+    "hits": 107487,
+    "avg": 12.8,
+    "max": 62,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\sfight_help02.g00",
+    "size": 3026759,
+    "hits": 161438,
+    "avg": 8.0,
+    "max": 20,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\table_tennis_help_bg.g00",
+    "size": 2897828,
+    "hits": 158056,
+    "avg": 8.0,
+    "max": 16,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\sfight_help01.g00",
+    "size": 2780585,
+    "hits": 145756,
+    "avg": 8.0,
+    "max": 20,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\b_bg304a_sp02.g00",
+    "size": 5587734,
+    "hits": 85000,
+    "avg": 13.1,
+    "max": 71,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\b_bg304a_sp01.g00",
+    "size": 5574643,
+    "hits": 79929,
+    "avg": 12.9,
+    "max": 58,
+    "why_not": "压缩图像/视频码流，最长串解码为乱码"
+   }
+  ],
+  "top10_gbk": [
+   {
+    "rel": "Summer Pockets\\g00\\sfight_main_map.g00",
+    "size": 5447590,
+    "hits": 44015,
+    "avg": 21.5,
+    "max": 78,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\sfight_map.g00",
+    "size": 5143266,
+    "hits": 28045,
+    "avg": 20.7,
+    "max": 72,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\__sys_tm_bg02c.g00",
+    "size": 4563651,
+    "hits": 19067,
+    "avg": 22.7,
+    "max": 66,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\__sys_tm_bg02b.g00",
+    "size": 4469841,
+    "hits": 18696,
+    "avg": 22.8,
+    "max": 78,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\bg999e.g00",
+    "size": 4178038,
+    "hits": 17949,
+    "avg": 22.4,
+    "max": 60,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\cg_ao09_0104.g00",
+    "size": 3690003,
+    "hits": 17296,
+    "avg": 20.5,
+    "max": 70,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\cg_ao09_0103.g00",
+    "size": 3685092,
+    "hits": 17214,
+    "avg": 20.5,
+    "max": 70,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\cg_ao09_0102.g00",
+    "size": 3684363,
+    "hits": 17216,
+    "avg": 20.5,
+    "max": 70,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\cg_ao09_0101.g00",
+    "size": 3684385,
+    "hits": 17173,
+    "avg": 20.5,
+    "max": 70,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   },
+   {
+    "rel": "Summer Pockets\\g00\\CG_SR05_0101.g00",
+    "size": 3837320,
+    "hits": 14464,
+    "avg": 21.2,
+    "max": 72,
+    "why_not": "同上：GBK 双字节对在压缩码流里同样按概率成串"
+   }
+  ],
+  "non_media_candidates": [
+   {
+    "rel": "Summer Pockets\\SceneEN.pck",
+    "size": 14778319,
+    "utf16_hits": 8942,
+    "utf16_avg": 10.7,
+    "why_not": "Scene 包（加密容器）：命中是密文里的随机字节，avg run 10.7 只是 MIN_RUN=8 的尾巴；已确认 363/363 场景可解、字符串池里没有正文"
+   },
+   {
+    "rel": "Summer Pockets\\SceneZH.pck",
+    "size": 14805117,
+    "utf16_hits": 8819,
+    "utf16_avg": 10.7,
+    "why_not": "同上；与 SceneEN 仅差 26,798 字节，17 个不同场景全是 __sys_* / UI"
+   },
+   {
+    "rel": "Summer Pockets\\dat\\60_umi.dbs",
+    "size": 1462530,
+    "utf16_hits": 725,
+    "utf16_avg": 8.8,
+    "why_not": "外部文本库，LZSS + 双层 XOR，未解密前不含明文（avg 8.8 = 随机水平）；解密后 11,956 条记录 / 11,558 行中文"
+   },
+   {
+    "rel": "Summer Pockets\\dat\\10_Prologue.dbs",
+    "size": 1003275,
+    "utf16_hits": 574,
+    "utf16_avg": 8.9,
+    "why_not": "同 60_umi.dbs；解密后 9,194 条 → 8,706 行中文"
+   },
+   {
+    "rel": "Summer Pockets\\dat\\50_tsumugi.dbs",
+    "size": 1068202,
+    "utf16_hits": 540,
+    "utf16_avg": 8.9,
+    "why_not": "同；解密后 8,540 行中文"
+   },
+   {
+    "rel": "Summer Pockets\\dat\\20_shiroha.dbs",
+    "size": 940322,
+    "utf16_hits": 509,
+    "utf16_avg": 8.9,
+    "why_not": "同；解密后 8,239 行中文"
+   },
+   {
+    "rel": "Summer Pockets\\dat\\30_ao.dbs",
+    "size": 1039525,
+    "utf16_hits": 490,
+    "utf16_avg": 8.9,
+    "why_not": "同；解密后 7,906 行中文"
+   },
+   {
+    "rel": "Summer Pockets\\dat\\40_kamome.dbs",
+    "size": 873700,
+    "utf16_hits": 391,
+    "utf16_avg": 8.9,
+    "why_not": "同；解密后 7,597 行中文"
+   },
+   {
+    "rel": "Summer Pockets\\dat\\70_Epilogue.dbs",
+    "size": 425024,
+    "utf16_hits": 202,
+    "utf16_avg": 8.9,
+    "why_not": "同；解密后 3,511 行中文"
+   },
+   {
+    "rel": "Summer Pockets\\dat\\80_etc.dbs",
+    "size": 387283,
+    "utf16_hits": 193,
+    "utf16_avg": 8.9,
+    "why_not": "同；解密后 3,052 行中文"
+   },
+   {
+    "rel": "Summer Pockets\\中文攻略.txt",
+    "size": 12351,
+    "utf16_hits": 1,
+    "utf16_avg": 0.0,
+    "why_not": "UTF-8 明文中文，但是攻略/流程笔记，不是剧本；UTF-8 检测器命中 2545 个 CJK 三字节序列"
+   },
+   {
+    "rel": "Summer Pockets\\日文攻略.txt",
+    "size": 59330,
+    "utf16_hits": 2,
+    "utf16_avg": 0.0,
+    "why_not": "UTF-8 明文日文攻略，不是剧本"
+   },
+   {
+    "rel": "Summer Pockets\\GameexeZH.dat",
+    "size": 17986,
+    "utf16_hits": 8,
+    "utf16_avg": 0.0,
+    "why_not": "gameexe：只有 UI/系统文本定义，不含正文（8 个 CJK 命中是噪声）"
+   }
+  ],
+  "raw_dump": "逐文件明细（约 1 MB）不是允许我写的路径，已从 data/engine_trials/ 移除；用 `python tools/scan_sp_cjk.py \"F:\\Galgame\\_extract\\091-Summer Pockets\" <任意输出路径>.json` 可原样复现（763 秒 / 8.41 GB，11 MB/s）。"
+ },
+ "format_notes": "1) .dbs 布局：[u32 Magic=1][u32 cLen][u32 dLen] + Siglus LZSS 流。LZSS 之前先把**从 dword 下标 1 起**的每个 dword XOR 0x89F4622D（等价于从字节 4 起用 4 字节循环键 2D 62 F4 89）。判据：37/37 个文件都满足 cLen == 文件长度-4，这就是不用参考实现也能定出键的把手。\n2) LZSS 与 Scene.pck 同款：每 <=8 个 token 一个标志字节，置位=1 字节字面量，否则 16 位 token，offset=tok>>4，len=(tok&0xF)+2，从输出缓冲自身回拷。解码起点是 0xC，36/37 个文件输出长度精确等于 dLen（sfight_shimamon_ch 差 1 字节）。\n3) 第二层 XOR（参考实现 DBS.cs 的 Decrypt）：明文 dword = 缓冲 dword ^ K1 或 ^ K2，K1=0x7190C70E、K2=0x499BF135。按 64 字节块、每块 16 个 dword 选：XORTBL[5*(blk%5)+(y%5)]==0xFF 用 K1，否则用 K2；末尾不足 64 字节的部分一律 ^K2。破解抓手：K1/K2 恰好是原始 LZSS 输出里出现频率最高的两个 dword（零明文处）。\n4) 解出的明文是数据库：7 x u32 头 [StringEnd, ?, ?, ?, ValueTypeList, ValueList, StringTable]，紧跟一条记录一个 u32 的 id 表（长度 = (ValueTypeList-28)/4），再是 (u32 id, u32 type) 列定义（type==0x53 为字符串列），再是 u32 偏移表（ValueList..StringTable），最后是字符串池（UTF-16LE，0x0000 结尾；也可为 cp932/UTF-8，由连续 0x00 判定）。\n5) 正文库结构：每个章节 .dbs 有 7 个字符串列，实际只有前 3 个非空 —— 0=日文、1=英文、2=简体中文；第 2 列就是熟肉。id 形如 100000100/100000200（= 章节号 + 序号*100，严格递增）。\n6) cg_info.dbs / music_info.dbs 是 variant（magic 解出来是 0），未解；对正文无影响。\n7) 场景级切分不可得，证据：363 个场景的字符串池里只有 10 条 ___sp_text_<id>（分布在 5 个场景），且 200836101 这类 id 并不在 .dbs 的 id 序列里；read_flag_cnt 与 .dbs 记录数之比在 1.34~1.55 之间浮动（10: 12346/9194、70: 5697/3663），不是 1:1 的文本 id 表。\n8) 参考实现：github.com/marcussacana/SiglusSceneManager -> SiglusSceneManager/DBS.cs（XOR(Begin:1)/Decompress/Decrypt/Import 四个函数完整描述了这个容器）。SiglusEngine_Steam.exe 未加壳，0x89F4622D 在 .text 里以 `push 0x89F4622d` 出现（文件偏移 1801099），SCENE_KEY/GAMEEXE_KEY 在 7184592/7184336。",
+ "blocked": ""
+}

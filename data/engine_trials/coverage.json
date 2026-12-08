@@ -1,0 +1,1545 @@
+{
+ "generated": "2026-11-29",
+ "method": "按引擎找权威计数（容器索引条目/场景槽/TOC 非零槽）→ 用提取器实际产出的条目数算覆盖率；<0.8 列嫌疑后逐本复核",
+ "threshold": 0.8,
+ "books_total": 80,
+ "books_with_coverage": 18,
+ "books_below_threshold": 7,
+ "confirmed_missing": [
+  "078-Little Busters"
+ ],
+ "granularity_verified": [
+  "024-Himawari",
+  "043-Forest",
+  "087-Angel Beats! First Beat"
+ ],
+ "suspects_unverified": [
+  "025-Island",
+  "042-Cannonball",
+  "076-Pygmalion of Overlapping Shadows"
+ ],
+ "fixed_this_round": [],
+ "rows": [
+  {
+   "book": "014-YU-NO",
+   "engine": "ai5win",
+   "family": "AI5WIN",
+   "file": "YU-NO/vMES.ARC",
+   "records": 91319,
+   "chars": 1578621,
+   "parts": 885,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "AI5WIN 的 vMES.ARC 是单包字节码，正文按 NUL 游程抽，没有条目表。"
+  },
+  {
+   "book": "019-Ever 17",
+   "engine": "kid-lnk",
+   "family": "KID LNK",
+   "file": "Ever17/script.dat",
+   "records": 25020,
+   "chars": 391510,
+   "parts": 6,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "KID LNK 是单一 script.dat，记录标记内嵌，没有条目表。"
+  },
+  {
+   "book": "021-Chaos;Head",
+   "engine": "renpy",
+   "family": "Ren'Py (.rpa/.rpyc)",
+   "file": "renpy:game\\script\\sce_000.rpyc",
+   "records": 39803,
+   "chars": 653738,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "game\\script\\sce_*.rpyc",
+    "count": 322,
+    "source": "game\\script（322 个 .rpyc）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "Ren'Py 场景自带标签，成书不输出 part/section，无法按条目对齐。"
+  },
+  {
+   "book": "022-Chaos;Child",
+   "engine": "MAGES/5pb SC3 (MPK v2 + .scx message banks + DXT5 glyph atlas)",
+   "family": "MAGES SC3 (MPK/CPK)",
+   "file": "USRDIR/script.mpk",
+   "records": 46185,
+   "chars": 880696,
+   "parts": 24,
+   "sections": 200,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "024-Himawari",
+   "engine": "catsystem2",
+   "family": "CatSystem2 (.int/.cst)",
+   "file": "update02.int",
+   "records": 53809,
+   "chars": 821468,
+   "parts": 7,
+   "sections": 86,
+   "authority": {
+    "label": "update02.int 的 .cst 条目",
+    "count": 464,
+    "source": "Himawari - The Sunflower -\\update02.int（KIF 586 条目，464 个 .cst）"
+   },
+   "units_with_text": 277,
+   "coverage": 0.597,
+   "status": "granularity",
+   "evidence": "277/464=0.597 复核为粒度：177 个 .cst 的字符串表只有 0x30 命令（frameoff/wait/fselect），10 个只含 1–2 条 UI 串（「未使用」「完结」），无正文。"
+  },
+  {
+   "book": "025-Island",
+   "engine": "catsystem2-kif",
+   "family": "CatSystem2 (.int/.cst)",
+   "file": "ISLAND\\cnscene.int (KIF -> CatScene zlib, Frontwing Blowfish)",
+   "records": 43457,
+   "chars": 742866,
+   "parts": 220,
+   "sections": 0,
+   "authority": {
+    "label": "cnscene.int 的 KIF 分块",
+    "count": 499,
+    "source": "ISLAND\\cnscene.int（KIF 499 分块）/ scene.int 同 499"
+   },
+   "units_with_text": 220,
+   "coverage": 0.441,
+   "status": "suspect",
+   "evidence": "分块≠场景：条目名被 Beaufort 打乱、扩展名不可信（一场景跨多块），220/499 不能当覆盖率；需按包内 .cst 重组后重算，留待下一轮。"
+  },
+  {
+   "book": "026-Hapymaher",
+   "engine": "cmvs-cpz5",
+   "family": "Purple CMVS (CPZ5)",
+   "file": "mai/sc/*.ps3 (151 files)",
+   "records": 42370,
+   "chars": 1200759,
+   "parts": 9,
+   "sections": 230,
+   "authority": {
+    "label": "mai\\sc\\*.ps3",
+    "count": 303,
+    "source": "Hapymaher\\（*.ps3 共 303 个，工具注记 151 个剧本）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": ".ps3 里日文块与汉化乱码块混排，成书只收日文块；条目粒度与 section 不对齐。"
+  },
+  {
+   "book": "029-Totono",
+   "engine": "N2System (Nitro+)",
+   "family": "Nitro+ N2System (.npa)",
+   "file": "nss.npa",
+   "records": 18227,
+   "chars": 295839,
+   "parts": 586,
+   "sections": 0,
+   "authority": {
+    "label": "nss.npa 的 .nss 条目",
+    "count": 676,
+    "source": "F:\\Galgame\\_extract\\029-Totono\\nss.npa"
+   },
+   "units_with_text": 586,
+   "coverage": 0.867,
+   "status": "ok",
+   "evidence": "87 个 .nss 无 <PRE> 块（系统/函数库），3 个有 <PRE> 但无正文（sys_edit/sys_save/e2000 调试）；586/676=0.867 是剧本占比，非缺失。"
+  },
+  {
+   "book": "030-Raging Loop-story",
+   "engine": "unity-textasset",
+   "family": "Unity (TextAsset/.as)",
+   "file": "ragingloop_Data/resources.assets",
+   "records": 36914,
+   "chars": 970137,
+   "parts": 9,
+   "sections": 319,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "Unity TextAsset 按资源块取，块内没有场景索引；成书的 part/section 来自脚本内标签。"
+  },
+  {
+   "book": "030-Raging Loop",
+   "engine": "unity-textasset",
+   "family": "Unity (TextAsset/.as)",
+   "file": "ragingloop_Data/resources.assets",
+   "records": 36914,
+   "chars": 970137,
+   "parts": 9,
+   "sections": 5,
+   "authority": {
+    "label": "同 `030-Raging Loop-story`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（9 part / 5 sec），与 `030-Raging Loop-story` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "031-Leyline",
+   "engine": "softpal",
+   "family": "SoftPal/Pal (PAC)",
+   "file": "data.pac!SCRIPT.SRC+TEXT.DAT",
+   "records": 19643,
+   "chars": 425560,
+   "parts": 1,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "033-Ciconia",
+   "engine": "PONScripter (07th Expansion)",
+   "family": "NScripter (nscript.dat)",
+   "file": "pscript.dat",
+   "records": 9683,
+   "chars": 327340,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "NScripter 把整部剧本装进单个 nscript.dat/0.txt，引擎没有「按条索引」；抽不全只会表现为解码失败，不会静默按条丢章。"
+  },
+  {
+   "book": "034-Flowers",
+   "engine": "iga",
+   "family": "IGA (Flowers)",
+   "file": "FLOWERS 秋篇/script.iga",
+   "records": 11370,
+   "chars": 316055,
+   "parts": 2,
+   "sections": 0,
+   "authority": {
+    "label": "script.iga 的 IGA 条目",
+    "count": null,
+    "source": "FLOWERS 秋篇\\script.iga（IGA0，条目数加密）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "条目数在头里被混淆，未解；成书 2 个 part。"
+  },
+  {
+   "book": "035-Meteor World Actor",
+   "engine": "artemis",
+   "family": "Artemis (.pfs)",
+   "file": "流星·世界演绎者V1.01.exe!ast",
+   "records": 52857,
+   "chars": 836947,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "036-Robotics;Notes",
+   "engine": "MAGES/5pb SC3 (CPK + MES/MSB)",
+   "family": "MAGES SC3 (MPK/CPK)",
+   "file": "s00.cpk (308 *.msb message banks)",
+   "records": 44334,
+   "chars": 909902,
+   "parts": 16,
+   "sections": 0,
+   "authority": {
+    "label": "s00.cpk 的 .msb 消息罐",
+    "count": 308,
+    "source": "s00.cpk（308 个 *.msb，工具注记）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "消息罐数已知，成书 16 个 part 是章节级。"
+  },
+  {
+   "book": "037-Iwaihime",
+   "engine": "iw2-lzss",
+   "family": "Iwaihime (iw2-lzss)",
+   "file": "data/l/2.m",
+   "records": 20644,
+   "chars": 436389,
+   "parts": 6,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "038-Adabana Odd Tales",
+   "engine": "gsiwin-silkys-plus (arc + lzss + stringmap)",
+   "family": "gsiwin / Silkys+ (EVB)",
+   "file": "data.arc",
+   "records": 6914,
+   "chars": 164859,
+   "parts": 7,
+   "sections": 40,
+   "authority": {
+    "label": "StringMap 场景",
+    "count": 39,
+    "source": "data.arc（StringMap 39 个简中场景）"
+   },
+   "units_with_text": 39,
+   "coverage": 1.0,
+   "status": "ok",
+   "evidence": "成书 7 个 part + 40 个 section，与 39 个场景一一对应。"
+  },
+  {
+   "book": "039-Sekien no Inganock-named",
+   "engine": "liarsoft",
+   "family": "Liar-soft (.xfl/.gsc)",
+   "file": "scr.xfl",
+   "records": 17766,
+   "chars": 471520,
+   "parts": 371,
+   "sections": 0,
+   "authority": {
+    "label": "同 `039-Sekien no Inganock`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（371 part / 0 sec），与 `039-Sekien no Inganock` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "039-Sekien no Inganock",
+   "engine": "liarsoft",
+   "family": "Liar-soft (.xfl/.gsc)",
+   "file": "scr.xfl",
+   "records": 17766,
+   "chars": 471520,
+   "parts": 371,
+   "sections": 0,
+   "authority": {
+    "label": "scr.xfl 的 .gsc 成员",
+    "count": 408,
+    "source": "F:\\Galgame\\_extract\\039-Sekien no Inganock\\scr.xfl"
+   },
+   "units_with_text": 371,
+   "coverage": 0.909,
+   "status": "ok",
+   "evidence": "37 个 .gsc 无任何文本块（66–4,000 B 的纯逻辑脚本）；371/408=0.909。"
+  },
+  {
+   "book": "040-Ourai no Gahkthun",
+   "engine": "liarsoft",
+   "family": "Liar-soft (.xfl/.gsc)",
+   "file": "scr.xfl + 29 个散装 .gsc",
+   "records": 31064,
+   "chars": 709156,
+   "parts": 137,
+   "sections": 0,
+   "authority": {
+    "label": "scr.xfl 129 + 散装 29 个 .gsc",
+    "count": 158,
+    "source": "scr.xfl + scr\\*.gsc"
+   },
+   "units_with_text": 137,
+   "coverage": 0.867,
+   "status": "ok",
+   "evidence": "包内 129 个 .gsc 里 111 个有正文（18 个空），加 29 个散装 = 137；0.867 正常。"
+  },
+  {
+   "book": "042-Cannonball",
+   "engine": "liarsoft",
+   "family": "Liar-soft (.xfl/.gsc)",
+   "file": "cannonball.r514783 (EVB, [r514783]CannonBall_chs_1.0)",
+   "records": 33690,
+   "chars": 616441,
+   "parts": 434,
+   "sections": 0,
+   "authority": {
+    "label": "散装 scr\\*.gsc（日文原版）",
+    "count": 626,
+    "source": "F:\\Galgame\\_extract\\042-Cannonball\\scr\\*.gsc"
+   },
+   "units_with_text": 433,
+   "coverage": 0.692,
+   "status": "suspect",
+   "evidence": "成书取自汉化补丁 EVB（cannonball.r514783）内的 .gsc，与本机日文原版不是同一套文件；日文原版 433/626=0.692，EVB 侧条目数未取到，不能判定。"
+  },
+  {
+   "book": "043-Forest-named",
+   "engine": "liarsoft",
+   "family": "Liar-soft (.xfl/.gsc)",
+   "file": "scr.xfl",
+   "records": 11942,
+   "chars": 378333,
+   "parts": 58,
+   "sections": 0,
+   "authority": {
+    "label": "同 `043-Forest`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（58 part / 0 sec），与 `043-Forest` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "043-Forest",
+   "engine": "liarsoft",
+   "family": "Liar-soft (.xfl/.gsc)",
+   "file": "scr.xfl",
+   "records": 11942,
+   "chars": 378333,
+   "parts": 58,
+   "sections": 0,
+   "authority": {
+    "label": "scr.xfl 的 .gsc 成员",
+    "count": 103,
+    "source": "F:\\Galgame\\_extract\\043-Forest\\scr.xfl"
+   },
+   "units_with_text": 65,
+   "coverage": 0.631,
+   "status": "granularity",
+   "evidence": "65/103=0.631 看似偏低，但包内全量文本重算得 380,511 字 vs 成书 378,333 字（差 0.6%），38 个空脚本是纯逻辑，非缺失。"
+  },
+  {
+   "book": "044-IO",
+   "engine": "advhd/wsc (rot-2 protected)",
+   "family": "AdvHD / WSC",
+   "file": "Rio.arc",
+   "records": 34592,
+   "chars": 644038,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "Rio.arc 的 WSC 条目",
+    "count": 287,
+    "source": "Ｉ／Ｏ‐revisionⅡ\\Rio.arc（ver=1,count=287）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "成书不输出 part/section，无法按条目对齐；条目数 287 与工具注记一致。"
+  },
+  {
+   "book": "047-Moon.",
+   "engine": "avg32",
+   "family": "AVG32",
+   "file": "MOON..cdi",
+   "records": 28561,
+   "chars": 421969,
+   "parts": 1,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "AVG32 的 SEEN.TXT 是单文件字节码，索引即文件本身。"
+  },
+  {
+   "book": "048-Myth",
+   "engine": "",
+   "family": "Ren'Py (.rpa/.rpyc)",
+   "file": "renpy:scenario.rpa",
+   "records": 72988,
+   "chars": 2493542,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "scenario.rpa 的 .rpyc",
+    "count": 485,
+    "source": "MYTH\\game\\scenario.rpa（485 条，含 build.rpyc/defines 等非剧本）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "485 里有引擎/定义文件，需先剔除才能当权威计数。"
+  },
+  {
+   "book": "050-428 Shibuya Scramble-story",
+   "engine": "chunsoft-agar+sns",
+   "family": "Chunsoft AGAR",
+   "file": "shibuya_desktop_data_core.wad!script/to.sns64",
+   "records": 31830,
+   "chars": 643053,
+   "parts": 10,
+   "sections": 98,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "AGAR 的 WAD 里是逐个脚本文件，成书按章切分，条目数未与 section 对齐。"
+  },
+  {
+   "book": "050-428 Shibuya Scramble",
+   "engine": "chunsoft-agar+sns",
+   "family": "Chunsoft AGAR",
+   "file": "shibuya_desktop_data_core.wad!script/to.sns64",
+   "records": 31830,
+   "chars": 643053,
+   "parts": 0,
+   "sections": 94,
+   "authority": {
+    "label": "同 `050-428 Shibuya Scramble-story`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 94 sec），与 `050-428 Shibuya Scramble-story` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "051-Rose Guns Days-story",
+   "engine": "nscripter",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscript.dat",
+   "records": 40990,
+   "chars": 1188066,
+   "parts": 6,
+   "sections": 29,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "NScripter 把整部剧本装进单个 nscript.dat/0.txt，引擎没有「按条索引」；抽不全只会表现为解码失败，不会静默按条丢章。"
+  },
+  {
+   "book": "051-Rose Guns Days",
+   "engine": "nscripter",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter",
+   "records": 40990,
+   "chars": 1188066,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "同 `051-Rose Guns Days-story`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 0 sec），与 `051-Rose Guns Days-story` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "052-Higanbana no Saku Yoru ni",
+   "engine": "nscripter",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter",
+   "records": 7635,
+   "chars": 278917,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "NScripter 把整部剧本装进单个 nscript.dat/0.txt，引擎没有「按条索引」；抽不全只会表现为解码失败，不会静默按条丢章。"
+  },
+  {
+   "book": "054-Killer Queen",
+   "engine": "nscripter",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter",
+   "records": 37342,
+   "chars": 738817,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "NScripter 把整部剧本装进单个 nscript.dat/0.txt，引擎没有「按条索引」；抽不全只会表现为解码失败，不会静默按条丢章。"
+  },
+  {
+   "book": "057-Dies Irae",
+   "engine": "malie (light, EXEC in PE resource, zlib)",
+   "family": "malie (light)",
+   "file": "Dies irae ～Acta est Fabula～\\malie_chs.exe#EXEC",
+   "records": 57192,
+   "chars": 1701121,
+   "parts": 1,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "malie 的 EXEC 是单个 PE 资源块（zlib 压缩的字节码），索引即文件本身。"
+  },
+  {
+   "book": "058-Demonbane-al",
+   "engine": "N2System (Nitro+)",
+   "family": "Nitro+ N2System (.npa)",
+   "file": "nss.npa",
+   "records": 33640,
+   "chars": 612152,
+   "parts": 1,
+   "sections": 15,
+   "authority": {
+    "label": "同 `058-Demonbane`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（1 part / 15 sec），与 `058-Demonbane` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "058-Demonbane-le",
+   "engine": "N2System (Nitro+)",
+   "family": "Nitro+ N2System (.npa)",
+   "file": "nss.npa",
+   "records": 33096,
+   "chars": 603692,
+   "parts": 1,
+   "sections": 15,
+   "authority": {
+    "label": "同 `058-Demonbane`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（1 part / 15 sec），与 `058-Demonbane` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "058-Demonbane-ru",
+   "engine": "N2System (Nitro+)",
+   "family": "Nitro+ N2System (.npa)",
+   "file": "nss.npa",
+   "records": 32308,
+   "chars": 586118,
+   "parts": 1,
+   "sections": 15,
+   "authority": {
+    "label": "同 `058-Demonbane`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（1 part / 15 sec），与 `058-Demonbane` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "058-Demonbane",
+   "engine": "N2System (Nitro+)",
+   "family": "Nitro+ N2System (.npa)",
+   "file": "nss.npa",
+   "records": 65955,
+   "chars": 1179000,
+   "parts": 520,
+   "sections": 25,
+   "authority": {
+    "label": "nss.npa 的 .nss 条目",
+    "count": 581,
+    "source": "F:\\Galgame\\_extract\\058-Demonbane\\nss.npa"
+   },
+   "units_with_text": 520,
+   "coverage": 0.895,
+   "status": "ok",
+   "evidence": "60 个 .nss 无 <PRE>，1 个 sys_save 有 <PRE> 无正文；520/581=0.895 正常。"
+  },
+  {
+   "book": "059-Tsukihime-akiha-true",
+   "engine": "",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter-route",
+   "records": 4902,
+   "chars": 91096,
+   "parts": 0,
+   "sections": 5,
+   "authority": {
+    "label": "同 `059-Tsukihime`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 5 sec），与 `059-Tsukihime` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "059-Tsukihime-arcueid-true",
+   "engine": "",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter-route",
+   "records": 4946,
+   "chars": 101079,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "同 `059-Tsukihime`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 0 sec），与 `059-Tsukihime` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "059-Tsukihime-ciel-true",
+   "engine": "",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter-route",
+   "records": 2457,
+   "chars": 50373,
+   "parts": 0,
+   "sections": 10,
+   "authority": {
+    "label": "同 `059-Tsukihime`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 10 sec），与 `059-Tsukihime` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "059-Tsukihime-hisui-true",
+   "engine": "",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter-route",
+   "records": 2950,
+   "chars": 55457,
+   "parts": 0,
+   "sections": 10,
+   "authority": {
+    "label": "同 `059-Tsukihime`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 10 sec），与 `059-Tsukihime` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "059-Tsukihime-kohaku-true",
+   "engine": "",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter-route",
+   "records": 3951,
+   "chars": 72363,
+   "parts": 0,
+   "sections": 8,
+   "authority": {
+    "label": "同 `059-Tsukihime`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 8 sec），与 `059-Tsukihime` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "059-Tsukihime",
+   "engine": "nscripter",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter",
+   "records": 63743,
+   "chars": 1200672,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "NScripter 把整部剧本装进单个 nscript.dat/0.txt，引擎没有「按条索引」；抽不全只会表现为解码失败，不会静默按条丢章。"
+  },
+  {
+   "book": "060-Kagetsu Tohya",
+   "engine": "nscripter",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter",
+   "records": 21386,
+   "chars": 437277,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "NScripter 把整部剧本装进单个 nscript.dat/0.txt，引擎没有「按条索引」；抽不全只会表现为解码失败，不会静默按条丢章。"
+  },
+  {
+   "book": "063-Kikokugai",
+   "engine": "nitroplus",
+   "family": "Nitro+ ARCVE (.pk2/.pak)",
+   "file": "script.chs",
+   "records": 5443,
+   "chars": 133326,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "script.chs 的 INDX 记录",
+    "count": 10,
+    "source": "script.chs（ARCVE，INDX 10 行）"
+   },
+   "units_with_text": 9,
+   "coverage": 0.9,
+   "status": "ok",
+   "evidence": "上一轮已修：9/10 条产出正文，第 0 条 textbox.ini 是版式表。修前只命中 4 条、30,039 字，修后 5,443 段/133,326 字（data/engine_trials/kikokugai_fix.json）。"
+  },
+  {
+   "book": "064-Hanachirasu",
+   "engine": "",
+   "family": "Nitro+ ARCVE (.pk2/.pak)",
+   "file": "gbk",
+   "records": 7392,
+   "chars": 146139,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "066-Ikabey",
+   "engine": "malie (light, plaintext EXEC)",
+   "family": "malie (light)",
+   "file": "Dies Irae～Interview with Kaziklu Bey～\\data\\system\\exec.dat",
+   "records": 6158,
+   "chars": 169830,
+   "parts": 1,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "malie 的 EXEC 是单个 PE 资源块（zlib 压缩的字节码），索引即文件本身。"
+  },
+  {
+   "book": "068-11 Eyes",
+   "engine": "kirikiri",
+   "family": "KiriKiri (.xp3)",
+   "file": "补丁/解密补丁/11eyes_chs.xp3",
+   "records": 48949,
+   "chars": 925490,
+   "parts": 0,
+   "sections": 402,
+   "authority": {
+    "label": "11eyes_chs.xp3 的 scenario\\*.txt",
+    "count": 410,
+    "source": "补丁\\解密补丁\\11eyes_chs.xp3（731 条目，scenario 410）"
+   },
+   "units_with_text": 402,
+   "coverage": 0.98,
+   "status": "ok",
+   "evidence": "402/410=0.980；8 个空脚本。"
+  },
+  {
+   "book": "069-9 Nine",
+   "engine": "kirikiri",
+   "family": "KiriKiri (.xp3)",
+   "file": "data.xp3",
+   "records": 10753,
+   "chars": 233149,
+   "parts": 0,
+   "sections": 46,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "071-Dra+Koi",
+   "engine": "",
+   "family": "Nitro+ ARCVE (.pk2/.pak)",
+   "file": "script.pak",
+   "records": 8847,
+   "chars": 155482,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "071-DraKoi",
+   "engine": "",
+   "family": "Nitro+ ARCVE (.pk2/.pak)",
+   "file": "script.pak",
+   "records": 8849,
+   "chars": 155536,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "同 `071-Dra+Koi`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 0 sec），与 `071-Dra+Koi` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "073-Ne no Kami",
+   "engine": "artemis",
+   "family": "Artemis (.pfs)",
+   "file": "root.pfs!scenario_chs/*.txt",
+   "records": 8006,
+   "chars": 170629,
+   "parts": 13,
+   "sections": 0,
+   "authority": {
+    "label": "scenario_chs\\*.txt",
+    "count": 13,
+    "source": "root.pfs!scenario_chs/*.txt"
+   },
+   "units_with_text": 13,
+   "coverage": 1.0,
+   "status": "ok",
+   "evidence": "13/13。"
+  },
+  {
+   "book": "075-Fatal Twelve",
+   "engine": "",
+   "family": "Ren'Py (.rpa/.rpyc)",
+   "file": "renpy:scenario.rpa",
+   "records": 18651,
+   "chars": 544972,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "scenario.rpa 的 .rpyc",
+    "count": 29,
+    "source": "Fatal Twelve\\game\\scenario.rpa（scenario\\001..029）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "29 个剧本文件，成书不输出 part/section。"
+  },
+  {
+   "book": "076-Pygmalion of Overlapping Shadows",
+   "engine": "propeller / ShiinaRio-MPK",
+   "family": "propeller / MPK",
+   "file": "Scenario.mpk",
+   "records": 17654,
+   "chars": 527508,
+   "parts": 90,
+   "sections": 0,
+   "authority": {
+    "label": "Scenario.mpk 的 .msc",
+    "count": 115,
+    "source": "Scenario.mpk（工具注记 115 个 .msc）"
+   },
+   "units_with_text": 90,
+   "coverage": 0.783,
+   "status": "suspect",
+   "evidence": "90/115=0.783 略低于阈值；.mpk 头不是已知 magic（9a 35 31 00），本轮无法独立数出「有正文的 .msc」个数，留待下一轮核。"
+  },
+  {
+   "book": "077-Aoishiro",
+   "engine": "unity-as",
+   "family": "Unity (TextAsset/.as)",
+   "file": "StreamingAssets/SCRIPT/AS_zh_cn/AS/**/*.as",
+   "records": 28594,
+   "chars": 580464,
+   "parts": 26,
+   "sections": 2317,
+   "authority": {
+    "label": "SCRIPT\\AS_zh_cn\\**\\*.as",
+    "count": 4990,
+    "source": "StreamingAssets\\SCRIPT\\AS_zh_cn"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": ".as 是逐行脚本，成书 2,317 个 section 是场景级，粒度不同。"
+  },
+  {
+   "book": "078-Little Busters",
+   "engine": "reallive",
+   "family": "RealLive (SEEN.TXT)",
+   "file": "SEEN.TXT",
+   "records": 106271,
+   "chars": 1805196,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "SEEN.TXT 的 TOC 非零场景",
+    "count": 351,
+    "source": "Little Busters! EX\\SEEN.TXT（TOC 10000 槽，非零 351）"
+   },
+   "units_with_text": 131,
+   "coverage": 0.373,
+   "status": "missing",
+   "evidence": "131/351=0.373。220 个场景的 payload 用 LBEX 二阶 XOR 解不出正文（plain 与 xor2 的 prose_score 均 <0，偏移平移 ±16…±1024 也救不回），仅 1 个场景靠 xor2 独有救回。按已解 131 块的文本密度（text/payload=0.213）外推：未解块 payload 2.61 MB → 约 55.5 万字节字符串 ≈ **27.8 万字**（现有 180.5 万字的 15%）；即「场景数缺 63%，字数缺 15%」——短场景/分支整段消失。"
+  },
+  {
+   "book": "080-Kira Kira",
+   "engine": "bgi-ethornell",
+   "family": "BGI/Ethornell (.arc)",
+   "file": "data01000.arc",
+   "records": 35816,
+   "chars": 1205657,
+   "parts": 5,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "083-Kanon",
+   "engine": "AVG32 (VisualArt's/Key, galstars 汉化)",
+   "family": "RealLive (SEEN.TXT)",
+   "file": "KANON（汉化）/DAT/SEEN.TXT",
+   "records": 38053,
+   "chars": 524419,
+   "parts": 9,
+   "sections": 70,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "086-Eden",
+   "engine": "minori-paz",
+   "family": "minori PAZ",
+   "file": "scr_cn.paz",
+   "records": 8858,
+   "chars": 154973,
+   "parts": 21,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "087-Angel Beats! First Beat",
+   "engine": "siglus",
+   "family": "Siglus (Scene.pck/.dbs)",
+   "file": "Angel Beats! -1st beat- v1.03/Scene.chs",
+   "records": 33387,
+   "chars": 540463,
+   "parts": 50,
+   "sections": 139,
+   "authority": {
+    "label": "Scene.chs 场景槽",
+    "count": 183,
+    "source": "Angel Beats! -1st beat- v1.03\\Scene.chs（scn_data_cnt=183）"
+   },
+   "units_with_text": 139,
+   "coverage": 0.76,
+   "status": "granularity",
+   "evidence": "139/183=0.76 复核为粒度：44 个槽的字符串池是 CG 鉴赏/存档/调试 UI（thumbnail、bg 资源名、「セーブできてないよ」「位置指定は4or6です」），无剧本文本。"
+  },
+  {
+   "book": "088-Trinoline",
+   "engine": "minori-paz",
+   "family": "minori PAZ",
+   "file": "scr.paz",
+   "records": 22564,
+   "chars": 1210448,
+   "parts": 106,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "090-Nanairo Reincarnation",
+   "engine": "gsiwin-silkys-plus (EVB patch container)",
+   "family": "gsiwin / Silkys+ (EVB)",
+   "file": "chs.pck",
+   "records": 36942,
+   "chars": 567598,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "chs.pck 的 .MES 节点",
+    "count": 125,
+    "source": "ないろリンカネーション\\chs.pck（EVB，125 个 .MES）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "节点名可数，但成书不输出 part/section。"
+  },
+  {
+   "book": "091-Summer Pockets",
+   "engine": "siglus",
+   "family": "Siglus (Scene.pck/.dbs)",
+   "file": "Summer Pockets/dat/{10_Prologue,20_shiroha,30_ao,40_kamome,50_tsumugi,60_umi,70_Epilogue,80_etc}.dbs",
+   "records": 62486,
+   "chars": 772025,
+   "parts": 12,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "Siglus .dbs 是外部文本库，成书按章切分，场景级索引不可得（工具注记已说明）。"
+  },
+  {
+   "book": "092-Swan Song-story",
+   "engine": "kirikiri",
+   "family": "KiriKiri (.xp3)",
+   "file": "kirikiri:merged",
+   "records": 12653,
+   "chars": 556325,
+   "parts": 9,
+   "sections": 202,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "092-Swan Song",
+   "engine": "",
+   "family": "KiriKiri (.xp3)",
+   "file": "kirikiri:merged",
+   "records": 12653,
+   "chars": 556325,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "同 `092-Swan Song-story`",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "derived",
+   "evidence": "衍生本（0 part / 0 sec），与 `092-Swan Song-story` 同源，覆盖率随父本。"
+  },
+  {
+   "book": "093-Symphonic Rain",
+   "engine": "kogado-hypatia/hypack+cocotte",
+   "family": "Kogado HyPack (.kgo)",
+   "file": "Script_Cn.pak!*.kgo",
+   "records": 29117,
+   "chars": 493485,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "Script_Cn.pak 的 .kgo",
+    "count": 186,
+    "source": "Symphonic Rain\\Script_Cn.pak（HyPack 187 条目）"
+   },
+   "units_with_text": 180,
+   "coverage": 0.968,
+   "status": "ok",
+   "evidence": "180/186=0.968；5 个空脚本（scr0180/183/9000 等只含场景名）已由工具注记，1 条是容器表。"
+  },
+  {
+   "book": "094-Atri My Dear Moments",
+   "engine": "kirikiri",
+   "family": "KiriKiri (.xp3)",
+   "file": "vol1.xp3",
+   "records": 8999,
+   "chars": 127815,
+   "parts": 0,
+   "sections": 34,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "095-Seven Days",
+   "engine": "",
+   "family": "KiriKiri (.xp3)",
+   "file": "kirikiri:merged",
+   "records": 38740,
+   "chars": 840575,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "096-One To the Radiant Season",
+   "engine": "reallive-1.x",
+   "family": "RealLive (SEEN.TXT)",
+   "file": "g00/SEEN####.TXT (142 scenes)",
+   "records": 28834,
+   "chars": 511878,
+   "parts": 8,
+   "sections": 113,
+   "authority": {
+    "label": "g00\\SEEN####.TXT 文件",
+    "count": 142,
+    "source": "g00\\（142 个场景文件，每个一块）"
+   },
+   "units_with_text": 140,
+   "coverage": 0.986,
+   "status": "ok",
+   "evidence": "140/142=0.986 有正文（SEEN0010/SEEN0509 空）；成书 113 个 section 少于 140 是因为同章分支变体合并，非缺失。"
+  },
+  {
+   "book": "098-Narcissu",
+   "engine": "majiro",
+   "family": "Majiro (.arc)",
+   "file": "update.arc",
+   "records": 31207,
+   "chars": 531492,
+   "parts": 82,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "099-Majo Koi Nikki",
+   "engine": "softpal",
+   "family": "SoftPal/Pal (PAC)",
+   "file": "MAJOKOI_CHS/SCRIPT.SRC+TEXT.DAT",
+   "records": 40208,
+   "chars": 578378,
+   "parts": 1,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "101-Maggot Baits",
+   "engine": "yuris",
+   "family": "yuris (.ypf)",
+   "file": "pac/bn.ypf",
+   "records": 18760,
+   "chars": 749866,
+   "parts": 178,
+   "sections": 0,
+   "authority": {
+    "label": "pac\\bn.ypf 条目",
+    "count": 481,
+    "source": "Maggotbaits\\pac\\bn.ypf（YPF，头 u32=481）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "YPF 条目里含非脚本资源，成书 178 个 part 是脚本级，需先按扩展名过滤才能比。"
+  },
+  {
+   "book": "103-Newton And the Apple Tree",
+   "engine": "catsystem2",
+   "family": "CatSystem2 (.int/.cst)",
+   "file": "scene.int",
+   "records": 24842,
+   "chars": 441628,
+   "parts": 15,
+   "sections": 0,
+   "authority": {
+    "label": "scene.int 的 KIF 条目",
+    "count": 833,
+    "source": "scene.int（498 CatScene + 335 CSTL）"
+   },
+   "units_with_text": 833,
+   "coverage": 1.0,
+   "status": "ok",
+   "evidence": "833 条全解（note 有记录）；成书 15 个 part 是章级切分，不与条目对齐。"
+  },
+  {
+   "book": "105-Kana Imouto",
+   "engine": "ikura-gdl",
+   "family": "Ikura GDL",
+   "file": "ISC (SM2MPX10) -> ED*.ISF (Ikura GDL, SECRETFILTER100a)",
+   "records": 16028,
+   "chars": 230375,
+   "parts": 51,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "106-Yume Miru Kusuri",
+   "engine": "ruf / Will-AdvHD WSC (ROTR2)",
+   "family": "AdvHD / WSC",
+   "file": "rio.arc",
+   "records": 22096,
+   "chars": 430555,
+   "parts": 4,
+   "sections": 56,
+   "authority": {
+    "label": "rio.arc 的 WSC 条目",
+    "count": 164,
+    "source": "梦见之药\\rio.arc（ver=1,count=164）"
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "同上；164 条与工具注记（index_end=2804、max(offset+size)=1658736）自洽。"
+  },
+  {
+   "book": "45001-WEE1",
+   "engine": "",
+   "family": "KiriKiri (.xp3)",
+   "file": "kirikiri:merged",
+   "records": 11410,
+   "chars": 331458,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "45002-WORLD END ECONOMiCA EP.02",
+   "engine": "",
+   "family": "KiriKiri (.xp3)",
+   "file": "kirikiri:merged",
+   "records": 8466,
+   "chars": 265495,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "45003-WORLD END ECONOMiCA EP.03",
+   "engine": "",
+   "family": "KiriKiri (.xp3)",
+   "file": "kirikiri:merged",
+   "records": 9530,
+   "chars": 297921,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "整包/单文件脚本，引擎没有「按条索引」，这条路（覆盖率）判不了；需改用「解出字数 / 容器脚本字节数」来卡。"
+  },
+  {
+   "book": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya",
+   "engine": "nscripter",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter",
+   "records": 5988,
+   "chars": 200479,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "NScripter 把整部剧本装进单个 nscript.dat/0.txt，引擎没有「按条索引」；抽不全只会表现为解码失败，不会静默按条丢章。"
+  },
+  {
+   "book": "98001-narcissu",
+   "engine": "nscripter",
+   "family": "NScripter (nscript.dat)",
+   "file": "nscripter",
+   "records": 6406,
+   "chars": 85017,
+   "parts": 0,
+   "sections": 0,
+   "authority": {
+    "label": "无可分条索引",
+    "count": null,
+    "source": ""
+   },
+   "units_with_text": null,
+   "coverage": null,
+   "status": "n/a",
+   "evidence": "NScripter 把整部剧本装进单个 nscript.dat/0.txt，引擎没有「按条索引」；抽不全只会表现为解码失败，不会静默按条丢章。"
+  }
+ ],
+ "probes": "data/engine_trials/_cov/（p_idx1/p_idx2/p_n2/p_liar/p_siglus/p_cs2.py + mk_coverage.py + check_coverage.py）"
+}

@@ -1,0 +1,19 @@
+# Rust build artifacts
+tools/rust/xp3-brute/target/
+
+# Generated outputs & temp directories
+out/
+$tmp/
+data/cg_assets/
+*.epub
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.ruff_cache/
+
+# SQLite transient files (keep data/story_graphs.sqlite tracked)
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal

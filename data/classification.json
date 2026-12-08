@@ -1,0 +1,983 @@
+[
+ {
+  "row": 2,
+  "en": "Muv Luv Trilogy",
+  "ja": "マブラヴ",
+  "done": true,
+  "cat": "经典",
+  "fame": "",
+  "folder": "经典"
+ },
+ {
+  "row": 3,
+  "en": "Clannad",
+  "ja": "CLANNAD",
+  "done": true,
+  "cat": "经典",
+  "fame": "",
+  "folder": "经典"
+ },
+ {
+  "row": 4,
+  "en": "Fate/Stay Night",
+  "ja": "",
+  "done": true,
+  "cat": "经典",
+  "fame": "",
+  "folder": "经典"
+ },
+ {
+  "row": 5,
+  "en": "Steins;Gate",
+  "ja": "",
+  "done": true,
+  "cat": "经典",
+  "fame": "",
+  "folder": "经典"
+ },
+ {
+  "row": 6,
+  "en": "Saya no Uta",
+  "ja": "沙耶の唄",
+  "done": true,
+  "cat": "经典",
+  "fame": "",
+  "folder": "经典"
+ },
+ {
+  "row": 7,
+  "en": "Kara no Shoujo Series",
+  "ja": "殻ノ少女·虚ノ少女·空ノ少女",
+  "done": true,
+  "cat": "经典",
+  "fame": "",
+  "folder": "经典"
+ },
+ {
+  "row": 8,
+  "en": "Baldr Sky",
+  "ja": "",
+  "done": true,
+  "cat": "经典",
+  "fame": "",
+  "folder": "经典"
+ },
+ {
+  "row": 9,
+  "en": "Utawarerumono Trilogy",
+  "ja": "うたわれるもの",
+  "done": true,
+  "cat": "经典",
+  "fame": "",
+  "folder": "经典"
+ },
+ {
+  "row": 10,
+  "en": "Umineko",
+  "ja": "",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 11,
+  "en": "Higurashi",
+  "ja": "",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 12,
+  "en": "Subahibi",
+  "ja": "素晴らしき日々～不連続存在～",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 13,
+  "en": "Cross Channel",
+  "ja": "CROSS†CHANNEL",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 14,
+  "en": "YU-NO",
+  "ja": "この世の果てで恋を唄う少女YU-NO",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 15,
+  "en": "Rewrite",
+  "ja": "",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 16,
+  "en": "Fata Morgana",
+  "ja": "ファタモルガーナの館",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 17,
+  "en": "G-Senjou no Maou",
+  "ja": "G線上の魔王",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 18,
+  "en": "Never 7",
+  "ja": "",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 19,
+  "en": "Ever 17",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 20,
+  "en": "Remember 11",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 21,
+  "en": "Chaos;Head",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 22,
+  "en": "Chaos;Child",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 23,
+  "en": "Sharin no Kuni",
+  "ja": "車輪の国、向日葵の少女",
+  "done": true,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 24,
+  "en": "Himawari",
+  "ja": "ひまわり -Pebble in the Sky-",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 25,
+  "en": "Island",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 26,
+  "en": "Hapymaher",
+  "ja": "ハピメア",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 27,
+  "en": "Spirit Hunter Series",
+  "ja": "NG",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 28,
+  "en": "Sakura no Mori Dreamers",
+  "ja": "サクラノモリ†ドリーマーズ",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 29,
+  "en": "Totono",
+  "ja": "君と彼女と彼女の恋。",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 30,
+  "en": "Raging Loop",
+  "ja": "レイジングループ",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 31,
+  "en": "Leyline",
+  "ja": "時計仕掛けのレイライン -陽炎に彷徨う魔女-",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 32,
+  "en": "Zombie no Afureta",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 33,
+  "en": "Ciconia",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 34,
+  "en": "Flowers",
+  "ja": "FLOWERS - Le volume sur automne -",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 35,
+  "en": "Meteor World Actor",
+  "ja": "流星ワールドアクター The Strange World",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 36,
+  "en": "Robotics;Notes",
+  "ja": "(Elite & Dash)",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 37,
+  "en": "Iwaihime",
+  "ja": "祝姫",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 38,
+  "en": "Adabana Odd Tales",
+  "ja": "徒花異譚",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 39,
+  "en": "Sekien no Inganock",
+  "ja": "赫炎のインガノック -What a beautiful people-",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "知名",
+  "folder": "剧情向-知名"
+ },
+ {
+  "row": 40,
+  "en": "Ourai no Gahkthun",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 41,
+  "en": "Shikkoku no Sharnoth",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 42,
+  "en": "Cannonball",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 43,
+  "en": "Forest",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 44,
+  "en": "I/O",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 45,
+  "en": "World End Economica",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 46,
+  "en": "Suika",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 47,
+  "en": "Moon.",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 48,
+  "en": "Myth",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 49,
+  "en": "The Silver Case Series",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 50,
+  "en": "428: Shibuya Scramble",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 51,
+  "en": "Rose Guns Days",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 52,
+  "en": "Higanbana no Saku Yoru ni",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 53,
+  "en": "Root Double",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 54,
+  "en": "Killer Queen",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 55,
+  "en": "2236 AD",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 56,
+  "en": "Enigma:",
+  "ja": "",
+  "done": false,
+  "cat": "剧情向",
+  "fame": "小众",
+  "folder": "剧情向-小众"
+ },
+ {
+  "row": 57,
+  "en": "Dies Irae",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 58,
+  "en": "Demonbane",
+  "ja": "斬魔大聖デモンベイン",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 59,
+  "en": "Tsukihime",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 60,
+  "en": "Kagetsu Tohya",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 61,
+  "en": "Ayakashibito",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 62,
+  "en": "Chou Dengeki Stryker",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 63,
+  "en": "Kikokugai",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 64,
+  "en": "Hanachirasu",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 65,
+  "en": "Comyu",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 66,
+  "en": "Ikabey",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 67,
+  "en": "Trample on Schatten",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 68,
+  "en": "11 Eyes",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 69,
+  "en": "9 Nine",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 70,
+  "en": "Sorcery Jokers",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 71,
+  "en": "Dra+Koi",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "知名",
+  "folder": "中二向-知名"
+ },
+ {
+  "row": 72,
+  "en": "Tokyo Babel",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "小众",
+  "folder": "中二向-小众"
+ },
+ {
+  "row": 73,
+  "en": "Ne no Kami",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "小众",
+  "folder": "中二向-小众"
+ },
+ {
+  "row": 74,
+  "en": "Guilty the Sin",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "小众",
+  "folder": "中二向-小众"
+ },
+ {
+  "row": 75,
+  "en": "Fatal Twelve",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "小众",
+  "folder": "中二向-小众"
+ },
+ {
+  "row": 76,
+  "en": "Pygmalion of Overlapping Shadows",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "小众",
+  "folder": "中二向-小众"
+ },
+ {
+  "row": 77,
+  "en": "Aoishiro",
+  "ja": "",
+  "done": false,
+  "cat": "中二向",
+  "fame": "小众",
+  "folder": "中二向-小众"
+ },
+ {
+  "row": 78,
+  "en": "Little Busters",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 79,
+  "en": "Cartagra",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 80,
+  "en": "Kira Kira",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 81,
+  "en": "Edelweiss",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 82,
+  "en": "Air",
+  "ja": "",
+  "done": true,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 83,
+  "en": "Kanon",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 84,
+  "en": "Planetarian",
+  "ja": "",
+  "done": true,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 85,
+  "en": "Ef: A Fairy Tale of the Two",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 86,
+  "en": "Eden*",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 87,
+  "en": "Angel Beats! First Beat",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 88,
+  "en": "Trinoline",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 89,
+  "en": "Bokuten",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 90,
+  "en": "Nanairo Reincarnation",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 91,
+  "en": "Summer Pockets",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 92,
+  "en": "Swan Song",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 93,
+  "en": "Symphonic Rain",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 94,
+  "en": "Atri: My Dear Moments",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "知名",
+  "folder": "泪向-知名"
+ },
+ {
+  "row": 95,
+  "en": "Seven Days",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "小众",
+  "folder": "泪向-小众"
+ },
+ {
+  "row": 96,
+  "en": "One: To the Radiant Season",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "小众",
+  "folder": "泪向-小众"
+ },
+ {
+  "row": 97,
+  "en": "Winter Polaris",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "小众",
+  "folder": "泪向-小众"
+ },
+ {
+  "row": 98,
+  "en": "Narcissu",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "小众",
+  "folder": "泪向-小众"
+ },
+ {
+  "row": 99,
+  "en": "Majo Koi Nikki",
+  "ja": "",
+  "done": false,
+  "cat": "泪向",
+  "fame": "小众",
+  "folder": "泪向-小众"
+ },
+ {
+  "row": 100,
+  "en": "Euphoria",
+  "ja": "",
+  "done": true,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 101,
+  "en": "Maggot Baits",
+  "ja": "",
+  "done": false,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 102,
+  "en": "Funbag Fantasy Series",
+  "ja": "",
+  "done": false,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 103,
+  "en": "Newton And the Apple Tree",
+  "ja": "",
+  "done": false,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 104,
+  "en": "Deardrops",
+  "ja": "",
+  "done": false,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 105,
+  "en": "Kana Imouto",
+  "ja": "",
+  "done": false,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 106,
+  "en": "Yume Miru Kusuri",
+  "ja": "",
+  "done": false,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 107,
+  "en": "Kazoku Keikaku",
+  "ja": "",
+  "done": false,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 108,
+  "en": "Crescendo",
+  "ja": "",
+  "done": false,
+  "cat": "其他",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 109,
+  "en": "",
+  "ja": "サノバウィッチ",
+  "done": true,
+  "cat": "",
+  "fame": "",
+  "folder": "其他"
+ },
+ {
+  "row": 110,
+  "en": "",
+  "ja": "千恋*万花",
+  "done": true,
+  "cat": "",
+  "fame": "",
+  "folder": "其他"
+ }
+]

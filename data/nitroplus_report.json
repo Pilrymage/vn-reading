@@ -1,0 +1,20 @@
+[
+ {
+  "label": "script.pak",
+  "files": 1,
+  "codec": "cp932",
+  "documents": 106,
+  "k_markers": 2546,
+  "records": 8849,
+  "speech": 3724,
+  "narration": 5125,
+  "text_chars": 155536,
+  "avg_chars_per_record": 17.6,
+  "lines_per_click": 3.48,
+  "status_count": 0,
+  "chinese": false,
+  "status": [],
+  "root": "071-DraKoi",
+  "tag": "生肉"
+ }
+]

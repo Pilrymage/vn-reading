@@ -1,0 +1,176 @@
+{
+ "slug": "struct_mid",
+ "date": "2026-11-29",
+ "scope": "4 部中篇（105 / 073 / 066 / 038）平铺记录 -> 章/场结构重排；正文零删改",
+ "convention": "part = 章（部），section = 一场（脚本/场景文件/label），pagebreak = 场末；标题只加不改正文",
+ "works": [
+  {
+   "root": "105-Kana Imouto",
+   "tree": "105-Kana Imouto-tree.json",
+   "engine": "ikura-gdl（ISC/SM2MPX10 归档 + ISF，SECRETFILTER100a 两层 XOR）",
+   "source": "F:\\Galgame\\_extract\\105-Kana Imouto\\加奈…欢迎回来!!\\ISC",
+   "why_flat": "ISC 按文件名字母序存放（ED1…ED6 在 EV 之前），原记录照抄归档序，书一开场就是六个结局；每条 part 是裸脚本号",
+   "method": "解密每条 .ISF → 走命令流，找 0x02（调用别的脚本）的操作数，得到 MAIN.ISF 的场景调度表；OMAKE.ISF（结局回放廊）给出 ED* 的结局身份",
+   "evidence": {
+    "isc_entries": 60,
+    "isf_with_text": 51,
+    "isf_without_text": ["EV00", "LOAD", "MAIN", "MUSIC", "OMAKE", "STAFF_C", "STAFF_K", "START", "TITLE"],
+    "main_dispatch_order": ["EV01", "EV11", "EV21", "EV22", "EV23", "EV24", "EV242", "EV25", "EV26", "EV31", "EV32", "EV33", "EV341", "EV341A", "EV341B", "EV342", "EV36", "EV37", "EV41", "EV42", "EV43", "EV432", "EV44", "EV45", "EV46", "EV462A", "EV462B", "EV463", "EV47A", "EV47B", "EV472", "EV473", "EV48", "EV482A", "EV482B", "EV49A", "EV49B", "EV49B2", "EV49B3", "EV494", "EV40A", "EV40B", "EV4A", "ED1", "ED2", "ED3", "ED4", "ED4B", "ED5", "ED5B", "ED6"],
+    "omake_ending_gallery": ["ED1", "ED2", "ED3", "ED4", "ED4B", "ED5", "ED5B", "ED6"],
+    "chapter_rule": "脚本号首位：EV1x=第一章、EV2x=第二章、EV3x=第三章、EV4x=第四章，EV01=序章；EV242/EV341A/EV341B/EV432/EV462A/EV462B/EV482A/EV482B 为前一场景的分支变体，按 MAIN 序紧邻",
+    "in_text_chapter_cards": "无（全文扫『第…章』零命中；日期式说法 12 处属剧情内叙述）"
+   },
+   "blocks": [
+    {"part": "序章 · 回忆", "scenes": 1, "records": 269, "chars": 3878},
+    {"part": "第一章 · 妹妹", "scenes": 1, "records": 119, "chars": 1977},
+    {"part": "第二章 · 远足的那个夏天", "scenes": 7, "records": 1874, "chars": 26614},
+    {"part": "第三章 · 暑假", "scenes": 9, "records": 4048, "chars": 57167},
+    {"part": "第四章 · 毕业与手术", "scenes": 25, "records": 6945, "chars": 99183},
+    {"part": "结局 · 六种终幕", "scenes": 8, "records": 2773, "chars": 41556}
+   ],
+   "counts": {"parts": 6, "sections": 51, "pagebreaks": 51, "records": 16028, "chars": 230375},
+   "verification": {
+    "records": 16028,
+    "chars": 230375,
+    "chars_delta": 0,
+    "multiset_identical": true,
+    "order_changed": true,
+    "note": "顺序按 MAIN 调度序改变（这是本部的修复点），因此断言的是 (kind,speaker,text) 多重集全等；每场内部顺序不变"
+   },
+   "doubts": [
+    "MAIN 是旗标调度表，不是线性播放表：同一周目不会经过全部 51 个脚本，故重排只保证『与引擎调度序一致』，不等于单一周目的阅读序",
+    "游戏内没有章节字幕，章名与场名小标题为编辑标注（取自该场首句）",
+    "EDn 与攻略所说的『第 n 个结局』未必同号：脚本里 ED1 是移植成功、ED4/ED5 各自带一个 B 补章，共 6 个收束"
+   ]
+  },
+  {
+   "root": "073-Ne no Kami",
+   "tree": "073-Ne no Kami-tree.json",
+   "engine": "artemis（pf6 明文 root.pfs + scenario_chs/*.txt，UTF-8 汉化脚本）",
+   "source": "F:\\Galgame\\_extract\\073-Ne no Kami\\Ne no Kami - The Two Princess Knights of Kyoto Part 1\\root.pfs",
+   "why_flat": "原记录每个 .txt 一条 part，标题是裸文件名（05_3syou_1），全书没有章",
+   "method": "解析 pf6 索引取 13 个 scenario 文件；每支脚本开头的 [セーブタイトル text=\"…\"] 是引擎自带的存档标题，汉化版已译出，直接给出章名",
+   "evidence": {
+    "scenario_files": 13,
+    "story_files": 12,
+    "save_titles": {"01_josyou": "序章", "02_1syou": "第一章", "04_2syou": "第二章", "05_3syou_1": "第三章", "06_3syou_2_h": "第三章", "07_3syou_3": "第三章", "08_4syou_1": "第四章", "09_4syou_2_h": "第四章", "10_4syou_3": "第四章", "11_4.5syou_1": "转章", "12_4.5syou_2_h": "转章", "13_4.5syou_3": "转章"},
+    "file_number_gap": "01,02,04,05,…,13 —— 03_1syou_2 不在汉化 scenario_chs 里",
+    "live_choices": 0,
+    "commented_choices": [";★選択肢1（1a とりあえず一ヶ月だけ受ける / 1b きっぱり断る）", ";★選択肢2（2a 体を回転させる / 2b 距離を開ける）"],
+    "missing_branch_script": "badend.txt（注释里写了『;★1b選択でbadend.txtへ』，但汉化包内无此文件）",
+    "test_script": "引擎命令说明（日文开发文档，\\file： / \\time： / \\hide： 等），非剧情"
+   },
+   "blocks": [
+    {"part": "序章", "scenes": 1, "records": 135, "chars": 3295},
+    {"part": "第一章", "scenes": 1, "records": 1560, "chars": 34160},
+    {"part": "第二章", "scenes": 1, "records": 1671, "chars": 34341},
+    {"part": "第三章", "scenes": 3, "records": 1436, "chars": 31146},
+    {"part": "第四章", "scenes": 3, "records": 1621, "chars": 35972},
+    {"part": "转章", "scenes": 3, "records": 1564, "chars": 31024},
+    {"part": "附录 · 脚本指令参考（开发文档，非剧情）", "scenes": 1, "records": 19, "chars": 691}
+   ],
+   "counts": {"parts": 7, "sections": 13, "pagebreaks": 13, "records": 8006, "chars": 170629},
+   "verification": {"records": 8006, "chars": 170629, "chars_delta": 0, "sequence_identical": true},
+   "doubts": [
+    "test_script 原样留在书里（19 段 / 691 字），只换到附录：删它等于删正文，不删",
+    "缺 03_1syou_2 与 badend.txt：本卷（Part 1 汉化）只到 04→05 一章，第一/二章各只有一个文件，是否还有别的汉化文件未打进包内无法从容器判定"
+   ]
+  },
+  {
+   "root": "066-Ikabey",
+   "tree": "066-Ikabey-tree.json",
+   "engine": "malie / light（明文 EXEC v2，data/system/exec.dat）",
+   "source": "F:\\Galgame\\_extract\\066-Ikabey\\Dies Irae～Interview with Kaziklu Bey～\\data\\system\\exec.dat",
+   "why_flat": "原记录按消息表顺序输出，丢掉了 label 表，全书 6,144 条正文挤在一个 part 下",
+   "method": "六段 EXEC：ident/function/label/string/code/message。用公开 FreeMalie 宽度表解码 code（本作修正：LOADSTRING3 宽 0、CALL_CB 宽 2），统计 CALL _ms_message 的调用位置，按 label 地址区间归属消息",
+   "evidence": {
+    "exec_bytes": 1488798,
+    "version": 2,
+    "functions": 106,
+    "labels": 172,
+    "labels_on_instruction_start": 172,
+    "instructions": 129130,
+    "ms_message_calls": 4776,
+    "messages": 4776,
+    "scene_labels_with_messages": 51,
+    "contiguous_disjoint_ranges": true,
+    "label_prefix_blocks": {"r_0": "序章", "r_1": "第一章", "r_2": "第二章", "r_3": "第三章"},
+    "chapter_cards_in_text": "无（4776 条消息里没有『第…章』行）",
+    "choices_in_game": "无：公开攻略写明『このゲームは選択肢がなく1本道です』；原记录末尾 14 条 choice 是 seg3 的引擎 UI 文案"
+   },
+   "blocks": [
+    {"part": "序章", "scenes": 1, "records": 174, "chars": 5025},
+    {"part": "第一章", "scenes": 15, "records": 2206, "chars": 62450},
+    {"part": "第二章", "scenes": 20, "records": 2078, "chars": 56821},
+    {"part": "第三章", "scenes": 15, "records": 1686, "chars": 45422},
+    {"part": "附录 · 系统界面字符串（非剧情）", "scenes": 1, "records": 14, "chars": 112}
+   ],
+   "counts": {"parts": 5, "sections": 52, "pagebreaks": 52, "records": 6158, "chars": 169830},
+   "verification": {"records": 6158, "chars": 169830, "chars_delta": 0, "sequence_identical": true},
+   "doubts": [
+    "场景划分靠 label 表，label 名是 r_1_a 这类内部 id，没有语义；场名小标题取自该场首句",
+    "章名（序章/第一～三章）对应 label 前缀 r_0/r_1/r_2/r_3，游戏正文没有章节字幕可交叉验证",
+    "附录 14 条是日文 UI 文案，是全书唯一的日文残留；保留但不视为正文"
+   ]
+  },
+  {
+   "root": "038-Adabana Odd Tales",
+   "tree": "038-Adabana Odd Tales-tree.json",
+   "engine": "gsiwin-silkys-plus（data.arc + Okumura LZSS + StringMap）",
+   "source": "F:\\Galgame\\_extract\\038-Adabana Odd Tales\\Adabana Odd Tales\\data.arc",
+   "why_flat": "原记录已有 39 场，但节标题是『场景 7（StringMap #170，64 行）』这种机器标签，卷首素材被当成一个 part，序章被归档的两个计数器拆成两个部",
+   "method": "data.arc 索引逐条 LZSS 解压 → StringMap；同一场景有简中/繁中/英/日四份，按语言分类取简中 39 份，索引序=阅读序；分巻用混淆名 name[2] 计数器",
+   "evidence": {
+    "arc_entries": 310,
+    "map_languages": {"ZH-HANS": 42, "ZH-HANT": 41, "EN": 40, "JP": 41},
+    "story_maps": 39,
+    "volume_counter": {"%": "序章 · 夜行列车", "&": "序章 · 森林与旧仓库", "'": "第一巻 开花爷爷", "(": "第二巻 龙宫", ")": "第三巻 瓜子姬", "*": "第四巻 桃太郎"},
+    "real_fork": "场景 33 末尾把两个选项写进正文：夢（梦境）／現（现实）；场景 34=夢、35=現 两条分支",
+    "same_opening_scenes": [10, 11, 18, 19, 26, 27]
+   },
+   "blocks": [
+    {"part": "卷首 · 素材与登场人物", "scenes": 1, "records": 7, "chars": 239},
+    {"part": "序章 · 夜行列车与前史", "scenes": 3, "records": 318, "chars": 8932},
+    {"part": "第一巻 · 开花爷爷", "scenes": 8, "records": 1416, "chars": 33856},
+    {"part": "第二巻 · 龙宫", "scenes": 8, "records": 1579, "chars": 37229},
+    {"part": "第三巻 · 瓜子姬", "scenes": 8, "records": 1460, "chars": 33224},
+    {"part": "第四巻 · 桃太郎", "scenes": 9, "records": 1488, "chars": 36002},
+    {"part": "終章 · 徒花", "scenes": 3, "records": 646, "chars": 15377}
+   ],
+   "counts": {"parts": 7, "sections": 40, "pagebreaks": 40, "records": 6914, "chars": 164859},
+   "verification": {"records": 6914, "chars": 164859, "chars_delta": 0, "sequence_identical": true},
+   "doubts": [
+    "終章（场景 37–39）是编辑判断：三场与第四巻共用同一个 * 计数器，切分依据是 37 场『她醒了过来』与 39 场回到夜行列车的讲述者，容器层没有独立标记",
+    "序章把 % 与 & 两个计数器合成一个部：归档把它们当两巻，本书按剧情框合成一部，节内仍保留 StringMap 号可回查",
+    "10/11、18/19、26/27 六场共用『──那是一种似曾相识的感觉』开场：是各巻末的同型回想段还是旗标分支，容器判不出，故并列保留、只在标题注明"
+   ]
+  }
+ ],
+ "totals": {
+  "books": 4,
+  "records": 37106,
+  "chars": 735693,
+  "chars_delta": 0,
+  "parts": 25,
+  "sections": 156,
+  "pagebreaks": 156
+ },
+ "tools": [
+  "tools/build_kana_probe.py",
+  "tools/build_kana_probe2.py",
+  "tools/build_kana_tree.py",
+  "tools/build_nenokami_probe.py",
+  "tools/build_nenokami_tree.py",
+  "tools/build_ikabey_probe.py",
+  "tools/build_ikabey_tree.py",
+  "tools/build_adabana_probe.py",
+  "tools/build_adabana_tree.py"
+ ],
+ "never_touched": [
+  "data/nitro_records/105-Kana Imouto.json",
+  "data/nitro_records/073-Ne no Kami.json",
+  "data/nitro_records/066-Ikabey.json",
+  "data/nitro_records/038-Adabana Odd Tales.json",
+  "tools/publish.py"
+ ]
+}

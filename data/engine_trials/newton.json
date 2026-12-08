@@ -1,0 +1,62 @@
+{
+  "slug": "newton",
+  "engine": "CatSystem2 / KIF (cs2.exe)",
+  "titles": [
+    {
+      "root": "103-Newton And the Apple Tree",
+      "status": "ok",
+      "source": "scene.int（加密 KIF；648→833 条目：498 CatScene + 335 CSTL 汉化层）",
+      "codec": "utf-8",
+      "records": 24842,
+      "chars": 441628,
+      "chinese": true,
+      "notes": "中文来自 CSTL 覆盖层（每条消息 cn/jp 双语），取 cn；章节按 pcm 语音标签里的场景号重置切分，共 15 节；pagebreak 按剧本块（335 块）分节",
+      "obstacle": ""
+    }
+  ],
+  "format_notes": [
+    "KIF 加密档的条目表**不需要 exe 里的 V_CODE**：entry0 == '__key__.dat'，其 length 字段就是 MT19937 种子；filekey = MT19937CatSystem(seed).rand()（1998 版 69069 播种，不是 init_genrand），Blowfish（GARbro 镜像轮序）解 (offset+i, length)，数据只解前 len&~7 字节。校验：833/833 偏移合法且单调升。",
+    "上一轮认为的 V_CODE2 卡点实际是死路（exe 资源是旧版残留）；真正的 v_code 在 config/startup.xml 明文 <v_code>LAP-6P1EZE8H</v_code>，只用于文件名混淆，条目表解出来后连名字都不需要。",
+    "名字混淆仍未破（试了 960 组 CRC/MT/环方向组合，.cst 命中率≈随机），但用载荷魔数即可分类：'CatScene' = 剧本，'CSTL' = 汉化表。",
+    "CSTL 布局：'CSTL' u32(0) u8 ntags (u8 len + tag){cn,jp} u8 nmsg，随后 nmsg 组 ×4 条记录 [名_cn, 文_cn, 名_jp, 文_jp]，每条记录 = u8 长度 + UTF-8 字节。nmsg 在 0xFF 处饱和，大块表头会多 1 字节，需按 4 记录对齐+严格 UTF-8 自检自动探测起点（335 块中 331 块完美走完，4 块尾部失步、保留有效前缀，损失约 0.1%）。",
+    "CatScene 正文是 cp932 日文（用 GBK 读会得到「偙偺戝妛」这类伪中文，别被骗）；CSTL 正文是 UTF-8 真中文，消息内 0x1f = 换行（对应 CatScene 的字面 \\n）。",
+    "language_cn.txt（83 KB）**不是剧本汉化**：它是 CatSystem2 引擎自身的 UI 字符串表（系统提示/按键名/安装器报错，935 条 9281 字，$AAAA-BBBB$ 编号）。汉化在 scene.int 里。",
+    "同一套解密对全部 .int 通用：config.int→XML/语言表，kcs.int/mot.int/ptcl.int→KCS，fes.int→FES，kx2.int→KX2，qdb.int→KCDB，image/bgm/se/pcm→媒体。Himawari / Island / I-O 可直接复用 tools/engine_cs2_newton.py。",
+    "update10.int（307 MB）确为明文但**全是图**：365 条目扩展名清一色 .hg3，无 .cst；三个副本（根目录 / Steam版无码补丁 / 原版补丁）字节相同，是 Steam 无码 CG 包。"
+  ],
+  "blocked": "",
+  "int_inventory": [
+    {"file": "scene.int", "size": 4870667, "entries": 834, "encrypted": true, "seed": "0xcf85d6ec", "types": "498 CatScene + 335 CSTL + 1 __key__.dat", "role": "剧本 + 汉化层（唯一有正文的档）"},
+    {"file": "scene.int（补丁\\原版备份）", "size": 4613039, "entries": 848, "encrypted": true, "seed": "0x476b8660", "types": "848 条目（名字混淆）", "role": "未打 CG 补丁的原档"},
+    {"file": "scene.int（补丁\\全CG修复）", "size": 4870667, "entries": 834, "encrypted": true, "seed": "0xcf85d6ec", "types": "与根目录字节相同", "role": "CG 修复补丁"},
+    {"file": "scene.int（补丁\\社保解锁补丁ver1.0）", "size": 4872647, "entries": 847, "encrypted": true, "seed": "0xfcb67aa0", "types": "847 条目", "role": "另一版 CG 补丁"},
+    {"file": "update10.int", "size": 307403675, "entries": 365, "encrypted": false, "seed": "", "types": "365 × .hg3（图像）", "role": "Steam 无码 CG 包，无剧本"},
+    {"file": "update10.int（补丁\\原版补丁、Steam版无码补丁）", "size": 307403675, "entries": 365, "encrypted": false, "seed": "", "types": "同根目录，字节一致", "role": "同一文件的两个副本"},
+    {"file": "config.int", "size": 114140, "entries": 13, "encrypted": true, "seed": "0x7f448b51", "types": "5 XML + 2 txt + 5 混淆扩展名 + __key__.dat", "role": "配置 / gamelangtbl"},
+    {"file": "kcs.int", "size": 176312, "entries": 15, "encrypted": true, "seed": "0x17658394", "types": "14 KCS + __key__.dat", "role": "KCS 脚本（main.kcs 等，非剧情）"},
+    {"file": "mot.int", "size": 33502, "entries": 73, "encrypted": true, "seed": "0x52785cd3", "types": "72 KCS + __key__.dat", "role": "动画/动作脚本"},
+    {"file": "ptcl.int", "size": 129810, "entries": 112, "encrypted": true, "seed": "0xc41408c4", "types": "111 KCS + __key__.dat", "role": "粒子定义"},
+    {"file": "fes.int", "size": 63009, "entries": 25, "encrypted": true, "seed": "0x2448b2b4", "types": "24 FES + __key__.dat", "role": "UI 布局"},
+    {"file": "kx2.int", "size": 266672, "entries": 5, "encrypted": true, "seed": "0x5ddb8d8a", "types": "4 KX2 + __key__.dat", "role": "特效/着色器"},
+    {"file": "qdb.int", "size": 15530, "entries": 2, "encrypted": true, "seed": "0xc85e4630", "types": "1 KCDB + __key__.dat", "role": "问答数据"},
+    {"file": "image.int", "size": 1184301239, "entries": 2735, "encrypted": true, "seed": "0x2637fe1d", "types": "2735 图像（混淆扩展名 *3）", "role": "CG/BG"},
+    {"file": "bgm.int", "size": 29568322, "entries": 18, "encrypted": true, "seed": "0x58e04be4", "types": "17 音频 + __key__.dat", "role": "BGM"},
+    {"file": "bgv.int", "size": 7386363, "entries": 32, "encrypted": true, "seed": "0x90b60ad9", "types": "31 视频/音频 + __key__.dat", "role": "背景动画"},
+    {"file": "movie.int", "size": 1907638320, "entries": 15, "encrypted": true, "seed": "0xcf42f2d3", "types": "14 视频 + __key__.dat", "role": "OP/ED"},
+    {"file": "se.int", "size": 11658166, "entries": 103, "encrypted": true, "seed": "0xf57caf66", "types": "102 音效 + __key__.dat", "role": "SE"},
+    {"file": "pcm_*.int（23 个 a..x）", "size": 1030000000, "entries": 9000, "encrypted": true, "seed": "各自不同", "types": "全部音声条目 + __key__.dat", "role": "语音包"},
+    {"file": "language_cn.txt", "size": 84723, "entries": 935, "encrypted": false, "seed": "", "types": "纯文本 $AAAA-BBBB$ 表", "role": "引擎 UI 中文字符串（非剧情，本轮已排除）"}
+  ],
+  "coverage_evidence": {
+    "cstl_jp_chars": 548403,
+    "scene_jp_chars": 578353,
+    "ratio": 0.948,
+    "paired_blobs": 259,
+    "cstl_blobs": 335,
+    "scene_blobs_with_text": 333,
+    "messages": 24845,
+    "han_ratio": 0.764,
+    "kana_ratio": 0.0004,
+    "fffd": 0
+  }
+}

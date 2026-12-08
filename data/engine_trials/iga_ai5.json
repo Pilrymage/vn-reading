@@ -1,0 +1,29 @@
+{
+  "slug": "iga_ai5",
+  "engine": "IGA (Innocent Grey) + AI5WIN (AliceSoft AI5)",
+  "titles": [
+    {
+      "root": "034-Flowers",
+      "status": "ok",
+      "source": "FLOWERS 秋篇/script.iga (IGA0, 71 个 .s)",
+      "codec": "cp932",
+      "records": 11370,
+      "chars": 316055,
+      "chinese": false,
+      "notes": "IGA0 归档 + .s 整文件 XOR 0xFF 双层解开；正文取自 opcode 0x043F/0x0400 的 Shift-JIS 字符串，＃ 开头片段作说话人（15 人）。汉化版未采用：见 obstacle。",
+      "obstacle": "汉化版数据在 FLOWERS_CHS.exe（36,551,168 B）里，含 5 个 IGA0，id 与外置完全一致（0x44b9b id=0x8fb1f507=script.iga，长 0x12b95d=1,227,101；0x7dddb8 id=0x15c4652d=system.iga）。索引可解（script 71 项，名字块 0x23b、数据块 0x6a7），但名字块首 61 6b 63 69 65 00（不是 03a_00001.s 的形态），载荷熵≈7.99；已排除 XOR(i+2)、XOR 0xFF、两者叠加、XOR(i+1)、XOR(i)、周期 8/16/32/64/128/256 众数键、按 base=0..700 平移的 XOR 基址；IoC 仅在 lag 64/128/192/256 抬到 0.052/0.059/0.059/0.061，说明不是单周期异或，需要逆 36 MB 加壳主程序；止损。"
+    },
+    {
+      "root": "014-YU-NO",
+      "status": "ok",
+      "source": "YU-NO/vMES.ARC (AI5WIN, 904 entries)",
+      "codec": "cp932",
+      "records": 91319,
+      "chars": 1578621,
+      "chinese": false,
+      "notes": "索引 name[20]^0x03 / csize^0x33656755 / offset^0x68820811，载荷 Silky LZSS（N=4096,F=18,threshold=2，flag 字节 LSB 优先、0xff00 哨兵）。正文是编译字节码里以 0x00 结尾的 Shift-JIS 游程，【人名】前缀作 speaker（116 人）；主角台词在游戏里本就不显示名字（存档里是【】空名），故记为旁白。汉化版 mes_chs.bin 未解，所以是日文原文。",
+      "obstacle": "mes_chs.bin 6,710,980 B：00-03 = 89 3a 00 00（14985），其后 fb d3 e2 ab / 0b de 90 07 仍是高熵；IoC 只在 8 的倍数抬高（lag 48=0.0444、56=0.0420、96=0.0418，基线 1/256=0.0039），按 8 字节众数键 f6 00 00 00 12 00 00 00 解出头部后 0x100/0x1000/0x66e/0x300000 等偏移 GBK 均不成句；AI5CHS.DLL 里只留 mes_chs\\*.txt、mes_chs.bin、text_jp.txt 等字符串线索，无明文中文。"
+    }
+  ],
+  "format_notes": "1) IGA0: 'IGA0' + u32 archive_id + u32 2 + u32 2，0x10 起是 7-bit varint（累加器 LSB 作终止位，末值 >>1）的表长与三项条目（名字偏移/数据偏移/长度）；名字偏移是相对名字块的，载荷按 i XOR (i+2)。上一轮判成「整包加密」是因为把密文当明文。 2) IGA 里的 .s 还要再 XOR 0xFF；之后是 u16 opcode+u16 opnum，字幕 opcode 0x043F/0x0400 的 opnum=len<<8，所以字节形态是 3F 04 00 <len>，声明长度是上限（实测真串早 2-4 字节以 0x00 结束）。 3) IG 脚本的说话人写在正文前一段以 ＃ 开头的字符串里。 4) AI5WIN .ARC：u32 count + 每项 28 B（name[20]^0x03、csize^0x33656755、offset^0x68820811），YU-NO 用的就是这组 key；载荷是 Silky LZSS 而非 zlib/LZSS 自扫。 5) MES 正文未做指令级解析：AI5WIN 指令集与 PC-98 AI5 文档不同，改按「NUL 结尾的 Shift-JIS 游程 + 必须含假名/汉字」取文本，91k 条无乱码。 6) 参考实现已落盘在 data/engine_trials/refs/（igaunpakr.py、IG_igscript*.cpp、ai5_mes-format.md、ai5_silky_lzss.py、ai5win_arc.py、ai5win_mes.py）。"
+}

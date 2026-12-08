@@ -1,0 +1,8693 @@
+{
+ "slug": "struct_sp",
+ "engine": "SiglusEngine (091) + CatSystem2/KIF (103)",
+ "note": "结构重排的字节级依据。只读证据，不改动任何记录；两个结构版记录的正文字数与 原记录逐字相同（091 772,025 字、103 441,628 字，Δ0）。",
+ "titles": [
+  {
+   "root": "091-Summer Pockets",
+   "tree": "091-Summer Pockets-tree",
+   "source": "SceneZH.pck(scn_name_list) + dat/*.dbs 行数",
+   "verdict": "章节群=场景名前缀 10/20/30/40/50/60/70/80；ALKA(60_うみ) 与 Pockets(70_終章) 可判；scene→dbs 行边界不可恢复（无 TEXT 操作码、无行号、read_flag 与行数不成比例）",
+   "scene_to_row": "不可恢复",
+   "scene_count": 363,
+   "dbs_rows": {
+    "10_Prologue": 9194,
+    "20_shiroha": 8821,
+    "30_ao": 8129,
+    "40_kamome": 7985,
+    "50_tsumugi": 9083,
+    "60_umi": 11956,
+    "70_Epilogue": 3663,
+    "80_etc": 3179
+   },
+   "group_scene_counts": {
+    "00": 1,
+    "10": 38,
+    "11": 1,
+    "20": 50,
+    "30": 41,
+    "40": 42,
+    "50": 28,
+    "60": 29,
+    "70": 11,
+    "80": 32,
+    "90": 8,
+    "99999": 1,
+    "99": 1,
+    "": 79,
+    "smp": 1
+   },
+   "read_flag_vs_rows": {
+    "10": [
+     8659,
+     9194
+    ],
+    "20": [
+     11716,
+     8821
+    ],
+    "30": [
+     10981,
+     8129
+    ],
+    "40": [
+     10233,
+     7985
+    ],
+    "50": [
+     13504,
+     9083
+    ],
+    "60": [
+     16277,
+     11956
+    ],
+    "70": [
+     5697,
+     3663
+    ],
+    "80": [
+     4334,
+     3179
+    ]
+   },
+   "text_id_images": [
+    "___sp_text_100000100 (10_プロローグ0725)",
+    "___sp_text_200836101 (20_しろは0821)",
+    "___sp_text_400501800/1900/2000/2100/2200 (40_鴎0817)",
+    "___sp_text_400787300 (40_鴎0829)",
+    "___sp_text_1000045100/1000045200 (60_うみ0801)"
+   ],
+   "scene_names": [
+    {
+     "i": 0,
+     "name": "00_シナリオフロー",
+     "str_cnt": 2868,
+     "none": 15,
+     "read_flag_cnt": 0,
+     "code_bytes": 150169
+    },
+    {
+     "i": 1,
+     "name": "10_プロローグ0725",
+     "str_cnt": 985,
+     "none": 372,
+     "read_flag_cnt": 916,
+     "code_bytes": 296394
+    },
+    {
+     "i": 2,
+     "name": "10_プロローグ0726",
+     "str_cnt": 2911,
+     "none": 1636,
+     "read_flag_cnt": 1365,
+     "code_bytes": 461914
+    },
+    {
+     "i": 3,
+     "name": "10_プロローグ0726_u7",
+     "str_cnt": 882,
+     "none": 505,
+     "read_flag_cnt": 392,
+     "code_bytes": 125128
+    },
+    {
+     "i": 4,
+     "name": "10_プロローグ0726_u9",
+     "str_cnt": 1052,
+     "none": 601,
+     "read_flag_cnt": 458,
+     "code_bytes": 141086
+    },
+    {
+     "i": 5,
+     "name": "10_プロローグ0727",
+     "str_cnt": 3578,
+     "none": 1815,
+     "read_flag_cnt": 2061,
+     "code_bytes": 709336
+    },
+    {
+     "i": 6,
+     "name": "10_プロローグ0727_u7",
+     "str_cnt": 92,
+     "none": 51,
+     "read_flag_cnt": 49,
+     "code_bytes": 19515
+    },
+    {
+     "i": 7,
+     "name": "10_プロローグ0727_u9",
+     "str_cnt": 92,
+     "none": 56,
+     "read_flag_cnt": 42,
+     "code_bytes": 15133
+    },
+    {
+     "i": 8,
+     "name": "10_プロローグ0728",
+     "str_cnt": 3075,
+     "none": 1715,
+     "read_flag_cnt": 1623,
+     "code_bytes": 548554
+    },
+    {
+     "i": 9,
+     "name": "10_プロローグ0728_u7",
+     "str_cnt": 573,
+     "none": 340,
+     "read_flag_cnt": 242,
+     "code_bytes": 82626
+    },
+    {
+     "i": 10,
+     "name": "10_プロローグ0728_u9",
+     "str_cnt": 469,
+     "none": 300,
+     "read_flag_cnt": 179,
+     "code_bytes": 66681
+    },
+    {
+     "i": 11,
+     "name": "10_日常0729",
+     "str_cnt": 642,
+     "none": 375,
+     "read_flag_cnt": 251,
+     "code_bytes": 85378
+    },
+    {
+     "i": 12,
+     "name": "10_日常0729_u7",
+     "str_cnt": 470,
+     "none": 277,
+     "read_flag_cnt": 181,
+     "code_bytes": 65718
+    },
+    {
+     "i": 13,
+     "name": "10_日常0729_u9",
+     "str_cnt": 382,
+     "none": 226,
+     "read_flag_cnt": 148,
+     "code_bytes": 51009
+    },
+    {
+     "i": 14,
+     "name": "10_日常0730",
+     "str_cnt": 411,
+     "none": 238,
+     "read_flag_cnt": 164,
+     "code_bytes": 56191
+    },
+    {
+     "i": 15,
+     "name": "10_日常0730_u7",
+     "str_cnt": 293,
+     "none": 174,
+     "read_flag_cnt": 108,
+     "code_bytes": 37650
+    },
+    {
+     "i": 16,
+     "name": "10_日常0730_u9",
+     "str_cnt": 276,
+     "none": 156,
+     "read_flag_cnt": 113,
+     "code_bytes": 35329
+    },
+    {
+     "i": 17,
+     "name": "10_日常0731",
+     "str_cnt": 598,
+     "none": 326,
+     "read_flag_cnt": 267,
+     "code_bytes": 96522
+    },
+    {
+     "i": 18,
+     "name": "10_日常0731_u7",
+     "str_cnt": 281,
+     "none": 167,
+     "read_flag_cnt": 123,
+     "code_bytes": 41860
+    },
+    {
+     "i": 19,
+     "name": "10_日常0731_u9",
+     "str_cnt": 406,
+     "none": 237,
+     "read_flag_cnt": 174,
+     "code_bytes": 58562
+    },
+    {
+     "i": 20,
+     "name": "10_日常0801",
+     "str_cnt": 590,
+     "none": 350,
+     "read_flag_cnt": 264,
+     "code_bytes": 83134
+    },
+    {
+     "i": 21,
+     "name": "10_日常0801_u7",
+     "str_cnt": 281,
+     "none": 170,
+     "read_flag_cnt": 124,
+     "code_bytes": 37786
+    },
+    {
+     "i": 22,
+     "name": "10_日常0801_u9",
+     "str_cnt": 452,
+     "none": 287,
+     "read_flag_cnt": 198,
+     "code_bytes": 59948
+    },
+    {
+     "i": 23,
+     "name": "10_日常0802",
+     "str_cnt": 544,
+     "none": 237,
+     "read_flag_cnt": 389,
+     "code_bytes": 127159
+    },
+    {
+     "i": 24,
+     "name": "10_日常0803",
+     "str_cnt": 547,
+     "none": 247,
+     "read_flag_cnt": 367,
+     "code_bytes": 117111
+    },
+    {
+     "i": 25,
+     "name": "10_日常0803_u7",
+     "str_cnt": 144,
+     "none": 56,
+     "read_flag_cnt": 120,
+     "code_bytes": 34755
+    },
+    {
+     "i": 26,
+     "name": "10_日常0803_u9",
+     "str_cnt": 153,
+     "none": 61,
+     "read_flag_cnt": 125,
+     "code_bytes": 36277
+    },
+    {
+     "i": 27,
+     "name": "10_日常0804",
+     "str_cnt": 672,
+     "none": 399,
+     "read_flag_cnt": 297,
+     "code_bytes": 94574
+    },
+    {
+     "i": 28,
+     "name": "10_日常0804_u7",
+     "str_cnt": 267,
+     "none": 158,
+     "read_flag_cnt": 106,
+     "code_bytes": 35462
+    },
+    {
+     "i": 29,
+     "name": "10_日常0804_u9",
+     "str_cnt": 511,
+     "none": 319,
+     "read_flag_cnt": 186,
+     "code_bytes": 58741
+    },
+    {
+     "i": 30,
+     "name": "10_日常0805",
+     "str_cnt": 474,
+     "none": 237,
+     "read_flag_cnt": 270,
+     "code_bytes": 102734
+    },
+    {
+     "i": 31,
+     "name": "10_日常0805_u7",
+     "str_cnt": 170,
+     "none": 97,
+     "read_flag_cnt": 90,
+     "code_bytes": 29826
+    },
+    {
+     "i": 32,
+     "name": "10_日常0805_u9",
+     "str_cnt": 208,
+     "none": 121,
+     "read_flag_cnt": 94,
+     "code_bytes": 29740
+    },
+    {
+     "i": 33,
+     "name": "10_日常0806",
+     "str_cnt": 368,
+     "none": 195,
+     "read_flag_cnt": 222,
+     "code_bytes": 69755
+    },
+    {
+     "i": 34,
+     "name": "10_日常0806_u7",
+     "str_cnt": 229,
+     "none": 139,
+     "read_flag_cnt": 112,
+     "code_bytes": 33591
+    },
+    {
+     "i": 35,
+     "name": "10_日常0806_u9",
+     "str_cnt": 292,
+     "none": 175,
+     "read_flag_cnt": 138,
+     "code_bytes": 40439
+    },
+    {
+     "i": 36,
+     "name": "10_日常0807",
+     "str_cnt": 386,
+     "none": 205,
+     "read_flag_cnt": 203,
+     "code_bytes": 65847
+    },
+    {
+     "i": 37,
+     "name": "10_日常0807_u7",
+     "str_cnt": 120,
+     "none": 74,
+     "read_flag_cnt": 49,
+     "code_bytes": 15581
+    },
+    {
+     "i": 38,
+     "name": "10_日常0807_u9",
+     "str_cnt": 340,
+     "none": 211,
+     "read_flag_cnt": 136,
+     "code_bytes": 41602
+    },
+    {
+     "i": 39,
+     "name": "11_バッドエンド",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 229
+    },
+    {
+     "i": 40,
+     "name": "20_しろは0729am",
+     "str_cnt": 256,
+     "none": 166,
+     "read_flag_cnt": 99,
+     "code_bytes": 33479
+    },
+    {
+     "i": 41,
+     "name": "20_しろは0729pm",
+     "str_cnt": 206,
+     "none": 135,
+     "read_flag_cnt": 103,
+     "code_bytes": 32614
+    },
+    {
+     "i": 42,
+     "name": "20_しろは0730am",
+     "str_cnt": 308,
+     "none": 174,
+     "read_flag_cnt": 186,
+     "code_bytes": 63465
+    },
+    {
+     "i": 43,
+     "name": "20_しろは0730pm",
+     "str_cnt": 223,
+     "none": 77,
+     "read_flag_cnt": 176,
+     "code_bytes": 56470
+    },
+    {
+     "i": 44,
+     "name": "20_しろは0731am",
+     "str_cnt": 467,
+     "none": 278,
+     "read_flag_cnt": 222,
+     "code_bytes": 74209
+    },
+    {
+     "i": 45,
+     "name": "20_しろは0731pm",
+     "str_cnt": 101,
+     "none": 30,
+     "read_flag_cnt": 89,
+     "code_bytes": 25389
+    },
+    {
+     "i": 46,
+     "name": "20_しろは0801am",
+     "str_cnt": 163,
+     "none": 94,
+     "read_flag_cnt": 96,
+     "code_bytes": 35298
+    },
+    {
+     "i": 47,
+     "name": "20_しろは0801pm",
+     "str_cnt": 324,
+     "none": 157,
+     "read_flag_cnt": 206,
+     "code_bytes": 68238
+    },
+    {
+     "i": 48,
+     "name": "20_しろは0801pm_u7",
+     "str_cnt": 32,
+     "none": 20,
+     "read_flag_cnt": 13,
+     "code_bytes": 4599
+    },
+    {
+     "i": 49,
+     "name": "20_しろは0801pm_u9",
+     "str_cnt": 39,
+     "none": 25,
+     "read_flag_cnt": 15,
+     "code_bytes": 5112
+    },
+    {
+     "i": 50,
+     "name": "20_しろは0802",
+     "str_cnt": 633,
+     "none": 303,
+     "read_flag_cnt": 504,
+     "code_bytes": 151615
+    },
+    {
+     "i": 51,
+     "name": "20_しろは0803",
+     "str_cnt": 552,
+     "none": 316,
+     "read_flag_cnt": 238,
+     "code_bytes": 82447
+    },
+    {
+     "i": 52,
+     "name": "20_しろは0804",
+     "str_cnt": 951,
+     "none": 541,
+     "read_flag_cnt": 461,
+     "code_bytes": 149459
+    },
+    {
+     "i": 53,
+     "name": "20_しろは0804_u7",
+     "str_cnt": 121,
+     "none": 65,
+     "read_flag_cnt": 72,
+     "code_bytes": 22881
+    },
+    {
+     "i": 54,
+     "name": "20_しろは0804_u9",
+     "str_cnt": 299,
+     "none": 181,
+     "read_flag_cnt": 120,
+     "code_bytes": 35506
+    },
+    {
+     "i": 55,
+     "name": "20_しろは0805",
+     "str_cnt": 998,
+     "none": 589,
+     "read_flag_cnt": 385,
+     "code_bytes": 143440
+    },
+    {
+     "i": 56,
+     "name": "20_しろは0805_u7",
+     "str_cnt": 459,
+     "none": 284,
+     "read_flag_cnt": 162,
+     "code_bytes": 55559
+    },
+    {
+     "i": 57,
+     "name": "20_しろは0805_u9",
+     "str_cnt": 540,
+     "none": 338,
+     "read_flag_cnt": 190,
+     "code_bytes": 63664
+    },
+    {
+     "i": 58,
+     "name": "20_しろは0806",
+     "str_cnt": 3217,
+     "none": 1930,
+     "read_flag_cnt": 1136,
+     "code_bytes": 475937
+    },
+    {
+     "i": 59,
+     "name": "20_しろは0806_u7",
+     "str_cnt": 52,
+     "none": 30,
+     "read_flag_cnt": 21,
+     "code_bytes": 6992
+    },
+    {
+     "i": 60,
+     "name": "20_しろは0806_u9",
+     "str_cnt": 85,
+     "none": 50,
+     "read_flag_cnt": 33,
+     "code_bytes": 10310
+    },
+    {
+     "i": 61,
+     "name": "20_しろは0807",
+     "str_cnt": 2425,
+     "none": 1471,
+     "read_flag_cnt": 955,
+     "code_bytes": 371606
+    },
+    {
+     "i": 62,
+     "name": "20_しろは0807_u7",
+     "str_cnt": 72,
+     "none": 45,
+     "read_flag_cnt": 24,
+     "code_bytes": 8642
+    },
+    {
+     "i": 63,
+     "name": "20_しろは0807_u9",
+     "str_cnt": 72,
+     "none": 45,
+     "read_flag_cnt": 24,
+     "code_bytes": 8642
+    },
+    {
+     "i": 64,
+     "name": "20_しろは0808",
+     "str_cnt": 998,
+     "none": 549,
+     "read_flag_cnt": 453,
+     "code_bytes": 166561
+    },
+    {
+     "i": 65,
+     "name": "20_しろは0808_u7",
+     "str_cnt": 42,
+     "none": 25,
+     "read_flag_cnt": 15,
+     "code_bytes": 6500
+    },
+    {
+     "i": 66,
+     "name": "20_しろは0808_u9",
+     "str_cnt": 42,
+     "none": 25,
+     "read_flag_cnt": 15,
+     "code_bytes": 6500
+    },
+    {
+     "i": 67,
+     "name": "20_しろは0809",
+     "str_cnt": 890,
+     "none": 490,
+     "read_flag_cnt": 490,
+     "code_bytes": 155689
+    },
+    {
+     "i": 68,
+     "name": "20_しろは0810",
+     "str_cnt": 218,
+     "none": 106,
+     "read_flag_cnt": 110,
+     "code_bytes": 36057
+    },
+    {
+     "i": 69,
+     "name": "20_しろは0811",
+     "str_cnt": 467,
+     "none": 275,
+     "read_flag_cnt": 208,
+     "code_bytes": 62437
+    },
+    {
+     "i": 70,
+     "name": "20_しろは0812",
+     "str_cnt": 1740,
+     "none": 1022,
+     "read_flag_cnt": 653,
+     "code_bytes": 263461
+    },
+    {
+     "i": 71,
+     "name": "20_しろは0813",
+     "str_cnt": 650,
+     "none": 333,
+     "read_flag_cnt": 290,
+     "code_bytes": 130247
+    },
+    {
+     "i": 72,
+     "name": "20_しろは0814",
+     "str_cnt": 89,
+     "none": 54,
+     "read_flag_cnt": 30,
+     "code_bytes": 13721
+    },
+    {
+     "i": 73,
+     "name": "20_しろは0815",
+     "str_cnt": 1312,
+     "none": 603,
+     "read_flag_cnt": 818,
+     "code_bytes": 250468
+    },
+    {
+     "i": 74,
+     "name": "20_しろは0815_u7",
+     "str_cnt": 117,
+     "none": 70,
+     "read_flag_cnt": 44,
+     "code_bytes": 14445
+    },
+    {
+     "i": 75,
+     "name": "20_しろは0815_u9",
+     "str_cnt": 116,
+     "none": 70,
+     "read_flag_cnt": 43,
+     "code_bytes": 14141
+    },
+    {
+     "i": 76,
+     "name": "20_しろは0816",
+     "str_cnt": 423,
+     "none": 266,
+     "read_flag_cnt": 158,
+     "code_bytes": 62325
+    },
+    {
+     "i": 77,
+     "name": "20_しろは0817",
+     "str_cnt": 2056,
+     "none": 1186,
+     "read_flag_cnt": 980,
+     "code_bytes": 334745
+    },
+    {
+     "i": 78,
+     "name": "20_しろは0818",
+     "str_cnt": 477,
+     "none": 234,
+     "read_flag_cnt": 304,
+     "code_bytes": 89492
+    },
+    {
+     "i": 79,
+     "name": "20_しろは0818_u7",
+     "str_cnt": 113,
+     "none": 75,
+     "read_flag_cnt": 37,
+     "code_bytes": 13121
+    },
+    {
+     "i": 80,
+     "name": "20_しろは0818_u9",
+     "str_cnt": 187,
+     "none": 125,
+     "read_flag_cnt": 61,
+     "code_bytes": 20544
+    },
+    {
+     "i": 81,
+     "name": "20_しろは0819",
+     "str_cnt": 842,
+     "none": 310,
+     "read_flag_cnt": 613,
+     "code_bytes": 182217
+    },
+    {
+     "i": 82,
+     "name": "20_しろは0819_u7",
+     "str_cnt": 40,
+     "none": 15,
+     "read_flag_cnt": 22,
+     "code_bytes": 7958
+    },
+    {
+     "i": 83,
+     "name": "20_しろは0819_u9",
+     "str_cnt": 40,
+     "none": 15,
+     "read_flag_cnt": 22,
+     "code_bytes": 8077
+    },
+    {
+     "i": 84,
+     "name": "20_しろは0820",
+     "str_cnt": 938,
+     "none": 414,
+     "read_flag_cnt": 570,
+     "code_bytes": 185500
+    },
+    {
+     "i": 85,
+     "name": "20_しろは0821",
+     "str_cnt": 798,
+     "none": 307,
+     "read_flag_cnt": 692,
+     "code_bytes": 258936
+    },
+    {
+     "i": 86,
+     "name": "20_しろは0821_u7",
+     "str_cnt": 68,
+     "none": 45,
+     "read_flag_cnt": 28,
+     "code_bytes": 8853
+    },
+    {
+     "i": 87,
+     "name": "20_しろは0821_u9",
+     "str_cnt": 68,
+     "none": 45,
+     "read_flag_cnt": 28,
+     "code_bytes": 8853
+    },
+    {
+     "i": 88,
+     "name": "20_しろは0823",
+     "str_cnt": 781,
+     "none": 349,
+     "read_flag_cnt": 474,
+     "code_bytes": 179441
+    },
+    {
+     "i": 89,
+     "name": "20_しろは0906",
+     "str_cnt": 14,
+     "none": 2,
+     "read_flag_cnt": 17,
+     "code_bytes": 9702
+    },
+    {
+     "i": 90,
+     "name": "30_蒼0729",
+     "str_cnt": 488,
+     "none": 293,
+     "read_flag_cnt": 207,
+     "code_bytes": 61554
+    },
+    {
+     "i": 91,
+     "name": "30_蒼0730",
+     "str_cnt": 1173,
+     "none": 610,
+     "read_flag_cnt": 590,
+     "code_bytes": 194925
+    },
+    {
+     "i": 92,
+     "name": "30_蒼0731",
+     "str_cnt": 287,
+     "none": 110,
+     "read_flag_cnt": 260,
+     "code_bytes": 73693
+    },
+    {
+     "i": 93,
+     "name": "30_蒼0801",
+     "str_cnt": 252,
+     "none": 106,
+     "read_flag_cnt": 178,
+     "code_bytes": 63416
+    },
+    {
+     "i": 94,
+     "name": "30_蒼0802",
+     "str_cnt": 1681,
+     "none": 1041,
+     "read_flag_cnt": 625,
+     "code_bytes": 225467
+    },
+    {
+     "i": 95,
+     "name": "30_蒼0802_u7",
+     "str_cnt": 117,
+     "none": 73,
+     "read_flag_cnt": 44,
+     "code_bytes": 16559
+    },
+    {
+     "i": 96,
+     "name": "30_蒼0802_u9",
+     "str_cnt": 118,
+     "none": 73,
+     "read_flag_cnt": 43,
+     "code_bytes": 16355
+    },
+    {
+     "i": 97,
+     "name": "30_蒼0803",
+     "str_cnt": 749,
+     "none": 450,
+     "read_flag_cnt": 317,
+     "code_bytes": 92606
+    },
+    {
+     "i": 98,
+     "name": "30_蒼0804",
+     "str_cnt": 464,
+     "none": 265,
+     "read_flag_cnt": 208,
+     "code_bytes": 70838
+    },
+    {
+     "i": 99,
+     "name": "30_蒼0805",
+     "str_cnt": 1162,
+     "none": 719,
+     "read_flag_cnt": 403,
+     "code_bytes": 144771
+    },
+    {
+     "i": 100,
+     "name": "30_蒼0806",
+     "str_cnt": 909,
+     "none": 457,
+     "read_flag_cnt": 506,
+     "code_bytes": 179545
+    },
+    {
+     "i": 101,
+     "name": "30_蒼0807",
+     "str_cnt": 1171,
+     "none": 684,
+     "read_flag_cnt": 476,
+     "code_bytes": 165691
+    },
+    {
+     "i": 102,
+     "name": "30_蒼0807_u7",
+     "str_cnt": 64,
+     "none": 38,
+     "read_flag_cnt": 19,
+     "code_bytes": 6824
+    },
+    {
+     "i": 103,
+     "name": "30_蒼0807_u9",
+     "str_cnt": 79,
+     "none": 49,
+     "read_flag_cnt": 23,
+     "code_bytes": 8060
+    },
+    {
+     "i": 104,
+     "name": "30_蒼0808",
+     "str_cnt": 726,
+     "none": 409,
+     "read_flag_cnt": 277,
+     "code_bytes": 119195
+    },
+    {
+     "i": 105,
+     "name": "30_蒼0809",
+     "str_cnt": 967,
+     "none": 557,
+     "read_flag_cnt": 432,
+     "code_bytes": 163995
+    },
+    {
+     "i": 106,
+     "name": "30_蒼0809_u7",
+     "str_cnt": 66,
+     "none": 35,
+     "read_flag_cnt": 31,
+     "code_bytes": 10705
+    },
+    {
+     "i": 107,
+     "name": "30_蒼0809_u9",
+     "str_cnt": 98,
+     "none": 55,
+     "read_flag_cnt": 43,
+     "code_bytes": 14133
+    },
+    {
+     "i": 108,
+     "name": "30_蒼0810",
+     "str_cnt": 839,
+     "none": 445,
+     "read_flag_cnt": 417,
+     "code_bytes": 142079
+    },
+    {
+     "i": 109,
+     "name": "30_蒼0811",
+     "str_cnt": 958,
+     "none": 565,
+     "read_flag_cnt": 402,
+     "code_bytes": 142822
+    },
+    {
+     "i": 110,
+     "name": "30_蒼0812",
+     "str_cnt": 769,
+     "none": 376,
+     "read_flag_cnt": 437,
+     "code_bytes": 133511
+    },
+    {
+     "i": 111,
+     "name": "30_蒼0813",
+     "str_cnt": 1387,
+     "none": 733,
+     "read_flag_cnt": 655,
+     "code_bytes": 266865
+    },
+    {
+     "i": 112,
+     "name": "30_蒼0813_u7",
+     "str_cnt": 50,
+     "none": 30,
+     "read_flag_cnt": 19,
+     "code_bytes": 7547
+    },
+    {
+     "i": 113,
+     "name": "30_蒼0813_u9",
+     "str_cnt": 126,
+     "none": 81,
+     "read_flag_cnt": 47,
+     "code_bytes": 17863
+    },
+    {
+     "i": 114,
+     "name": "30_蒼0814",
+     "str_cnt": 542,
+     "none": 321,
+     "read_flag_cnt": 215,
+     "code_bytes": 76126
+    },
+    {
+     "i": 115,
+     "name": "30_蒼0814_u7",
+     "str_cnt": 58,
+     "none": 36,
+     "read_flag_cnt": 22,
+     "code_bytes": 10421
+    },
+    {
+     "i": 116,
+     "name": "30_蒼0814_u9",
+     "str_cnt": 59,
+     "none": 36,
+     "read_flag_cnt": 24,
+     "code_bytes": 10979
+    },
+    {
+     "i": 117,
+     "name": "30_蒼0815",
+     "str_cnt": 571,
+     "none": 279,
+     "read_flag_cnt": 320,
+     "code_bytes": 138659
+    },
+    {
+     "i": 118,
+     "name": "30_蒼0816",
+     "str_cnt": 509,
+     "none": 278,
+     "read_flag_cnt": 218,
+     "code_bytes": 103930
+    },
+    {
+     "i": 119,
+     "name": "30_蒼0817",
+     "str_cnt": 986,
+     "none": 444,
+     "read_flag_cnt": 619,
+     "code_bytes": 196635
+    },
+    {
+     "i": 120,
+     "name": "30_蒼0817_u7",
+     "str_cnt": 50,
+     "none": 30,
+     "read_flag_cnt": 23,
+     "code_bytes": 8607
+    },
+    {
+     "i": 121,
+     "name": "30_蒼0817_u9",
+     "str_cnt": 57,
+     "none": 35,
+     "read_flag_cnt": 26,
+     "code_bytes": 9374
+    },
+    {
+     "i": 122,
+     "name": "30_蒼0818",
+     "str_cnt": 715,
+     "none": 432,
+     "read_flag_cnt": 279,
+     "code_bytes": 98970
+    },
+    {
+     "i": 123,
+     "name": "30_蒼0819",
+     "str_cnt": 1030,
+     "none": 616,
+     "read_flag_cnt": 379,
+     "code_bytes": 164432
+    },
+    {
+     "i": 124,
+     "name": "30_蒼0820",
+     "str_cnt": 1554,
+     "none": 767,
+     "read_flag_cnt": 822,
+     "code_bytes": 326305
+    },
+    {
+     "i": 125,
+     "name": "30_蒼0821",
+     "str_cnt": 189,
+     "none": 4,
+     "read_flag_cnt": 235,
+     "code_bytes": 69166
+    },
+    {
+     "i": 126,
+     "name": "30_蒼0822",
+     "str_cnt": 223,
+     "none": 0,
+     "read_flag_cnt": 216,
+     "code_bytes": 57139
+    },
+    {
+     "i": 127,
+     "name": "30_蒼0823",
+     "str_cnt": 118,
+     "none": 0,
+     "read_flag_cnt": 106,
+     "code_bytes": 29958
+    },
+    {
+     "i": 128,
+     "name": "30_蒼0824",
+     "str_cnt": 103,
+     "none": 10,
+     "read_flag_cnt": 98,
+     "code_bytes": 32994
+    },
+    {
+     "i": 129,
+     "name": "30_蒼0825",
+     "str_cnt": 211,
+     "none": 0,
+     "read_flag_cnt": 209,
+     "code_bytes": 62620
+    },
+    {
+     "i": 130,
+     "name": "30_蒼0826",
+     "str_cnt": 1562,
+     "none": 489,
+     "read_flag_cnt": 875,
+     "code_bytes": 435920
+    },
+    {
+     "i": 131,
+     "name": "40_鴎0001",
+     "str_cnt": 718,
+     "none": 353,
+     "read_flag_cnt": 425,
+     "code_bytes": 133927
+    },
+    {
+     "i": 132,
+     "name": "40_鴎0002",
+     "str_cnt": 710,
+     "none": 436,
+     "read_flag_cnt": 295,
+     "code_bytes": 88582
+    },
+    {
+     "i": 133,
+     "name": "40_鴎0003",
+     "str_cnt": 956,
+     "none": 550,
+     "read_flag_cnt": 428,
+     "code_bytes": 148426
+    },
+    {
+     "i": 134,
+     "name": "40_鴎0003_u7",
+     "str_cnt": 57,
+     "none": 36,
+     "read_flag_cnt": 24,
+     "code_bytes": 8666
+    },
+    {
+     "i": 135,
+     "name": "40_鴎0003_u9",
+     "str_cnt": 57,
+     "none": 36,
+     "read_flag_cnt": 24,
+     "code_bytes": 8666
+    },
+    {
+     "i": 136,
+     "name": "40_鴎0004",
+     "str_cnt": 977,
+     "none": 573,
+     "read_flag_cnt": 408,
+     "code_bytes": 156058
+    },
+    {
+     "i": 137,
+     "name": "40_鴎0005",
+     "str_cnt": 2114,
+     "none": 1192,
+     "read_flag_cnt": 1021,
+     "code_bytes": 300640
+    },
+    {
+     "i": 138,
+     "name": "40_鴎0005_u7",
+     "str_cnt": 66,
+     "none": 35,
+     "read_flag_cnt": 31,
+     "code_bytes": 10022
+    },
+    {
+     "i": 139,
+     "name": "40_鴎0005_u9",
+     "str_cnt": 63,
+     "none": 35,
+     "read_flag_cnt": 28,
+     "code_bytes": 9110
+    },
+    {
+     "i": 140,
+     "name": "40_鴎0006",
+     "str_cnt": 2151,
+     "none": 1308,
+     "read_flag_cnt": 892,
+     "code_bytes": 304092
+    },
+    {
+     "i": 141,
+     "name": "40_鴎0006_u7",
+     "str_cnt": 332,
+     "none": 216,
+     "read_flag_cnt": 113,
+     "code_bytes": 38304
+    },
+    {
+     "i": 142,
+     "name": "40_鴎0006_u9",
+     "str_cnt": 319,
+     "none": 204,
+     "read_flag_cnt": 115,
+     "code_bytes": 37954
+    },
+    {
+     "i": 143,
+     "name": "40_鴎0808",
+     "str_cnt": 810,
+     "none": 396,
+     "read_flag_cnt": 425,
+     "code_bytes": 135332
+    },
+    {
+     "i": 144,
+     "name": "40_鴎0808_u7",
+     "str_cnt": 579,
+     "none": 261,
+     "read_flag_cnt": 329,
+     "code_bytes": 106915
+    },
+    {
+     "i": 145,
+     "name": "40_鴎0808_u9",
+     "str_cnt": 593,
+     "none": 271,
+     "read_flag_cnt": 332,
+     "code_bytes": 106904
+    },
+    {
+     "i": 146,
+     "name": "40_鴎0809",
+     "str_cnt": 123,
+     "none": 75,
+     "read_flag_cnt": 50,
+     "code_bytes": 13569
+    },
+    {
+     "i": 147,
+     "name": "40_鴎0810",
+     "str_cnt": 361,
+     "none": 215,
+     "read_flag_cnt": 140,
+     "code_bytes": 42572
+    },
+    {
+     "i": 148,
+     "name": "40_鴎0815",
+     "str_cnt": 1758,
+     "none": 1051,
+     "read_flag_cnt": 769,
+     "code_bytes": 240307
+    },
+    {
+     "i": 149,
+     "name": "40_鴎0815_u7",
+     "str_cnt": 8,
+     "none": 0,
+     "read_flag_cnt": 8,
+     "code_bytes": 2120
+    },
+    {
+     "i": 150,
+     "name": "40_鴎0815_u9",
+     "str_cnt": 8,
+     "none": 0,
+     "read_flag_cnt": 8,
+     "code_bytes": 2120
+    },
+    {
+     "i": 151,
+     "name": "40_鴎0816",
+     "str_cnt": 1016,
+     "none": 279,
+     "read_flag_cnt": 1050,
+     "code_bytes": 288585
+    },
+    {
+     "i": 152,
+     "name": "40_鴎0816_u7",
+     "str_cnt": 115,
+     "none": 74,
+     "read_flag_cnt": 40,
+     "code_bytes": 14561
+    },
+    {
+     "i": 153,
+     "name": "40_鴎0816_u9",
+     "str_cnt": 114,
+     "none": 74,
+     "read_flag_cnt": 39,
+     "code_bytes": 13359
+    },
+    {
+     "i": 154,
+     "name": "40_鴎0817",
+     "str_cnt": 2509,
+     "none": 1325,
+     "read_flag_cnt": 1508,
+     "code_bytes": 498285
+    },
+    {
+     "i": 155,
+     "name": "40_鴎0817_u7",
+     "str_cnt": 25,
+     "none": 15,
+     "read_flag_cnt": 9,
+     "code_bytes": 3489
+    },
+    {
+     "i": 156,
+     "name": "40_鴎0817_u9",
+     "str_cnt": 25,
+     "none": 15,
+     "read_flag_cnt": 9,
+     "code_bytes": 3489
+    },
+    {
+     "i": 157,
+     "name": "40_鴎0818",
+     "str_cnt": 1118,
+     "none": 622,
+     "read_flag_cnt": 423,
+     "code_bytes": 214616
+    },
+    {
+     "i": 158,
+     "name": "40_鴎0818_u7",
+     "str_cnt": 25,
+     "none": 15,
+     "read_flag_cnt": 11,
+     "code_bytes": 4580
+    },
+    {
+     "i": 159,
+     "name": "40_鴎0818_u9",
+     "str_cnt": 26,
+     "none": 15,
+     "read_flag_cnt": 13,
+     "code_bytes": 4978
+    },
+    {
+     "i": 160,
+     "name": "40_鴎0819",
+     "str_cnt": 527,
+     "none": 110,
+     "read_flag_cnt": 607,
+     "code_bytes": 178544
+    },
+    {
+     "i": 161,
+     "name": "40_鴎0819_u7",
+     "str_cnt": 33,
+     "none": 20,
+     "read_flag_cnt": 12,
+     "code_bytes": 4306
+    },
+    {
+     "i": 162,
+     "name": "40_鴎0819_u9",
+     "str_cnt": 33,
+     "none": 20,
+     "read_flag_cnt": 14,
+     "code_bytes": 4814
+    },
+    {
+     "i": 163,
+     "name": "40_鴎0820",
+     "str_cnt": 38,
+     "none": 4,
+     "read_flag_cnt": 55,
+     "code_bytes": 22230
+    },
+    {
+     "i": 164,
+     "name": "40_鴎0821",
+     "str_cnt": 814,
+     "none": 317,
+     "read_flag_cnt": 619,
+     "code_bytes": 207259
+    },
+    {
+     "i": 165,
+     "name": "40_鴎0822",
+     "str_cnt": 5,
+     "none": 0,
+     "read_flag_cnt": 20,
+     "code_bytes": 5744
+    },
+    {
+     "i": 166,
+     "name": "40_鴎0823",
+     "str_cnt": 228,
+     "none": 127,
+     "read_flag_cnt": 105,
+     "code_bytes": 45190
+    },
+    {
+     "i": 167,
+     "name": "40_鴎0823_u7",
+     "str_cnt": 185,
+     "none": 105,
+     "read_flag_cnt": 85,
+     "code_bytes": 33222
+    },
+    {
+     "i": 168,
+     "name": "40_鴎0823_u9",
+     "str_cnt": 198,
+     "none": 115,
+     "read_flag_cnt": 89,
+     "code_bytes": 35981
+    },
+    {
+     "i": 169,
+     "name": "40_鴎0824",
+     "str_cnt": 214,
+     "none": 47,
+     "read_flag_cnt": 206,
+     "code_bytes": 63821
+    },
+    {
+     "i": 170,
+     "name": "40_鴎0829",
+     "str_cnt": 851,
+     "none": 359,
+     "read_flag_cnt": 667,
+     "code_bytes": 200728
+    },
+    {
+     "i": 171,
+     "name": "40_鴎0830",
+     "str_cnt": 43,
+     "none": 8,
+     "read_flag_cnt": 66,
+     "code_bytes": 35043
+    },
+    {
+     "i": 172,
+     "name": "40_鴎9999",
+     "str_cnt": 97,
+     "none": 55,
+     "read_flag_cnt": 54,
+     "code_bytes": 16469
+    },
+    {
+     "i": 173,
+     "name": "50_紬0001",
+     "str_cnt": 655,
+     "none": 426,
+     "read_flag_cnt": 238,
+     "code_bytes": 71813
+    },
+    {
+     "i": 174,
+     "name": "50_紬0002",
+     "str_cnt": 2070,
+     "none": 1188,
+     "read_flag_cnt": 544,
+     "code_bytes": 323965
+    },
+    {
+     "i": 175,
+     "name": "50_紬0003",
+     "str_cnt": 913,
+     "none": 568,
+     "read_flag_cnt": 339,
+     "code_bytes": 119381
+    },
+    {
+     "i": 176,
+     "name": "50_紬0004",
+     "str_cnt": 2715,
+     "none": 1565,
+     "read_flag_cnt": 747,
+     "code_bytes": 426981
+    },
+    {
+     "i": 177,
+     "name": "50_紬0005",
+     "str_cnt": 1404,
+     "none": 850,
+     "read_flag_cnt": 563,
+     "code_bytes": 184530
+    },
+    {
+     "i": 178,
+     "name": "50_紬0006",
+     "str_cnt": 2134,
+     "none": 1283,
+     "read_flag_cnt": 603,
+     "code_bytes": 308255
+    },
+    {
+     "i": 179,
+     "name": "50_紬0807",
+     "str_cnt": 2068,
+     "none": 1246,
+     "read_flag_cnt": 672,
+     "code_bytes": 298556
+    },
+    {
+     "i": 180,
+     "name": "50_紬0808",
+     "str_cnt": 309,
+     "none": 95,
+     "read_flag_cnt": 248,
+     "code_bytes": 79880
+    },
+    {
+     "i": 181,
+     "name": "50_紬0809",
+     "str_cnt": 639,
+     "none": 404,
+     "read_flag_cnt": 277,
+     "code_bytes": 96177
+    },
+    {
+     "i": 182,
+     "name": "50_紬0810",
+     "str_cnt": 800,
+     "none": 464,
+     "read_flag_cnt": 253,
+     "code_bytes": 123138
+    },
+    {
+     "i": 183,
+     "name": "50_紬0811",
+     "str_cnt": 1266,
+     "none": 681,
+     "read_flag_cnt": 641,
+     "code_bytes": 216636
+    },
+    {
+     "i": 184,
+     "name": "50_紬0812",
+     "str_cnt": 1301,
+     "none": 703,
+     "read_flag_cnt": 317,
+     "code_bytes": 241143
+    },
+    {
+     "i": 185,
+     "name": "50_紬0813",
+     "str_cnt": 1548,
+     "none": 877,
+     "read_flag_cnt": 398,
+     "code_bytes": 261686
+    },
+    {
+     "i": 186,
+     "name": "50_紬0814",
+     "str_cnt": 1007,
+     "none": 478,
+     "read_flag_cnt": 386,
+     "code_bytes": 198513
+    },
+    {
+     "i": 187,
+     "name": "50_紬0815",
+     "str_cnt": 1322,
+     "none": 794,
+     "read_flag_cnt": 397,
+     "code_bytes": 212705
+    },
+    {
+     "i": 188,
+     "name": "50_紬0816",
+     "str_cnt": 819,
+     "none": 419,
+     "read_flag_cnt": 380,
+     "code_bytes": 122118
+    },
+    {
+     "i": 189,
+     "name": "50_紬0817",
+     "str_cnt": 2070,
+     "none": 1071,
+     "read_flag_cnt": 403,
+     "code_bytes": 394780
+    },
+    {
+     "i": 190,
+     "name": "50_紬0818",
+     "str_cnt": 982,
+     "none": 540,
+     "read_flag_cnt": 260,
+     "code_bytes": 173337
+    },
+    {
+     "i": 191,
+     "name": "50_紬0819",
+     "str_cnt": 1120,
+     "none": 620,
+     "read_flag_cnt": 528,
+     "code_bytes": 208602
+    },
+    {
+     "i": 192,
+     "name": "50_紬0820",
+     "str_cnt": 1312,
+     "none": 817,
+     "read_flag_cnt": 506,
+     "code_bytes": 186349
+    },
+    {
+     "i": 193,
+     "name": "50_紬0821",
+     "str_cnt": 710,
+     "none": 414,
+     "read_flag_cnt": 435,
+     "code_bytes": 155620
+    },
+    {
+     "i": 194,
+     "name": "50_紬0822",
+     "str_cnt": 2678,
+     "none": 1576,
+     "read_flag_cnt": 1193,
+     "code_bytes": 411472
+    },
+    {
+     "i": 195,
+     "name": "50_紬0823",
+     "str_cnt": 1500,
+     "none": 901,
+     "read_flag_cnt": 547,
+     "code_bytes": 213267
+    },
+    {
+     "i": 196,
+     "name": "50_紬0824",
+     "str_cnt": 3037,
+     "none": 1809,
+     "read_flag_cnt": 1006,
+     "code_bytes": 469533
+    },
+    {
+     "i": 197,
+     "name": "50_紬0830",
+     "str_cnt": 1193,
+     "none": 650,
+     "read_flag_cnt": 696,
+     "code_bytes": 210706
+    },
+    {
+     "i": 198,
+     "name": "50_紬0831",
+     "str_cnt": 999,
+     "none": 398,
+     "read_flag_cnt": 694,
+     "code_bytes": 243849
+    },
+    {
+     "i": 199,
+     "name": "50_紬0901",
+     "str_cnt": 299,
+     "none": 168,
+     "read_flag_cnt": 151,
+     "code_bytes": 57056
+    },
+    {
+     "i": 200,
+     "name": "50_紬0999",
+     "str_cnt": 31,
+     "none": 0,
+     "read_flag_cnt": 82,
+     "code_bytes": 33425
+    },
+    {
+     "i": 201,
+     "name": "60_うみ0725",
+     "str_cnt": 1327,
+     "none": 664,
+     "read_flag_cnt": 770,
+     "code_bytes": 302080
+    },
+    {
+     "i": 202,
+     "name": "60_うみ0726",
+     "str_cnt": 2433,
+     "none": 1438,
+     "read_flag_cnt": 1123,
+     "code_bytes": 406825
+    },
+    {
+     "i": 203,
+     "name": "60_うみ0727",
+     "str_cnt": 2800,
+     "none": 1634,
+     "read_flag_cnt": 1030,
+     "code_bytes": 508090
+    },
+    {
+     "i": 204,
+     "name": "60_うみ0728",
+     "str_cnt": 1876,
+     "none": 1077,
+     "read_flag_cnt": 826,
+     "code_bytes": 331207
+    },
+    {
+     "i": 205,
+     "name": "60_うみ0729",
+     "str_cnt": 929,
+     "none": 519,
+     "read_flag_cnt": 484,
+     "code_bytes": 170988
+    },
+    {
+     "i": 206,
+     "name": "60_うみ0730",
+     "str_cnt": 1319,
+     "none": 835,
+     "read_flag_cnt": 625,
+     "code_bytes": 256795
+    },
+    {
+     "i": 207,
+     "name": "60_うみ0731",
+     "str_cnt": 1401,
+     "none": 868,
+     "read_flag_cnt": 566,
+     "code_bytes": 210761
+    },
+    {
+     "i": 208,
+     "name": "60_うみ0801",
+     "str_cnt": 769,
+     "none": 441,
+     "read_flag_cnt": 354,
+     "code_bytes": 131891
+    },
+    {
+     "i": 209,
+     "name": "60_うみ0802",
+     "str_cnt": 1532,
+     "none": 890,
+     "read_flag_cnt": 698,
+     "code_bytes": 265241
+    },
+    {
+     "i": 210,
+     "name": "60_うみ0803",
+     "str_cnt": 1243,
+     "none": 749,
+     "read_flag_cnt": 525,
+     "code_bytes": 188421
+    },
+    {
+     "i": 211,
+     "name": "60_うみ0805",
+     "str_cnt": 883,
+     "none": 542,
+     "read_flag_cnt": 312,
+     "code_bytes": 134611
+    },
+    {
+     "i": 212,
+     "name": "60_うみ0808",
+     "str_cnt": 1275,
+     "none": 808,
+     "read_flag_cnt": 533,
+     "code_bytes": 226247
+    },
+    {
+     "i": 213,
+     "name": "60_うみ0810",
+     "str_cnt": 1601,
+     "none": 992,
+     "read_flag_cnt": 583,
+     "code_bytes": 235960
+    },
+    {
+     "i": 214,
+     "name": "60_うみ0811",
+     "str_cnt": 1326,
+     "none": 785,
+     "read_flag_cnt": 476,
+     "code_bytes": 242833
+    },
+    {
+     "i": 215,
+     "name": "60_うみ0812",
+     "str_cnt": 1461,
+     "none": 899,
+     "read_flag_cnt": 591,
+     "code_bytes": 242173
+    },
+    {
+     "i": 216,
+     "name": "60_うみ0813",
+     "str_cnt": 730,
+     "none": 379,
+     "read_flag_cnt": 288,
+     "code_bytes": 156019
+    },
+    {
+     "i": 217,
+     "name": "60_うみ0814",
+     "str_cnt": 1164,
+     "none": 682,
+     "read_flag_cnt": 521,
+     "code_bytes": 190022
+    },
+    {
+     "i": 218,
+     "name": "60_うみ0815",
+     "str_cnt": 1047,
+     "none": 598,
+     "read_flag_cnt": 558,
+     "code_bytes": 212701
+    },
+    {
+     "i": 219,
+     "name": "60_うみ0816",
+     "str_cnt": 1792,
+     "none": 1093,
+     "read_flag_cnt": 759,
+     "code_bytes": 304195
+    },
+    {
+     "i": 220,
+     "name": "60_うみ0817",
+     "str_cnt": 59,
+     "none": 36,
+     "read_flag_cnt": 29,
+     "code_bytes": 10265
+    },
+    {
+     "i": 221,
+     "name": "60_うみ0821",
+     "str_cnt": 733,
+     "none": 371,
+     "read_flag_cnt": 420,
+     "code_bytes": 156593
+    },
+    {
+     "i": 222,
+     "name": "60_うみ0822",
+     "str_cnt": 562,
+     "none": 342,
+     "read_flag_cnt": 217,
+     "code_bytes": 93743
+    },
+    {
+     "i": 223,
+     "name": "60_うみ0823",
+     "str_cnt": 1462,
+     "none": 891,
+     "read_flag_cnt": 573,
+     "code_bytes": 228598
+    },
+    {
+     "i": 224,
+     "name": "60_うみ0824",
+     "str_cnt": 796,
+     "none": 443,
+     "read_flag_cnt": 449,
+     "code_bytes": 169983
+    },
+    {
+     "i": 225,
+     "name": "60_うみ0825",
+     "str_cnt": 2010,
+     "none": 1192,
+     "read_flag_cnt": 711,
+     "code_bytes": 350157
+    },
+    {
+     "i": 226,
+     "name": "60_うみ0826",
+     "str_cnt": 983,
+     "none": 582,
+     "read_flag_cnt": 373,
+     "code_bytes": 190587
+    },
+    {
+     "i": 227,
+     "name": "60_うみ0827",
+     "str_cnt": 283,
+     "none": 165,
+     "read_flag_cnt": 151,
+     "code_bytes": 53749
+    },
+    {
+     "i": 228,
+     "name": "60_うみ0828",
+     "str_cnt": 631,
+     "none": 361,
+     "read_flag_cnt": 334,
+     "code_bytes": 126264
+    },
+    {
+     "i": 229,
+     "name": "60_うみ0829",
+     "str_cnt": 1904,
+     "none": 912,
+     "read_flag_cnt": 1398,
+     "code_bytes": 481085
+    },
+    {
+     "i": 230,
+     "name": "70_終章_0001",
+     "str_cnt": 50,
+     "none": 6,
+     "read_flag_cnt": 61,
+     "code_bytes": 26187
+    },
+    {
+     "i": 231,
+     "name": "70_終章_0726",
+     "str_cnt": 1038,
+     "none": 553,
+     "read_flag_cnt": 566,
+     "code_bytes": 203392
+    },
+    {
+     "i": 232,
+     "name": "70_終章_0727",
+     "str_cnt": 625,
+     "none": 357,
+     "read_flag_cnt": 414,
+     "code_bytes": 116245
+    },
+    {
+     "i": 233,
+     "name": "70_終章_0810",
+     "str_cnt": 1377,
+     "none": 781,
+     "read_flag_cnt": 864,
+     "code_bytes": 243981
+    },
+    {
+     "i": 234,
+     "name": "70_終章_0811",
+     "str_cnt": 874,
+     "none": 470,
+     "read_flag_cnt": 605,
+     "code_bytes": 171759
+    },
+    {
+     "i": 235,
+     "name": "70_終章_0812",
+     "str_cnt": 889,
+     "none": 483,
+     "read_flag_cnt": 523,
+     "code_bytes": 163416
+    },
+    {
+     "i": 236,
+     "name": "70_終章_0820",
+     "str_cnt": 99,
+     "none": 50,
+     "read_flag_cnt": 72,
+     "code_bytes": 22601
+    },
+    {
+     "i": 237,
+     "name": "70_終章_0821",
+     "str_cnt": 437,
+     "none": 242,
+     "read_flag_cnt": 307,
+     "code_bytes": 88410
+    },
+    {
+     "i": 238,
+     "name": "70_終章_0822",
+     "str_cnt": 385,
+     "none": 235,
+     "read_flag_cnt": 208,
+     "code_bytes": 69986
+    },
+    {
+     "i": 239,
+     "name": "70_終章_0824",
+     "str_cnt": 1794,
+     "none": 773,
+     "read_flag_cnt": 1232,
+     "code_bytes": 425859
+    },
+    {
+     "i": 240,
+     "name": "70_終章_9999",
+     "str_cnt": 1715,
+     "none": 857,
+     "read_flag_cnt": 845,
+     "code_bytes": 393797
+    },
+    {
+     "i": 241,
+     "name": "80_幻想パート",
+     "str_cnt": 161,
+     "none": 28,
+     "read_flag_cnt": 0,
+     "code_bytes": 105765
+    },
+    {
+     "i": 242,
+     "name": "80_神社0001",
+     "str_cnt": 8,
+     "none": 0,
+     "read_flag_cnt": 19,
+     "code_bytes": 6375
+    },
+    {
+     "i": 243,
+     "name": "80_神社0002",
+     "str_cnt": 29,
+     "none": 0,
+     "read_flag_cnt": 115,
+     "code_bytes": 32638
+    },
+    {
+     "i": 244,
+     "name": "80_神社0003",
+     "str_cnt": 7,
+     "none": 0,
+     "read_flag_cnt": 27,
+     "code_bytes": 7859
+    },
+    {
+     "i": 245,
+     "name": "80_神社0004",
+     "str_cnt": 40,
+     "none": 2,
+     "read_flag_cnt": 55,
+     "code_bytes": 20243
+    },
+    {
+     "i": 246,
+     "name": "80_神社0005",
+     "str_cnt": 10,
+     "none": 2,
+     "read_flag_cnt": 18,
+     "code_bytes": 8635
+    },
+    {
+     "i": 247,
+     "name": "80_神社0006",
+     "str_cnt": 129,
+     "none": 74,
+     "read_flag_cnt": 53,
+     "code_bytes": 29458
+    },
+    {
+     "i": 248,
+     "name": "80_神社0007",
+     "str_cnt": 63,
+     "none": 12,
+     "read_flag_cnt": 97,
+     "code_bytes": 34450
+    },
+    {
+     "i": 249,
+     "name": "80_神社0008",
+     "str_cnt": 14,
+     "none": 0,
+     "read_flag_cnt": 32,
+     "code_bytes": 9271
+    },
+    {
+     "i": 250,
+     "name": "80_神社0009",
+     "str_cnt": 16,
+     "none": 0,
+     "read_flag_cnt": 40,
+     "code_bytes": 12837
+    },
+    {
+     "i": 251,
+     "name": "80_神社0010",
+     "str_cnt": 32,
+     "none": 0,
+     "read_flag_cnt": 62,
+     "code_bytes": 20131
+    },
+    {
+     "i": 252,
+     "name": "80_神社9999",
+     "str_cnt": 97,
+     "none": 0,
+     "read_flag_cnt": 156,
+     "code_bytes": 55488
+    },
+    {
+     "i": 253,
+     "name": "80_秘密基地",
+     "str_cnt": 11,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 1456
+    },
+    {
+     "i": 254,
+     "name": "80_秘密基地0729",
+     "str_cnt": 1066,
+     "none": 626,
+     "read_flag_cnt": 321,
+     "code_bytes": 181351
+    },
+    {
+     "i": 255,
+     "name": "80_秘密基地0730",
+     "str_cnt": 722,
+     "none": 448,
+     "read_flag_cnt": 243,
+     "code_bytes": 90134
+    },
+    {
+     "i": 256,
+     "name": "80_秘密基地0731",
+     "str_cnt": 550,
+     "none": 328,
+     "read_flag_cnt": 215,
+     "code_bytes": 81850
+    },
+    {
+     "i": 257,
+     "name": "80_秘密基地0801",
+     "str_cnt": 576,
+     "none": 367,
+     "read_flag_cnt": 230,
+     "code_bytes": 84325
+    },
+    {
+     "i": 258,
+     "name": "80_秘密基地0802",
+     "str_cnt": 1004,
+     "none": 662,
+     "read_flag_cnt": 354,
+     "code_bytes": 111116
+    },
+    {
+     "i": 259,
+     "name": "80_秘密基地0803",
+     "str_cnt": 489,
+     "none": 265,
+     "read_flag_cnt": 207,
+     "code_bytes": 80429
+    },
+    {
+     "i": 260,
+     "name": "80_秘密基地0804",
+     "str_cnt": 429,
+     "none": 220,
+     "read_flag_cnt": 195,
+     "code_bytes": 71615
+    },
+    {
+     "i": 261,
+     "name": "80_秘密基地0805",
+     "str_cnt": 729,
+     "none": 462,
+     "read_flag_cnt": 274,
+     "code_bytes": 98909
+    },
+    {
+     "i": 262,
+     "name": "80_秘密基地0806",
+     "str_cnt": 452,
+     "none": 283,
+     "read_flag_cnt": 186,
+     "code_bytes": 57445
+    },
+    {
+     "i": 263,
+     "name": "80_秘密基地0807",
+     "str_cnt": 910,
+     "none": 592,
+     "read_flag_cnt": 295,
+     "code_bytes": 107143
+    },
+    {
+     "i": 264,
+     "name": "80_駄菓子屋0729",
+     "str_cnt": 267,
+     "none": 20,
+     "read_flag_cnt": 440,
+     "code_bytes": 107286
+    },
+    {
+     "i": 265,
+     "name": "80_駄菓子屋0731",
+     "str_cnt": 13,
+     "none": 0,
+     "read_flag_cnt": 29,
+     "code_bytes": 8882
+    },
+    {
+     "i": 266,
+     "name": "80_駄菓子屋0801",
+     "str_cnt": 40,
+     "none": 0,
+     "read_flag_cnt": 68,
+     "code_bytes": 17660
+    },
+    {
+     "i": 267,
+     "name": "80_駄菓子屋0802",
+     "str_cnt": 56,
+     "none": 0,
+     "read_flag_cnt": 83,
+     "code_bytes": 21686
+    },
+    {
+     "i": 268,
+     "name": "80_駄菓子屋0803",
+     "str_cnt": 56,
+     "none": 0,
+     "read_flag_cnt": 93,
+     "code_bytes": 26429
+    },
+    {
+     "i": 269,
+     "name": "80_駄菓子屋0804",
+     "str_cnt": 76,
+     "none": 0,
+     "read_flag_cnt": 134,
+     "code_bytes": 33406
+    },
+    {
+     "i": 270,
+     "name": "80_駄菓子屋0805",
+     "str_cnt": 70,
+     "none": 0,
+     "read_flag_cnt": 120,
+     "code_bytes": 28720
+    },
+    {
+     "i": 271,
+     "name": "80_駄菓子屋0806",
+     "str_cnt": 158,
+     "none": 80,
+     "read_flag_cnt": 115,
+     "code_bytes": 31083
+    },
+    {
+     "i": 272,
+     "name": "80_駄菓子屋0807",
+     "str_cnt": 37,
+     "none": 0,
+     "read_flag_cnt": 58,
+     "code_bytes": 14789
+    },
+    {
+     "i": 273,
+     "name": "90_うみ幼児化定義",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 11
+    },
+    {
+     "i": 274,
+     "name": "90_効果音定義",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 446
+    },
+    {
+     "i": 275,
+     "name": "90_卓球シナリオ",
+     "str_cnt": 628,
+     "none": 346,
+     "read_flag_cnt": 295,
+     "code_bytes": 168451
+    },
+    {
+     "i": 276,
+     "name": "90_島キングシステムテキスト",
+     "str_cnt": 52,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 4618
+    },
+    {
+     "i": 277,
+     "name": "90_島キングメインシナリオ",
+     "str_cnt": 5805,
+     "none": 3021,
+     "read_flag_cnt": 1978,
+     "code_bytes": 1221198
+    },
+    {
+     "i": 278,
+     "name": "90_島キング対戦候補制御",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 12072
+    },
+    {
+     "i": 279,
+     "name": "90_島キング用会話",
+     "str_cnt": 3996,
+     "none": 2165,
+     "read_flag_cnt": 1830,
+     "code_bytes": 614830
+    },
+    {
+     "i": 280,
+     "name": "90_称号定義",
+     "str_cnt": 15,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 27567
+    },
+    {
+     "i": 281,
+     "name": "99999_テスト岡本",
+     "str_cnt": 920,
+     "none": 340,
+     "read_flag_cnt": 393,
+     "code_bytes": 82695
+    },
+    {
+     "i": 282,
+     "name": "99_マップ選択",
+     "str_cnt": 166,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 19731
+    },
+    {
+     "i": 283,
+     "name": "___for_sp_test",
+     "str_cnt": 463,
+     "none": 0,
+     "read_flag_cnt": 40,
+     "code_bytes": 41914
+    },
+    {
+     "i": 284,
+     "name": "___for_summerpockets_language",
+     "str_cnt": 171,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 28400
+    },
+    {
+     "i": 285,
+     "name": "___sp_staffcredit",
+     "str_cnt": 2,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 361
+    },
+    {
+     "i": 286,
+     "name": "___system_language",
+     "str_cnt": 2,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 3740
+    },
+    {
+     "i": 287,
+     "name": "___フリック処理サンプル",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 4137
+    },
+    {
+     "i": 288,
+     "name": "___ボタン入れ替え",
+     "str_cnt": 39,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 42207
+    },
+    {
+     "i": 289,
+     "name": "__sys_cgtable",
+     "str_cnt": 137,
+     "none": 0,
+     "read_flag_cnt": 5,
+     "code_bytes": 16030
+    },
+    {
+     "i": 290,
+     "name": "__sys_day_change",
+     "str_cnt": 128,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 28281
+    },
+    {
+     "i": 291,
+     "name": "__sys_def01",
+     "str_cnt": 6,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 2948
+    },
+    {
+     "i": 292,
+     "name": "__sys_extra_chara",
+     "str_cnt": 591,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 253165
+    },
+    {
+     "i": 293,
+     "name": "__sys_extra_main",
+     "str_cnt": 114,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 110549
+    },
+    {
+     "i": 294,
+     "name": "__sys_extra_music",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 11
+    },
+    {
+     "i": 295,
+     "name": "__sys_flick",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 393
+    },
+    {
+     "i": 296,
+     "name": "__sys_load_after",
+     "str_cnt": 2,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 686
+    },
+    {
+     "i": 297,
+     "name": "__sys_map",
+     "str_cnt": 183,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 163980
+    },
+    {
+     "i": 298,
+     "name": "__sys_menu_cancel00",
+     "str_cnt": 54,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 51935
+    },
+    {
+     "i": 299,
+     "name": "__sys_menu_cancel01",
+     "str_cnt": 25,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 59171
+    },
+    {
+     "i": 300,
+     "name": "__sys_menu_config00",
+     "str_cnt": 2,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 297
+    },
+    {
+     "i": 301,
+     "name": "__sys_menu_config01",
+     "str_cnt": 335,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 498453
+    },
+    {
+     "i": 302,
+     "name": "__sys_menu_record00",
+     "str_cnt": 2,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 425
+    },
+    {
+     "i": 303,
+     "name": "__sys_menu_record01",
+     "str_cnt": 22,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 38997
+    },
+    {
+     "i": 304,
+     "name": "__sys_menu_record02",
+     "str_cnt": 5,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 50694
+    },
+    {
+     "i": 305,
+     "name": "__sys_menu_save_load00",
+     "str_cnt": 3,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 789
+    },
+    {
+     "i": 306,
+     "name": "__sys_menu_save_load01",
+     "str_cnt": 183,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 359205
+    },
+    {
+     "i": 307,
+     "name": "__sys_menu_save_load02",
+     "str_cnt": 189,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 204869
+    },
+    {
+     "i": 308,
+     "name": "__sys_mwnd",
+     "str_cnt": 2,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 2530
+    },
+    {
+     "i": 309,
+     "name": "__sys_scdata_init",
+     "str_cnt": 39,
+     "none": 6,
+     "read_flag_cnt": 0,
+     "code_bytes": 61619
+    },
+    {
+     "i": 310,
+     "name": "__sys_sel_call",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 449
+    },
+    {
+     "i": 311,
+     "name": "__sys_system_call",
+     "str_cnt": 40,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 92130
+    },
+    {
+     "i": 312,
+     "name": "__sys_sysvoice",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 21
+    },
+    {
+     "i": 313,
+     "name": "__va_effect_ss_cmd_particle",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 88491
+    },
+    {
+     "i": 314,
+     "name": "_aa_macro",
+     "str_cnt": 19,
+     "none": 7,
+     "read_flag_cnt": 0,
+     "code_bytes": 13188
+    },
+    {
+     "i": 315,
+     "name": "_bg_com",
+     "str_cnt": 44,
+     "none": 1,
+     "read_flag_cnt": 0,
+     "code_bytes": 21661
+    },
+    {
+     "i": 316,
+     "name": "_bs_com",
+     "str_cnt": 93,
+     "none": 2,
+     "read_flag_cnt": 0,
+     "code_bytes": 105518
+    },
+    {
+     "i": 317,
+     "name": "_bs_face",
+     "str_cnt": 290,
+     "none": 1,
+     "read_flag_cnt": 1,
+     "code_bytes": 32736
+    },
+    {
+     "i": 318,
+     "name": "_ef_app_macro",
+     "str_cnt": 59,
+     "none": 0,
+     "read_flag_cnt": 1,
+     "code_bytes": 62269
+    },
+    {
+     "i": 319,
+     "name": "_ef_cutin_macro",
+     "str_cnt": 32,
+     "none": 4,
+     "read_flag_cnt": 0,
+     "code_bytes": 41285
+    },
+    {
+     "i": 320,
+     "name": "_ef_sys_macro",
+     "str_cnt": 102,
+     "none": 14,
+     "read_flag_cnt": 0,
+     "code_bytes": 118478
+    },
+    {
+     "i": 321,
+     "name": "_ef_util",
+     "str_cnt": 5,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 13926
+    },
+    {
+     "i": 322,
+     "name": "_effect",
+     "str_cnt": 65,
+     "none": 2,
+     "read_flag_cnt": 0,
+     "code_bytes": 37402
+    },
+    {
+     "i": 323,
+     "name": "_effect_basic",
+     "str_cnt": 10,
+     "none": 1,
+     "read_flag_cnt": 0,
+     "code_bytes": 40040
+    },
+    {
+     "i": 324,
+     "name": "_emo",
+     "str_cnt": 98,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 68928
+    },
+    {
+     "i": 325,
+     "name": "_emo_pos",
+     "str_cnt": 128,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 72335
+    },
+    {
+     "i": 326,
+     "name": "_fade",
+     "str_cnt": 7,
+     "none": 2,
+     "read_flag_cnt": 0,
+     "code_bytes": 5704
+    },
+    {
+     "i": 327,
+     "name": "_km_shopping",
+     "str_cnt": 37,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 51592
+    },
+    {
+     "i": 328,
+     "name": "_km_shopping_word",
+     "str_cnt": 19,
+     "none": 0,
+     "read_flag_cnt": 10,
+     "code_bytes": 1833
+    },
+    {
+     "i": 329,
+     "name": "_mng_particle",
+     "str_cnt": 55,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 27632
+    },
+    {
+     "i": 330,
+     "name": "_mng_shimaking",
+     "str_cnt": 90,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 62128
+    },
+    {
+     "i": 331,
+     "name": "_mng_shimaking_battle",
+     "str_cnt": 1070,
+     "none": 12,
+     "read_flag_cnt": 1209,
+     "code_bytes": 177437
+    },
+    {
+     "i": 332,
+     "name": "_mng_shimaking_battle_func",
+     "str_cnt": 13,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 43886
+    },
+    {
+     "i": 333,
+     "name": "_mng_shimaking_capture",
+     "str_cnt": 36,
+     "none": 0,
+     "read_flag_cnt": 28,
+     "code_bytes": 307963
+    },
+    {
+     "i": 334,
+     "name": "_mng_shimaking_db_func",
+     "str_cnt": 9,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 10282
+    },
+    {
+     "i": 335,
+     "name": "_mng_shimaking_debug",
+     "str_cnt": 77,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 31904
+    },
+    {
+     "i": 336,
+     "name": "_mng_shimaking_grp_battle",
+     "str_cnt": 145,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 165605
+    },
+    {
+     "i": 337,
+     "name": "_mng_shimaking_grp_common",
+     "str_cnt": 140,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 49444
+    },
+    {
+     "i": 338,
+     "name": "_mng_shimaking_grp_edit_deck",
+     "str_cnt": 67,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 66477
+    },
+    {
+     "i": 339,
+     "name": "_mng_shimaking_grp_help",
+     "str_cnt": 5,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 2704
+    },
+    {
+     "i": 340,
+     "name": "_mng_shimaking_grp_library",
+     "str_cnt": 23,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 29119
+    },
+    {
+     "i": 341,
+     "name": "_mng_shimaking_grp_main",
+     "str_cnt": 71,
+     "none": 4,
+     "read_flag_cnt": 3,
+     "code_bytes": 64628
+    },
+    {
+     "i": 342,
+     "name": "_mng_shimaking_grp_ranking",
+     "str_cnt": 14,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 22584
+    },
+    {
+     "i": 343,
+     "name": "_mng_shimaking_grp_set_feed",
+     "str_cnt": 59,
+     "none": 2,
+     "read_flag_cnt": 0,
+     "code_bytes": 45449
+    },
+    {
+     "i": 344,
+     "name": "_mng_shimaking_user_data",
+     "str_cnt": 31,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 44747
+    },
+    {
+     "i": 345,
+     "name": "_mng_table_tennis",
+     "str_cnt": 58,
+     "none": 12,
+     "read_flag_cnt": 0,
+     "code_bytes": 67058
+    },
+    {
+     "i": 346,
+     "name": "_mng_table_tennis_debug",
+     "str_cnt": 141,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 12024
+    },
+    {
+     "i": 347,
+     "name": "_mng_table_tennis_grp_entry",
+     "str_cnt": 4,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 5630
+    },
+    {
+     "i": 348,
+     "name": "_mng_table_tennis_grp_help",
+     "str_cnt": 5,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 5984
+    },
+    {
+     "i": 349,
+     "name": "_mng_table_tennis_grp_main",
+     "str_cnt": 130,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 148906
+    },
+    {
+     "i": 350,
+     "name": "_mng_table_tennis_grp_result",
+     "str_cnt": 40,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 57228
+    },
+    {
+     "i": 351,
+     "name": "_mng_table_tennis_user_data",
+     "str_cnt": 53,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 26400
+    },
+    {
+     "i": 352,
+     "name": "_mng_util",
+     "str_cnt": 10,
+     "none": 2,
+     "read_flag_cnt": 0,
+     "code_bytes": 9059
+    },
+    {
+     "i": 353,
+     "name": "_sound",
+     "str_cnt": 8,
+     "none": 0,
+     "read_flag_cnt": 6,
+     "code_bytes": 21185
+    },
+    {
+     "i": 354,
+     "name": "_staffroll",
+     "str_cnt": 42,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 20618
+    },
+    {
+     "i": 355,
+     "name": "_stage_action",
+     "str_cnt": 128,
+     "none": 30,
+     "read_flag_cnt": 0,
+     "code_bytes": 98727
+    },
+    {
+     "i": 356,
+     "name": "_start",
+     "str_cnt": 4,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 2675
+    },
+    {
+     "i": 357,
+     "name": "_stg_macro",
+     "str_cnt": 22,
+     "none": 5,
+     "read_flag_cnt": 0,
+     "code_bytes": 3479
+    },
+    {
+     "i": 358,
+     "name": "_titlemenu",
+     "str_cnt": 138,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 104640
+    },
+    {
+     "i": 359,
+     "name": "_titlemenu2",
+     "str_cnt": 1,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 11
+    },
+    {
+     "i": 360,
+     "name": "_tone",
+     "str_cnt": 166,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 13339
+    },
+    {
+     "i": 361,
+     "name": "_wipe",
+     "str_cnt": 80,
+     "none": 0,
+     "read_flag_cnt": 0,
+     "code_bytes": 107659
+    },
+    {
+     "i": 362,
+     "name": "smp_capture",
+     "str_cnt": 22,
+     "none": 0,
+     "read_flag_cnt": 13,
+     "code_bytes": 3911
+    }
+   ]
+  },
+  {
+   "root": "103-Newton And the Apple Tree",
+   "tree": "103-Newton And the Apple Tree-tree",
+   "source": "scene.int KIF 条目名（数字段）+ CSTL nmsg/记录数 + 正文人名提及",
+   "verdict": "条目表按文件名排序（entry 1 = ali_001.cst）；CSTL 层五段独立编号 com 001–033 / emy 001–007 / har 001–009 / lav 001–008 / yts 002–006，另有 ali 001–010 与两段无编号块。主线块以「仿佛在梦里又做了另一个梦」开场，entry 709 紧接 708 → 主线在前、ali 与补篇在后。",
+   "cstl_count": 335,
+   "cstl": [
+    {
+     "entry": 499,
+     "raw_name": "xln_001Q.mVTa",
+     "digits": "001",
+     "nmsg": 37,
+     "groups": 37,
+     "chars": 749,
+     "paired_catscene": 2,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 10.7,
+      "lav": 0.0,
+      "har": 1.3,
+      "emy": 10.7,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 500,
+     "raw_name": "lZb_001D.aJHO",
+     "digits": "001",
+     "nmsg": 133,
+     "groups": 133,
+     "chars": 2534,
+     "paired_catscene": 3,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 7.5,
+      "lav": 0.8,
+      "har": 0.4,
+      "emy": 4.3,
+      "yts": 1.6
+     }
+    },
+    {
+     "entry": 501,
+     "raw_name": "MAC_001d.Bkip",
+     "digits": "001",
+     "nmsg": 29,
+     "groups": 29,
+     "chars": 659,
+     "paired_catscene": 4,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 4.6,
+      "lav": 0.0,
+      "har": 3.0,
+      "emy": 3.0,
+      "yts": 1.5
+     }
+    },
+    {
+     "entry": 502,
+     "raw_name": "OCE_002h.Dmkr",
+     "digits": "002",
+     "nmsg": 167,
+     "groups": 167,
+     "chars": 2650,
+     "paired_catscene": 6,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 4.5,
+      "lav": 0.4,
+      "har": 0.8,
+      "emy": 8.7,
+      "yts": 0.8
+     }
+    },
+    {
+     "entry": 503,
+     "raw_name": "KyA_002c.zign",
+     "digits": "002",
+     "nmsg": 59,
+     "groups": 59,
+     "chars": 954,
+     "paired_catscene": 7,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 1.0,
+      "lav": 0.0,
+      "har": 4.2,
+      "emy": 4.2,
+      "yts": 1.0
+     }
+    },
+    {
+     "entry": 504,
+     "raw_name": "OCE_003h.Dmkr",
+     "digits": "003",
+     "nmsg": 46,
+     "groups": 46,
+     "chars": 925,
+     "paired_catscene": 9,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 2.2,
+      "lav": 1.1,
+      "har": 1.1,
+      "emy": 6.5,
+      "yts": 1.1
+     }
+    },
+    {
+     "entry": 505,
+     "raw_name": "iWY_003A.XGEL",
+     "digits": "003",
+     "nmsg": 62,
+     "groups": 62,
+     "chars": 1316,
+     "paired_catscene": 10,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 2.3,
+      "lav": 0.8,
+      "har": 2.3,
+      "emy": 6.8,
+      "yts": 1.5
+     }
+    },
+    {
+     "entry": 506,
+     "raw_name": "Hvx_003Y.wfdk",
+     "digits": "003",
+     "nmsg": 37,
+     "groups": 37,
+     "chars": 695,
+     "paired_catscene": 11,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.4,
+      "har": 0.0,
+      "emy": 2.9,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 507,
+     "raw_name": "xln_003N.mVTa",
+     "digits": "003",
+     "nmsg": 81,
+     "groups": 53,
+     "chars": 906,
+     "paired_catscene": 12,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 2.2,
+      "lav": 2.2,
+      "har": 2.2,
+      "emy": 1.1,
+      "yts": 3.3
+     }
+    },
+    {
+     "entry": 508,
+     "raw_name": "dRT_003s.SBzG",
+     "digits": "003",
+     "nmsg": 28,
+     "groups": 28,
+     "chars": 455,
+     "paired_catscene": 13,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 2.2,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 4.4
+     }
+    },
+    {
+     "entry": 509,
+     "raw_name": "UIK_004n.Jsqx",
+     "digits": "004",
+     "nmsg": 54,
+     "groups": 54,
+     "chars": 1023,
+     "paired_catscene": 15,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 4.9,
+      "lav": 1.0,
+      "har": 2.0,
+      "emy": 5.9,
+      "yts": 1.0
+     }
+    },
+    {
+     "entry": 510,
+     "raw_name": "hVX_005A.WFDK",
+     "digits": "005",
+     "nmsg": 81,
+     "groups": 81,
+     "chars": 1252,
+     "paired_catscene": 17,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 4.8,
+      "lav": 0.8,
+      "har": 0.0,
+      "emy": 1.6,
+      "yts": 0.8
+     }
+    },
+    {
+     "entry": 511,
+     "raw_name": "cQS_006v.RAyF",
+     "digits": "006",
+     "nmsg": 63,
+     "groups": 63,
+     "chars": 970,
+     "paired_catscene": 19,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 5.2,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 2.1,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 512,
+     "raw_name": "lZb_006C.aJHO",
+     "digits": "006",
+     "nmsg": 59,
+     "groups": 59,
+     "chars": 1196,
+     "paired_catscene": 21,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 9.2,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 1.7,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 513,
+     "raw_name": "Jxz_006Z.yhfm",
+     "digits": "006",
+     "nmsg": 41,
+     "groups": 41,
+     "chars": 719,
+     "paired_catscene": 22,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 4.2,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 7.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 514,
+     "raw_name": "wkm_006L.lUSZ",
+     "digits": "006",
+     "nmsg": 24,
+     "groups": 24,
+     "chars": 344,
+     "paired_catscene": 23,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 11.6,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 515,
+     "raw_name": "gUW_007z.VECJ",
+     "digits": "007",
+     "nmsg": 61,
+     "groups": 61,
+     "chars": 1086,
+     "paired_catscene": 25,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 4.6,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 4.6,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 516,
+     "raw_name": "SGI_007k.Hqov",
+     "digits": "007",
+     "nmsg": 39,
+     "groups": 39,
+     "chars": 732,
+     "paired_catscene": 26,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 2.7,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 6.8,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 517,
+     "raw_name": "Esu_007V.tcah",
+     "digits": "007",
+     "nmsg": 39,
+     "groups": 39,
+     "chars": 737,
+     "paired_catscene": 27,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 8.1,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 1.4,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 518,
+     "raw_name": "nbd_008G.cLJQ",
+     "digits": "008",
+     "nmsg": 28,
+     "groups": 28,
+     "chars": 540,
+     "paired_catscene": 29,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 3.7,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 13.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 519,
+     "raw_name": "QEG_008i.Fomt",
+     "digits": "008",
+     "nmsg": 51,
+     "groups": 51,
+     "chars": 943,
+     "paired_catscene": 30,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 2.1,
+      "lav": 0.0,
+      "har": 2.1,
+      "emy": 2.1,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 520,
+     "raw_name": "Cqs_008T.raYf",
+     "digits": "008",
+     "nmsg": 8,
+     "groups": 8,
+     "chars": 139,
+     "paired_catscene": 31,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 7.2,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 7.2,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 521,
+     "raw_name": "Drt_009W.sbZg",
+     "digits": "009",
+     "nmsg": 115,
+     "groups": 115,
+     "chars": 2516,
+     "paired_catscene": 33,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 4.0,
+      "lav": 0.8,
+      "har": 2.8,
+      "emy": 4.8,
+      "yts": 2.0
+     }
+    },
+    {
+     "entry": 522,
+     "raw_name": "VJL_009n.Ktry",
+     "digits": "009",
+     "nmsg": 38,
+     "groups": 38,
+     "chars": 608,
+     "paired_catscene": 34,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 1.6,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 3.3,
+      "yts": 4.9
+     }
+    },
+    {
+     "entry": 523,
+     "raw_name": "Esu_009V.tcah",
+     "digits": "009",
+     "nmsg": 33,
+     "groups": 33,
+     "chars": 545,
+     "paired_catscene": 35,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 9.2,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.8
+     }
+    },
+    {
+     "entry": 524,
+     "raw_name": "aOQ_009q.PywD",
+     "digits": "009",
+     "nmsg": 120,
+     "groups": 120,
+     "chars": 1946,
+     "paired_catscene": 36,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 3.6,
+      "lav": 0.5,
+      "har": 0.5,
+      "emy": 0.5,
+      "yts": 1.5
+     }
+    },
+    {
+     "entry": 525,
+     "raw_name": "UIK_009j.Jsqx",
+     "digits": "009",
+     "nmsg": 17,
+     "groups": 17,
+     "chars": 252,
+     "paired_catscene": 37,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 7.9
+     }
+    },
+    {
+     "entry": 526,
+     "raw_name": "QEG_010j.Fomt",
+     "digits": "010",
+     "nmsg": 29,
+     "groups": 29,
+     "chars": 403,
+     "paired_catscene": 39,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 2.5,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 7.4
+     }
+    },
+    {
+     "entry": 527,
+     "raw_name": "sgi_010K.hQOV",
+     "digits": "010",
+     "nmsg": 69,
+     "groups": 69,
+     "chars": 789,
+     "paired_catscene": 40,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.3
+     }
+    },
+    {
+     "entry": 528,
+     "raw_name": "OCE_010f.Dmkr",
+     "digits": "010",
+     "nmsg": 102,
+     "groups": 102,
+     "chars": 1802,
+     "paired_catscene": 41,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 1.1,
+      "lav": 1.7,
+      "har": 0.6,
+      "emy": 0.6,
+      "yts": 2.2
+     }
+    },
+    {
+     "entry": 529,
+     "raw_name": "YMO_010o.NwuB",
+     "digits": "010",
+     "nmsg": 67,
+     "groups": 67,
+     "chars": 1409,
+     "paired_catscene": 42,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 6.4,
+      "lav": 1.4,
+      "har": 1.4,
+      "emy": 1.4,
+      "yts": 0.7
+     }
+    },
+    {
+     "entry": 530,
+     "raw_name": "oce_gXI.eNLS",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 52,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 531,
+     "raw_name": "WKM_OFp.MvtA",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 50,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 532,
+     "raw_name": "mac_eVE.cLJQ",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 48,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 533,
+     "raw_name": "VJL_NEm.Lusz",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 50,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 534,
+     "raw_name": "UIK_MDk.Ktry",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 46,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 535,
+     "raw_name": "bPR_TKrhq.PywD",
+     "digits": "",
+     "nmsg": 3,
+     "groups": 3,
+     "chars": 12,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 536,
+     "raw_name": "Jxz_BsY.zign",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 44,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 537,
+     "raw_name": "Ftv_xoT.vecj",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 54,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 538,
+     "raw_name": "KyA_CtX.Ajho",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 50,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 539,
+     "raw_name": "Cqs_ulO.sbZg",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 48,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 540,
+     "raw_name": "OCE_GxZ.Enls",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 46,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 541,
+     "raw_name": "LzB_DuV.Bkip",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 50,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 542,
+     "raw_name": "RFH_JAa.Hqov",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 48,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 543,
+     "raw_name": "cQS_ULk.SBzG",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 50,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 544,
+     "raw_name": "ZNP_RIg.PywD",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 50,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 545,
+     "raw_name": "jXZ_bSp.ZIGN",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 48,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 546,
+     "raw_name": "lZb_dUq.bKIP",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 50,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 547,
+     "raw_name": "jXZ_bSn.ZIGN",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 55,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 548,
+     "raw_name": "Aoq_sjD.qZXe",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 44,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 549,
+     "raw_name": "oce_gXq.eNLS",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 52,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 550,
+     "raw_name": "Iwy_ArJ.yhfm",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 44,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 551,
+     "raw_name": "aOQ_SJa.QzxE",
+     "digits": "",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 48,
+     "paired_catscene": 47,
+     "pcm_char": "ali",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 552,
+     "raw_name": "PDF_E01i.Enls",
+     "digits": "",
+     "nmsg": 183,
+     "groups": 183,
+     "chars": 3635,
+     "paired_catscene": 72,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 14.6,
+      "lav": 0.0,
+      "har": 0.3,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 553,
+     "raw_name": "gUW_V01y.VECJ",
+     "digits": "",
+     "nmsg": 158,
+     "groups": 158,
+     "chars": 2930,
+     "paired_catscene": 73,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 13.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.3,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 554,
+     "raw_name": "iWY_X02B.XGEL",
+     "digits": "",
+     "nmsg": 150,
+     "groups": 150,
+     "chars": 2759,
+     "paired_catscene": 76,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 13.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 555,
+     "raw_name": "fTV_U02x.UDBI",
+     "digits": "",
+     "nmsg": 111,
+     "groups": 111,
+     "chars": 2150,
+     "paired_catscene": 77,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 10.2,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 556,
+     "raw_name": "Jxz_y03c.yhfm",
+     "digits": "",
+     "nmsg": 172,
+     "groups": 172,
+     "chars": 2876,
+     "paired_catscene": 80,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 12.5,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 557,
+     "raw_name": "Esu_t03W.tcah",
+     "digits": "",
+     "nmsg": 162,
+     "groups": 162,
+     "chars": 2934,
+     "paired_catscene": 81,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 11.9,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 558,
+     "raw_name": "SGI_H04l.Hqov",
+     "digits": "",
+     "nmsg": 145,
+     "groups": 145,
+     "chars": 2620,
+     "paired_catscene": 83,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 14.1,
+      "lav": 0.8,
+      "har": 0.4,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 559,
+     "raw_name": "lZb_a04D.aJHO",
+     "digits": "",
+     "nmsg": 104,
+     "groups": 104,
+     "chars": 2000,
+     "paired_catscene": 84,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 14.5,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 560,
+     "raw_name": "NBD_C05g.Cljq",
+     "digits": "",
+     "nmsg": 83,
+     "groups": 83,
+     "chars": 1953,
+     "paired_catscene": 87,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 15.9,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 561,
+     "raw_name": "OCE_D05g.Dmkr",
+     "digits": "",
+     "nmsg": 112,
+     "groups": 112,
+     "chars": 2568,
+     "paired_catscene": 88,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 15.2,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 562,
+     "raw_name": "THJ_w01m.Irpw",
+     "digits": "",
+     "nmsg": 4,
+     "groups": 4,
+     "chars": 96,
+     "paired_catscene": 91,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 563,
+     "raw_name": "fTV_I01x-02.RAyF",
+     "digits": "",
+     "nmsg": 7,
+     "groups": 7,
+     "chars": 126,
+     "paired_catscene": 94,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 564,
+     "raw_name": "pdf_S01H.eNLS",
+     "digits": "",
+     "nmsg": 76,
+     "groups": 76,
+     "chars": 1219,
+     "paired_catscene": 96,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 7.4,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.6
+     }
+    },
+    {
+     "entry": 565,
+     "raw_name": "sgi_V01J-01.eNLS",
+     "digits": "",
+     "nmsg": 30,
+     "groups": 30,
+     "chars": 521,
+     "paired_catscene": 98,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 1.9,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 566,
+     "raw_name": "znp_c01Q.oXVc",
+     "digits": "",
+     "nmsg": 99,
+     "groups": 99,
+     "chars": 1739,
+     "paired_catscene": 100,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 6.3,
+      "lav": 0.6,
+      "har": 0.0,
+      "emy": 1.7,
+      "yts": 1.2
+     }
+    },
+    {
+     "entry": 567,
+     "raw_name": "gUW_J01w-01.SBzG",
+     "digits": "",
+     "nmsg": 31,
+     "groups": 31,
+     "chars": 535,
+     "paired_catscene": 102,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 568,
+     "raw_name": "LzB_o01b-02.xgel",
+     "digits": "",
+     "nmsg": 3,
+     "groups": 3,
+     "chars": 45,
+     "paired_catscene": 103,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 569,
+     "raw_name": "Drt_g01T.sbZg",
+     "digits": "",
+     "nmsg": 30,
+     "groups": 30,
+     "chars": 467,
+     "paired_catscene": 104,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 2.1,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 570,
+     "raw_name": "Jxz_m01Y.yhfm",
+     "digits": "",
+     "nmsg": 52,
+     "groups": 52,
+     "chars": 941,
+     "paired_catscene": 105,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 5.3,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 571,
+     "raw_name": "mac_P01A.bKIP",
+     "digits": "",
+     "nmsg": 54,
+     "groups": 54,
+     "chars": 1142,
+     "paired_catscene": 106,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 5.3,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.9,
+      "yts": 0.9
+     }
+    },
+    {
+     "entry": 572,
+     "raw_name": "bOP_001w.SBzG",
+     "digits": "001",
+     "nmsg": 57,
+     "groups": 57,
+     "chars": 907,
+     "paired_catscene": 109,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 573,
+     "raw_name": "NAB_001h.Enls",
+     "digits": "001",
+     "nmsg": 215,
+     "groups": 215,
+     "chars": 2993,
+     "paired_catscene": 110,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.3
+     }
+    },
+    {
+     "entry": 574,
+     "raw_name": "ZMN_001s.QzxE",
+     "digits": "001",
+     "nmsg": 23,
+     "groups": 23,
+     "chars": 342,
+     "paired_catscene": 111,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 575,
+     "raw_name": "PCD_001h.Gpnu",
+     "digits": "001",
+     "nmsg": 93,
+     "groups": 93,
+     "chars": 1572,
+     "paired_catscene": 112,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 3.8
+     }
+    },
+    {
+     "entry": 576,
+     "raw_name": "PCD_001g.Gpnu",
+     "digits": "001",
+     "nmsg": 40,
+     "groups": 40,
+     "chars": 592,
+     "paired_catscene": 113,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 13.5
+     }
+    },
+    {
+     "entry": 577,
+     "raw_name": "Gtu_001W.xgel",
+     "digits": "001",
+     "nmsg": 45,
+     "groups": 45,
+     "chars": 794,
+     "paired_catscene": 114,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.3
+     }
+    },
+    {
+     "entry": 578,
+     "raw_name": "wjk_001L.nWUb",
+     "digits": "001",
+     "nmsg": 39,
+     "groups": 39,
+     "chars": 712,
+     "paired_catscene": 115,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.8
+     }
+    },
+    {
+     "entry": 579,
+     "raw_name": "YLM_001m.PywD",
+     "digits": "001",
+     "nmsg": 135,
+     "groups": 135,
+     "chars": 1750,
+     "paired_catscene": 40,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 9.7
+     }
+    },
+    {
+     "entry": 580,
+     "raw_name": "uhi_001H.lUSZ",
+     "digits": "001",
+     "nmsg": 139,
+     "groups": 139,
+     "chars": 1985,
+     "paired_catscene": 117,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 5.5
+     }
+    },
+    {
+     "entry": 581,
+     "raw_name": "nab_001z.eNLS",
+     "digits": "001",
+     "nmsg": 163,
+     "groups": 163,
+     "chars": 2380,
+     "paired_catscene": 118,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.7
+     }
+    },
+    {
+     "entry": 582,
+     "raw_name": "iVW_001s.ZIGN",
+     "digits": "001",
+     "nmsg": 89,
+     "groups": 89,
+     "chars": 1319,
+     "paired_catscene": 119,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 5.3
+     }
+    },
+    {
+     "entry": 583,
+     "raw_name": "Kxy_001T.Bkip",
+     "digits": "001",
+     "nmsg": 40,
+     "groups": 40,
+     "chars": 620,
+     "paired_catscene": 120,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.6,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 3.2
+     }
+    },
+    {
+     "entry": 584,
+     "raw_name": "kXY_001s.bKIP",
+     "digits": "001",
+     "nmsg": 127,
+     "groups": 127,
+     "chars": 1740,
+     "paired_catscene": 121,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 5.2
+     }
+    },
+    {
+     "entry": 585,
+     "raw_name": "ylm_001F.pYWd",
+     "digits": "001",
+     "nmsg": 86,
+     "groups": 86,
+     "chars": 1505,
+     "paired_catscene": 122,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 2.7,
+      "emy": 0.0,
+      "yts": 3.3
+     }
+    },
+    {
+     "entry": 586,
+     "raw_name": "NAB_001T.Enls",
+     "digits": "001",
+     "nmsg": 119,
+     "groups": 119,
+     "chars": 1798,
+     "paired_catscene": 123,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 2.8,
+      "emy": 1.1,
+      "yts": 8.3
+     }
+    },
+    {
+     "entry": 587,
+     "raw_name": "Bop_001G-01.pYWd",
+     "digits": "001",
+     "nmsg": 32,
+     "groups": 32,
+     "chars": 475,
+     "paired_catscene": 125,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 56.8,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 588,
+     "raw_name": "Dqr_001I-02.raYf",
+     "digits": "001",
+     "nmsg": 27,
+     "groups": 27,
+     "chars": 446,
+     "paired_catscene": 126,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 2.2,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 589,
+     "raw_name": "gTU_001l.XGEL",
+     "digits": "001",
+     "nmsg": 74,
+     "groups": 74,
+     "chars": 1041,
+     "paired_catscene": 127,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 1.9,
+      "emy": 1.9,
+      "yts": 3.8
+     }
+    },
+    {
+     "entry": 590,
+     "raw_name": "UHI_001Y.Lusz",
+     "digits": "001",
+     "nmsg": 81,
+     "groups": 81,
+     "chars": 1318,
+     "paired_catscene": 128,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.8,
+      "lav": 0.0,
+      "har": 3.0,
+      "emy": 5.3,
+      "yts": 5.3
+     }
+    },
+    {
+     "entry": 591,
+     "raw_name": "Gtu_001J-01.udbi",
+     "digits": "001",
+     "nmsg": 42,
+     "groups": 42,
+     "chars": 546,
+     "paired_catscene": 130,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 5.5,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 592,
+     "raw_name": "WJK_001Z-02.Ktry",
+     "digits": "001",
+     "nmsg": 34,
+     "groups": 34,
+     "chars": 542,
+     "paired_catscene": 131,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 7.4,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 593,
+     "raw_name": "Kxy_001N.Bkip",
+     "digits": "001",
+     "nmsg": 8,
+     "groups": 8,
+     "chars": 129,
+     "paired_catscene": 132,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 7.8,
+      "emy": 0.0,
+      "yts": 7.8
+     }
+    },
+    {
+     "entry": 594,
+     "raw_name": "SFG_001U-21.Gpnu",
+     "digits": "001",
+     "nmsg": 13,
+     "groups": 13,
+     "chars": 145,
+     "paired_catscene": 133,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 595,
+     "raw_name": "kXY_001m-22.YHFM",
+     "digits": "001",
+     "nmsg": 16,
+     "groups": 16,
+     "chars": 288,
+     "paired_catscene": 134,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 10.4,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 596,
+     "raw_name": "Huv_001J.yhfm",
+     "digits": "001",
+     "nmsg": 73,
+     "groups": 73,
+     "chars": 1161,
+     "paired_catscene": 135,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.2,
+      "lav": 0.0,
+      "har": 1.7,
+      "emy": 1.7,
+      "yts": 0.9
+     }
+    },
+    {
+     "entry": 597,
+     "raw_name": "PCD_001Q.Gpnu",
+     "digits": "001",
+     "nmsg": 39,
+     "groups": 39,
+     "chars": 547,
+     "paired_catscene": 136,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.5,
+      "lav": 0.0,
+      "har": 11.0,
+      "emy": 0.0,
+      "yts": 1.8
+     }
+    },
+    {
+     "entry": 598,
+     "raw_name": "zmn_001z.qZXe",
+     "digits": "001",
+     "nmsg": 67,
+     "groups": 67,
+     "chars": 913,
+     "paired_catscene": 137,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 1.1,
+      "yts": 5.5
+     }
+    },
+    {
+     "entry": 599,
+     "raw_name": "xkl_001w.oXVc",
+     "digits": "001",
+     "nmsg": 125,
+     "groups": 125,
+     "chars": 1980,
+     "paired_catscene": 138,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.5,
+      "yts": 8.1
+     }
+    },
+    {
+     "entry": 600,
+     "raw_name": "zmn_001x.qZXe",
+     "digits": "001",
+     "nmsg": 69,
+     "groups": 69,
+     "chars": 920,
+     "paired_catscene": 139,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 1.1,
+      "yts": 4.3
+     }
+    },
+    {
+     "entry": 601,
+     "raw_name": "MzA_002h.Dmkr",
+     "digits": "002",
+     "nmsg": 195,
+     "groups": 195,
+     "chars": 2825,
+     "paired_catscene": 141,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 2.5,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.8
+     }
+    },
+    {
+     "entry": 602,
+     "raw_name": "TGH_002n.Ktry",
+     "digits": "002",
+     "nmsg": 52,
+     "groups": 52,
+     "chars": 724,
+     "paired_catscene": 142,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 4.1,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 1.4,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 603,
+     "raw_name": "vij_002O.mVTa",
+     "digits": "002",
+     "nmsg": 28,
+     "groups": 28,
+     "chars": 358,
+     "paired_catscene": 143,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 2.8,
+      "lav": 0.0,
+      "har": 5.6,
+      "emy": 0.0,
+      "yts": 2.8
+     }
+    },
+    {
+     "entry": 604,
+     "raw_name": "jWX_002B.aJHO",
+     "digits": "002",
+     "nmsg": 226,
+     "groups": 226,
+     "chars": 2935,
+     "paired_catscene": 144,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.7,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 3.7
+     }
+    },
+    {
+     "entry": 605,
+     "raw_name": "fST_002w.WFDK",
+     "digits": "002",
+     "nmsg": 174,
+     "groups": 174,
+     "chars": 2491,
+     "paired_catscene": 145,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.8,
+      "lav": 0.0,
+      "har": 1.2,
+      "emy": 0.8,
+      "yts": 2.4
+     }
+    },
+    {
+     "entry": 606,
+     "raw_name": "Ivw_002Y.zign",
+     "digits": "002",
+     "nmsg": 123,
+     "groups": 123,
+     "chars": 1801,
+     "paired_catscene": 146,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.0,
+      "lav": 0.0,
+      "har": 1.7,
+      "emy": 1.1,
+      "yts": 1.1
+     }
+    },
+    {
+     "entry": 607,
+     "raw_name": "ylm_002N.pYWd",
+     "digits": "002",
+     "nmsg": 25,
+     "groups": 25,
+     "chars": 372,
+     "paired_catscene": 147,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 8.1
+     }
+    },
+    {
+     "entry": 608,
+     "raw_name": "tgh_002H.kTRY",
+     "digits": "002",
+     "nmsg": 254,
+     "groups": 254,
+     "chars": 4163,
+     "paired_catscene": 148,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 3.8,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.9
+     }
+    },
+    {
+     "entry": 609,
+     "raw_name": "zmn_002N2.pYWd",
+     "digits": "002",
+     "nmsg": 1,
+     "groups": 1,
+     "chars": 6,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 610,
+     "raw_name": "zmn_002M.qZXe",
+     "digits": "002",
+     "nmsg": 75,
+     "groups": 75,
+     "chars": 1291,
+     "paired_catscene": 150,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 3.9,
+      "har": 0.0,
+      "emy": 1.5,
+      "yts": 1.5
+     }
+    },
+    {
+     "entry": 611,
+     "raw_name": "Ers_003Z.vecj",
+     "digits": "003",
+     "nmsg": 137,
+     "groups": 137,
+     "chars": 2243,
+     "paired_catscene": 152,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 2.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.8
+     }
+    },
+    {
+     "entry": 612,
+     "raw_name": "qde_003K.hQOV",
+     "digits": "003",
+     "nmsg": 19,
+     "groups": 19,
+     "chars": 268,
+     "paired_catscene": 153,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 26.1,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 613,
+     "raw_name": "Lyz_003e.Cljq",
+     "digits": "003",
+     "nmsg": 136,
+     "groups": 136,
+     "chars": 2004,
+     "paired_catscene": 154,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 1.0,
+      "lav": 0.0,
+      "har": 2.5,
+      "emy": 1.0,
+      "yts": 2.0
+     }
+    },
+    {
+     "entry": 614,
+     "raw_name": "pcd_003H.gPNU",
+     "digits": "003",
+     "nmsg": 37,
+     "groups": 37,
+     "chars": 430,
+     "paired_catscene": 155,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 4.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 4.7
+     }
+    },
+    {
+     "entry": 615,
+     "raw_name": "zmn_004U.qZXe",
+     "digits": "004",
+     "nmsg": 32,
+     "groups": 32,
+     "chars": 473,
+     "paired_catscene": 157,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 6.3,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.1
+     }
+    },
+    {
+     "entry": 616,
+     "raw_name": "aNO_004v1.QzxE",
+     "digits": "004",
+     "nmsg": 94,
+     "groups": 94,
+     "chars": 1282,
+     "paired_catscene": 158,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.8,
+      "lav": 2.3,
+      "har": 0.8,
+      "emy": 6.2,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 617,
+     "raw_name": "Fst_004Z.wfdk",
+     "digits": "004",
+     "nmsg": 87,
+     "groups": 87,
+     "chars": 1370,
+     "paired_catscene": 159,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 3.6,
+      "emy": 0.0,
+      "yts": 7.3
+     }
+    },
+    {
+     "entry": 618,
+     "raw_name": "NAB_004g.Enls",
+     "digits": "004",
+     "nmsg": 54,
+     "groups": 54,
+     "chars": 728,
+     "paired_catscene": 160,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 4.1,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 619,
+     "raw_name": "eRS_004w.VECJ",
+     "digits": "004",
+     "nmsg": 26,
+     "groups": 26,
+     "chars": 344,
+     "paired_catscene": 161,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 5.8,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 620,
+     "raw_name": "Ers_004V.vecj",
+     "digits": "004",
+     "nmsg": 78,
+     "groups": 78,
+     "chars": 1193,
+     "paired_catscene": 162,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 4.2,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.7
+     }
+    },
+    {
+     "entry": 621,
+     "raw_name": "UHI_004k.Lusz",
+     "digits": "004",
+     "nmsg": 90,
+     "groups": 90,
+     "chars": 1247,
+     "paired_catscene": 163,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 7.2,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.6
+     }
+    },
+    {
+     "entry": 622,
+     "raw_name": "Dqr_004S-01.raYf",
+     "digits": "004",
+     "nmsg": 4,
+     "groups": 4,
+     "chars": 51,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 623,
+     "raw_name": "zmn_004O-02.nWUb",
+     "digits": "004",
+     "nmsg": 6,
+     "groups": 6,
+     "chars": 111,
+     "paired_catscene": 166,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 624,
+     "raw_name": "ZMN_004o-03.NwuB",
+     "digits": "004",
+     "nmsg": 19,
+     "groups": 19,
+     "chars": 226,
+     "paired_catscene": 167,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 625,
+     "raw_name": "TGH_004i-11.Hqov",
+     "digits": "004",
+     "nmsg": 15,
+     "groups": 15,
+     "chars": 199,
+     "paired_catscene": 169,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 5.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 5.0
+     }
+    },
+    {
+     "entry": 626,
+     "raw_name": "Huv_004W-12.vecj",
+     "digits": "004",
+     "nmsg": 19,
+     "groups": 19,
+     "chars": 271,
+     "paired_catscene": 170,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 627,
+     "raw_name": "xkl_004M.oXVc",
+     "digits": "004",
+     "nmsg": 5,
+     "groups": 5,
+     "chars": 63,
+     "paired_catscene": 171,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 628,
+     "raw_name": "uhi_004I.lUSZ",
+     "digits": "004",
+     "nmsg": 71,
+     "groups": 71,
+     "chars": 898,
+     "paired_catscene": 172,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 629,
+     "raw_name": "sfg_004F.jSQX",
+     "digits": "004",
+     "nmsg": 23,
+     "groups": 23,
+     "chars": 324,
+     "paired_catscene": 173,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 3.1
+     }
+    },
+    {
+     "entry": 630,
+     "raw_name": "mZa_004y.dMKR",
+     "digits": "004",
+     "nmsg": 65,
+     "groups": 65,
+     "chars": 1078,
+     "paired_catscene": 174,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.9
+     }
+    },
+    {
+     "entry": 631,
+     "raw_name": "WJK_004h.NwuB",
+     "digits": "004",
+     "nmsg": 122,
+     "groups": 122,
+     "chars": 2154,
+     "paired_catscene": 175,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.4,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.8
+     }
+    },
+    {
+     "entry": 632,
+     "raw_name": "gTU_004q.XGEL",
+     "digits": "004",
+     "nmsg": 94,
+     "groups": 94,
+     "chars": 1534,
+     "paired_catscene": 176,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 2.6,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.6
+     }
+    },
+    {
+     "entry": 633,
+     "raw_name": "fST_005A.WFDK",
+     "digits": "005",
+     "nmsg": 73,
+     "groups": 73,
+     "chars": 1098,
+     "paired_catscene": 178,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 7.3,
+      "lav": 0.0,
+      "har": 3.6,
+      "emy": 2.7,
+      "yts": 0.9
+     }
+    },
+    {
+     "entry": 634,
+     "raw_name": "xkl_005R.oXVc",
+     "digits": "005",
+     "nmsg": 33,
+     "groups": 33,
+     "chars": 614,
+     "paired_catscene": 179,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 1.6,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 635,
+     "raw_name": "Fst_005Y.wfdk",
+     "digits": "005",
+     "nmsg": 75,
+     "groups": 75,
+     "chars": 1215,
+     "paired_catscene": 180,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 1.6,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 636,
+     "raw_name": "gTU_005y.XGEL",
+     "digits": "005",
+     "nmsg": 183,
+     "groups": 183,
+     "chars": 2750,
+     "paired_catscene": 181,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 4.7,
+      "lav": 6.9,
+      "har": 0.0,
+      "emy": 0.4,
+      "yts": 0.4
+     }
+    },
+    {
+     "entry": 637,
+     "raw_name": "obc_005F.fOMT",
+     "digits": "005",
+     "nmsg": 129,
+     "groups": 129,
+     "chars": 1642,
+     "paired_catscene": 182,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 2.4,
+      "lav": 11.0,
+      "har": 3.0,
+      "emy": 3.7,
+      "yts": 1.2
+     }
+    },
+    {
+     "entry": 638,
+     "raw_name": "dQR_005t.UDBI",
+     "digits": "005",
+     "nmsg": 38,
+     "groups": 38,
+     "chars": 501,
+     "paired_catscene": 183,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 6.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 4.0
+     }
+    },
+    {
+     "entry": 639,
+     "raw_name": "TGH_005i.Ktry",
+     "digits": "005",
+     "nmsg": 22,
+     "groups": 22,
+     "chars": 392,
+     "paired_catscene": 184,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 10.2,
+      "lav": 15.3,
+      "har": 2.6,
+      "emy": 2.6,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 640,
+     "raw_name": "Bop_005P.sbZg",
+     "digits": "005",
+     "nmsg": 245,
+     "groups": 245,
+     "chars": 4323,
+     "paired_catscene": 185,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.1,
+      "lav": 0.7,
+      "har": 4.6,
+      "emy": 0.2,
+      "yts": 1.4
+     }
+    },
+    {
+     "entry": 641,
+     "raw_name": "Lyz_005Y.Cljq",
+     "digits": "005",
+     "nmsg": 8,
+     "groups": 8,
+     "chars": 150,
+     "paired_catscene": 186,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 13.3,
+      "lav": 0.0,
+      "har": 13.3,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 642,
+     "raw_name": "Ers_006Z.vecj",
+     "digits": "006",
+     "nmsg": 69,
+     "groups": 69,
+     "chars": 953,
+     "paired_catscene": 188,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 4.2,
+      "lav": 2.1,
+      "har": 1.0,
+      "emy": 5.2,
+      "yts": 6.3
+     }
+    },
+    {
+     "entry": 643,
+     "raw_name": "OBC_006i.Fomt",
+     "digits": "006",
+     "nmsg": 51,
+     "groups": 51,
+     "chars": 845,
+     "paired_catscene": 189,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 3.6,
+      "lav": 0.0,
+      "har": 15.4,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 644,
+     "raw_name": "gTU_006z.XGEL",
+     "digits": "006",
+     "nmsg": 103,
+     "groups": 103,
+     "chars": 1562,
+     "paired_catscene": 190,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.1,
+      "lav": 0.6,
+      "har": 1.9,
+      "emy": 0.6,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 645,
+     "raw_name": "lYZ_006D.cLJQ",
+     "digits": "006",
+     "nmsg": 43,
+     "groups": 43,
+     "chars": 683,
+     "paired_catscene": 191,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.9
+     }
+    },
+    {
+     "entry": 646,
+     "raw_name": "tgh_006K.kTRY",
+     "digits": "006",
+     "nmsg": 56,
+     "groups": 56,
+     "chars": 768,
+     "paired_catscene": 192,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 2.6,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 7.8
+     }
+    },
+    {
+     "entry": 647,
+     "raw_name": "REF_006h.Irpw",
+     "digits": "006",
+     "nmsg": 181,
+     "groups": 181,
+     "chars": 2660,
+     "paired_catscene": 193,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.4,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 4.5
+     }
+    },
+    {
+     "entry": 648,
+     "raw_name": "Kxy_006Z.Bkip",
+     "digits": "006",
+     "nmsg": 18,
+     "groups": 18,
+     "chars": 236,
+     "paired_catscene": 194,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 4.2
+     }
+    },
+    {
+     "entry": 649,
+     "raw_name": "bOP_006p.SBzG",
+     "digits": "006",
+     "nmsg": 40,
+     "groups": 40,
+     "chars": 684,
+     "paired_catscene": 195,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.9
+     }
+    },
+    {
+     "entry": 650,
+     "raw_name": "cPQ_007x.TCAH",
+     "digits": "007",
+     "nmsg": 148,
+     "groups": 148,
+     "chars": 2438,
+     "paired_catscene": 197,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.3,
+      "lav": 0.0,
+      "har": 0.4,
+      "emy": 0.0,
+      "yts": 0.4
+     }
+    },
+    {
+     "entry": 651,
+     "raw_name": "Ano_007U.raYf",
+     "digits": "007",
+     "nmsg": 44,
+     "groups": 44,
+     "chars": 799,
+     "paired_catscene": 198,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 6.3,
+      "lav": 2.5,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 6.3
+     }
+    },
+    {
+     "entry": 652,
+     "raw_name": "wjk_007P.nWUb",
+     "digits": "007",
+     "nmsg": 70,
+     "groups": 70,
+     "chars": 1143,
+     "paired_catscene": 199,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 11.4,
+      "lav": 0.0,
+      "har": 1.7,
+      "emy": 0.0,
+      "yts": 0.9
+     }
+    },
+    {
+     "entry": 653,
+     "raw_name": "WJK_007o.NwuB",
+     "digits": "007",
+     "nmsg": 13,
+     "groups": 13,
+     "chars": 246,
+     "paired_catscene": 200,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 8.1,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 654,
+     "raw_name": "QDE_007h.Hqov",
+     "digits": "007",
+     "nmsg": 129,
+     "groups": 129,
+     "chars": 1762,
+     "paired_catscene": 201,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.6,
+      "lav": 0.6,
+      "har": 1.7,
+      "emy": 7.4,
+      "yts": 0.6
+     }
+    },
+    {
+     "entry": 655,
+     "raw_name": "Gtu_007W.xgel",
+     "digits": "007",
+     "nmsg": 53,
+     "groups": 53,
+     "chars": 682,
+     "paired_catscene": 202,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.9,
+      "lav": 5.9,
+      "har": 2.9,
+      "emy": 1.5,
+      "yts": 1.5
+     }
+    },
+    {
+     "entry": 656,
+     "raw_name": "PCD_007e.Gpnu",
+     "digits": "007",
+     "nmsg": 17,
+     "groups": 17,
+     "chars": 310,
+     "paired_catscene": 203,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 6.5,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 657,
+     "raw_name": "Cpq_008X.tcah",
+     "digits": "008",
+     "nmsg": 68,
+     "groups": 68,
+     "chars": 1123,
+     "paired_catscene": 205,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.9,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 6.2
+     }
+    },
+    {
+     "entry": 658,
+     "raw_name": "QDE_008k.Hqov",
+     "digits": "008",
+     "nmsg": 76,
+     "groups": 76,
+     "chars": 1315,
+     "paired_catscene": 206,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 2.3,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 3.0
+     }
+    },
+    {
+     "entry": 659,
+     "raw_name": "nab_008G.eNLS",
+     "digits": "008",
+     "nmsg": 129,
+     "groups": 129,
+     "chars": 2474,
+     "paired_catscene": 207,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.4,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.8
+     }
+    },
+    {
+     "entry": 660,
+     "raw_name": "NAB_008f.Enls",
+     "digits": "008",
+     "nmsg": 53,
+     "groups": 53,
+     "chars": 833,
+     "paired_catscene": 208,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 661,
+     "raw_name": "wjk_009R.nWUb",
+     "digits": "009",
+     "nmsg": 123,
+     "groups": 123,
+     "chars": 2668,
+     "paired_catscene": 210,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.6
+     }
+    },
+    {
+     "entry": 662,
+     "raw_name": "Dqr_009X.udbi",
+     "digits": "009",
+     "nmsg": 60,
+     "groups": 60,
+     "chars": 963,
+     "paired_catscene": 211,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 7.3,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.0
+     }
+    },
+    {
+     "entry": 663,
+     "raw_name": "Fst_009Y.wfdk",
+     "digits": "009",
+     "nmsg": 149,
+     "groups": 149,
+     "chars": 3127,
+     "paired_catscene": 212,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 3.2,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.2
+     }
+    },
+    {
+     "entry": 664,
+     "raw_name": "hUV_009z.YHFM",
+     "digits": "009",
+     "nmsg": 7,
+     "groups": 7,
+     "chars": 133,
+     "paired_catscene": 213,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 665,
+     "raw_name": "hUV_012C.YHFM",
+     "digits": "012",
+     "nmsg": 36,
+     "groups": 36,
+     "chars": 790,
+     "paired_catscene": 215,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.3,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 5.1
+     }
+    },
+    {
+     "entry": 666,
+     "raw_name": "NAB_012h.Enls",
+     "digits": "012",
+     "nmsg": 162,
+     "groups": 162,
+     "chars": 3544,
+     "paired_catscene": 216,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.3,
+      "lav": 0.8,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.8
+     }
+    },
+    {
+     "entry": 667,
+     "raw_name": "Ers_012X.vecj",
+     "digits": "012",
+     "nmsg": 80,
+     "groups": 80,
+     "chars": 1655,
+     "paired_catscene": 217,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 3.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.8
+     }
+    },
+    {
+     "entry": 668,
+     "raw_name": "lYZ_012D.cLJQ",
+     "digits": "012",
+     "nmsg": 175,
+     "groups": 175,
+     "chars": 3373,
+     "paired_catscene": 218,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.3,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.8
+     }
+    },
+    {
+     "entry": 669,
+     "raw_name": "XKL_012o.OxvC",
+     "digits": "012",
+     "nmsg": 18,
+     "groups": 18,
+     "chars": 272,
+     "paired_catscene": 219,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 3.7
+     }
+    },
+    {
+     "entry": 670,
+     "raw_name": "QDE_013l.Hqov",
+     "digits": "013",
+     "nmsg": 64,
+     "groups": 64,
+     "chars": 1156,
+     "paired_catscene": 221,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 3.5,
+      "har": 0.0,
+      "emy": 1.7,
+      "yts": 3.5
+     }
+    },
+    {
+     "entry": 671,
+     "raw_name": "SFG_013m.Jsqx",
+     "digits": "013",
+     "nmsg": 43,
+     "groups": 43,
+     "chars": 841,
+     "paired_catscene": 222,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 2.4,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.2
+     }
+    },
+    {
+     "entry": 672,
+     "raw_name": "Huv_013a.yhfm",
+     "digits": "013",
+     "nmsg": 76,
+     "groups": 76,
+     "chars": 1261,
+     "paired_catscene": 223,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 4.8,
+      "lav": 4.0,
+      "har": 1.6,
+      "emy": 0.0,
+      "yts": 4.0
+     }
+    },
+    {
+     "entry": 673,
+     "raw_name": "cPQ_013u.TCAH",
+     "digits": "013",
+     "nmsg": 80,
+     "groups": 80,
+     "chars": 1292,
+     "paired_catscene": 224,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.8,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 1.5,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 674,
+     "raw_name": "xkl_013O.oXVc",
+     "digits": "013",
+     "nmsg": 66,
+     "groups": 66,
+     "chars": 1114,
+     "paired_catscene": 225,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.9,
+      "lav": 4.5,
+      "har": 1.8,
+      "emy": 0.0,
+      "yts": 1.8
+     }
+    },
+    {
+     "entry": 675,
+     "raw_name": "bOP_013r.SBzG",
+     "digits": "013",
+     "nmsg": 55,
+     "groups": 55,
+     "chars": 823,
+     "paired_catscene": 226,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 8.5,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 676,
+     "raw_name": "Dqr_013S.udbi",
+     "digits": "013",
+     "nmsg": 23,
+     "groups": 23,
+     "chars": 376,
+     "paired_catscene": 227,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 13.3,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 677,
+     "raw_name": "gTU_014B.XGEL",
+     "digits": "014",
+     "nmsg": 48,
+     "groups": 48,
+     "chars": 748,
+     "paired_catscene": 229,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.3,
+      "har": 1.3,
+      "emy": 0.0,
+      "yts": 1.3
+     }
+    },
+    {
+     "entry": 678,
+     "raw_name": "Fst_015a.wfdk",
+     "digits": "015",
+     "nmsg": 67,
+     "groups": 67,
+     "chars": 1120,
+     "paired_catscene": 231,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.8,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.9
+     }
+    },
+    {
+     "entry": 679,
+     "raw_name": "Bop_015V.sbZg",
+     "digits": "015",
+     "nmsg": 26,
+     "groups": 26,
+     "chars": 528,
+     "paired_catscene": 232,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 5.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 680,
+     "raw_name": "aNO_015t.RAyF",
+     "digits": "015",
+     "nmsg": 72,
+     "groups": 72,
+     "chars": 1119,
+     "paired_catscene": 233,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 8.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 681,
+     "raw_name": "mZa_015E.dMKR",
+     "digits": "015",
+     "nmsg": 62,
+     "groups": 62,
+     "chars": 1094,
+     "paired_catscene": 234,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 7.3,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 8.2
+     }
+    },
+    {
+     "entry": 682,
+     "raw_name": "tgh_015K.kTRY",
+     "digits": "015",
+     "nmsg": 58,
+     "groups": 58,
+     "chars": 1019,
+     "paired_catscene": 235,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 7.9,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.9
+     }
+    },
+    {
+     "entry": 683,
+     "raw_name": "QDE_015g.Hqov",
+     "digits": "015",
+     "nmsg": 30,
+     "groups": 30,
+     "chars": 524,
+     "paired_catscene": 236,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.9,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 3.8
+     }
+    },
+    {
+     "entry": 684,
+     "raw_name": "Ano_016-T.qZXe",
+     "digits": "016",
+     "nmsg": 11,
+     "groups": 11,
+     "chars": 238,
+     "paired_catscene": 238,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 4.2,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 12.6
+     }
+    },
+    {
+     "entry": 685,
+     "raw_name": "XKL_016s.OxvC",
+     "digits": "016",
+     "nmsg": 133,
+     "groups": 133,
+     "chars": 1938,
+     "paired_catscene": 240,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 3.6,
+      "har": 0.5,
+      "emy": 0.5,
+      "yts": 5.2
+     }
+    },
+    {
+     "entry": 686,
+     "raw_name": "OBC_016i.Fomt",
+     "digits": "016",
+     "nmsg": 111,
+     "groups": 111,
+     "chars": 1380,
+     "paired_catscene": 241,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 10.1,
+      "har": 0.7,
+      "emy": 0.0,
+      "yts": 0.7
+     }
+    },
+    {
+     "entry": 687,
+     "raw_name": "OBC_016h.Fomt",
+     "digits": "016",
+     "nmsg": 118,
+     "groups": 118,
+     "chars": 1888,
+     "paired_catscene": 242,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.1,
+      "har": 0.5,
+      "emy": 0.0,
+      "yts": 7.9
+     }
+    },
+    {
+     "entry": 688,
+     "raw_name": "qde_016I.hQOV",
+     "digits": "016",
+     "nmsg": 88,
+     "groups": 88,
+     "chars": 1609,
+     "paired_catscene": 243,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 2.5,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 9.9
+     }
+    },
+    {
+     "entry": 689,
+     "raw_name": "tgh_017O.kTRY",
+     "digits": "017",
+     "nmsg": 15,
+     "groups": 15,
+     "chars": 175,
+     "paired_catscene": 245,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.7,
+      "lav": 5.7,
+      "har": 5.7,
+      "emy": 0.0,
+      "yts": 5.7
+     }
+    },
+    {
+     "entry": 690,
+     "raw_name": "VIJ_017p-00.Jsqx",
+     "digits": "017",
+     "nmsg": 3,
+     "groups": 3,
+     "chars": 34,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 691,
+     "raw_name": "UHI_017o-02.Irpw",
+     "digits": "017",
+     "nmsg": 255,
+     "groups": 337,
+     "chars": 6227,
+     "paired_catscene": 247,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 3.7,
+      "lav": 2.4,
+      "har": 5.3,
+      "emy": 0.3,
+      "yts": 1.0
+     }
+    },
+    {
+     "entry": 692,
+     "raw_name": "Ano_020-T.qZXe",
+     "digits": "020",
+     "nmsg": 3,
+     "groups": 3,
+     "chars": 44,
+     "paired_catscene": 249,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 693,
+     "raw_name": "Ivw_020d.zign",
+     "digits": "020",
+     "nmsg": 255,
+     "groups": 263,
+     "chars": 4764,
+     "paired_catscene": 251,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 1.3,
+      "lav": 0.0,
+      "har": 4.2,
+      "emy": 0.2,
+      "yts": 0.6
+     }
+    },
+    {
+     "entry": 694,
+     "raw_name": "Gtu_021b.xgel",
+     "digits": "021",
+     "nmsg": 107,
+     "groups": 107,
+     "chars": 2088,
+     "paired_catscene": 253,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 1.0,
+      "lav": 0.0,
+      "har": 2.9,
+      "emy": 0.5,
+      "yts": 1.0
+     }
+    },
+    {
+     "entry": 695,
+     "raw_name": "TGH_022o.Ktry",
+     "digits": "022",
+     "nmsg": 181,
+     "groups": 181,
+     "chars": 3132,
+     "paired_catscene": 255,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 4.8,
+      "lav": 1.3,
+      "har": 4.8,
+      "emy": 0.0,
+      "yts": 1.0
+     }
+    },
+    {
+     "entry": 696,
+     "raw_name": "pcd_023K.gPNU",
+     "digits": "023",
+     "nmsg": 70,
+     "groups": 70,
+     "chars": 1496,
+     "paired_catscene": 257,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 6.7,
+      "lav": 0.0,
+      "har": 2.7,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 697,
+     "raw_name": "aNO_023u.RAyF",
+     "digits": "023",
+     "nmsg": 70,
+     "groups": 70,
+     "chars": 863,
+     "paired_catscene": 258,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 7.0,
+      "lav": 2.3,
+      "har": 8.1,
+      "emy": 0.0,
+      "yts": 3.5
+     }
+    },
+    {
+     "entry": 698,
+     "raw_name": "Huv_024c.yhfm",
+     "digits": "024",
+     "nmsg": 250,
+     "groups": 250,
+     "chars": 4985,
+     "paired_catscene": 260,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 8.2,
+      "lav": 1.0,
+      "har": 10.0,
+      "emy": 0.4,
+      "yts": 0.6
+     }
+    },
+    {
+     "entry": 699,
+     "raw_name": "Cpq_025-W.sbZg",
+     "digits": "025",
+     "nmsg": 17,
+     "groups": 17,
+     "chars": 310,
+     "paired_catscene": 261,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 9.7,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 700,
+     "raw_name": "NAB_025-g.Dmkr",
+     "digits": "025",
+     "nmsg": 29,
+     "groups": 29,
+     "chars": 440,
+     "paired_catscene": 262,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 11.4,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 701,
+     "raw_name": "zmn_025-R.pYWd",
+     "digits": "025",
+     "nmsg": 72,
+     "groups": 72,
+     "chars": 991,
+     "paired_catscene": 263,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 6.1,
+      "lav": 0.0,
+      "har": 2.0,
+      "emy": 2.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 702,
+     "raw_name": "Jwx_025e.Ajho",
+     "digits": "025",
+     "nmsg": 100,
+     "groups": 100,
+     "chars": 1700,
+     "paired_catscene": 265,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.9,
+      "lav": 1.8,
+      "har": 2.4,
+      "emy": 0.6,
+      "yts": 0.6
+     }
+    },
+    {
+     "entry": 703,
+     "raw_name": "SFG_026n.Jsqx",
+     "digits": "026",
+     "nmsg": 80,
+     "groups": 80,
+     "chars": 1763,
+     "paired_catscene": 267,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 6.2,
+      "lav": 0.0,
+      "har": 0.6,
+      "emy": 5.1,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 704,
+     "raw_name": "UHI_027p.Lusz",
+     "digits": "027",
+     "nmsg": 169,
+     "groups": 169,
+     "chars": 3490,
+     "paired_catscene": 269,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 4.6,
+      "lav": 0.6,
+      "har": 1.1,
+      "emy": 4.9,
+      "yts": 0.9
+     }
+    },
+    {
+     "entry": 705,
+     "raw_name": "ylm_028T.pYWd",
+     "digits": "028",
+     "nmsg": 154,
+     "groups": 154,
+     "chars": 3008,
+     "paired_catscene": 271,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 12.0,
+      "lav": 0.3,
+      "har": 0.7,
+      "emy": 9.0,
+      "yts": 1.0
+     }
+    },
+    {
+     "entry": 706,
+     "raw_name": "hUV_029C.YHFM",
+     "digits": "029",
+     "nmsg": 89,
+     "groups": 89,
+     "chars": 1592,
+     "paired_catscene": 273,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 19.5,
+      "lav": 0.0,
+      "har": 6.9,
+      "emy": 7.5,
+      "yts": 0.6
+     }
+    },
+    {
+     "entry": 707,
+     "raw_name": "Ano_032V.raYf",
+     "digits": "032",
+     "nmsg": 172,
+     "groups": 172,
+     "chars": 3072,
+     "paired_catscene": 275,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.9,
+      "lav": 0.0,
+      "har": 1.0,
+      "emy": 9.1,
+      "yts": 2.3
+     }
+    },
+    {
+     "entry": 708,
+     "raw_name": "nab_033I.eNLS",
+     "digits": "033",
+     "nmsg": 124,
+     "groups": 124,
+     "chars": 2206,
+     "paired_catscene": 277,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 8.2,
+      "lav": 0.0,
+      "har": 0.5,
+      "emy": 7.3,
+      "yts": 0.9
+     }
+    },
+    {
+     "entry": 709,
+     "raw_name": "QHu_001n.Jsqx",
+     "digits": "001",
+     "nmsg": 42,
+     "groups": 42,
+     "chars": 691,
+     "paired_catscene": 279,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 1.4,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 7.2,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 710,
+     "raw_name": "ulY_002R.nWUb",
+     "digits": "002",
+     "nmsg": 81,
+     "groups": 81,
+     "chars": 1460,
+     "paired_catscene": 281,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 5.5,
+      "lav": 0.7,
+      "har": 4.8,
+      "emy": 7.5,
+      "yts": 0.7
+     }
+    },
+    {
+     "entry": 711,
+     "raw_name": "Bsf_003Y.udbi",
+     "digits": "003",
+     "nmsg": 111,
+     "groups": 111,
+     "chars": 1887,
+     "paired_catscene": 283,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 4.2,
+      "lav": 1.1,
+      "har": 3.2,
+      "emy": 9.0,
+      "yts": 2.6
+     }
+    },
+    {
+     "entry": 712,
+     "raw_name": "LCp_004i.Enls",
+     "digits": "004",
+     "nmsg": 118,
+     "groups": 118,
+     "chars": 2144,
+     "paired_catscene": 285,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 3.3,
+      "lav": 0.9,
+      "har": 0.9,
+      "emy": 6.1,
+      "yts": 1.4
+     }
+    },
+    {
+     "entry": 713,
+     "raw_name": "bSF_005y.UDBI",
+     "digits": "005",
+     "nmsg": 21,
+     "groups": 21,
+     "chars": 296,
+     "paired_catscene": 287,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 10.1,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 714,
+     "raw_name": "QHu_006n.Jsqx",
+     "digits": "006",
+     "nmsg": 47,
+     "groups": 47,
+     "chars": 934,
+     "paired_catscene": 289,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 3.2,
+      "yts": 3.2
+     }
+    },
+    {
+     "entry": 715,
+     "raw_name": "aRE_007x.TCAH",
+     "digits": "007",
+     "nmsg": 39,
+     "groups": 39,
+     "chars": 661,
+     "paired_catscene": 291,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 3.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 12.1,
+      "yts": 3.0
+     }
+    },
+    {
+     "entry": 716,
+     "raw_name": "Are_t01X.tcah",
+     "digits": "",
+     "nmsg": 108,
+     "groups": 108,
+     "chars": 2009,
+     "paired_catscene": 295,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.5,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 17.4,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 717,
+     "raw_name": "Evi_x01a.xgel",
+     "digits": "",
+     "nmsg": 119,
+     "groups": 119,
+     "chars": 2648,
+     "paired_catscene": 296,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 18.9,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 718,
+     "raw_name": "bSF_U02-GS.SBzG",
+     "digits": "",
+     "nmsg": 21,
+     "groups": 21,
+     "chars": 380,
+     "paired_catscene": 297,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 18.4,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 719,
+     "raw_name": "lcP_e02I.eNLS",
+     "digits": "",
+     "nmsg": 149,
+     "groups": 149,
+     "chars": 3265,
+     "paired_catscene": 299,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 2.1,
+      "emy": 18.1,
+      "yts": 0.6
+     }
+    },
+    {
+     "entry": 720,
+     "raw_name": "ypc_r02U.raYf",
+     "digits": "",
+     "nmsg": 88,
+     "groups": 88,
+     "chars": 2046,
+     "paired_catscene": 300,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 17.1,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 721,
+     "raw_name": "XOB_Q03u.QzxE",
+     "digits": "",
+     "nmsg": 255,
+     "groups": 273,
+     "chars": 6223,
+     "paired_catscene": 302,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 4.2,
+      "lav": 1.1,
+      "har": 0.2,
+      "emy": 4.3,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 722,
+     "raw_name": "aRE_T03w.TCAH",
+     "digits": "",
+     "nmsg": 130,
+     "groups": 130,
+     "chars": 3175,
+     "paired_catscene": 303,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 3.1,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 6.3,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 723,
+     "raw_name": "kbO_YVN.eNLS",
+     "digits": "",
+     "nmsg": 169,
+     "groups": 169,
+     "chars": 2774,
+     "paired_catscene": 304,
+     "pcm_char": "emy",
+     "mention_rate": {
+      "ali": 2.5,
+      "lav": 0.7,
+      "har": 1.4,
+      "emy": 6.1,
+      "yts": 2.9
+     }
+    },
+    {
+     "entry": 724,
+     "raw_name": "TZH_001t.PywD",
+     "digits": "001",
+     "nmsg": 70,
+     "groups": 70,
+     "chars": 1086,
+     "paired_catscene": 306,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 3.7,
+      "lav": 0.0,
+      "har": 12.9,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 725,
+     "raw_name": "SYG_002s.OxvC",
+     "digits": "002",
+     "nmsg": 27,
+     "groups": 27,
+     "chars": 343,
+     "paired_catscene": 308,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 2.9,
+      "har": 2.9,
+      "emy": 2.9,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 726,
+     "raw_name": "EKs_002d-21.xgel",
+     "digits": "002",
+     "nmsg": 2,
+     "groups": 2,
+     "chars": 32,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 727,
+     "raw_name": "pvd_002O-22.iRPW",
+     "digits": "002",
+     "nmsg": 5,
+     "groups": 5,
+     "chars": 85,
+     "paired_catscene": 310,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 11.8,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 728,
+     "raw_name": "vBj_002U-3.pYWd",
+     "digits": "002",
+     "nmsg": 42,
+     "groups": 42,
+     "chars": 606,
+     "paired_catscene": 311,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 1.7,
+      "emy": 3.3,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 729,
+     "raw_name": "vBj_002U.raYf",
+     "digits": "002",
+     "nmsg": 4,
+     "groups": 4,
+     "chars": 57,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 730,
+     "raw_name": "zFn_002X.vecj",
+     "digits": "002",
+     "nmsg": 66,
+     "groups": 66,
+     "chars": 947,
+     "paired_catscene": 313,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 2.1,
+      "emy": 1.1,
+      "yts": 2.1
+     }
+    },
+    {
+     "entry": 731,
+     "raw_name": "VbJ_002s.RAyF",
+     "digits": "002",
+     "nmsg": 33,
+     "groups": 33,
+     "chars": 541,
+     "paired_catscene": 314,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 5.5,
+      "emy": 0.0,
+      "yts": 1.8
+     }
+    },
+    {
+     "entry": 732,
+     "raw_name": "jpX_002F.fOMT",
+     "digits": "002",
+     "nmsg": 29,
+     "groups": 29,
+     "chars": 554,
+     "paired_catscene": 315,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 733,
+     "raw_name": "ioW_002D.eNLS",
+     "digits": "002",
+     "nmsg": 23,
+     "groups": 23,
+     "chars": 398,
+     "paired_catscene": 316,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 17.6,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 734,
+     "raw_name": "IOw_002c.Enls",
+     "digits": "002",
+     "nmsg": 23,
+     "groups": 23,
+     "chars": 328,
+     "paired_catscene": 317,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 3.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 6.1,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 735,
+     "raw_name": "WcK_002p.SBzG",
+     "digits": "002",
+     "nmsg": 11,
+     "groups": 11,
+     "chars": 201,
+     "paired_catscene": 318,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 5.0,
+      "lav": 0.0,
+      "har": 29.9,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 736,
+     "raw_name": "BHp_003b.xgel",
+     "digits": "003",
+     "nmsg": 32,
+     "groups": 32,
+     "chars": 688,
+     "paired_catscene": 320,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 2.9,
+      "lav": 0.0,
+      "har": 7.3,
+      "emy": 4.4,
+      "yts": 1.5
+     }
+    },
+    {
+     "entry": 737,
+     "raw_name": "SYG_003r.OxvC",
+     "digits": "003",
+     "nmsg": 44,
+     "groups": 44,
+     "chars": 1062,
+     "paired_catscene": 321,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 4.7,
+      "lav": 0.0,
+      "har": 1.9,
+      "emy": 3.8,
+      "yts": 1.9
+     }
+    },
+    {
+     "entry": 738,
+     "raw_name": "lrZ_003J.hQOV",
+     "digits": "003",
+     "nmsg": 29,
+     "groups": 29,
+     "chars": 639,
+     "paired_catscene": 265,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 1.6,
+      "lav": 4.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.6
+     }
+    },
+    {
+     "entry": 739,
+     "raw_name": "MSA_003j.Irpw",
+     "digits": "003",
+     "nmsg": 43,
+     "groups": 43,
+     "chars": 669,
+     "paired_catscene": 323,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 1.5,
+      "lav": 1.5,
+      "har": 19.4,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 740,
+     "raw_name": "PVD_003l.Lusz",
+     "digits": "003",
+     "nmsg": 10,
+     "groups": 10,
+     "chars": 186,
+     "paired_catscene": 324,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 5.4,
+      "lav": 0.0,
+      "har": 16.1,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 741,
+     "raw_name": "GMu_004g.Cljq",
+     "digits": "004",
+     "nmsg": 45,
+     "groups": 45,
+     "chars": 818,
+     "paired_catscene": 326,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 2.4,
+      "emy": 1.2,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 742,
+     "raw_name": "flT_004E.bKIP",
+     "digits": "004",
+     "nmsg": 18,
+     "groups": 18,
+     "chars": 309,
+     "paired_catscene": 327,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 3.2,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 743,
+     "raw_name": "wCk_004U.sbZg",
+     "digits": "004",
+     "nmsg": 33,
+     "groups": 33,
+     "chars": 741,
+     "paired_catscene": 328,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 1.3,
+      "har": 1.3,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 744,
+     "raw_name": "kqY_004H.gPNU",
+     "digits": "004",
+     "nmsg": 11,
+     "groups": 11,
+     "chars": 142,
+     "paired_catscene": 329,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 14.1,
+      "har": 7.0,
+      "emy": 0.0,
+      "yts": 7.0
+     }
+    },
+    {
+     "entry": 745,
+     "raw_name": "ouc_004K.kTRY",
+     "digits": "004",
+     "nmsg": 32,
+     "groups": 32,
+     "chars": 373,
+     "paired_catscene": 330,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 18.8,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 746,
+     "raw_name": "FLt_005f.Bkip",
+     "digits": "005",
+     "nmsg": 153,
+     "groups": 153,
+     "chars": 2651,
+     "paired_catscene": 332,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 3.8,
+      "lav": 0.4,
+      "har": 12.1,
+      "emy": 0.8,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 747,
+     "raw_name": "kqY_005H.gPNU",
+     "digits": "005",
+     "nmsg": 9,
+     "groups": 9,
+     "chars": 120,
+     "paired_catscene": 333,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 8.3,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 748,
+     "raw_name": "uAi_005Q.qZXe",
+     "digits": "005",
+     "nmsg": 44,
+     "groups": 44,
+     "chars": 551,
+     "paired_catscene": 334,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 10.9,
+      "emy": 1.8,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 749,
+     "raw_name": "ekS_006E.aJHO",
+     "digits": "006",
+     "nmsg": 104,
+     "groups": 104,
+     "chars": 1824,
+     "paired_catscene": 336,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.5,
+      "lav": 1.1,
+      "har": 16.4,
+      "emy": 2.7,
+      "yts": 1.1
+     }
+    },
+    {
+     "entry": 750,
+     "raw_name": "ouc_007N.kTRY",
+     "digits": "007",
+     "nmsg": 34,
+     "groups": 34,
+     "chars": 632,
+     "paired_catscene": 339,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 9.5,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 751,
+     "raw_name": "ekS_008E.aJHO",
+     "digits": "008",
+     "nmsg": 63,
+     "groups": 18,
+     "chars": 433,
+     "paired_catscene": 341,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 9.2,
+      "lav": 0.0,
+      "har": 9.2,
+      "emy": 13.9,
+      "yts": 4.6
+     }
+    },
+    {
+     "entry": 752,
+     "raw_name": "bhP_008A.XGEL",
+     "digits": "008",
+     "nmsg": 55,
+     "groups": 55,
+     "chars": 766,
+     "paired_catscene": 342,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 3.9,
+      "lav": 2.6,
+      "har": 17.0,
+      "emy": 1.3,
+      "yts": 2.6
+     }
+    },
+    {
+     "entry": 753,
+     "raw_name": "gmU_008E.cLJQ",
+     "digits": "008",
+     "nmsg": 70,
+     "groups": 70,
+     "chars": 1466,
+     "paired_catscene": 343,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.7,
+      "lav": 3.4,
+      "har": 2.0,
+      "emy": 0.7,
+      "yts": 3.4
+     }
+    },
+    {
+     "entry": 754,
+     "raw_name": "NTB_008k.Jsqx",
+     "digits": "008",
+     "nmsg": 15,
+     "groups": 15,
+     "chars": 252,
+     "paired_catscene": 344,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 15.9,
+      "emy": 0.0,
+      "yts": 4.0
+     }
+    },
+    {
+     "entry": 755,
+     "raw_name": "qwe_009Q.mVTa",
+     "digits": "009",
+     "nmsg": 8,
+     "groups": 8,
+     "chars": 112,
+     "paired_catscene": 346,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 8.9,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 756,
+     "raw_name": "KQy_009N.Gpnu",
+     "digits": "009",
+     "nmsg": 27,
+     "groups": 27,
+     "chars": 472,
+     "paired_catscene": 347,
+     "pcm_char": "har",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 12.7,
+      "emy": 0.0,
+      "yts": 2.1
+     }
+    },
+    {
+     "entry": 757,
+     "raw_name": "LRz_H01l.Hqov",
+     "digits": "",
+     "nmsg": 128,
+     "groups": 128,
+     "chars": 2599,
+     "paired_catscene": 351,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 9.2,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 758,
+     "raw_name": "CIq_y01b.yhfm",
+     "digits": "",
+     "nmsg": 121,
+     "groups": 121,
+     "chars": 2407,
+     "paired_catscene": 352,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 10.8,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 759,
+     "raw_name": "vBj_r02V.raYf",
+     "digits": "",
+     "nmsg": 213,
+     "groups": 213,
+     "chars": 3372,
+     "paired_catscene": 355,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.3,
+      "lav": 0.0,
+      "har": 8.3,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 760,
+     "raw_name": "LRz_H02k.Hqov",
+     "digits": "",
+     "nmsg": 149,
+     "groups": 149,
+     "chars": 3183,
+     "paired_catscene": 356,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 9.4,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 761,
+     "raw_name": "VbJ_R03v.RAyF",
+     "digits": "",
+     "nmsg": 149,
+     "groups": 149,
+     "chars": 2607,
+     "paired_catscene": 358,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 10.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 762,
+     "raw_name": "pvd_l03O.lUSZ",
+     "digits": "",
+     "nmsg": 76,
+     "groups": 76,
+     "chars": 1502,
+     "paired_catscene": 359,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 4.7,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 763,
+     "raw_name": "QWE_M04q.MvtA",
+     "digits": "",
+     "nmsg": 199,
+     "groups": 199,
+     "chars": 3791,
+     "paired_catscene": 361,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.5,
+      "har": 9.0,
+      "emy": 0.3,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 764,
+     "raw_name": "djR_Z04C.ZIGN",
+     "digits": "",
+     "nmsg": 160,
+     "groups": 160,
+     "chars": 3181,
+     "paired_catscene": 362,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 7.5,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 765,
+     "raw_name": "ISwI_01l-01.Fomt",
+     "digits": "01",
+     "nmsg": 68,
+     "groups": 68,
+     "chars": 1180,
+     "paired_catscene": 247,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 6.8,
+      "lav": 0.8,
+      "har": 5.1,
+      "emy": 0.8,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 766,
+     "raw_name": "ISwI_01k.Irpw",
+     "digits": "01",
+     "nmsg": 52,
+     "groups": 13,
+     "chars": 297,
+     "paired_catscene": 366,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 3.4,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 767,
+     "raw_name": "hrVh_01I.hQOV",
+     "digits": "01",
+     "nmsg": 55,
+     "groups": 55,
+     "chars": 777,
+     "paired_catscene": 367,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 12.9,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 768,
+     "raw_name": "VfJV_01v.VECJ",
+     "digits": "01",
+     "nmsg": 92,
+     "groups": 46,
+     "chars": 431,
+     "paired_catscene": 368,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 37.1,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.3
+     }
+    },
+    {
+     "entry": 769,
+     "raw_name": "tDht_01S.tcah",
+     "digits": "01",
+     "nmsg": 67,
+     "groups": 40,
+     "chars": 806,
+     "paired_catscene": 369,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 3.7,
+      "lav": 7.4,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 3.7
+     }
+    },
+    {
+     "entry": 770,
+     "raw_name": "RbFR_01p.RAyF",
+     "digits": "01",
+     "nmsg": 65,
+     "groups": 65,
+     "chars": 1104,
+     "paired_catscene": 370,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 17.2,
+      "lav": 5.4,
+      "har": 1.8,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 771,
+     "raw_name": "akOa_01x.aJHO",
+     "digits": "01",
+     "nmsg": 38,
+     "groups": 26,
+     "chars": 676,
+     "paired_catscene": 371,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 11.8,
+      "lav": 0.0,
+      "har": 4.4,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 772,
+     "raw_name": "yImy_01U.yhfm",
+     "digits": "01",
+     "nmsg": 29,
+     "groups": 29,
+     "chars": 506,
+     "paired_catscene": 372,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 17.8,
+      "lav": 2.0,
+      "har": 7.9,
+      "emy": 4.0,
+      "yts": 5.9
+     }
+    },
+    {
+     "entry": 773,
+     "raw_name": "MWAM_01h.MvtA",
+     "digits": "01",
+     "nmsg": 83,
+     "groups": 83,
+     "chars": 1510,
+     "paired_catscene": 373,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 5.3,
+      "lav": 8.6,
+      "har": 4.0,
+      "emy": 0.0,
+      "yts": 2.0
+     }
+    },
+    {
+     "entry": 774,
+     "raw_name": "zJn_001-cb.xgel",
+     "digits": "001",
+     "nmsg": 1,
+     "groups": 1,
+     "chars": 7,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 775,
+     "raw_name": "HRv_001-ki.Fomt",
+     "digits": "001",
+     "nmsg": 19,
+     "groups": 19,
+     "chars": 349,
+     "paired_catscene": 375,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 5.7,
+      "har": 5.7,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 776,
+     "raw_name": "XhL_001B.XGEL",
+     "digits": "001",
+     "nmsg": 15,
+     "groups": 15,
+     "chars": 170,
+     "paired_catscene": 245,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 5.9,
+      "lav": 5.9,
+      "har": 5.9,
+      "emy": 0.0,
+      "yts": 5.9
+     }
+    },
+    {
+     "entry": 777,
+     "raw_name": "sCg_002W.sbZg",
+     "digits": "002",
+     "nmsg": 61,
+     "groups": 61,
+     "chars": 1276,
+     "paired_catscene": 379,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 3.1,
+      "lav": 6.3,
+      "har": 1.6,
+      "emy": 0.8,
+      "yts": 4.7
+     }
+    },
+    {
+     "entry": 778,
+     "raw_name": "zJn_002c.zign",
+     "digits": "002",
+     "nmsg": 75,
+     "groups": 75,
+     "chars": 1748,
+     "paired_catscene": 380,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.6,
+      "lav": 13.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 779,
+     "raw_name": "uEi_002W.udbi",
+     "digits": "002",
+     "nmsg": 46,
+     "groups": 46,
+     "chars": 751,
+     "paired_catscene": 381,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 17.3,
+      "har": 1.3,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 780,
+     "raw_name": "MWA_002n.MvtA",
+     "digits": "002",
+     "nmsg": 30,
+     "groups": 30,
+     "chars": 519,
+     "paired_catscene": 382,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 1.9,
+      "lav": 1.9,
+      "har": 13.5,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 781,
+     "raw_name": "CMq_002c.Cljq",
+     "digits": "002",
+     "nmsg": 11,
+     "groups": 11,
+     "chars": 163,
+     "paired_catscene": 383,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 782,
+     "raw_name": "mwa_002L-01.jSQX",
+     "digits": "002",
+     "nmsg": 1,
+     "groups": 1,
+     "chars": 8,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 783,
+     "raw_name": "pzd_002O-02.mVTa",
+     "digits": "002",
+     "nmsg": 1,
+     "groups": 1,
+     "chars": 9,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 784,
+     "raw_name": "PZD_002n.PywD",
+     "digits": "002",
+     "nmsg": 38,
+     "groups": 38,
+     "chars": 670,
+     "paired_catscene": 387,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 7.5,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.5
+     }
+    },
+    {
+     "entry": 785,
+     "raw_name": "CMq_003g.Cljq",
+     "digits": "003",
+     "nmsg": 144,
+     "groups": 144,
+     "chars": 2637,
+     "paired_catscene": 389,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 9.1,
+      "har": 0.4,
+      "emy": 3.0,
+      "yts": 1.1
+     }
+    },
+    {
+     "entry": 786,
+     "raw_name": "PZD_004-s.OxvC",
+     "digits": "004",
+     "nmsg": 3,
+     "groups": 3,
+     "chars": 64,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 15.6,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 787,
+     "raw_name": "CMq_004-e.Bkip",
+     "digits": "004",
+     "nmsg": 9,
+     "groups": 9,
+     "chars": 151,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 788,
+     "raw_name": "cmQ_004-D.bKIP",
+     "digits": "004",
+     "nmsg": 238,
+     "groups": 30,
+     "chars": 483,
+     "paired_catscene": 392,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 8.3,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 2.1
+     }
+    },
+    {
+     "entry": 789,
+     "raw_name": "hrV_004L.hQOV",
+     "digits": "004",
+     "nmsg": 98,
+     "groups": 98,
+     "chars": 1615,
+     "paired_catscene": 394,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 8.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 1.2
+     }
+    },
+    {
+     "entry": 790,
+     "raw_name": "xHl_005-WW.vecj",
+     "digits": "005",
+     "nmsg": 53,
+     "groups": 53,
+     "chars": 1131,
+     "paired_catscene": 395,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 15.9,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 791,
+     "raw_name": "cmQ_005-BB_LX.XGEL",
+     "digits": "005",
+     "nmsg": 196,
+     "groups": 196,
+     "chars": 3484,
+     "paired_catscene": 396,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 2.9,
+      "lav": 7.2,
+      "har": 3.2,
+      "emy": 2.9,
+      "yts": 1.7
+     }
+    },
+    {
+     "entry": 792,
+     "raw_name": "UeI_005y.UDBI",
+     "digits": "005",
+     "nmsg": 82,
+     "groups": 82,
+     "chars": 1563,
+     "paired_catscene": 398,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 10.9,
+      "har": 0.0,
+      "emy": 0.6,
+      "yts": 0.6
+     }
+    },
+    {
+     "entry": 793,
+     "raw_name": "ScG_006-rr.QzxE",
+     "digits": "006",
+     "nmsg": 20,
+     "groups": 20,
+     "chars": 335,
+     "paired_catscene": 399,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 11.9,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 794,
+     "raw_name": "XhL_006B.XGEL",
+     "digits": "006",
+     "nmsg": 183,
+     "groups": 183,
+     "chars": 2881,
+     "paired_catscene": 401,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 8.0,
+      "har": 0.0,
+      "emy": 2.8,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 795,
+     "raw_name": "ISw_007-lk.Gpnu",
+     "digits": "007",
+     "nmsg": 36,
+     "groups": 36,
+     "chars": 963,
+     "paired_catscene": 257,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 1.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 796,
+     "raw_name": "VfJ_007-yw.TCAH",
+     "digits": "007",
+     "nmsg": 69,
+     "groups": 69,
+     "chars": 1199,
+     "paired_catscene": 257,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 9.2,
+      "lav": 2.5,
+      "har": 4.2,
+      "emy": 0.0,
+      "yts": 0.8
+     }
+    },
+    {
+     "entry": 797,
+     "raw_name": "KUy_007-jj.Irpw",
+     "digits": "007",
+     "nmsg": 11,
+     "groups": 11,
+     "chars": 116,
+     "paired_catscene": 257,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 8.6,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 798,
+     "raw_name": "BLp_007-aa_kw.wfdk",
+     "digits": "007",
+     "nmsg": 23,
+     "groups": 23,
+     "chars": 446,
+     "paired_catscene": 257,
+     "pcm_char": "com",
+     "mention_rate": {
+      "ali": 6.7,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 799,
+     "raw_name": "DNr_007h.Dmkr",
+     "digits": "007",
+     "nmsg": 9,
+     "groups": 9,
+     "chars": 66,
+     "paired_catscene": 404,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 15.2,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 800,
+     "raw_name": "ISw_008-hh1.Fomt",
+     "digits": "008",
+     "nmsg": 85,
+     "groups": 85,
+     "chars": 1375,
+     "paired_catscene": 408,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.7,
+      "lav": 6.5,
+      "har": 2.9,
+      "emy": 0.0,
+      "yts": 2.9
+     }
+    },
+    {
+     "entry": 801,
+     "raw_name": "LVz_008-kk2.Irpw",
+     "digits": "008",
+     "nmsg": 9,
+     "groups": 9,
+     "chars": 172,
+     "paired_catscene": 409,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 802,
+     "raw_name": "mwa_008Q.mVTa",
+     "digits": "008",
+     "nmsg": 61,
+     "groups": 61,
+     "chars": 1066,
+     "paired_catscene": 411,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 4.7,
+      "lav": 2.8,
+      "har": 17.8,
+      "emy": 1.9,
+      "yts": 4.7
+     }
+    },
+    {
+     "entry": 803,
+     "raw_name": "blP_b01F.bKIP",
+     "digits": "",
+     "nmsg": 185,
+     "groups": 185,
+     "chars": 4138,
+     "paired_catscene": 417,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 17.2,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.5
+     }
+    },
+    {
+     "entry": 804,
+     "raw_name": "OYC_O01r.OxvC",
+     "digits": "",
+     "nmsg": 126,
+     "groups": 126,
+     "chars": 3182,
+     "paired_catscene": 418,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 21.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 805,
+     "raw_name": "zJn_z02-lx.xgel",
+     "digits": "",
+     "nmsg": 76,
+     "groups": 76,
+     "chars": 1448,
+     "paired_catscene": 419,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 6.2,
+      "lav": 2.8,
+      "har": 5.5,
+      "emy": 1.4,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 806,
+     "raw_name": "JTx_J02n.Jsqx",
+     "digits": "",
+     "nmsg": 169,
+     "groups": 169,
+     "chars": 3975,
+     "paired_catscene": 421,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.3,
+      "lav": 12.3,
+      "har": 0.3,
+      "emy": 0.3,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 807,
+     "raw_name": "uEi_u02X.udbi",
+     "digits": "",
+     "nmsg": 91,
+     "groups": 91,
+     "chars": 2503,
+     "paired_catscene": 422,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 18.8,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 808,
+     "raw_name": "RbF_R03v.RAyF",
+     "digits": "",
+     "nmsg": 213,
+     "groups": 213,
+     "chars": 4142,
+     "paired_catscene": 425,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 11.6,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 809,
+     "raw_name": "VfJ_V03y-01.SBzG",
+     "digits": "",
+     "nmsg": 88,
+     "groups": 88,
+     "chars": 2348,
+     "paired_catscene": 426,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 15.3,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 810,
+     "raw_name": "hrV_h03K-02.eNLS",
+     "digits": "",
+     "nmsg": 103,
+     "groups": 103,
+     "chars": 2466,
+     "paired_catscene": 427,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 18.7,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 811,
+     "raw_name": "kuY_k04O.kTRY",
+     "digits": "",
+     "nmsg": 176,
+     "groups": 176,
+     "chars": 3653,
+     "paired_catscene": 430,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 8.8,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 812,
+     "raw_name": "CMq_C04f.Cljq",
+     "digits": "",
+     "nmsg": 97,
+     "groups": 97,
+     "chars": 2197,
+     "paired_catscene": 431,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 19.1,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 813,
+     "raw_name": "JTx_EBt.Ktry",
+     "digits": "",
+     "nmsg": 24,
+     "groups": 24,
+     "chars": 458,
+     "paired_catscene": 432,
+     "pcm_char": "lav",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 2.2,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 814,
+     "raw_name": "trJDC_oqpq.yhfm",
+     "digits": "",
+     "nmsg": 1,
+     "groups": 1,
+     "chars": 7,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 815,
+     "raw_name": "l_sk.xgel",
+     "digits": "",
+     "nmsg": 2,
+     "groups": 2,
+     "chars": 14,
+     "paired_catscene": null,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    },
+    {
+     "entry": 816,
+     "raw_name": "cgg_001T.pYWd",
+     "digits": "001",
+     "nmsg": 11,
+     "groups": 11,
+     "chars": 179,
+     "paired_catscene": 468,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 27.9
+     }
+    },
+    {
+     "entry": 817,
+     "raw_name": "imm_002Z.vecj",
+     "digits": "002",
+     "nmsg": 255,
+     "groups": 387,
+     "chars": 7073,
+     "paired_catscene": 470,
+     "pcm_char": "yts",
+     "mention_rate": {
+      "ali": 1.4,
+      "lav": 0.4,
+      "har": 1.0,
+      "emy": 0.7,
+      "yts": 5.1
+     }
+    },
+    {
+     "entry": 818,
+     "raw_name": "DHH_003u.QzxE",
+     "digits": "003",
+     "nmsg": 255,
+     "groups": 331,
+     "chars": 6363,
+     "paired_catscene": 472,
+     "pcm_char": "yts",
+     "mention_rate": {
+      "ali": 1.4,
+      "lav": 0.0,
+      "har": 2.0,
+      "emy": 0.0,
+      "yts": 7.4
+     }
+    },
+    {
+     "entry": 819,
+     "raw_name": "zDD_004q.MvtA",
+     "digits": "004",
+     "nmsg": 140,
+     "groups": 140,
+     "chars": 2326,
+     "paired_catscene": 474,
+     "pcm_char": "yts",
+     "mention_rate": {
+      "ali": 3.0,
+      "lav": 0.4,
+      "har": 3.9,
+      "emy": 0.4,
+      "yts": 9.0
+     }
+    },
+    {
+     "entry": 820,
+     "raw_name": "uyy_005l.Hqov",
+     "digits": "005",
+     "nmsg": 255,
+     "groups": 537,
+     "chars": 9831,
+     "paired_catscene": 476,
+     "pcm_char": "yts",
+     "mention_rate": {
+      "ali": 0.1,
+      "lav": 1.3,
+      "har": 0.3,
+      "emy": 0.4,
+      "yts": 5.6
+     }
+    },
+    {
+     "entry": 821,
+     "raw_name": "gkk_006X.tcah",
+     "digits": "006",
+     "nmsg": 213,
+     "groups": 213,
+     "chars": 4186,
+     "paired_catscene": 478,
+     "pcm_char": "yts",
+     "mention_rate": {
+      "ali": 0.5,
+      "lav": 0.0,
+      "har": 0.2,
+      "emy": 0.0,
+      "yts": 6.0
+     }
+    },
+    {
+     "entry": 822,
+     "raw_name": "IMM_ZQ01.VECJ",
+     "digits": "",
+     "nmsg": 92,
+     "groups": 92,
+     "chars": 1891,
+     "paired_catscene": 479,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 9.0
+     }
+    },
+    {
+     "entry": 823,
+     "raw_name": "mqq_Ci01.zign",
+     "digits": "",
+     "nmsg": 23,
+     "groups": 23,
+     "chars": 499,
+     "paired_catscene": 481,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 8.0,
+      "yts": 6.0
+     }
+    },
+    {
+     "entry": 824,
+     "raw_name": "Ycc_l01-Xj.jSQX",
+     "digits": "",
+     "nmsg": 8,
+     "groups": 8,
+     "chars": 117,
+     "paired_catscene": 482,
+     "pcm_char": "yts",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 25.6
+     }
+    },
+    {
+     "entry": 825,
+     "raw_name": "RVV_e01I.eNLS",
+     "digits": "",
+     "nmsg": 252,
+     "groups": 252,
+     "chars": 4711,
+     "paired_catscene": 484,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 14.4
+     }
+    },
+    {
+     "entry": 826,
+     "raw_name": "Ycc_l01O.lUSZ",
+     "digits": "",
+     "nmsg": 161,
+     "groups": 161,
+     "chars": 2979,
+     "paired_catscene": 485,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 14.8
+     }
+    },
+    {
+     "entry": 827,
+     "raw_name": "wAA_J02n.Jsqx",
+     "digits": "",
+     "nmsg": 148,
+     "groups": 148,
+     "chars": 2646,
+     "paired_catscene": 488,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 14.4
+     }
+    },
+    {
+     "entry": 828,
+     "raw_name": "yCC_L02o.Lusz",
+     "digits": "",
+     "nmsg": 70,
+     "groups": 70,
+     "chars": 1471,
+     "paired_catscene": 489,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.7,
+      "yts": 17.0
+     }
+    },
+    {
+     "entry": 829,
+     "raw_name": "IMM_V03z.VECJ",
+     "digits": "",
+     "nmsg": 255,
+     "groups": 266,
+     "chars": 5105,
+     "paired_catscene": 481,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.2,
+      "lav": 0.2,
+      "har": 0.0,
+      "emy": 0.8,
+      "yts": 13.5
+     }
+    },
+    {
+     "entry": 830,
+     "raw_name": "nrr_A03d.Ajho",
+     "digits": "",
+     "nmsg": 82,
+     "groups": 82,
+     "chars": 1853,
+     "paired_catscene": 493,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 11.9
+     }
+    },
+    {
+     "entry": 831,
+     "raw_name": "Xbb_k04O.kTRY",
+     "digits": "",
+     "nmsg": 180,
+     "groups": 180,
+     "chars": 3837,
+     "paired_catscene": 495,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.3,
+      "yts": 10.4
+     }
+    },
+    {
+     "entry": 832,
+     "raw_name": "Waa_j04M.jSQX",
+     "digits": "",
+     "nmsg": 141,
+     "groups": 141,
+     "chars": 2998,
+     "paired_catscene": 496,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.3,
+      "lav": 0.3,
+      "har": 0.3,
+      "emy": 0.3,
+      "yts": 11.3
+     }
+    },
+    {
+     "entry": 833,
+     "raw_name": "sww_xAo01.Enls",
+     "digits": "",
+     "nmsg": 35,
+     "groups": 35,
+     "chars": 829,
+     "paired_catscene": 498,
+     "pcm_char": "",
+     "mention_rate": {
+      "ali": 0.0,
+      "lav": 0.0,
+      "har": 0.0,
+      "emy": 0.0,
+      "yts": 0.0
+     }
+    }
+   ]
+  }
+ ]
+}

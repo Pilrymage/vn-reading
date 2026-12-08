@@ -1,0 +1,63 @@
+{
+  "slug": "advhd",
+  "engine": "AdvHD / Artemis (pf6/pf8 .pfs + .ast) + SoftPal/Pal (PAC + SCRIPT.SRC/TEXT.DAT) + Purple CMVS (CPZ5/.ps3)",
+  "titles": [
+    {
+      "root": "035-Meteor World Actor",
+      "status": "ok",
+      "source": "流星·世界演绎者V1.01.exe（天之圣杯汉化组 V1.01 补丁，内嵌 126 个 `ast = {…}` 脚本块）",
+      "codec": "utf-8",
+      "records": 52857,
+      "chars": 836947,
+      "chinese": true,
+      "notes": "原版 root.pfs 为 pf8（sha1(index) 为 20 字节 XOR 密钥），146 个 .ast 全部只有 `ja={}` 块、无中文；替换版 exe 内嵌的 126 个 ast 块的 `ja={}` 里直接写的就是中文（`name={name=\"クラリス\",ja=\"克拉莉丝\"}`），所以中文必须从 exe 取。脚本结构：text={ [n]={ vo={} name={} ja={ { \"台词\" , {\"rt2\"} , \"继续\" }, }, }, … }，`{\"rt2\"}` 是行内控制记号（换行留白），拼接时直接丢。说话人取 name 块里的 name=。",
+      "obstacle": ""
+    },
+    {
+      "root": "073-Ne no Kami",
+      "status": "ok",
+      "source": "root.pfs!scenario_chs/*.txt（pf6，明文，63 个 scenario 文件）",
+      "codec": "utf-8",
+      "records": 8006,
+      "chars": 170629,
+      "chinese": true,
+      "notes": "root.pfs 是 pf6（**不加密**，payload 原样存储）——`.cn` 后缀那个包只装了 77 张 _image_en/*.png，不是文本包，真正的汉化文本在 root.pfs 内的 scenario_chs\\*.txt。脚本是 Navel 式括号命令：`[漣 v=\"len_0036\"]` 行是带语音 ID 的说话人，`[名]` 是不带语音的说话人，`[背景 file=…]` / `#立ち絵…` / `//` / `;` 是命令与注释。行内还有 `[用語リンク 用語=\"…\" テキスト=\"显示的词\"]`（只保留 テキスト 段）和 `[ルビ 読み=\"…\"]汉字[/ルビ]`（只保留汉字），不清掉会被 ci_text 判成引擎残留。",
+      "obstacle": ""
+    },
+    {
+      "root": "031-Leyline",
+      "status": "ok",
+      "source": "data.pac!SCRIPT.SRC + TEXT.DAT（SoftPal/Pal 引擎）",
+      "codec": "cp932",
+      "records": 19643,
+      "chars": 425560,
+      "chinese": false,
+      "notes": "**生肉**：目录里只有 leyline1_chs.dll 这个汉化 DLL，没有任何汉化脚本/文本包，PAC 里也找不到中文资源，照实抽原文日文。PAC 结构：`PAC ` + u32 条目数(0x08) + 索引从 0x0804 起，每项 40 字节（名字 32B + u32 长度 + u32 绝对偏移）。TEXT.DAT 是 `$TEXT_LIST__` + u16 计数 + u32 长度/串，之后是一条条 `u32 偏移 + cp932 串 + NUL`，**整块用 Pal 加密**：每 4 字节把首字节 rol(4+n)，再整 dword XOR 0x084DF873^0xFF987DEE。SCRIPT.SRC 是明文，文本调用形如 `17 00 01 00 <text_off:u32> … <name_off:u32> <op> 00 02 00`，op ∈ {02,0f,10,11,12,13,14}，op=06 是选项。",
+      "obstacle": ""
+    },
+    {
+      "root": "099-Majo Koi Nikki",
+      "status": "ok",
+      "source": "MAJOKOI_CHS/SCRIPT.SRC + TEXT.DAT（爱丽丝后宫汉化组 Ver1.0）+ 根目录 CHS.TBL",
+      "codec": "cp932→CHS.TBL→gbk",
+      "records": 40208,
+      "chars": 578378,
+      "chinese": true,
+      "notes": "汉化版正文**保留原 SJIS 码位**，只把字形换成 GBK：CHS.TBL 是 61440 项 u16 表，下标 = SJIS 码位，值 = 对应 GBK 码，所以直接 `bytes.decode('gbk')` 或 `'cp932'` 都是乱码，必须逐字查表（例：0x8175→「、0x8AE6→呼、0x88A0→—）。TEXT.DAT 同样是 Pal 加密，SCRIPT.SRC 明文。",
+      "obstacle": ""
+    },
+    {
+      "root": "026-Hapymaher",
+      "status": "partial",
+      "source": "mai/sc/*.ps3（汉化补丁备份.rar 已装进游戏；原版 data/pack/script.cpz 在 CPZ5 内）",
+      "codec": "cp932（mangled）",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "游戏里 151 个 mai\\sc\\*.ps3 是**汉化版脚本**（2017-07-10 汉化补丁直接覆盖，与补丁 rar 里的同名文件逐字节相同；官方 patch 只动 start.ps3 / update.cpz / exe，已核对 start.ps3 与官方完全相同），.ps3 未加密，文本在文件尾的 C 串区。中文行 21772 条 / 日文行 170 条。但中文行的字节是**二次错编码**，目前解不开（见 obstacle），故不产出书，避免出空壳或乱码书。",
+      "obstacle": "026 中文行的字节不是标准 GBK：同一行里「不是、我」等字是**正确的 GBK 字节**（不=B2BB、是=CAC7、、=A1A2），但同一段落里「选/觉/那/家/伙/是」却被写成 CEF5/9149/93DF/88F6/88B8/8BEE 之类。逐字对照（真实中文 → GBK → 文件字节 → 按 cp932 读出的字）：几 BCB8→8B9A(禦)、过 B9FD→92BD(朕)、和 BACD→9155(繕)、觉 BEF5→9149(選)、为 CEAA→88B8(虻)、是 CAC7→8BEE(駒)、缘 D4B5→8FF4(畳)、然 C8BB→8FCA(礁)、并 B2A2→8B88(笈)、说 CBB5→9199(鎗)、样 D1F9→88BB(綾)、也 D2B2→9183(巣)、吗 C2F0→8A94(株)、么 C3B4→8D78(郊)，而 面 C3E6→96CA、看 BFB4→8AC5、起 C6F0→8B4E、来 C0B4(×)、老 C0CF→9856、故 B9CA→8CCC 又对不上同一个规律。已排除的假设：(1) 标准 GBK/GB18030/CP932/Big5 解码 → 非该字的乱码；(2) 全局 XOR（穷举 0x8000–0xFFFF 双字节密钥，按已知 4 组以上命中计 0 解）；(3) 把字节按 SJIS ku/ten 重解释成 GB2312 ku/ten → 得到 樵唰立益岐胬… 仍是乱码；(4) 按 GBK 码序重排（du-SJIS）→ 排名比 0.0002~0.40 无线性；(5) 单字节 XOR 0x20/0x40/0x80/0xA0/0xC0/0xFF → 全部解不出；(6) mai\\word.mai（64KB 单字节表）在已知字符的两个码位上全是 0，不是映射表；(7) 汉化包里其它文件（字体图 .mai 是 PNG，exe 加了 VMP 壳）都没有映射表。结论：需要一个「码位→字形」表或原版 JP 脚本做逐句对齐（数据/pack/script.cpz 在 CPZ5 里，需要 MD5/Huffman 索引解密 + start.ps3 取 ArchiveKey，本轮未实现）。期间曾误把 autodemo.ps3 里「乱码区」前后两段文本（一段日文、一段中文）当成同一套行顺序对齐，实际中文块是乱的顺序，已放弃该路线。"
+    }
+  ],
+  "format_notes": "1) Artemis `.pfs`：magic pf8/pf6 + u32 索引长度(0x03) + u32 文件数(0x07)，条目从 0x0B 起：[u32 名字长度][名字含 NUL][u32 分隔符=0][u32 绝对偏移][u32 长度]，名字用 UTF-8 或 CP932（老包是 CP932 的 mojibake 名）；pf8 的 payload 用 sha1(index) 20 字节循环 XOR（每个文件从 0 重新起算），pf6 完全明文。索引尾部还有 u32 计数 + N 个 u64 尺寸指针，读条目时不需要。\n2) Artemis 脚本是 `.ast`（不是 .ws2）：`ast={ {…}, text={ [n]={ vo={} name={name=,ja=} ja={ { \"行1\", {\"rt2\"}, \"行2\" }, } } }, label={} }`，中文汉化直接把中文塞进 `ja={}`，说话人中日名都在 name 块。\n3) SoftPal/Pal `PAC `：`PAC \\x00\\x00\\x00\\x00` + u32 文件数(0x08)，索引固定从 0x0804 开始，每项 40 字节 = 32B 名字 + u32 长度 + u32 绝对偏移；解包工具见 github luoyily/SoftPal-Tool。TEXT.DAT 首 14 字节 `$TEXT_LIST__`，后面是 `u32 偏移 + 串 + NUL` 的平铺表，整块 Pal 加密（每 4 字节首字节 rol(4+n)，整 dword XOR 0xF7D5A59D）。SCRIPT.SRC 明文，文本调用 `17 00 01 00 <text_off> … <name_off> <op 00> 02 00`。\n4) 汉化补丁常见三态：(a) 脚本整块换成另一个编码（099 用 CHS.TBL 做 SJIS→GBK 重编，必须查表）；(b) 直接覆盖成 UTF-8/GBK 明文的对应语言块（035 塞进 exe，073 直接就是 UTF-8）；(c) 二次错编码（026），解不开就不要出书。\n5) `root.pfs.000.cn` 这种 `.cn` 后缀不一定是文本包：073 的 .cn 只装 77 张 _image_en/*.png，真正的汉化文本在 root.pfs 的 scenario_chs/ 里，先列索引再判断。\n6) 035/099 这类 Navel/SoftPal 的 pac 里，`TEXT.DAT` 与 `SCRIPT.SRC` 是脚本全部；voice/ev/bk/em 等大包只装 ogg/pgd，不要碰。",
+  "blocked": "026-Hapymaher：汉化版 .ps3 的文本字节是二次错编码（“GB 像素 + SJIS 字形”的混合产物），已试 7 类假设均不成立（见 titles[].obstacle 的逐字对照表与排除清单）。要解必须先解 CPZ5（data/pack/script.cpz，GARbro ArcCPZ.cs 的 MD5+Huffman 索引 + start.ps3 里的 ArchiveKey）拿到原版日文脚本做对齐，或找到原汉化组的码表。"
+}

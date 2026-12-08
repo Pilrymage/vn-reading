@@ -1,0 +1,52 @@
+{
+  "slug": "liarsoft",
+  "engine": "Liar-soft / XFL (X-File Library) + EVB + GSC",
+  "titles": [
+    {
+      "root": "039-Sekien no Inganock",
+      "status": "ok",
+      "source": "scr.xfl 内 .gsc 文本表（371/408 条含正文）",
+      "codec": "cp932",
+      "records": 17766,
+      "chars": 471520,
+      "chinese": false,
+      "notes": "汉化包 inganock_cn.xfl 为加密容器，未解；抽日文原版，标生肉。^gNNN 说话人槽位以「角色NNN」保留（76 个槽位），^g999 归旁白。",
+      "obstacle": ""
+    },
+    {
+      "root": "040-Ourai no Gahkthun",
+      "status": "ok",
+      "source": "黄雷的伽克苏恩/scr.xfl（129 条）+ 同目录 scr/*.gsc 散装 29 个",
+      "codec": "cp932",
+      "records": 31064,
+      "chars": 709156,
+      "chinese": false,
+      "notes": "汉化包 Gahkthun_cn.xfl（补丁 v0.3）与 482MB 的「黄雷的伽克苏恩.exe」均为加密/打包，未解；抽日文原版，标生肉。注意：本作 .gsc 文本表里没有 ^gNNN 前缀，说话人标记在代码段，故全部按旁白输出。散装 scr/*.gsc 与 scr.xfl 是同名不同内容（前者是逻辑脚本），两者合并后才是全量。",
+      "obstacle": ""
+    },
+    {
+      "root": "042-Cannonball",
+      "status": "ok",
+      "source": "cannonball.r514783（EVB 容器，[r514783]CannonBall_chs_1.0 汉化在包内）内 437 个 .gsc 文本表",
+      "codec": "gbk",
+      "records": 33690,
+      "chars": 616441,
+      "chinese": true,
+      "notes": "中文熟肉。EVB 里的 .gsc 文本表是 GBK；补丁保留了若干 Shift-JIS 旧行（解出来是「傫偱偄傑偡」这类），已按「汉字>=2 且 含中文虚词 且 不以裸 [ 开头」剔除。散装 scr/*.gsc 是日文原版，与补丁同源但目标语言不同，按任务要求只出中文这一本，未混排。",
+      "obstacle": ""
+    },
+    {
+      "root": "043-Forest",
+      "status": "ok",
+      "source": "scr.xfl 内 .gsc 文本表（65/103 条含正文）",
+      "codec": "cp932",
+      "records": 11942,
+      "chars": 378333,
+      "chinese": false,
+      "notes": "汉化补丁 forest_chs.exe(60MB)/forest_chn_pv_210226_1.exe 为加密封包，未解；抽日文原版，标生肉。已跳过 09xx 号效果/UI 测试脚本（「更新ルーチン…参考用スクリプト」「文字数表示チェック」）。.docx/.pdf 是 wiki 攻略，未当正文。",
+      "obstacle": ""
+    }
+  ],
+  "format_notes": "1) .xfl 明文头：u32 magic=0x0001424C('LB\\x01\\x00') + u32 index_bytes + u32 n_files；索引 = n 条 40 字节记录(char name[32] + u32 offset + u32 size)，offset 相对 payload 基址 = 12+index_bytes，payload 按索引顺序紧密排列。注意 f4 是索引字节数(=40*n)不是文件数，看错会把 payload 基址算错 16 倍。\n2) .gsc 不是文本文件，是字节码容器，字符串表内联为 NUL 分隔块。文本块判定：cp932/GBK 能整块解码 + 汉字假名>=2 + 半角片假名占比<40%。文本区前面通常有一串 u32 偏移链('39 00 00 00 87 00 00 00 ...')，必须按「最大连续文本簇」定位，直接取所有可解码块会把代码段的假文本一并收进来。\n3) 编码判别不能靠「哪边 score 高」：GBK 能把日文假名解码成汉字块且不报错，所以要用「日文专属字符(假名+、。「」)出现次数」来判 cp932；中文侧再补一条「含中文虚词(的了是我你…)，Shift-JIS 残行一个都没有」。\n4) EVB 容器(cannonball.r514783)：b'EVB\\x00' 头 + 记录表，记录形如 u16 UTF-16LE 名 + '\\x02\\x00\\x00' + u32 size。payload 基址不存绝对偏移，用「前几个 .gsc 载荷开头 u32 约等于自身 size」打分定位；记录表里混有 'scr'/'grpo' 这类目录项，其记录比常规记录短 47 字节，会把基址算偏，必须回溯搜索窗口。\n5) 汉化补丁形态：039/040 的 *_cn.xfl 是「首 4 字节 == 文件长度、无 LB 魔数、整个文件 256 值均匀、无 zlib/deflate 流、无重复 XOR 周期」的加密容器；040 的 482MB 汉化 exe 内嵌数据同样无明文。042 是唯一在 EVB 里带明文的补丁，所以中文只能出这一本。\n6) 说话人：^gNNN 是角色槽位编号，角色名表不在 scr.xfl 里（未找到 cast 表），故用「角色NNN」占位；^g999 是旁白。040 的文本表不带任何 ^g 前缀。\n7) 小心重复：039 的 scr.xfl 里 408 条索引中有大量空槽(名字为空)，只取名字非空且 offset+size 越界的丢弃；最终 371 条含正文。",
+  "blocked": "039/040/043 的中文版均封在加密容器里（*_cn.xfl 与 *_chs.exe），本轮未解出，三部按日文原版交付并标生肉。042 有明文中文补丁，已出熟肉。"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "cpk",
+  "engine": "CRI CPK (CpkArchive, CRI LL3.24.00) — MAGES ROBOTICS;NOTES ELITE",
+  "titles": [
+    {
+      "root": "036-Robotics;Notes",
+      "status": "failed",
+      "source": "ROBOTICS;NOTES ELITE/script.cpk (1344024 B) + s00.cpk (2861592 B) + s01.cpk (2273816 B): 308 entries each",
+      "codec": "n/a — container fully decoded, text layer is MAGES SC3/MES charset codes (undecoded)",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "CPK 容器本轮已 100% 打通（上一轮卡在 TOC 密钥）：本节 format_notes 的格式全部经字节验证，20 个 CPK 全部能列目录+解 CRILAYLA。也就是说 '等密钥' 这一项已经完成。剩下的阻塞不在容器：.scx/.msb 解压后没有任何明文文本编码（见 obstacle），正文是 MAGES 的 u16BE 字符码，需要字形表才能还原（与 022-Chaos;Child 同一个坎）。汉化补丁为空壳：补丁目录 6 个 CPK 与本体逐字节相同。",
+      "obstacle": "字节级证据：(1) 汉化补丁 6 个 CPK 与本体 0 字节差异（s00.cpk / system.cpk / bg.cpk / movie.cpk / manual.cpk 全部 same=True，patched_len == base_len == 2861592 / 95635888 …），补丁本体只有 docx+epub 两个附加物，不含任何剧本文件。(2) script.cpk 解包后最小样本 _ANIME.scx 852 B -> CRILAYLA 解压 1564 B，头 'SC3\\0' + u32 0x618 + 0x618 + 0xc4 + 0xc4 + 0xd3 + 0xd3 …；ROBOTICS 的 308 条全部能解。(3) 对解压后的全部样本做编码穷举：RN05_05A.scx (53280 B) 用 utf-8 解码 cjk=0 / kana=0；cp932 cjk=221 / kana=6（全是 '掩後健孤' 这类随机汉字，无假名句）；utf-16le cjk=3281 但正则 [\\x00-\\xff][\\x30-\\x9f] 连续 4 字以上的真句为 0 条；gbk 同样只是把二进制解成随机汉字。(4) _TWIPO_00.msb (309041 B，游戏内社交信息流，必然有大段文本) 字节直方图：0x80 占 54013/309041 = 17.5%，0x82(平假名首字节) 仅 3.5%，假名连续 4 字以上 0 处；cp932 最长连续 CJK 只有 4 字且无语法。=> .scx/.msb 内是 SC3/MES 的 u16 字符码，不是任何明文编码。(5) 字形表线索：system.cpk 只有 39 个条目（36 个 PNG + FONT_.bin 100880 B + FONT2_.bin 100880 B + WAVTABLE.dat），FONT_.bin 头 'FNTB' + u32 0x106b(4203 字形?)，配 FONT_jp.png(3951674 B) 位图图集 —— 字符码 -> 字形的映射需要 OCR 图集或反汇编 Game.exe(3602432 B)，本轮时间不够。"
+    },
+    {
+      "root": "026-Hapymaher",
+      "status": "ok",
+      "source": "ハピメア/mai/sc/*.ps3 (151 loose CP932 scripts, 41688797 B) — 日文块",
+      "codec": "cp932",
+      "records": 42370,
+      "chars": 1200759,
+      "chinese": false,
+      "notes": "生肉（日文）。ps3 的文本堆里日文块与汉化中文块**交错存放在同一堆**：日文块是原文 CP932（假名占比 64%），中文块是汉化补丁把简体中文塞进 CP932 字库的有损替换。中文块错字率实测 15-25%（例：「肯定樟束以后也会平安无事霞。」= 肯定**结**束…平安无事**吧**；「既然陳郊鎮不如…」= 既然**这**家伙…；「就好像用光資池的玩具一郊鈷晃着身体」= 用光**电**池…一**样摇**晃），达不到『通顺中文』，故按用户规则只收干净日文块并标生肉；中文块 40595 条已单独丢弃（可复现：extract_hapymaher.is_chinese_only）。人名标注覆盖 37 人（台词后随的短日文串回填）。",
+      "obstacle": ""
+    }
+  ],
+  "format_notes": "1) 段头统一 16 字节：char[4] magic('CPK '/'TOC '/'ITOC'/'ETOC') + u32 flags + u64 chunk_size(BE)，chunk 紧随其后。flags=0x000000FF 明文，0x00000000 加密。2) 'CPK ' 段本身是一个 UTF 表（1 行），列里有 TocOffset/ContentOffset/ItocOffset/EtocOffset/Align/Files/ContentSize…；真正的文件表在 TocOffset 处的 'TOC ' 段。3) TOC 的 XOR 密钥就是 CRI 经典 LCG，不是静态密钥：key=0x655F；每字节 out ^= key&0xFF; key=(key*0x4115)&0xFFFFFFFF。只有低字节有效，天然 64 周期，所以看起来像 64 字节重复密钥：5f cb a7 b3 af 5b 77 cb ff eb 47 d3 4f 7b 17 e3 9f 0b e7 fb …。判据：解出来必须以 '@UTF' 开头。4) UTF 表全部 **大端**：'@UTF' + u32 len + i32 rows_off(相对 chunk+8) + i32 strs_off(+8) + i32 data_off(+8) + i32 name_off + u16 ncols + u16 rowlen + u32 nrows；列描述符 5 字节 = u8 flags + i32 name_off(相对 chunk)，flags==0 时写入器多写了 4 字节，必须 skip(3) 再取第 5 字节当 flags（本例 8 列里第 2、第 8 列都是这个坑）。flags&0xF0 = 存储类（0x00/0x10/0x30 = 该列在行内不占字节），flags&0x0F = 类型（0 u8 1 s8 2 u16 3 s16 4 u32 5 s32 6 u64 7 s64 8 f32 0xA string 0xB data）。5) 文件表 8 列：DirName 0x3a(常量,不占字节) / FileName 0x5a(string) / FileSize 0x54(u32) / ExtractSize 0x54 / FileOffset 0x56(u64,绝对偏移) / ID 0x54 / UserString 0x3a(常量) / CRC 0x54；row_length=0x1C 正好等于 FileName4+FileSize4+ExtractSize4+FileOffset8+ID4+CRC4=28。6) CRILAYLA 载荷：'CRILAYLA' + u32 unpacked + u32 packed（**小端**）+ packed 流 + 前缀；解压前把 packed 流整体反转，MSB-first 位流，literal=0 位 + 8 位字节，否则 13 位 +3 偏移 + (2,3,5,8) 位阶梯计数，解完把 unpacked 部分再反转，前缀原样贴回开头。_ANIME.scx 852->1564 验证通过。7) 'MES'(.msb) / 'SC3'(.scx) 是 MAGES 的编译脚本，正文为 u16BE 字符码；s00/s01 同名文件 s01 恒为 s00 的 2.2 倍体积（s01 带语音/表情字段）。8) Hapymaher `.ps3`（CMVS/CPZ5，magic 'PS2A0'）：头部 0x18 字节后是字节码（满布 0x01-0x0F 操作码），**文本堆在文件尾部**——CP932 NUL 结尾串、每条按 4 字节对齐补 NUL、正好到 EOF；堆内同时有资源名（main.ps3 / select_chip.pb3 / xxxx.ogg）要跳过。人名是**跟在台词后面**的短日文串（<=10 字、无标点、无空格），回填给此前最近一条还没名字的台词，命中率 52%。取堆起点的高效办法：整文件扫一遍取最后一个 C0 控制字节（0x00/0x09 除外）的位置，从那里往后走到第一个合法 CP932 串即是堆起点（O(n)，别用逐 4 字节候选试解，那个是 O(n^2)，40 万次解析会跑挂）。9) 026 的汉化 rar 与本体对比：mai/sc 151 个 ps3、mai/pic 111 个、word.mai、mai.dll、cmvs32.exe、cmvs64.exe、cmvsConfig*、mog2x*、cmvs.cfg、info.txt **全部 MD5 相同**，只有多出来的 cmvs32_cn.exe（318464 B，== 根目录 汉化启动.exe）不同，且该 exe 内没有任何中文串（只有 MSVC 的 0xCC 填充）——也就是说这个『汉化补丁』对剧本是空操作，中文只以有损形式混在 ps3 堆里。"
+}

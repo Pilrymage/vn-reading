@@ -1,0 +1,520 @@
+{
+ "book": "054-Killer Queen-tree",
+ "source": "F:\\Galgame\\_extract\\054-Killer Queen\\Secret Game -KILLER QUEEN-\\nscript.dat",
+ "parts": [
+  {
+   "part": "第1部　咲实编（エピソード１）",
+   "sections": [
+    {
+     "section": "第1日目　（脚本 KQA0101–KQA0109）",
+     "labels": [
+      "KQA0101",
+      "KQA0102",
+      "KQA0103",
+      "KQA0104",
+      "KQA0105",
+      "KQA0106",
+      "KQA0107",
+      "KQA0108",
+      "KQA0109"
+     ],
+     "records": 2909,
+     "chars": 51831,
+     "top_speakers": [
+      [
+       "总一",
+       345
+      ],
+      [
+       "咲实",
+       210
+      ],
+      [
+       "文香",
+       132
+      ]
+     ]
+    },
+    {
+     "section": "第2日目　（脚本 KQA0201–KQA0207）",
+     "labels": [
+      "KQA0201",
+      "KQA0202",
+      "KQA0203",
+      "KQA0204",
+      "KQA0205",
+      "KQA0206",
+      "KQA0207"
+     ],
+     "records": 1447,
+     "chars": 25082,
+     "top_speakers": [
+      [
+       "总一",
+       246
+      ],
+      [
+       "咲实",
+       186
+      ],
+      [
+       "文香",
+       42
+      ]
+     ]
+    },
+    {
+     "section": "第3日目　（脚本 KQA0301–KQA0309）",
+     "labels": [
+      "KQA0301",
+      "KQA0302",
+      "KQA0303",
+      "KQA0304",
+      "KQA0305",
+      "KQA0306",
+      "KQA0307",
+      "KQA0308",
+      "KQA0309"
+     ],
+     "records": 1422,
+     "chars": 25529,
+     "top_speakers": [
+      [
+       "总一",
+       146
+      ],
+      [
+       "咲实",
+       129
+      ],
+      [
+       "文香",
+       74
+      ]
+     ]
+    },
+    {
+     "section": "第4日目　（脚本 KQA0401–KQA0405，含回想 memo1/memo2、エピローグ）",
+     "labels": [
+      "KQA0401",
+      "KQA0402",
+      "KQA0403",
+      "KQA0404",
+      "memo1",
+      "memo2"
+     ],
+     "records": 1317,
+     "chars": 23756,
+     "top_speakers": [
+      [
+       "咲实",
+       191
+      ],
+      [
+       "总一",
+       155
+      ],
+      [
+       "渚",
+       30
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "part": "第2部　丽佳编（エピソード２）",
+   "sections": [
+    {
+     "section": "第1日目　（脚本 KQB0101–KQB0112）",
+     "labels": [
+      "KQB0101",
+      "KQB0102",
+      "KQB0103",
+      "KQB0104",
+      "KQB0105",
+      "KQB0106",
+      "KQB0107",
+      "KQB0108",
+      "KQB0109",
+      "KQB0110",
+      "KQB0111",
+      "KQB0112"
+     ],
+     "records": 2807,
+     "chars": 49717,
+     "top_speakers": [
+      [
+       "总一",
+       387
+      ],
+      [
+       "乡田",
+       173
+      ],
+      [
+       "丽佳",
+       172
+      ]
+     ]
+    },
+    {
+     "section": "第2日目　（脚本 KQB0201–KQB0208）",
+     "labels": [
+      "KQB0201",
+      "KQB0202",
+      "KQB0203",
+      "KQB0204",
+      "KQB0205",
+      "KQB0206",
+      "KQB0207",
+      "KQB0208"
+     ],
+     "records": 1815,
+     "chars": 32686,
+     "top_speakers": [
+      [
+       "丽佳",
+       227
+      ],
+      [
+       "总一",
+       221
+      ],
+      [
+       "叶月",
+       60
+      ]
+     ]
+    },
+    {
+     "section": "第3日目　（脚本 KQB0301–KQB0311，含回想 memo3/memo4、エピローグ）",
+     "labels": [
+      "KQB0301",
+      "KQB0302",
+      "KQB0303",
+      "KQB0304",
+      "KQB0305",
+      "KQB0306",
+      "KQB0307",
+      "KQB0308",
+      "KQB0309",
+      "memo3",
+      "KQB0310",
+      "memo4"
+     ],
+     "records": 3035,
+     "chars": 55767,
+     "top_speakers": [
+      [
+       "丽佳",
+       518
+      ],
+      [
+       "总一",
+       418
+      ],
+      [
+       "叶月",
+       67
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "part": "第3部　渚编（エピソード３−１）",
+   "sections": [
+    {
+     "section": "第1日目　（脚本 KQC0101–KQC0114）",
+     "labels": [
+      "KQC0101",
+      "KQC0102",
+      "KQC0103",
+      "KQC0104",
+      "KQC0105",
+      "KQC0106",
+      "KQC0107",
+      "KQC0108",
+      "KQC0109",
+      "KQC0110",
+      "KQC0111",
+      "KQC0112",
+      "KQC0113",
+      "KQC0114"
+     ],
+     "records": 2781,
+     "chars": 56920,
+     "top_speakers": [
+      [
+       "总一",
+       297
+      ],
+      [
+       "渚",
+       228
+      ],
+      [
+       "卡琳",
+       81
+      ]
+     ]
+    },
+    {
+     "section": "第2日目　（脚本 KQC0201–KQC0209）",
+     "labels": [
+      "KQC0201",
+      "KQC0202",
+      "KQC0203",
+      "KQC1",
+      "KQC0204",
+      "KQC0205",
+      "KQC0206",
+      "KQC0207",
+      "KQC0208",
+      "KQC0209"
+     ],
+     "records": 2158,
+     "chars": 45736,
+     "top_speakers": [
+      [
+       "总一",
+       297
+      ],
+      [
+       "卡琳",
+       188
+      ],
+      [
+       "渚",
+       149
+      ]
+     ]
+    },
+    {
+     "section": "第3日目　（脚本 KQC0301–KQC0308，含回想 memo5/memo6、エピローグ）",
+     "labels": [
+      "KQC0301",
+      "KQC0302",
+      "KQC0303",
+      "KQC0304",
+      "KQC0305",
+      "memo5",
+      "KQC0306",
+      "KQC0307",
+      "memo6"
+     ],
+     "records": 2993,
+     "chars": 61463,
+     "top_speakers": [
+      [
+       "渚",
+       432
+      ],
+      [
+       "总一",
+       405
+      ],
+      [
+       "卡琳",
+       97
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "part": "第4部　卡琳编（エピソード３−２ · 渚编分歧的另一支）",
+   "sections": [
+    {
+     "section": "第2日目　（脚本 KQC2 · 卡琳0201–卡琳0203）",
+     "labels": [
+      "KQC2"
+     ],
+     "records": 1108,
+     "chars": 25535,
+     "top_speakers": [
+      [
+       "总一",
+       213
+      ],
+      [
+       "卡琳",
+       138
+      ],
+      [
+       "高山",
+       92
+      ]
+     ]
+    },
+    {
+     "section": "第3日目　（脚本 KQC2 · 卡琳0301–卡琳0307，含回想 memo7/memo8、エピローグ）",
+     "labels": [
+      "KQC2",
+      "memo7",
+      "memo8"
+     ],
+     "records": 2724,
+     "chars": 60623,
+     "top_speakers": [
+      [
+       "总一",
+       400
+      ],
+      [
+       "卡琳",
+       377
+      ],
+      [
+       "渚",
+       157
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "part": "第5部　まとめ编（エピソード４）",
+   "sections": [
+    {
+     "section": "第1日目　（脚本 KQD0101–KQD0113）",
+     "labels": [
+      "KQD0101",
+      "KQD0102",
+      "KQD0103",
+      "KQD0104",
+      "KQD0105",
+      "KQD0106",
+      "KQD0107",
+      "KQD0108",
+      "KQD0109",
+      "KQD0110",
+      "KQD0111",
+      "KQD0112",
+      "KQD0113"
+     ],
+     "records": 3329,
+     "chars": 67791,
+     "top_speakers": [
+      [
+       "总一",
+       468
+      ],
+      [
+       "优希",
+       290
+      ],
+      [
+       "咲实",
+       211
+      ]
+     ]
+    },
+    {
+     "section": "第2日目　（脚本 KQD0201–KQD0212）",
+     "labels": [
+      "KQD0201",
+      "KQD0202",
+      "KQD0203",
+      "KQD0204",
+      "KQD0205",
+      "KQD0206",
+      "KQD0207",
+      "KQD0208",
+      "KQD0209",
+      "KQD0210",
+      "KQD0211",
+      "KQD0212"
+     ],
+     "records": 3044,
+     "chars": 61648,
+     "top_speakers": [
+      [
+       "总一",
+       340
+      ],
+      [
+       "咲实",
+       161
+      ],
+      [
+       "优希",
+       140
+      ]
+     ]
+    },
+    {
+     "section": "第3日目　（脚本 KQD0301–KQD0311，含回想 memo9/memo10、エピローグＢ＝ハッピーエンド）",
+     "labels": [
+      "KQD0301",
+      "KQD0302",
+      "KQD0303",
+      "KQD0304",
+      "KQD0305",
+      "KQD0306",
+      "KQD0307",
+      "memo9",
+      "KQD0308",
+      "KQD0309",
+      "memo10"
+     ],
+     "records": 4063,
+     "chars": 84756,
+     "top_speakers": [
+      [
+       "总一",
+       384
+      ],
+      [
+       "咲实",
+       265
+      ],
+      [
+       "文香",
+       260
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "part": "附录　おまけ与引擎残留",
+   "sections": [
+    {
+     "section": "引擎残留文本（脚本 *title2，立ち位置／画像／エフェクト说明）",
+     "labels": [
+      "title2"
+     ],
+     "records": 6,
+     "chars": 113
+    },
+    {
+     "section": "おまけ剧本（脚本 OMAKE）",
+     "labels": [
+      "OMAKE"
+     ],
+     "records": 278,
+     "chars": 6047
+    },
+    {
+     "section": "ＮＧボイス（脚本 NGVOICE，其他路线的台词去粗）",
+     "labels": [
+      "NGVOICE"
+     ],
+     "records": 106,
+     "chars": 3817
+    }
+   ]
+  }
+ ],
+ "total": {
+  "parts": 6,
+  "records": 37342,
+  "chars": 738817
+ },
+ "flat": {
+  "records": 37342,
+  "chars": 738817
+ }
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "book": "029-Totono",
+  "file": "F:\\Galgame\\_extract\\029-Totono\\nss.npa",
+  "label": "npa .nss 条目",
+  "count": 676,
+  "detail": "entries=676 files=676 total=676 enc=1 comp=1"
+ },
+ {
+  "book": "058-Demonbane",
+  "file": "F:\\Galgame\\_extract\\058-Demonbane\\nss.npa",
+  "label": "npa .nss 条目",
+  "count": 581,
+  "detail": "entries=581 files=581 total=581 enc=0 comp=0"
+ },
+ {
+  "book": "021-Chaos;Head",
+  "file": "F:\\Galgame\\_extract\\021-Chaos;Head\\game\\script",
+  "label": "散装 .rpyc 场景",
+  "count": 322,
+  "detail": "first=['sce_000.rpyc', 'sce_001.rpyc', 'sce_002.rpyc'] bytes=13201507"
+ },
+ {
+  "book": "048-Myth",
+  "file": "F:\\Galgame\\_extract\\048-Myth\\MYTH\\game\\scenario.rpa",
+  "label": "rpa .rpyc 条目",
+  "count": 485,
+  "detail": "files=485 script=485 sample=['01statements.rpyc', 'build.rpyc', 'defines/achievements.rpyc']"
+ },
+ {
+  "book": "075-Fatal Twelve",
+  "file": "F:\\Galgame\\_extract\\075-Fatal Twelve\\Fatal Twelve\\game\\scenario.rpa",
+  "label": "rpa .rpyc 条目",
+  "count": 29,
+  "detail": "files=29 script=29 sample=['scenario/001.rpyc', 'scenario/002.rpyc', 'scenario/003.rpyc']"
+ },
+ {
+  "book": "039-Sekien no Inganock",
+  "file": "F:\\Galgame\\_extract\\039-Sekien no Inganock\\scr.xfl",
+  "label": "xfl .gsc 成员",
+  "count": 408,
+  "detail": "members=408 gsc=408"
+ },
+ {
+  "book": "040-Ourai no Gahkthun",
+  "file": "F:\\Galgame\\_extract\\040-Ourai no Gahkthun\\黄雷的伽克苏恩\\scr.xfl",
+  "label": "xfl .gsc 成员",
+  "count": 129,
+  "detail": "members=129 gsc=129"
+ },
+ {
+  "book": "043-Forest",
+  "file": "F:\\Galgame\\_extract\\043-Forest\\scr.xfl",
+  "label": "xfl .gsc 成员",
+  "count": 103,
+  "detail": "members=103 gsc=103"
+ },
+ {
+  "book": "042-Cannonball",
+  "file": "F:\\Galgame\\_extract\\042-Cannonball\\scr",
+  "label": "散装 .gsc 脚本",
+  "count": 626,
+  "detail": "first=['0000.gsc', '0001.gsc', '0002.gsc'] bytes=4124642"
+ },
+ {
+  "book": "044-IO",
+  "file": "F:\\Galgame\\_extract\\044-IO\\Ｉ／Ｏ‐revisionⅡ\\Rio.arc",
+  "label": "wsc 条目",
+  "count": 287,
+  "detail": "ver=1 count=287"
+ },
+ {
+  "book": "106-Yume Miru Kusuri",
+  "file": "F:\\Galgame\\_extract\\106-Yume Miru Kusuri\\梦见之药\\rio.arc",
+  "label": "wsc 条目",
+  "count": 164,
+  "detail": "ver=1 count=164"
+ },
+ {
+  "book": "087-Angel Beats! First Beat",
+  "file": "F:\\Galgame\\_extract\\087-Angel Beats! First Beat\\Angel Beats! -1st beat- v1.03\\Scene.chs",
+  "label": "Scene.pck 场景",
+  "count": 183,
+  "detail": "header=PackHeader(raw=[92, 92, 759, 6164, 759, 12236, 759, 34104, 274, 36296, 274, 38488, 274, 47142, 183, 48606, 183, 52416, 1"
+ }
+]

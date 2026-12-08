@@ -1,0 +1,4501 @@
+[
+ {
+  "idx": 513,
+  "blen": 43635,
+  "runs": 266,
+  "run_chars": 5583,
+  "missed_runs": 266,
+  "missed_chars": 5583,
+  "missed_sample": [
+   ",朱鷺戸さん",
+   ",BS_DTA0513",
+   "５月１３日",
+   "【声】「きょーすけが帰ってきたぞーっ！」#"
+  ]
+ },
+ {
+  "idx": 514,
+  "blen": 186873,
+  "runs": 1017,
+  "run_chars": 18391,
+  "missed_runs": 1013,
+  "missed_chars": 18375,
+  "missed_sample": [
+   ",BS_DTA0514",
+   "５月１４日",
+   "翌朝は当然のように寝不足だ。#",
+   "だが当事者の真人は違うようで、すでに起きて、窓越しの小さな庭で筋トレをしていた。"
+  ]
+ },
+ {
+  "idx": 515,
+  "blen": 244218,
+  "runs": 1370,
+  "run_chars": 24855,
+  "missed_runs": 1368,
+  "missed_chars": 24831,
+  "missed_sample": [
+   ",BS_DTA0515",
+   "５月１５日",
+   "【恭介】「うぃす」#",
+   ",CGMS10A"
+  ]
+ },
+ {
+  "idx": 516,
+  "blen": 514868,
+  "runs": 3229,
+  "run_chars": 60341,
+  "missed_runs": 3214,
+  "missed_chars": 60258,
+  "missed_sample": [
+   ",BS_DTA0516",
+   "５月１６日",
+   "【恭介】「うぃす」#",
+   "【謙吾】「おはよう」#"
+  ]
+ },
+ {
+  "idx": 517,
+  "blen": 434023,
+  "runs": 2395,
+  "run_chars": 44736,
+  "missed_runs": 2390,
+  "missed_chars": 44716,
+  "missed_sample": [
+   ",BS_DTA0517",
+   "５月１７日",
+   "目覚める。#",
+   "【理樹】「ふあぁぁぁ…」#"
+  ]
+ },
+ {
+  "idx": 518,
+  "blen": 580771,
+  "runs": 3340,
+  "run_chars": 61463,
+  "missed_runs": 3161,
+  "missed_chars": 59527,
+  "missed_sample": [
+   ",BS_DTA0518",
+   "５月１８日",
+   "目覚める。#",
+   "【理樹】「ふあぁぁぁ…」#"
+  ]
+ },
+ {
+  "idx": 519,
+  "blen": 533869,
+  "runs": 3096,
+  "run_chars": 55358,
+  "missed_runs": 3094,
+  "missed_chars": 55350,
+  "missed_sample": [
+   ",BS_DTA0519",
+   "５月１９日",
+   "遠くですずめが鳴いている…。#",
+   "うう…眠い…。#"
+  ]
+ },
+ {
+  "idx": 520,
+  "blen": 253567,
+  "runs": 1220,
+  "run_chars": 22788,
+  "missed_runs": 1163,
+  "missed_chars": 21992,
+  "missed_sample": [
+   ",BS_DTA0520",
+   "５月２０日",
+   "夜が明けた。#",
+   "ふわ…。#"
+  ]
+ },
+ {
+  "idx": 521,
+  "blen": 773573,
+  "runs": 4356,
+  "run_chars": 82259,
+  "missed_runs": 4339,
+  "missed_chars": 82130,
+  "missed_sample": [
+   ",BS_DTA0521",
+   "５月２１日",
+   "夜が明けた。#",
+   "なんて勉強熱心なんだ、僕は…。#"
+  ]
+ },
+ {
+  "idx": 522,
+  "blen": 637513,
+  "runs": 3600,
+  "run_chars": 66646,
+  "missed_runs": 3591,
+  "missed_chars": 66599,
+  "missed_sample": [
+   ",BS_DTA0522",
+   "５月２２日",
+   "夜が明けた。#",
+   "夕べは地下探索がなかった分、疲れも少なかった。#"
+  ]
+ },
+ {
+  "idx": 523,
+  "blen": 772358,
+  "runs": 4062,
+  "run_chars": 71260,
+  "missed_runs": 4041,
+  "missed_chars": 71091,
+  "missed_sample": [
+   ",BS_DTA0523",
+   "５月２３日",
+   "夜が明けた。#",
+   "ずっと沙耶さんのことを考えていた気がする…。#"
+  ]
+ },
+ {
+  "idx": 524,
+  "blen": 596685,
+  "runs": 2876,
+  "run_chars": 51036,
+  "missed_runs": 2858,
+  "missed_chars": 50736,
+  "missed_sample": [
+   ",BS_DTA0524",
+   "５月２４日",
+   "【恭介】「さて、試合は明後日だ。練習も今日が一番辛いだろう。よく食っておけよ」#",
+   "【真人】「あのよ…」#"
+  ]
+ },
+ {
+  "idx": 525,
+  "blen": 172399,
+  "runs": 891,
+  "run_chars": 17063,
+  "missed_runs": 873,
+  "missed_chars": 16874,
+  "missed_sample": [
+   ",BS_DTA0525",
+   "５月２５日",
+   ",CGKS12A",
+   "【恭介】「ついに、決戦は明日に迫った」#"
+  ]
+ },
+ {
+  "idx": 526,
+  "blen": 113079,
+  "runs": 613,
+  "run_chars": 10263,
+  "missed_runs": 613,
+  "missed_chars": 10263,
+  "missed_sample": [
+   ",BS_DTA0526",
+   "５月２６日",
+   "目覚める。#",
+   "【理樹】「………」#"
+  ]
+ },
+ {
+  "idx": 527,
+  "blen": 229030,
+  "runs": 1305,
+  "run_chars": 22933,
+  "missed_runs": 1303,
+  "missed_chars": 22872,
+  "missed_sample": [
+   ",BS_DTA0527",
+   "５月２７日",
+   ",BG001N2",
+   "陽も昇る前の明け方。#"
+  ]
+ },
+ {
+  "idx": 528,
+  "blen": 71748,
+  "runs": 385,
+  "run_chars": 6263,
+  "missed_runs": 385,
+  "missed_chars": 6263,
+  "missed_sample": [
+   ",BS_DTA0528",
+   "５月２８日",
+   "目が覚める。#",
+   "【理樹】「ふあぁぁぁ…」#"
+  ]
+ },
+ {
+  "idx": 1000,
+  "blen": 320178,
+  "runs": 1767,
+  "run_chars": 33336,
+  "missed_runs": 1766,
+  "missed_chars": 33330,
+  "missed_sample": [
+   "よし、今日は屋上に行くことにしよう。#",
+   "僕は購買で昼食を買うと、屋上へ向かった。#",
+   "ガラクタの構成する空間を抜け、外に出る。#",
+   "【理樹】「…小毬さん」#"
+  ]
+ },
+ {
+  "idx": 1001,
+  "blen": 229387,
+  "runs": 1328,
+  "run_chars": 26312,
+  "missed_runs": 1326,
+  "missed_chars": 26303,
+  "missed_sample": [
+   "いつものように、お昼は屋上で小毬さんと過ごす。#",
+   "そんな中。#",
+   ",CGKM31H",
+   "【小毬】「流れ星を見に行きましょう！」#"
+  ]
+ },
+ {
+  "idx": 1002,
+  "blen": 92623,
+  "runs": 617,
+  "run_chars": 10750,
+  "missed_runs": 617,
+  "missed_chars": 10750,
+  "missed_sample": [
+   "【小毬】「りきくんっ」#",
+   "…突然妙に気合の入った声で名前を呼ばれる。#",
+   "【理樹】「はいはい、なに？」#",
+   ",CGKM33H"
+  ]
+ },
+ {
+  "idx": 1003,
+  "blen": 212934,
+  "runs": 1575,
+  "run_chars": 27617,
+  "missed_runs": 1574,
+  "missed_chars": 27604,
+  "missed_sample": [
+   "寮の部屋から窓の外を見た。#",
+   "【理樹】「…今日は曇り、か」#",
+   "【理樹】「雨にならなきゃいいけど」#",
+   "【真人】「ああ、降水確率２０％だってよ」#"
+  ]
+ },
+ {
+  "idx": 1004,
+  "blen": 57428,
+  "runs": 471,
+  "run_chars": 8400,
+  "missed_runs": 470,
+  "missed_chars": 8360,
+  "missed_sample": [
+   "前に小毬さんと一緒に乗った列車に乗り、小毬さんと一緒に降りた駅で降りる。#",
+   "列車が通り過ぎていくと、途端に耳に大きくなる雨音。#",
+   "【理樹】（雨なんて、止めばいいのに…）#",
+   "灰色の空を見上げて、そう思う。#"
+  ]
+ },
+ {
+  "idx": 1200,
+  "blen": 326115,
+  "runs": 1944,
+  "run_chars": 37475,
+  "missed_runs": 1937,
+  "missed_chars": 37427,
+  "missed_sample": [
+   ",BS_DTA0529",
+   "５月２９日",
+   "昼休み。#",
+   "【理樹】「あれ…」#"
+  ]
+ },
+ {
+  "idx": 1201,
+  "blen": 337494,
+  "runs": 1975,
+  "run_chars": 37316,
+  "missed_runs": 1975,
+  "missed_chars": 37316,
+  "missed_sample": [
+   "僕らは、部屋に戻って来ていた。#",
+   "あのまま続けても、きっと言葉がわかる人なんて、出てこない。#",
+   "もしわかる人がいたとしても、その人はきっと、僕たちと同じ程度のことしか知らないだ",
+   "…これまでこの世界のことを知ってる人が、僕らの前に出てこないって事は…。#"
+  ]
+ },
+ {
+  "idx": 1202,
+  "blen": 271598,
+  "runs": 1697,
+  "run_chars": 30786,
+  "missed_runs": 1697,
+  "missed_chars": 30786,
+  "missed_sample": [
+   "部屋に戻ってきて、またテーブルを前に会議を開く。#",
+   "【佐々美】「…どうでもいいですけど、ちゃんとした家具はありませんの？」#",
+   "【理樹】「え、このテーブル？」#",
+   "【佐々美】「これはテーブルじゃありませんわ。ただのダンボールです」#"
+  ]
+ },
+ {
+  "idx": 1203,
+  "blen": 234142,
+  "runs": 1730,
+  "run_chars": 31485,
+  "missed_runs": 1729,
+  "missed_chars": 31471,
+  "missed_sample": [
+   "僕は黒猫姿の笹瀬川さんと、ふたりで、ここに来ていた。#",
+   "晴れの日には、日差しが暖かくて、風が気持ちいい場所。#",
+   "けれど、なにか、今の風は、どこか無機質で…。#",
+   ",CGSS23S"
+  ]
+ },
+ {
+  "idx": 2000,
+  "blen": 312077,
+  "runs": 2022,
+  "run_chars": 34044,
+  "missed_runs": 1864,
+  "missed_chars": 31621,
+  "missed_sample": [
+   "休み時間。#",
+   "鈴が神妙な顔つきでやってきた。#",
+   "僕ではなく、真人のほうを向く。#",
+   ",CGRN20H1"
+  ]
+ },
+ {
+  "idx": 2001,
+  "blen": 365094,
+  "runs": 2839,
+  "run_chars": 50964,
+  "missed_runs": 2619,
+  "missed_chars": 47661,
+  "missed_sample": [
+   "それから、二日ばかり過ごした後のことだった。#",
+   "【担任】「えー、棗」#",
+   "唐突に名前を呼ばれ、自分の席でぴょこんと体を跳ねさせた。#",
+   "【担任】「おまえはＨＲが終わったら、職員室まで一緒にこい。いいな」#"
+  ]
+ },
+ {
+  "idx": 2004,
+  "blen": 74700,
+  "runs": 511,
+  "run_chars": 7938,
+  "missed_runs": 510,
+  "missed_chars": 7926,
+  "missed_sample": [
+   ",BG001N1",
+   "【鈴】「で」#",
+   "【理樹】「うん？」#",
+   "【鈴】「どうやって深めていくんだ？」#"
+  ]
+ },
+ {
+  "idx": 2005,
+  "blen": 94498,
+  "runs": 952,
+  "run_chars": 21647,
+  "missed_runs": 764,
+  "missed_chars": 16476,
+  "missed_sample": [
+   "＜質問＞#",
+   "もし１対多数といった不利な状況におかれた場合に有効な必殺技を教えてください。#",
+   "＜回答＞#",
+   "この技は相手が多いほど有効で、かつ自分が丸腰でもその場から脱することができる、い"
+  ]
+ },
+ {
+  "idx": 2100,
+  "blen": 28006,
+  "runs": 78,
+  "run_chars": 1179,
+  "missed_runs": 78,
+  "missed_chars": 1179,
+  "missed_sample": [
+   ",CGMS18A",
+   "【真人】「お、今のカーブじゃねぇか！？」#",
+   "【恭介】「違う…猫の魂がこもっている…」#",
+   "【恭介】「だから、ニャーブだ」#"
+  ]
+ },
+ {
+  "idx": 2500,
+  "blen": 44532,
+  "runs": 210,
+  "run_chars": 2722,
+  "missed_runs": 204,
+  "missed_chars": 2624,
+  "missed_sample": [
+   "【理樹】「やっほー、真人、筋肉、筋肉～！」#",
+   "【真人】「お、なんだ、ノリノリじゃねぇか、理樹めっ」#",
+   ",CGMS11D2",
+   ",CGMS11D1"
+  ]
+ },
+ {
+  "idx": 2513,
+  "blen": 20047,
+  "runs": 144,
+  "run_chars": 2677,
+  "missed_runs": 144,
+  "missed_chars": 2677,
+  "missed_sample": [
+   ",BS_DTA0513",
+   "５月１３日",
+   "【声】「きょーすけが帰ってきたぞーっ！」#",
+   ",BG001N2"
+  ]
+ },
+ {
+  "idx": 2514,
+  "blen": 90922,
+  "runs": 663,
+  "run_chars": 12647,
+  "missed_runs": 663,
+  "missed_chars": 12647,
+  "missed_sample": [
+   ",BS_DTA0514",
+   "５月１４日",
+   "翌朝は当然のように寝不足だ。#",
+   "だが当事者の真人は違うようで、すでに起きて、窓越しの小さな庭で筋トレをしていた。"
+  ]
+ },
+ {
+  "idx": 2515,
+  "blen": 72380,
+  "runs": 470,
+  "run_chars": 8860,
+  "missed_runs": 470,
+  "missed_chars": 8860,
+  "missed_sample": [
+   ",BS_DTA0515",
+   "５月１５日",
+   ",CGRN10A",
+   "【鈴】「おーちゃんにも、理樹のこと話すからなー」#"
+  ]
+ },
+ {
+  "idx": 2516,
+  "blen": 36534,
+  "runs": 212,
+  "run_chars": 3955,
+  "missed_runs": 212,
+  "missed_chars": 3955,
+  "missed_sample": [
+   ",BS_DTA0516",
+   "５月１６日",
+   ",FGKY02A",
+   "電話でもよかったんだけど、面と向かって話したかった。#"
+  ]
+ },
+ {
+  "idx": 2517,
+  "blen": 21622,
+  "runs": 174,
+  "run_chars": 3073,
+  "missed_runs": 174,
+  "missed_chars": 3073,
+  "missed_sample": [
+   ",BS_DTA0517",
+   "５月１７日",
+   "また野球部の部室を訪れていた。#",
+   "バットを探すためだ。#"
+  ]
+ },
+ {
+  "idx": 2518,
+  "blen": 53021,
+  "runs": 405,
+  "run_chars": 6234,
+  "missed_runs": 405,
+  "missed_chars": 6234,
+  "missed_sample": [
+   ",BS_DTA0518",
+   "５月１８日",
+   "それでも、僕は鈴とキャッチボールを続けた。#",
+   "鈴のコントロールが定まってきた。#"
+  ]
+ },
+ {
+  "idx": 2520,
+  "blen": 196691,
+  "runs": 1452,
+  "run_chars": 25754,
+  "missed_runs": 1449,
+  "missed_chars": 25739,
+  "missed_sample": [
+   ",BS_DTA0521",
+   "５月２１日",
+   "女子寮前。#",
+   "そこには、制服姿の鈴が立つ。#"
+  ]
+ },
+ {
+  "idx": 2521,
+  "blen": 374700,
+  "runs": 2602,
+  "run_chars": 46474,
+  "missed_runs": 2597,
+  "missed_chars": 46407,
+  "missed_sample": [
+   ",BG001N1",
+   ",BS_DTA0522",
+   "５月２２日",
+   "【理樹】「で、真人を仲間にして、しばらくの間、リトルバスターズはその三人で行動し"
+  ]
+ },
+ {
+  "idx": 2522,
+  "blen": 183809,
+  "runs": 1355,
+  "run_chars": 22378,
+  "missed_runs": 1352,
+  "missed_chars": 22337,
+  "missed_sample": [
+   ",BS_DTA0526",
+   "５月２６日",
+   "謙吾は黙ったまま僕の後についてくる。#",
+   "隣には鈴。#"
+  ]
+ },
+ {
+  "idx": 2523,
+  "blen": 91170,
+  "runs": 677,
+  "run_chars": 9690,
+  "missed_runs": 671,
+  "missed_chars": 9645,
+  "missed_sample": [
+   "目覚めた。#",
+   "全身を襲う痛み。#",
+   "体を動かす。#",
+   "どこが上で下だかもわからない。#"
+  ]
+ },
+ {
+  "idx": 2600,
+  "blen": 111482,
+  "runs": 620,
+  "run_chars": 10853,
+  "missed_runs": 431,
+  "missed_chars": 7889,
+  "missed_sample": [
+   "小毬さんが自分の机でクドとふたり、お弁当を一生懸命食べていた。#",
+   "【小毬】「うあーん、食べ終わらない～」#",
+   "【クド】「私もです～」#",
+   "【理樹】「なぜ！？　意味がわからない！」#"
+  ]
+ },
+ {
+  "idx": 2601,
+  "blen": 97928,
+  "runs": 425,
+  "run_chars": 8124,
+  "missed_runs": 421,
+  "missed_chars": 8099,
+  "missed_sample": [
+   ",BG001N1",
+   "いつものように、僕の部屋にみんなが集まって話をしていた。#",
+   "僕はそれどころじゃなくて、恭介の作った資料から相手チームの力を分析しようと考え込",
+   "【恭介】「あのな」#"
+  ]
+ },
+ {
+  "idx": 2602,
+  "blen": 80635,
+  "runs": 452,
+  "run_chars": 7777,
+  "missed_runs": 452,
+  "missed_chars": 7777,
+  "missed_sample": [
+   "最後のゆめ",
+   "【鈴】「………」#",
+   "立っていた。#",
+   "どこだかわからない場所に立っている、ということだけわかった。#"
+  ]
+ },
+ {
+  "idx": 2603,
+  "blen": 261950,
+  "runs": 2072,
+  "run_chars": 31915,
+  "missed_runs": 2071,
+  "missed_chars": 31895,
+  "missed_sample": [
+   "Epilogue",
+   "声が聞こえる。#",
+   "【？】「…今日はくもりのちあめー…」#",
+   "単調なメロディ。#"
+  ]
+ },
+ {
+  "idx": 2700,
+  "blen": 1574,
+  "runs": 5,
+  "run_chars": 25,
+  "missed_runs": 5,
+  "missed_chars": 25,
+  "missed_sample": [
+   "NYEF_KS39",
+   "NYEF_KS40",
+   "NYEF_KS41",
+   "NYEF_KS42"
+  ]
+ },
+ {
+  "idx": 2800,
+  "blen": 132535,
+  "runs": 869,
+  "run_chars": 16347,
+  "missed_runs": 868,
+  "missed_chars": 16329,
+  "missed_sample": [
+   "【理樹】「あれ、元通りになってる…」#",
+   "黒板は修繕されていた。#",
+   "【％Ａ】「じゃ、今度はこいつでぶち破りましょ」#",
+   "そう言って、最終兵器のような銃を設置し始めた。#"
+  ]
+ },
+ {
+  "idx": 2801,
+  "blen": 79425,
+  "runs": 745,
+  "run_chars": 13228,
+  "missed_runs": 718,
+  "missed_chars": 12650,
+  "missed_sample": [
+   "裏庭へきてみた。朱鷺戸さんの姿はない。#",
+   "【理樹】「朱鷺戸さん？」#",
+   "呼びかけてみるも、反応なし。#",
+   "すっと背後に何かの気配…がばりと抱きつかれる！#"
+  ]
+ },
+ {
+  "idx": 2802,
+  "blen": 31613,
+  "runs": 156,
+  "run_chars": 3588,
+  "missed_runs": 156,
+  "missed_chars": 3588,
+  "missed_sample": [
+   "彼女は、布をかぶせた大きな『何か』を足下に置いていた。#",
+   "【理樹】「なに、それ」#",
+   "【％Ａ】「秘密兵器」#",
+   "【％Ａ】「運ぶの手伝ってくれる？」#"
+  ]
+ },
+ {
+  "idx": 2803,
+  "blen": 37790,
+  "runs": 222,
+  "run_chars": 4354,
+  "missed_runs": 222,
+  "missed_chars": 4354,
+  "missed_sample": [
+   "夕飯を食べている最中に、携帯が震えた。#",
+   "食べ終えた後に確かめてみると、朱鷺戸さんからだった。#",
+   "『一時間後に昇降口で　Ｔ』#",
+   "待ち合わせの時間と場所の指定だった。#"
+  ]
+ },
+ {
+  "idx": 2804,
+  "blen": 78170,
+  "runs": 491,
+  "run_chars": 9226,
+  "missed_runs": 488,
+  "missed_chars": 9213,
+  "missed_sample": [
+   "今日も食べかけたところでメールが届く。#",
+   "『一時間後に昇降口で　Ｔ』#",
+   "昨日と同じ内容だった。#",
+   "もう真っ暗だ。#"
+  ]
+ },
+ {
+  "idx": 2805,
+  "blen": 115222,
+  "runs": 686,
+  "run_chars": 13213,
+  "missed_runs": 685,
+  "missed_chars": 13206,
+  "missed_sample": [
+   "【朱鷺戸】「遅かったわね。待ったわよ」#",
+   "【理樹】「いやいや、朱鷺戸さんが早いんだよ。ほらまだ一時間経ってないし」#",
+   "多分、昨日遅刻した汚名を返上したかったのだろう…。#",
+   "【理樹】「足はもう大丈夫なの？」#"
+  ]
+ },
+ {
+  "idx": 2806,
+  "blen": 101193,
+  "runs": 560,
+  "run_chars": 11344,
+  "missed_runs": 558,
+  "missed_chars": 11320,
+  "missed_sample": [
+   "いつものようにメールをもらった後、待ち合わせ場所に向かう。#",
+   "朱鷺戸さんがひとりで待っていた。#",
+   "それがすごく孤独に映る。#",
+   "さっきまで、僕がみんなと一緒だったからだろうか。#"
+  ]
+ },
+ {
+  "idx": 2807,
+  "blen": 100065,
+  "runs": 546,
+  "run_chars": 11581,
+  "missed_runs": 537,
+  "missed_chars": 11496,
+  "missed_sample": [
+   ",BG001N1",
+   "夕飯を食べ終え、僕はいつものように朱鷺戸さんからの連絡を待っていた。#",
+   "メールはなかなか来なかった。#",
+   "心配になり、こちらから出してみるも、一向に返事はない。#"
+  ]
+ },
+ {
+  "idx": 2808,
+  "blen": 51255,
+  "runs": 340,
+  "run_chars": 5666,
+  "missed_runs": 339,
+  "missed_chars": 5662,
+  "missed_sample": [
+   "今日も僕たちは夜になって集まる。#",
+   "【沙耶】「………」#",
+   "昼間は元気そうだったのに、今は夕べのように心が重そうだ。#",
+   "彼女がまだ万全じゃないのなら、彼女のぶんまで頑張ろう。#"
+  ]
+ },
+ {
+  "idx": 2809,
+  "blen": 16132,
+  "runs": 60,
+  "run_chars": 1064,
+  "missed_runs": 60,
+  "missed_chars": 1064,
+  "missed_sample": [
+   "【％Ａ】「大丈夫ね」#",
+   "【％Ａ】「安全よ」#",
+   "【％Ａ】「なにもなし、っと」#",
+   "【％Ａ】「危険はなし、と」#"
+  ]
+ },
+ {
+  "idx": 2810,
+  "blen": 35650,
+  "runs": 195,
+  "run_chars": 3619,
+  "missed_runs": 195,
+  "missed_chars": 3619,
+  "missed_sample": [
+   "あたしは、夜の校舎、その廊下に居た。#",
+   "…今のはなんだ？#",
+   "宙にか、あるいは直接網膜にか、光る文字が映し出された。#",
+   "アルファベットだった。#"
+  ]
+ },
+ {
+  "idx": 2811,
+  "blen": 29813,
+  "runs": 163,
+  "run_chars": 3014,
+  "missed_runs": 162,
+  "missed_chars": 3008,
+  "missed_sample": [
+   "まずヒロインは、主人公と敵対していないといけない。#",
+   "これは、王道なのだろう。この作品に限ったことではない。#",
+   "よくあるパターンだ。#",
+   "ただヒロインはスパイなので、敵対の仕方は極端だ。#"
+  ]
+ },
+ {
+  "idx": 2812,
+  "blen": 65764,
+  "runs": 338,
+  "run_chars": 6065,
+  "missed_runs": 336,
+  "missed_chars": 6057,
+  "missed_sample": [
+   "今夜…一晩だけで、すべてを終わらせる。#",
+   "それは、理樹くんと過ごす学園生活のため。#",
+   "でも、もし…#",
+   "失敗したら…#"
+  ]
+ },
+ {
+  "idx": 2813,
+  "blen": 42416,
+  "runs": 253,
+  "run_chars": 4588,
+  "missed_runs": 250,
+  "missed_chars": 4576,
+  "missed_sample": [
+   "【沙耶】「探索モードに入るわ」#",
+   "あたしの時と同じく、梯子の位置はこの階の中心だったんだ。#",
+   "迷わず進もう。#",
+   "【沙耶】「分かれ道ね…ちょっと考えましょう」#"
+  ]
+ },
+ {
+  "idx": 2814,
+  "blen": 27252,
+  "runs": 165,
+  "run_chars": 2646,
+  "missed_runs": 160,
+  "missed_chars": 2614,
+  "missed_sample": [
+   "敵が配置されていただけか…。#",
+   "やっぱり同じ場所じゃないのね…。#",
+   "ひゅん、と風を切る音が聞こえた。#",
+   "直後には、あたしの上半身だけがスライドして宙に浮いていた。#"
+  ]
+ },
+ {
+  "idx": 2815,
+  "blen": 58493,
+  "runs": 285,
+  "run_chars": 4889,
+  "missed_runs": 282,
+  "missed_chars": 4877,
+  "missed_sample": [
+   "なんだ、今のは…。#",
+   "宙を飛んで回っていた…。#",
+   "闇の執行部とは、雑伎団だったのか？#",
+   "…違うな。#"
+  ]
+ },
+ {
+  "idx": 2816,
+  "blen": 69921,
+  "runs": 383,
+  "run_chars": 6485,
+  "missed_runs": 380,
+  "missed_chars": 6471,
+  "missed_sample": [
+   "人間離れしすぎていて、不気味だ…。#",
+   "もともと影なんだから、人間ではないのだけど…。#",
+   "人の形なんだから、せめて、人らしく動かしてよ…。#",
+   "スタート地点からして違う！？#"
+  ]
+ },
+ {
+  "idx": 2817,
+  "blen": 66512,
+  "runs": 287,
+  "run_chars": 4985,
+  "missed_runs": 287,
+  "missed_chars": 4985,
+  "missed_sample": [
+   "だから、せめて人っぽく動かしさないよ！#",
+   "今のは魚か、ああ！？#",
+   "もう動けばなんでもいいのかしら…。#",
+   "それもそうだけど、このフロア…。#"
+  ]
+ },
+ {
+  "idx": 2818,
+  "blen": 89415,
+  "runs": 455,
+  "run_chars": 8884,
+  "missed_runs": 451,
+  "missed_chars": 8829,
+  "missed_sample": [
+   "梯子を下りたすぐ正面の壁にスイッチはあった。#",
+   "』に続く字がコインでひっかかれたように消えていた…。#",
+   "それがヒントのはずだったのに…。#",
+   "【沙耶】「はは…」#"
+  ]
+ },
+ {
+  "idx": 2819,
+  "blen": 23986,
+  "runs": 165,
+  "run_chars": 2735,
+  "missed_runs": 164,
+  "missed_chars": 2724,
+  "missed_sample": [
+   ",LB_BG108A",
+   "エレベーターの前までやってくる。#",
+   "【理樹】「何か光ってるよ…」#",
+   "【沙耶】「こんなのまやかしよ」#"
+  ]
+ },
+ {
+  "idx": 2830,
+  "blen": 36845,
+  "runs": 322,
+  "run_chars": 8071,
+  "missed_runs": 300,
+  "missed_chars": 7542,
+  "missed_sample": [
+   "　母親はいなかった。#",
+   "　父の行動についていけなかったのか、それとも亡くなったのか。#",
+   "　父親は医者だった。#",
+   "　それも、荒れ果てた他国で治療にあたる…理想に燃える医者だ。#"
+  ]
+ },
+ {
+  "idx": 2888,
+  "blen": 11444,
+  "runs": 56,
+  "run_chars": 957,
+  "missed_runs": 55,
+  "missed_chars": 937,
+  "missed_sample": [
+   "【沙耶】「倒した…」#",
+   "【沙耶】「倒しちゃった…」#",
+   "時風に…この世界のゲームマスターに勝ってしまった！！#",
+   "これで、この世界はあたしのものだ！！#"
+  ]
+ },
+ {
+  "idx": 3000,
+  "blen": 1161752,
+  "runs": 8363,
+  "run_chars": 167351,
+  "missed_runs": 8357,
+  "missed_chars": 167306,
+  "missed_sample": [
+   "【理樹】「ごめん、真人。今日は遠慮しておくよ」#",
+   "【真人】「なんだよ、つれねぇな…」#",
+   "【真人】「謙吾でも探すか…」#",
+   "【理樹】「ごめんね、真人」#"
+  ]
+ },
+ {
+  "idx": 3524,
+  "blen": 34227,
+  "runs": 205,
+  "run_chars": 3785,
+  "missed_runs": 205,
+  "missed_chars": 3785,
+  "missed_sample": [
+   "鳴き声は茂みから聞こえるようだ。#",
+   "がさがさ、と音がする。#",
+   "【葉留佳】「…お？」#",
+   "【理樹】「ぅわっ！」#"
+  ]
+ },
+ {
+  "idx": 3600,
+  "blen": 1162402,
+  "runs": 8564,
+  "run_chars": 155260,
+  "missed_runs": 8410,
+  "missed_chars": 153679,
+  "missed_sample": [
+   "放課後、僕らはモンペチの買い出しに行くことになった。#",
+   "【鈴】「こまりちゃん、ちょっと寄っていきたい場所がある」#",
+   "【小毬】「うん？　いいよ。どこ？」#",
+   "【鈴】「寮長室だ」#"
+  ]
+ },
+ {
+  "idx": 3800,
+  "blen": 12342,
+  "runs": 161,
+  "run_chars": 2862,
+  "missed_runs": 160,
+  "missed_chars": 2832,
+  "missed_sample": [
+   "…知ってる？#",
+   "多くのひとは忘れているけれど、願いが叶うことが幸せとは限らない。#",
+   "ずっと願っているだけのほうがいいことだって、ある。#",
+   "その望みが、その願いが、その夢が――。#"
+  ]
+ },
+ {
+  "idx": 3900,
+  "blen": 109790,
+  "runs": 784,
+  "run_chars": 14042,
+  "missed_runs": 784,
+  "missed_chars": 14042,
+  "missed_sample": [
+   "ぽつねん、と立っている女の子を見つけた。#",
+   "腰まで届く髪の毛が頼りなさそうに夕方の風で流れている。#",
+   "見覚えがあるような…ないようなその後ろ姿。#",
+   "【理樹】「葉留佳さん…？」#"
+  ]
+ },
+ {
+  "idx": 4000,
+  "blen": 679579,
+  "runs": 4244,
+  "run_chars": 75280,
+  "missed_runs": 3932,
+  "missed_chars": 72990,
+  "missed_sample": [
+   "【理樹】「んーっ」#",
+   "背伸びをする。#",
+   "今日の英語の授業は随分ハードだった。#",
+   "【理樹】「びしばし当たってたしなぁ」#"
+  ]
+ },
+ {
+  "idx": 4001,
+  "blen": 240979,
+  "runs": 1788,
+  "run_chars": 33519,
+  "missed_runs": 1786,
+  "missed_chars": 33493,
+  "missed_sample": [
+   "目が覚めた。#",
+   "枕元の携帯を引き寄せる。#",
+   "六時きっかりだった。#",
+   "【理樹】「目覚まし時計、要らなかったな」#"
+  ]
+ },
+ {
+  "idx": 4002,
+  "blen": 228729,
+  "runs": 1805,
+  "run_chars": 32568,
+  "missed_runs": 1803,
+  "missed_chars": 32548,
+  "missed_sample": [
+   ",FGKD14A",
+   "【理樹】「…ふぅ…」#",
+   "【クド】「行っちゃいましたか、リキ？」#",
+   "【理樹】「うん。でも、なんかすごいいけないことをしてるみたいだな、僕たち」#"
+  ]
+ },
+ {
+  "idx": 4003,
+  "blen": 203179,
+  "runs": 1745,
+  "run_chars": 33026,
+  "missed_runs": 1724,
+  "missed_chars": 32871,
+  "missed_sample": [
+   "クドが帰ってしまってから、僕は学食のテレビを毎朝見るのが日課となってしまった。#",
+   "【ニュース番組】「…未知の疫病の流行が噂されており、海上封鎖の強化が求められ…」",
+   "短く流されるそれは一日が終わるころにも同じように悪いニュースだけを伝えていた。#",
+   "【ニュース番組】「…なお、暴徒集団の一部が空港周辺に侵入したため、国連軍は空爆を"
+  ]
+ },
+ {
+  "idx": 4102,
+  "blen": 52255,
+  "runs": 358,
+  "run_chars": 6575,
+  "missed_runs": 358,
+  "missed_chars": 6575,
+  "missed_sample": [
+   "【理樹】（帰らないでほしい、と言おう…）#",
+   ",CGKD30B",
+   "今、あの混乱している国へ帰るということは、危険なことだ。#",
+   "もうクドと会えないかもしれない。#"
+  ]
+ },
+ {
+  "idx": 4103,
+  "blen": 261968,
+  "runs": 2188,
+  "run_chars": 38953,
+  "missed_runs": 2184,
+  "missed_chars": 38922,
+  "missed_sample": [
+   "【理樹】（…『どちら』が正解なのだろう？）#",
+   "選びがたいみち、ふたつ。#",
+   "僕は、クドの背を押してあげるべきだろうか？#",
+   "それとも、しないほうがいいのだろうか…。#"
+  ]
+ },
+ {
+  "idx": 4444,
+  "blen": 7023,
+  "runs": 68,
+  "run_chars": 1211,
+  "missed_runs": 62,
+  "missed_chars": 1115,
+  "missed_sample": [
+   ",BG001N1",
+   "僕はひとり机に向かって、宿題をしている。#",
+   "静かな夜だ。#",
+   "みんなは何をしているんだろう。#"
+  ]
+ },
+ {
+  "idx": 5000,
+  "blen": 216645,
+  "runs": 1288,
+  "run_chars": 25788,
+  "missed_runs": 1287,
+  "missed_chars": 25784,
+  "missed_sample": [
+   "さらに恭介を交えて学食で対策会議を開く。#",
+   "事が事だけに、男４人がメンバーだ。#",
+   "【恭介】「…なるほどな」#",
+   "僕が現状わかることの説明を終えると、恭介は深く頷いた。#"
+  ]
+ },
+ {
+  "idx": 5001,
+  "blen": 191757,
+  "runs": 682,
+  "run_chars": 10930,
+  "missed_runs": 682,
+  "missed_chars": 10930,
+  "missed_sample": [
+   "翌日、バスターズの練習時間。#",
+   "今日はみんなで中庭に集まっていた。#",
+   ",CGKS12A",
+   "【恭介】「さて、今回の作戦名・オペレーション・リトルラブラブハンターズの活動だが"
+  ]
+ },
+ {
+  "idx": 5002,
+  "blen": 58753,
+  "runs": 334,
+  "run_chars": 6501,
+  "missed_runs": 334,
+  "missed_chars": 6501,
+  "missed_sample": [
+   "今日は日曜だというのに、なんだか朝から落ち着かない。#",
+   "そわそわしているうちに一日が終わってしまった…。#",
+   "そして、デート当日の放課後になる。#",
+   "一度寮に戻ってから、校門に集合だ。#"
+  ]
+ },
+ {
+  "idx": 5003,
+  "blen": 134782,
+  "runs": 733,
+  "run_chars": 13506,
+  "missed_runs": 733,
+  "missed_chars": 13506,
+  "missed_sample": [
+   "【理樹】「………」#",
+   "見事に風邪を引いてしまった。#",
+   "【恭介】「３７度９分か。普通に風邪だな」#",
+   "【真人】「ったくよぉ、普段から鍛えてねぇから風邪なんか引いちまうんだよ。よわっち"
+  ]
+ },
+ {
+  "idx": 5004,
+  "blen": 130587,
+  "runs": 654,
+  "run_chars": 12428,
+  "missed_runs": 654,
+  "missed_chars": 12428,
+  "missed_sample": [
+   "みんなとの登校途中、昨日の相談をまとめる。#",
+   ",CGKS12A",
+   "【恭介】「理樹はおまえの教室に来ヶ谷を呼べ」#",
+   "【理樹】「え、夜にだよね？」#"
+  ]
+ },
+ {
+  "idx": 5005,
+  "blen": 102565,
+  "runs": 646,
+  "run_chars": 11760,
+  "missed_runs": 646,
+  "missed_chars": 11760,
+  "missed_sample": [
+   "ＨＲも終わり、放課後。#",
+   "生き返ったように、教室には話し声が飛び交い始めていた。#",
+   "【理樹】（えーと、来ヶ谷さんは…）#",
+   "教室を見回し、その姿を探した。#"
+  ]
+ },
+ {
+  "idx": 5006,
+  "blen": 279459,
+  "runs": 1940,
+  "run_chars": 31808,
+  "missed_runs": 1938,
+  "missed_chars": 31772,
+  "missed_sample": [
+   "その日も、雨。#",
+   "カーテンの隙間から少し窓を開け、外を見る。#",
+   "【理樹】「…止まないなぁ」#",
+   "あれからずっと空は変わらない。#"
+  ]
+ },
+ {
+  "idx": 5522,
+  "blen": 93918,
+  "runs": 368,
+  "run_chars": 6326,
+  "missed_runs": 368,
+  "missed_chars": 6326,
+  "missed_sample": [
+   "【クド】「どうしたら来ヶ谷さんのようにカッコよくなれますか？」#",
+   "こっそり聞きに行くと、クドが来ヶ谷さんにそんな質問をしていた。#",
+   "【来ヶ谷】「はあ…カッコよく、とな」#",
+   "【クド】「はいっ、私はカッコよくなりたいのですっ」#"
+  ]
+ },
+ {
+  "idx": 6000,
+  "blen": 408116,
+  "runs": 2830,
+  "run_chars": 53486,
+  "missed_runs": 2830,
+  "missed_chars": 53486,
+  "missed_sample": [
+   "中庭に行くことにしよう。#",
+   "僕は教室を出た。#",
+   "中庭にいる西園さんに、早速声をかける。#",
+   "【理樹】「これ、ありがとう」#"
+  ]
+ },
+ {
+  "idx": 6001,
+  "blen": 46516,
+  "runs": 268,
+  "run_chars": 4870,
+  "missed_runs": 268,
+  "missed_chars": 4870,
+  "missed_sample": [
+   "目覚めは爽快だった。#",
+   "【理樹】「おはよー」#",
+   "【真人】「朝から元気だな」#",
+   "【理樹】「今日もいい天気だね」#"
+  ]
+ },
+ {
+  "idx": 6002,
+  "blen": 176930,
+  "runs": 1376,
+  "run_chars": 25461,
+  "missed_runs": 1375,
+  "missed_chars": 25457,
+  "missed_sample": [
+   "目覚めは最悪だった。#",
+   "ついさっきまで何かとても嫌なことを考えていた気もするんだけど、起きた途端に忘れて",
+   "【理樹】「うー」#",
+   "【真人】「よう、今日は低血圧だな」#"
+  ]
+ },
+ {
+  "idx": 6003,
+  "blen": 224786,
+  "runs": 2358,
+  "run_chars": 41211,
+  "missed_runs": 2357,
+  "missed_chars": 41191,
+  "missed_sample": [
+   "授業は午前中で終わり、僕たちは一旦部屋に戻る。#",
+   "【真人】「理樹、飯はどうする？」#",
+   "【理樹】「うーん、あんまり食べたくないかな」#",
+   "最近は考えることが多すぎて、ずっと食欲がない状態が続いている。#"
+  ]
+ },
+ {
+  "idx": 6010,
+  "blen": 38236,
+  "runs": 148,
+  "run_chars": 1686,
+  "missed_runs": 146,
+  "missed_chars": 1677,
+  "missed_sample": [
+   "【恭介】「ああ」#",
+   "【真人】「おう」#",
+   ",CGKG12B",
+   "【謙吾】「これでいいか」#"
+  ]
+ },
+ {
+  "idx": 6100,
+  "blen": 10175,
+  "runs": 82,
+  "run_chars": 2066,
+  "missed_runs": 82,
+  "missed_chars": 2066,
+  "missed_sample": [
+   "あの非力そうな西園さんのバトルか…。#",
+   "【理樹】「心配だ…」#",
+   "とりあえず、見に行ってみよう。#",
+   "【声】「ちょっと待ったぁーっ！！」#"
+  ]
+ },
+ {
+  "idx": 6101,
+  "blen": 38186,
+  "runs": 261,
+  "run_chars": 5428,
+  "missed_runs": 261,
+  "missed_chars": 5428,
+  "missed_sample": [
+   "謎の男…？　一体誰なんだろう。#",
+   "とりあえず見に行ってみよう。#",
+   "駆けつけてみると、謎の男としか呼べない風貌の奴が立っていた。#",
+   "【理樹】「えっ、こいつと戦うの！？」#"
+  ]
+ },
+ {
+  "idx": 6102,
+  "blen": 7978,
+  "runs": 77,
+  "run_chars": 1642,
+  "missed_runs": 77,
+  "missed_chars": 1642,
+  "missed_sample": [
+   "うわっ、目の前にあいつがいる…。#",
+   "気づかないふりして通り抜けよう…。#",
+   "【マスクザ斉藤】「そうそう、こんな仮面かぶった奴、たまに外でも見かけるからなー流",
+   "【マスクザ斉藤】「んなわけないだろっ！」#"
+  ]
+ },
+ {
+  "idx": 6518,
+  "blen": 18471,
+  "runs": 71,
+  "run_chars": 1406,
+  "missed_runs": 71,
+  "missed_chars": 1406,
+  "missed_sample": [
+   "【謙吾】「………」#",
+   "むっくと謙吾が立ち上がる。#",
+   "【真人】「あ？　どうした、けんごっち」#",
+   "【謙吾】「大人だけならいいが、生徒にも被害が及びかねないからな」#"
+  ]
+ },
+ {
+  "idx": 7000,
+  "blen": 135,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7010,
+  "blen": 917,
+  "runs": 2,
+  "run_chars": 15,
+  "missed_runs": 2,
+  "missed_chars": 15,
+  "missed_sample": [
+   "バッティング練習",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7020,
+  "blen": 818,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7030,
+  "blen": 3567,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7040,
+  "blen": 513,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7100,
+  "blen": 919,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7110,
+  "blen": 4426,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7111,
+  "blen": 12481,
+  "runs": 17,
+  "run_chars": 101,
+  "missed_runs": 17,
+  "missed_chars": 101,
+  "missed_sample": [
+   ",PT_PR_BG00",
+   ",PT_PR_BG01",
+   ",PT_PR_BG02",
+   ",PT_PR_YAA00"
+  ]
+ },
+ {
+  "idx": 7120,
+  "blen": 3767,
+  "runs": 10,
+  "run_chars": 49,
+  "missed_runs": 10,
+  "missed_chars": 49,
+  "missed_sample": [
+   "PT_KABE10",
+   "PT_KABE11",
+   "PT_KABE11",
+   "PT_KABE00"
+  ]
+ },
+ {
+  "idx": 7130,
+  "blen": 187,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7140,
+  "blen": 118,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7200,
+  "blen": 298,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7300,
+  "blen": 2294,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7310,
+  "blen": 439,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7320,
+  "blen": 2879,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7340,
+  "blen": 4722,
+  "runs": 8,
+  "run_chars": 61,
+  "missed_runs": 8,
+  "missed_chars": 61,
+  "missed_sample": [
+   ",PT_BALL01,PT_BALL01",
+   ",PT_BALL01,PT_BALL01",
+   ",PT_BALL01,PT_BALL01",
+   ",PT_BALL01,PT_BALL01"
+  ]
+ },
+ {
+  "idx": 7350,
+  "blen": 2640,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7360,
+  "blen": 2117,
+  "runs": 7,
+  "run_chars": 40,
+  "missed_runs": 7,
+  "missed_chars": 40,
+  "missed_sample": [
+   ",PT_MORI00?",
+   ",PT_MORI01?",
+   ",PT_MORI02?",
+   ",PT_MORI00?"
+  ]
+ },
+ {
+  "idx": 7380,
+  "blen": 1377,
+  "runs": 4,
+  "run_chars": 23,
+  "missed_runs": 4,
+  "missed_chars": 23,
+  "missed_sample": [
+   ",PT_WOOD00?",
+   ",PT_WOOD01?",
+   ",PT_WOOD02?",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7410,
+  "blen": 3183,
+  "runs": 7,
+  "run_chars": 52,
+  "missed_runs": 7,
+  "missed_chars": 52,
+  "missed_sample": [
+   ",PT_KAGE00",
+   ",PT_YAA00",
+   ",PT_EFC00,PT_EFC00",
+   ",PT_EFC02,PT_EFC02"
+  ]
+ },
+ {
+  "idx": 7420,
+  "blen": 14256,
+  "runs": 5,
+  "run_chars": 30,
+  "missed_runs": 5,
+  "missed_chars": 30,
+  "missed_sample": [
+   ",PT_BAT01,PT_YMA00",
+   ",PT_KAGE00",
+   ",PT_BAT00",
+   ",PT_KAGE00"
+  ]
+ },
+ {
+  "idx": 7430,
+  "blen": 1558,
+  "runs": 3,
+  "run_chars": 27,
+  "missed_runs": 3,
+  "missed_chars": 27,
+  "missed_sample": [
+   ",PT_BALL01,PT_BALL01",
+   ",PT_BALL01,PT_BALL01",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7440,
+  "blen": 3018,
+  "runs": 3,
+  "run_chars": 27,
+  "missed_runs": 3,
+  "missed_chars": 27,
+  "missed_sample": [
+   ",PT_BALL01,PT_BALL01",
+   ",PT_BALL01,PT_BALL01",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7450,
+  "blen": 12933,
+  "runs": 27,
+  "run_chars": 198,
+  "missed_runs": 27,
+  "missed_chars": 198,
+  "missed_sample": [
+   ",PT_REST_STR00",
+   ",PT_REST_STR01",
+   ",PT_REST_NUM00",
+   ",PT_REST_NUM00"
+  ]
+ },
+ {
+  "idx": 7460,
+  "blen": 2764,
+  "runs": 5,
+  "run_chars": 29,
+  "missed_runs": 5,
+  "missed_chars": 29,
+  "missed_sample": [
+   ",PT_RADAR00",
+   ",PT_RADAR01",
+   ",PT_RADAR01",
+   ",PT_RADAR01"
+  ]
+ },
+ {
+  "idx": 7470,
+  "blen": 2356,
+  "runs": 5,
+  "run_chars": 31,
+  "missed_runs": 5,
+  "missed_chars": 31,
+  "missed_sample": [
+   ",PT_TEA00",
+   ",PT_TEA_CUP00",
+   ",PT_TEA_CUP00",
+   ",PT_TEA_HAT00"
+  ]
+ },
+ {
+  "idx": 7500,
+  "blen": 13532,
+  "runs": 34,
+  "run_chars": 300,
+  "missed_runs": 34,
+  "missed_chars": 300,
+  "missed_sample": [
+   ",PT_YAA00,PT_YAA00",
+   ",PT_YBA00,PT_YBA00",
+   ",PT_YCA00,PT_YCA00",
+   ",PT_YDA00,PT_YDA00"
+  ]
+ },
+ {
+  "idx": 7501,
+  "blen": 14373,
+  "runs": 2,
+  "run_chars": 45,
+  "missed_runs": 2,
+  "missed_chars": 45,
+  "missed_sample": [
+   "キャラの配置に失敗しました！　ゲームを終了せずに、開発者に知らせてください。",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7700,
+  "blen": 2383,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7800,
+  "blen": 10395,
+  "runs": 9,
+  "run_chars": 66,
+  "missed_runs": 9,
+  "missed_chars": 66,
+  "missed_sample": [
+   ",PT_RMENU_BG00",
+   ",PT_CAM_BTN00",
+   ",PT_RMENU_BTN00",
+   ",PT_RMENU_BTN00"
+  ]
+ },
+ {
+  "idx": 7900,
+  "blen": 1352,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7910,
+  "blen": 792,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 7921,
+  "blen": 109447,
+  "runs": 1879,
+  "run_chars": 15139,
+  "missed_runs": 1336,
+  "missed_chars": 8923,
+  "missed_sample": [
+   "PT_F_RN20",
+   "Z697000110a",
+   "PT_F_RN20",
+   "Z697000113a"
+  ]
+ },
+ {
+  "idx": 7922,
+  "blen": 14015,
+  "runs": 60,
+  "run_chars": 698,
+  "missed_runs": 60,
+  "missed_chars": 698,
+  "missed_sample": [
+   "【理樹】「うわっ、だいじょうぶ！？」#",
+   "Z697000170a",
+   "【小毬】「痛いけどだいじょうぶ～」#",
+   "幸い、怪我はなかったみたいだ。#"
+  ]
+ },
+ {
+  "idx": 7940,
+  "blen": 4403,
+  "runs": 86,
+  "run_chars": 393,
+  "missed_runs": 86,
+  "missed_chars": 393,
+  "missed_sample": [
+   "PT_BOUND00",
+   "PT_BOUND01",
+   "PT_BOUND02",
+   "PT_WOOD00"
+  ]
+ },
+ {
+  "idx": 8000,
+  "blen": 150,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8001,
+  "blen": 118,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8010,
+  "blen": 224,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8011,
+  "blen": 5635,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8020,
+  "blen": 21441,
+  "runs": 91,
+  "run_chars": 603,
+  "missed_runs": 91,
+  "missed_chars": 603,
+  "missed_sample": [
+   ",GM_CI_BG00",
+   ",GM_CI_ICON00",
+   ",GM_CI_NAME00",
+   ",GM_CI_NAME01"
+  ]
+ },
+ {
+  "idx": 8030,
+  "blen": 130652,
+  "runs": 593,
+  "run_chars": 8167,
+  "missed_runs": 63,
+  "missed_chars": 793,
+  "missed_sample": [
+   "試合終了、キャプテンチームの勝利！#",
+   "試合終了、リトルバスターズの勝利！#",
+   "試合終了、両チーム引き分け#",
+   "１回表　キャプテンチームの攻撃#"
+  ]
+ },
+ {
+  "idx": 8040,
+  "blen": 17393,
+  "runs": 27,
+  "run_chars": 157,
+  "missed_runs": 27,
+  "missed_chars": 157,
+  "missed_sample": [
+   "神北小毬a",
+   "来ヶ谷唯湖a",
+   "能美クドリャフカa",
+   "三枝葉留佳a"
+  ]
+ },
+ {
+  "idx": 8050,
+  "blen": 11362,
+  "runs": 5,
+  "run_chars": 59,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8051,
+  "blen": 571,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8052,
+  "blen": 1703,
+  "runs": 2,
+  "run_chars": 20,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8053,
+  "blen": 210,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8054,
+  "blen": 6721,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8060,
+  "blen": 52323,
+  "runs": 24,
+  "run_chars": 489,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8070,
+  "blen": 231,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8080,
+  "blen": 1066,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8090,
+  "blen": 3866,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8091,
+  "blen": 6282,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8100,
+  "blen": 145,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8110,
+  "blen": 3694,
+  "runs": 15,
+  "run_chars": 105,
+  "missed_runs": 15,
+  "missed_chars": 105,
+  "missed_sample": [
+   "臨機応変にいく",
+   "ダブルスチール",
+   "ホームスチール",
+   "ヒットエンドラン"
+  ]
+ },
+ {
+  "idx": 8120,
+  "blen": 1239,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8130,
+  "blen": 1335,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8140,
+  "blen": 3054,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8150,
+  "blen": 35926,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8151,
+  "blen": 22078,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8152,
+  "blen": 16512,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8153,
+  "blen": 3416,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8160,
+  "blen": 174,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8200,
+  "blen": 34744,
+  "runs": 99,
+  "run_chars": 512,
+  "missed_runs": 99,
+  "missed_chars": 512,
+  "missed_sample": [
+   ",CGKM31H",
+   ",CGHR10A",
+   ",CGKG10B",
+   ",CGKD20H2"
+  ]
+ },
+ {
+  "idx": 8201,
+  "blen": 6943,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8202,
+  "blen": 10489,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8203,
+  "blen": 429,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8204,
+  "blen": 2433,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8205,
+  "blen": 36088,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8206,
+  "blen": 5438,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8207,
+  "blen": 1796,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8220,
+  "blen": 1079,
+  "runs": 12,
+  "run_chars": 79,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8230,
+  "blen": 3732,
+  "runs": 62,
+  "run_chars": 277,
+  "missed_runs": 62,
+  "missed_chars": 277,
+  "missed_sample": [
+   "GM_SE_B00",
+   "GM_SE_B01",
+   "PT_FIRE00",
+   "PT_PIT00"
+  ]
+ },
+ {
+  "idx": 8240,
+  "blen": 68090,
+  "runs": 459,
+  "run_chars": 2869,
+  "missed_runs": 459,
+  "missed_chars": 2869,
+  "missed_sample": [
+   "GM_KOE_AAA00",
+   "GM_KOE_AAA00$",
+   "GM_KOE_AAA01",
+   "GM_KOE_AAA01$"
+  ]
+ },
+ {
+  "idx": 8241,
+  "blen": 51035,
+  "runs": 305,
+  "run_chars": 1907,
+  "missed_runs": 305,
+  "missed_chars": 1907,
+  "missed_sample": [
+   "GM_KOE_ABA00",
+   "GM_KOE_ABA00$",
+   "GM_KOE_BBA00",
+   "GM_KOE_BBA00$"
+  ]
+ },
+ {
+  "idx": 8242,
+  "blen": 55967,
+  "runs": 317,
+  "run_chars": 1982,
+  "missed_runs": 317,
+  "missed_chars": 1982,
+  "missed_sample": [
+   "GM_KOE_ACA00",
+   "GM_KOE_ACA00$",
+   "GM_KOE_BCA00",
+   "GM_KOE_BCA00$"
+  ]
+ },
+ {
+  "idx": 8243,
+  "blen": 26380,
+  "runs": 157,
+  "run_chars": 982,
+  "missed_runs": 157,
+  "missed_chars": 982,
+  "missed_sample": [
+   "GM_KOE_ADA00",
+   "GM_KOE_ADA00$",
+   "GM_KOE_ADA01",
+   "GM_KOE_ADA01$"
+  ]
+ },
+ {
+  "idx": 8244,
+  "blen": 825,
+  "runs": 3,
+  "run_chars": 19,
+  "missed_runs": 3,
+  "missed_chars": 19,
+  "missed_sample": [
+   "GM_KOE_GEA00",
+   "GM_KOE_GEA00$",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8245,
+  "blen": 3984,
+  "runs": 25,
+  "run_chars": 157,
+  "missed_runs": 25,
+  "missed_chars": 157,
+  "missed_sample": [
+   "GM_KOE_FFA00",
+   "GM_KOE_FFA00$",
+   "GM_KOE_FFA01",
+   "GM_KOE_FFA01$"
+  ]
+ },
+ {
+  "idx": 8246,
+  "blen": 800,
+  "runs": 7,
+  "run_chars": 44,
+  "missed_runs": 7,
+  "missed_chars": 44,
+  "missed_sample": [
+   "GM_KOE_KGA00",
+   "GM_KOE_KGA00$",
+   "GM_KOE_KGB00",
+   "GM_KOE_KGB00$"
+  ]
+ },
+ {
+  "idx": 8250,
+  "blen": 2704,
+  "runs": 2,
+  "run_chars": 24,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8260,
+  "blen": 3250,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8270,
+  "blen": 975,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8500,
+  "blen": 150,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8501,
+  "blen": 118,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8510,
+  "blen": 589,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8511,
+  "blen": 1331,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8512,
+  "blen": 160416,
+  "runs": 687,
+  "run_chars": 7472,
+  "missed_runs": 685,
+  "missed_chars": 7456,
+  "missed_sample": [
+   "なかなか人に懐かない気高き仔猫",
+   "ほんわりきゅーとなメルヘン少女",
+   "ちょっぴりお茶目な姉御肌",
+   "えきぞちっく（自称）なマスコット"
+  ]
+ },
+ {
+  "idx": 8513,
+  "blen": 10584,
+  "runs": 6,
+  "run_chars": 94,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8514,
+  "blen": 668,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8515,
+  "blen": 2035,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8516,
+  "blen": 8643,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8517,
+  "blen": 7546,
+  "runs": 6,
+  "run_chars": 72,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8518,
+  "blen": 363,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8519,
+  "blen": 2803,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8520,
+  "blen": 18327,
+  "runs": 48,
+  "run_chars": 340,
+  "missed_runs": 48,
+  "missed_chars": 340,
+  "missed_sample": [
+   ",BT_TOP_BG00",
+   ",BT_TOP_RANK00",
+   ",BT_TOP_RANK01",
+   ",BT_TOP_NAME00"
+  ]
+ },
+ {
+  "idx": 8530,
+  "blen": 7643,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8540,
+  "blen": 16090,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8550,
+  "blen": 7050,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8560,
+  "blen": 25918,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8570,
+  "blen": 4382,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8580,
+  "blen": 4337,
+  "runs": 6,
+  "run_chars": 34,
+  "missed_runs": 6,
+  "missed_chars": 34,
+  "missed_sample": [
+   ",の攻撃！",
+   ",の勝利！",
+   ",の勝利！",
+   ",タイムアップ！"
+  ]
+ },
+ {
+  "idx": 8590,
+  "blen": 317164,
+  "runs": 1197,
+  "run_chars": 15304,
+  "missed_runs": 981,
+  "missed_chars": 11438,
+  "missed_sample": [
+   ",』を手に取った！",
+   ",』を選び取った！",
+   ",のダメージ！",
+   ",ミス！　"
+  ]
+ },
+ {
+  "idx": 8591,
+  "blen": 19002,
+  "runs": 3,
+  "run_chars": 17,
+  "missed_runs": 3,
+  "missed_chars": 17,
+  "missed_sample": [
+   ",『はたく』",
+   ",『斬る』",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8600,
+  "blen": 16135,
+  "runs": 33,
+  "run_chars": 301,
+  "missed_runs": 33,
+  "missed_chars": 301,
+  "missed_sample": [
+   ",のダメージ！",
+   ",田中ダメージ！",
+   ",斉藤ダメージ！",
+   ",しゅこしゅこ！　"
+  ]
+ },
+ {
+  "idx": 8601,
+  "blen": 10069,
+  "runs": 4,
+  "run_chars": 36,
+  "missed_runs": 4,
+  "missed_chars": 36,
+  "missed_sample": [
+   ",クリティカルヒット！",
+   ",クリティカルヒット！",
+   ",沙耶の援護射撃！",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8610,
+  "blen": 147593,
+  "runs": 586,
+  "run_chars": 9399,
+  "missed_runs": 290,
+  "missed_chars": 4390,
+  "missed_sample": [
+   ",カップゼリー",
+   ",は『＃Ａ０４カップゼリー』を食べた！",
+   ",猫じゃらし",
+   ",は『＃Ａ０８猫じゃらし』を使った！"
+  ]
+ },
+ {
+  "idx": 8611,
+  "blen": 4661,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8620,
+  "blen": 12246,
+  "runs": 5,
+  "run_chars": 34,
+  "missed_runs": 5,
+  "missed_chars": 34,
+  "missed_sample": [
+   ",反射神経",
+   ",ＵＰした！",
+   ",ＤＯＷＮした！",
+   ",のＨＰが回復した！"
+  ]
+ },
+ {
+  "idx": 8621,
+  "blen": 2453,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8630,
+  "blen": 1459,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8640,
+  "blen": 11315,
+  "runs": 3,
+  "run_chars": 31,
+  "missed_runs": 3,
+  "missed_chars": 31,
+  "missed_sample": [
+   "野次馬達から次々と武器が投げ込まれる！",
+   ",BT_WP_ICON",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8650,
+  "blen": 19802,
+  "runs": 58,
+  "run_chars": 403,
+  "missed_runs": 58,
+  "missed_chars": 403,
+  "missed_sample": [
+   ",BT_TOP_FACE00",
+   ",BT_TOP_FACE01",
+   ",BT_TOP_FACE02",
+   ",BT_TOP_FACE03"
+  ]
+ },
+ {
+  "idx": 8651,
+  "blen": 10666,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8652,
+  "blen": 33487,
+  "runs": 178,
+  "run_chars": 1064,
+  "missed_runs": 178,
+  "missed_chars": 1064,
+  "missed_sample": [
+   ",BT_FC_CGRN10",
+   ",BT_FC_CGRN20",
+   ",BT_FC_CGRN26",
+   ",BT_FC_CGRN14H3"
+  ]
+ },
+ {
+  "idx": 8653,
+  "blen": 2582,
+  "runs": 5,
+  "run_chars": 51,
+  "missed_runs": 5,
+  "missed_chars": 51,
+  "missed_sample": [
+   ",BT_EFC_L00,BT_EFC_L00",
+   ",BT_EFC_L10,BT_EFC_L10",
+   ",BT_EFC_L20,BT_EFC_L20",
+   ",BT_EFC_L30,BT_EFC_L30"
+  ]
+ },
+ {
+  "idx": 8654,
+  "blen": 8873,
+  "runs": 2,
+  "run_chars": 20,
+  "missed_runs": 2,
+  "missed_chars": 20,
+  "missed_sample": [
+   ",BT_STB_EFC00,BT_STB_EFC00",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8655,
+  "blen": 7850,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8656,
+  "blen": 2868,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8657,
+  "blen": 1373,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8660,
+  "blen": 5968,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8670,
+  "blen": 7046,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8671,
+  "blen": 2440,
+  "runs": 16,
+  "run_chars": 78,
+  "missed_runs": 16,
+  "missed_chars": 78,
+  "missed_sample": [
+   ",マスクザ斉藤",
+   ",ソフト部員",
+   ",謎の生命体",
+   ",＃Ａ００"
+  ]
+ },
+ {
+  "idx": 8672,
+  "blen": 1724,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8673,
+  "blen": 4912,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8680,
+  "blen": 3319,
+  "runs": 18,
+  "run_chars": 85,
+  "missed_runs": 18,
+  "missed_chars": 85,
+  "missed_sample": [
+   "BT_SE_B00",
+   "BT_SE_B00",
+   "BT_SE_C00",
+   "BT_SE_C01"
+  ]
+ },
+ {
+  "idx": 8690,
+  "blen": 726,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8691,
+  "blen": 22847,
+  "runs": 159,
+  "run_chars": 994,
+  "missed_runs": 159,
+  "missed_chars": 994,
+  "missed_sample": [
+   "BT_KOE_AAA00",
+   "BT_KOE_AAA00$",
+   "BT_KOE_AAA01",
+   "BT_KOE_AAA01$"
+  ]
+ },
+ {
+  "idx": 8692,
+  "blen": 8278,
+  "runs": 43,
+  "run_chars": 281,
+  "missed_runs": 43,
+  "missed_chars": 281,
+  "missed_sample": [
+   "BT_KOE_JBA00",
+   "BT_KOE_JBA00$",
+   "BT_KOE_JBA01",
+   "BT_KOE_JBA01$"
+  ]
+ },
+ {
+  "idx": 8693,
+  "blen": 190803,
+  "runs": 1331,
+  "run_chars": 8376,
+  "missed_runs": 1331,
+  "missed_chars": 8376,
+  "missed_sample": [
+   "BT_KOE_ACA00",
+   "BT_KOE_ACA00$",
+   "BT_KOE_ACA01",
+   "BT_KOE_ACA01$"
+  ]
+ },
+ {
+  "idx": 8694,
+  "blen": 46346,
+  "runs": 283,
+  "run_chars": 1778,
+  "missed_runs": 283,
+  "missed_chars": 1778,
+  "missed_sample": [
+   "BT_KOE_ADA00",
+   "BT_KOE_ADA00$",
+   "BT_KOE_ADA01",
+   "BT_KOE_ADA01$"
+  ]
+ },
+ {
+  "idx": 8695,
+  "blen": 125629,
+  "runs": 787,
+  "run_chars": 5119,
+  "missed_runs": 787,
+  "missed_chars": 5119,
+  "missed_sample": [
+   "BT_KOE_AEA00a",
+   "BT_KOE_AEA01a",
+   "BT_KOE_AEA02a",
+   "BT_KOE_AEA03a"
+  ]
+ },
+ {
+  "idx": 8700,
+  "blen": 13693,
+  "runs": 55,
+  "run_chars": 346,
+  "missed_runs": 55,
+  "missed_chars": 346,
+  "missed_sample": [
+   ",BT_VS_BG00",
+   ",BT_VS_BG01",
+   ",BT_VS_BG02",
+   ",BT_VS_BG03"
+  ]
+ },
+ {
+  "idx": 8710,
+  "blen": 16589,
+  "runs": 39,
+  "run_chars": 295,
+  "missed_runs": 39,
+  "missed_chars": 295,
+  "missed_sample": [
+   "BT_RK_BG00$",
+   ",BT_RK_BD_BG00",
+   ",BT_RK_BD_BG01",
+   ",BT_RK_BD_BG02"
+  ]
+ },
+ {
+  "idx": 8720,
+  "blen": 6341,
+  "runs": 25,
+  "run_chars": 227,
+  "missed_runs": 25,
+  "missed_chars": 227,
+  "missed_sample": [
+   ",BT_ADV_RKW_RANK00",
+   ",BT_ADV_RKW_RANK00",
+   ",BT_ADV_RKW_RANK00",
+   ",BT_ADV_RKW_RANK00"
+  ]
+ },
+ {
+  "idx": 8721,
+  "blen": 12667,
+  "runs": 17,
+  "run_chars": 115,
+  "missed_runs": 15,
+  "missed_chars": 85,
+  "missed_sample": [
+   "EF_POP10",
+   "###PRINT",
+   "###PRINT",
+   "###PRINT"
+  ]
+ },
+ {
+  "idx": 8722,
+  "blen": 4446,
+  "runs": 9,
+  "run_chars": 106,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8730,
+  "blen": 12101,
+  "runs": 8,
+  "run_chars": 42,
+  "missed_runs": 8,
+  "missed_chars": 42,
+  "missed_sample": [
+   ",職員室の前",
+   ",階段の近く",
+   ",渡り廊下",
+   ",グラウンド"
+  ]
+ },
+ {
+  "idx": 8731,
+  "blen": 42191,
+  "runs": 33,
+  "run_chars": 400,
+  "missed_runs": 30,
+  "missed_chars": 352,
+  "missed_sample": [
+   "よし、強い相手を求めて、校内をさまよってみよう。#",
+   "よし、強い相手を求めて、あてなくさまよってみよう。#",
+   "乗り気はしないけど、仕方なく謙吾を探す。#",
+   ",位》が現れた。"
+  ]
+ },
+ {
+  "idx": 8732,
+  "blen": 1948,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8733,
+  "blen": 161029,
+  "runs": 665,
+  "run_chars": 14080,
+  "missed_runs": 660,
+  "missed_chars": 14049,
+  "missed_sample": [
+   "CGRN20H1",
+   "【鈴】「こまりちゃん、勝負だ」#",
+   "CGRN20H1",
+   "【鈴】「くるがや、勝負だ」#"
+  ]
+ },
+ {
+  "idx": 8734,
+  "blen": 17491,
+  "runs": 69,
+  "run_chars": 1388,
+  "missed_runs": 69,
+  "missed_chars": 1388,
+  "missed_sample": [
+   "CGRN11H2",
+   "【鈴】「うーん、そうだな…おまえは…」#",
+   "CGRN10H2",
+   "【鈴】「おまえ、こんなのはどうだ？」#"
+  ]
+ },
+ {
+  "idx": 8735,
+  "blen": 55566,
+  "runs": 232,
+  "run_chars": 5624,
+  "missed_runs": 176,
+  "missed_chars": 4216,
+  "missed_sample": [
+   "交換に応じる",
+   "交換に応じない",
+   "###PRINT",
+   "###PRINT"
+  ]
+ },
+ {
+  "idx": 8736,
+  "blen": 2397,
+  "runs": 10,
+  "run_chars": 493,
+  "missed_runs": 10,
+  "missed_chars": 493,
+  "missed_sample": [
+   "【恭介】「武器には様々な攻撃特性がある。出来るだけ有利な武器で戦いたいもんだな」",
+   "【恭介】「武器は使い込んでいるか？　武器には攻撃回数の範囲がある。使い込んでいく",
+   "【恭介】「手にした武器によっては、非力な者でも一瞬で強敵に変わる。油断はするな」",
+   "【恭介】「持ち物には能力アップやＨＰ（ヒットポイント）回復など色々な効果があり、"
+  ]
+ },
+ {
+  "idx": 8737,
+  "blen": 3945,
+  "runs": 4,
+  "run_chars": 52,
+  "missed_runs": 3,
+  "missed_chars": 36,
+  "missed_sample": [
+   "ブルルルル…　ブルルルル…#",
+   ",位》のバトルが勃発したようだ。",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8750,
+  "blen": 10147,
+  "runs": 45,
+  "run_chars": 409,
+  "missed_runs": 45,
+  "missed_chars": 409,
+  "missed_sample": [
+   "BT_KOE_JBA01",
+   "BT_KOE_JBA01$",
+   ",「いくぞっ」",
+   ",謙吾の攻撃！"
+  ]
+ },
+ {
+  "idx": 8751,
+  "blen": 6931,
+  "runs": 24,
+  "run_chars": 208,
+  "missed_runs": 24,
+  "missed_chars": 208,
+  "missed_sample": [
+   ",「しねっ」",
+   ",鈴の攻撃！",
+   "BT_KOE_ACA04",
+   "BT_KOE_ACA04$"
+  ]
+ },
+ {
+  "idx": 8752,
+  "blen": 355,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8753,
+  "blen": 10247,
+  "runs": 51,
+  "run_chars": 685,
+  "missed_runs": 51,
+  "missed_chars": 685,
+  "missed_sample": [
+   "BT_KOE_JBA02",
+   "BT_KOE_JBA02$",
+   ",「いけぇっ」",
+   ",鈴の攻撃！"
+  ]
+ },
+ {
+  "idx": 8754,
+  "blen": 1726,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8755,
+  "blen": 17959,
+  "runs": 54,
+  "run_chars": 596,
+  "missed_runs": 54,
+  "missed_chars": 596,
+  "missed_sample": [
+   ",「おらぁっ！！　いけえっ！！」",
+   ",真人の攻撃！",
+   ",真人は樽にナイフを刺しまくる！",
+   ",…あおひげが飛び出した！"
+  ]
+ },
+ {
+  "idx": 8756,
+  "blen": 1531,
+  "runs": 3,
+  "run_chars": 34,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8757,
+  "blen": 2541,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8758,
+  "blen": 11039,
+  "runs": 50,
+  "run_chars": 561,
+  "missed_runs": 50,
+  "missed_chars": 561,
+  "missed_sample": [
+   ",「…だから、そもそもその名で呼ばれるのが好きじ　ゃないんだ」",
+   ",「なんで？」",
+   ",「なんでと言われても好きじゃないのだから仕方な　い」",
+   ",「好きじゃないなら好きになればいいんだよ～」"
+  ]
+ },
+ {
+  "idx": 8760,
+  "blen": 991,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8761,
+  "blen": 1232,
+  "runs": 3,
+  "run_chars": 20,
+  "missed_runs": 3,
+  "missed_chars": 20,
+  "missed_sample": [
+   ",理樹は『",
+   ",』を手に入れた！",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8770,
+  "blen": 1148,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 8900,
+  "blen": 5973,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9000,
+  "blen": 5117,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9001,
+  "blen": 23714,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9002,
+  "blen": 4126,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9010,
+  "blen": 1745,
+  "runs": 4,
+  "run_chars": 78,
+  "missed_runs": 4,
+  "missed_chars": 78,
+  "missed_sample": [
+   "LB_EX_A0",
+   "ディスクエラー",
+   "『 リトルバスターズ！エクスタシー 』 の 『 Ｄｉｓｃ２ 』 をセットしてくだ",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9011,
+  "blen": 13329,
+  "runs": 14,
+  "run_chars": 107,
+  "missed_runs": 14,
+  "missed_chars": 107,
+  "missed_sample": [
+   ",TT_LOGO_WAR00",
+   ",TT_LOGO_KEY00",
+   ",TT_LOGO_WSA_BG00",
+   ",TT_LOGO_WSA_BG01"
+  ]
+ },
+ {
+  "idx": 9012,
+  "blen": 32830,
+  "runs": 32,
+  "run_chars": 184,
+  "missed_runs": 32,
+  "missed_chars": 184,
+  "missed_sample": [
+   ",TT_TTA_BG00",
+   ",TT_TTA_BG01",
+   ",TT_TTA_BG05",
+   ",TT_TTA_RP00"
+  ]
+ },
+ {
+  "idx": 9013,
+  "blen": 23389,
+  "runs": 30,
+  "run_chars": 178,
+  "missed_runs": 30,
+  "missed_chars": 178,
+  "missed_sample": [
+   ",TT_TTB_BG00",
+   ",TT_TTB_BG01",
+   ",TT_TTB_BTN00",
+   ",TT_TTB_BTN01"
+  ]
+ },
+ {
+  "idx": 9014,
+  "blen": 118,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9015,
+  "blen": 368,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9016,
+  "blen": 368,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9017,
+  "blen": 368,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9020,
+  "blen": 36729,
+  "runs": 24,
+  "run_chars": 159,
+  "missed_runs": 24,
+  "missed_chars": 159,
+  "missed_sample": [
+   "manual\\index.htm",
+   "sys\\lb_ex_rev.htm",
+   ",MN_RC_BG00",
+   ",MN_RC_BTN01"
+  ]
+ },
+ {
+  "idx": 9021,
+  "blen": 10569,
+  "runs": 20,
+  "run_chars": 115,
+  "missed_runs": 20,
+  "missed_chars": 115,
+  "missed_sample": [
+   ",MN_AT_BG00",
+   ",MN_AT_NUM00",
+   ",MN_AT_NUM00",
+   ",MN_AT_NUM00"
+  ]
+ },
+ {
+  "idx": 9022,
+  "blen": 16409,
+  "runs": 61,
+  "run_chars": 361,
+  "missed_runs": 61,
+  "missed_chars": 361,
+  "missed_sample": [
+   ",MN_ST_BG00",
+   ",MN_ST_BG01",
+   ",MN_ST_BG02",
+   ",MN_ST_BG03"
+  ]
+ },
+ {
+  "idx": 9023,
+  "blen": 53745,
+  "runs": 42,
+  "run_chars": 314,
+  "missed_runs": 42,
+  "missed_chars": 314,
+  "missed_sample": [
+   ",MN_SLA_BG00",
+   ",MN_SLB_BG00",
+   ",MN_SLA_PAGE",
+   ",MN_SLB_PAGE"
+  ]
+ },
+ {
+  "idx": 9024,
+  "blen": 78480,
+  "runs": 109,
+  "run_chars": 651,
+  "missed_runs": 109,
+  "missed_chars": 651,
+  "missed_sample": [
+   ",MN_CF_BG00",
+   ",MN_CF_BTN00",
+   ",MN_CF_BTN01",
+   ",MN_CF_BTN02"
+  ]
+ },
+ {
+  "idx": 9030,
+  "blen": 7511,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9031,
+  "blen": 1753,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9032,
+  "blen": 545,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9033,
+  "blen": 8167,
+  "runs": 2,
+  "run_chars": 11,
+  "missed_runs": 2,
+  "missed_chars": 11,
+  "missed_sample": [
+   ",SS_SB02A",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9040,
+  "blen": 4122,
+  "runs": 4,
+  "run_chars": 24,
+  "missed_runs": 4,
+  "missed_chars": 24,
+  "missed_sample": [
+   ",NJ_CL_BG00",
+   ",NJ_CL_BG01",
+   ",NJ_CL_DATE00",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9050,
+  "blen": 11333,
+  "runs": 22,
+  "run_chars": 148,
+  "missed_runs": 19,
+  "missed_chars": 115,
+  "missed_sample": [
+   ",EF_POP_BG00",
+   ",EF_POP_BG01",
+   ",EF_POP_BG02",
+   ",EF_POP_BG10"
+  ]
+ },
+ {
+  "idx": 9051,
+  "blen": 7037,
+  "runs": 17,
+  "run_chars": 116,
+  "missed_runs": 17,
+  "missed_chars": 116,
+  "missed_sample": [
+   ",EF_ISEL_BG00",
+   ",EF_ISEL_BG01",
+   ",EF_ISEL_BG02",
+   ",EF_ISEL_BG05"
+  ]
+ },
+ {
+  "idx": 9052,
+  "blen": 4996,
+  "runs": 12,
+  "run_chars": 69,
+  "missed_runs": 12,
+  "missed_chars": 69,
+  "missed_sample": [
+   ",EF_MT_BG00",
+   ",EF_MT_BG00",
+   ",EF_MT_BG00",
+   ",EF_MT_BG01"
+  ]
+ },
+ {
+  "idx": 9053,
+  "blen": 7042,
+  "runs": 12,
+  "run_chars": 69,
+  "missed_runs": 12,
+  "missed_chars": 69,
+  "missed_sample": [
+   "EF_WR00$",
+   ",EF_WR_BG00",
+   ",EF_WR_SEN00",
+   ",EF_WR_SEN01"
+  ]
+ },
+ {
+  "idx": 9054,
+  "blen": 2583,
+  "runs": 3,
+  "run_chars": 20,
+  "missed_runs": 3,
+  "missed_chars": 20,
+  "missed_sample": [
+   ",EF_SFJ_BG00",
+   ",EF_SFJ_FILL00",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9055,
+  "blen": 545,
+  "runs": 2,
+  "run_chars": 20,
+  "missed_runs": 2,
+  "missed_chars": 20,
+  "missed_sample": [
+   ",EF_VC_NAME00,EF_VC_NAME00",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9056,
+  "blen": 21448,
+  "runs": 12,
+  "run_chars": 73,
+  "missed_runs": 12,
+  "missed_chars": 73,
+  "missed_sample": [
+   ",EF_RPW_BG00",
+   ",TT_TTA_LT00",
+   ",EF_RPW_RP00",
+   ",EF_RPW_RP01"
+  ]
+ },
+ {
+  "idx": 9057,
+  "blen": 10610,
+  "runs": 4,
+  "run_chars": 23,
+  "missed_runs": 4,
+  "missed_chars": 23,
+  "missed_sample": [
+   ",TT_TTA_BG05",
+   ",TT_TTA_LT00",
+   "TT_TTA00$",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9058,
+  "blen": 14100,
+  "runs": 15,
+  "run_chars": 85,
+  "missed_runs": 15,
+  "missed_chars": 85,
+  "missed_sample": [
+   ",EF_RPW_BG00",
+   ",TT_TTA_LT00",
+   ",EF_RPW_RP00",
+   ",EF_RPW_RP01"
+  ]
+ },
+ {
+  "idx": 9059,
+  "blen": 1114,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9070,
+  "blen": 15708,
+  "runs": 21,
+  "run_chars": 125,
+  "missed_runs": 21,
+  "missed_chars": 125,
+  "missed_sample": [
+   ",MG_NA00",
+   ",MG_NA01",
+   ",MG_NA02",
+   ",MG_NA03"
+  ]
+ },
+ {
+  "idx": 9071,
+  "blen": 155638,
+  "runs": 270,
+  "run_chars": 3695,
+  "missed_runs": 270,
+  "missed_chars": 3695,
+  "missed_sample": [
+   ",MG_HZ_MENU00",
+   ",MG_HZ_NUM00",
+   ",MG_HZ_AN00",
+   ",MG_HZ_AN01"
+  ]
+ },
+ {
+  "idx": 9072,
+  "blen": 17632,
+  "runs": 19,
+  "run_chars": 110,
+  "missed_runs": 19,
+  "missed_chars": 110,
+  "missed_sample": [
+   ",MG_TU_AN00",
+   ",MG_TU_AN01",
+   ",MG_TU_TIME00",
+   ",MG_TU_BTN00"
+  ]
+ },
+ {
+  "idx": 9073,
+  "blen": 6574,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9100,
+  "blen": 8910,
+  "runs": 42,
+  "run_chars": 276,
+  "missed_runs": 42,
+  "missed_chars": 276,
+  "missed_sample": [
+   ",LB_YSEL_BTN00",
+   ",LB_YSEL_BTN01",
+   ",LB_YSEL_BTN02",
+   ",LB_YSEL_BTN03"
+  ]
+ },
+ {
+  "idx": 9101,
+  "blen": 5974,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9102,
+  "blen": 58070,
+  "runs": 19,
+  "run_chars": 97,
+  "missed_runs": 19,
+  "missed_chars": 97,
+  "missed_sample": [
+   "５月１８日",
+   "５月１８日",
+   "５月１９日",
+   "５月１９日"
+  ]
+ },
+ {
+  "idx": 9103,
+  "blen": 4352,
+  "runs": 2,
+  "run_chars": 15,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9104,
+  "blen": 11617,
+  "runs": 17,
+  "run_chars": 103,
+  "missed_runs": 15,
+  "missed_chars": 84,
+  "missed_sample": [
+   ",LB_FL_DO00",
+   ",LB_FL_DO01",
+   ",LB_FL_DO02",
+   ",LB_FL_DO03"
+  ]
+ },
+ {
+  "idx": 9105,
+  "blen": 23470,
+  "runs": 82,
+  "run_chars": 375,
+  "missed_runs": 81,
+  "missed_chars": 367,
+  "missed_sample": [
+   ",LB_BG000",
+   ",LB_BG001",
+   ",LB_BG000",
+   ",LB_BG001"
+  ]
+ },
+ {
+  "idx": 9106,
+  "blen": 557,
+  "runs": 9,
+  "run_chars": 43,
+  "missed_runs": 9,
+  "missed_chars": 43,
+  "missed_sample": [
+   "LB_SE_A00",
+   "LB_SE_B00",
+   "LB_SE_C00",
+   "LB_SE_D00"
+  ]
+ },
+ {
+  "idx": 9107,
+  "blen": 124,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9108,
+  "blen": 37257,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9109,
+  "blen": 2037,
+  "runs": 11,
+  "run_chars": 52,
+  "missed_runs": 11,
+  "missed_chars": 52,
+  "missed_sample": [
+   ",リプレイ",
+   ",リプレイ",
+   ",　Ｂ１Ｆ",
+   ",　Ｂ２Ｆ"
+  ]
+ },
+ {
+  "idx": 9110,
+  "blen": 10394,
+  "runs": 5,
+  "run_chars": 51,
+  "missed_runs": 5,
+  "missed_chars": 51,
+  "missed_sample": [
+   "■デバッグ用：勝利する",
+   "■デバッグ用：Ｐ勝する",
+   "■デバッグ用：Ｘ勝する",
+   "■デバッグ用：敗北する"
+  ]
+ },
+ {
+  "idx": 9111,
+  "blen": 17192,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9112,
+  "blen": 3364,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9113,
+  "blen": 1885,
+  "runs": 3,
+  "run_chars": 22,
+  "missed_runs": 3,
+  "missed_chars": 22,
+  "missed_sample": [
+   ",LB_BG200",
+   "沙耶はＭに目覚めました",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9120,
+  "blen": 2996,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9121,
+  "blen": 2630,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9122,
+  "blen": 5987,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9123,
+  "blen": 4031,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9124,
+  "blen": 4201,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9125,
+  "blen": 10768,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9126,
+  "blen": 14189,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9127,
+  "blen": 7762,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9128,
+  "blen": 9927,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9130,
+  "blen": 3070,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9131,
+  "blen": 3541,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9132,
+  "blen": 7698,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9133,
+  "blen": 4776,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9134,
+  "blen": 7570,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9135,
+  "blen": 8465,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9136,
+  "blen": 11104,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9137,
+  "blen": 9637,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9200,
+  "blen": 13794,
+  "runs": 86,
+  "run_chars": 536,
+  "missed_runs": 86,
+  "missed_chars": 536,
+  "missed_sample": [
+   ",GS_BG00",
+   ",GS_BG01",
+   ",GS_BG01",
+   ",GS_BG01"
+  ]
+ },
+ {
+  "idx": 9201,
+  "blen": 3421,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9202,
+  "blen": 7676,
+  "runs": 2,
+  "run_chars": 18,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9203,
+  "blen": 18565,
+  "runs": 61,
+  "run_chars": 350,
+  "missed_runs": 61,
+  "missed_chars": 350,
+  "missed_sample": [
+   ",GS_AN_BS00",
+   ",GS_AN_BS01",
+   ",GS_AN_BS02",
+   ",GS_AN_BS03"
+  ]
+ },
+ {
+  "idx": 9204,
+  "blen": 7854,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9205,
+  "blen": 3898,
+  "runs": 33,
+  "run_chars": 167,
+  "missed_runs": 33,
+  "missed_chars": 167,
+  "missed_sample": [
+   "GS_SE_A00$",
+   "GS_SE_B00$",
+   "GS_SE_B01$",
+   "GS_SE_B02$"
+  ]
+ },
+ {
+  "idx": 9206,
+  "blen": 97078,
+  "runs": 773,
+  "run_chars": 4832,
+  "missed_runs": 773,
+  "missed_chars": 4832,
+  "missed_sample": [
+   "GS_KOE_QBA00",
+   "GS_KOE_QBA00$",
+   "GS_KOE_QBA01",
+   "GS_KOE_QBA01$"
+  ]
+ },
+ {
+  "idx": 9210,
+  "blen": 4508,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9211,
+  "blen": 18830,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9220,
+  "blen": 7996,
+  "runs": 2,
+  "run_chars": 15,
+  "missed_runs": 2,
+  "missed_chars": 15,
+  "missed_sample": [
+   "GS_CLOCK_CLICK00$",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9230,
+  "blen": 27343,
+  "runs": 8,
+  "run_chars": 68,
+  "missed_runs": 6,
+  "missed_chars": 50,
+  "missed_sample": [
+   "GS_CLOCK_CLICK00$",
+   ",GS_BU_EFC01,GS_BU_EFC01",
+   ",GS_BU_EFC00,GS_BU_EFC00",
+   ",GS_BG01"
+  ]
+ },
+ {
+  "idx": 9240,
+  "blen": 26884,
+  "runs": 4,
+  "run_chars": 38,
+  "missed_runs": 4,
+  "missed_chars": 38,
+  "missed_sample": [
+   "GS_EC_CLICK01$",
+   ",GS_BU_EFC01,GS_BU_EFC01",
+   ",GS_BU_EFC00,GS_BU_EFC00",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9241,
+  "blen": 3743,
+  "runs": 2,
+  "run_chars": 16,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9242,
+  "blen": 29825,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9250,
+  "blen": 37857,
+  "runs": 4,
+  "run_chars": 38,
+  "missed_runs": 4,
+  "missed_chars": 38,
+  "missed_sample": [
+   "GS_EC_CLICK02$",
+   ",GS_BU_EFC01,GS_BU_EFC01",
+   ",GS_BU_EFC00,GS_BU_EFC00",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9260,
+  "blen": 21528,
+  "runs": 4,
+  "run_chars": 38,
+  "missed_runs": 4,
+  "missed_chars": 38,
+  "missed_sample": [
+   "GS_EC_CLICK01$",
+   ",GS_BU_EFC02,GS_BU_EFC02",
+   ",GS_BU_EFC02,GS_BU_EFC02",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9270,
+  "blen": 8058,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9280,
+  "blen": 4169,
+  "runs": 1,
+  "run_chars": 7,
+  "missed_runs": 1,
+  "missed_chars": 7,
+  "missed_sample": [
+   "ＳｅｅｎＥｎｄ"
+  ]
+ },
+ {
+  "idx": 9501,
+  "blen": 2176,
+  "runs": 6,
+  "run_chars": 42,
+  "missed_runs": 6,
+  "missed_chars": 42,
+  "missed_sample": [
+   "鈴　エンディング",
+   "来ヶ谷　エンディング",
+   ",ED00_WAKU$",
+   ",ED00_STAFF$"
+  ]
+ },
+ {
+  "idx": 9502,
+  "blen": 3515,
+  "runs": 7,
+  "run_chars": 49,
+  "missed_runs": 7,
+  "missed_chars": 49,
+  "missed_sample": [
+   "クドリャフカ　エンディング",
+   "美魚　エンディング",
+   ",ED01_BG$",
+   ",ED01_GIA$"
+  ]
+ },
+ {
+  "idx": 9503,
+  "blen": 13147,
+  "runs": 12,
+  "run_chars": 78,
+  "missed_runs": 12,
+  "missed_chars": 78,
+  "missed_sample": [
+   "小毬　エンディング",
+   "葉留佳　エンディング",
+   "来ヶ谷　エンディング",
+   ",ED02_BG$"
+  ]
+ },
+ {
+  "idx": 9504,
+  "blen": 1937,
+  "runs": 5,
+  "run_chars": 32,
+  "missed_runs": 5,
+  "missed_chars": 32,
+  "missed_sample": [
+   "鈴　エンディング",
+   ",ED03_WAKU$",
+   ",ED03_STAFF$",
+   ",ED03_STAFF$"
+  ]
+ },
+ {
+  "idx": 9505,
+  "blen": 12966,
+  "runs": 11,
+  "run_chars": 69,
+  "missed_runs": 11,
+  "missed_chars": 69,
+  "missed_sample": [
+   "佐々美　エンディング",
+   "佳奈多　エンディング",
+   ",ED04_BG$",
+   ",ED04_TITLE$"
+  ]
+ },
+ {
+  "idx": 9506,
+  "blen": 22128,
+  "runs": 31,
+  "run_chars": 174,
+  "missed_runs": 31,
+  "missed_chars": 174,
+  "missed_sample": [
+   "沙耶　エンディング",
+   ",ED05_BG00",
+   ",ED05_BG00B",
+   ",ED05_BG01"
+  ]
+ },
+ {
+  "idx": 9510,
+  "blen": 8089,
+  "runs": 10,
+  "run_chars": 102,
+  "missed_runs": 10,
+  "missed_chars": 102,
+  "missed_sample": [
+   ",ET_KM_BG00$",
+   ",ET_KM_MOJI00$",
+   "小毬０１：ここを通ったらエラー　末次",
+   ",ET_KM_MOJI02$"
+  ]
+ },
+ {
+  "idx": 9515,
+  "blen": 31420,
+  "runs": 32,
+  "run_chars": 183,
+  "missed_runs": 32,
+  "missed_chars": 183,
+  "missed_sample": [
+   "ＣＧ鑑賞",
+   ",O_CGM_BG00$",
+   ",O_CGM_PAGE00$",
+   "O_CGM_BGM"
+  ]
+ },
+ {
+  "idx": 9516,
+  "blen": 12113,
+  "runs": 16,
+  "run_chars": 101,
+  "missed_runs": 16,
+  "missed_chars": 101,
+  "missed_sample": [
+   "音楽鑑賞",
+   ",O_MM_BG00$",
+   ",O_MM_PAGE00$",
+   ",O_MM_EXIT00$"
+  ]
+ },
+ {
+  "idx": 9517,
+  "blen": 8943,
+  "runs": 27,
+  "run_chars": 174,
+  "missed_runs": 27,
+  "missed_chars": 174,
+  "missed_sample": [
+   "シーン鑑賞",
+   ",O_SCM_BG00$",
+   "O_SCM_BGM",
+   ",O_SCM_EXIT00$"
+  ]
+ },
+ {
+  "idx": 9600,
+  "blen": 79404,
+  "runs": 180,
+  "run_chars": 1199,
+  "missed_runs": 180,
+  "missed_chars": 1199,
+  "missed_sample": [
+   "NYEF_KD01",
+   "NYEF_KS01",
+   "NYEF_YK01",
+   "NYEF_YK01"
+  ]
+ },
+ {
+  "idx": 9602,
+  "blen": 33044,
+  "runs": 107,
+  "run_chars": 882,
+  "missed_runs": 107,
+  "missed_chars": 882,
+  "missed_sample": [
+   "エンディング",
+   ",NYED_CT01_01",
+   ",NYED_CT01_02",
+   ",NYED_CT02_00"
+  ]
+ },
+ {
+  "idx": 9700,
+  "blen": 1806,
+  "runs": 3,
+  "run_chars": 44,
+  "missed_runs": 3,
+  "missed_chars": 44,
+  "missed_sample": [
+   "今なら何をしても気づかれそうにもない。#",
+   "機会があったら今度何かしてみよう。#",
+   "ＳｅｅｎＥｎｄ"
+  ]
+ }
+]

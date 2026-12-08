@@ -1,0 +1,13200 @@
+{
+ "slug": "struct_aoishiro",
+ "root": "077-Aoishiro",
+ "engine": "unity-as (Agnes-style .as)",
+ "source": "F:\\Galgame\\_extract\\077-Aoishiro\\AOISHIRO HD\\AOISHIRO_HD_REMASTER_Data\\StreamingAssets\\SCRIPT\\AS_zh_cn\\AS",
+ "method": "解析 AS_zh_cn/AS 下 1247 个 .as 的 GosubS / Goto / 标签 / IF_FLAG / WIN_SELECT+SWITCH，以 sce_scr.as 为入口做深度优先走查（子程序调用就地展开）；场景＝一个含 MES 文本块的文件，其归属由「哪些 *_root 走到它」决定，再按 scene id 的字母（a=保美 b=奈美 c=汀 d=夏夜 e=琥珀 f=グランド）界定第三日目以后的归属。",
+ "route_rule": {
+  "entry": "sce_scr.as",
+  "day2_split": {
+   "code": "GosubS(a2_root) → IF_FLAG_ON(SUF_FL_c1_00)L_C2_ROOT → a2_root_02 / c2_root",
+   "reading": "第一日目见到琥珀(SUF_FL_c1_00) → 第二天后半走Ｃ侧(汀・夏夜・琥珀)；未见 → Ａ侧(保美・奈美・グランド)"
+  },
+  "route_flags_set_at": {
+   "a2_root_02": [
+    "SUF_YASUMI_ROOT",
+    "SUF_NAMI_ROOT"
+   ],
+   "c2_root": [
+    "SUF_MIGIWA_ROOT",
+    "SUF_KAYA_ROOT",
+    "SUF_KOHAKU_ROOT"
+   ],
+   "b3_root_02": [
+    "SUF_GROUND_ROOT",
+    "SUF_NAMI_ROOT"
+   ],
+   "c3_root": [
+    "SUF_NAMI_ROOT"
+   ]
+  },
+  "day3_dispatch": "sce_scr L_03_DAY：GROUND→(无入口)/KOHAKU→e3_root/KAYA→d3_root/MIGIWA→c3_root/NAMI→b3_root/YASUMI→a3_root（无旗标则落到 a3_root）",
+  "cross_jumps": {
+   "c3_root→b3_root_02": "sce_scr L_C3_ROOT 内 IF_FLAG_ON(SUF_NAMI_ROOT)L_B3_ROOT_02",
+   "b3_root_02→f3": "SCENE24 分岔 FLAG_OFF(SUF_NAMI_ROOT)+FLAG_ON(SUF_GROUND_ROOT) 后走 f3_01_00…f3_06_02"
+  }
+ },
+ "counts": {
+  "scripts": 1247,
+  "book_files": 1219,
+  "prose_files": 880,
+  "parts": 11,
+  "sections": 2153,
+  "divergence_sections": 120,
+  "cross_part_pointers": 17,
+  "by_part": {
+   "trunk": {
+    "scenes": 82
+   },
+   "a_side": {
+    "scenes": 88
+   },
+   "c_side": {
+    "scenes": 69
+   },
+   "r_yasumi": {
+    "scenes": 143
+   },
+   "r_nami": {
+    "scenes": 114
+   },
+   "r_migiwa": {
+    "scenes": 108
+   },
+   "r_kaya": {
+    "scenes": 125
+   },
+   "r_kohaku": {
+    "scenes": 84
+   },
+   "r_ground": {
+    "scenes": 59
+   },
+   "endings": {
+    "scenes": 0
+   },
+   "extra": {
+    "scenes": 8
+   }
+  }
+ },
+ "scenes": [
+  {
+   "scene": "a1_01_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 45,
+   "chars": 1671,
+   "titles": [
+    "それは物语の欠片"
+   ]
+  },
+  {
+   "scene": "a1_02_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 145,
+   "chars": 3531,
+   "titles": [
+    "南へ続く辙を辿り"
+   ]
+  },
+  {
+   "scene": "a1_03_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 73,
+   "chars": 1898,
+   "titles": [
+    "彼岸に临むは鬼ヶ岛？"
+   ]
+  },
+  {
+   "scene": "a1_04_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 164,
+   "chars": 3749,
+   "titles": [
+    "诸行无常の响あり"
+   ]
+  },
+  {
+   "scene": "a1_04_00a",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 84,
+   "chars": 1901,
+   "titles": []
+  },
+  {
+   "scene": "a1_05_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 79,
+   "chars": 1831,
+   "titles": [
+    "山寺の和尚"
+   ]
+  },
+  {
+   "scene": "a1_05_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 42,
+   "chars": 973,
+   "titles": [
+    "选択・我有印象的是红色椿花"
+   ]
+  },
+  {
+   "scene": "a1_05_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 59,
+   "chars": 1259,
+   "titles": [
+    "选択・我对这里好像有点既视感……"
+   ]
+  },
+  {
+   "scene": "a1_06_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 54,
+   "chars": 1108,
+   "titles": [
+    "働かざる者食うべからず"
+   ]
+  },
+  {
+   "scene": "a1_06_00a",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 114,
+   "chars": 2507,
+   "titles": []
+  },
+  {
+   "scene": "a1_06_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 31,
+   "chars": 768,
+   "titles": [
+    "选択・帮保美下厨。"
+   ]
+  },
+  {
+   "scene": "a1_06_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 17,
+   "chars": 349,
+   "titles": [
+    "选択・指挥庭院的扫除。"
+   ]
+  },
+  {
+   "scene": "a1_07_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 124,
+   "chars": 3070,
+   "titles": [
+    "典座の保美でございます"
+   ]
+  },
+  {
+   "scene": "a1_07_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 23,
+   "chars": 722,
+   "titles": [
+    "【选択】・称赞保美"
+   ]
+  },
+  {
+   "scene": "a1_08_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 46,
+   "chars": 996,
+   "titles": [
+    "【选択】・你其他的家人呢？"
+   ]
+  },
+  {
+   "scene": "a1_09_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 115,
+   "chars": 2560,
+   "titles": [
+    "药石的时间・良药苦口"
+   ]
+  },
+  {
+   "scene": "a1_10_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 87,
+   "chars": 2000,
+   "titles": [
+    "クロウサマの祭り"
+   ]
+  },
+  {
+   "scene": "a1_11_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 49,
+   "chars": 1045,
+   "titles": [
+    "夜のお楽しみ"
+   ]
+  },
+  {
+   "scene": "a1_11_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 36,
+   "chars": 902,
+   "titles": [
+    "【分岐】・保美の好感度が一定以上（保美Ｐ≧Ｘ）"
+   ]
+  },
+  {
+   "scene": "a1_11_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 34,
+   "chars": 804,
+   "titles": [
+    "【分岐】・保美の好感度が一定より下（保美Ｐ＜Ｘ）"
+   ]
+  },
+  {
+   "scene": "a1_12_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 16,
+   "chars": 339,
+   "titles": [
+    "潮騒に呼ばれて"
+   ]
+  },
+  {
+   "scene": "a1_12_00a",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 51,
+   "chars": 1315,
+   "titles": []
+  },
+  {
+   "scene": "a1_12_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 13,
+   "chars": 240,
+   "titles": [
+    "保美と合流。水の中で眠る奈美を発见。保美の硬直。"
+   ]
+  },
+  {
+   "scene": "a1_12_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 14,
+   "chars": 212,
+   "titles": []
+  },
+  {
+   "scene": "a1_13_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 31,
+   "chars": 969,
+   "titles": []
+  },
+  {
+   "scene": "a1_13_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 56,
+   "chars": 1278,
+   "titles": [
+    "选択・跑向少女把她抱起来"
+   ]
+  },
+  {
+   "scene": "a1_13_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 54,
+   "chars": 1161,
+   "titles": [
+    "选択・保美的样子让我很担心"
+   ]
+  },
+  {
+   "scene": "a1_14_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 78,
+   "chars": 1999,
+   "titles": [
+    "鬼の踏み石"
+   ]
+  },
+  {
+   "scene": "a1_15_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 16,
+   "chars": 241,
+   "titles": [
+    "记忆の泡が抱いた赤"
+   ]
+  },
+  {
+   "scene": "a1_15_00a",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 26,
+   "chars": 478,
+   "titles": []
+  },
+  {
+   "scene": "c1_01_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 34,
+   "chars": 815,
+   "titles": [
+    "竹箒を手に想う"
+   ]
+  },
+  {
+   "scene": "c1_01_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 5,
+   "chars": 157,
+   "titles": [
+    "分岐・选択肢で「既视感がないことも……」を选んだ"
+   ]
+  },
+  {
+   "scene": "c1_01_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 15,
+   "chars": 209,
+   "titles": [
+    "分岐・选択肢で「覚えがあるのは赤い椿」を选んだ／■分岐合流"
+   ]
+  },
+  {
+   "scene": "c1_02_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 65,
+   "chars": 1401,
+   "titles": [
+    "右は汀が电话中"
+   ]
+  },
+  {
+   "scene": "c1_03_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 49,
+   "chars": 950,
+   "titles": [
+    "寺と椿と木刀と"
+   ]
+  },
+  {
+   "scene": "c1_03_00a",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 46,
+   "chars": 971,
+   "titles": [
+    "寺と椿と木刀と"
+   ]
+  },
+  {
+   "scene": "c1_04_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 56,
+   "chars": 1170,
+   "titles": [
+    "汀と疑惑と口八丁"
+   ]
+  },
+  {
+   "scene": "c1_04_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 41,
+   "chars": 744,
+   "titles": []
+  },
+  {
+   "scene": "c1_04_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 45,
+   "chars": 870,
+   "titles": []
+  },
+  {
+   "scene": "c1_05_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 17,
+   "chars": 389,
+   "titles": [
+    "汀は何处？"
+   ]
+  },
+  {
+   "scene": "c1_05_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 3,
+   "chars": 57,
+   "titles": []
+  },
+  {
+   "scene": "c1_05_03",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 4,
+   "chars": 73,
+   "titles": []
+  },
+  {
+   "scene": "c1_05_04",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 4,
+   "chars": 78,
+   "titles": []
+  },
+  {
+   "scene": "c1_06_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 38,
+   "chars": 882,
+   "titles": [
+    "沙罗の森の夜深く"
+   ]
+  },
+  {
+   "scene": "c1_07_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 109,
+   "chars": 2584,
+   "titles": [
+    "椿的精灵",
+    "抜刀"
+   ]
+  },
+  {
+   "scene": "c1_07_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 10,
+   "chars": 178,
+   "titles": [
+    "选択・帰って寝る"
+   ]
+  },
+  {
+   "scene": "c1_07_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 23,
+   "chars": 421,
+   "titles": [
+    "选択・まだ汀を捜す"
+   ]
+  },
+  {
+   "scene": "c1_08_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 97,
+   "chars": 2035,
+   "titles": [
+    "获物が挂かるを待ちいたり"
+   ]
+  },
+  {
+   "scene": "c1_08_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 61,
+   "chars": 1312,
+   "titles": []
+  },
+  {
+   "scene": "c1_08_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 48,
+   "chars": 803,
+   "titles": []
+  },
+  {
+   "scene": "c1_09_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 69,
+   "chars": 1391,
+   "titles": [
+    "流れ着いた人"
+   ]
+  },
+  {
+   "scene": "c1_09_01",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 36,
+   "chars": 744,
+   "titles": [
+    "分岐・「狩衣姿の人の人を见た」を选択した"
+   ]
+  },
+  {
+   "scene": "c1_09_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 21,
+   "chars": 472,
+   "titles": [
+    "分岐・「何でもないと误魔化す」を选択した"
+   ]
+  },
+  {
+   "scene": "c1_10_00",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 42,
+   "chars": 844,
+   "titles": [
+    "寝耳に水"
+   ]
+  },
+  {
+   "scene": "c1_10_02",
+   "day": 1,
+   "host": "trunk",
+   "callers": [
+    "a1_root"
+   ],
+   "records": 8,
+   "chars": 139,
+   "titles": [
+    "【分岐】琥珀を见た。"
+   ]
+  },
+  {
+   "scene": "a2_01_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 76,
+   "chars": 1650,
+   "titles": [
+    "いろいろあった次の朝（済）"
+   ]
+  },
+  {
+   "scene": "a2_01_01",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 2,
+   "chars": 35,
+   "titles": [
+    "保美・奈美ルート用（済）"
+   ]
+  },
+  {
+   "scene": "a2_01_02",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 20,
+   "chars": 550,
+   "titles": [
+    "分岐・「少女に駆け寄り抱き上げる」を选択（済）"
+   ]
+  },
+  {
+   "scene": "a2_01_03",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 8,
+   "chars": 193,
+   "titles": [
+    "分岐・「保美の様子が気に挂かる」を选択（済）"
+   ]
+  },
+  {
+   "scene": "a2_01_04",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 3,
+   "chars": 84,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "a2_01_04a",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 11,
+   "chars": 233,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "a2_01_04b",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 38,
+   "chars": 833,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "a2_01_05",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 66,
+   "chars": 1399,
+   "titles": [
+    "选択・担心两人的身体状况（済）"
+   ]
+  },
+  {
+   "scene": "a2_01_06",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 68,
+   "chars": 1540,
+   "titles": [
+    "选択・去看看昨晚的少女的状况（奈美＋）（済）"
+   ]
+  },
+  {
+   "scene": "a2_02_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 51,
+   "chars": 1065,
+   "titles": [
+    "浜辺を走る少女たち（済）"
+   ]
+  },
+  {
+   "scene": "a2_03_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 89,
+   "chars": 1717,
+   "titles": [
+    "过去と现在（済）"
+   ]
+  },
+  {
+   "scene": "a2_04_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 77,
+   "chars": 1698,
+   "titles": [
+    "八年前の夏のこと（済）"
+   ]
+  },
+  {
+   "scene": "a2_05_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 17,
+   "chars": 484,
+   "titles": [
+    "百子、再び吠える（済）"
+   ]
+  },
+  {
+   "scene": "a2_05_01",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 64,
+   "chars": 1527,
+   "titles": [
+    "a2_05_01（済）"
+   ]
+  },
+  {
+   "scene": "a2_06_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 120,
+   "chars": 3090,
+   "titles": [
+    "蜘蛛讨ち（済）"
+   ]
+  },
+  {
+   "scene": "a2_07_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 30,
+   "chars": 677,
+   "titles": [
+    "夏场もアップはしっかりと（済）"
+   ]
+  },
+  {
+   "scene": "a2_07_01",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 84,
+   "chars": 1715,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）"
+   ]
+  },
+  {
+   "scene": "a2_08_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 24,
+   "chars": 498,
+   "titles": [
+    "百子、三度吠える（済）"
+   ]
+  },
+  {
+   "scene": "a2_08_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02",
+    "c2_root"
+   ],
+   "records": 100,
+   "chars": 2291,
+   "titles": []
+  },
+  {
+   "scene": "a2_08_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 39,
+   "chars": 729,
+   "titles": [
+    "选択・帮保美采买（保美ルート）（済）"
+   ]
+  },
+  {
+   "scene": "a2_08_03",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 26,
+   "chars": 565,
+   "titles": [
+    "选択・昨夜の少女の様子を见る（奈美ルート）（済）"
+   ]
+  },
+  {
+   "scene": "a2_09_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 57,
+   "chars": 1663,
+   "titles": [
+    "卯奈咲観光案内（済）"
+   ]
+  },
+  {
+   "scene": "a2_10_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 7,
+   "chars": 157,
+   "titles": [
+    "电话に出れんわ（済）"
+   ]
+  },
+  {
+   "scene": "a2_10_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 26,
+   "chars": 549,
+   "titles": [
+    "选択・自分が出る（済）"
+   ]
+  },
+  {
+   "scene": "a2_10_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 34,
+   "chars": 798,
+   "titles": [
+    "选択・请保美接（済）"
+   ]
+  },
+  {
+   "scene": "a2_10_03",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 32,
+   "chars": 682,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "a2_10_04",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 53,
+   "chars": 1115,
+   "titles": [
+    "选択・不行啦（済）"
+   ]
+  },
+  {
+   "scene": "a2_10_05",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 23,
+   "chars": 375,
+   "titles": [
+    "选択・好像也不错（済）"
+   ]
+  },
+  {
+   "scene": "a2_11_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 37,
+   "chars": 905,
+   "titles": [
+    "ショッピングな出来事（済）"
+   ]
+  },
+  {
+   "scene": "a2_11_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 42,
+   "chars": 809,
+   "titles": [
+    "选択・不绕远路（済）"
+   ]
+  },
+  {
+   "scene": "a2_11_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 29,
+   "chars": 604,
+   "titles": [
+    "选択・绕远路（済）"
+   ]
+  },
+  {
+   "scene": "a2_12_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 6,
+   "chars": 175,
+   "titles": [
+    "卯奈咲にももちろんある（済）"
+   ]
+  },
+  {
+   "scene": "a2_12_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 26,
+   "chars": 496,
+   "titles": [
+    "选択・全国开卖・猪肝汉堡（済）"
+   ]
+  },
+  {
+   "scene": "a2_12_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 10,
+   "chars": 225,
+   "titles": [
+    "选択・限量・卯良岛汉堡"
+   ]
+  },
+  {
+   "scene": "a2_12_03",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 23,
+   "chars": 534,
+   "titles": [
+    "选択・夏季限定・北极熊刨冰（済）"
+   ]
+  },
+  {
+   "scene": "a2_12_04",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 27,
+   "chars": 519,
+   "titles": [
+    "合流（済）"
+   ]
+  },
+  {
+   "scene": "a2_13_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 75,
+   "chars": 1483,
+   "titles": [
+    "どこまでさらそう玉の肌（済）"
+   ]
+  },
+  {
+   "scene": "a2_13_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 26,
+   "chars": 670,
+   "titles": [
+    "选択・フリルのついたピンクの花柄ビキニ（済）"
+   ]
+  },
+  {
+   "scene": "a2_13_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 23,
+   "chars": 503,
+   "titles": [
+    "选択・オレンジベースの水玉ビキニ（済）"
+   ]
+  },
+  {
+   "scene": "a2_13_03",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 22,
+   "chars": 458,
+   "titles": [
+    "选択・凉しげな水色のＡラインワンピース（済）"
+   ]
+  },
+  {
+   "scene": "a2_13_04",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 68,
+   "chars": 1269,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "a2_14_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 108,
+   "chars": 2283,
+   "titles": [
+    "うつされたもの（済）（？）"
+   ]
+  },
+  {
+   "scene": "a2_15_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 11,
+   "chars": 286,
+   "titles": [
+    "爷さんが夜なべをして（导入その１）（済）"
+   ]
+  },
+  {
+   "scene": "a2_15_00a",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 10,
+   "chars": 230,
+   "titles": [
+    "爷さんが夜なべをして（导入その２）（済）"
+   ]
+  },
+  {
+   "scene": "a2_15_00b",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 20,
+   "chars": 338,
+   "titles": []
+  },
+  {
+   "scene": "a2_15_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 39,
+   "chars": 1014,
+   "titles": []
+  },
+  {
+   "scene": "a2_16_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 69,
+   "chars": 1749,
+   "titles": [
+    "ヒノクスリ（済）"
+   ]
+  },
+  {
+   "scene": "a2_17_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02",
+    "c2_root"
+   ],
+   "records": 60,
+   "chars": 1283,
+   "titles": [
+    "冷しゃぶしゃぶしゃぶ（済）"
+   ]
+  },
+  {
+   "scene": "a2_17_00a",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 15,
+   "chars": 336,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "a2_18_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 38,
+   "chars": 837,
+   "titles": [
+    "极楽に近い场所（済）"
+   ]
+  },
+  {
+   "scene": "a2_18_00a",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 83,
+   "chars": 1795,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）"
+   ]
+  },
+  {
+   "scene": "a2_18_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 67,
+   "chars": 1170,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）"
+   ]
+  },
+  {
+   "scene": "a2_18_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 4,
+   "chars": 55,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）"
+   ]
+  },
+  {
+   "scene": "a2_19_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 151,
+   "chars": 4522,
+   "titles": [
+    "髪の长い女の话Ⅰ（済）"
+   ]
+  },
+  {
+   "scene": "a2_20_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 103,
+   "chars": 2289,
+   "titles": [
+    "髪の长い女の话Ⅱ（済）"
+   ]
+  },
+  {
+   "scene": "a2_21_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 93,
+   "chars": 2320,
+   "titles": [
+    "霊感のある人ぞ曰く（済）"
+   ]
+  },
+  {
+   "scene": "a2_22_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02",
+    "c2_root"
+   ],
+   "records": 43,
+   "chars": 1079,
+   "titles": [
+    "阵中见舞いを手に入れろ"
+   ]
+  },
+  {
+   "scene": "a2_22_00a",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 15,
+   "chars": 328,
+   "titles": []
+  },
+  {
+   "scene": "a2_22_00b",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02",
+    "c2_root"
+   ],
+   "records": 12,
+   "chars": 364,
+   "titles": []
+  },
+  {
+   "scene": "a2_22_00c",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 53,
+   "chars": 1033,
+   "titles": []
+  },
+  {
+   "scene": "a2_23_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 51,
+   "chars": 1221,
+   "titles": [
+    "既视感のある光景"
+   ]
+  },
+  {
+   "scene": "a2_23_00a",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 65,
+   "chars": 1370,
+   "titles": []
+  },
+  {
+   "scene": "a2_23_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 32,
+   "chars": 599,
+   "titles": [
+    "选択・保美の侧を离れない"
+   ]
+  },
+  {
+   "scene": "a2_23_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 48,
+   "chars": 889,
+   "titles": [
+    "选択・あやしい影を确かめに行く"
+   ]
+  },
+  {
+   "scene": "a2_23_03",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 12,
+   "chars": 220,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "a2_23_04",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 12,
+   "chars": 220,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "a2_23_05",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 86,
+   "chars": 1736,
+   "titles": []
+  },
+  {
+   "scene": "a2_24_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 28,
+   "chars": 527,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "瑠璃の宫处"
+   ]
+  },
+  {
+   "scene": "a2_25_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 30,
+   "chars": 515,
+   "titles": [
+    "鬼の呼び声"
+   ]
+  },
+  {
+   "scene": "b2_01_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 51,
+   "chars": 1187,
+   "titles": [
+    "睡り姫（済）"
+   ]
+  },
+  {
+   "scene": "b2_02_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 73,
+   "chars": 1480,
+   "titles": [
+    "百子、乱入す（済）"
+   ]
+  },
+  {
+   "scene": "b2_02_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 123,
+   "chars": 2704,
+   "titles": [
+    "选択・百子を追い挂ける"
+   ]
+  },
+  {
+   "scene": "b2_02_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 33,
+   "chars": 752,
+   "titles": [
+    "爷さんが夜なべをして（导入その３）（済）"
+   ]
+  },
+  {
+   "scene": "b2_02_03",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 15,
+   "chars": 253,
+   "titles": [
+    "选択・少女についている"
+   ]
+  },
+  {
+   "scene": "b2_03_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 78,
+   "chars": 1347,
+   "titles": [
+    "まぶたの向こうに海の色"
+   ]
+  },
+  {
+   "scene": "b2_03_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 5,
+   "chars": 73,
+   "titles": [
+    "选択・无理にでも寝かせる"
+   ]
+  },
+  {
+   "scene": "b2_03_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 4,
+   "chars": 59,
+   "titles": [
+    "选択・仕方がないので连れていく"
+   ]
+  },
+  {
+   "scene": "b2_03_03",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 42,
+   "chars": 836,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "b2_04_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 125,
+   "chars": 2464,
+   "titles": [
+    "あちらを立てれば"
+   ]
+  },
+  {
+   "scene": "b2_05_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 76,
+   "chars": 1851,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "お色直し"
+   ]
+  },
+  {
+   "scene": "b2_06_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 73,
+   "chars": 1425,
+   "titles": [
+    "なみをまといて"
+   ]
+  },
+  {
+   "scene": "b2_07_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 124,
+   "chars": 2861,
+   "titles": [
+    "玉葱と真珠"
+   ]
+  },
+  {
+   "scene": "b2_08_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 18,
+   "chars": 457,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "ちのみごのように"
+   ]
+  },
+  {
+   "scene": "b2_08_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 39,
+   "chars": 850,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・奈美を止めない"
+   ]
+  },
+  {
+   "scene": "b2_08_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 14,
+   "chars": 333,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・奈美を止める"
+   ]
+  },
+  {
+   "scene": "b2_09_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02",
+    "c2_root"
+   ],
+   "records": 74,
+   "chars": 1912,
+   "titles": [
+    "分岐合流／■◇祝・肉解禁"
+   ]
+  },
+  {
+   "scene": "b2_09_00a",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 10,
+   "chars": 214,
+   "titles": [
+    "ここまで「C2_12_00」と同（済）"
+   ]
+  },
+  {
+   "scene": "b2_10_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 28,
+   "chars": 669,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "髪と伤"
+   ]
+  },
+  {
+   "scene": "b2_10_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 48,
+   "chars": 1104,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・奈美を止めない"
+   ]
+  },
+  {
+   "scene": "b2_10_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 22,
+   "chars": 394,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・奈美を止める"
+   ]
+  },
+  {
+   "scene": "b2_11_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 29,
+   "chars": 597,
+   "titles": [
+    "河童の话（済）"
+   ]
+  },
+  {
+   "scene": "b2_11_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 16,
+   "chars": 402,
+   "titles": [
+    "分岐・奈美を止めない（済）"
+   ]
+  },
+  {
+   "scene": "b2_11_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 21,
+   "chars": 422,
+   "titles": [
+    "分岐・奈美を止める（済）"
+   ]
+  },
+  {
+   "scene": "b2_11_03",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02",
+    "c2_root"
+   ],
+   "records": 43,
+   "chars": 1048,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "b2_12_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 17,
+   "chars": 375,
+   "titles": [
+    "おやすみの时间（済）"
+   ]
+  },
+  {
+   "scene": "b2_12_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 16,
+   "chars": 326,
+   "titles": [
+    "选択・奈美と寝る（済）"
+   ]
+  },
+  {
+   "scene": "b2_12_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 37,
+   "chars": 588,
+   "titles": [
+    "选択・邻の部屋に戻る（済）"
+   ]
+  },
+  {
+   "scene": "b2_13_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 17,
+   "chars": 223,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "浮かぶ水泡"
+   ]
+  },
+  {
+   "scene": "b2_14_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 43,
+   "chars": 905,
+   "titles": [
+    "面影"
+   ]
+  },
+  {
+   "scene": "b2_15_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 69,
+   "chars": 1423,
+   "titles": [
+    "夜の海"
+   ]
+  },
+  {
+   "scene": "b2_15_01",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 52,
+   "chars": 1187,
+   "titles": [
+    "选択・确かめに行く"
+   ]
+  },
+  {
+   "scene": "b2_15_02",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 28,
+   "chars": 486,
+   "titles": [
+    "选択・気のせいだろう"
+   ]
+  },
+  {
+   "scene": "b2_16_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 96,
+   "chars": 1888,
+   "titles": [
+    "这々の体"
+   ]
+  },
+  {
+   "scene": "b2_17_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 27,
+   "chars": 522,
+   "titles": [
+    "子供はおやすみの时间（済）"
+   ]
+  },
+  {
+   "scene": "b2_18_00",
+   "day": 2,
+   "host": "a_side",
+   "callers": [
+    "a2_root_02"
+   ],
+   "records": 28,
+   "chars": 515,
+   "titles": [
+    "夜更かしモード（済）"
+   ]
+  },
+  {
+   "scene": "a3_01_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "e3_root"
+   ],
+   "records": 55,
+   "chars": 1183,
+   "titles": [
+    "姫さまは见た！（済）"
+   ]
+  },
+  {
+   "scene": "a3_01_00a",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 28,
+   "chars": 467,
+   "titles": [
+    "※「a3_01_00」の続き（済）"
+   ]
+  },
+  {
+   "scene": "a3_01_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 10,
+   "chars": 200,
+   "titles": [
+    "选択・和尚に相谈する（済）"
+   ]
+  },
+  {
+   "scene": "a3_01_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "e3_root"
+   ],
+   "records": 11,
+   "chars": 213,
+   "titles": [
+    "选択・朝练に行ってから（済）"
+   ]
+  },
+  {
+   "scene": "a3_02_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "e3_root"
+   ],
+   "records": 36,
+   "chars": 673,
+   "titles": [
+    "鬼の哭く声（済）"
+   ]
+  },
+  {
+   "scene": "a3_03_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 42,
+   "chars": 710,
+   "titles": [
+    "座ればわかる？（済）",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "a3_03_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 58,
+   "chars": 1551,
+   "titles": [
+    "选択・昨夜のことを忏悔する（済）"
+   ]
+  },
+  {
+   "scene": "a3_03_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 16,
+   "chars": 381,
+   "titles": [
+    "选択・…………（済）"
+   ]
+  },
+  {
+   "scene": "a3_04_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "b3_root",
+    "c3_root",
+    "d3_root",
+    "e3_root"
+   ],
+   "records": 21,
+   "chars": 429,
+   "titles": [
+    "分岐合流／■◇朝食の决断（済）"
+   ]
+  },
+  {
+   "scene": "a3_04_00a",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "b3_root",
+    "c3_root",
+    "e3_root"
+   ],
+   "records": 21,
+   "chars": 352,
+   "titles": [
+    "※「a3_04_00」の続き（済）"
+   ]
+  },
+  {
+   "scene": "a3_04_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "b3_root",
+    "c3_root",
+    "e3_root"
+   ],
+   "records": 21,
+   "chars": 536,
+   "titles": [
+    "选択・引き上げる（済）"
+   ]
+  },
+  {
+   "scene": "a3_04_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "c3_root",
+    "e3_root"
+   ],
+   "records": 11,
+   "chars": 245,
+   "titles": [
+    "选択・しばらく様子见（済）"
+   ]
+  },
+  {
+   "scene": "a3_05_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "b3_root",
+    "c3_root",
+    "e3_root"
+   ],
+   "records": 40,
+   "chars": 723,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■",
+    "青い城へ――乙姫を残して（〆）（済）（？）【未】",
+    "NORMAL END■"
+   ]
+  },
+  {
+   "scene": "a3_06_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 69,
+   "chars": 1426,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "ヒア・カム・ザ・ニュー・チャレンジャー"
+   ]
+  },
+  {
+   "scene": "a3_06_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 56,
+   "chars": 1146,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・挑発に乗らない"
+   ]
+  },
+  {
+   "scene": "a3_06_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 32,
+   "chars": 528,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・仕合ってみる"
+   ]
+  },
+  {
+   "scene": "a3_07_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 83,
+   "chars": 1473,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "蛇の目"
+   ]
+  },
+  {
+   "scene": "a3_08_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "b3_root"
+   ],
+   "records": 40,
+   "chars": 943,
+   "titles": [
+    "三日目のお昼（済）"
+   ]
+  },
+  {
+   "scene": "a3_09_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 37,
+   "chars": 705,
+   "titles": [
+    "保美と海へ行こう（済）"
+   ]
+  },
+  {
+   "scene": "a3_10_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "b3_root"
+   ],
+   "records": 24,
+   "chars": 440,
+   "titles": [
+    "汀、水际を断わる（済）"
+   ]
+  },
+  {
+   "scene": "a3_10_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 16,
+   "chars": 379,
+   "titles": [
+    "分岐・水着を买った（済）"
+   ]
+  },
+  {
+   "scene": "a3_10_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 25,
+   "chars": 427,
+   "titles": [
+    "分岐・水着を买ってこられた（奈美ルートからの派生）（済）"
+   ]
+  },
+  {
+   "scene": "a3_10_03",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 19,
+   "chars": 399,
+   "titles": [
+    "分岐・水着を持っていない（済）"
+   ]
+  },
+  {
+   "scene": "a3_11_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "b3_root",
+    "c4_root",
+    "d3_root",
+    "e4_root"
+   ],
+   "records": 38,
+   "chars": 928,
+   "titles": [
+    "白いビキニと白い砂（済）"
+   ]
+  },
+  {
+   "scene": "a3_12_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 66,
+   "chars": 1513,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "紫外线対策は十代から"
+   ]
+  },
+  {
+   "scene": "a3_12_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 36,
+   "chars": 549,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・和尚に相谈した"
+   ]
+  },
+  {
+   "scene": "a3_12_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 15,
+   "chars": 336,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・和尚に相谈していない"
+   ]
+  },
+  {
+   "scene": "a3_13_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 79,
+   "chars": 1617,
+   "titles": [
+    "竜宫の宝守り（？）"
+   ]
+  },
+  {
+   "scene": "a3_14_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 29,
+   "chars": 580,
+   "titles": [
+    "はじめてのおかいもの？（済）"
+   ]
+  },
+  {
+   "scene": "a3_14_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 34,
+   "chars": 858,
+   "titles": [
+    "分岐・２日目朝に「ふたりの体调が気になる」を选択（カレー话をした）"
+   ]
+  },
+  {
+   "scene": "a3_15_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "b3_root",
+    "c3_root",
+    "e3_root"
+   ],
+   "records": 61,
+   "chars": 1240,
+   "titles": [
+    "手巻きでまきまき（済）"
+   ]
+  },
+  {
+   "scene": "a3_16_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 48,
+   "chars": 1097,
+   "titles": [
+    "ふしんなひとびと"
+   ]
+  },
+  {
+   "scene": "a3_16_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 23,
+   "chars": 490,
+   "titles": [
+    "选択・见张り続行"
+   ]
+  },
+  {
+   "scene": "a3_16_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 11,
+   "chars": 212,
+   "titles": [
+    "分岐・汀の使命を闻いていない"
+   ]
+  },
+  {
+   "scene": "a3_16_02a",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 14,
+   "chars": 352,
+   "titles": [
+    "(a3_16_02)と(a3_16_05)の両スクリプトから。"
+   ]
+  },
+  {
+   "scene": "a3_16_03",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 12,
+   "chars": 240,
+   "titles": [
+    "分岐・汀の使命を闻いている"
+   ]
+  },
+  {
+   "scene": "a3_16_04",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 81,
+   "chars": 1909,
+   "titles": [
+    "选択・后を追う"
+   ]
+  },
+  {
+   "scene": "a3_16_05",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 5,
+   "chars": 66,
+   "titles": [
+    "选択・见张りを优先"
+   ]
+  },
+  {
+   "scene": "a3_16_06",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "e3_root"
+   ],
+   "records": 18,
+   "chars": 373,
+   "titles": [
+    "合流"
+   ]
+  },
+  {
+   "scene": "a3_16_07",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 10,
+   "chars": 174,
+   "titles": [
+    "选択・もう寝る"
+   ]
+  },
+  {
+   "scene": "a3_17_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 137,
+   "chars": 3081,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "海の鬼"
+   ]
+  },
+  {
+   "scene": "a3_17_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 3,
+   "chars": 28,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・答えを待つ"
+   ]
+  },
+  {
+   "scene": "a3_17_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 21,
+   "chars": 414,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・汀に助けを求める"
+   ]
+  },
+  {
+   "scene": "a3_17_03",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 30,
+   "chars": 505,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・ひとりで寺に戻る"
+   ]
+  },
+  {
+   "scene": "a3_18_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 1,
+   "chars": 3,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "鬼来たる（〆）"
+   ]
+  },
+  {
+   "scene": "a3_18_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "c3_root_02",
+    "d3_root"
+   ],
+   "records": 19,
+   "chars": 341,
+   "titles": [
+    "夏夜登场使い回し部分"
+   ]
+  },
+  {
+   "scene": "a3_18_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 45,
+   "chars": 699,
+   "titles": [
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "a3_19_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 120,
+   "chars": 2549,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "鬼を切るもの"
+   ]
+  },
+  {
+   "scene": "a3_19_01",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 26,
+   "chars": 678,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・とっさにかばう"
+   ]
+  },
+  {
+   "scene": "a3_19_02",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 12,
+   "chars": 226,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・汀と仕合っていない"
+   ]
+  },
+  {
+   "scene": "a3_19_03",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 61,
+   "chars": 1287,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・汀と仕合っている"
+   ]
+  },
+  {
+   "scene": "a3_19_04",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 9,
+   "chars": 143,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・汀を说得する"
+   ]
+  },
+  {
+   "scene": "a3_19_05",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 82,
+   "chars": 1539,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・保美に呼びかける"
+   ]
+  },
+  {
+   "scene": "a3_19_06",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 55,
+   "chars": 1021,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・ただ见ていた"
+   ]
+  },
+  {
+   "scene": "a3_20_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 178,
+   "chars": 3702,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "约束"
+   ]
+  },
+  {
+   "scene": "a3_21_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 83,
+   "chars": 1839,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "私の生命をあなたの中へ"
+   ]
+  },
+  {
+   "scene": "a3_22_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 9,
+   "chars": 141,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "鬼が向かうは鬼ヶ岛"
+   ]
+  },
+  {
+   "scene": "a3_23_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 40,
+   "chars": 777,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■",
+    "眠り姫（〆）（済）",
+    "NORMAL END■"
+   ]
+  },
+  {
+   "scene": "a3_24_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root"
+   ],
+   "records": 50,
+   "chars": 1008,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "金缚り"
+   ]
+  },
+  {
+   "scene": "a3_25_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "e3_root"
+   ],
+   "records": 72,
+   "chars": 1390,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "幽霊"
+   ]
+  },
+  {
+   "scene": "a3_26_00",
+   "day": 3,
+   "host": "r_yasumi",
+   "callers": [
+    "a3_root",
+    "e3_root"
+   ],
+   "records": 68,
+   "chars": 1416,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■",
+    "深い处へ沈み逝く（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "a4_01_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 23,
+   "chars": 355,
+   "titles": [
+    "被害者のいない朝"
+   ]
+  },
+  {
+   "scene": "a4_02_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root",
+    "e4_root"
+   ],
+   "records": 24,
+   "chars": 430,
+   "titles": [
+    "明日出立する予定（済）"
+   ]
+  },
+  {
+   "scene": "a4_02_00a",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 7,
+   "chars": 133,
+   "titles": [
+    "※绫代体调良し部分（済）"
+   ]
+  },
+  {
+   "scene": "a4_02_00b",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root",
+    "b4_root",
+    "c4_root",
+    "e4_root"
+   ],
+   "records": 13,
+   "chars": 264,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "a4_02_00b2",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root",
+    "c4_root",
+    "e4_root"
+   ],
+   "records": 15,
+   "chars": 296,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "a4_02_00c",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 9,
+   "chars": 140,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "a4_02_01",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 48,
+   "chars": 925,
+   "titles": [
+    "选択・离れれば……（済）"
+   ]
+  },
+  {
+   "scene": "a4_02_02",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 20,
+   "chars": 319,
+   "titles": [
+    "选択・行ってみるべき（済）"
+   ]
+  },
+  {
+   "scene": "a4_03_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 25,
+   "chars": 454,
+   "titles": [
+    "さっき食べたばかりなのに（済）"
+   ]
+  },
+  {
+   "scene": "a4_04_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 14,
+   "chars": 339,
+   "titles": [
+    "青と白の空の下へ（〆）【未】"
+   ]
+  },
+  {
+   "scene": "a4_05_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 57,
+   "chars": 1112,
+   "titles": [
+    "彼女の过去を抱く岛へ（済）"
+   ]
+  },
+  {
+   "scene": "a4_06_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 70,
+   "chars": 1280,
+   "titles": [
+    "常咲きの椿の森へ（済）"
+   ]
+  },
+  {
+   "scene": "a4_07_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 87,
+   "chars": 1705,
+   "titles": [
+    "アストラル（済）"
+   ]
+  },
+  {
+   "scene": "a4_08_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 17,
+   "chars": 334,
+   "titles": [
+    "好事魔多し（済）"
+   ]
+  },
+  {
+   "scene": "a4_08_01",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 21,
+   "chars": 399,
+   "titles": [
+    "选択・虎穴に入らんずば……（済）"
+   ]
+  },
+  {
+   "scene": "a4_08_02",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 8,
+   "chars": 144,
+   "titles": [
+    "选択・休ませる（済）"
+   ]
+  },
+  {
+   "scene": "a4_08_03",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 19,
+   "chars": 380,
+   "titles": [
+    "选択・腹が减っては……（済）"
+   ]
+  },
+  {
+   "scene": "a4_08_04",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 15,
+   "chars": 276,
+   "titles": [
+    "选択・君子危うきに……（済）"
+   ]
+  },
+  {
+   "scene": "a4_09_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 38,
+   "chars": 724,
+   "titles": [
+    "岚の前に温もりを"
+   ]
+  },
+  {
+   "scene": "a4_10_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 4,
+   "chars": 39,
+   "titles": [
+    "门の番人（済）"
+   ]
+  },
+  {
+   "scene": "a4_10_01",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root",
+    "b4_root"
+   ],
+   "records": 5,
+   "chars": 134,
+   "titles": [
+    "宗次登场シーン使い回し用"
+   ]
+  },
+  {
+   "scene": "a4_10_02",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 22,
+   "chars": 472,
+   "titles": []
+  },
+  {
+   "scene": "a4_11_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 4,
+   "chars": 62,
+   "titles": [
+    "鬼の居ぬ间に（済）"
+   ]
+  },
+  {
+   "scene": "a4_12_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 67,
+   "chars": 1554,
+   "titles": [
+    "书に在る记録と私の记忆（済）（★）"
+   ]
+  },
+  {
+   "scene": "a4_13_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 19,
+   "chars": 434,
+   "titles": [
+    "长子と等しい血を持つ娘"
+   ]
+  },
+  {
+   "scene": "a4_13_01",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 16,
+   "chars": 370,
+   "titles": [
+    "长子と等しい血を持つ娘（别导入）（済）"
+   ]
+  },
+  {
+   "scene": "a4_13_01a",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 5,
+   "chars": 120,
+   "titles": []
+  },
+  {
+   "scene": "a4_13_02",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 55,
+   "chars": 1226,
+   "titles": [
+    "大分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "a4_14_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 50,
+   "chars": 963,
+   "titles": [
+    "既视と重なる（〆）（済）"
+   ]
+  },
+  {
+   "scene": "a4_15_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 29,
+   "chars": 505,
+   "titles": [
+    "沈む世界の水の记忆（済）"
+   ]
+  },
+  {
+   "scene": "a4_16_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 63,
+   "chars": 1294,
+   "titles": [
+    "二人二脚（済）"
+   ]
+  },
+  {
+   "scene": "a4_16_01",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 25,
+   "chars": 483,
+   "titles": [
+    "选択・戻れるわけがない（済）"
+   ]
+  },
+  {
+   "scene": "a4_16_02",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 24,
+   "chars": 359,
+   "titles": [
+    "选択・戻る（済）"
+   ]
+  },
+  {
+   "scene": "a4_17_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 30,
+   "chars": 534,
+   "titles": [
+    "白む彼方の日が射す前に（〆）（済）"
+   ]
+  },
+  {
+   "scene": "a4_18_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 41,
+   "chars": 747,
+   "titles": [
+    "赤い椿の褥の上で（済）"
+   ]
+  },
+  {
+   "scene": "a4_19_00",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 15,
+   "chars": 400,
+   "titles": [
+    "《器》（済）"
+   ]
+  },
+  {
+   "scene": "a4_19_01",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 30,
+   "chars": 631,
+   "titles": [
+    "选択・私の身体に依るといい（済）"
+   ]
+  },
+  {
+   "scene": "a4_19_02",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 14,
+   "chars": 239,
+   "titles": [
+    "选択・蜘蛛讨ちに依る（済）"
+   ]
+  },
+  {
+   "scene": "a4_19_03",
+   "day": 4,
+   "host": "r_yasumi",
+   "callers": [
+    "a4_root"
+   ],
+   "records": 8,
+   "chars": 171,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "a5_01_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 42,
+   "chars": 902,
+   "titles": [
+    "涡中に目覚めて（済）（？）"
+   ]
+  },
+  {
+   "scene": "a5_02_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 83,
+   "chars": 1977,
+   "titles": [
+    "根方の屋敷に眠る少女（済）"
+   ]
+  },
+  {
+   "scene": "a5_03_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 36,
+   "chars": 777,
+   "titles": [
+    "奈美の正体"
+   ]
+  },
+  {
+   "scene": "a5_04_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 82,
+   "chars": 1952,
+   "titles": [
+    "玉依姫（済）"
+   ]
+  },
+  {
+   "scene": "a5_04_01",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 7,
+   "chars": 150,
+   "titles": [
+    "选択・奈美の身体で行く（済）"
+   ]
+  },
+  {
+   "scene": "a5_04_02",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 12,
+   "chars": 230,
+   "titles": [
+    "选択・奈美の身体を隠す（済）"
+   ]
+  },
+  {
+   "scene": "a5_05_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 38,
+   "chars": 939,
+   "titles": [
+    "祭殿への路（奈美）（済）"
+   ]
+  },
+  {
+   "scene": "a5_06_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 33,
+   "chars": 766,
+   "titles": [
+    "祭殿への路（保美）（済）"
+   ]
+  },
+  {
+   "scene": "a5_07_01",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 34,
+   "chars": 718,
+   "titles": [
+    "瑠璃の宫处を摸した圣域（奈美）（済）"
+   ]
+  },
+  {
+   "scene": "a5_07_02",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 21,
+   "chars": 429,
+   "titles": [
+    "瑠璃の宫处を摸した圣域（保美）（済）"
+   ]
+  },
+  {
+   "scene": "a5_07_03",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 23,
+   "chars": 487,
+   "titles": [
+    "【分岐合流】（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 34,
+   "chars": 759,
+   "titles": [
+    "只眼の白き鬼使い（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_01",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 11,
+   "chars": 238,
+   "titles": [
+    "分岐・奈美の身体で行く（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_02",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 5,
+   "chars": 111,
+   "titles": [
+    "选択・奈美の身体を隠す（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_03",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 14,
+   "chars": 354,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_04",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 5,
+   "chars": 78,
+   "titles": [
+    "选択・《剣》は持っていない（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_05",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 8,
+   "chars": 190,
+   "titles": [
+    "选択・蜘蛛讨ちを渡す（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_06",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 7,
+   "chars": 104,
+   "titles": [
+    "分岐・蜘蛛讨ち凭依（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_07",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 11,
+   "chars": 204,
+   "titles": [
+    "分岐・「奈美の身体を隠す」（済）"
+   ]
+  },
+  {
+   "scene": "a5_08_08",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 20,
+   "chars": 461,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "a5_09_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 61,
+   "chars": 1050,
+   "titles": [
+    "剣难（済）"
+   ]
+  },
+  {
+   "scene": "a5_10_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 60,
+   "chars": 1075,
+   "titles": [
+    "依りて凭きて缚るもの（済）"
+   ]
+  },
+  {
+   "scene": "a5_11_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 34,
+   "chars": 630,
+   "titles": [
+    "前门の虎・后门の艮（済）"
+   ]
+  },
+  {
+   "scene": "a5_11_01",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 12,
+   "chars": 151,
+   "titles": [
+    "分岐・それ以外（◇前门の虎・后门の艮）（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "a5_12_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 52,
+   "chars": 1020,
+   "titles": [
+    "彼女の内に在る《力》／分岐・蜘蛛讨ち凭依（済）"
+   ]
+  },
+  {
+   "scene": "a5_12_01",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 64,
+   "chars": 1463,
+   "titles": [
+    "分岐・「奈美の身体で行く」を选択（◇彼女の内に在る《力》）（〆）（済）（？）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "a5_12_02",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 43,
+   "chars": 1057,
+   "titles": [
+    "分岐・「奈美の身体を隠す」を选択（済）"
+   ]
+  },
+  {
+   "scene": "a5_13_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 24,
+   "chars": 357,
+   "titles": [
+    "牛饮する摩多牟（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "a5_14_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 53,
+   "chars": 844,
+   "titles": [
+    "ヒノクスリ／分岐・吸血＆好感度≧Ｘ（済）"
+   ]
+  },
+  {
+   "scene": "a5_15_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 123,
+   "chars": 2242,
+   "titles": [
+    "すべてを喰らう混沌"
+   ]
+  },
+  {
+   "scene": "a5_15_01",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 3,
+   "chars": 30,
+   "titles": [
+    "选択・摩多牟を切らせない（済）"
+   ]
+  },
+  {
+   "scene": "a5_15_02",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 2,
+   "chars": 16,
+   "titles": [
+    "选択・摩多牟を切らせる（済）"
+   ]
+  },
+  {
+   "scene": "a5_16_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 26,
+   "chars": 388,
+   "titles": [
+    "歪む恸哭（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "a5_17_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 39,
+   "chars": 666,
+   "titles": [
+    "泥の眠りに落ちていく（済）"
+   ]
+  },
+  {
+   "scene": "a5_18_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 19,
+   "chars": 221,
+   "titles": [
+    "あなたの形の心の隙间（〆）（済）",
+    "NORMAL END■"
+   ]
+  },
+  {
+   "scene": "a5_19_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 45,
+   "chars": 689,
+   "titles": [
+    "记忆に视た路（済）"
+   ]
+  },
+  {
+   "scene": "a5_20_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 163,
+   "chars": 3538,
+   "titles": [
+    "瑠璃宫の门（済）"
+   ]
+  },
+  {
+   "scene": "a5_21_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 167,
+   "chars": 2828,
+   "titles": [
+    "鬼镇め",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "a5_22_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 17,
+   "chars": 457,
+   "titles": [
+    "わだつみにそのみをささぐ（済）"
+   ]
+  },
+  {
+   "scene": "a5_22_01",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 76,
+   "chars": 1174,
+   "titles": [
+    "【分岐】「奈美の身体を隠す」を选択／【选択】「…………」",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "a5_22_02",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 33,
+   "chars": 570,
+   "titles": [
+    "选択・私がやる"
+   ]
+  },
+  {
+   "scene": "a5_23_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 11,
+   "chars": 133,
+   "titles": [
+    "日常へと続く此岸"
+   ]
+  },
+  {
+   "scene": "a5_24_00",
+   "day": 5,
+   "host": "r_yasumi",
+   "callers": [
+    "a5_root"
+   ],
+   "records": 28,
+   "chars": 625,
+   "titles": [
+    "期待のホープがもうひとり（〆）【未】",
+    "HAPPY END■"
+   ]
+  },
+  {
+   "scene": "b3_01_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 11,
+   "chars": 279,
+   "titles": [
+    "寝颜はとても安らかだけど（済）"
+   ]
+  },
+  {
+   "scene": "b3_01_01",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 24,
+   "chars": 518,
+   "titles": [
+    "分岐・「确かめに行く」を选択（済）"
+   ]
+  },
+  {
+   "scene": "b3_01_02",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root",
+    "c3_root"
+   ],
+   "records": 14,
+   "chars": 225,
+   "titles": [
+    "分岐・「気のせいだろう」を选択（済）"
+   ]
+  },
+  {
+   "scene": "b3_01_02a",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 6,
+   "chars": 187,
+   "titles": [
+    "「b3_01_02」続き（済）"
+   ]
+  },
+  {
+   "scene": "b3_01_03",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 36,
+   "chars": 607,
+   "titles": [
+    "分岐・上记のどちらでもない（済）"
+   ]
+  },
+  {
+   "scene": "b3_02_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 46,
+   "chars": 857,
+   "titles": [
+    "あやしろさんの事件簿（済）"
+   ]
+  },
+  {
+   "scene": "b3_03_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 29,
+   "chars": 529,
+   "titles": [
+    "探侦不在の出来事（済）"
+   ]
+  },
+  {
+   "scene": "b3_04_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 37,
+   "chars": 923,
+   "titles": [
+    "选択・しばらく様子见（済）"
+   ]
+  },
+  {
+   "scene": "b3_06_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 15,
+   "chars": 273,
+   "titles": [
+    "懐かしい视线（済）"
+   ]
+  },
+  {
+   "scene": "b3_08_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 21,
+   "chars": 415,
+   "titles": [
+    "奈美と海へ行こう（済）"
+   ]
+  },
+  {
+   "scene": "b3_08_01",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 20,
+   "chars": 464,
+   "titles": [
+    "选択・用意周到？（済）"
+   ]
+  },
+  {
+   "scene": "b3_08_02",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 14,
+   "chars": 315,
+   "titles": [
+    "选択・意地悪ないじめっ子？（済）"
+   ]
+  },
+  {
+   "scene": "b3_08_03",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 14,
+   "chars": 292,
+   "titles": [
+    "选択・裸で泳げと私に言うわけ！？（済）"
+   ]
+  },
+  {
+   "scene": "b3_08_04",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 14,
+   "chars": 294,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "b3_08_05",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 15,
+   "chars": 276,
+   "titles": [
+    "选択・行く（済）"
+   ]
+  },
+  {
+   "scene": "b3_08_06",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 4,
+   "chars": 70,
+   "titles": [
+    "选択・行かない（済）"
+   ]
+  },
+  {
+   "scene": "b3_11_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 74,
+   "chars": 1355,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "なみとたわむれ"
+   ]
+  },
+  {
+   "scene": "b3_12_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 47,
+   "chars": 808,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "沈みゆく梦"
+   ]
+  },
+  {
+   "scene": "b3_13_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 39,
+   "chars": 812,
+   "titles": [
+    "Ｖ系の人ですか？（済）"
+   ]
+  },
+  {
+   "scene": "b3_13_01",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 51,
+   "chars": 952,
+   "titles": [
+    "选択・声を挂ける"
+   ]
+  },
+  {
+   "scene": "b3_13_02",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 17,
+   "chars": 367,
+   "titles": [
+    "选択・やめておく（済）"
+   ]
+  },
+  {
+   "scene": "b3_13_03",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 15,
+   "chars": 319,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "b3_14_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root"
+   ],
+   "records": 7,
+   "chars": 118,
+   "titles": [
+    "手巻きでまきまき・前フリ（済）"
+   ]
+  },
+  {
+   "scene": "b3_15_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 5,
+   "chars": 96,
+   "titles": [
+    "肝试し宣言（済）"
+   ]
+  },
+  {
+   "scene": "b3_15_01",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 1,
+   "chars": 36,
+   "titles": []
+  },
+  {
+   "scene": "b3_15_02",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 16,
+   "chars": 321,
+   "titles": []
+  },
+  {
+   "scene": "b3_16_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 99,
+   "chars": 2211,
+   "titles": [
+    "牛の首（済）"
+   ]
+  },
+  {
+   "scene": "b3_17_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 59,
+   "chars": 1415,
+   "titles": [
+    "杀牛祭神（済）"
+   ]
+  },
+  {
+   "scene": "b3_18_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 68,
+   "chars": 1361,
+   "titles": [
+    "くじなし（済）"
+   ]
+  },
+  {
+   "scene": "b3_18_01",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 5,
+   "chars": 60,
+   "titles": [
+    "分岐・奈美好感度＜Ｘ（済）"
+   ]
+  },
+  {
+   "scene": "b3_18_02",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 12,
+   "chars": 150,
+   "titles": [
+    "分岐・奈美好感度≧Ｘ（済）"
+   ]
+  },
+  {
+   "scene": "b3_18_03",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 14,
+   "chars": 232,
+   "titles": [
+    "分岐・ルート封印ナシ（済）"
+   ]
+  },
+  {
+   "scene": "b3_18_04",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 13,
+   "chars": 253,
+   "titles": [
+    "分岐・ルート封印アリ／■分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "b3_19_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 19,
+   "chars": 352,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "鬼の群れ（〆）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "b3_20_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 66,
+   "chars": 1318,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "常咲きの花の落ちるとき"
+   ]
+  },
+  {
+   "scene": "b3_20_01",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 5,
+   "chars": 46,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・逃げる（奈美ルート）"
+   ]
+  },
+  {
+   "scene": "b3_20_02",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 12,
+   "chars": 222,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・立ち向かう（奈美ルート）"
+   ]
+  },
+  {
+   "scene": "b3_20_03",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 13,
+   "chars": 184,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・それでも退けない／（◇常咲きの花の落ちるとき）（〆）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "b3_20_04",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 24,
+   "chars": 428,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・逃げる机会を窥う／分岐合流"
+   ]
+  },
+  {
+   "scene": "b3_20_05",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 11,
+   "chars": 223,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・いったい何が？"
+   ]
+  },
+  {
+   "scene": "b3_20_06",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 12,
+   "chars": 182,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・逃げるなら今！"
+   ]
+  },
+  {
+   "scene": "b3_20_07",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 11,
+   "chars": 264,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "b3_21_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 24,
+   "chars": 469,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "天狗の警告"
+   ]
+  },
+  {
+   "scene": "b3_21_01",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 7,
+   "chars": 135,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・「いったい何が？」を选択"
+   ]
+  },
+  {
+   "scene": "b3_21_02",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 17,
+   "chars": 343,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "【分岐】「逃げるなら今！」を选択"
+   ]
+  },
+  {
+   "scene": "b3_22_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 53,
+   "chars": 981,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "愈しの舌"
+   ]
+  },
+  {
+   "scene": "b3_23_00",
+   "day": 3,
+   "host": "r_nami",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 32,
+   "chars": 552,
+   "titles": [
+    "肝试し终了（済）"
+   ]
+  },
+  {
+   "scene": "f3_01_00",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 119,
+   "chars": 2513,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "真なる鬼を唤びしもの（グランドルート）"
+   ]
+  },
+  {
+   "scene": "f3_02_00",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 28,
+   "chars": 520,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "九郎大人"
+   ]
+  },
+  {
+   "scene": "f3_03_00",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 6,
+   "chars": 70,
+   "titles": [
+    "涡中の静けさ"
+   ]
+  },
+  {
+   "scene": "f3_03_01",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 2,
+   "chars": 18,
+   "titles": [
+    "选択・寝直す"
+   ]
+  },
+  {
+   "scene": "f3_03_02",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 27,
+   "chars": 444,
+   "titles": [
+    "选択・気になる"
+   ]
+  },
+  {
+   "scene": "f3_04_00",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 38,
+   "chars": 831,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "汀と琥珀"
+   ]
+  },
+  {
+   "scene": "f3_05_00",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 84,
+   "chars": 1700,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）描写书き込み",
+    "夏夜と琥珀"
+   ]
+  },
+  {
+   "scene": "f3_06_00",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 11,
+   "chars": 211,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "运命の分岐点"
+   ]
+  },
+  {
+   "scene": "f3_06_01",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 19,
+   "chars": 348,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "选択・卯良岛へ"
+   ]
+  },
+  {
+   "scene": "f3_06_02",
+   "day": 3,
+   "host": "r_ground",
+   "callers": [
+    "b3_root_02"
+   ],
+   "records": 3,
+   "chars": 25,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "选択・咲森寺へ"
+   ]
+  },
+  {
+   "scene": "b4_01_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 11,
+   "chars": 175,
+   "titles": [
+    "覚めても消えず"
+   ]
+  },
+  {
+   "scene": "b4_01_01",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 3,
+   "chars": 47,
+   "titles": []
+  },
+  {
+   "scene": "b4_01_02",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 32,
+   "chars": 556,
+   "titles": []
+  },
+  {
+   "scene": "b4_02_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 19,
+   "chars": 314,
+   "titles": [
+    "身元のヒントはあるけれど"
+   ]
+  },
+  {
+   "scene": "b4_03_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 108,
+   "chars": 2014,
+   "titles": [
+    "言叶と食事と団栾と（済）"
+   ]
+  },
+  {
+   "scene": "b4_04_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root",
+    "f4_root"
+   ],
+   "records": 10,
+   "chars": 149,
+   "titles": [
+    "别れを诱う岚が访れ（済）"
+   ]
+  },
+  {
+   "scene": "b4_05_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 14,
+   "chars": 315,
+   "titles": [
+    "刻来たり"
+   ]
+  },
+  {
+   "scene": "b4_05_01",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 12,
+   "chars": 198,
+   "titles": [
+    "选択・夕方からでは遅い"
+   ]
+  },
+  {
+   "scene": "b4_05_02",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 8,
+   "chars": 152,
+   "titles": [
+    "选択・岛へ向かう"
+   ]
+  },
+  {
+   "scene": "b4_06_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 38,
+   "chars": 678,
+   "titles": [
+    "麻婆の麻は痹れる辛さの意（済）"
+   ]
+  },
+  {
+   "scene": "b4_07_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root",
+    "f4_root"
+   ],
+   "records": 33,
+   "chars": 613,
+   "titles": [
+    "别れの季节（〆）【未】",
+    "NOMAL END■"
+   ]
+  },
+  {
+   "scene": "b4_08_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 66,
+   "chars": 1140,
+   "titles": [
+    "朱に染まる海を越え（済）"
+   ]
+  },
+  {
+   "scene": "b4_09_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 30,
+   "chars": 572,
+   "titles": [
+    "卯良岛上陆（済）"
+   ]
+  },
+  {
+   "scene": "b4_09_01",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 13,
+   "chars": 202,
+   "titles": [
+    "选択・电源を切ってしまう（済）"
+   ]
+  },
+  {
+   "scene": "b4_09_02",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 20,
+   "chars": 386,
+   "titles": [
+    "选択・电话に出ることにする（済）"
+   ]
+  },
+  {
+   "scene": "b4_09_03",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 13,
+   "chars": 201,
+   "titles": [
+    "选択・いいですけど……（済）"
+   ]
+  },
+  {
+   "scene": "b4_09_04",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 17,
+   "chars": 272,
+   "titles": [
+    "选択・勘弁してください本当に（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 15,
+   "chars": 300,
+   "titles": [
+    "目指す处へ到る路（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_01",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 29,
+   "chars": 558,
+   "titles": [
+    "选択・奈美に讯く（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_02",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 11,
+   "chars": 175,
+   "titles": [
+    "选択・既视感に従う（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_03",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 22,
+   "chars": 336,
+   "titles": [
+    "选択・もっと远くにあったはず（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_04",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 8,
+   "chars": 126,
+   "titles": [
+    "分岐・携帯电话を切っていない（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_05",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 9,
+   "chars": 163,
+   "titles": [
+    "分岐・携帯电话を切った。（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_06",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 7,
+   "chars": 93,
+   "titles": [
+    "【选択】根方の门を叩く（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_07",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 4,
+   "chars": 75,
+   "titles": [
+    "选択・この屋敷からならば（済）"
+   ]
+  },
+  {
+   "scene": "b4_10_08",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 4,
+   "chars": 80,
+   "titles": [
+    "「奈美に讯く」の続き／选択・このあたりにあったはず（済）"
+   ]
+  },
+  {
+   "scene": "b4_11_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 5,
+   "chars": 44,
+   "titles": [
+    "禁门（〆）（済）"
+   ]
+  },
+  {
+   "scene": "b4_11_01",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 20,
+   "chars": 441,
+   "titles": []
+  },
+  {
+   "scene": "b4_12_00",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 93,
+   "chars": 1804,
+   "titles": [
+    "椿の散りゆく月夜の森で（済）"
+   ]
+  },
+  {
+   "scene": "b4_12_01",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 21,
+   "chars": 407,
+   "titles": [
+    "分岐・携帯电池アリ（済）"
+   ]
+  },
+  {
+   "scene": "b4_12_02",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 7,
+   "chars": 171,
+   "titles": [
+    "分岐・携帯电池切れ（済）"
+   ]
+  },
+  {
+   "scene": "b4_12_03",
+   "day": 4,
+   "host": "r_nami",
+   "callers": [
+    "b4_root"
+   ],
+   "records": 28,
+   "chars": 584,
+   "titles": [
+    "分岐合流（済）（★）"
+   ]
+  },
+  {
+   "scene": "b5_01_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 59,
+   "chars": 1067,
+   "titles": [
+    "そろそろ时间かも／■分岐・携帯电池切れ（済）"
+   ]
+  },
+  {
+   "scene": "b5_02_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 42,
+   "chars": 769,
+   "titles": [
+    "神に捧ぐ贽（済）"
+   ]
+  },
+  {
+   "scene": "b5_03_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 16,
+   "chars": 245,
+   "titles": [
+    "汀のモーニングコール／分岐・携帯电池アリ（済）"
+   ]
+  },
+  {
+   "scene": "b5_03_01",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 6,
+   "chars": 104,
+   "titles": [
+    "选択・安姫様について话さない"
+   ]
+  },
+  {
+   "scene": "b5_03_02",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 33,
+   "chars": 754,
+   "titles": [
+    "选択・安姫様について话す（済）"
+   ]
+  },
+  {
+   "scene": "b5_04_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 10,
+   "chars": 255,
+   "titles": [
+    "仪式までのわずかな犹予に（済）"
+   ]
+  },
+  {
+   "scene": "b5_04_01",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 5,
+   "chars": 90,
+   "titles": [
+    "【选択】様子见する"
+   ]
+  },
+  {
+   "scene": "b5_04_02",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 12,
+   "chars": 258,
+   "titles": [
+    "【选択】仪式を止める"
+   ]
+  },
+  {
+   "scene": "b5_05_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 30,
+   "chars": 776,
+   "titles": [
+    "牛切りの仪式（済）"
+   ]
+  },
+  {
+   "scene": "b5_06_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 135,
+   "chars": 3013,
+   "titles": [
+    "海渊に住まう夷の王（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "b5_07_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 31,
+   "chars": 663,
+   "titles": [
+    "海を隔てて向かい合う／【选択】仪式を止める（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_07_01",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 14,
+   "chars": 261,
+   "titles": [
+    "选択・……（済）"
+   ]
+  },
+  {
+   "scene": "b5_07_02",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 15,
+   "chars": 351,
+   "titles": [
+    "选択・いったん逃げよう（済）"
+   ]
+  },
+  {
+   "scene": "b5_07_03",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 11,
+   "chars": 205,
+   "titles": [
+    "选択・渡せるわけがない（封印）（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_08_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 1,
+   "chars": 17,
+   "titles": [
+    "剑鬼推参（済）"
+   ]
+  },
+  {
+   "scene": "b5_08_01",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 38,
+   "chars": 703,
+   "titles": [
+    "分岐・「…………」を选択／■选択・え――っ！？（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_08_02",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 23,
+   "chars": 496,
+   "titles": [
+    "选択・夏姉さん！？（済）"
+   ]
+  },
+  {
+   "scene": "b5_08_03",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 8,
+   "chars": 156,
+   "titles": [
+    "选択・仪式を止める（済）"
+   ]
+  },
+  {
+   "scene": "b5_08_04",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 13,
+   "chars": 259,
+   "titles": [
+    "选択・《剣》を远ざけるべき（済）"
+   ]
+  },
+  {
+   "scene": "b5_09_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 19,
+   "chars": 319,
+   "titles": [
+    "一切の希望を舍てよ（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_10_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 23,
+   "chars": 257,
+   "titles": [
+    "剑鬼と既视感（〆）（済）（？）（×）"
+   ]
+  },
+  {
+   "scene": "b5_11_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 99,
+   "chars": 1825,
+   "titles": [
+    "逃避行（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_12_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 50,
+   "chars": 1070,
+   "titles": [
+    "琥珀（済）"
+   ]
+  },
+  {
+   "scene": "b5_12_01",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 34,
+   "chars": 603,
+   "titles": [
+    "琥珀（グランドルートからの出戻り差分）（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_12_02",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 14,
+   "chars": 277,
+   "titles": []
+  },
+  {
+   "scene": "b5_13_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 36,
+   "chars": 681,
+   "titles": [
+    "贽を捧ぐ地下祭殿へ（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_14_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 86,
+   "chars": 1998,
+   "titles": [
+    "根方の祭仪",
+    "封印テキスト"
+   ]
+  },
+  {
+   "scene": "b5_14_01",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 22,
+   "chars": 310,
+   "titles": [
+    "选択・摩多牟を……（◇根方の祭仪）（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_14_02",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 7,
+   "chars": 74,
+   "titles": [
+    "选択・奈美の身体を……（済）"
+   ]
+  },
+  {
+   "scene": "b5_15_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 2,
+   "chars": 12,
+   "titles": [
+    "流れに流れ（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_15_01",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 19,
+   "chars": 288,
+   "titles": [
+    "分岐・「渡せるわけがない」を选択していない（◇流れに流れ）（〆）（済）（？）",
+    "BAD END■"
+   ]
+  },
+  {
+   "scene": "b5_15_02",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 39,
+   "chars": 680,
+   "titles": [
+    "分岐・「渡せるわけがない」を选択した（済）（？）【未】"
+   ]
+  },
+  {
+   "scene": "b5_16_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 83,
+   "chars": 1317,
+   "titles": [
+    "魂と魄を継ぐふたり"
+   ]
+  },
+  {
+   "scene": "b5_17_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 10,
+   "chars": 102,
+   "titles": [
+    "水面まで（済）（？）"
+   ]
+  },
+  {
+   "scene": "b5_18_00",
+   "day": 5,
+   "host": "r_nami",
+   "callers": [
+    "b5_root"
+   ],
+   "records": 44,
+   "chars": 954,
+   "titles": [
+    "はじめての冬休み（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "c2_01_00a",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 10,
+   "chars": 146,
+   "titles": []
+  },
+  {
+   "scene": "c2_01_01",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 10,
+   "chars": 240,
+   "titles": [
+    "选択・保美が海で见つけた子が――（済）"
+   ]
+  },
+  {
+   "scene": "c2_01_02",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 11,
+   "chars": 213,
+   "titles": [
+    "选択・沙罗の森で出会った人が――（済）"
+   ]
+  },
+  {
+   "scene": "c2_01_03",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 10,
+   "chars": 204,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "c2_02_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 95,
+   "chars": 2428,
+   "titles": [
+    "ヤスヒメサマ（済）"
+   ]
+  },
+  {
+   "scene": "c2_02_01",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 32,
+   "chars": 697,
+   "titles": [
+    "选択・集训中止も仕方がない（済）"
+   ]
+  },
+  {
+   "scene": "c2_02_02",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 61,
+   "chars": 1382,
+   "titles": [
+    "选択・さすがにそんな情报では（済）"
+   ]
+  },
+  {
+   "scene": "c2_03_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 20,
+   "chars": 384,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "流れ行く时流れる景色（〆）",
+    "NORMAL END■"
+   ]
+  },
+  {
+   "scene": "c2_07_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 91,
+   "chars": 2141,
+   "titles": [
+    "只眼白髪の阴阳师（済）"
+   ]
+  },
+  {
+   "scene": "c2_08_00",
+   "day": 2,
+   "host": "trunk",
+   "callers": [
+    "a2_root"
+   ],
+   "records": 94,
+   "chars": 1926,
+   "titles": [
+    "飞び入り参加（済）（★特殊な动きを强调？）"
+   ]
+  },
+  {
+   "scene": "c2_09_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 38,
+   "chars": 754,
+   "titles": [
+    "さっぱりなそうめん（済）"
+   ]
+  },
+  {
+   "scene": "c2_09_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 5,
+   "chars": 88,
+   "titles": [
+    "选択・汀に话がある（汀ルート）（済）"
+   ]
+  },
+  {
+   "scene": "c2_09_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 16,
+   "chars": 269,
+   "titles": [
+    "选択・鬼の踏み石へ　（夏夜ルート）（済）"
+   ]
+  },
+  {
+   "scene": "c2_09_03",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 10,
+   "chars": 222,
+   "titles": [
+    "选択・沙罗の森へ　（琥珀ルート）（済）"
+   ]
+  },
+  {
+   "scene": "c2_10_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 42,
+   "chars": 785,
+   "titles": [
+    "何か里がありそうだけれど"
+   ]
+  },
+  {
+   "scene": "c2_10_00a",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 30,
+   "chars": 860,
+   "titles": []
+  },
+  {
+   "scene": "c2_10_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 12,
+   "chars": 338,
+   "titles": []
+  },
+  {
+   "scene": "c2_10_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 48,
+   "chars": 949,
+   "titles": []
+  },
+  {
+   "scene": "c2_11_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 36,
+   "chars": 594,
+   "titles": [
+    "和尚に讯いてみる"
+   ]
+  },
+  {
+   "scene": "c2_11_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 41,
+   "chars": 1062,
+   "titles": [
+    "选択・汀について讯く"
+   ]
+  },
+  {
+   "scene": "c2_11_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 21,
+   "chars": 445,
+   "titles": [
+    "选択・奈美の衣装について讯く"
+   ]
+  },
+  {
+   "scene": "c2_11_03",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 12,
+   "chars": 231,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "c2_12_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 1,
+   "chars": 8,
+   "titles": [
+    "ここまで「b2_09_00」と同（済）"
+   ]
+  },
+  {
+   "scene": "c2_13_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 8,
+   "chars": 191,
+   "titles": [
+    "河童の话（済）"
+   ]
+  },
+  {
+   "scene": "c2_14_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 15,
+   "chars": 314,
+   "titles": [
+    "奈美は布団に汀は外に（済）"
+   ]
+  },
+  {
+   "scene": "c2_15_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 25,
+   "chars": 502,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "海の怪"
+   ]
+  },
+  {
+   "scene": "c2_15_00a",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 14,
+   "chars": 246,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）"
+   ]
+  },
+  {
+   "scene": "c2_15_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 5,
+   "chars": 72,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "【选択】立ち向かう／■◇海の藻屑"
+   ]
+  },
+  {
+   "scene": "c2_15_01a",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 10,
+   "chars": 137,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "【选択】立ち向かう／■◇海の藻屑（〆）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "c2_15_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 19,
+   "chars": 383,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "【选択】寺の方に逃げる"
+   ]
+  },
+  {
+   "scene": "c2_15_03",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 17,
+   "chars": 323,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "【选択】踏み石の方に逃げる"
+   ]
+  },
+  {
+   "scene": "c2_15_04",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 8,
+   "chars": 120,
+   "titles": []
+  },
+  {
+   "scene": "c2_16_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 67,
+   "chars": 1688,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "守天の鬼切り"
+   ]
+  },
+  {
+   "scene": "c2_16_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 1,
+   "chars": 9,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "分岐・怪我なし"
+   ]
+  },
+  {
+   "scene": "c2_16_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 41,
+   "chars": 843,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）（？）",
+    "分岐・怪我あり"
+   ]
+  },
+  {
+   "scene": "c2_17_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 15,
+   "chars": 431,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "命の洗濯（怪我なし）"
+   ]
+  },
+  {
+   "scene": "c2_17_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 18,
+   "chars": 468,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "命の洗濯（怪我あり）"
+   ]
+  },
+  {
+   "scene": "c2_17_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 45,
+   "chars": 1103,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "c2_18_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 20,
+   "chars": 297,
+   "titles": [
+    "流され雏（★）"
+   ]
+  },
+  {
+   "scene": "d2_01_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 45,
+   "chars": 941,
+   "titles": [
+    "面影に向かう路（夏夜ルート／初期封印）"
+   ]
+  },
+  {
+   "scene": "d2_01_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 6,
+   "chars": 74,
+   "titles": [
+    "选択・话さない"
+   ]
+  },
+  {
+   "scene": "d2_02_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 54,
+   "chars": 1464,
+   "titles": [
+    "选択・话す／■◇ニライカナイ"
+   ]
+  },
+  {
+   "scene": "d2_03_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 20,
+   "chars": 341,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（要つなぎ确认・修正）",
+    "首実検"
+   ]
+  },
+  {
+   "scene": "d2_03_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 17,
+   "chars": 323,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・夏姉さん……"
+   ]
+  },
+  {
+   "scene": "d2_03_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 15,
+   "chars": 351,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・谁よこれ……"
+   ]
+  },
+  {
+   "scene": "d2_03_03",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 31,
+   "chars": 450,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "d2_04_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 63,
+   "chars": 993,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "头を抚でる手の记忆"
+   ]
+  },
+  {
+   "scene": "d2_05_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 85,
+   "chars": 1720,
+   "titles": [
+    "秘祭"
+   ]
+  },
+  {
+   "scene": "d2_06_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 14,
+   "chars": 304,
+   "titles": [
+    "鬼切りの话す鬼の话"
+   ]
+  },
+  {
+   "scene": "d2_06_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 6,
+   "chars": 75,
+   "titles": [
+    "选択・何も讯かない"
+   ]
+  },
+  {
+   "scene": "d2_06_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 37,
+   "chars": 604,
+   "titles": [
+    "选択・汀を问い诘める"
+   ]
+  },
+  {
+   "scene": "d2_07_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 13,
+   "chars": 236,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）"
+   ]
+  },
+  {
+   "scene": "d2_07_00a",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 142,
+   "chars": 2840,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）"
+   ]
+  },
+  {
+   "scene": "d2_07_00b",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 61,
+   "chars": 1182,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）"
+   ]
+  },
+  {
+   "scene": "d2_08_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 59,
+   "chars": 917,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "记忆を浊らせ広がる赤"
+   ]
+  },
+  {
+   "scene": "e2_01_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 16,
+   "chars": 402,
+   "titles": [
+    "选択・沙罗の森へ／■◇沙罗の森へ（琥珀ルート）"
+   ]
+  },
+  {
+   "scene": "e2_01_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 30,
+   "chars": 545,
+   "titles": [
+    "选択・引き返す"
+   ]
+  },
+  {
+   "scene": "e2_01_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 16,
+   "chars": 257,
+   "titles": [
+    "选択・放っておくと危険かも"
+   ]
+  },
+  {
+   "scene": "e2_01_03",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 12,
+   "chars": 151,
+   "titles": [
+    "选択・手伝わない"
+   ]
+  },
+  {
+   "scene": "e2_01_04",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 16,
+   "chars": 248,
+   "titles": [
+    "选択・さらに奥へ"
+   ]
+  },
+  {
+   "scene": "e2_01_05",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 20,
+   "chars": 261,
+   "titles": [
+    "选択・立ち去る"
+   ]
+  },
+  {
+   "scene": "e2_01_06",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 54,
+   "chars": 957,
+   "titles": [
+    "选択・既视感が……"
+   ]
+  },
+  {
+   "scene": "e2_02_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 35,
+   "chars": 693,
+   "titles": [
+    "少女の目覚め"
+   ]
+  },
+  {
+   "scene": "e2_02_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 7,
+   "chars": 153,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "e2_03_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 40,
+   "chars": 826,
+   "titles": [
+    "あやしろさんの恐怖夜话（済）"
+   ]
+  },
+  {
+   "scene": "e2_04_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 21,
+   "chars": 405,
+   "titles": [
+    "阵中见舞いを手に入れろ（章题共通）"
+   ]
+  },
+  {
+   "scene": "e2_04_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 28,
+   "chars": 512,
+   "titles": [
+    "百子"
+   ]
+  },
+  {
+   "scene": "e2_04_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 58,
+   "chars": 1035,
+   "titles": [
+    "绫代"
+   ]
+  },
+  {
+   "scene": "e2_04_03",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 22,
+   "chars": 316,
+   "titles": [
+    "葵"
+   ]
+  },
+  {
+   "scene": "e2_04_04",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 15,
+   "chars": 301,
+   "titles": [
+    "肝试し终了"
+   ]
+  },
+  {
+   "scene": "e2_05_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 64,
+   "chars": 1201,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "花の赤く散るらむ"
+   ]
+  },
+  {
+   "scene": "e2_05_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 19,
+   "chars": 238,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・「既视感が……」を通っていない（◇花の赤く散るらむ）（〆）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "e2_05_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 24,
+   "chars": 457,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）"
+   ]
+  },
+  {
+   "scene": "e2_06_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 26,
+   "chars": 419,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "幻视・二重露光"
+   ]
+  },
+  {
+   "scene": "e2_07_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 26,
+   "chars": 435,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "山の天狗"
+   ]
+  },
+  {
+   "scene": "e2_07_01",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 14,
+   "chars": 185,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "选択・お愿いします"
+   ]
+  },
+  {
+   "scene": "e2_07_02",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 11,
+   "chars": 163,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "选択・远虑させていただきます"
+   ]
+  },
+  {
+   "scene": "e2_08_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 27,
+   "chars": 489,
+   "titles": [
+    "明日のために"
+   ]
+  },
+  {
+   "scene": "e2_09_00",
+   "day": 2,
+   "host": "c_side",
+   "callers": [
+    "c2_root"
+   ],
+   "records": 38,
+   "chars": 841,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "远い记忆の残滓を梦に"
+   ]
+  },
+  {
+   "scene": "c3_01_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 10,
+   "chars": 252,
+   "titles": [
+    "寝颜はとても安らかだけど（「b3_01_00」一部変换别バージョン）（済）"
+   ]
+  },
+  {
+   "scene": "c3_01_01",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 2,
+   "chars": 35,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "c3_02_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 28,
+   "chars": 467,
+   "titles": [
+    "少女探侦日常派（済）"
+   ]
+  },
+  {
+   "scene": "c3_03_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 15,
+   "chars": 245,
+   "titles": [
+    "先辈が伤物に！？（済）"
+   ]
+  },
+  {
+   "scene": "c3_06_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 104,
+   "chars": 2140,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "鬼切りと腕比べ"
+   ]
+  },
+  {
+   "scene": "c3_07_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root",
+    "e3_root"
+   ],
+   "records": 25,
+   "chars": 526,
+   "titles": [
+    "肉分は一休み（済）"
+   ]
+  },
+  {
+   "scene": "c3_08_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 24,
+   "chars": 557,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "剑鬼の血族"
+   ]
+  },
+  {
+   "scene": "c3_08_00a",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 10,
+   "chars": 149,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "剑鬼の血族"
+   ]
+  },
+  {
+   "scene": "c3_08_01",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 24,
+   "chars": 490,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・…………"
+   ]
+  },
+  {
+   "scene": "c3_08_02",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 58,
+   "chars": 1403,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・剑鬼について讯く（◇剑鬼の血族）"
+   ]
+  },
+  {
+   "scene": "c3_08_03",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 28,
+   "chars": 523,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・怪我あり"
+   ]
+  },
+  {
+   "scene": "c3_08_04",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 42,
+   "chars": 943,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・怪我なし"
+   ]
+  },
+  {
+   "scene": "c3_09_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 14,
+   "chars": 360,
+   "titles": [
+    "ずっと百子のペース！（済）"
+   ]
+  },
+  {
+   "scene": "c3_11_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 10,
+   "chars": 256,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "命の水（酒精にあらず）"
+   ]
+  },
+  {
+   "scene": "c3_11_01",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 10,
+   "chars": 201,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・怪我なし"
+   ]
+  },
+  {
+   "scene": "c3_11_02",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 48,
+   "chars": 929,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "分岐・怪我あり"
+   ]
+  },
+  {
+   "scene": "c3_12_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root"
+   ],
+   "records": 27,
+   "chars": 503,
+   "titles": [
+    "败北の味"
+   ]
+  },
+  {
+   "scene": "c3_13_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02"
+   ],
+   "records": 34,
+   "chars": 636,
+   "titles": [
+    "负けず嫌いゆえに"
+   ]
+  },
+  {
+   "scene": "c3_14_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02"
+   ],
+   "records": 75,
+   "chars": 1534,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "背中の広さだけの価値"
+   ]
+  },
+  {
+   "scene": "c3_15_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02",
+    "d3_root"
+   ],
+   "records": 1,
+   "chars": 3,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "鬼切りと剑鬼"
+   ]
+  },
+  {
+   "scene": "c3_15_00a",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02",
+    "d3_root"
+   ],
+   "records": 7,
+   "chars": 124,
+   "titles": []
+  },
+  {
+   "scene": "c3_15_00b",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02"
+   ],
+   "records": 79,
+   "chars": 1640,
+   "titles": []
+  },
+  {
+   "scene": "c3_15_01",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02",
+    "d3_root"
+   ],
+   "records": 10,
+   "chars": 161,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・夏夜を追い挂ける"
+   ]
+  },
+  {
+   "scene": "c3_15_02",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02"
+   ],
+   "records": 16,
+   "chars": 281,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・汀を助ける"
+   ]
+  },
+  {
+   "scene": "c3_15_03",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02"
+   ],
+   "records": 8,
+   "chars": 108,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・汀好感度＜Ｘ"
+   ]
+  },
+  {
+   "scene": "c3_16_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02"
+   ],
+   "records": 41,
+   "chars": 714,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・汀好感度≧Ｘ／■◇人命救助はノーカウント？"
+   ]
+  },
+  {
+   "scene": "c3_17_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02",
+    "d3_root",
+    "e3_root"
+   ],
+   "records": 19,
+   "chars": 399,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・进む／■◇満ち行く潮（〆）"
+   ]
+  },
+  {
+   "scene": "c3_18_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02"
+   ],
+   "records": 14,
+   "chars": 209,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "薄情者の称号"
+   ]
+  },
+  {
+   "scene": "c3_19_00",
+   "day": 3,
+   "host": "r_migiwa",
+   "callers": [
+    "c3_root_02"
+   ],
+   "records": 15,
+   "chars": 288,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "长い一日の终わり"
+   ]
+  },
+  {
+   "scene": "c4_01_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 17,
+   "chars": 301,
+   "titles": [
+    "和尚に相谈してみたら"
+   ]
+  },
+  {
+   "scene": "c4_02_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 32,
+   "chars": 872,
+   "titles": [
+    "北方镇护の武神将"
+   ]
+  },
+  {
+   "scene": "c4_03_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 13,
+   "chars": 222,
+   "titles": [
+    "ビリビリ电撃大作戦（済）"
+   ]
+  },
+  {
+   "scene": "c4_03_01",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 34,
+   "chars": 784,
+   "titles": [
+    "分岐・人工呼吸してない（済）"
+   ]
+  },
+  {
+   "scene": "c4_04_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 45,
+   "chars": 691,
+   "titles": [
+    "分岐・人工呼吸した／■◇恩返し？　お礼参り？（済）"
+   ]
+  },
+  {
+   "scene": "c4_05_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 12,
+   "chars": 293,
+   "titles": [
+    "冷やっこい食卓（済）"
+   ]
+  },
+  {
+   "scene": "c4_06_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 25,
+   "chars": 440,
+   "titles": [
+    "明日出立する予定（済）"
+   ]
+  },
+  {
+   "scene": "c4_07_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 45,
+   "chars": 1117,
+   "titles": [
+    "呪われし竜宫の剣（済）"
+   ]
+  },
+  {
+   "scene": "c4_07_01",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 21,
+   "chars": 404,
+   "titles": [
+    "選択・けれど、それなら――（済）"
+   ]
+  },
+  {
+   "scene": "c4_07_02",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 12,
+   "chars": 276,
+   "titles": [
+    "选択・けれど、それでも――（済）"
+   ]
+  },
+  {
+   "scene": "c4_08_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 18,
+   "chars": 384,
+   "titles": [
+    "海へ（済）"
+   ]
+  },
+  {
+   "scene": "c4_08_01",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root",
+    "e4_root"
+   ],
+   "records": 75,
+   "chars": 1226,
+   "titles": [
+    "海へ（済）"
+   ]
+  },
+  {
+   "scene": "c4_09_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 20,
+   "chars": 414,
+   "titles": [
+    "逢魔ヶ刻――水际の砦――（済）"
+   ]
+  },
+  {
+   "scene": "c4_09_01",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 17,
+   "chars": 281,
+   "titles": [
+    "选択・魍魉と闘う（済）"
+   ]
+  },
+  {
+   "scene": "c4_09_02",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 8,
+   "chars": 129,
+   "titles": [
+    "选択・奈美を连れて逃げる（済）"
+   ]
+  },
+  {
+   "scene": "c4_09_03",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 3,
+   "chars": 41,
+   "titles": []
+  },
+  {
+   "scene": "c4_10_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root",
+    "d3_root"
+   ],
+   "records": 19,
+   "chars": 445,
+   "titles": [
+    "汀が消えた／（d3_10_00）■◇肉と火の夜（済）"
+   ]
+  },
+  {
+   "scene": "c4_10_00a",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 16,
+   "chars": 262,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "c4_10_01",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 10,
+   "chars": 155,
+   "titles": [
+    "选択・…………（済）"
+   ]
+  },
+  {
+   "scene": "c4_10_02",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 6,
+   "chars": 72,
+   "titles": [
+    "选択・鬼の踏み石へ（済）"
+   ]
+  },
+  {
+   "scene": "c4_10_03",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 34,
+   "chars": 630,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "c4_11_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root",
+    "e4_root"
+   ],
+   "records": 9,
+   "chars": 174,
+   "titles": [
+    "そして次に消えたのは（済）"
+   ]
+  },
+  {
+   "scene": "c4_11_00a",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 14,
+   "chars": 293,
+   "titles": []
+  },
+  {
+   "scene": "c4_11_01",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root",
+    "e4_root"
+   ],
+   "records": 32,
+   "chars": 521,
+   "titles": [
+    "选択・まだ戻らない（済）"
+   ]
+  },
+  {
+   "scene": "c4_11_02",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root",
+    "e4_root"
+   ],
+   "records": 39,
+   "chars": 684,
+   "titles": [
+    "选択・もう戻る（済）"
+   ]
+  },
+  {
+   "scene": "c4_11_02a",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 8,
+   "chars": 193,
+   "titles": []
+  },
+  {
+   "scene": "c4_12_00",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 18,
+   "chars": 473,
+   "titles": [
+    "沙罗の森で逢った鬼（済）"
+   ]
+  },
+  {
+   "scene": "c4_12_01",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 64,
+   "chars": 1328,
+   "titles": [
+    "选択・先手必胜问答无用（済）（？）"
+   ]
+  },
+  {
+   "scene": "c4_12_02",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 32,
+   "chars": 686,
+   "titles": [
+    "选択・问いかける（済）"
+   ]
+  },
+  {
+   "scene": "c4_12_03",
+   "day": 4,
+   "host": "r_migiwa",
+   "callers": [
+    "c4_root"
+   ],
+   "records": 26,
+   "chars": 504,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "c5_01_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root",
+    "e5_root"
+   ],
+   "records": 7,
+   "chars": 120,
+   "titles": [
+    "岚の中を（済）"
+   ]
+  },
+  {
+   "scene": "c5_01_01",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root",
+    "e5_root"
+   ],
+   "records": 12,
+   "chars": 237,
+   "titles": [
+    "岚の中を（済）"
+   ]
+  },
+  {
+   "scene": "c5_01_02",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root",
+    "e5_root"
+   ],
+   "records": 30,
+   "chars": 439,
+   "titles": [
+    "岚の中を（済）"
+   ]
+  },
+  {
+   "scene": "c5_02_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 4,
+   "chars": 63,
+   "titles": [
+    "ブリーフィングルーム（済）"
+   ]
+  },
+  {
+   "scene": "c5_02_01",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 14,
+   "chars": 341,
+   "titles": [
+    "分岐・奈美拉致现场を见ていない／■选択・汀と夏姉さんが気になった（済）"
+   ]
+  },
+  {
+   "scene": "c5_02_01a",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 6,
+   "chars": 211,
+   "titles": [
+    "【分岐】先日琥珀と会っている。琥珀と认识。ロウリュウとは别（★）"
+   ]
+  },
+  {
+   "scene": "c5_02_01b",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 6,
+   "chars": 207,
+   "titles": [
+    "【分岐】琥珀の名前を知らない。椿的精灵"
+   ]
+  },
+  {
+   "scene": "c5_02_02",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 13,
+   "chars": 239,
+   "titles": [
+    "選択・奈美と獨眼鬼が気になった"
+   ]
+  },
+  {
+   "scene": "c5_02_03",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root",
+    "e5_root"
+   ],
+   "records": 18,
+   "chars": 438,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "c5_02_03a",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 1,
+   "chars": 22,
+   "titles": []
+  },
+  {
+   "scene": "c5_02_04",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 3,
+   "chars": 68,
+   "titles": [
+    "选択・待たない（済）"
+   ]
+  },
+  {
+   "scene": "c5_02_05",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 10,
+   "chars": 278,
+   "titles": [
+    "选択・待つ（済）"
+   ]
+  },
+  {
+   "scene": "c5_03_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root",
+    "e5_root"
+   ],
+   "records": 28,
+   "chars": 614,
+   "titles": [
+    "岚に散り落つ（済）（？）"
+   ]
+  },
+  {
+   "scene": "c5_03_01",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root",
+    "e5_root"
+   ],
+   "records": 7,
+   "chars": 128,
+   "titles": [
+    "（◇岚に散り落つ）（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "c5_04_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 74,
+   "chars": 1470,
+   "titles": [
+    "赤い记忆を辿る路（済）（？）"
+   ]
+  },
+  {
+   "scene": "c5_05_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 10,
+   "chars": 181,
+   "titles": [
+    "根方の屋敷（済）"
+   ]
+  },
+  {
+   "scene": "c5_05_01",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 15,
+   "chars": 277,
+   "titles": [
+    "选択・屋敷を调べる（済）"
+   ]
+  },
+  {
+   "scene": "c5_05_02",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 25,
+   "chars": 445,
+   "titles": [
+    "选択・人に寻ねる（済）"
+   ]
+  },
+  {
+   "scene": "c5_06_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 10,
+   "chars": 217,
+   "titles": [
+    "根方の古文书／■分岐・「屋敷を调べる」を选んだ（済）"
+   ]
+  },
+  {
+   "scene": "c5_07_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 19,
+   "chars": 533,
+   "titles": [
+    "汀とつながる十一桁／■分岐・「人に寻ねる」を选んだ（済）"
+   ]
+  },
+  {
+   "scene": "c5_08_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 3,
+   "chars": 36,
+   "titles": [
+    "海神の犠牲／■分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "c5_08_01",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 2,
+   "chars": 60,
+   "titles": [
+    "选択・盘座へ向かう（済）"
+   ]
+  },
+  {
+   "scene": "c5_08_02",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 26,
+   "chars": 483,
+   "titles": [
+    "分岐・携帯をかけていない（◇海神の犠牲）（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "c5_08_03",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 44,
+   "chars": 903,
+   "titles": [
+    "分岐・携帯をかけた（済）"
+   ]
+  },
+  {
+   "scene": "c5_08_04",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 6,
+   "chars": 142,
+   "titles": [
+    "分岐・「汀と夏姉さんが気になった」を选択した／■选択・様子见（済）"
+   ]
+  },
+  {
+   "scene": "c5_08_05",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 7,
+   "chars": 121,
+   "titles": [
+    "选択・抵抗する（済）"
+   ]
+  },
+  {
+   "scene": "c5_08_06",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 5,
+   "chars": 74,
+   "titles": [
+    "选択・大人しくする"
+   ]
+  },
+  {
+   "scene": "c5_08_07",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 12,
+   "chars": 243,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "c5_08_08",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 2,
+   "chars": 22,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "c5_09_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 37,
+   "chars": 782,
+   "titles": [
+    "仪式に呼ばれ现れし鬼（もの）（済）"
+   ]
+  },
+  {
+   "scene": "c5_09_01",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 11,
+   "chars": 212,
+   "titles": [
+    "选択・前に飞び出す（済）"
+   ]
+  },
+  {
+   "scene": "c5_09_02",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 13,
+   "chars": 369,
+   "titles": [
+    "选択・様子を见る（済）"
+   ]
+  },
+  {
+   "scene": "c5_10_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 92,
+   "chars": 2428,
+   "titles": [
+    "剑鬼と祭司（済）"
+   ]
+  },
+  {
+   "scene": "c5_11_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 34,
+   "chars": 721,
+   "titles": [
+    "剣舞（けんばい）（済）"
+   ]
+  },
+  {
+   "scene": "c5_12_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 46,
+   "chars": 806,
+   "titles": [
+    "八云、黒々と、立つ（済）"
+   ]
+  },
+  {
+   "scene": "c5_13_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 63,
+   "chars": 1188,
+   "titles": [
+    "开门の仪（済）"
+   ]
+  },
+  {
+   "scene": "c5_14_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 151,
+   "chars": 2912,
+   "titles": [
+    "黒き剣の呪い"
+   ]
+  },
+  {
+   "scene": "c5_14_00a",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 49,
+   "chars": 961,
+   "titles": [
+    "黒き剣の呪い"
+   ]
+  },
+  {
+   "scene": "c5_14_01",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 18,
+   "chars": 375,
+   "titles": [
+    "【分岐】前日の夜琥珀と会った。名前を闻いている。"
+   ]
+  },
+  {
+   "scene": "c5_14_02",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 28,
+   "chars": 570,
+   "titles": [
+    "【分岐】前日の夜琥珀と会っていない。椿的精灵。"
+   ]
+  },
+  {
+   "scene": "c5_14_03",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 71,
+   "chars": 1321,
+   "titles": [
+    "【分岐合流】"
+   ]
+  },
+  {
+   "scene": "c5_15_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 16,
+   "chars": 333,
+   "titles": [
+    "只眼白髪の鬼使い（済）（？）"
+   ]
+  },
+  {
+   "scene": "c5_15_01",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 38,
+   "chars": 670,
+   "titles": [
+    "选択・《剣》を渡す（◇只眼白髪の鬼使い）（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "c5_15_02",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 26,
+   "chars": 480,
+   "titles": [
+    "选択・《剣》を渡さない（済）（？）"
+   ]
+  },
+  {
+   "scene": "c5_16_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 48,
+   "chars": 905,
+   "titles": [
+    "闭ざされる未来（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "c5_17_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 38,
+   "chars": 716,
+   "titles": [
+    "チカラのチ（済）（？）"
+   ]
+  },
+  {
+   "scene": "c5_18_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 63,
+   "chars": 1159,
+   "titles": [
+    "闭门の仪（済）（？）"
+   ]
+  },
+  {
+   "scene": "c5_19_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 54,
+   "chars": 838,
+   "titles": [
+    "神代の剣は竜宫へ（済）"
+   ]
+  },
+  {
+   "scene": "c5_20_00",
+   "day": 5,
+   "host": "r_migiwa",
+   "callers": [
+    "c5_root"
+   ],
+   "records": 33,
+   "chars": 618,
+   "titles": [
+    "好敌手（〆）（済）",
+    "GOOD END■"
+   ]
+  },
+  {
+   "scene": "d3_01_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 40,
+   "chars": 752,
+   "titles": [
+    "寝颜はとても安らかだけど（済）"
+   ]
+  },
+  {
+   "scene": "d3_02_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 38,
+   "chars": 898,
+   "titles": [
+    "现场検证（済）"
+   ]
+  },
+  {
+   "scene": "d3_03_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 19,
+   "chars": 469,
+   "titles": [
+    "先生の决断（済）"
+   ]
+  },
+  {
+   "scene": "d3_04_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 12,
+   "chars": 312,
+   "titles": [
+    "游び倒すための予定（済）"
+   ]
+  },
+  {
+   "scene": "d3_04_01",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 18,
+   "chars": 376,
+   "titles": [
+    "选択・买いに行く（済）"
+   ]
+  },
+  {
+   "scene": "d3_04_02",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 21,
+   "chars": 419,
+   "titles": [
+    "选択・断わる（済）"
+   ]
+  },
+  {
+   "scene": "d3_05_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 20,
+   "chars": 485,
+   "titles": [
+    "この后に备えて少々軽めに（済）"
+   ]
+  },
+  {
+   "scene": "d3_06_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 28,
+   "chars": 706,
+   "titles": [
+    "夏の阳射しに辉く海へ（済）"
+   ]
+  },
+  {
+   "scene": "d3_06_01",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 16,
+   "chars": 231,
+   "titles": [
+    "选択・鬼の踏み石へ向かう（済）"
+   ]
+  },
+  {
+   "scene": "d3_06_02",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 19,
+   "chars": 427,
+   "titles": [
+    "分岐・水着を买いに行った（済）"
+   ]
+  },
+  {
+   "scene": "d3_06_03",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 16,
+   "chars": 272,
+   "titles": [
+    "分岐・水着を买ってこられた（済）"
+   ]
+  },
+  {
+   "scene": "d3_06_04",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 15,
+   "chars": 224,
+   "titles": [
+    "选択・あれは夏が见せた幻（済）"
+   ]
+  },
+  {
+   "scene": "d3_07_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 46,
+   "chars": 798,
+   "titles": [
+    "分岐合流／■◇木刀で赤をぶちまけろ（済）",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "d3_07_01",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 6,
+   "chars": 131,
+   "titles": [
+    "选択・信じるべきは自分と自然（済）"
+   ]
+  },
+  {
+   "scene": "d3_07_02",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 5,
+   "chars": 68,
+   "titles": [
+    "选択・百子が负けたと信じてみる（済）"
+   ]
+  },
+  {
+   "scene": "d3_07_02ex",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 10,
+   "chars": 128,
+   "titles": [
+    "西瓜割りパート（百子）"
+   ]
+  },
+  {
+   "scene": "d3_07_03",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 8,
+   "chars": 123,
+   "titles": [
+    "选択・葵先生が负けたと信じてみる（済）"
+   ]
+  },
+  {
+   "scene": "d3_07_03ex",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 10,
+   "chars": 102,
+   "titles": [
+    "西瓜割りパート（葵）"
+   ]
+  },
+  {
+   "scene": "d3_07_04",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 7,
+   "chars": 85,
+   "titles": [
+    "分岐・西瓜撃破（済）"
+   ]
+  },
+  {
+   "scene": "d3_07_05",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 6,
+   "chars": 86,
+   "titles": [
+    "分岐・西瓜残存（済）"
+   ]
+  },
+  {
+   "scene": "d3_08_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 24,
+   "chars": 468,
+   "titles": [
+    "竜宫の神宝"
+   ]
+  },
+  {
+   "scene": "d3_08_01",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 42,
+   "chars": 889,
+   "titles": [
+    "选択・梦の话をする"
+   ]
+  },
+  {
+   "scene": "d3_08_02",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 25,
+   "chars": 635,
+   "titles": [
+    "选択・《剣》の话を详しく"
+   ]
+  },
+  {
+   "scene": "d3_08_03",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 15,
+   "chars": 370,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "d3_09_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 14,
+   "chars": 287,
+   "titles": [
+    "云行き悪く"
+   ]
+  },
+  {
+   "scene": "d3_10_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 45,
+   "chars": 849,
+   "titles": [
+    "肉と火の夜（済）"
+   ]
+  },
+  {
+   "scene": "d3_11_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 20,
+   "chars": 304,
+   "titles": [
+    "夏の夜の梦（★）"
+   ]
+  },
+  {
+   "scene": "d3_11_01",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 12,
+   "chars": 159,
+   "titles": [
+    "选択・梦の続きが见たい"
+   ]
+  },
+  {
+   "scene": "d3_11_02",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 7,
+   "chars": 135,
+   "titles": [
+    "选択・鬼の踏み石へ"
+   ]
+  },
+  {
+   "scene": "d3_11_03",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 16,
+   "chars": 279,
+   "titles": [
+    "选択・常咲きの椿へ"
+   ]
+  },
+  {
+   "scene": "d3_12_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 21,
+   "chars": 344,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（やや？）",
+    "梦の縁を洗う海风（〆）",
+    "NORMAL END■"
+   ]
+  },
+  {
+   "scene": "d3_13_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 13,
+   "chars": 262,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "剑鬼と鬼切り"
+   ]
+  },
+  {
+   "scene": "d3_13_00a",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 73,
+   "chars": 1549,
+   "titles": []
+  },
+  {
+   "scene": "d3_15_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 43,
+   "chars": 1082,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "双鬼相打つ"
+   ]
+  },
+  {
+   "scene": "d3_15_01",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 75,
+   "chars": 1596,
+   "titles": [
+    "分岐・《剣》についての知识がある（済）",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "d3_15_02",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 11,
+   "chars": 197,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・《剣》についての知识がない"
+   ]
+  },
+  {
+   "scene": "d3_15_03",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 31,
+   "chars": 496,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "选択・助けに飞び出す"
+   ]
+  },
+  {
+   "scene": "d3_15_04",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 19,
+   "chars": 327,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "选択・引く（◇双鬼相打つ）（〆）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "d3_15_05",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 16,
+   "chars": 226,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "选択・引かない"
+   ]
+  },
+  {
+   "scene": "d3_16_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 14,
+   "chars": 260,
+   "titles": [
+    "剑鬼夏夜／■选択・様子を见る（済）",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "d3_16_00a",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 14,
+   "chars": 270,
+   "titles": [
+    "（済）",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "d3_16_00b",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 15,
+   "chars": 220,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "d3_17_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 62,
+   "chars": 925,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "鸣海夏夜"
+   ]
+  },
+  {
+   "scene": "d3_18_00",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 30,
+   "chars": 609,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "丑寅の路"
+   ]
+  },
+  {
+   "scene": "d3_18_01",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 21,
+   "chars": 285,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）（？）",
+    "选択・戻る（◇丑寅の路）（〆）"
+   ]
+  },
+  {
+   "scene": "d3_18_02",
+   "day": 3,
+   "host": "r_kaya",
+   "callers": [
+    "d3_root"
+   ],
+   "records": 9,
+   "chars": 99,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・先へ进む"
+   ]
+  },
+  {
+   "scene": "d4_01_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 42,
+   "chars": 704,
+   "titles": [
+    "４日目・夏夜ルート／■◇ひとつに重なり伸びる影（済）"
+   ]
+  },
+  {
+   "scene": "d4_01_01",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 40,
+   "chars": 561,
+   "titles": [
+    "选択・离れない（済）"
+   ]
+  },
+  {
+   "scene": "d4_01_02",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 29,
+   "chars": 459,
+   "titles": []
+  },
+  {
+   "scene": "d4_01_03",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 31,
+   "chars": 571,
+   "titles": [
+    "选択・言うことを闻く（済）"
+   ]
+  },
+  {
+   "scene": "d4_01_04",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 18,
+   "chars": 356,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 74,
+   "chars": 1628,
+   "titles": [
+    "伤痕（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_01",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 8,
+   "chars": 125,
+   "titles": [
+    "选択・…………（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_02",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 6,
+   "chars": 121,
+   "titles": [
+    "选択・これがその《剣》……（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_03",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 17,
+   "chars": 259,
+   "titles": [
+    "小分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_04",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 29,
+   "chars": 486,
+   "titles": [
+    "选択・珑琉って昨日の人？（封印）",
+    "CER対策用■"
+   ]
+  },
+  {
+   "scene": "d4_02_05",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 10,
+   "chars": 220,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_06",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 8,
+   "chars": 155,
+   "titles": [
+    "选択・《剣》は返すべき（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_07",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 11,
+   "chars": 179,
+   "titles": [
+    "选択・倒すべきは珑琉（＝琥珀）（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_08",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 17,
+   "chars": 283,
+   "titles": [
+    "小分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_09",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 27,
+   "chars": 606,
+   "titles": [
+    "选択・倒すべきは珑琉（＝珑琉）（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_10",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 25,
+   "chars": 504,
+   "titles": [
+    "潮が満ちている间に／【分岐合流】（大）（済）"
+   ]
+  },
+  {
+   "scene": "d4_02_11",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 3,
+   "chars": 42,
+   "titles": []
+  },
+  {
+   "scene": "d4_02_12",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 4,
+   "chars": 58,
+   "titles": []
+  },
+  {
+   "scene": "d4_03_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 48,
+   "chars": 1080,
+   "titles": [
+    "选択・一绪に行く／■◇贽を捧げ続ける家（済）"
+   ]
+  },
+  {
+   "scene": "d4_03_01",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 19,
+   "chars": 356,
+   "titles": [
+    "选択・どうしてそんなに惊くのか（済）"
+   ]
+  },
+  {
+   "scene": "d4_03_02",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 16,
+   "chars": 295,
+   "titles": [
+    "选択・それより祭祀を伝えたのは（済）"
+   ]
+  },
+  {
+   "scene": "d4_04_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 34,
+   "chars": 668,
+   "titles": [
+    "分岐合流／■◇鬼さえ屠る根方の剣（済）"
+   ]
+  },
+  {
+   "scene": "d4_04_01",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 39,
+   "chars": 671,
+   "titles": [
+    "选択・逃げる（済）"
+   ]
+  },
+  {
+   "scene": "d4_05_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 27,
+   "chars": 538,
+   "titles": [
+    "选択・《剣》を抜く／■◇椿の如く石榴の如く（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "d4_06_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 13,
+   "chars": 296,
+   "titles": [
+    "《剣》は沈まず（済）"
+   ]
+  },
+  {
+   "scene": "d4_06_01",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 41,
+   "chars": 683,
+   "titles": [
+    "分岐・「珑琉って昨日の人？（封印）」を选択していない（済）",
+    "（◇《剣》は沈まず）（〆）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "d4_06_02",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 37,
+   "chars": 710,
+   "titles": [
+    "分岐・「珑琉って昨日の人？（封印）」を选択した（済）"
+   ]
+  },
+  {
+   "scene": "d4_07_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 13,
+   "chars": 252,
+   "titles": [
+    "选択・この场で待つ／■◇《剣》を托されお留守番（済）"
+   ]
+  },
+  {
+   "scene": "d4_07_01",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 9,
+   "chars": 218,
+   "titles": [
+    "选択・さわらない（済）"
+   ]
+  },
+  {
+   "scene": "d4_08_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 53,
+   "chars": 1042,
+   "titles": [
+    "选択・《剣》に兴味／■◇《剣》の记忆（済）"
+   ]
+  },
+  {
+   "scene": "d4_09_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 4,
+   "chars": 48,
+   "titles": [
+    "分岐合流／■◇踏み石渡るは谁そ彼（済）"
+   ]
+  },
+  {
+   "scene": "d4_09_01",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 63,
+   "chars": 1080,
+   "titles": [
+    "分岐・「珑琉って昨日の人？（封印）」を选択していない（済）",
+    "（◇踏み石渡るは谁そ彼）（〆）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "d4_09_02",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 15,
+   "chars": 251,
+   "titles": [
+    "分岐・「珑琉って昨日の人？（封印）」を选択した（済）"
+   ]
+  },
+  {
+   "scene": "d4_10_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 22,
+   "chars": 480,
+   "titles": [
+    "いまだ帰らぬ人いずこ（済）"
+   ]
+  },
+  {
+   "scene": "d4_10_01",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 16,
+   "chars": 309,
+   "titles": [
+    "选択・《剣》を渡す（済）"
+   ]
+  },
+  {
+   "scene": "d4_10_02",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 8,
+   "chars": 170,
+   "titles": [
+    "选択・《剣》を渡さない（済）"
+   ]
+  },
+  {
+   "scene": "d4_11_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 48,
+   "chars": 865,
+   "titles": [
+    "《剣》の担い手（済）"
+   ]
+  },
+  {
+   "scene": "d4_12_00",
+   "day": 4,
+   "host": "r_kaya",
+   "callers": [
+    "d4_root"
+   ],
+   "records": 10,
+   "chars": 182,
+   "titles": [
+    "风の运ぶ刻を待つ（済）"
+   ]
+  },
+  {
+   "scene": "d5_01_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 8,
+   "chars": 86,
+   "titles": [
+    "祭りの日（済）"
+   ]
+  },
+  {
+   "scene": "d5_01_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 1,
+   "chars": 10,
+   "titles": [
+    "【选択】根方家へ（済）"
+   ]
+  },
+  {
+   "scene": "d5_01_02",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 1,
+   "chars": 9,
+   "titles": [
+    "【选択】盘座へ（済）"
+   ]
+  },
+  {
+   "scene": "d5_02_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 37,
+   "chars": 754,
+   "titles": [
+    "鬼の居ぬ间に何とやら（済）"
+   ]
+  },
+  {
+   "scene": "d5_02_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 1,
+   "chars": 36,
+   "titles": [
+    "【选択】盘座へ（済）"
+   ]
+  },
+  {
+   "scene": "d5_02_02",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 2,
+   "chars": 28,
+   "titles": [
+    "【选択】地下祭殿へ（済）"
+   ]
+  },
+  {
+   "scene": "d5_02_03",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 4,
+   "chars": 104,
+   "titles": [
+    "选択・安全な场所へ（済）"
+   ]
+  },
+  {
+   "scene": "d5_03_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 9,
+   "chars": 214,
+   "titles": [
+    "选択・盘座へ（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_03_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 9,
+   "chars": 190,
+   "titles": [
+    "选択・この场で待つ（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_03_02",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 4,
+   "chars": 82,
+   "titles": [
+    "【選択】磐座へ（済）"
+   ]
+  },
+  {
+   "scene": "d5_04_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 8,
+   "chars": 144,
+   "titles": [
+    "强袭（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_04_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 6,
+   "chars": 96,
+   "titles": [
+    "分岐・《剣》を渡した（済）"
+   ]
+  },
+  {
+   "scene": "d5_04_02",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 16,
+   "chars": 341,
+   "titles": [
+    "分岐・《剣》を渡していない／■分岐合流（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_05_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 25,
+   "chars": 458,
+   "titles": [
+    "海の石榴となりて（〆）（済）（？）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "d5_06_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 13,
+   "chars": 231,
+   "titles": [
+    "祭殿へ（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_06_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 11,
+   "chars": 158,
+   "titles": [
+    "【分岐】《剣》を所持（渡していない）（済）"
+   ]
+  },
+  {
+   "scene": "d5_06_02",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 4,
+   "chars": 63,
+   "titles": [
+    "选択・《剣》を渡す（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_06_03",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 6,
+   "chars": 111,
+   "titles": [
+    "选択・《剣》を渡さない（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_06_04",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 14,
+   "chars": 238,
+   "titles": [
+    "分岐「《剣》を渡す」を选択（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_07_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 13,
+   "chars": 345,
+   "titles": [
+    "鬼ヶ城（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_07_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 17,
+   "chars": 301,
+   "titles": [
+    "选択・敌を排除（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_07_02",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 10,
+   "chars": 157,
+   "titles": [
+    "分岐・《剣》を渡していない（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_07_03",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 15,
+   "chars": 263,
+   "titles": [
+    "【选択】夏姉さんの元へ（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_07_04",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 13,
+   "chars": 255,
+   "titles": [
+    "分岐・《剣》を渡していない（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_07_05",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 21,
+   "chars": 503,
+   "titles": [
+    "分岐・《剣》を渡した（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_08_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 12,
+   "chars": 145,
+   "titles": [
+    "分岐・《剣》を渡した（◇力及ばず）（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_09_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 15,
+   "chars": 202,
+   "titles": [
+    "《剣》凭き（済）"
+   ]
+  },
+  {
+   "scene": "d5_09_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 14,
+   "chars": 211,
+   "titles": [
+    "分岐・《剣》ポイント＞Ｘ（◇《剣》凭き）（〆）（済）（？）",
+    "BAD END■"
+   ]
+  },
+  {
+   "scene": "d5_10_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 45,
+   "chars": 721,
+   "titles": [
+    "分岐・《剣》ポイント≦Ｘ／■◇ふたりを繋ぐ一振りの刃（〆）（済）（？）",
+    "BAD END■"
+   ]
+  },
+  {
+   "scene": "d5_11_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 16,
+   "chars": 392,
+   "titles": [
+    "目覚めの魔法（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_11_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 30,
+   "chars": 567,
+   "titles": [
+    "选択・眠り姫を起こすには（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_11_02",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 18,
+   "chars": 295,
+   "titles": [
+    "选択・踌躇する（済）"
+   ]
+  },
+  {
+   "scene": "d5_12_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 10,
+   "chars": 210,
+   "titles": [
+    "その瞳に映る星（伪）（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_12_01",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 10,
+   "chars": 191,
+   "titles": [
+    "その瞳に映る星（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_12_02",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 68,
+   "chars": 1273,
+   "titles": [
+    "【分岐合流】（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_12_03",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 35,
+   "chars": 617,
+   "titles": [
+    "分岐・好感度＆血＜Ｘ（◇その瞳に映る星）（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_12_04",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 91,
+   "chars": 1674,
+   "titles": [
+    "分岐・好感度＆血≧Ｘ（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_13_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 66,
+   "chars": 1349,
+   "titles": [
+    "竜攘虎搏（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_14_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 58,
+   "chars": 1182,
+   "titles": [
+    "瑠璃の门（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_15_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 56,
+   "chars": 1162,
+   "titles": [
+    "最后の祭仪（済）（？）"
+   ]
+  },
+  {
+   "scene": "d5_16_00",
+   "day": 5,
+   "host": "r_kaya",
+   "callers": [
+    "d5_root"
+   ],
+   "records": 29,
+   "chars": 541,
+   "titles": [
+    "不器用ものが针を持ち（〆）"
+   ]
+  },
+  {
+   "scene": "e3_01_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 14,
+   "chars": 230,
+   "titles": [
+    "あの人ならば（済）"
+   ]
+  },
+  {
+   "scene": "e3_01_01",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 25,
+   "chars": 472,
+   "titles": [
+    "选択・あの人に相谈する（済）"
+   ]
+  },
+  {
+   "scene": "e3_05_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 35,
+   "chars": 790,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "女子一晩会わざれば？"
+   ]
+  },
+  {
+   "scene": "e3_05_01",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 20,
+   "chars": 334,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・琥珀の特训を受けた"
+   ]
+  },
+  {
+   "scene": "e3_05_02",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 13,
+   "chars": 190,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "分岐・琥珀の特训を受けていない"
+   ]
+  },
+  {
+   "scene": "e3_08_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 34,
+   "chars": 666,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "鬼影"
+   ]
+  },
+  {
+   "scene": "e3_08_01",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 36,
+   "chars": 736,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・话さない（特训なし）"
+   ]
+  },
+  {
+   "scene": "e3_08_02",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 33,
+   "chars": 629,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・话さない（特训あり）"
+   ]
+  },
+  {
+   "scene": "e3_08_03",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 16,
+   "chars": 275,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "意地でも话さない。"
+   ]
+  },
+  {
+   "scene": "e3_08_04",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 3,
+   "chars": 60,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・话す"
+   ]
+  },
+  {
+   "scene": "e3_09_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 40,
+   "chars": 806,
+   "titles": [
+    "独眼鬼"
+   ]
+  },
+  {
+   "scene": "e3_09_01",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 6,
+   "chars": 100,
+   "titles": [
+    "选択・それは……"
+   ]
+  },
+  {
+   "scene": "e3_09_02",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 13,
+   "chars": 208,
+   "titles": [
+    "选択・琥珀が危険な鬼とは思わない"
+   ]
+  },
+  {
+   "scene": "e3_09_03",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 11,
+   "chars": 191,
+   "titles": [
+    "分岐合流"
+   ]
+  },
+  {
+   "scene": "e3_09_04",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 8,
+   "chars": 128,
+   "titles": [
+    "おみやげ？"
+   ]
+  },
+  {
+   "scene": "e3_11_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 36,
+   "chars": 767,
+   "titles": [
+    "分岐・「相谈してみる……」を选択／■◇饼は饼屋・蛇の道は蛇"
+   ]
+  },
+  {
+   "scene": "e3_12_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 11,
+   "chars": 225,
+   "titles": [
+    "约束の刻限"
+   ]
+  },
+  {
+   "scene": "e3_12_01",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 13,
+   "chars": 198,
+   "titles": [
+    "选択・部长として……"
+   ]
+  },
+  {
+   "scene": "e3_12_02",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 21,
+   "chars": 343,
+   "titles": [
+    "选択・先约が……"
+   ]
+  },
+  {
+   "scene": "e3_13_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 57,
+   "chars": 1331,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "《剣》の护り手",
+    "CERO対策用■"
+   ]
+  },
+  {
+   "scene": "e3_14_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "b3_root_02",
+    "e3_root"
+   ],
+   "records": 51,
+   "chars": 1081,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "夏夜と琥珀／◇散り逝く宿命に抗えど"
+   ]
+  },
+  {
+   "scene": "e3_14_01",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 30,
+   "chars": 503,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・汀を呼びに踏み石へ（◇散り逝く宿命に抗えど）（〆）"
+   ]
+  },
+  {
+   "scene": "e3_14_02",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "b3_root_02",
+    "e3_root"
+   ],
+   "records": 5,
+   "chars": 40,
+   "titles": [
+    "选択・あの太刀筋は……（済）"
+   ]
+  },
+  {
+   "scene": "e3_14_02a",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 75,
+   "chars": 1569,
+   "titles": [
+    "（済）",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "e3_14_02b",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 14,
+   "chars": 257,
+   "titles": [
+    "（済）",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "e3_15_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "b3_root_02",
+    "e3_root"
+   ],
+   "records": 4,
+   "chars": 51,
+   "titles": [
+    "虎瞳开眼（済）"
+   ]
+  },
+  {
+   "scene": "e3_15_00_1",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "b3_root_02",
+    "e3_root"
+   ],
+   "records": 14,
+   "chars": 270,
+   "titles": [
+    "（済）",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "e3_15_00_2",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "b3_root_02",
+    "e3_root"
+   ],
+   "records": 3,
+   "chars": 41,
+   "titles": [
+    "（済）"
+   ]
+  },
+  {
+   "scene": "e3_15_00a",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 17,
+   "chars": 284,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "虎瞳开眼（后ろ半分）"
+   ]
+  },
+  {
+   "scene": "e3_16_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 36,
+   "chars": 760,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "铁の式神"
+   ]
+  },
+  {
+   "scene": "e3_16_01",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 43,
+   "chars": 791,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "【选択】ただ见ているだけなんて"
+   ]
+  },
+  {
+   "scene": "e3_16_02",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 4,
+   "chars": 47,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・夏姉さんを追い挂ける"
+   ]
+  },
+  {
+   "scene": "e3_16_03",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 20,
+   "chars": 357,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・琥珀さんの容态を看る"
+   ]
+  },
+  {
+   "scene": "e3_16_04",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 13,
+   "chars": 288,
+   "titles": [
+    "麓■麓■麓■麓■麓■麓■麓■麓■麓■麓■（済）",
+    "选択・ただその光景を见ていた（◇铁の式神）（〆）"
+   ]
+  },
+  {
+   "scene": "e3_18_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 7,
+   "chars": 99,
+   "titles": [
+    "アニマルセラピー？"
+   ]
+  },
+  {
+   "scene": "e3_18_ex_00",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 17,
+   "chars": 261,
+   "titles": [
+    "琥珀ルート繋ぎ用スクリプト（★ゲームオーバー不正规ルート）"
+   ]
+  },
+  {
+   "scene": "e3_18_ex_01",
+   "day": 3,
+   "host": "r_kohaku",
+   "callers": [
+    "e3_root"
+   ],
+   "records": 4,
+   "chars": 72,
+   "titles": [
+    "琥珀ルート繋ぎ用スクリプト"
+   ]
+  },
+  {
+   "scene": "e4_01_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 6,
+   "chars": 69,
+   "titles": [
+    "朝帰りの朝に（済）"
+   ]
+  },
+  {
+   "scene": "e4_01_01",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 19,
+   "chars": 350,
+   "titles": [
+    "分岐・话さない（强制）／それ以外（済）"
+   ]
+  },
+  {
+   "scene": "e4_01_02",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 16,
+   "chars": 326,
+   "titles": [
+    "分岐・「相谈してみる……」を选択（済）"
+   ]
+  },
+  {
+   "scene": "e4_02_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 20,
+   "chars": 452,
+   "titles": [
+    "分岐・「相谈してみる……」を选択／■分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "e4_03_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 16,
+   "chars": 289,
+   "titles": [
+    "海へ（导入别Ver）（済）"
+   ]
+  },
+  {
+   "scene": "e4_04_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 85,
+   "chars": 2063,
+   "titles": [
+    "常咲きの椿の木の下で（済）"
+   ]
+  },
+  {
+   "scene": "e4_04_01",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 12,
+   "chars": 203,
+   "titles": [
+    "选択・帰る（済）"
+   ]
+  },
+  {
+   "scene": "e4_04_02",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 24,
+   "chars": 558,
+   "titles": [
+    "选択・帰らない（済）"
+   ]
+  },
+  {
+   "scene": "e4_04_03",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 6,
+   "chars": 85,
+   "titles": [
+    "选択・血を与える（済）"
+   ]
+  },
+  {
+   "scene": "e4_04_04",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 21,
+   "chars": 425,
+   "titles": [
+    "选択・血を与えない（済）"
+   ]
+  },
+  {
+   "scene": "e4_05_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 31,
+   "chars": 698,
+   "titles": [
+    "その面影は遥か远くに（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "e4_06_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 57,
+   "chars": 1325,
+   "titles": [
+    "その胸の温もりに（済）"
+   ]
+  },
+  {
+   "scene": "e4_07_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 88,
+   "chars": 2000,
+   "titles": [
+    "竜宫の梦（済）"
+   ]
+  },
+  {
+   "scene": "e4_08_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 26,
+   "chars": 412,
+   "titles": [
+    "梦の欠片が胸の痛みに（済）"
+   ]
+  },
+  {
+   "scene": "e4_09_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 20,
+   "chars": 432,
+   "titles": [
+    "逢魔ヶ刻――琥珀の海――（済）"
+   ]
+  },
+  {
+   "scene": "e4_09_01",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 20,
+   "chars": 331,
+   "titles": [
+    "选択・魍魉と闘う（済）"
+   ]
+  },
+  {
+   "scene": "e4_09_02",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 8,
+   "chars": 138,
+   "titles": [
+    "选択・奈美を连れて逃げる（済）"
+   ]
+  },
+  {
+   "scene": "e4_09_03",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 10,
+   "chars": 184,
+   "titles": []
+  },
+  {
+   "scene": "e4_10_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 15,
+   "chars": 319,
+   "titles": [
+    "それからのこと（済）"
+   ]
+  },
+  {
+   "scene": "e4_11_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 12,
+   "chars": 299,
+   "titles": [
+    "そして次に消えたのは（済）"
+   ]
+  },
+  {
+   "scene": "e4_11_02",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 11,
+   "chars": 225,
+   "titles": [
+    "选択・もう戻る（済）"
+   ]
+  },
+  {
+   "scene": "e4_12_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 22,
+   "chars": 397,
+   "titles": [
+    "ひとりふたりと消えていく（済）（？）"
+   ]
+  },
+  {
+   "scene": "e4_13_00",
+   "day": 4,
+   "host": "r_kohaku",
+   "callers": [
+    "e4_root"
+   ],
+   "records": 13,
+   "chars": 211,
+   "titles": [
+    "※章题なし（前章题引き継ぎ）シーンつなぎ用（済）"
+   ]
+  },
+  {
+   "scene": "e5_02_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 10,
+   "chars": 213,
+   "titles": [
+    "私がこれから向かう先（済）"
+   ]
+  },
+  {
+   "scene": "e5_02_00a",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 12,
+   "chars": 248,
+   "titles": [
+    "「话す」を选択。琥珀正规ルート"
+   ]
+  },
+  {
+   "scene": "e5_02_00b",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 5,
+   "chars": 80,
+   "titles": [
+    "「话さない」を选択。琥珀非正规ルート。"
+   ]
+  },
+  {
+   "scene": "e5_02_00c",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 1,
+   "chars": 10,
+   "titles": [
+    "琥珀ルート用终了スクリプト"
+   ]
+  },
+  {
+   "scene": "e5_02_02",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 27,
+   "chars": 446,
+   "titles": [
+    "岚に吠える／【分岐】好感度＆吸血≧Ｘ（済）（？）"
+   ]
+  },
+  {
+   "scene": "e5_03_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 57,
+   "chars": 1052,
+   "titles": [
+    "古の梦（済）"
+   ]
+  },
+  {
+   "scene": "e5_04_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 58,
+   "chars": 797,
+   "titles": [
+    "梦の阶（済）"
+   ]
+  },
+  {
+   "scene": "e5_05_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 34,
+   "chars": 893,
+   "titles": [
+    "魂の器（済）（？）"
+   ]
+  },
+  {
+   "scene": "e5_06_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 12,
+   "chars": 270,
+   "titles": [
+    "魍魉の蔓延る回廊（済）（？）"
+   ]
+  },
+  {
+   "scene": "e5_07_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 60,
+   "chars": 1330,
+   "titles": [
+    "鸣动（済）"
+   ]
+  },
+  {
+   "scene": "e5_08_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 30,
+   "chars": 540,
+   "titles": [
+    "そこで何が起こったか？（済）"
+   ]
+  },
+  {
+   "scene": "e5_09_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 38,
+   "chars": 669,
+   "titles": [
+    "八艘飞び（済）"
+   ]
+  },
+  {
+   "scene": "e5_10_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 47,
+   "chars": 1016,
+   "titles": [
+    "海割れる时（済）"
+   ]
+  },
+  {
+   "scene": "e5_11_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 124,
+   "chars": 2650,
+   "titles": [
+    "血戦（済）"
+   ]
+  },
+  {
+   "scene": "e5_11_01",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 3,
+   "chars": 22,
+   "titles": []
+  },
+  {
+   "scene": "e5_11_02",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 4,
+   "chars": 41,
+   "titles": []
+  },
+  {
+   "scene": "e5_12_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 40,
+   "chars": 854,
+   "titles": [
+    "选択・吠丸を渡す／◇摩多牟と鬼若（〆）（済）"
+   ]
+  },
+  {
+   "scene": "e5_13_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 106,
+   "chars": 2377,
+   "titles": [
+    "选択・《剣》を渡す／■◇虎掷竜拿（済）",
+    "CERO対策用■"
+   ]
+  },
+  {
+   "scene": "e5_14_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 17,
+   "chars": 288,
+   "titles": [
+    "九郎、狂う。（済）"
+   ]
+  },
+  {
+   "scene": "e5_14_01",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 37,
+   "chars": 615,
+   "titles": [
+    "选択・助けを求める（◇九郎、狂う。）（〆）（済）"
+   ]
+  },
+  {
+   "scene": "e5_15_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 56,
+   "chars": 872,
+   "titles": [
+    "选択・鬼若なら／■◇式にして式に非ず（済）"
+   ]
+  },
+  {
+   "scene": "e5_16_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 86,
+   "chars": 1567,
+   "titles": [
+    "托された生命と愿い（済）"
+   ]
+  },
+  {
+   "scene": "e5_17_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 38,
+   "chars": 624,
+   "titles": [
+    "海の上へ（済）"
+   ]
+  },
+  {
+   "scene": "e5_18_00",
+   "day": 5,
+   "host": "r_kohaku",
+   "callers": [
+    "e5_root"
+   ],
+   "records": 42,
+   "chars": 815,
+   "titles": [
+    "未だ眠らず（〆）",
+    "TRUE END■"
+   ]
+  },
+  {
+   "scene": "f4_01_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 51,
+   "chars": 1036,
+   "titles": [
+    "保美不调と天候不顺"
+   ]
+  },
+  {
+   "scene": "f4_02_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 25,
+   "chars": 508,
+   "titles": [
+    "保美不调と天候不顺（済）"
+   ]
+  },
+  {
+   "scene": "f4_03_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 74,
+   "chars": 1318,
+   "titles": [
+    "４日目・グランドルート／■◇踏み石を渡って（済）"
+   ]
+  },
+  {
+   "scene": "f4_03_01",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 23,
+   "chars": 571,
+   "titles": [
+    "选択・近くにある洞窟へ（済）"
+   ]
+  },
+  {
+   "scene": "f4_03_02",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 14,
+   "chars": 280,
+   "titles": [
+    "选択・椿の森へ（済）"
+   ]
+  },
+  {
+   "scene": "f4_04_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 67,
+   "chars": 1161,
+   "titles": [
+    "群がる小鬼（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "f4_05_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 31,
+   "chars": 656,
+   "titles": [
+    "穴の中（済）"
+   ]
+  },
+  {
+   "scene": "f4_06_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 113,
+   "chars": 2038,
+   "titles": [
+    "常咲きの椿の森の邂逅（済）"
+   ]
+  },
+  {
+   "scene": "f4_07_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 62,
+   "chars": 1224,
+   "titles": [
+    "散华（済）"
+   ]
+  },
+  {
+   "scene": "f4_08_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 53,
+   "chars": 1170,
+   "titles": [
+    "只眼の阴阳师（済）"
+   ]
+  },
+  {
+   "scene": "f4_08_01",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 12,
+   "chars": 231,
+   "titles": [
+    "选択・《剣》を渡す（済）（？）※要繋ぎ部分确认"
+   ]
+  },
+  {
+   "scene": "f4_08_02",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 154,
+   "chars": 2996,
+   "titles": [
+    "选択・《剣》を渡さない（済）"
+   ]
+  },
+  {
+   "scene": "f4_09_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 7,
+   "chars": 162,
+   "titles": [
+    "《剣》は鬼王の黒き手に（〆）（済）（？）"
+   ]
+  },
+  {
+   "scene": "f4_10_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 37,
+   "chars": 673,
+   "titles": [
+    "血路（済）"
+   ]
+  },
+  {
+   "scene": "f4_10_01",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 7,
+   "chars": 74,
+   "titles": [
+    "选択・かばおうとした（済）",
+    "魍魉攻撃"
+   ]
+  },
+  {
+   "scene": "f4_10_02",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 9,
+   "chars": 158,
+   "titles": [
+    "选択・かばう（封印）（済）"
+   ]
+  },
+  {
+   "scene": "f4_10_03",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 30,
+   "chars": 699,
+   "titles": [
+    "分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "f4_11_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 74,
+   "chars": 1382,
+   "titles": [
+    "絶望の刺客（済）"
+   ]
+  },
+  {
+   "scene": "f4_11_01",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 19,
+   "chars": 289,
+   "titles": [
+    "分岐・「かばえない」を选択（済）（？）"
+   ]
+  },
+  {
+   "scene": "f4_11_02",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 21,
+   "chars": 212,
+   "titles": [
+    "分岐・「かばう（封印）」を选択（済）"
+   ]
+  },
+  {
+   "scene": "f4_12_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 40,
+   "chars": 685,
+   "titles": [
+    "《混沌》の梦（済）"
+   ]
+  },
+  {
+   "scene": "f4_13_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 19,
+   "chars": 312,
+   "titles": [
+    "はじまりのちに（済）"
+   ]
+  },
+  {
+   "scene": "f4_13_01",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 28,
+   "chars": 433,
+   "titles": [
+    "はじまりのちに（别导入）（済）"
+   ]
+  },
+  {
+   "scene": "f4_13_02",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 75,
+   "chars": 1632,
+   "titles": [
+    "大分岐合流（済）"
+   ]
+  },
+  {
+   "scene": "f4_14_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 26,
+   "chars": 403,
+   "titles": [
+    "ふたりはひとつに（済）"
+   ]
+  },
+  {
+   "scene": "f4_15_00",
+   "day": 4,
+   "host": "r_ground",
+   "callers": [
+    "f4_root"
+   ],
+   "records": 16,
+   "chars": 258,
+   "titles": [
+    "岚の向こうに见える岛（済）"
+   ]
+  },
+  {
+   "scene": "f5_01_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 18,
+   "chars": 312,
+   "titles": [
+    "分岐・「かばえない」を选択（済）"
+   ]
+  },
+  {
+   "scene": "f5_01_01",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 12,
+   "chars": 149,
+   "titles": [
+    "分岐・吸血＆好感度＜Ｘ（◇岚の中を越えていく）（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "f5_01_02",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 34,
+   "chars": 549,
+   "titles": [
+    "分岐・吸血＆好感度≧Ｘ"
+   ]
+  },
+  {
+   "scene": "f5_02_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 21,
+   "chars": 318,
+   "titles": [
+    "路はすでに闭ざされた"
+   ]
+  },
+  {
+   "scene": "f5_03_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 19,
+   "chars": 300,
+   "titles": [
+    "摩多牟召唤（済）"
+   ]
+  },
+  {
+   "scene": "f5_04_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 22,
+   "chars": 395,
+   "titles": [
+    "海駆ける牛鬼（済）"
+   ]
+  },
+  {
+   "scene": "f5_05_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 31,
+   "chars": 445,
+   "titles": [
+    "分岐合流／■◇雨宿り"
+   ]
+  },
+  {
+   "scene": "f5_05_01",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 10,
+   "chars": 145,
+   "titles": [
+    "分岐・「かばえない」を选択"
+   ]
+  },
+  {
+   "scene": "f5_05_02",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 12,
+   "chars": 249,
+   "titles": [
+    "分岐・「かばう（封印）」を选択"
+   ]
+  },
+  {
+   "scene": "f5_06_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 14,
+   "chars": 287,
+   "titles": [
+    "苍い纟路"
+   ]
+  },
+  {
+   "scene": "f5_07_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 100,
+   "chars": 1858,
+   "titles": [
+    "魔王・马珑琉（済）"
+   ]
+  },
+  {
+   "scene": "f5_07_01",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 2,
+   "chars": 29,
+   "titles": []
+  },
+  {
+   "scene": "f5_07_02",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 9,
+   "chars": 196,
+   "titles": []
+  },
+  {
+   "scene": "f5_08_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 36,
+   "chars": 595,
+   "titles": [
+    "蜘蛛讨ち切断（済）"
+   ]
+  },
+  {
+   "scene": "f5_08_01",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 6,
+   "chars": 69,
+   "titles": [
+    "分岐・「かばえない」を选択（◇蜘蛛讨ち切断）（〆）（済）",
+    "DEAD END■"
+   ]
+  },
+  {
+   "scene": "f5_09_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 33,
+   "chars": 542,
+   "titles": [
+    "分岐・「かばう（封印）」を选択／■◇银の腕――大极剣（済）"
+   ]
+  },
+  {
+   "scene": "f5_10_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 63,
+   "chars": 1234,
+   "titles": [
+    "魄と魂（済）"
+   ]
+  },
+  {
+   "scene": "f5_11_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 95,
+   "chars": 1497,
+   "titles": [
+    "碧い死路（済）"
+   ]
+  },
+  {
+   "scene": "f5_12_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 52,
+   "chars": 1078,
+   "titles": [
+    "瑠璃宫（済）"
+   ]
+  },
+  {
+   "scene": "f5_13_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 43,
+   "chars": 869,
+   "titles": [
+    "魔眼の王と长き腕（済）"
+   ]
+  },
+  {
+   "scene": "f5_14_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 38,
+   "chars": 617,
+   "titles": [
+    "混沌招来――闇の彼方へ（済）"
+   ]
+  },
+  {
+   "scene": "f5_15_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 19,
+   "chars": 233,
+   "titles": [
+    "よみがえり――水面まで"
+   ]
+  },
+  {
+   "scene": "f5_16_00",
+   "day": 5,
+   "host": "r_ground",
+   "callers": [
+    "f5_root"
+   ],
+   "records": 57,
+   "chars": 826,
+   "titles": [
+    "うなさかをこえるきざはし（〆）（済）",
+    "TRUE END■"
+   ]
+  },
+  {
+   "scene": "g_omake_1",
+   "day": 0,
+   "host": "extra",
+   "callers": [],
+   "records": 146,
+   "chars": 3576,
+   "titles": [
+    "おまけシナリオ「ぐだぐだと、ぐだぐだと」（済）",
+    "ジャージを脱いで盛り场へゴー",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "卯奈咲の肴は鱼かな？",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "g_omake_2",
+   "day": 0,
+   "host": "extra",
+   "callers": [],
+   "records": 346,
+   "chars": 7318,
+   "titles": [
+    "おまけシナリオ「《剣》の巻」",
+    "死者からの电话",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "死国を巡り竜宫へ",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "守天党",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "鬼剣",
+    "■■■■■■■■■■■■■■■■■■■■",
+    "■■■■■■■■■■■■■■■■■■■■"
+   ]
+  },
+  {
+   "scene": "seal_b1",
+   "day": 0,
+   "host": "extra",
+   "callers": [],
+   "records": 1,
+   "chars": 11,
+   "titles": [
+    "奈美ルート封印１（夏夜）"
+   ]
+  },
+  {
+   "scene": "seal_d1",
+   "day": 0,
+   "host": "extra",
+   "callers": [],
+   "records": 1,
+   "chars": 12,
+   "titles": [
+    "夏夜ルート封印１（汀）"
+   ]
+  },
+  {
+   "scene": "seal_d2",
+   "day": 0,
+   "host": "extra",
+   "callers": [],
+   "records": 1,
+   "chars": 12,
+   "titles": [
+    "夏夜ルート封印２（保美）"
+   ]
+  },
+  {
+   "scene": "seal_e1",
+   "day": 0,
+   "host": "extra",
+   "callers": [],
+   "records": 1,
+   "chars": 11,
+   "titles": [
+    "琥珀ルート封印（夏夜）"
+   ]
+  },
+  {
+   "scene": "seal_f1",
+   "day": 0,
+   "host": "extra",
+   "callers": [],
+   "records": 1,
+   "chars": 15,
+   "titles": [
+    "グランドルート封印１（奈美？）"
+   ]
+  },
+  {
+   "scene": "seal_f2",
+   "day": 0,
+   "host": "extra",
+   "callers": [],
+   "records": 1,
+   "chars": 15,
+   "titles": [
+    "グランドルート封印２（奈美？）"
+   ]
+  }
+ ],
+ "stub_files": {
+  "b3_nami": [
+   [
+    "b3_09_ex_00",
+    [
+     "水着の話二度繰り返すぶったぎりルート繋ぎ用スクリプト"
+    ]
+   ]
+  ],
+  "c2_migiwa": [
+   [
+    "c2_01_00",
+    [
+     "２日目・汀夏夜琥珀ルート（済）"
+    ]
+   ]
+  ],
+  "d3_kaya": [
+   [
+    "d3_07_01ex",
+    [
+     "西瓜割りパート（海）"
+    ]
+   ]
+  ],
+  "w_scr": [
+   [
+    "a3_05_00_w_scr",
+    []
+   ],
+   [
+    "a3_17_01_w_scr",
+    []
+   ],
+   [
+    "a3_18_00_w_scr",
+    []
+   ],
+   [
+    "a3_18_01_w_scr",
+    []
+   ],
+   [
+    "a3_18_02_w_scr",
+    []
+   ],
+   [
+    "a3_23_00_w_scr",
+    []
+   ],
+   [
+    "a3_26_00_w_scr",
+    []
+   ],
+   [
+    "a4_04_00_w_scr",
+    []
+   ],
+   [
+    "a4_10_01_w_scr",
+    []
+   ],
+   [
+    "a4_14_00_w_scr",
+    []
+   ],
+   [
+    "a4_17_00_w_scr",
+    []
+   ],
+   [
+    "a5_11_00_w_scr",
+    []
+   ],
+   [
+    "a5_11_01_w_scr",
+    []
+   ],
+   [
+    "a5_12_00_w_scr",
+    []
+   ],
+   [
+    "a5_12_01_w_scr",
+    []
+   ],
+   [
+    "a5_12_02_w_scr",
+    []
+   ],
+   [
+    "a5_13_00_w_scr",
+    []
+   ],
+   [
+    "a5_15_00_w_scr",
+    []
+   ],
+   [
+    "a5_15_01_w_scr",
+    []
+   ],
+   [
+    "a5_16_00_w_scr",
+    []
+   ],
+   [
+    "a5_18_00_w_scr",
+    []
+   ],
+   [
+    "a5_22_00_w_scr",
+    []
+   ],
+   [
+    "a5_22_01_w_scr",
+    []
+   ],
+   [
+    "a5_24_00_w_scr",
+    []
+   ],
+   [
+    "b3_19_00_w_scr",
+    []
+   ],
+   [
+    "b3_20_00_w_scr",
+    []
+   ],
+   [
+    "b3_20_02_w_scr",
+    []
+   ],
+   [
+    "b3_20_03_w_scr",
+    []
+   ],
+   [
+    "b4_07_00_w_scr",
+    []
+   ],
+   [
+    "b4_11_00_w_scr",
+    []
+   ],
+   [
+    "b4_11_01_w_scr",
+    []
+   ],
+   [
+    "b5_05_00_w_scr",
+    []
+   ],
+   [
+    "b5_06_00_w_scr",
+    []
+   ],
+   [
+    "b5_09_00_w_scr",
+    []
+   ],
+   [
+    "b5_10_00_w_scr",
+    []
+   ],
+   [
+    "b5_14_00_w_scr",
+    []
+   ],
+   [
+    "b5_14_01_w_scr",
+    []
+   ],
+   [
+    "b5_15_00_w_scr",
+    []
+   ],
+   [
+    "b5_15_01_w_scr",
+    []
+   ],
+   [
+    "b5_18_00_w_scr",
+    []
+   ],
+   [
+    "c2_03_00_w_scr",
+    []
+   ],
+   [
+    "c2_15_01_w_scr",
+    []
+   ],
+   [
+    "c2_15_01a_w_scr",
+    []
+   ],
+   [
+    "c3_17_00_w_scr",
+    []
+   ],
+   [
+    "c5_03_00_w_scr",
+    []
+   ],
+   [
+    "c5_03_01_w_scr",
+    []
+   ],
+   [
+    "c5_08_00_w_scr",
+    []
+   ],
+   [
+    "c5_08_01_w_scr",
+    []
+   ],
+   [
+    "c5_08_02_w_scr",
+    []
+   ],
+   [
+    "c5_15_00_w_scr",
+    []
+   ],
+   [
+    "c5_15_01_w_scr",
+    []
+   ],
+   [
+    "c5_16_00_w_scr",
+    []
+   ],
+   [
+    "c5_20_00_w_scr",
+    []
+   ],
+   [
+    "d3_12_00_w_scr",
+    []
+   ],
+   [
+    "d3_15_00_w_scr",
+    []
+   ],
+   [
+    "d3_15_01_w_scr",
+    []
+   ],
+   [
+    "d3_15_03_w_scr",
+    []
+   ],
+   [
+    "d3_15_04_w_scr",
+    []
+   ],
+   [
+    "d3_18_00_w_scr",
+    []
+   ],
+   [
+    "d3_18_01_w_scr",
+    []
+   ],
+   [
+    "d4_05_00_w_scr",
+    []
+   ],
+   [
+    "d4_06_00_w_scr",
+    []
+   ],
+   [
+    "d4_06_01_w_scr",
+    []
+   ],
+   [
+    "d4_09_00_w_scr",
+    []
+   ],
+   [
+    "d4_09_01_w_scr",
+    []
+   ],
+   [
+    "d5_05_00_w_scr",
+    []
+   ],
+   [
+    "d5_08_00_w_scr",
+    []
+   ],
+   [
+    "d5_09_00_w_scr",
+    []
+   ],
+   [
+    "d5_09_01_w_scr",
+    []
+   ],
+   [
+    "d5_10_00_w_scr",
+    []
+   ],
+   [
+    "d5_12_00_w_scr",
+    []
+   ],
+   [
+    "d5_12_02_w_scr",
+    []
+   ],
+   [
+    "d5_12_03_w_scr",
+    []
+   ],
+   [
+    "d5_16_00_w_scr",
+    []
+   ],
+   [
+    "e2_05_00_w_scr",
+    []
+   ],
+   [
+    "e2_05_01_w_scr",
+    []
+   ],
+   [
+    "e3_14_00_w_scr",
+    []
+   ],
+   [
+    "e3_14_01_w_scr",
+    []
+   ],
+   [
+    "e3_16_00_w_scr",
+    []
+   ],
+   [
+    "e3_16_04_w_scr",
+    []
+   ],
+   [
+    "e4_05_00_w_scr",
+    []
+   ],
+   [
+    "e5_12_00_w_scr",
+    []
+   ],
+   [
+    "e5_14_00_w_scr",
+    []
+   ],
+   [
+    "e5_14_01_w_scr",
+    []
+   ],
+   [
+    "e5_18_00_w_scr",
+    []
+   ],
+   [
+    "f4_04_00_w_scr",
+    []
+   ],
+   [
+    "f4_09_00_w_scr",
+    []
+   ],
+   [
+    "f5_01_00_w_scr",
+    []
+   ],
+   [
+    "f5_01_01_w_scr",
+    []
+   ],
+   [
+    "f5_08_00_w_scr",
+    []
+   ],
+   [
+    "f5_08_01_w_scr",
+    []
+   ],
+   [
+    "f5_16_00_w_scr",
+    []
+   ]
+  ],
+  "x_cpy": [
+   [
+    "a1_09_00_cpy",
+    []
+   ],
+   [
+    "a1_11_00_cpy",
+    []
+   ],
+   [
+    "a2_01_04a_cpy",
+    []
+   ],
+   [
+    "a2_08_01_cpy",
+    []
+   ],
+   [
+    "a2_15_01_cpy",
+    []
+   ],
+   [
+    "a2_17_00_cpy",
+    []
+   ],
+   [
+    "a2_22_00_cpy",
+    []
+   ],
+   [
+    "a2_22_00b_cpy",
+    []
+   ],
+   [
+    "a3_01_00_cpy",
+    []
+   ],
+   [
+    "a3_01_02_cpy",
+    []
+   ],
+   [
+    "a3_02_00_e_cpy",
+    []
+   ],
+   [
+    "a3_04_00_b_cpy",
+    []
+   ],
+   [
+    "a3_04_00_c_cpy",
+    []
+   ],
+   [
+    "a3_04_00_d_cpy",
+    []
+   ],
+   [
+    "a3_04_00_e_cpy",
+    []
+   ],
+   [
+    "a3_04_00a_b_cpy",
+    []
+   ],
+   [
+    "a3_04_00a_c_cpy",
+    []
+   ],
+   [
+    "a3_04_00a_e_cpy",
+    []
+   ],
+   [
+    "a3_04_01_b_cpy",
+    []
+   ],
+   [
+    "a3_04_01_c_cpy",
+    []
+   ],
+   [
+    "a3_04_01_e_cpy",
+    []
+   ],
+   [
+    "a3_04_02_c_cpy",
+    []
+   ],
+   [
+    "a3_04_02_e_cpy",
+    []
+   ],
+   [
+    "a3_05_00_b_cpy",
+    []
+   ],
+   [
+    "a3_05_00_c_cpy",
+    []
+   ],
+   [
+    "a3_05_00_e_cpy",
+    []
+   ],
+   [
+    "a3_08_00_cpy",
+    []
+   ],
+   [
+    "a3_10_00_cpy",
+    []
+   ],
+   [
+    "a3_11_00_b_cpy",
+    []
+   ],
+   [
+    "a3_11_00_c_cpy",
+    []
+   ],
+   [
+    "a3_11_00_d_cpy",
+    []
+   ],
+   [
+    "a3_11_00_e_cpy",
+    []
+   ],
+   [
+    "a3_15_00_b_cpy",
+    []
+   ],
+   [
+    "a3_15_00_c_cpy",
+    []
+   ],
+   [
+    "a3_15_00_e_cpy",
+    []
+   ],
+   [
+    "a3_16_02a_cpy",
+    []
+   ],
+   [
+    "a3_16_06_cpy",
+    []
+   ],
+   [
+    "a3_18_01_c_cpy",
+    []
+   ],
+   [
+    "a3_18_01_d_cpy",
+    []
+   ],
+   [
+    "a3_25_00_cpy",
+    []
+   ],
+   [
+    "a3_26_00_cpy",
+    []
+   ],
+   [
+    "a4_02_00_cpy",
+    []
+   ],
+   [
+    "a4_02_00b2_c_cpy",
+    []
+   ],
+   [
+    "a4_02_00b2_e_cpy",
+    []
+   ],
+   [
+    "a4_02_00b_b_cpy",
+    []
+   ],
+   [
+    "a4_02_00b_c_cpy",
+    []
+   ],
+   [
+    "a4_02_00b_e_cpy",
+    []
+   ],
+   [
+    "a4_10_01_a_cpy",
+    []
+   ],
+   [
+    "a4_10_01_b_cpy",
+    []
+   ],
+   [
+    "b2_09_00_cpy",
+    []
+   ],
+   [
+    "b2_11_03_cpy",
+    []
+   ],
+   [
+    "b3_01_02_cpy",
+    []
+   ],
+   [
+    "b4_04_00_cpy",
+    []
+   ],
+   [
+    "b4_07_00_cpy",
+    []
+   ],
+   [
+    "c3_07_00_cpy",
+    []
+   ],
+   [
+    "c3_15_00_cpy",
+    []
+   ],
+   [
+    "c3_15_00a_cpy",
+    []
+   ],
+   [
+    "c3_15_01_cpy",
+    []
+   ],
+   [
+    "c3_17_00_d_cpy",
+    []
+   ],
+   [
+    "c3_17_00_e_cpy",
+    []
+   ],
+   [
+    "c4_08_01_cpy",
+    []
+   ],
+   [
+    "c4_10_00_cpy",
+    []
+   ],
+   [
+    "c4_11_00_cpy",
+    []
+   ],
+   [
+    "c4_11_01_cpy",
+    []
+   ],
+   [
+    "c4_11_02_cpy",
+    []
+   ],
+   [
+    "c5_01_00_cpy",
+    []
+   ],
+   [
+    "c5_01_01_cpy",
+    []
+   ],
+   [
+    "c5_01_02_cpy",
+    []
+   ],
+   [
+    "c5_02_03_cpy",
+    []
+   ],
+   [
+    "c5_03_00_cpy",
+    []
+   ],
+   [
+    "c5_03_01_cpy",
+    []
+   ],
+   [
+    "e3_14_00_cpy",
+    []
+   ],
+   [
+    "e3_14_02_cpy",
+    []
+   ],
+   [
+    "e3_15_00_1_cpy",
+    []
+   ],
+   [
+    "e3_15_00_2_cpy",
+    []
+   ],
+   [
+    "e3_15_00_cpy",
+    []
+   ]
+  ],
+  "x_org": [
+   [
+    "a1_09_00_org",
+    []
+   ],
+   [
+    "a1_11_00_org",
+    []
+   ],
+   [
+    "a2_01_04a_org",
+    []
+   ],
+   [
+    "a2_08_01_org",
+    []
+   ],
+   [
+    "a2_15_01_org",
+    []
+   ],
+   [
+    "a2_17_00_org",
+    []
+   ],
+   [
+    "a2_22_00_org",
+    []
+   ],
+   [
+    "a2_22_00b_org",
+    []
+   ],
+   [
+    "a3_01_00_org",
+    []
+   ],
+   [
+    "a3_01_02_org",
+    []
+   ],
+   [
+    "a3_02_00_org",
+    []
+   ],
+   [
+    "a3_04_00_org",
+    []
+   ],
+   [
+    "a3_04_00a_org",
+    []
+   ],
+   [
+    "a3_04_01_org",
+    []
+   ],
+   [
+    "a3_04_02_org",
+    []
+   ],
+   [
+    "a3_05_00_org",
+    []
+   ],
+   [
+    "a3_08_00_org",
+    []
+   ],
+   [
+    "a3_10_00_org",
+    []
+   ],
+   [
+    "a3_11_00_org",
+    []
+   ],
+   [
+    "a3_15_00_org",
+    []
+   ],
+   [
+    "a3_16_02a_org",
+    []
+   ],
+   [
+    "a3_16_06_org",
+    []
+   ],
+   [
+    "a3_18_01_org",
+    []
+   ],
+   [
+    "a3_25_00_org",
+    []
+   ],
+   [
+    "a3_26_00_org",
+    []
+   ],
+   [
+    "a4_02_00_org",
+    []
+   ],
+   [
+    "a4_02_00b2_org",
+    []
+   ],
+   [
+    "a4_02_00b_org",
+    []
+   ],
+   [
+    "a4_10_01_org",
+    []
+   ],
+   [
+    "b2_09_00_org",
+    []
+   ],
+   [
+    "b2_11_03_org",
+    []
+   ],
+   [
+    "b3_01_02_org",
+    []
+   ],
+   [
+    "b4_04_00_org",
+    []
+   ],
+   [
+    "b4_07_00_org",
+    []
+   ],
+   [
+    "c3_07_00_org",
+    []
+   ],
+   [
+    "c3_15_00_org",
+    []
+   ],
+   [
+    "c3_15_00a_org",
+    []
+   ],
+   [
+    "c3_15_01_org",
+    []
+   ],
+   [
+    "c3_17_00_org",
+    []
+   ],
+   [
+    "c4_08_01_org",
+    []
+   ],
+   [
+    "c4_10_00_org",
+    []
+   ],
+   [
+    "c4_11_00_org",
+    []
+   ],
+   [
+    "c4_11_01_org",
+    []
+   ],
+   [
+    "c4_11_02_org",
+    []
+   ],
+   [
+    "c5_01_00_org",
+    []
+   ],
+   [
+    "c5_01_01_org",
+    []
+   ],
+   [
+    "c5_01_02_org",
+    []
+   ],
+   [
+    "c5_02_03_org",
+    []
+   ],
+   [
+    "c5_03_00_org",
+    []
+   ],
+   [
+    "c5_03_01_org",
+    []
+   ],
+   [
+    "e3_14_00_org",
+    []
+   ],
+   [
+    "e3_14_02_org",
+    []
+   ],
+   [
+    "e3_15_00_1_org",
+    []
+   ],
+   [
+    "e3_15_00_2_org",
+    []
+   ],
+   [
+    "e3_15_00_org",
+    []
+   ]
+  ],
+  "y_blank": [
+   [
+    "a2_07_00_a_bnk",
+    []
+   ],
+   [
+    "a2_07_00_b_bnk",
+    []
+   ],
+   [
+    "a2_07_00_c_bnk",
+    []
+   ],
+   [
+    "a2_15_00_bnk",
+    []
+   ],
+   [
+    "a2_15_01_bnk",
+    []
+   ],
+   [
+    "a2_23_03_bnk",
+    []
+   ],
+   [
+    "a3_03_00_bnk",
+    []
+   ],
+   [
+    "a3_03_01_bnk",
+    []
+   ],
+   [
+    "a3_03_02_f_bnk",
+    []
+   ],
+   [
+    "a3_03_02_s_bnk",
+    []
+   ],
+   [
+    "a3_16_00_bnk",
+    []
+   ],
+   [
+    "a3_16_07_f_bnk",
+    []
+   ],
+   [
+    "a3_16_07_s_bnk",
+    []
+   ],
+   [
+    "a3_17_03_bnk",
+    []
+   ],
+   [
+    "a3_19_00_bnk",
+    []
+   ],
+   [
+    "a4_13_00_bnk",
+    []
+   ],
+   [
+    "a5_08_06_bnk",
+    []
+   ],
+   [
+    "a5_11_00_bnk",
+    []
+   ],
+   [
+    "b2_16_00_bnk",
+    []
+   ],
+   [
+    "b3_18_03_bnk",
+    []
+   ],
+   [
+    "b3_20_02_bnk",
+    []
+   ],
+   [
+    "b4_01_01_bnk",
+    []
+   ],
+   [
+    "b4_09_03_bnk",
+    []
+   ],
+   [
+    "b4_10_02_bnk",
+    []
+   ],
+   [
+    "b5_12_00_bnk",
+    []
+   ],
+   [
+    "c1_01_01_bnk",
+    []
+   ],
+   [
+    "c1_04_01_bnk",
+    []
+   ],
+   [
+    "c1_05_00_bnk",
+    []
+   ],
+   [
+    "c1_05_04_bnk",
+    []
+   ],
+   [
+    "c1_09_01_bnk",
+    []
+   ],
+   [
+    "c2_08_00_bnk",
+    []
+   ],
+   [
+    "c2_10_01_bnk",
+    []
+   ],
+   [
+    "c2_17_00_bnk",
+    []
+   ],
+   [
+    "c5_01_00_bnk",
+    []
+   ],
+   [
+    "c5_05_01_bnk",
+    []
+   ],
+   [
+    "d3_07_04_bnk",
+    []
+   ],
+   [
+    "d3_07_05_bnk",
+    []
+   ],
+   [
+    "d3_15_01_bnk",
+    []
+   ],
+   [
+    "d3_15_01_r_bnk",
+    []
+   ],
+   [
+    "d3_16_00_r_bnk",
+    []
+   ],
+   [
+    "d4_02_07_bnk",
+    []
+   ],
+   [
+    "d5_02_01_l_bnk",
+    []
+   ],
+   [
+    "d5_02_01_r_bnk",
+    []
+   ],
+   [
+    "d5_02_02_l_bnk",
+    []
+   ],
+   [
+    "d5_02_02_r_bnk",
+    []
+   ],
+   [
+    "d5_04_01_bnk",
+    []
+   ],
+   [
+    "e2_01_02_bnk",
+    []
+   ],
+   [
+    "e2_01_04_bnk",
+    []
+   ],
+   [
+    "e2_01_05_bnk",
+    []
+   ],
+   [
+    "e2_01_06_bnk",
+    []
+   ],
+   [
+    "e3_08_00_bnk",
+    []
+   ],
+   [
+    "e3_08_03_bnk",
+    []
+   ],
+   [
+    "e3_09_00_bnk",
+    []
+   ],
+   [
+    "e4_13_00_bnk",
+    []
+   ],
+   [
+    "e5_01_00_bnk",
+    []
+   ],
+   [
+    "f4_13_00_bnk",
+    []
+   ],
+   [
+    "f5_07_01_bnk",
+    []
+   ]
+  ]
+ },
+ "endings": [
+  {
+   "scene": "w_end_01",
+   "title": "青い城へ――乙姫を残して",
+   "target": "a3_05_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_02",
+   "title": "鬼来たる",
+   "target": "a3_17_01",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_03",
+   "title": "眠り姫",
+   "target": "a3_23_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_04",
+   "title": "深い処へ沈み逝く",
+   "target": "a3_26_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_05",
+   "title": "青と白の空の下へ",
+   "target": "a4_04_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_06",
+   "title": "既視と重なる",
+   "target": "a4_14_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_07",
+   "title": "白む彼方の日が射す前に",
+   "target": "a4_17_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_08",
+   "title": "前門の虎・後門の艮",
+   "target": "a5_11_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_09",
+   "title": "彼女の内に在る《力》",
+   "target": "a5_12_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_10",
+   "title": "牛飲するMatamu",
+   "target": "a5_13_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_11",
+   "title": "歪む慟哭",
+   "target": "a5_16_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_12",
+   "title": "あなたの形の心の隙間",
+   "target": "a5_18_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_13",
+   "title": "わだつみにそのみをささぐ",
+   "target": "a5_22_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_14",
+   "title": "期待のホープがもうひとり",
+   "target": "a5_24_00",
+   "route": "保美线"
+  },
+  {
+   "scene": "w_end_15",
+   "title": "鬼の群れ",
+   "target": "b3_19_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_16",
+   "title": "常咲きの花の落ちるとき",
+   "target": "b3_20_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_17",
+   "title": "別れの季節",
+   "target": "b4_07_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_18",
+   "title": "禁門",
+   "target": "b4_11_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_19",
+   "title": "海淵に住まう夷の王",
+   "target": "b5_06_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_20",
+   "title": "一切の希望を捨てよ",
+   "target": "b5_09_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_21",
+   "title": "Kenkiと既視感",
+   "target": "b5_10_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_22",
+   "title": "Nekataの祭儀",
+   "target": "b5_14_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_23",
+   "title": "流れに流れ",
+   "target": "b5_15_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_24",
+   "title": "はじめての冬休み",
+   "target": "b5_18_00",
+   "route": "奈美线"
+  },
+  {
+   "scene": "w_end_25",
+   "title": "流れ行く時流れる景色",
+   "target": "c2_03_00",
+   "route": "汀线"
+  },
+  {
+   "scene": "w_end_26",
+   "title": "海の藻屑",
+   "target": "c2_15_01",
+   "route": "汀线"
+  },
+  {
+   "scene": "w_end_27",
+   "title": "花の赤く散るらむ",
+   "target": "e2_05_00",
+   "route": "琥珀线"
+  },
+  {
+   "scene": "w_end_28",
+   "title": "満ち行く潮",
+   "target": "c3_17_00",
+   "route": "汀线"
+  },
+  {
+   "scene": "w_end_29",
+   "title": "嵐に散り落つ",
+   "target": "c5_03_00",
+   "route": "汀线"
+  },
+  {
+   "scene": "w_end_30",
+   "title": "海神の犠牲",
+   "target": "c5_08_00",
+   "route": "汀线"
+  },
+  {
+   "scene": "w_end_31",
+   "title": "隻眼白髪の鬼使い",
+   "target": "c5_15_00",
+   "route": "汀线"
+  },
+  {
+   "scene": "w_end_32",
+   "title": "閉ざされる未来",
+   "target": "c5_16_00",
+   "route": "汀线"
+  },
+  {
+   "scene": "w_end_33",
+   "title": "好敵手",
+   "target": "c5_20_00",
+   "route": "汀线"
+  },
+  {
+   "scene": "w_end_34",
+   "title": "夢の縁を洗う海風",
+   "target": "d3_12_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_35",
+   "title": "双鬼相打つ",
+   "target": "d3_15_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_36",
+   "title": "丑寅の路",
+   "target": "d3_18_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_37",
+   "title": "椿の如く石榴の如く",
+   "target": "d4_05_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_38",
+   "title": "《剣》は沈まず",
+   "target": "d4_06_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_39",
+   "title": "踏み石渡るは誰そ彼",
+   "target": "d4_09_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_40",
+   "title": "海の石榴となりて",
+   "target": "d5_05_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_41",
+   "title": "力及ばず",
+   "target": "d5_08_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_42",
+   "title": "《剣》憑き",
+   "target": "d5_09_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_43",
+   "title": "ふたりを繋ぐ一振りの刃",
+   "target": "d5_10_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_44",
+   "title": "その瞳に映る星",
+   "target": "d5_12_02",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_45",
+   "title": "不器用ものが針を持ち",
+   "target": "d5_16_00",
+   "route": "夏夜线"
+  },
+  {
+   "scene": "w_end_46",
+   "title": "散り逝く宿命に抗えど",
+   "target": "e3_14_00",
+   "route": "琥珀线"
+  },
+  {
+   "scene": "w_end_47",
+   "title": "鉄のshikigami",
+   "target": "e3_16_00",
+   "route": "琥珀线"
+  },
+  {
+   "scene": "w_end_48",
+   "title": "その面影は遙か遠くに",
+   "target": "e4_05_00",
+   "route": "琥珀线"
+  },
+  {
+   "scene": "w_end_49",
+   "title": "MatamuとOniwaka",
+   "target": "e5_12_00",
+   "route": "琥珀线"
+  },
+  {
+   "scene": "w_end_50",
+   "title": "九郎,狂う.",
+   "target": "e5_14_00",
+   "route": "琥珀线"
+  },
+  {
+   "scene": "w_end_51",
+   "title": "未だ眠らず",
+   "target": "e5_18_00",
+   "route": "琥珀线"
+  },
+  {
+   "scene": "w_end_52",
+   "title": "群がる小鬼",
+   "target": "f4_04_00",
+   "route": "グランド线"
+  },
+  {
+   "scene": "w_end_53",
+   "title": "《剣》は鬼王の黒き手に",
+   "target": "f4_09_00",
+   "route": "グランド线"
+  },
+  {
+   "scene": "w_end_54",
+   "title": "嵐の中を越えていく",
+   "target": "f5_01_00",
+   "route": "グランド线"
+  },
+  {
+   "scene": "w_end_55",
+   "title": "Kumouchiち切断",
+   "target": "f5_08_00",
+   "route": "グランド线"
+  },
+  {
+   "scene": "w_end_56",
+   "title": "うなさかをこえるきざはし",
+   "target": "f5_16_00",
+   "route": "グランド线"
+  }
+ ],
+ "verification": {
+  "flat_records": 28594,
+  "flat_chars": 580464,
+  "tree_records": 28594,
+  "tree_chars": 580464,
+  "char_delta": 0,
+  "prose_multiset_equal": true,
+  "scenes_emitted_once": true,
+  "prose_files_not_emitted": []
+ },
+ "doubts": [
+  "SUF_FL_c1_00 与「第二天走Ａ侧还是Ｃ侧」是等价关系（sce_scr 直接用它分派），但它在第一日目由哪一幕置起，脚本里没有一行注释说明；本树按「见琥珀」理解。",
+  "b3_root_02 归部：它既是奈美线第三日目后半，又能在汀线中途跳进来（c3_root 里 FLAG_ON(SUF_NAMI_ROOT) + sce_scr 的 L_B3_ROOT_02），还是グランド线的第三日目；本树按场景 id 的 b 字母归第五部，f3_* 归第九部，汀线只留接续标。",
+  "a3_01_00 / a3_04_00 / a3_11_00 等 a3_* 场景被五条线共同调用，按 id 字母归第四部（保美线），其余四线只标接续——这是口径选择，脚本没有明示「谁的家」。",
+  "c3_root 里 FLAG_ON(SUF_NAMI_ROOT) 之后再走 b3_root_02，第四日目分派时 MIGIWA 优先于 NAMI（sce_scr 的判定顺序），所以那条路径仍算汀线；若原作设计的是「转线」，则汀线的第四日目该从 b4_root 起，未验证。",
+  "第二天后半的 a2_08_01 / a2_17_00 / a2_22_00 / b2_09_00 / b2_11_03 被Ｃ侧用 _cpy 空壳回调，按「首个走到它的 root 在Ａ侧」归第二部，第三部只留一行说明。",
+  "w_end_01～56 只含 #include / GosubS / End，没有正文；它们与哪一幕的 START_PAC～ENDING_PAC 对应，脚本里只写了注释（如「現状,START_PAC～ENDING_PACになっている」），未逐条核对。",
+  "g_omake_1/2 没有任何脚本引用（g_etc 目录），推测从鉴赏模式进入，未验证。",
+  "seal_b1/d1/d2/e1/f1/f2 由 seal_scr 在 L_GAME_END 调用，通关后逐部解锁，属于「封印解除」追加内容，不算任何一条线。",
+  "原抽取器只走 AS 下的目录、跳过 AS 根目录的 24 个 *_root.as 与 sce_scr/main_scr 等流程脚本；本次核对：那些文件里 MES 文本块为 0，没有漏正文（但它们的菜单选项文字从未进过书）。"
+ ]
+}

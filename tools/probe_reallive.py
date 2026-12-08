@@ -1,0 +1,133 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""RealLive `Seen.txt` probe: TOC geometry + NLS decompression.
+
+The decompressor is the one from rlvm (`libreallive/compression.cc`,
+`compression::Decompress`): the stream is XORed byte-by-byte with a fixed
+256-byte mask whose index starts at 8 and wraps as an unsigned char, and the
+first 8 bytes of each block are skipped (they carry the sizes).
+
+This probe only answers two questions per file: is the table of contents really
+a flat array of (offset, length) i32 pairs, and does every entry decompress with
+that one algorithm. Text extraction comes once those are green.
+"""
+from __future__ import annotations
+
+import struct
+import sys
+from pathlib import Path
+
+XOR_MASK = bytes([
+    0x8b, 0xe5, 0x5d, 0xc3, 0xa1, 0xe0, 0x30, 0x44, 0x00, 0x85, 0xc0, 0x74,
+    0x09, 0x5f, 0x5e, 0x33, 0xc0, 0x5b, 0x8b, 0xe5, 0x5d, 0xc3, 0x8b, 0x45,
+    0x0c, 0x85, 0xc0, 0x75, 0x14, 0x8b, 0x55, 0xec, 0x83, 0xc2, 0x20, 0x52,
+    0x6a, 0x00, 0xe8, 0xf5, 0x28, 0x01, 0x00, 0x83, 0xc4, 0x08, 0x89, 0x45,
+    0x0c, 0x8b, 0x45, 0xe4, 0x6a, 0x00, 0x6a, 0x00, 0x50, 0x53, 0xff, 0x15,
+    0x34, 0xb1, 0x43, 0x00, 0x8b, 0x45, 0x10, 0x85, 0xc0, 0x74, 0x05, 0x8b,
+    0x4d, 0xec, 0x89, 0x08, 0x8a, 0x45, 0xf0, 0x84, 0xc0, 0x75, 0x78, 0xa1,
+    0xe0, 0x30, 0x44, 0x00, 0x8b, 0x7d, 0xe8, 0x8b, 0x75, 0x0c, 0x85, 0xc0,
+    0x75, 0x44, 0x8b, 0x1d, 0xd0, 0xb0, 0x43, 0x00, 0x85, 0xff, 0x76, 0x37,
+    0x81, 0xff, 0x00, 0x00, 0x04, 0x00, 0x6a, 0x00, 0x76, 0x43, 0x8b, 0x45,
+    0xf8, 0x8d, 0x55, 0xfc, 0x52, 0x68, 0x00, 0x00, 0x04, 0x00, 0x56, 0x50,
+    0xff, 0x15, 0x2c, 0xb1, 0x43, 0x00, 0x6a, 0x05, 0xff, 0xd3, 0xa1, 0xe0,
+    0x30, 0x44, 0x00, 0x81, 0xef, 0x00, 0x00, 0x04, 0x00, 0x81, 0xc6, 0x00,
+    0x00, 0x04, 0x00, 0x85, 0xc0, 0x74, 0xc5, 0x8b, 0x5d, 0xf8, 0x53, 0xe8,
+    0xf4, 0xfb, 0xff, 0xff, 0x8b, 0x45, 0x0c, 0x83, 0xc4, 0x04, 0x5f, 0x5e,
+    0x5b, 0x8b, 0xe5, 0x5d, 0xc3, 0x8b, 0x55, 0xf8, 0x8d, 0x4d, 0xfc, 0x51,
+    0x57, 0x56, 0x52, 0xff, 0x15, 0x2c, 0xb1, 0x43, 0x00, 0xeb, 0xd8, 0x8b,
+    0x45, 0xe8, 0x83, 0xc0, 0x20, 0x50, 0x6a, 0x00, 0xe8, 0x47, 0x28, 0x01,
+    0x00, 0x8b, 0x7d, 0xe8, 0x89, 0x45, 0xf4, 0x8b, 0xf0, 0xa1, 0xe0, 0x30,
+    0x44, 0x00, 0x83, 0xc4, 0x08, 0x85, 0xc0, 0x75, 0x56, 0x8b, 0x1d, 0xd0,
+    0xb0, 0x43, 0x00, 0x85, 0xff, 0x76, 0x49, 0x81, 0xff, 0x00, 0x00, 0x04,
+    0x00, 0x6a, 0x00, 0x76,
+])
+
+TARGETS = [
+    r"F:\Galgame\_extract\078-Little Busters\Little Busters! EX\SEEN.TXT",
+    r"F:\Galgame\_extract\078-Little Busters\Little Busters! EX\seen_sc.bin",
+    r"F:\Galgame\_extract\083-Kanon\KANON（汉化）\DAT\SEEN.TXT",
+]
+
+
+def decompress(src: bytes, dst_len: int) -> bytes:
+    """Port of rlvm compression::Decompress (no per-game second XOR here)."""
+    dst = bytearray()
+    pos = 8
+    mask = 8
+    if pos >= len(src):
+        raise ValueError("short")
+    flag = src[pos] ^ XOR_MASK[mask]
+    pos += 1
+    mask = (mask + 1) & 0xFF
+    bit = 1
+    while pos < len(src) and len(dst) < dst_len:
+        if bit == 256:
+            bit = 1
+            flag = src[pos] ^ XOR_MASK[mask]
+            pos += 1
+            mask = (mask + 1) & 0xFF
+        if flag & bit:
+            dst.append(src[pos] ^ XOR_MASK[mask])
+            pos += 1
+            mask = (mask + 1) & 0xFF
+        else:
+            lo = src[pos] ^ XOR_MASK[mask]
+            pos += 1
+            mask = (mask + 1) & 0xFF
+            hi = src[pos] ^ XOR_MASK[mask]
+            pos += 1
+            mask = (mask + 1) & 0xFF
+            count = lo | (hi << 8)
+            back = (count >> 4) - 1 + 1
+            run = (count & 0x0F) + 2
+            rep = len(dst) - back
+            for i in range(run):
+                dst.append(dst[rep + i])
+        bit <<= 1
+    return bytes(dst)
+
+
+def toc_pairs(b: bytes, limit: int = 10000) -> list[tuple[int, int]]:
+    out = []
+    for i in range(min(limit, len(b) // 8)):
+        offs, ln = struct.unpack_from("<ii", b, i * 8)
+        out.append((offs, ln))
+    return out
+
+
+def probe(path: str) -> None:
+    b = Path(path).read_bytes()
+    print(f"\n=== {Path(path).name}  {len(b)} bytes  head={b[:16]!r}")
+    pairs = toc_pairs(b)
+    nz = [(i, o, l) for i, (o, l) in enumerate(pairs) if o > 0 and 0 < l <= len(b) - o]
+    print(f"TOC: {len(pairs)} slots, {len(nz)} with sane (offset,length)")
+    print("  first 12 sane:", [(i, hex(o), l) for i, o, l in nz[:12]])
+
+    ok = bad = 0
+    samples = []
+    for i, o, l in nz:
+        blk = b[o:o + l]
+        want = struct.unpack_from("<I", blk, 0)[0] if l >= 4 else 0
+        if not (0 < want <= 1 << 22):
+            bad += 1
+            if len(samples) < 3:
+                samples.append((i, o, l, f"bad want={want}"))
+            continue
+        try:
+            out = decompress(blk, want)
+        except Exception as exc:  # noqa: BLE001
+            bad += 1
+            if len(samples) < 3:
+                samples.append((i, o, l, f"exc {type(exc).__name__}"))
+            continue
+        ok += 1
+        if len(samples) < 6:
+            samples.append((i, o, l, f"ok {len(out)}B {out[:24].hex()}"))
+    print(f"  decompress: ok={ok} bad={bad}")
+    for s in samples:
+        print("   ", s)
+
+
+if __name__ == "__main__":
+    for t in sys.argv[1:] or TARGETS:
+        probe(t)

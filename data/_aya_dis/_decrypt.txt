@@ -1,0 +1,137 @@
+00440de0  55                     push   ebp
+00440de1  8b ec                  mov    ebp,esp
+00440de3  83 ec 18               sub    esp,0x18
+00440de6  33 d2                  xor    edx,edx
+00440de8  53                     push   ebx
+00440de9  89 55 f8               mov    DWORD PTR [ebp-0x8],edx
+00440dec  c7 45 f4 7f 02 00 00   mov    DWORD PTR [ebp-0xc],0x27f
+00440df3  9b d9 7d fe            fstcw  WORD PTR [ebp-0x2]
+00440df7  d9 6d f4               fldcw  WORD PTR [ebp-0xc]
+00440dfa  8b 5d 0c               mov    ebx,DWORD PTR [ebp+0xc]
+00440dfd  83 fb 03               cmp    ebx,0x3
+00440e00  0f 82 52 02 00 00      jb     0x441058
+00440e06  56                     push   esi
+00440e07  57                     push   edi
+00440e08  8b 7d 08               mov    edi,DWORD PTR [ebp+0x8]
+00440e0b  8b c3                  mov    eax,ebx
+00440e0d  a3 70 ec 86 00         mov    ds:0x86ec70,eax
+00440e12  0f be 0f               movsx  ecx,BYTE PTR [edi]
+00440e15  0f be f3               movsx  esi,bl
+00440e18  33 ce                  xor    ecx,esi
+00440e1a  0f be 77 01            movsx  esi,BYTE PTR [edi+0x1]
+00440e1e  89 4d f4               mov    DWORD PTR [ebp-0xc],ecx
+00440e21  8b cb                  mov    ecx,ebx
+00440e23  d1 e9                  shr    ecx,1
+00440e25  0f be c9               movsx  ecx,cl
+00440e28  33 ce                  xor    ecx,esi
+00440e2a  81 fb 00 04 00 00      cmp    ebx,0x400
+00440e30  89 4d 08               mov    DWORD PTR [ebp+0x8],ecx
+00440e33  76 08                  jbe    0x440e3d
+00440e35  bb 00 04 00 00         mov    ebx,0x400
+00440e3a  89 5d 0c               mov    DWORD PTR [ebp+0xc],ebx
+00440e3d  8b 0d 90 8a 47 00      mov    ecx,DWORD PTR ds:0x478a90
+00440e43  33 f6                  xor    esi,esi
+00440e45  3b ca                  cmp    ecx,edx
+00440e47  0f 84 9b 00 00 00      je     0x440ee8
+00440e4d  3d 00 00 0a 00         cmp    eax,0xa0000
+00440e52  0f 84 90 00 00 00      je     0x440ee8
+00440e58  81 3d 94 8a 47 00 aa   cmp    DWORD PTR ds:0x478a94,0xaa
+00440e5f  00 00 00               
+00440e62  0f 85 80 00 00 00      jne    0x440ee8
+00440e68  69 c0 65 8b 58 5d      imul   eax,eax,0x5d588b65
+00440e6e  40                     inc    eax
+00440e6f  8b f0                  mov    esi,eax
+00440e71  89 55 ec               mov    DWORD PTR [ebp-0x14],edx
+00440e74  89 75 e8               mov    DWORD PTR [ebp-0x18],esi
+00440e77  89 35 70 ec 86 00      mov    DWORD PTR ds:0x86ec70,esi
+00440e7d  c7 05 44 4f 4a 00 01   mov    DWORD PTR ds:0x4a4f44,0x1
+00440e84  00 00 00               
+00440e87  df 6d e8               fild   QWORD PTR [ebp-0x18]
+00440e8a  dc 0d d0 5e 46 00      fmul   QWORD PTR ds:0x465ed0
+00440e90  e8 fb 5b fc ff         call   0x406a90
+00440e95  ba ac 8e 47 00         mov    edx,0x478eac
+00440e9a  2b d0                  sub    edx,eax
+00440e9c  33 c0                  xor    eax,eax
+00440e9e  8a 02                  mov    al,BYTE PTR [edx]
+00440ea0  68 00 01 00 00         push   0x100
+00440ea5  03 c6                  add    eax,esi
+00440ea7  a3 48 4f 4a 00         mov    ds:0x4a4f48,eax
+00440eac  e8 0f 29 fe ff         call   0x4237c0
+00440eb1  8b 35 44 4f 4a 00      mov    esi,DWORD PTR ds:0x4a4f44
+00440eb7  83 c4 04               add    esp,0x4
+00440eba  81 e6 ff ff ff 0f      and    esi,0xfffffff
+00440ec0  81 fb 80 00 00 00      cmp    ebx,0x80
+00440ec6  76 20                  jbe    0x440ee8
+00440ec8  8d 4f 04               lea    ecx,[edi+0x4]
+00440ecb  68 78 8a 47 00         push   0x478a78
+00440ed0  51                     push   ecx
+00440ed1  e8 2a fb ff ff         call   0x440a00
+00440ed6  83 c4 08               add    esp,0x8
+00440ed9  81 c7 80 00 00 00      add    edi,0x80
+00440edf  81 eb 80 00 00 00      sub    ebx,0x80
+00440ee5  89 5d 0c               mov    DWORD PTR [ebp+0xc],ebx
+00440ee8  db 45 f4               fild   DWORD PTR [ebp-0xc]
+00440eeb  dd 5d e8               fstp   QWORD PTR [ebp-0x18]
+00440eee  8b 55 ec               mov    edx,DWORD PTR [ebp-0x14]
+00440ef1  8b 45 e8               mov    eax,DWORD PTR [ebp-0x18]
+00440ef4  52                     push   edx
+00440ef5  50                     push   eax
+00440ef6  e8 d5 f7 ff ff         call   0x4406d0
+00440efb  dc 0d c8 5e 46 00      fmul   QWORD PTR ds:0x465ec8
+00440f01  83 c4 08               add    esp,0x8
+00440f04  e8 87 5b fc ff         call   0x406a90
+00440f09  8b 1d 70 ec 86 00      mov    ebx,DWORD PTR ds:0x86ec70
+00440f0f  33 d8                  xor    ebx,eax
+00440f11  8b 45 f4               mov    eax,DWORD PTR [ebp-0xc]
+00440f14  89 1d 70 ec 86 00      mov    DWORD PTR ds:0x86ec70,ebx
+00440f1a  8b 5d 08               mov    ebx,DWORD PTR [ebp+0x8]
+00440f1d  8b cb                  mov    ecx,ebx
+00440f1f  0b c8                  or     ecx,eax
+00440f21  74 1e                  je     0x440f41
+00440f23  8b c8                  mov    ecx,eax
+00440f25  8b d3                  mov    edx,ebx
+00440f27  0f af c8               imul   ecx,eax
+00440f2a  0f af d3               imul   edx,ebx
+00440f2d  03 d1                  add    edx,ecx
+00440f2f  89 55 08               mov    DWORD PTR [ebp+0x8],edx
+00440f32  db 45 08               fild   DWORD PTR [ebp+0x8]
+00440f35  d9 fa                  fsqrt
+00440f37  dc 7d e8               fdivr  QWORD PTR [ebp-0x18]
+00440f3a  e8 81 38 ff ff         call   0x4347c0
+00440f3f  eb 06                  jmp    0x440f47
+00440f41  dd 05 38 54 46 00      fld    QWORD PTR ds:0x465438
+00440f47  85 db                  test   ebx,ebx
+00440f49  dc 0d c0 5e 46 00      fmul   QWORD PTR ds:0x465ec0
+00440f4f  dc 0d b8 5e 46 00      fmul   QWORD PTR ds:0x465eb8
+00440f55  dd 5d f0               fstp   QWORD PTR [ebp-0x10]
+00440f58  7d 0c                  jge    0x440f66
+00440f5a  dd 05 b0 5e 46 00      fld    QWORD PTR ds:0x465eb0
+00440f60  dc 65 f0               fsub   QWORD PTR [ebp-0x10]
+00440f63  dd 5d f0               fstp   QWORD PTR [ebp-0x10]
+00440f66  8b 55 f4               mov    edx,DWORD PTR [ebp-0xc]
+00440f69  8b 45 f0               mov    eax,DWORD PTR [ebp-0x10]
+00440f6c  52                     push   edx
+00440f6d  50                     push   eax
+00440f6e  e8 2d f8 ff ff         call   0x4407a0
+00440f73  8a d8                  mov    bl,al
+00440f75  83 c4 08               add    esp,0x8
+00440f78  68 34 8a 47 00         push   0x478a34
+00440f7d  81 e3 ff 00 00 00      and    ebx,0xff
+00440f83  03 de                  add    ebx,esi
+00440f85  ff 15 0c 52 46 00      call   DWORD PTR ds:0x46520c
+00440f8b  8b c8                  mov    ecx,eax
+00440f8d  8b c3                  mov    eax,ebx
+00440f8f  99                     cdq
+00440f90  f7 f9                  idiv   ecx
+00440f92  8b 45 0c               mov    eax,DWORD PTR [ebp+0xc]
+00440f95  be 02 00 00 00         mov    esi,0x2
+00440f9a  3b c6                  cmp    eax,esi
+00440f9c  0f 8e a9 00 00 00      jle    0x44104b
+00440fa2  eb 03                  jmp    0x440fa7
+00440fa4  8b 55 08               mov    edx,DWORD PTR [ebp+0x8]
+00440fa7  a1 70 ec 86 00         mov    eax,ds:0x86ec70
+00440fac  8a 92 34 8a 47 00      mov    dl,BYTE PTR [edx+0x478a34]
+00440fb2  69 c0 65 8b 58 5d      imul   eax,eax,0x5d588b65
+00440fb8  40                     inc    eax
+00440fb9  89 45 e8               mov    DWORD PTR [ebp-0x18],eax
+00440fbc  c7 45 ec 00 00 00 00   mov    DWORD PTR [ebp-0x14],0x0

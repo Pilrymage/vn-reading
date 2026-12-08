@@ -1,0 +1,2132 @@
+{
+ "022": {
+  "root": "022-Chaos;Child",
+  "tree_root": "022-Chaos;Child-tree",
+  "flat": {
+   "records": 46185,
+   "chars": 880696,
+   "parts": 24,
+   "sections": 200
+  },
+  "tree": {
+   "records": 46185,
+   "chars": 880696,
+   "parts": 18,
+   "sections": 215
+  },
+  "check": {
+   "char_delta": 0,
+   "record_delta": 0,
+   "structure_delta": 9,
+   "same_order_except_one_block": true,
+   "moved_block": {
+    "cc_tr": [
+     38814,
+     41832
+    ],
+    "inserted_at": 44961
+   },
+   "method": "从原记录重建（不重新解码）：文字记录逐条原样搬，与「原顺序 + cc_tr 一块后移」逐段比对"
+  },
+  "layers": [
+   {
+    "part": "序章　二〇〇九年十一月六日　涩谷地震",
+    "records": 30,
+    "chars": 1103,
+    "sections": [
+     {
+      "title": "第 1 节　cc_01_01（序章）",
+      "records": 30,
+      "chars": 1103
+     }
+    ]
+   },
+   {
+    "part": "第 1 章　情报强者追逐事件（Digital Native）",
+    "records": 4806,
+    "chars": 92374,
+    "sections": [
+     {
+      "title": "第 1 节　cc_01_01（续：二〇一五年）",
+      "records": 348,
+      "chars": 8569
+     },
+     {
+      "title": "第 2 节　cc_01_02",
+      "records": 306,
+      "chars": 5580
+     },
+     {
+      "title": "第 3 节　cc_01_02b",
+      "records": 2,
+      "chars": 65
+     },
+     {
+      "title": "第 4 节　cc_01_03",
+      "records": 540,
+      "chars": 10267
+     },
+     {
+      "title": "第 5 节　cc_01_04",
+      "records": 495,
+      "chars": 9302
+     },
+     {
+      "title": "第 6 节　cc_01_05",
+      "records": 597,
+      "chars": 10173
+     },
+     {
+      "title": "第 7 节　cc_01_06",
+      "records": 130,
+      "chars": 3015
+     },
+     {
+      "title": "第 8 节　cc_01_07",
+      "records": 224,
+      "chars": 4390
+     },
+     {
+      "title": "第 9 节　cc_01_08",
+      "records": 354,
+      "chars": 6700
+     },
+     {
+      "title": "▸ 分支桩　cc_01_08b（284 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 10 节　cc_01_09",
+      "records": 76,
+      "chars": 1316
+     },
+     {
+      "title": "第 11 节　cc_01_10",
+      "records": 222,
+      "chars": 4471
+     },
+     {
+      "title": "第 12 节　cc_01_11",
+      "records": 431,
+      "chars": 7696
+     },
+     {
+      "title": "第 13 节　cc_01_12",
+      "records": 555,
+      "chars": 10475
+     },
+     {
+      "title": "第 14 节　cc_01_13",
+      "records": 247,
+      "chars": 3891
+     },
+     {
+      "title": "▸ 分支桩　cc_01_13b（272 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 15 节　cc_01_14",
+      "records": 131,
+      "chars": 3377
+     },
+     {
+      "title": "第 16 节　cc_01_15",
+      "records": 26,
+      "chars": 536
+     },
+     {
+      "title": "第 17 节　cc_01_16",
+      "records": 122,
+      "chars": 2551
+     },
+     {
+      "title": "▸ 分支桩　cc_01_17（400 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     }
+    ]
+   },
+   {
+    "part": "第 2 章　事件促使他们自傲（Rikishi Sticker）",
+    "records": 3367,
+    "chars": 60671,
+    "sections": [
+     {
+      "title": "第 1 节　cc_02_01",
+      "records": 48,
+      "chars": 984
+     },
+     {
+      "title": "第 2 节　cc_02_02",
+      "records": 629,
+      "chars": 10917
+     },
+     {
+      "title": "▸ 分支桩　cc_02_02b（272 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 3 节　cc_02_03",
+      "records": 224,
+      "chars": 3813
+     },
+     {
+      "title": "第 4 节　cc_02_04",
+      "records": 121,
+      "chars": 2173
+     },
+     {
+      "title": "第 5 节　cc_02_05",
+      "records": 47,
+      "chars": 926
+     },
+     {
+      "title": "第 6 节　cc_02_06",
+      "records": 101,
+      "chars": 2400
+     },
+     {
+      "title": "第 7 节　cc_02_07",
+      "records": 132,
+      "chars": 2779
+     },
+     {
+      "title": "第 8 节　cc_02_08",
+      "records": 563,
+      "chars": 10310
+     },
+     {
+      "title": "第 9 节　cc_02_09",
+      "records": 301,
+      "chars": 6257
+     },
+     {
+      "title": "第 10 节　cc_02_10",
+      "records": 690,
+      "chars": 10935
+     },
+     {
+      "title": "第 11 节　cc_02_11",
+      "records": 127,
+      "chars": 1820
+     },
+     {
+      "title": "第 12 节　cc_02_12",
+      "records": 197,
+      "chars": 3871
+     },
+     {
+      "title": "第 13 节　cc_02_12b",
+      "records": 3,
+      "chars": 113
+     },
+     {
+      "title": "第 14 节　cc_02_13",
+      "records": 157,
+      "chars": 2780
+     },
+     {
+      "title": "第 15 节　cc_02_14",
+      "records": 27,
+      "chars": 593
+     },
+     {
+      "title": "▸ 分支桩　cc_02_15（436 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     }
+    ]
+   },
+   {
+    "part": "第 3 章　他们对祭典的言论（School Festival!）",
+    "records": 2068,
+    "chars": 36574,
+    "sections": [
+     {
+      "title": "第 1 节　cc_03_01",
+      "records": 26,
+      "chars": 660
+     },
+     {
+      "title": "第 2 节　cc_03_02",
+      "records": 479,
+      "chars": 8697
+     },
+     {
+      "title": "第 3 节　cc_03_02b",
+      "records": 66,
+      "chars": 1533
+     },
+     {
+      "title": "第 4 节　cc_03_03",
+      "records": 447,
+      "chars": 7868
+     },
+     {
+      "title": "第 5 节　cc_03_04",
+      "records": 79,
+      "chars": 2005
+     },
+     {
+      "title": "第 6 节　cc_03_05",
+      "records": 215,
+      "chars": 3779
+     },
+     {
+      "title": "第 7 节　cc_03_06",
+      "records": 249,
+      "chars": 3978
+     },
+     {
+      "title": "▸ 分支桩　cc_03_06b（288 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 8 节　cc_03_07",
+      "records": 283,
+      "chars": 3945
+     },
+     {
+      "title": "第 9 节　cc_03_08",
+      "records": 103,
+      "chars": 1908
+     },
+     {
+      "title": "第 10 节　cc_03_09",
+      "records": 121,
+      "chars": 2201
+     }
+    ]
+   },
+   {
+    "part": "第 4 章　言论的阴影里妄想初萌（Her words）",
+    "records": 1750,
+    "chars": 31540,
+    "sections": [
+     {
+      "title": "第 1 节　cc_04_00",
+      "records": 49,
+      "chars": 1330
+     },
+     {
+      "title": "第 2 节　cc_04_01",
+      "records": 370,
+      "chars": 6923
+     },
+     {
+      "title": "▸ 分支桩　cc_04_02（376 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 3 节　cc_04_02b",
+      "records": 82,
+      "chars": 1723
+     },
+     {
+      "title": "第 4 节　cc_04_03",
+      "records": 385,
+      "chars": 7329
+     },
+     {
+      "title": "第 5 节　cc_04_03b",
+      "records": 9,
+      "chars": 289
+     },
+     {
+      "title": "第 6 节　cc_04_04",
+      "records": 421,
+      "chars": 6624
+     },
+     {
+      "title": "第 7 节　cc_04_05",
+      "records": 20,
+      "chars": 271
+     },
+     {
+      "title": "第 8 节　cc_04_06",
+      "records": 414,
+      "chars": 7051
+     }
+    ]
+   },
+   {
+    "part": "第 5 章　妄想的居民骚动着迫近（Gigalomaniax）",
+    "records": 1520,
+    "chars": 28786,
+    "sections": [
+     {
+      "title": "第 1 节　cc_05_01",
+      "records": 243,
+      "chars": 4572
+     },
+     {
+      "title": "第 2 节　cc_05_02",
+      "records": 491,
+      "chars": 9235
+     },
+     {
+      "title": "第 3 节　cc_05_03",
+      "records": 139,
+      "chars": 2995
+     },
+     {
+      "title": "第 4 节　cc_05_04",
+      "records": 355,
+      "chars": 5994
+     },
+     {
+      "title": "第 5 节　cc_05_05",
+      "records": 253,
+      "chars": 5312
+     },
+     {
+      "title": "第 6 节　cc_05_06",
+      "records": 39,
+      "chars": 678
+     },
+     {
+      "title": "▸ 分支桩　cc_05_07（436 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     }
+    ]
+   },
+   {
+    "part": "第 6 章　抗争的是迫近着的过去（Their ResistanceI）",
+    "records": 1427,
+    "chars": 26904,
+    "sections": [
+     {
+      "title": "第 1 节　cc_06_01",
+      "records": 56,
+      "chars": 1291
+     },
+     {
+      "title": "第 2 节　cc_06_02",
+      "records": 131,
+      "chars": 3140
+     },
+     {
+      "title": "▸ 分支桩　cc_06_03（288 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 3 节　cc_06_04",
+      "records": 266,
+      "chars": 5043
+     },
+     {
+      "title": "第 4 节　cc_06_05",
+      "records": 123,
+      "chars": 2099
+     },
+     {
+      "title": "第 5 节　cc_06_06",
+      "records": 160,
+      "chars": 2995
+     },
+     {
+      "title": "第 6 节　cc_06_07",
+      "records": 322,
+      "chars": 5070
+     },
+     {
+      "title": "第 7 节　cc_06_08",
+      "records": 281,
+      "chars": 5358
+     },
+     {
+      "title": "第 8 节　cc_06_09",
+      "records": 88,
+      "chars": 1908
+     }
+    ]
+   },
+   {
+    "part": "第 7 章　为弥补侵蚀而来的过去（Their ResistanceII）",
+    "records": 2654,
+    "chars": 56034,
+    "sections": [
+     {
+      "title": "第 1 节　cc_07_01",
+      "records": 890,
+      "chars": 18212
+     },
+     {
+      "title": "第 2 节　cc_07_02",
+      "records": 48,
+      "chars": 1263
+     },
+     {
+      "title": "第 3 节　cc_07_03",
+      "records": 54,
+      "chars": 1156
+     },
+     {
+      "title": "第 4 节　cc_07_04",
+      "records": 281,
+      "chars": 5286
+     },
+     {
+      "title": "第 5 节　cc_07_05",
+      "records": 225,
+      "chars": 4929
+     },
+     {
+      "title": "第 6 节　cc_07_06",
+      "records": 210,
+      "chars": 4175
+     },
+     {
+      "title": "第 7 节　cc_07_07",
+      "records": 423,
+      "chars": 9567
+     },
+     {
+      "title": "第 8 节　cc_07_08",
+      "records": 95,
+      "chars": 1908
+     },
+     {
+      "title": "▸ 分支桩　cc_07_09（460 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 9 节　cc_07_10",
+      "records": 292,
+      "chars": 7056
+     },
+     {
+      "title": "第 10 节　cc_07_11",
+      "records": 136,
+      "chars": 2482
+     }
+    ]
+   },
+   {
+    "part": "第 8 章　不断侵蚀的错综事件（Betrayal）",
+    "records": 1773,
+    "chars": 37560,
+    "sections": [
+     {
+      "title": "第 1 节　cc_08_01",
+      "records": 430,
+      "chars": 8317
+     },
+     {
+      "title": "第 2 节　cc_08_02",
+      "records": 242,
+      "chars": 4954
+     },
+     {
+      "title": "第 3 节　cc_08_03",
+      "records": 151,
+      "chars": 3793
+     },
+     {
+      "title": "第 4 节　cc_08_04",
+      "records": 177,
+      "chars": 3734
+     },
+     {
+      "title": "第 5 节　cc_08_05",
+      "records": 89,
+      "chars": 2366
+     },
+     {
+      "title": "第 6 节　cc_08_06",
+      "records": 563,
+      "chars": 11852
+     },
+     {
+      "title": "第 7 节　cc_08_07",
+      "records": 121,
+      "chars": 2544
+     }
+    ]
+   },
+   {
+    "part": "第 9 章　错综的想法所至之地（Duel）",
+    "records": 2046,
+    "chars": 44591,
+    "sections": [
+     {
+      "title": "第 1 节　cc_09_01",
+      "records": 175,
+      "chars": 4219
+     },
+     {
+      "title": "第 2 节　cc_09_02",
+      "records": 194,
+      "chars": 4789
+     },
+     {
+      "title": "▸ 分支桩　cc_09_03（308 字节，无字符串堆：只跳转）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 3 节　cc_09_04",
+      "records": 205,
+      "chars": 5278
+     },
+     {
+      "title": "第 4 节　cc_09_05",
+      "records": 226,
+      "chars": 5192
+     },
+     {
+      "title": "第 5 节　cc_09_06",
+      "records": 523,
+      "chars": 11548
+     },
+     {
+      "title": "第 6 节　cc_09_07",
+      "records": 164,
+      "chars": 3637
+     },
+     {
+      "title": "第 7 节　cc_09_08",
+      "records": 206,
+      "chars": 3708
+     },
+     {
+      "title": "第 8 节　cc_09_09",
+      "records": 153,
+      "chars": 2965
+     },
+     {
+      "title": "第 9 节　cc_09_10",
+      "records": 200,
+      "chars": 3255
+     }
+    ]
+   },
+   {
+    "part": "第 10 章　她的想法（Serika Onoe）",
+    "records": 1385,
+    "chars": 29488,
+    "sections": [
+     {
+      "title": "第 1 节　cc_10_01",
+      "records": 172,
+      "chars": 3200
+     },
+     {
+      "title": "第 2 节　cc_10_02",
+      "records": 184,
+      "chars": 3357
+     },
+     {
+      "title": "第 3 节　cc_10_03",
+      "records": 148,
+      "chars": 2325
+     },
+     {
+      "title": "第 4 节　cc_10_04",
+      "records": 214,
+      "chars": 4573
+     },
+     {
+      "title": "第 5 节　cc_10_05",
+      "records": 75,
+      "chars": 1689
+     },
+     {
+      "title": "第 6 节　cc_10_06",
+      "records": 158,
+      "chars": 4455
+     },
+     {
+      "title": "第 7 节　cc_10_07",
+      "records": 171,
+      "chars": 4147
+     },
+     {
+      "title": "第 8 节　cc_10_08",
+      "records": 263,
+      "chars": 5742
+     }
+    ]
+   },
+   {
+    "part": "第 11 章　他的战斗（Takuru Miyashiro）",
+    "records": 4564,
+    "chars": 89881,
+    "sections": [
+     {
+      "title": "第 1 节　cc_11_01",
+      "records": 151,
+      "chars": 2615
+     },
+     {
+      "title": "第 2 节　cc_11_02",
+      "records": 356,
+      "chars": 7795
+     },
+     {
+      "title": "第 3 节　cc_11_03",
+      "records": 181,
+      "chars": 3620
+     },
+     {
+      "title": "第 4 节　cc_11_04",
+      "records": 110,
+      "chars": 3128
+     },
+     {
+      "title": "第 5 节　cc_11_05",
+      "records": 328,
+      "chars": 6402
+     },
+     {
+      "title": "第 6 节　cc_11_06",
+      "records": 345,
+      "chars": 6964
+     },
+     {
+      "title": "第 7 节　cc_11_07",
+      "records": 159,
+      "chars": 3681
+     },
+     {
+      "title": "第 8 节　cc_11_08",
+      "records": 481,
+      "chars": 8658
+     },
+     {
+      "title": "第 9 节　cc_11_09",
+      "records": 1486,
+      "chars": 28012
+     },
+     {
+      "title": "第 10 节　cc_11_10",
+      "records": 85,
+      "chars": 1680
+     },
+     {
+      "title": "第 11 节　cc_11_11",
+      "records": 554,
+      "chars": 10540
+     },
+     {
+      "title": "第 12 节　cc_11_12",
+      "records": 149,
+      "chars": 2942
+     },
+     {
+      "title": "第 13 节　cc_11_13",
+      "records": 152,
+      "chars": 3357
+     },
+     {
+      "title": "第 14 节　cc_11_14",
+      "records": 27,
+      "chars": 487
+     },
+     {
+      "title": "▸ 分歧点：第 11 章之后是四条角色支线，世莉架线（Chaos；Child）是终局路线（原作章节表把它列在最后）",
+      "records": 0,
+      "chars": 0
+     }
+    ]
+   },
+   {
+    "part": "支线一　有村（雅绘）线　—　那反抗真伪之眸所映之物（True world）",
+    "records": 4157,
+    "chars": 73046,
+    "sections": [
+     {
+      "title": "第 1 节　cc_ah_01",
+      "records": 503,
+      "chars": 7761
+     },
+     {
+      "title": "第 2 节　cc_ah_02",
+      "records": 27,
+      "chars": 660
+     },
+     {
+      "title": "第 3 节　cc_ah_03",
+      "records": 251,
+      "chars": 4043
+     },
+     {
+      "title": "第 4 节　cc_ah_04",
+      "records": 201,
+      "chars": 4130
+     },
+     {
+      "title": "第 5 节　cc_ah_05",
+      "records": 202,
+      "chars": 3780
+     },
+     {
+      "title": "第 6 节　cc_ah_06",
+      "records": 44,
+      "chars": 745
+     },
+     {
+      "title": "第 7 节　cc_ah_07",
+      "records": 348,
+      "chars": 6796
+     },
+     {
+      "title": "第 8 节　cc_ah_08",
+      "records": 333,
+      "chars": 5721
+     },
+     {
+      "title": "第 9 节　cc_ah_09",
+      "records": 39,
+      "chars": 666
+     },
+     {
+      "title": "第 10 节　cc_ah_10",
+      "records": 61,
+      "chars": 1145
+     },
+     {
+      "title": "第 11 节　cc_ah_11",
+      "records": 303,
+      "chars": 5048
+     },
+     {
+      "title": "第 12 节　cc_ah_12",
+      "records": 106,
+      "chars": 2207
+     },
+     {
+      "title": "第 13 节　cc_ah_13",
+      "records": 139,
+      "chars": 2262
+     },
+     {
+      "title": "第 14 节　cc_ah_14",
+      "records": 119,
+      "chars": 2795
+     },
+     {
+      "title": "第 15 节　cc_ah_15",
+      "records": 47,
+      "chars": 802
+     },
+     {
+      "title": "第 16 节　cc_ah_16",
+      "records": 54,
+      "chars": 1038
+     },
+     {
+      "title": "第 17 节　cc_ah_17",
+      "records": 162,
+      "chars": 2675
+     },
+     {
+      "title": "第 18 节　cc_ah_18",
+      "records": 117,
+      "chars": 2135
+     },
+     {
+      "title": "第 19 节　cc_ah_19",
+      "records": 112,
+      "chars": 2237
+     },
+     {
+      "title": "第 20 节　cc_ah_20",
+      "records": 170,
+      "chars": 3030
+     },
+     {
+      "title": "第 21 节　cc_ah_21",
+      "records": 140,
+      "chars": 2410
+     },
+     {
+      "title": "第 22 节　cc_ah_22",
+      "records": 52,
+      "chars": 940
+     },
+     {
+      "title": "第 23 节　cc_ah_24",
+      "records": 627,
+      "chars": 10020
+     }
+    ]
+   },
+   {
+    "part": "支线二　香月（华）线　—　因自过去而至的残响起舞（Pandemic Call）",
+    "records": 3534,
+    "chars": 66680,
+    "sections": [
+     {
+      "title": "第 1 节　cc_kh_01",
+      "records": 122,
+      "chars": 2115
+     },
+     {
+      "title": "第 2 节　cc_kh_02",
+      "records": 185,
+      "chars": 2926
+     },
+     {
+      "title": "第 3 节　cc_kh_03",
+      "records": 307,
+      "chars": 5118
+     },
+     {
+      "title": "第 4 节　cc_kh_04",
+      "records": 261,
+      "chars": 4796
+     },
+     {
+      "title": "第 5 节　cc_kh_05",
+      "records": 332,
+      "chars": 5764
+     },
+     {
+      "title": "第 6 节　cc_kh_06",
+      "records": 139,
+      "chars": 2776
+     },
+     {
+      "title": "第 7 节　cc_kh_07",
+      "records": 241,
+      "chars": 4493
+     },
+     {
+      "title": "第 8 节　cc_kh_08",
+      "records": 822,
+      "chars": 15011
+     },
+     {
+      "title": "第 9 节　cc_kh_09",
+      "records": 81,
+      "chars": 1964
+     },
+     {
+      "title": "第 10 节　cc_kh_10",
+      "records": 258,
+      "chars": 4845
+     },
+     {
+      "title": "第 11 节　cc_kh_11",
+      "records": 192,
+      "chars": 3749
+     },
+     {
+      "title": "第 12 节　cc_kh_12",
+      "records": 593,
+      "chars": 9954
+     },
+     {
+      "title": "第 13 节　cc_kh_13",
+      "records": 1,
+      "chars": 3169
+     }
+    ]
+   },
+   {
+    "part": "支线三　来栖乃乃线　—　错综光影所迷惑的思念是（Heads Or Tails）",
+    "records": 3733,
+    "chars": 68980,
+    "sections": [
+     {
+      "title": "第 1 节　cc_kn_01",
+      "records": 319,
+      "chars": 6250
+     },
+     {
+      "title": "第 2 节　cc_kn_02",
+      "records": 110,
+      "chars": 2057
+     },
+     {
+      "title": "第 3 节　cc_kn_03",
+      "records": 95,
+      "chars": 2269
+     },
+     {
+      "title": "第 4 节　cc_kn_04",
+      "records": 173,
+      "chars": 3372
+     },
+     {
+      "title": "第 5 节　cc_kn_05",
+      "records": 116,
+      "chars": 1990
+     },
+     {
+      "title": "第 6 节　cc_kn_06",
+      "records": 50,
+      "chars": 1159
+     },
+     {
+      "title": "第 7 节　cc_kn_07",
+      "records": 142,
+      "chars": 2714
+     },
+     {
+      "title": "第 8 节　cc_kn_08",
+      "records": 290,
+      "chars": 4886
+     },
+     {
+      "title": "第 9 节　cc_kn_09",
+      "records": 159,
+      "chars": 3156
+     },
+     {
+      "title": "第 10 节　cc_kn_10",
+      "records": 65,
+      "chars": 1321
+     },
+     {
+      "title": "第 11 节　cc_kn_11",
+      "records": 164,
+      "chars": 3206
+     },
+     {
+      "title": "第 12 节　cc_kn_12",
+      "records": 152,
+      "chars": 2713
+     },
+     {
+      "title": "第 13 节　cc_kn_13",
+      "records": 103,
+      "chars": 2144
+     },
+     {
+      "title": "第 14 节　cc_kn_14",
+      "records": 134,
+      "chars": 2345
+     },
+     {
+      "title": "第 15 节　cc_kn_15",
+      "records": 160,
+      "chars": 3149
+     },
+     {
+      "title": "第 16 节　cc_kn_16",
+      "records": 129,
+      "chars": 2582
+     },
+     {
+      "title": "第 17 节　cc_kn_17",
+      "records": 162,
+      "chars": 2751
+     },
+     {
+      "title": "第 18 节　cc_kn_18",
+      "records": 362,
+      "chars": 6316
+     },
+     {
+      "title": "第 19 节　cc_kn_19",
+      "records": 545,
+      "chars": 8621
+     },
+     {
+      "title": "第 20 节　cc_kn_20",
+      "records": 100,
+      "chars": 1728
+     },
+     {
+      "title": "第 21 节　cc_kn_21",
+      "records": 203,
+      "chars": 4251
+     }
+    ]
+   },
+   {
+    "part": "支线四　山添羽希线　—　无意间被任性的温柔腐蚀（Butterfly）",
+    "records": 3129,
+    "chars": 55138,
+    "sections": [
+     {
+      "title": "第 1 节　cc_uk_01",
+      "records": 155,
+      "chars": 2798
+     },
+     {
+      "title": "第 2 节　cc_uk_02",
+      "records": 283,
+      "chars": 5741
+     },
+     {
+      "title": "第 3 节　cc_uk_03",
+      "records": 272,
+      "chars": 5305
+     },
+     {
+      "title": "第 4 节　cc_uk_04",
+      "records": 278,
+      "chars": 5607
+     },
+     {
+      "title": "第 5 节　cc_uk_05",
+      "records": 331,
+      "chars": 6121
+     },
+     {
+      "title": "第 6 节　cc_uk_06",
+      "records": 356,
+      "chars": 6053
+     },
+     {
+      "title": "第 7 节　cc_uk_07",
+      "records": 380,
+      "chars": 6334
+     },
+     {
+      "title": "第 8 节　cc_uk_08",
+      "records": 260,
+      "chars": 4159
+     },
+     {
+      "title": "第 9 节　cc_uk_09",
+      "records": 559,
+      "chars": 9099
+     },
+     {
+      "title": "第 10 节　cc_uk_10",
+      "records": 104,
+      "chars": 1758
+     },
+     {
+      "title": "第 11 节　cc_uk_11",
+      "records": 151,
+      "chars": 2163
+     }
+    ]
+   },
+   {
+    "part": "结局　尾上世莉架线　—　真实无妄她们的人生之路（Chaos;Child）",
+    "records": 3018,
+    "chars": 57996,
+    "sections": [
+     {
+      "title": "第 1 节　cc_tr_01",
+      "records": 118,
+      "chars": 2267
+     },
+     {
+      "title": "第 2 节　cc_tr_02",
+      "records": 249,
+      "chars": 4645
+     },
+     {
+      "title": "第 3 节　cc_tr_03",
+      "records": 263,
+      "chars": 4389
+     },
+     {
+      "title": "第 4 节　cc_tr_04",
+      "records": 120,
+      "chars": 2068
+     },
+     {
+      "title": "第 5 节　cc_tr_05",
+      "records": 180,
+      "chars": 3297
+     },
+     {
+      "title": "第 6 节　cc_tr_06",
+      "records": 130,
+      "chars": 2334
+     },
+     {
+      "title": "第 7 节　cc_tr_07",
+      "records": 325,
+      "chars": 5960
+     },
+     {
+      "title": "第 8 节　cc_tr_08",
+      "records": 368,
+      "chars": 6723
+     },
+     {
+      "title": "第 9 节　cc_tr_09",
+      "records": 236,
+      "chars": 5317
+     },
+     {
+      "title": "第 10 节　cc_tr_10",
+      "records": 472,
+      "chars": 10201
+     },
+     {
+      "title": "第 11 节　cc_tr_11",
+      "records": 151,
+      "chars": 2517
+     },
+     {
+      "title": "第 12 节　cc_tr_12",
+      "records": 406,
+      "chars": 8278
+     }
+    ]
+   },
+   {
+    "part": "附录　系统文本与ＴＩＰＳ",
+    "records": 1224,
+    "chars": 23350,
+    "sections": [
+     {
+      "title": "▸ 原作章节表（macrosys2 罐）：第 1–11 章 ＋ 四条角色支线 ＋ 世莉架线",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "▸ 原作结局表（clrflg 罐）：共通／有村／山添羽希１–４／香月 ＢＡＤ ＥＮＤ；Ｏｖｅｒ・Ｒｅａｌ・Ｄａｒｋ・Ｄｒｅａｍ・Ａｎｏｔｈｅｒ・Ｄｅｅｐ・Ｓｉｌｅｎｔ ｓｋｙ ｅｎｄ",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "系统文本　_startup_win",
+      "records": 125,
+      "chars": 1014
+     },
+     {
+      "title": "系统文本　_system",
+      "records": 272,
+      "chars": 1797
+     },
+     {
+      "title": "系统文本　_tips",
+      "records": 681,
+      "chars": 18755
+     },
+     {
+      "title": "系统文本　clrflg",
+      "records": 37,
+      "chars": 475
+     },
+     {
+      "title": "系统文本　macrosys2",
+      "records": 49,
+      "chars": 790
+     },
+     {
+      "title": "系统文本　main00",
+      "records": 1,
+      "chars": 8
+     },
+     {
+      "title": "系统文本　main90",
+      "records": 1,
+      "chars": 8
+     },
+     {
+      "title": "系统文本　zz",
+      "records": 58,
+      "chars": 503
+     }
+    ]
+   }
+  ],
+  "route_census": {
+   "ah": {
+    "speaker": "有村",
+    "lines": 642,
+    "protagonist_lines": 847
+   },
+   "kh": {
+    "speaker": "酹月",
+    "lines": 363,
+    "protagonist_lines": 418
+   },
+   "kn": {
+    "speaker": "来栖",
+    "lines": 501,
+    "protagonist_lines": 561
+   },
+   "uk": {
+    "speaker": "山添",
+    "lines": 257,
+    "protagonist_lines": 612
+   },
+   "tr": {
+    "speaker": "尾上",
+    "lines": 450,
+    "protagonist_lines": 222
+   }
+  },
+  "stubs": [
+   {
+    "script": "cc_01_08b",
+    "after": "cc_01_08",
+    "bytes": 284,
+    "chapter": 1
+   },
+   {
+    "script": "cc_01_13b",
+    "after": "cc_01_13",
+    "bytes": 272,
+    "chapter": 1
+   },
+   {
+    "script": "cc_01_17",
+    "after": "cc_01_16",
+    "bytes": 400,
+    "chapter": 1
+   },
+   {
+    "script": "cc_02_02b",
+    "after": "cc_02_02",
+    "bytes": 272,
+    "chapter": 2
+   },
+   {
+    "script": "cc_02_15",
+    "after": "cc_02_14",
+    "bytes": 436,
+    "chapter": 2
+   },
+   {
+    "script": "cc_03_06b",
+    "after": "cc_03_06",
+    "bytes": 288,
+    "chapter": 3
+   },
+   {
+    "script": "cc_04_02",
+    "after": "cc_04_01",
+    "bytes": 376,
+    "chapter": 4
+   },
+   {
+    "script": "cc_05_07",
+    "after": "cc_05_06",
+    "bytes": 436,
+    "chapter": 5
+   },
+   {
+    "script": "cc_06_03",
+    "after": "cc_06_02",
+    "bytes": 288,
+    "chapter": 6
+   },
+   {
+    "script": "cc_07_09",
+    "after": "cc_07_08",
+    "bytes": 460,
+    "chapter": 7
+   },
+   {
+    "script": "cc_09_03",
+    "after": "cc_09_02",
+    "bytes": 308,
+    "chapter": 9
+   }
+  ],
+  "tables": {
+   "chapters": {
+    "1": [
+     "情报强者追逐事件",
+     "Digital Native"
+    ],
+    "2": [
+     "事件促使他们自傲",
+     "Rikishi Sticker"
+    ],
+    "3": [
+     "他们对祭典的言论",
+     "School Festival!"
+    ],
+    "4": [
+     "言论的阴影里妄想初萌",
+     "Her words"
+    ],
+    "5": [
+     "妄想的居民骚动着迫近",
+     "Gigalomaniax"
+    ],
+    "6": [
+     "抗争的是迫近着的过去",
+     "Their ResistanceI"
+    ],
+    "7": [
+     "为弥补侵蚀而来的过去",
+     "Their ResistanceII"
+    ],
+    "8": [
+     "不断侵蚀的错综事件",
+     "Betrayal"
+    ],
+    "9": [
+     "错综的想法所至之地",
+     "Duel"
+    ],
+    "10": [
+     "她的想法",
+     "Serika Onoe"
+    ],
+    "11": [
+     "他的战斗",
+     "Takuru Miyashiro"
+    ]
+   },
+   "routes": {
+    "错综光影所迷惑的思念是": "Heads Or Tails",
+    "因自过去而至的残响起舞": "Pandemic Call",
+    "无意间被任性的温柔腐蚀": "Butterfly",
+    "那反抗真伪之眸所映之物": "True world",
+    "真实无妄她们的人生之路": "Chaos;Child"
+   },
+   "labels": [
+    "乃乃线",
+    "雅绘线",
+    "羽希线",
+    "华线",
+    "世莉架线"
+   ],
+   "badends": [
+    "【共通?ＢＡＤ?ＥＮＤ】",
+    "【有村雅绘?ＢＡＤ?ＥＮＤ】",
+    "【山添羽希?ＢＡＤ?ＥＮＤ?１】",
+    "【山添羽希?ＢＡＤ?ＥＮＤ?２】",
+    "【山添羽希?ＢＡＤ?ＥＮＤ?３】",
+    "【山添羽希?ＢＡＤ?ＥＮＤ?４】",
+    "【香月萃?ＢＡＤ?ＥＮＤ】",
+    "【Ｏｖｅｒ?ｓｋｙ?ｅｎｄ】",
+    "【Ｒｅａｌ?ｓｋｙ?ｅｎｄ】",
+    "【Ｄａｒｋ?ｓｋｙ?ｅｎｄ】",
+    "【Ｄｒｅａｍ?ｓｋｙ?ｅｎｄ】",
+    "【Ａｎｏｔｈｅｒ?ｓｋｙ?ｅｎｄ】",
+    "【Ｄｅｅｐ?ｓｋｙ?ｅｎｄ】",
+    "【Ｓｉｌｅｎｔ?ｓｋｙ?ｅｎｄ】",
+    "【香月华?ＢＡＤ?ＥＮＤ】"
+   ],
+   "label_title": {
+    "乃乃线": "错综光影所迷惑的思念是",
+    "雅绘线": "那反抗真伪之眸所映之物",
+    "羽希线": "无意间被任性的温柔腐蚀",
+    "华线": "因自过去而至的残响起舞",
+    "世莉架线": "真实无妄她们的人生之路"
+   }
+  },
+  "moves": [
+   {
+    "what": "cc_tr_01–12（世界线结局块）",
+    "from": "cc_kn_* 之后、cc_uk_* 之前",
+    "to": "cc_uk_* 之后（文末正文）",
+    "reason": "文件名 ah<kh<kn<tr<uk 的字母序把 TRUE 线夹在支线中间"
+   }
+  ]
+ },
+ "_meta": {
+  "note": "结构重排层表：022/069/094，由三个 build_*_tree.py 各自写入本键",
+  "tools": [
+   "build_chaoschild_tree.py",
+   "build_9nine_tree.py",
+   "build_atri_tree.py"
+  ]
+ },
+ "069": {
+  "root": "069-9 Nine",
+  "tree_root": "069-9 Nine-tree",
+  "flat": {
+   "records": 10753,
+   "chars": 233149,
+   "parts": 0,
+   "sections": 46
+  },
+  "tree": {
+   "records": 10753,
+   "chars": 233149,
+   "parts": 16,
+   "sections": 49
+  },
+  "check": {
+   "char_delta": 0,
+   "record_delta": 0,
+   "structure_delta": 19,
+   "same_order": true,
+   "moves": [],
+   "method": "从原记录重建：文字记录逐条原样搬，同序比对"
+  },
+  "layers": [
+   {
+    "part": "ＥＰＩＳＯＤＥ　３　はるいろはるこいはるのかぜ",
+    "records": 0,
+    "chars": 0,
+    "sections": [
+     {
+      "title": "▸ 本記録＝シリーズ第 3 編「はるいろ」の一編まるごと；話者普查：翔 2,281 条／春風 2,123 条／天 653 条（＝ヒロインは香坂春風）",
+      "records": 0,
+      "chars": 0
+     }
+    ]
+   },
+   {
+    "part": "第 1 章",
+    "records": 574,
+    "chars": 12853,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c01a",
+      "records": 59,
+      "chars": 1847
+     },
+     {
+      "title": "第 2 節　scn__c01b",
+      "records": 132,
+      "chars": 2456
+     },
+     {
+      "title": "第 3 節　scn__c01c",
+      "records": 178,
+      "chars": 3773
+     },
+     {
+      "title": "第 4 節　scn__c01d",
+      "records": 205,
+      "chars": 4777
+     }
+    ]
+   },
+   {
+    "part": "第 2 章",
+    "records": 817,
+    "chars": 18592,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c02a",
+      "records": 454,
+      "chars": 10853
+     },
+     {
+      "title": "第 2 節　scn__c02b",
+      "records": 171,
+      "chars": 3895
+     },
+     {
+      "title": "第 3 節　scn__c02c",
+      "records": 192,
+      "chars": 3844
+     }
+    ]
+   },
+   {
+    "part": "第 3 章",
+    "records": 1114,
+    "chars": 26604,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c03a",
+      "records": 265,
+      "chars": 7110
+     },
+     {
+      "title": "第 2 節　scn__c03b",
+      "records": 244,
+      "chars": 5571
+     },
+     {
+      "title": "第 3 節　scn__c03c",
+      "records": 371,
+      "chars": 7965
+     },
+     {
+      "title": "第 4 節　scn__c03d",
+      "records": 234,
+      "chars": 5958
+     }
+    ]
+   },
+   {
+    "part": "第 4 章",
+    "records": 816,
+    "chars": 17201,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c04a",
+      "records": 242,
+      "chars": 4614
+     },
+     {
+      "title": "第 2 節　scn__c04b",
+      "records": 190,
+      "chars": 3499
+     },
+     {
+      "title": "第 3 節　scn__c04c",
+      "records": 172,
+      "chars": 4229
+     },
+     {
+      "title": "第 4 節　scn__c04d",
+      "records": 212,
+      "chars": 4859
+     }
+    ]
+   },
+   {
+    "part": "第 5 章",
+    "records": 658,
+    "chars": 14543,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c05a",
+      "records": 282,
+      "chars": 5970
+     },
+     {
+      "title": "第 2 節　scn__c05b",
+      "records": 376,
+      "chars": 8573
+     }
+    ]
+   },
+   {
+    "part": "第 6 章",
+    "records": 593,
+    "chars": 15072,
+    "sections": [
+     {
+      "title": "▸ 欠番　scn__c06a（298,535 バイト、単バイト XOR でないため未復号；本記録に正文なし）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 1 節　scn__c06b",
+      "records": 210,
+      "chars": 5564
+     },
+     {
+      "title": "第 2 節　scn__c06c",
+      "records": 383,
+      "chars": 9508
+     }
+    ]
+   },
+   {
+    "part": "第 7 章",
+    "records": 631,
+    "chars": 13776,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c07a",
+      "records": 229,
+      "chars": 5078
+     },
+     {
+      "title": "第 2 節　scn__c07b",
+      "records": 202,
+      "chars": 4200
+     },
+     {
+      "title": "第 3 節　scn__c07c",
+      "records": 200,
+      "chars": 4498
+     }
+    ]
+   },
+   {
+    "part": "第 8 章",
+    "records": 543,
+    "chars": 11771,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c08a",
+      "records": 264,
+      "chars": 6583
+     },
+     {
+      "title": "第 2 節　scn__c08b",
+      "records": 279,
+      "chars": 5188
+     }
+    ]
+   },
+   {
+    "part": "第 9 章",
+    "records": 283,
+    "chars": 7003,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c09",
+      "records": 283,
+      "chars": 7003
+     }
+    ]
+   },
+   {
+    "part": "第 10 章",
+    "records": 434,
+    "chars": 8371,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c10a",
+      "records": 273,
+      "chars": 5721
+     },
+     {
+      "title": "第 2 節　scn__c10b",
+      "records": 161,
+      "chars": 2650
+     }
+    ]
+   },
+   {
+    "part": "第 11 章",
+    "records": 1113,
+    "chars": 21993,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c11a1",
+      "records": 226,
+      "chars": 4430
+     },
+     {
+      "title": "第 2 節　scn__c11a2",
+      "records": 233,
+      "chars": 4494
+     },
+     {
+      "title": "第 3 節　scn__c11a3",
+      "records": 209,
+      "chars": 3938
+     },
+     {
+      "title": "第 4 節　scn__c11a4",
+      "records": 263,
+      "chars": 4589
+     },
+     {
+      "title": "▸ 欠番　scn__c11c（541,459 バイト、単バイト XOR でないため未復号；本記録に正文なし）",
+      "records": 0,
+      "chars": 0
+     },
+     {
+      "title": "第 5 節　scn__c11b",
+      "records": 182,
+      "chars": 4542
+     }
+    ]
+   },
+   {
+    "part": "第 12 章",
+    "records": 392,
+    "chars": 8277,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c12a",
+      "records": 225,
+      "chars": 5198
+     },
+     {
+      "title": "第 2 節　scn__c12b",
+      "records": 167,
+      "chars": 3079
+     }
+    ]
+   },
+   {
+    "part": "第 13 章",
+    "records": 1353,
+    "chars": 26625,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c13a",
+      "records": 200,
+      "chars": 3752
+     },
+     {
+      "title": "第 2 節　scn__c13b",
+      "records": 289,
+      "chars": 5056
+     },
+     {
+      "title": "第 3 節　scn__c13c",
+      "records": 217,
+      "chars": 4523
+     },
+     {
+      "title": "第 4 節　scn__c13d",
+      "records": 174,
+      "chars": 3572
+     },
+     {
+      "title": "第 5 節　scn__c13e",
+      "records": 59,
+      "chars": 1133
+     },
+     {
+      "title": "第 6 節　scn__c13f",
+      "records": 414,
+      "chars": 8589
+     }
+    ]
+   },
+   {
+    "part": "第 14 章",
+    "records": 1301,
+    "chars": 26863,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c14a",
+      "records": 98,
+      "chars": 1728
+     },
+     {
+      "title": "第 2 節　scn__c14b",
+      "records": 250,
+      "chars": 5804
+     },
+     {
+      "title": "第 3 節　scn__c14c",
+      "records": 273,
+      "chars": 5470
+     },
+     {
+      "title": "第 4 節　scn__c14d",
+      "records": 407,
+      "chars": 8754
+     },
+     {
+      "title": "第 5 節　scn__c14e",
+      "records": 273,
+      "chars": 5107
+     }
+    ]
+   },
+   {
+    "part": "第 15 章（エピローグ）",
+    "records": 131,
+    "chars": 3605,
+    "sections": [
+     {
+      "title": "第 1 節　scn__c15",
+      "records": 131,
+      "chars": 3605
+     }
+    ]
+   }
+  ],
+  "speakers": {
+   "翔": 2281,
+   "春風": 2123,
+   "天": 653,
+   "ソフィーティア": 448,
+   "希亜": 396,
+   "蓮夜": 303,
+   "沙月": 278,
+   "与一": 248,
+   "都": 196,
+   "ゴースト": 193,
+   "河本": 39,
+   "河本の友人": 6
+  },
+  "missing_scenes": [
+   {
+    "scene": "scn__c06a",
+    "bytes": 298535,
+    "before": "scn__c06b",
+    "chapter": 6
+   },
+   {
+    "scene": "scn__c11c",
+    "bytes": 541459,
+    "before": "scn__c11b",
+    "chapter": 11
+   }
+  ],
+  "moves": []
+ },
+ "094": {
+  "root": "094-Atri My Dear Moments",
+  "tree_root": "094-Atri My Dear Moments-tree",
+  "flat": {
+   "records": 8999,
+   "chars": 127815,
+   "parts": 0,
+   "sections": 34
+  },
+  "tree": {
+   "records": 8999,
+   "chars": 127815,
+   "parts": 9,
+   "sections": 35
+  },
+  "check": {
+   "char_delta": 0,
+   "record_delta": 0,
+   "structure_delta": 10,
+   "same_order": true,
+   "moved_records": 13,
+   "moves": [
+    {
+     "what": "b999（プロローグ，13 段）",
+     "from": "原记录末尾",
+     "to": "卷首",
+     "reason": "文件名 b999 排最后，但内容是全书开场白"
+    }
+   ],
+   "method": "从原记录重建：文字记录逐条原样搬，b999 整块前置后逐段比对"
+  },
+  "layers": [
+   {
+    "part": "序章　プロローグ",
+    "records": 13,
+    "chars": 183,
+    "sections": [
+     {
+      "title": "第 1 节　b999（プロローグ）",
+      "records": 13,
+      "chars": 183
+     }
+    ]
+   },
+   {
+    "part": "第 1 章",
+    "records": 2832,
+    "chars": 41293,
+    "sections": [
+     {
+      "title": "第 1 节　b101",
+      "records": 346,
+      "chars": 5796
+     },
+     {
+      "title": "第 2 节　b102",
+      "records": 339,
+      "chars": 5154
+     },
+     {
+      "title": "第 3 节　b103",
+      "records": 148,
+      "chars": 2113
+     },
+     {
+      "title": "第 4 节　b111",
+      "records": 249,
+      "chars": 3428
+     },
+     {
+      "title": "第 5 节　b112",
+      "records": 234,
+      "chars": 3370
+     },
+     {
+      "title": "第 6 节　b113",
+      "records": 314,
+      "chars": 4427
+     },
+     {
+      "title": "第 7 节　b114",
+      "records": 322,
+      "chars": 4338
+     },
+     {
+      "title": "第 8 节　b121",
+      "records": 280,
+      "chars": 4090
+     },
+     {
+      "title": "第 9 节　b122",
+      "records": 231,
+      "chars": 3295
+     },
+     {
+      "title": "第 10 节　b123",
+      "records": 304,
+      "chars": 4137
+     },
+     {
+      "title": "第 11 节　b124（第一章 尾声）",
+      "records": 65,
+      "chars": 1145
+     }
+    ]
+   },
+   {
+    "part": "第 2 章",
+    "records": 2195,
+    "chars": 30996,
+    "sections": [
+     {
+      "title": "第 1 节　b200（第二章 序章）",
+      "records": 29,
+      "chars": 493
+     },
+     {
+      "title": "第 2 节　b201",
+      "records": 272,
+      "chars": 4094
+     },
+     {
+      "title": "第 3 节　b202",
+      "records": 292,
+      "chars": 4000
+     },
+     {
+      "title": "第 4 节　b203",
+      "records": 323,
+      "chars": 4486
+     },
+     {
+      "title": "第 5 节　b204",
+      "records": 291,
+      "chars": 3787
+     },
+     {
+      "title": "第 6 节　b205",
+      "records": 251,
+      "chars": 3579
+     },
+     {
+      "title": "第 7 节　b206",
+      "records": 334,
+      "chars": 4415
+     },
+     {
+      "title": "第 8 节　b207",
+      "records": 403,
+      "chars": 6142
+     }
+    ]
+   },
+   {
+    "part": "第 3 章",
+    "records": 1013,
+    "chars": 13986,
+    "sections": [
+     {
+      "title": "第 1 节　b301（第三章 序章）",
+      "records": 94,
+      "chars": 1426
+     },
+     {
+      "title": "第 2 节　b302",
+      "records": 331,
+      "chars": 4552
+     },
+     {
+      "title": "第 3 节　b303",
+      "records": 285,
+      "chars": 4054
+     },
+     {
+      "title": "第 4 节　b304",
+      "records": 303,
+      "chars": 3954
+     }
+    ]
+   },
+   {
+    "part": "第 4 章",
+    "records": 2500,
+    "chars": 34685,
+    "sections": [
+     {
+      "title": "第 1 节　b401",
+      "records": 445,
+      "chars": 6703
+     },
+     {
+      "title": "第 2 节　b402",
+      "records": 311,
+      "chars": 4496
+     },
+     {
+      "title": "第 3 节　b403",
+      "records": 334,
+      "chars": 4631
+     },
+     {
+      "title": "第 4 节　b404",
+      "records": 249,
+      "chars": 3180
+     },
+     {
+      "title": "第 5 节　b405",
+      "records": 436,
+      "chars": 5989
+     },
+     {
+      "title": "第 6 节　b406",
+      "records": 392,
+      "chars": 5131
+     },
+     {
+      "title": "第 7 节　b407",
+      "records": 333,
+      "chars": 4555
+     }
+    ]
+   },
+   {
+    "part": "结末",
+    "records": 0,
+    "chars": 0,
+    "sections": [
+     {
+      "title": "▸ 结末分歧点：エンディング１（b501）／ エンディング２（b601）—— 二者互斥；终章 b701 承接的是结局１（火箭发射之后六十年）",
+      "records": 0,
+      "chars": 0
+     }
+    ]
+   },
+   {
+    "part": "结末一　エンディング１",
+    "records": 158,
+    "chars": 2327,
+    "sections": [
+     {
+      "title": "第 1 节　b501（エンディング１）",
+      "records": 158,
+      "chars": 2327
+     }
+    ]
+   },
+   {
+    "part": "结末二　エンディング２",
+    "records": 101,
+    "chars": 1346,
+    "sections": [
+     {
+      "title": "第 1 节　b601（エンディング２）",
+      "records": 101,
+      "chars": 1346
+     }
+    ]
+   },
+   {
+    "part": "终章　六十年后",
+    "records": 187,
+    "chars": 2999,
+    "sections": [
+     {
+      "title": "第 1 节　b701",
+      "records": 187,
+      "chars": 2999
+     }
+    ]
+   }
+  ],
+  "chapter_cards": {
+   "b999": "プロローグ",
+   "b124": "第一章 尾声",
+   "b200": "第二章 序章",
+   "b301": "第三章 序章",
+   "b501": "エンディング１",
+   "b601": "エンディング２"
+  },
+  "moves": [
+   {
+    "what": "b999（プロローグ，13 段）",
+    "from": "原记录末尾",
+    "to": "卷首",
+    "reason": "文件名 b999 排最后，但内容是全书开场白"
+   }
+  ]
+ }
+}

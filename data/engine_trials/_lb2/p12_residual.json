@@ -1,0 +1,3781 @@
+[
+ {
+  "idx": 513,
+  "blen": 43635,
+  "emitted_chars": 4878,
+  "blind_runs": 211,
+  "blind_chars": 5282,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 514,
+  "blen": 186873,
+  "emitted_chars": 15014,
+  "blind_runs": 751,
+  "blind_chars": 16805,
+  "miss_runs": 3,
+  "miss_chars": 22,
+  "miss_sample": [
+   "しばらく見守る",
+   "声をかける",
+   "],』を手に入れた！"
+  ]
+ },
+ {
+  "idx": 515,
+  "blen": 244218,
+  "emitted_chars": 20445,
+  "blind_runs": 1002,
+  "blind_chars": 22689,
+  "miss_runs": 10,
+  "miss_chars": 97,
+  "miss_sample": [
+   "しばらく見守る",
+   "声をかける",
+   "鈴は『神なるノーコン』の称号を得た！",
+   "鈴は『ただのノーコン』の称号を得た！"
+  ]
+ },
+ {
+  "idx": 516,
+  "blen": 514868,
+  "emitted_chars": 50465,
+  "blind_runs": 2390,
+  "blind_chars": 55479,
+  "miss_runs": 22,
+  "miss_chars": 225,
+  "miss_sample": [
+   "放っておく",
+   "しばらく見守る",
+   "声をかける",
+   "【鈴】「びょんびょ…$"
+  ]
+ },
+ {
+  "idx": 517,
+  "blen": 434023,
+  "emitted_chars": 36345,
+  "blind_runs": 1796,
+  "blind_chars": 41121,
+  "miss_runs": 30,
+  "miss_chars": 394,
+  "miss_sample": [
+   "探してみる",
+   "探してみる",
+   "黙ってみてる",
+   "やっぱり止める"
+  ]
+ },
+ {
+  "idx": 518,
+  "blen": 580771,
+  "emitted_chars": 50515,
+  "blind_runs": 2477,
+  "blind_chars": 56541,
+  "miss_runs": 17,
+  "miss_chars": 166,
+  "miss_sample": [
+   "黙っている",
+   "助けてと叫んだ",
+   "黙っている",
+   "しばらく見守る"
+  ]
+ },
+ {
+  "idx": 519,
+  "blen": 533869,
+  "emitted_chars": 45237,
+  "blind_runs": 2220,
+  "blind_chars": 50214,
+  "miss_runs": 19,
+  "miss_chars": 128,
+  "miss_sample": [
+   "放っておく",
+   "さすらう",
+   "放っておく",
+   "しばらく見守る"
+  ]
+ },
+ {
+  "idx": 520,
+  "blen": 253567,
+  "emitted_chars": 18532,
+  "blind_runs": 911,
+  "blind_chars": 20972,
+  "miss_runs": 9,
+  "miss_chars": 73,
+  "miss_sample": [
+   "いかない",
+   "いかない",
+   "朱鷺戸さんと過ごしたい",
+   "どんな男がタイプか訊く"
+  ]
+ },
+ {
+  "idx": 521,
+  "blen": 773573,
+  "emitted_chars": 68204,
+  "blind_runs": 3329,
+  "blind_chars": 76157,
+  "miss_runs": 19,
+  "miss_chars": 169,
+  "miss_sample": [
+   "しっかり読む",
+   "さすらう",
+   "休んでおく",
+   "ジュースを買いに行く"
+  ]
+ },
+ {
+  "idx": 522,
+  "blen": 637513,
+  "emitted_chars": 54418,
+  "blind_runs": 2693,
+  "blind_chars": 61084,
+  "miss_runs": 29,
+  "miss_chars": 279,
+  "miss_sample": [
+   "ここが僕の家",
+   "呼びにいく",
+   "呼びにいかない",
+   "さすらう"
+  ]
+ },
+ {
+  "idx": 523,
+  "blen": 772358,
+  "emitted_chars": 57289,
+  "blind_runs": 2795,
+  "blind_chars": 64226,
+  "miss_runs": 27,
+  "miss_chars": 272,
+  "miss_sample": [
+   "クドに話しかける",
+   "しばらく見守る",
+   "やめさせる",
+   "],おまえらはＥＸＩＬＥか！！"
+  ]
+ },
+ {
+  "idx": 524,
+  "blen": 596685,
+  "emitted_chars": 41237,
+  "blind_runs": 2063,
+  "blind_chars": 45994,
+  "miss_runs": 7,
+  "miss_chars": 63,
+  "miss_sample": [
+   "ジュースを買いに行く",
+   "ジュースを買いに行く",
+   "猫を探してみる",
+   "猫を探してみる"
+  ]
+ },
+ {
+  "idx": 525,
+  "blen": 172399,
+  "emitted_chars": 14089,
+  "blind_runs": 650,
+  "blind_chars": 15518,
+  "miss_runs": 4,
+  "miss_chars": 25,
+  "miss_sample": [
+   "さらに相談する",
+   "助けてもらう",
+   "終わりにする",
+   "終わりにする"
+  ]
+ },
+ {
+  "idx": 526,
+  "blen": 113079,
+  "emitted_chars": 7988,
+  "blind_runs": 307,
+  "blind_chars": 7938,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 527,
+  "blen": 229030,
+  "emitted_chars": 18556,
+  "blind_runs": 922,
+  "blind_chars": 20740,
+  "miss_runs": 1,
+  "miss_chars": 9,
+  "miss_sample": [
+   "荷物持ちしようか？"
+  ]
+ },
+ {
+  "idx": 528,
+  "blen": 71748,
+  "emitted_chars": 4938,
+  "blind_runs": 257,
+  "blind_chars": 5515,
+  "miss_runs": 2,
+  "miss_chars": 14,
+  "miss_sample": [
+   "そっとしておく",
+   "二人が気になる"
+  ]
+ },
+ {
+  "idx": 1000,
+  "blen": 320178,
+  "emitted_chars": 27582,
+  "blind_runs": 1314,
+  "blind_chars": 30661,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 1001,
+  "blen": 229387,
+  "emitted_chars": 22025,
+  "blind_runs": 995,
+  "blind_chars": 24217,
+  "miss_runs": 2,
+  "miss_chars": 15,
+  "miss_sample": [
+   "夢について訊く",
+   "来ヶ谷さんに訊く"
+  ]
+ },
+ {
+  "idx": 1002,
+  "blen": 92623,
+  "emitted_chars": 8636,
+  "blind_runs": 438,
+  "blind_chars": 9710,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 1003,
+  "blen": 212934,
+  "emitted_chars": 23199,
+  "blind_runs": 1173,
+  "blind_chars": 24604,
+  "miss_runs": 3,
+  "miss_chars": 37,
+  "miss_sample": [
+   "真正面から向き合わなきゃいけない",
+   "それじゃ何も解決しない",
+   "それが守るってことだ"
+  ]
+ },
+ {
+  "idx": 1004,
+  "blen": 57428,
+  "emitted_chars": 7261,
+  "blind_runs": 351,
+  "blind_chars": 7632,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 1200,
+  "blen": 326115,
+  "emitted_chars": 30716,
+  "blind_runs": 1400,
+  "blind_chars": 34293,
+  "miss_runs": 2,
+  "miss_chars": 20,
+  "miss_sample": [
+   "パンを買いに行く",
+   "無言でモンペチを差し出す"
+  ]
+ },
+ {
+  "idx": 1201,
+  "blen": 337494,
+  "emitted_chars": 30345,
+  "blind_runs": 1411,
+  "blind_chars": 33701,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 1202,
+  "blen": 271598,
+  "emitted_chars": 25243,
+  "blind_runs": 1202,
+  "blind_chars": 27296,
+  "miss_runs": 3,
+  "miss_chars": 20,
+  "miss_sample": [
+   "胸にしまっておく",
+   "そっとしておく",
+   "そばにいる"
+  ]
+ },
+ {
+  "idx": 1203,
+  "blen": 234142,
+  "emitted_chars": 26691,
+  "blind_runs": 1354,
+  "blind_chars": 29161,
+  "miss_runs": 3,
+  "miss_chars": 32,
+  "miss_sample": [
+   "そうじゃないけど…",
+   "理由なんてなかったじゃないか",
+   "その答えは他にある"
+  ]
+ },
+ {
+  "idx": 2000,
+  "blen": 312077,
+  "emitted_chars": 28203,
+  "blind_runs": 1402,
+  "blind_chars": 30391,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2001,
+  "blen": 365094,
+  "emitted_chars": 44812,
+  "blind_runs": 2245,
+  "blind_chars": 47906,
+  "miss_runs": 1,
+  "miss_chars": 10,
+  "miss_sample": [
+   "これからは強く生きる"
+  ]
+ },
+ {
+  "idx": 2004,
+  "blen": 74700,
+  "emitted_chars": 6488,
+  "blind_runs": 368,
+  "blind_chars": 6980,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2005,
+  "blen": 94498,
+  "emitted_chars": 21914,
+  "blind_runs": 588,
+  "blind_chars": 19817,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2100,
+  "blen": 28006,
+  "emitted_chars": 822,
+  "blind_runs": 49,
+  "blind_chars": 1019,
+  "miss_runs": 6,
+  "miss_chars": 85,
+  "miss_sample": [
+   "鈴はニャーブを修得した！",
+   "鈴はシュートを修得した！",
+   "鈴はスライニャーを修得した！",
+   "鈴はシンカーを修得した！"
+  ]
+ },
+ {
+  "idx": 2500,
+  "blen": 44532,
+  "emitted_chars": 1864,
+  "blind_runs": 95,
+  "blind_chars": 1998,
+  "miss_runs": 7,
+  "miss_chars": 70,
+  "miss_sample": [
+   "],』を手に入れた！",
+   "],』を手に入れた！",
+   "],』を手に入れた！",
+   "],』を手に入れた！"
+  ]
+ },
+ {
+  "idx": 2513,
+  "blen": 20047,
+  "emitted_chars": 2338,
+  "blind_runs": 121,
+  "blind_chars": 2536,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2514,
+  "blen": 90922,
+  "emitted_chars": 10799,
+  "blind_runs": 492,
+  "blind_chars": 11813,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2515,
+  "blen": 72380,
+  "emitted_chars": 7640,
+  "blind_runs": 343,
+  "blind_chars": 8188,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2516,
+  "blen": 36534,
+  "emitted_chars": 3347,
+  "blind_runs": 152,
+  "blind_chars": 3660,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2517,
+  "blen": 21622,
+  "emitted_chars": 2601,
+  "blind_runs": 125,
+  "blind_chars": 2787,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2518,
+  "blen": 53021,
+  "emitted_chars": 5163,
+  "blind_runs": 263,
+  "blind_chars": 5531,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2520,
+  "blen": 196691,
+  "emitted_chars": 22818,
+  "blind_runs": 1209,
+  "blind_chars": 24555,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2521,
+  "blen": 374700,
+  "emitted_chars": 39504,
+  "blind_runs": 1976,
+  "blind_chars": 42974,
+  "miss_runs": 1,
+  "miss_chars": 5,
+  "miss_sample": [
+   "訊いてみる"
+  ]
+ },
+ {
+  "idx": 2522,
+  "blen": 183809,
+  "emitted_chars": 19114,
+  "blind_runs": 1033,
+  "blind_chars": 20339,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2523,
+  "blen": 91170,
+  "emitted_chars": 8384,
+  "blind_runs": 489,
+  "blind_chars": 8608,
+  "miss_runs": 10,
+  "miss_chars": 76,
+  "miss_sample": [
+   "鈴を連れて逃げる",
+   "よくない",
+   "バスの中へ様子を見に行く",
+   "鈴を連れて逃げる"
+  ]
+ },
+ {
+  "idx": 2600,
+  "blen": 111482,
+  "emitted_chars": 8933,
+  "blind_runs": 442,
+  "blind_chars": 9708,
+  "miss_runs": 2,
+  "miss_chars": 14,
+  "miss_sample": [
+   "廊下を走り抜ける",
+   "助けてもらう"
+  ]
+ },
+ {
+  "idx": 2601,
+  "blen": 97928,
+  "emitted_chars": 6386,
+  "blind_runs": 298,
+  "blind_chars": 7362,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2602,
+  "blen": 80635,
+  "emitted_chars": 6519,
+  "blind_runs": 373,
+  "blind_chars": 7382,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2603,
+  "blen": 261950,
+  "emitted_chars": 26099,
+  "blind_runs": 1449,
+  "blind_chars": 27641,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2700,
+  "blen": 1574,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2800,
+  "blen": 132535,
+  "emitted_chars": 14003,
+  "blind_runs": 660,
+  "blind_chars": 15068,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2801,
+  "blen": 79425,
+  "emitted_chars": 10406,
+  "blind_runs": 552,
+  "blind_chars": 11861,
+  "miss_runs": 1,
+  "miss_chars": 7,
+  "miss_sample": [
+   "そのままでいる"
+  ]
+ },
+ {
+  "idx": 2802,
+  "blen": 31613,
+  "emitted_chars": 3008,
+  "blind_runs": 123,
+  "blind_chars": 3401,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2803,
+  "blen": 37790,
+  "emitted_chars": 3581,
+  "blind_runs": 159,
+  "blind_chars": 3986,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2804,
+  "blen": 78170,
+  "emitted_chars": 7439,
+  "blind_runs": 350,
+  "blind_chars": 8262,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2805,
+  "blen": 115222,
+  "emitted_chars": 10701,
+  "blind_runs": 499,
+  "blind_chars": 12077,
+  "miss_runs": 8,
+  "miss_chars": 83,
+  "miss_sample": [
+   "楽しいと感じる時もある",
+   "そんなふうには感じられない",
+   "楽しいと感じる時もある",
+   "そんなふうには感じられない"
+  ]
+ },
+ {
+  "idx": 2806,
+  "blen": 101193,
+  "emitted_chars": 9301,
+  "blind_runs": 428,
+  "blind_chars": 10579,
+  "miss_runs": 7,
+  "miss_chars": 59,
+  "miss_sample": [
+   "さらに頑張る",
+   "さらに頑張る",
+   "もう一方の部屋を調べる",
+   "この階のマップを見直す"
+  ]
+ },
+ {
+  "idx": 2807,
+  "blen": 100065,
+  "emitted_chars": 9748,
+  "blind_runs": 421,
+  "blind_chars": 10650,
+  "miss_runs": 4,
+  "miss_chars": 31,
+  "miss_sample": [
+   "大人しくしている",
+   "腕に触れてみる",
+   "大人しくしている",
+   "大人しくしている"
+  ]
+ },
+ {
+  "idx": 2808,
+  "blen": 51255,
+  "emitted_chars": 4855,
+  "blind_runs": 247,
+  "blind_chars": 5233,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2809,
+  "blen": 16132,
+  "emitted_chars": 786,
+  "blind_runs": 40,
+  "blind_chars": 852,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2810,
+  "blen": 35650,
+  "emitted_chars": 3054,
+  "blind_runs": 167,
+  "blind_chars": 3460,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2811,
+  "blen": 29813,
+  "emitted_chars": 2589,
+  "blind_runs": 125,
+  "blind_chars": 2769,
+  "miss_runs": 2,
+  "miss_chars": 17,
+  "miss_sample": [
+   "机を動かしてみる",
+   "後ろの黒板を調べる"
+  ]
+ },
+ {
+  "idx": 2812,
+  "blen": 65764,
+  "emitted_chars": 5033,
+  "blind_runs": 245,
+  "blind_chars": 5563,
+  "miss_runs": 2,
+  "miss_chars": 20,
+  "miss_sample": [
+   "理樹くんの意見を聞く",
+   "理樹くんの意見を聞く"
+  ]
+ },
+ {
+  "idx": 2813,
+  "blen": 42416,
+  "emitted_chars": 3886,
+  "blind_runs": 190,
+  "blind_chars": 4255,
+  "miss_runs": 3,
+  "miss_chars": 25,
+  "miss_sample": [
+   "理樹くんの意見を聞く",
+   "試してみる",
+   "ノブに抱きついておく"
+  ]
+ },
+ {
+  "idx": 2814,
+  "blen": 27252,
+  "emitted_chars": 2294,
+  "blind_runs": 113,
+  "blind_chars": 2381,
+  "miss_runs": 2,
+  "miss_chars": 11,
+  "miss_sample": [
+   "剣をもらう",
+   "石像にのぼる"
+  ]
+ },
+ {
+  "idx": 2815,
+  "blen": 58493,
+  "emitted_chars": 4144,
+  "blind_runs": 219,
+  "blind_chars": 4545,
+  "miss_runs": 4,
+  "miss_chars": 32,
+  "miss_sample": [
+   "理樹くんを信じる",
+   "理樹くんを信じる",
+   "別の方法を考える",
+   "別の方法を考える"
+  ]
+ },
+ {
+  "idx": 2816,
+  "blen": 69921,
+  "emitted_chars": 5414,
+  "blind_runs": 273,
+  "blind_chars": 5824,
+  "miss_runs": 2,
+  "miss_chars": 19,
+  "miss_sample": [
+   "その一線は越えないでおく",
+   "もう一度降りる"
+  ]
+ },
+ {
+  "idx": 2817,
+  "blen": 66512,
+  "emitted_chars": 3989,
+  "blind_runs": 210,
+  "blind_chars": 4571,
+  "miss_runs": 3,
+  "miss_chars": 30,
+  "miss_sample": [
+   "この部屋の棺を開ける",
+   "この部屋の棺を開ける",
+   "この部屋の棺を開ける"
+  ]
+ },
+ {
+  "idx": 2818,
+  "blen": 89415,
+  "emitted_chars": 7520,
+  "blind_runs": 344,
+  "blind_chars": 8221,
+  "miss_runs": 1,
+  "miss_chars": 10,
+  "miss_sample": [
+   "理樹くんの意見を訊く"
+  ]
+ },
+ {
+  "idx": 2819,
+  "blen": 23986,
+  "emitted_chars": 2229,
+  "blind_runs": 114,
+  "blind_chars": 2410,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2830,
+  "blen": 36845,
+  "emitted_chars": 7545,
+  "blind_runs": 306,
+  "blind_chars": 8068,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 2888,
+  "blen": 11444,
+  "emitted_chars": 782,
+  "blind_runs": 33,
+  "blind_chars": 770,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 3000,
+  "blen": 1161752,
+  "emitted_chars": 138048,
+  "blind_runs": 6777,
+  "blind_chars": 156668,
+  "miss_runs": 10,
+  "miss_chars": 91,
+  "miss_sample": [
+   "何も訊かない",
+   "どうしたのか訊く",
+   "このまま寮に帰る",
+   "葉留佳さん探しを続行する"
+  ]
+ },
+ {
+  "idx": 3524,
+  "blen": 34227,
+  "emitted_chars": 3081,
+  "blind_runs": 149,
+  "blind_chars": 3404,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 3600,
+  "blen": 1162402,
+  "emitted_chars": 128518,
+  "blind_runs": 6681,
+  "blind_chars": 143201,
+  "miss_runs": 9,
+  "miss_chars": 78,
+  "miss_sample": [
+   "寮会の手伝いをする",
+   "他のことをする",
+   "小毬さんと西園さんを呼ぶ",
+   "寮会について訊く"
+  ]
+ },
+ {
+  "idx": 3800,
+  "blen": 12342,
+  "emitted_chars": 2630,
+  "blind_runs": 141,
+  "blind_chars": 2766,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 3900,
+  "blen": 109790,
+  "emitted_chars": 11508,
+  "blind_runs": 611,
+  "blind_chars": 12836,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 4000,
+  "blen": 679579,
+  "emitted_chars": 60493,
+  "blind_runs": 2865,
+  "blind_chars": 68036,
+  "miss_runs": 6,
+  "miss_chars": 66,
+  "miss_sample": [
+   "クドに選ばせる",
+   "昨日の疑問を調べる",
+   "それよりクドを手伝う",
+   "やっぱり物理"
+  ]
+ },
+ {
+  "idx": 4001,
+  "blen": 240979,
+  "emitted_chars": 28142,
+  "blind_runs": 1320,
+  "blind_chars": 30784,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 4002,
+  "blen": 228729,
+  "emitted_chars": 27276,
+  "blind_runs": 1363,
+  "blind_chars": 29658,
+  "miss_runs": 4,
+  "miss_chars": 54,
+  "miss_sample": [
+   "応えてしまっていいんだろうか",
+   "帰らないでほしい、と言おう",
+   "クド自身はどうしたいか聞こう",
+   "帰らないでほしい、と言おう"
+  ]
+ },
+ {
+  "idx": 4003,
+  "blen": 203179,
+  "emitted_chars": 28835,
+  "blind_runs": 1394,
+  "blind_chars": 30957,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 4102,
+  "blen": 52255,
+  "emitted_chars": 5427,
+  "blind_runs": 270,
+  "blind_chars": 6039,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 4103,
+  "blen": 261968,
+  "emitted_chars": 33085,
+  "blind_runs": 1704,
+  "blind_chars": 35740,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 4444,
+  "blen": 7023,
+  "emitted_chars": 1095,
+  "blind_runs": 56,
+  "blind_chars": 1173,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 5000,
+  "blen": 216645,
+  "emitted_chars": 21282,
+  "blind_runs": 954,
+  "blind_chars": 23667,
+  "miss_runs": 1,
+  "miss_chars": 5,
+  "miss_sample": [
+   "しらを切る"
+  ]
+ },
+ {
+  "idx": 5001,
+  "blen": 191757,
+  "emitted_chars": 8391,
+  "blind_runs": 446,
+  "blind_chars": 9520,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 5002,
+  "blen": 58753,
+  "emitted_chars": 5314,
+  "blind_runs": 251,
+  "blind_chars": 6034,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 5003,
+  "blen": 134782,
+  "emitted_chars": 10976,
+  "blind_runs": 510,
+  "blind_chars": 12239,
+  "miss_runs": 1,
+  "miss_chars": 16,
+  "miss_sample": [
+   "恭介は『ロリ容疑』の称号を得た！"
+  ]
+ },
+ {
+  "idx": 5004,
+  "blen": 130587,
+  "emitted_chars": 10112,
+  "blind_runs": 479,
+  "blind_chars": 11451,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 5005,
+  "blen": 102565,
+  "emitted_chars": 9665,
+  "blind_runs": 446,
+  "blind_chars": 10428,
+  "miss_runs": 2,
+  "miss_chars": 10,
+  "miss_sample": [
+   "それでも…",
+   "やっぱり…"
+  ]
+ },
+ {
+  "idx": 5006,
+  "blen": 279459,
+  "emitted_chars": 25978,
+  "blind_runs": 1346,
+  "blind_chars": 27722,
+  "miss_runs": 2,
+  "miss_chars": 21,
+  "miss_sample": [
+   "その名前を覚えている",
+   "その名前を覚えていない"
+  ]
+ },
+ {
+  "idx": 5522,
+  "blen": 93918,
+  "emitted_chars": 4770,
+  "blind_runs": 228,
+  "blind_chars": 5595,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 6000,
+  "blen": 408116,
+  "emitted_chars": 45647,
+  "blind_runs": 2218,
+  "blind_chars": 50382,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 6001,
+  "blen": 46516,
+  "emitted_chars": 4232,
+  "blind_runs": 199,
+  "blind_chars": 4530,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 6002,
+  "blen": 176930,
+  "emitted_chars": 22113,
+  "blind_runs": 1125,
+  "blind_chars": 24132,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 6003,
+  "blen": 224786,
+  "emitted_chars": 35892,
+  "blind_runs": 1896,
+  "blind_chars": 38554,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 6010,
+  "blen": 38236,
+  "emitted_chars": 996,
+  "blind_runs": 44,
+  "blind_chars": 1012,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 6100,
+  "blen": 10175,
+  "emitted_chars": 1735,
+  "blind_runs": 72,
+  "blind_chars": 2003,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 6101,
+  "blen": 38186,
+  "emitted_chars": 4487,
+  "blind_runs": 219,
+  "blind_chars": 5014,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 6102,
+  "blen": 7978,
+  "emitted_chars": 1269,
+  "blind_runs": 60,
+  "blind_chars": 1493,
+  "miss_runs": 1,
+  "miss_chars": 10,
+  "miss_sample": [
+   "],』を手に入れた！"
+  ]
+ },
+ {
+  "idx": 6518,
+  "blen": 18471,
+  "emitted_chars": 1147,
+  "blind_runs": 49,
+  "blind_chars": 1291,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7000,
+  "blen": 135,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7010,
+  "blen": 917,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7020,
+  "blen": 818,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7030,
+  "blen": 3567,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7040,
+  "blen": 513,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7100,
+  "blen": 919,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7110,
+  "blen": 4426,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7111,
+  "blen": 12481,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7120,
+  "blen": 3767,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7130,
+  "blen": 187,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7140,
+  "blen": 118,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7200,
+  "blen": 298,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7300,
+  "blen": 2294,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7310,
+  "blen": 439,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7320,
+  "blen": 2879,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7340,
+  "blen": 4722,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7350,
+  "blen": 2640,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7360,
+  "blen": 2117,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7380,
+  "blen": 1377,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7410,
+  "blen": 3183,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7420,
+  "blen": 14256,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7430,
+  "blen": 1558,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7440,
+  "blen": 3018,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7450,
+  "blen": 12933,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7460,
+  "blen": 2764,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7470,
+  "blen": 2356,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7500,
+  "blen": 13532,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7501,
+  "blen": 14373,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 38,
+  "miss_runs": 1,
+  "miss_chars": 38,
+  "miss_sample": [
+   "キャラの配置に失敗しました！　ゲームを終了せずに、開発者に知らせてください。"
+  ]
+ },
+ {
+  "idx": 7700,
+  "blen": 2383,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7800,
+  "blen": 10395,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7900,
+  "blen": 1352,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7910,
+  "blen": 792,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7921,
+  "blen": 109447,
+  "emitted_chars": 8830,
+  "blind_runs": 455,
+  "blind_chars": 7827,
+  "miss_runs": 74,
+  "miss_chars": 2353,
+  "miss_sample": [
+   "「はるちんウルトラ投げー！！」$",
+   "「はるちんウルトラ投げー！！」$",
+   "「はるちんダイナミック投げー！！」$",
+   "「はるちん話がなげー！！」$"
+  ]
+ },
+ {
+  "idx": 7922,
+  "blen": 14015,
+  "emitted_chars": 413,
+  "blind_runs": 21,
+  "blind_chars": 455,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 7940,
+  "blen": 4403,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8000,
+  "blen": 150,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8001,
+  "blen": 118,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8010,
+  "blen": 224,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8011,
+  "blen": 5635,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8020,
+  "blen": 21441,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8030,
+  "blen": 130652,
+  "emitted_chars": 8136,
+  "blind_runs": 298,
+  "blind_chars": 5042,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8040,
+  "blen": 17393,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8050,
+  "blen": 11362,
+  "emitted_chars": 52,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8051,
+  "blen": 571,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8052,
+  "blen": 1703,
+  "emitted_chars": 13,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8053,
+  "blen": 210,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8054,
+  "blen": 6721,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8060,
+  "blen": 52323,
+  "emitted_chars": 474,
+  "blind_runs": 18,
+  "blind_chars": 452,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8070,
+  "blen": 231,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8080,
+  "blen": 1066,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8090,
+  "blen": 3866,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8091,
+  "blen": 6282,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8100,
+  "blen": 145,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8110,
+  "blen": 3694,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 7,
+  "miss_runs": 1,
+  "miss_chars": 7,
+  "miss_sample": [
+   "選手にまかせる"
+  ]
+ },
+ {
+  "idx": 8120,
+  "blen": 1239,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8130,
+  "blen": 1335,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8140,
+  "blen": 3054,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8150,
+  "blen": 35926,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8151,
+  "blen": 22078,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8152,
+  "blen": 16512,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8153,
+  "blen": 3416,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8160,
+  "blen": 174,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8200,
+  "blen": 34744,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8201,
+  "blen": 6943,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8202,
+  "blen": 10489,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8203,
+  "blen": 429,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8204,
+  "blen": 2433,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8205,
+  "blen": 36088,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8206,
+  "blen": 5438,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8207,
+  "blen": 1796,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8220,
+  "blen": 1079,
+  "emitted_chars": 74,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8230,
+  "blen": 3732,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8240,
+  "blen": 68090,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8241,
+  "blen": 51035,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8242,
+  "blen": 55967,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8243,
+  "blen": 26380,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8244,
+  "blen": 825,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8245,
+  "blen": 3984,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8246,
+  "blen": 800,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8250,
+  "blen": 2704,
+  "emitted_chars": 17,
+  "blind_runs": 1,
+  "blind_chars": 17,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8260,
+  "blen": 3250,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8270,
+  "blen": 975,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8500,
+  "blen": 150,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8501,
+  "blen": 118,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8510,
+  "blen": 589,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8511,
+  "blen": 1331,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8512,
+  "blen": 160416,
+  "emitted_chars": 16,
+  "blind_runs": 355,
+  "blind_chars": 5533,
+  "miss_runs": 355,
+  "miss_chars": 5533,
+  "miss_sample": [
+   "なかなか人に懐かない気高き仔猫",
+   "ほんわりきゅーとなメルヘン少女",
+   "ちょっぴりお茶目な姉御肌",
+   "えきぞちっく（自称）なマスコット"
+  ]
+ },
+ {
+  "idx": 8513,
+  "blen": 10584,
+  "emitted_chars": 89,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8514,
+  "blen": 668,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8515,
+  "blen": 2035,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8516,
+  "blen": 8643,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8517,
+  "blen": 7546,
+  "emitted_chars": 66,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8518,
+  "blen": 363,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8519,
+  "blen": 2803,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8520,
+  "blen": 18327,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8530,
+  "blen": 7643,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8540,
+  "blen": 16090,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8550,
+  "blen": 7050,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8560,
+  "blen": 25918,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8570,
+  "blen": 4382,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8580,
+  "blen": 4337,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8590,
+  "blen": 317164,
+  "emitted_chars": 1414,
+  "blind_runs": 602,
+  "blind_chars": 9704,
+  "miss_runs": 588,
+  "miss_chars": 9549,
+  "miss_sample": [
+   "],』を手に取った！",
+   "],』を選び取った！",
+   "],にダメージを与えられない！",
+   "],はひらりと避けてみせた！"
+  ]
+ },
+ {
+  "idx": 8591,
+  "blen": 19002,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8600,
+  "blen": 16135,
+  "emitted_chars": 0,
+  "blind_runs": 12,
+  "blind_chars": 184,
+  "miss_runs": 12,
+  "miss_chars": 184,
+  "miss_sample": [
+   "],しゅこしゅこ！　",
+   "],は毛布に包まれた！",
+   "],は体育館のネットに包まれた！",
+   "],は虎模様のペルシャじゅうたんに包まれた！"
+  ]
+ },
+ {
+  "idx": 8601,
+  "blen": 10069,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8610,
+  "blen": 147593,
+  "emitted_chars": 1680,
+  "blind_runs": 237,
+  "blind_chars": 4407,
+  "miss_runs": 201,
+  "miss_chars": 3927,
+  "miss_sample": [
+   "],は『＃Ａ０４カップゼリー』を食べた！",
+   "],猫じゃらし",
+   "],は『＃Ａ０８猫じゃらし』を使った！",
+   "],猫じゃらしに釣られて猫が寄ってきた！"
+  ]
+ },
+ {
+  "idx": 8611,
+  "blen": 4661,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8620,
+  "blen": 12246,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 11,
+  "miss_runs": 1,
+  "miss_chars": 11,
+  "miss_sample": [
+   "],のＨＰが回復した！"
+  ]
+ },
+ {
+  "idx": 8621,
+  "blen": 2453,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8630,
+  "blen": 1459,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8640,
+  "blen": 11315,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 19,
+  "miss_runs": 1,
+  "miss_chars": 19,
+  "miss_sample": [
+   "野次馬達から次々と武器が投げ込まれる！"
+  ]
+ },
+ {
+  "idx": 8650,
+  "blen": 19802,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8651,
+  "blen": 10666,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8652,
+  "blen": 33487,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8653,
+  "blen": 2582,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8654,
+  "blen": 8873,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8655,
+  "blen": 7850,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8656,
+  "blen": 2868,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8657,
+  "blen": 1373,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8660,
+  "blen": 5968,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8670,
+  "blen": 7046,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8671,
+  "blen": 2440,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8672,
+  "blen": 1724,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8673,
+  "blen": 4912,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8680,
+  "blen": 3319,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8690,
+  "blen": 726,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8691,
+  "blen": 22847,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8692,
+  "blen": 8278,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8693,
+  "blen": 190803,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8694,
+  "blen": 46346,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8695,
+  "blen": 125629,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8700,
+  "blen": 13693,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8710,
+  "blen": 16589,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8720,
+  "blen": 6341,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8721,
+  "blen": 12667,
+  "emitted_chars": 30,
+  "blind_runs": 1,
+  "blind_chars": 18,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8722,
+  "blen": 4446,
+  "emitted_chars": 103,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8730,
+  "blen": 12101,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8731,
+  "blen": 42191,
+  "emitted_chars": 221,
+  "blind_runs": 19,
+  "blind_chars": 275,
+  "miss_runs": 10,
+  "miss_chars": 88,
+  "miss_sample": [
+   "バトルを申し込まない",
+   "],は立ち去った。",
+   "],は立ち去った。",
+   "],は立ち去った。"
+  ]
+ },
+ {
+  "idx": 8732,
+  "blen": 1948,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8733,
+  "blen": 161029,
+  "emitted_chars": 11054,
+  "blind_runs": 536,
+  "blind_chars": 12864,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8734,
+  "blen": 17491,
+  "emitted_chars": 935,
+  "blind_runs": 54,
+  "blind_chars": 1269,
+  "miss_runs": 4,
+  "miss_chars": 106,
+  "miss_sample": [
+   "],は『バトルランキング暫定王者』の称号を得た！",
+   "],』を返上して『バトルランキング暫定王者』の称号を得た！",
+   "],は『バトルランキング暫定王者』の称号を得た！",
+   "],』を返上して『バトルランキング暫定王者』の称号を得た！"
+  ]
+ },
+ {
+  "idx": 8735,
+  "blen": 55566,
+  "emitted_chars": 4520,
+  "blind_runs": 209,
+  "blind_chars": 5547,
+  "miss_runs": 6,
+  "miss_chars": 45,
+  "miss_sample": [
+   "交換に応じない",
+   "やっぱりやめる",
+   "],』をあげた",
+   "],』をもらった"
+  ]
+ },
+ {
+  "idx": 8736,
+  "blen": 2397,
+  "emitted_chars": 450,
+  "blind_runs": 9,
+  "blind_chars": 491,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8737,
+  "blen": 3945,
+  "emitted_chars": 30,
+  "blind_runs": 1,
+  "blind_chars": 17,
+  "miss_runs": 1,
+  "miss_chars": 17,
+  "miss_sample": [
+   "],位》のバトルが勃発したようだ。"
+  ]
+ },
+ {
+  "idx": 8750,
+  "blen": 10147,
+  "emitted_chars": 0,
+  "blind_runs": 13,
+  "blind_chars": 203,
+  "miss_runs": 13,
+  "miss_chars": 203,
+  "miss_sample": [
+   "],「いくぞっ」",
+   "],謙吾は銀玉鉄砲で真人を撃った！",
+   "],「今度はこっちからいくぞっ」",
+   "],猫は謙吾を引っ掻いた！"
+  ]
+ },
+ {
+  "idx": 8751,
+  "blen": 6931,
+  "emitted_chars": 0,
+  "blind_runs": 6,
+  "blind_chars": 106,
+  "miss_runs": 6,
+  "miss_chars": 106,
+  "miss_sample": [
+   "],鈴は三節棍を振り回した！",
+   "],「今度はこっちからいくぞっ」",
+   "],真人はうなぎパイで叩いた！",
+   "],うなぎパイが折れてしまった！"
+  ]
+ },
+ {
+  "idx": 8752,
+  "blen": 355,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8753,
+  "blen": 10247,
+  "emitted_chars": 0,
+  "blind_runs": 35,
+  "blind_chars": 636,
+  "miss_runs": 35,
+  "miss_chars": 636,
+  "miss_sample": [
+   "],「いけぇっ」",
+   "],鈴は猫たちを放った！",
+   "],にゃあ！　ヒトラーは飛びかかった！",
+   "],にゃあ！　ファーブルは飛びかかった！"
+  ]
+ },
+ {
+  "idx": 8754,
+  "blen": 1726,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8755,
+  "blen": 17959,
+  "emitted_chars": 0,
+  "blind_runs": 26,
+  "blind_chars": 423,
+  "miss_runs": 26,
+  "miss_chars": 423,
+  "miss_sample": [
+   "],「おらぁっ！！　いけえっ！！」",
+   "],真人は樽にナイフを刺しまくる！",
+   "],…あおひげが飛び出した！",
+   "],ミス！　来ヶ谷にダメージを与えられない！"
+  ]
+ },
+ {
+  "idx": 8756,
+  "blen": 1531,
+  "emitted_chars": 28,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8757,
+  "blen": 2541,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8758,
+  "blen": 11039,
+  "emitted_chars": 0,
+  "blind_runs": 19,
+  "blind_chars": 399,
+  "miss_runs": 19,
+  "miss_chars": 399,
+  "miss_sample": [
+   "],「…だから、そもそもその名で呼ばれるのが好きじ　ゃないんだ」",
+   "],「なんでと言われても好きじゃないのだから仕方な　い」",
+   "],「好きじゃないなら好きになればいいんだよ～」",
+   "],「みんなに呼んでもらえれば、きっと好きになれる　よ」"
+  ]
+ },
+ {
+  "idx": 8760,
+  "blen": 991,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8761,
+  "blen": 1232,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 10,
+  "miss_runs": 1,
+  "miss_chars": 10,
+  "miss_sample": [
+   "],』を手に入れた！"
+  ]
+ },
+ {
+  "idx": 8770,
+  "blen": 1148,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 8900,
+  "blen": 5973,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9000,
+  "blen": 5117,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9001,
+  "blen": 23714,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9002,
+  "blen": 4126,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9010,
+  "blen": 1745,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 66,
+  "miss_runs": 1,
+  "miss_chars": 66,
+  "miss_sample": [
+   "『 リトルバスターズ！エクスタシー 』 の 『 Ｄｉｓｃ２ 』 をセットしてください。\\n\\n（※プロテクトの誤認識ではありません）"
+  ]
+ },
+ {
+  "idx": 9011,
+  "blen": 13329,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9012,
+  "blen": 32830,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9013,
+  "blen": 23389,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9014,
+  "blen": 118,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9015,
+  "blen": 368,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9016,
+  "blen": 368,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9017,
+  "blen": 368,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9020,
+  "blen": 36729,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9021,
+  "blen": 10569,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9022,
+  "blen": 16409,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9023,
+  "blen": 53745,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9024,
+  "blen": 78480,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9030,
+  "blen": 7511,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9031,
+  "blen": 1753,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9032,
+  "blen": 545,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9033,
+  "blen": 8167,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9040,
+  "blen": 4122,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9050,
+  "blen": 11333,
+  "emitted_chars": 33,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9051,
+  "blen": 7037,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9052,
+  "blen": 4996,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9053,
+  "blen": 7042,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9054,
+  "blen": 2583,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9055,
+  "blen": 545,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9056,
+  "blen": 21448,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9057,
+  "blen": 10610,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9058,
+  "blen": 14100,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9059,
+  "blen": 1114,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9070,
+  "blen": 15708,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9071,
+  "blen": 155638,
+  "emitted_chars": 1811,
+  "blind_runs": 103,
+  "blind_chars": 2310,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9072,
+  "blen": 17632,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9073,
+  "blen": 6574,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9100,
+  "blen": 8910,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9101,
+  "blen": 5974,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9102,
+  "blen": 58070,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9103,
+  "blen": 4352,
+  "emitted_chars": 8,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9104,
+  "blen": 11617,
+  "emitted_chars": 20,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9105,
+  "blen": 23470,
+  "emitted_chars": 9,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9106,
+  "blen": 557,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9107,
+  "blen": 124,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9108,
+  "blen": 37257,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9109,
+  "blen": 2037,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9110,
+  "blen": 10394,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9111,
+  "blen": 17192,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9112,
+  "blen": 3364,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9113,
+  "blen": 1885,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 11,
+  "miss_runs": 1,
+  "miss_chars": 11,
+  "miss_sample": [
+   "沙耶はＭに目覚めました"
+  ]
+ },
+ {
+  "idx": 9120,
+  "blen": 2996,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9121,
+  "blen": 2630,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9122,
+  "blen": 5987,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9123,
+  "blen": 4031,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9124,
+  "blen": 4201,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9125,
+  "blen": 10768,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9126,
+  "blen": 14189,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9127,
+  "blen": 7762,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9128,
+  "blen": 9927,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9130,
+  "blen": 3070,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9131,
+  "blen": 3541,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9132,
+  "blen": 7698,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9133,
+  "blen": 4776,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9134,
+  "blen": 7570,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9135,
+  "blen": 8465,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9136,
+  "blen": 11104,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9137,
+  "blen": 9637,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9200,
+  "blen": 13794,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9201,
+  "blen": 3421,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9202,
+  "blen": 7676,
+  "emitted_chars": 11,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9203,
+  "blen": 18565,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9204,
+  "blen": 7854,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9205,
+  "blen": 3898,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9206,
+  "blen": 97078,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9210,
+  "blen": 4508,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9211,
+  "blen": 18830,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9220,
+  "blen": 7996,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9230,
+  "blen": 27343,
+  "emitted_chars": 18,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9240,
+  "blen": 26884,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9241,
+  "blen": 3743,
+  "emitted_chars": 9,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9242,
+  "blen": 29825,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9250,
+  "blen": 37857,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9260,
+  "blen": 21528,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9270,
+  "blen": 8058,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9280,
+  "blen": 4169,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9501,
+  "blen": 2176,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9502,
+  "blen": 3515,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9503,
+  "blen": 13147,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9504,
+  "blen": 1937,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9505,
+  "blen": 12966,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9506,
+  "blen": 22128,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9510,
+  "blen": 8089,
+  "emitted_chars": 0,
+  "blind_runs": 3,
+  "blind_chars": 54,
+  "miss_runs": 3,
+  "miss_chars": 54,
+  "miss_sample": [
+   "小毬０１：ここを通ったらエラー　末次",
+   "小毬０１：ここを通ったらエラー　末次",
+   "小毬０１：ここを通ったらエラー　末次"
+  ]
+ },
+ {
+  "idx": 9515,
+  "blen": 31420,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9516,
+  "blen": 12113,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9517,
+  "blen": 8943,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 7,
+  "miss_runs": 1,
+  "miss_chars": 7,
+  "miss_sample": [
+   "沙耶さんの勝ち"
+  ]
+ },
+ {
+  "idx": 9600,
+  "blen": 79404,
+  "emitted_chars": 0,
+  "blind_runs": 1,
+  "blind_chars": 19,
+  "miss_runs": 1,
+  "miss_chars": 19,
+  "miss_sample": [
+   "マクロ中にウィンドウが変更されました！"
+  ]
+ },
+ {
+  "idx": 9602,
+  "blen": 33044,
+  "emitted_chars": 0,
+  "blind_runs": 0,
+  "blind_chars": 0,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ },
+ {
+  "idx": 9700,
+  "blen": 1806,
+  "emitted_chars": 36,
+  "blind_runs": 2,
+  "blind_chars": 38,
+  "miss_runs": 0,
+  "miss_chars": 0,
+  "miss_sample": []
+ }
+]

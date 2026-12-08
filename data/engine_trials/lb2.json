@@ -1,0 +1,3617 @@
+{
+ "book": "078-Little Busters",
+ "source": "F:\\Galgame\\_extract\\078-Little Busters\\Little Busters! EX\\SEEN.TXT",
+ "size_bytes": 11700305,
+ "generated": "2026-11-29",
+ "produced_by": "data/engine_trials/_lb2/mk_lb2.py",
+ "toc_reading": "TOC = up to 10000 (i32 offset, i32 length); non-zero slots = 351",
+ "classification": {
+  "toc_nonzero_blocks": 351,
+  "header": {
+   "scenario_body_none": 0,
+   "raw_compression_type_0": 0,
+   "nls_compressed": 351,
+   "src_off_plus_src_len_equals_block_len": 351,
+   "decompress_len_mismatch": 0
+  },
+  "second_xor": {
+   "lbex_key_windows": [
+    [
+     256,
+     128
+    ],
+    [
+     384,
+     128
+    ],
+    [
+     512,
+     16
+    ],
+    [
+     528,
+     113
+    ]
+   ],
+   "blocks_walk_reaches_own_block_end_before": 348,
+   "blocks_walk_reaches_own_block_end_after": 351
+  },
+  "prose": {
+   "before": {
+    "prose_score_plain_gt_1": 31,
+    "prose_score_xor2_gt_1": 109,
+    "scenes_with_records": 127,
+    "records": 106271,
+    "chars": 1805196,
+    "note": "prose_score 是上一轮的判据；它对空块/资源名块必然 <0，所以 220 块‘均 <0’并不等于‘缺正文’。"
+   },
+   "after": {
+    "scenes_with_records": 149,
+    "records": 110026,
+    "chars": 1855823
+   }
+  },
+  "blocks": {
+   "with_text_before": 127,
+   "with_text_after": 149,
+   "without_text_after": 202,
+   "without_text_control_bytecode_only": 83,
+   "without_text_asset_name_tables_only": 119,
+   "without_text_prose_found_but_dropped": 0,
+   "without_text_payload_bytes": 2361079,
+   "blocks_unlocked_by_the_two_fixes": 22
+  }
+ },
+ "root_cause": [
+  "351/351 blocks are NLS-compressed and the header is right: src_off+src_len == block length in every single block, and decompress() returns exactly dlen bytes in every block. `_scenario_body` returns None for 0 blocks.",
+  "The LBEX second-level XOR key is right for all 351 blocks, not just the 131 that produced text: after XOR every block's opcode walk reaches its own terminating 0x00 (348/351 before the fix; the 3 misses were a parse bug, see below).",
+  "The 220 ‘missing’ scenes are system/minigame blocks (numbers 7xxx-96xx), not story: they hold voice/CG/sprite cue tables (BT_KOE_*, GM_KOE_*, NYEF_*, MN_CF_*, PT_*, BS_DTA*) and control bytecode. Their 2.63 MB payload carries ~63k statement line markers, not prose — the 0.213 chars/byte density measured on story blocks does not transfer, which is why the 27.8万字 extrapolation was too high.",
+  "Real bug found: `40 <id:u16> <raw literal>` is how RealLive pushes a dialogue line. The old walk consumed only the u16 and let the generic dispatcher re-scan the literal, so a literal containing `(`, `)`, `{`, `}`, `\"` started an argument list and derailed the block (scene 4444 `『…\"(∵)\"』`; scene 2005 lost 47% of its bytes; 8590 78%).",
+  "Second real gap: minigame lines and choice buttons are passed as *call arguments* (`msg(id, \"鈴の攻撃！\")`, `select(\"探してみる\")`), which the extractor drops by design (that rule is what keeps asset names out). 22 blocks had no text at all because of it, and story blocks were missing their choice buttons."
+ ],
+ "fix": [
+  "engine_reallive.ScenarioParser._read: handle `0x40 <u16>` as a text literal (guarded: >=2 Shift-JIS pairs and no binary byte, so titles that use 0x40 for something else fall back to the old walk). Verified: every block now walks to its end.",
+  "engine_reallive.ScenarioParser(keep_arg_prose=...): opt-in, keeps call-argument literals only when they read as Japanese prose (>=1 hiragana, kana+kan ratio >=0.3). Off by default; 078 turns it on via `extract_reallive.py --arg-prose`.",
+  "engine_reallive.ScenarioParser(text_literal=False): restores the pre-2026-11 walk exactly; extract_one.py (096 ONE, RealLive 1.x) sets it so that book stays byte-identical."
+ ],
+ "result": {
+  "scenes_with_text": [
+   127,
+   149
+  ],
+  "records": [
+   106271,
+   110026
+  ],
+  "chars": [
+   1805196,
+   1855823
+  ],
+  "delta_chars": 50627,
+  "delta_records": 3755,
+  "books": [
+   "data/nitro_records/078-Little Busters.json",
+   "data/nitro_records/078-Little Busters-tree.json"
+  ],
+  "ci": "python tools/ci_text.py 078 -> 2/2 无硬错误（日英 76%，生肉）"
+ },
+ "coverage": {
+  "authority": "SEEN.TXT 的 TOC 非零槽",
+  "count": 351,
+  "units_with_text": 149,
+  "coverage": 0.425,
+  "judgement": "not missing: 202 blocks hold no readable prose (asset cue tables + control bytecode), verified by a blind Shift-JIS scan: the 2.63 MB of payload holds ~47k SJIS chars, of which ~44k are resource names and ~2.6k are minigame one-liners (now extracted)."
+ },
+ "scenes": [
+  {
+   "scene": 513,
+   "payload": 43635,
+   "records_before": 239,
+   "chars_before": 4878,
+   "records_after": 240,
+   "chars_after": 4883,
+   "plain_score": 0.797,
+   "xor2_score": 1.883
+  },
+  {
+   "scene": 514,
+   "payload": 186873,
+   "records_before": 882,
+   "chars_before": 15014,
+   "records_after": 890,
+   "chars_after": 15054,
+   "plain_score": 1.76,
+   "xor2_score": 1.797
+  },
+  {
+   "scene": 515,
+   "payload": 244218,
+   "records_before": 1189,
+   "chars_before": 20445,
+   "records_after": 1207,
+   "chars_after": 20585,
+   "plain_score": -1.955,
+   "xor2_score": 1.769
+  },
+  {
+   "scene": 516,
+   "payload": 514868,
+   "records_before": 2804,
+   "chars_before": 50465,
+   "records_after": 2840,
+   "chars_after": 50756,
+   "plain_score": -2.299,
+   "xor2_score": 1.823
+  },
+  {
+   "scene": 517,
+   "payload": 434023,
+   "records_before": 2075,
+   "chars_before": 36345,
+   "records_after": 2120,
+   "chars_after": 36772,
+   "plain_score": -2.022,
+   "xor2_score": 1.755
+  },
+  {
+   "scene": 518,
+   "payload": 580771,
+   "records_before": 2792,
+   "chars_before": 49241,
+   "records_after": 2903,
+   "chars_after": 50862,
+   "plain_score": 1.331,
+   "xor2_score": 1.777
+  },
+  {
+   "scene": 519,
+   "payload": 533869,
+   "records_before": 2625,
+   "chars_before": 45237,
+   "records_after": 2662,
+   "chars_after": 45436,
+   "plain_score": -1.603,
+   "xor2_score": 1.772
+  },
+  {
+   "scene": 520,
+   "payload": 253567,
+   "records_before": 1022,
+   "chars_before": 17994,
+   "records_after": 1062,
+   "chars_after": 18644,
+   "plain_score": -2.386,
+   "xor2_score": 1.778
+  },
+  {
+   "scene": 521,
+   "payload": 773573,
+   "records_before": 3885,
+   "chars_before": 68204,
+   "records_after": 3924,
+   "chars_after": 68496,
+   "plain_score": 1.804,
+   "xor2_score": 1.811
+  },
+  {
+   "scene": 522,
+   "payload": 637513,
+   "records_before": 3150,
+   "chars_before": 54418,
+   "records_after": 3219,
+   "chars_after": 54854,
+   "plain_score": -1.75,
+   "xor2_score": 1.757
+  },
+  {
+   "scene": 523,
+   "payload": 772358,
+   "records_before": 3299,
+   "chars_before": 57277,
+   "records_after": 3358,
+   "chars_after": 57693,
+   "plain_score": 1.748,
+   "xor2_score": 1.756
+  },
+  {
+   "scene": 524,
+   "payload": 596685,
+   "records_before": 2483,
+   "chars_before": 41015,
+   "records_after": 2516,
+   "chars_after": 41367,
+   "plain_score": -1.75,
+   "xor2_score": 1.725
+  },
+  {
+   "scene": 525,
+   "payload": 172399,
+   "records_before": 769,
+   "chars_before": 13969,
+   "records_after": 786,
+   "chars_after": 14143,
+   "plain_score": -2.149,
+   "xor2_score": 1.764
+  },
+  {
+   "scene": 526,
+   "payload": 113079,
+   "records_before": 461,
+   "chars_before": 7988,
+   "records_after": 461,
+   "chars_after": 7988,
+   "plain_score": -2.194,
+   "xor2_score": 1.494
+  },
+  {
+   "scene": 527,
+   "payload": 229030,
+   "records_before": 1075,
+   "chars_before": 18537,
+   "records_after": 1079,
+   "chars_after": 18590,
+   "plain_score": -2.0,
+   "xor2_score": 1.693
+  },
+  {
+   "scene": 528,
+   "payload": 71748,
+   "records_before": 311,
+   "chars_before": 4938,
+   "records_after": 319,
+   "chars_after": 4980,
+   "plain_score": 1.545,
+   "xor2_score": 1.703
+  },
+  {
+   "scene": 1000,
+   "payload": 320178,
+   "records_before": 1562,
+   "chars_before": 27582,
+   "records_after": 1564,
+   "chars_after": 27596,
+   "plain_score": -1.195,
+   "xor2_score": 1.782
+  },
+  {
+   "scene": 1001,
+   "payload": 229387,
+   "records_before": 1214,
+   "chars_before": 22025,
+   "records_after": 1221,
+   "chars_after": 22064,
+   "plain_score": -1.927,
+   "xor2_score": 1.87
+  },
+  {
+   "scene": 1002,
+   "payload": 92623,
+   "records_before": 529,
+   "chars_before": 8636,
+   "records_after": 529,
+   "chars_after": 8636,
+   "plain_score": -1.927,
+   "xor2_score": 1.839
+  },
+  {
+   "scene": 1003,
+   "payload": 212934,
+   "records_before": 1530,
+   "chars_before": 23199,
+   "records_after": 1534,
+   "chars_after": 23249,
+   "plain_score": -2.004,
+   "xor2_score": 1.804
+  },
+  {
+   "scene": 1004,
+   "payload": 57428,
+   "records_before": 444,
+   "chars_before": 7261,
+   "records_after": 444,
+   "chars_after": 7261,
+   "plain_score": 1.789,
+   "xor2_score": 1.91
+  },
+  {
+   "scene": 1200,
+   "payload": 326115,
+   "records_before": 1701,
+   "chars_before": 30713,
+   "records_after": 1706,
+   "chars_after": 30766,
+   "plain_score": 1.773,
+   "xor2_score": 1.804
+  },
+  {
+   "scene": 1201,
+   "payload": 337494,
+   "records_before": 1778,
+   "chars_before": 30345,
+   "records_after": 1778,
+   "chars_after": 30345,
+   "plain_score": -2.204,
+   "xor2_score": 1.773
+  },
+  {
+   "scene": 1202,
+   "payload": 271598,
+   "records_before": 1579,
+   "chars_before": 25243,
+   "records_after": 1583,
+   "chars_after": 25267,
+   "plain_score": 1.776,
+   "xor2_score": 1.801
+  },
+  {
+   "scene": 1203,
+   "payload": 234142,
+   "records_before": 1626,
+   "chars_before": 26691,
+   "records_after": 1630,
+   "chars_after": 26728,
+   "plain_score": 1.791,
+   "xor2_score": 1.863
+  },
+  {
+   "scene": 2000,
+   "payload": 312077,
+   "records_before": 1641,
+   "chars_before": 26159,
+   "records_after": 1760,
+   "chars_after": 28220,
+   "plain_score": 1.215,
+   "xor2_score": 1.811
+  },
+  {
+   "scene": 2001,
+   "payload": 365094,
+   "records_before": 2426,
+   "chars_before": 41866,
+   "records_after": 2607,
+   "chars_after": 44828,
+   "plain_score": -1.829,
+   "xor2_score": 1.921
+  },
+  {
+   "scene": 2004,
+   "payload": 74700,
+   "records_before": 472,
+   "chars_before": 6488,
+   "records_after": 472,
+   "chars_after": 6488,
+   "plain_score": -1.748,
+   "xor2_score": 1.746
+  },
+  {
+   "scene": 2005,
+   "payload": 94498,
+   "records_before": 498,
+   "chars_before": 12317,
+   "records_after": 971,
+   "chars_after": 21914,
+   "plain_score": -1.993,
+   "xor2_score": 1.675
+  },
+  {
+   "scene": 2100,
+   "payload": 28006,
+   "records_before": 51,
+   "chars_before": 822,
+   "records_after": 57,
+   "chars_after": 907,
+   "plain_score": 0.107,
+   "xor2_score": 1.501
+  },
+  {
+   "scene": 2500,
+   "payload": 44532,
+   "records_before": 133,
+   "chars_before": 1864,
+   "records_after": 147,
+   "chars_after": 1948,
+   "plain_score": -1.52,
+   "xor2_score": 1.626
+  },
+  {
+   "scene": 2513,
+   "payload": 20047,
+   "records_before": 138,
+   "chars_before": 2338,
+   "records_after": 138,
+   "chars_after": 2338,
+   "plain_score": -1.848,
+   "xor2_score": 1.913
+  },
+  {
+   "scene": 2514,
+   "payload": 90922,
+   "records_before": 566,
+   "chars_before": 10799,
+   "records_after": 566,
+   "chars_after": 10799,
+   "plain_score": 1.881,
+   "xor2_score": 1.927
+  },
+  {
+   "scene": 2515,
+   "payload": 72380,
+   "records_before": 402,
+   "chars_before": 7640,
+   "records_after": 402,
+   "chars_after": 7640,
+   "plain_score": -1.8,
+   "xor2_score": 1.899
+  },
+  {
+   "scene": 2516,
+   "payload": 36534,
+   "records_before": 175,
+   "chars_before": 3347,
+   "records_after": 175,
+   "chars_after": 3347,
+   "plain_score": -3.037,
+   "xor2_score": 1.871
+  },
+  {
+   "scene": 2517,
+   "payload": 21622,
+   "records_before": 152,
+   "chars_before": 2601,
+   "records_after": 152,
+   "chars_after": 2601,
+   "plain_score": -1.595,
+   "xor2_score": 1.891
+  },
+  {
+   "scene": 2518,
+   "payload": 53021,
+   "records_before": 330,
+   "chars_before": 5163,
+   "records_after": 330,
+   "chars_after": 5163,
+   "plain_score": -1.595,
+   "xor2_score": 1.857
+  },
+  {
+   "scene": 2520,
+   "payload": 196691,
+   "records_before": 1395,
+   "chars_before": 22818,
+   "records_after": 1402,
+   "chars_after": 22847,
+   "plain_score": -1.806,
+   "xor2_score": 1.915
+  },
+  {
+   "scene": 2521,
+   "payload": 374700,
+   "records_before": 2335,
+   "chars_before": 39504,
+   "records_after": 2343,
+   "chars_after": 39584,
+   "plain_score": 1.789,
+   "xor2_score": 1.866
+  },
+  {
+   "scene": 2522,
+   "payload": 183809,
+   "records_before": 1277,
+   "chars_before": 19114,
+   "records_after": 1277,
+   "chars_after": 19114,
+   "plain_score": -1.712,
+   "xor2_score": 1.867
+  },
+  {
+   "scene": 2523,
+   "payload": 91170,
+   "records_before": 596,
+   "chars_before": 8384,
+   "records_after": 612,
+   "chars_after": 8494,
+   "plain_score": -1.721,
+   "xor2_score": 1.923
+  },
+  {
+   "scene": 2600,
+   "payload": 111482,
+   "records_before": 386,
+   "chars_before": 6508,
+   "records_after": 548,
+   "chars_after": 8947,
+   "plain_score": -1.728,
+   "xor2_score": 1.688
+  },
+  {
+   "scene": 2601,
+   "payload": 97928,
+   "records_before": 353,
+   "chars_before": 6386,
+   "records_after": 353,
+   "chars_after": 6386,
+   "plain_score": 1.512,
+   "xor2_score": 1.655
+  },
+  {
+   "scene": 2602,
+   "payload": 80635,
+   "records_before": 417,
+   "chars_before": 6519,
+   "records_after": 418,
+   "chars_after": 6524,
+   "plain_score": -1.672,
+   "xor2_score": 1.946
+  },
+  {
+   "scene": 2603,
+   "payload": 261950,
+   "records_before": 1917,
+   "chars_before": 26099,
+   "records_after": 1917,
+   "chars_after": 26099,
+   "plain_score": -1.486,
+   "xor2_score": 1.749
+  },
+  {
+   "scene": 2700,
+   "payload": 1574,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.916,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 2800,
+   "payload": 132535,
+   "records_before": 786,
+   "chars_before": 14003,
+   "records_after": 786,
+   "chars_after": 14003,
+   "plain_score": -1.105,
+   "xor2_score": 1.865
+  },
+  {
+   "scene": 2801,
+   "payload": 79425,
+   "records_before": 670,
+   "chars_before": 10406,
+   "records_after": 674,
+   "chars_after": 10427,
+   "plain_score": 1.511,
+   "xor2_score": 1.583
+  },
+  {
+   "scene": 2802,
+   "payload": 31613,
+   "records_before": 139,
+   "chars_before": 3008,
+   "records_after": 139,
+   "chars_after": 3008,
+   "plain_score": 0.915,
+   "xor2_score": 1.785
+  },
+  {
+   "scene": 2803,
+   "payload": 37790,
+   "records_before": 187,
+   "chars_before": 3581,
+   "records_after": 189,
+   "chars_after": 3588,
+   "plain_score": -1.606,
+   "xor2_score": 1.854
+  },
+  {
+   "scene": 2804,
+   "payload": 78170,
+   "records_before": 431,
+   "chars_before": 7439,
+   "records_after": 439,
+   "chars_after": 7476,
+   "plain_score": -1.368,
+   "xor2_score": 1.774
+  },
+  {
+   "scene": 2805,
+   "payload": 115222,
+   "records_before": 611,
+   "chars_before": 10701,
+   "records_after": 621,
+   "chars_after": 10794,
+   "plain_score": 1.79,
+   "xor2_score": 1.795
+  },
+  {
+   "scene": 2806,
+   "payload": 101193,
+   "records_before": 483,
+   "chars_before": 9301,
+   "records_after": 495,
+   "chars_after": 9396,
+   "plain_score": 1.838,
+   "xor2_score": 1.844
+  },
+  {
+   "scene": 2807,
+   "payload": 100065,
+   "records_before": 505,
+   "chars_before": 9748,
+   "records_after": 511,
+   "chars_after": 9790,
+   "plain_score": 1.757,
+   "xor2_score": 1.808
+  },
+  {
+   "scene": 2808,
+   "payload": 51255,
+   "records_before": 294,
+   "chars_before": 4855,
+   "records_after": 295,
+   "chars_after": 4859,
+   "plain_score": -1.851,
+   "xor2_score": 1.883
+  },
+  {
+   "scene": 2809,
+   "payload": 16132,
+   "records_before": 58,
+   "chars_before": 786,
+   "records_after": 58,
+   "chars_after": 786,
+   "plain_score": -1.526,
+   "xor2_score": 1.292
+  },
+  {
+   "scene": 2810,
+   "payload": 35650,
+   "records_before": 191,
+   "chars_before": 3054,
+   "records_after": 191,
+   "chars_after": 3054,
+   "plain_score": -1.257,
+   "xor2_score": 1.78
+  },
+  {
+   "scene": 2811,
+   "payload": 29813,
+   "records_before": 147,
+   "chars_before": 2589,
+   "records_after": 151,
+   "chars_after": 2616,
+   "plain_score": -1.725,
+   "xor2_score": 1.891
+  },
+  {
+   "scene": 2812,
+   "payload": 65764,
+   "records_before": 292,
+   "chars_before": 5033,
+   "records_after": 297,
+   "chars_after": 5064,
+   "plain_score": 1.658,
+   "xor2_score": 1.844
+  },
+  {
+   "scene": 2813,
+   "payload": 42416,
+   "records_before": 228,
+   "chars_before": 3886,
+   "records_after": 234,
+   "chars_after": 3925,
+   "plain_score": -1.628,
+   "xor2_score": 1.861
+  },
+  {
+   "scene": 2814,
+   "payload": 27252,
+   "records_before": 145,
+   "chars_before": 2294,
+   "records_after": 149,
+   "chars_after": 2313,
+   "plain_score": -1.554,
+   "xor2_score": 1.922
+  },
+  {
+   "scene": 2815,
+   "payload": 58493,
+   "records_before": 243,
+   "chars_before": 4144,
+   "records_after": 251,
+   "chars_after": 4192,
+   "plain_score": 1.648,
+   "xor2_score": 1.905
+  },
+  {
+   "scene": 2816,
+   "payload": 69921,
+   "records_before": 337,
+   "chars_before": 5414,
+   "records_after": 346,
+   "chars_after": 5471,
+   "plain_score": -1.704,
+   "xor2_score": 1.821
+  },
+  {
+   "scene": 2817,
+   "payload": 66512,
+   "records_before": 244,
+   "chars_before": 3985,
+   "records_after": 247,
+   "chars_after": 4019,
+   "plain_score": -1.846,
+   "xor2_score": 1.76
+  },
+  {
+   "scene": 2818,
+   "payload": 89415,
+   "records_before": 407,
+   "chars_before": 7517,
+   "records_after": 409,
+   "chars_after": 7533,
+   "plain_score": 1.631,
+   "xor2_score": 1.771
+  },
+  {
+   "scene": 2819,
+   "payload": 23986,
+   "records_before": 145,
+   "chars_before": 2229,
+   "records_after": 145,
+   "chars_after": 2229,
+   "plain_score": -1.853,
+   "xor2_score": 1.75
+  },
+  {
+   "scene": 2830,
+   "payload": 36845,
+   "records_before": 295,
+   "chars_before": 7088,
+   "records_after": 313,
+   "chars_after": 7545,
+   "plain_score": -1000000000.0,
+   "xor2_score": 1.966
+  },
+  {
+   "scene": 2888,
+   "payload": 11444,
+   "records_before": 46,
+   "chars_before": 782,
+   "records_after": 46,
+   "chars_after": 782,
+   "plain_score": -1.674,
+   "xor2_score": 1.768
+  },
+  {
+   "scene": 3000,
+   "payload": 1161752,
+   "records_before": 7918,
+   "chars_before": 138040,
+   "records_after": 7943,
+   "chars_after": 138242,
+   "plain_score": 1.773,
+   "xor2_score": 1.778
+  },
+  {
+   "scene": 3524,
+   "payload": 34227,
+   "records_before": 177,
+   "chars_before": 3081,
+   "records_after": 177,
+   "chars_after": 3081,
+   "plain_score": -1.657,
+   "xor2_score": 1.738
+  },
+  {
+   "scene": 3600,
+   "payload": 1162402,
+   "records_before": 7964,
+   "chars_before": 128187,
+   "records_after": 8002,
+   "chars_after": 128642,
+   "plain_score": 1.778,
+   "xor2_score": 1.833
+  },
+  {
+   "scene": 3800,
+   "payload": 12342,
+   "records_before": 161,
+   "chars_before": 2630,
+   "records_after": 161,
+   "chars_after": 2630,
+   "plain_score": 1.689,
+   "xor2_score": 2.017
+  },
+  {
+   "scene": 3900,
+   "payload": 109790,
+   "records_before": 754,
+   "chars_before": 11508,
+   "records_after": 755,
+   "chars_after": 11512,
+   "plain_score": -1.711,
+   "xor2_score": 1.754
+  },
+  {
+   "scene": 4000,
+   "payload": 679579,
+   "records_before": 3241,
+   "chars_before": 59530,
+   "records_after": 3297,
+   "chars_after": 60579,
+   "plain_score": 1.474,
+   "xor2_score": 1.704
+  },
+  {
+   "scene": 4001,
+   "payload": 240979,
+   "records_before": 1536,
+   "chars_before": 28142,
+   "records_after": 1536,
+   "chars_after": 28142,
+   "plain_score": -1.944,
+   "xor2_score": 1.71
+  },
+  {
+   "scene": 4002,
+   "payload": 228729,
+   "records_before": 1633,
+   "chars_before": 27276,
+   "records_after": 1640,
+   "chars_after": 27356,
+   "plain_score": 1.695,
+   "xor2_score": 1.726
+  },
+  {
+   "scene": 4003,
+   "payload": 203179,
+   "records_before": 1676,
+   "chars_before": 28403,
+   "records_after": 1667,
+   "chars_after": 28835,
+   "plain_score": -1.95,
+   "xor2_score": 1.752
+  },
+  {
+   "scene": 4102,
+   "payload": 52255,
+   "records_before": 322,
+   "chars_before": 5427,
+   "records_after": 322,
+   "chars_after": 5427,
+   "plain_score": 1.7,
+   "xor2_score": 1.678
+  },
+  {
+   "scene": 4103,
+   "payload": 261968,
+   "records_before": 2039,
+   "chars_before": 33062,
+   "records_after": 2040,
+   "chars_after": 33107,
+   "plain_score": 0.264,
+   "xor2_score": 1.776
+  },
+  {
+   "scene": 4444,
+   "payload": 7023,
+   "records_before": 5,
+   "chars_before": 62,
+   "records_after": 60,
+   "chars_after": 1095,
+   "plain_score": -2.06,
+   "xor2_score": 2.074
+  },
+  {
+   "scene": 5000,
+   "payload": 216645,
+   "records_before": 1169,
+   "chars_before": 21282,
+   "records_after": 1172,
+   "chars_after": 21295,
+   "plain_score": -1.87,
+   "xor2_score": 1.772
+  },
+  {
+   "scene": 5001,
+   "payload": 191757,
+   "records_before": 544,
+   "chars_before": 8391,
+   "records_after": 544,
+   "chars_after": 8391,
+   "plain_score": -1.958,
+   "xor2_score": 1.627
+  },
+  {
+   "scene": 5002,
+   "payload": 58753,
+   "records_before": 302,
+   "chars_before": 5314,
+   "records_after": 302,
+   "chars_after": 5314,
+   "plain_score": -1.766,
+   "xor2_score": 1.813
+  },
+  {
+   "scene": 5003,
+   "payload": 134782,
+   "records_before": 611,
+   "chars_before": 10976,
+   "records_after": 612,
+   "chars_after": 10992,
+   "plain_score": -2.112,
+   "xor2_score": 1.737
+  },
+  {
+   "scene": 5004,
+   "payload": 130587,
+   "records_before": 564,
+   "chars_before": 10112,
+   "records_after": 565,
+   "chars_after": 10116,
+   "plain_score": -1.766,
+   "xor2_score": 1.774
+  },
+  {
+   "scene": 5005,
+   "payload": 102565,
+   "records_before": 582,
+   "chars_before": 9665,
+   "records_after": 584,
+   "chars_after": 9675,
+   "plain_score": -2.043,
+   "xor2_score": 1.81
+  },
+  {
+   "scene": 5006,
+   "payload": 279459,
+   "records_before": 1784,
+   "chars_before": 25978,
+   "records_after": 1787,
+   "chars_after": 26005,
+   "plain_score": 1.705,
+   "xor2_score": 1.741
+  },
+  {
+   "scene": 5522,
+   "payload": 93918,
+   "records_before": 265,
+   "chars_before": 4770,
+   "records_after": 265,
+   "chars_after": 4770,
+   "plain_score": 1.497,
+   "xor2_score": 1.664
+  },
+  {
+   "scene": 6000,
+   "payload": 408116,
+   "records_before": 2545,
+   "chars_before": 45647,
+   "records_after": 2545,
+   "chars_after": 45647,
+   "plain_score": 1.862,
+   "xor2_score": 1.882
+  },
+  {
+   "scene": 6001,
+   "payload": 46516,
+   "records_before": 226,
+   "chars_before": 4232,
+   "records_after": 226,
+   "chars_after": 4232,
+   "plain_score": 1.697,
+   "xor2_score": 1.933
+  },
+  {
+   "scene": 6002,
+   "payload": 176930,
+   "records_before": 1295,
+   "chars_before": 22113,
+   "records_after": 1295,
+   "chars_after": 22113,
+   "plain_score": -1.849,
+   "xor2_score": 1.896
+  },
+  {
+   "scene": 6003,
+   "payload": 224786,
+   "records_before": 2295,
+   "chars_before": 35892,
+   "records_after": 2295,
+   "chars_after": 35892,
+   "plain_score": -1.903,
+   "xor2_score": 1.908
+  },
+  {
+   "scene": 6010,
+   "payload": 38236,
+   "records_before": 85,
+   "chars_before": 996,
+   "records_after": 85,
+   "chars_after": 996,
+   "plain_score": -1.785,
+   "xor2_score": 1.558
+  },
+  {
+   "scene": 6100,
+   "payload": 10175,
+   "records_before": 81,
+   "chars_before": 1735,
+   "records_after": 81,
+   "chars_after": 1735,
+   "plain_score": -1.043,
+   "xor2_score": 1.705
+  },
+  {
+   "scene": 6101,
+   "payload": 38186,
+   "records_before": 257,
+   "chars_before": 4487,
+   "records_after": 257,
+   "chars_after": 4487,
+   "plain_score": -1.333,
+   "xor2_score": 1.565
+  },
+  {
+   "scene": 6102,
+   "payload": 7978,
+   "records_before": 73,
+   "chars_before": 1269,
+   "records_after": 75,
+   "chars_after": 1281,
+   "plain_score": 0.99,
+   "xor2_score": 1.574
+  },
+  {
+   "scene": 6518,
+   "payload": 18471,
+   "records_before": 57,
+   "chars_before": 1147,
+   "records_after": 57,
+   "chars_after": 1147,
+   "plain_score": -1.577,
+   "xor2_score": 1.773
+  },
+  {
+   "scene": 7000,
+   "payload": 135,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7010,
+   "payload": 917,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.605,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7020,
+   "payload": 818,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.664,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7030,
+   "payload": 3567,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.906,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7040,
+   "payload": 513,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.623,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7100,
+   "payload": 919,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.966,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7110,
+   "payload": 4426,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.673,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7111,
+   "payload": 12481,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.722,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7120,
+   "payload": 3767,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.838,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7130,
+   "payload": 187,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7140,
+   "payload": 118,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7200,
+   "payload": 298,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.432,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7300,
+   "payload": 2294,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.842,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7310,
+   "payload": 439,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7320,
+   "payload": 2879,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.536,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7340,
+   "payload": 4722,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.82,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7350,
+   "payload": 2640,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.843,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7360,
+   "payload": 2117,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.197,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7380,
+   "payload": 1377,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.672,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7410,
+   "payload": 3183,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.562,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7420,
+   "payload": 14256,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.626,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7430,
+   "payload": 1558,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7440,
+   "payload": 3018,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7450,
+   "payload": 12933,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.799,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7460,
+   "payload": 2764,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.797,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7470,
+   "payload": 2356,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.884,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7500,
+   "payload": 13532,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.875,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7501,
+   "payload": 14373,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 1,
+   "chars_after": 38,
+   "plain_score": -1.819,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7700,
+   "payload": 2383,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.494,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7800,
+   "payload": 10395,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.784,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7900,
+   "payload": 1352,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.959,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7910,
+   "payload": 792,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.697,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 7921,
+   "payload": 109447,
+   "records_before": 626,
+   "chars_before": 8830,
+   "records_after": 626,
+   "chars_after": 8830,
+   "plain_score": -2.057,
+   "xor2_score": 1.752
+  },
+  {
+   "scene": 7922,
+   "payload": 14015,
+   "records_before": 25,
+   "chars_before": 413,
+   "records_after": 25,
+   "chars_after": 413,
+   "plain_score": -1.512,
+   "xor2_score": 1.656
+  },
+  {
+   "scene": 7940,
+   "payload": 4403,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.73,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8000,
+   "payload": 150,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8001,
+   "payload": 118,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8010,
+   "payload": 224,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8011,
+   "payload": 5635,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.782,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8020,
+   "payload": 21441,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.163,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8030,
+   "payload": 130652,
+   "records_before": 598,
+   "chars_before": 8136,
+   "records_after": 598,
+   "chars_after": 8136,
+   "plain_score": -1.996,
+   "xor2_score": 1.028
+  },
+  {
+   "scene": 8040,
+   "payload": 17393,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.997,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8050,
+   "payload": 11362,
+   "records_before": 4,
+   "chars_before": 52,
+   "records_after": 4,
+   "chars_after": 52,
+   "plain_score": -1.846,
+   "xor2_score": 0.846
+  },
+  {
+   "scene": 8051,
+   "payload": 571,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.734,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8052,
+   "payload": 1703,
+   "records_before": 1,
+   "chars_before": 13,
+   "records_after": 1,
+   "chars_after": 13,
+   "plain_score": -1.76,
+   "xor2_score": 0.769
+  },
+  {
+   "scene": 8053,
+   "payload": 210,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8054,
+   "payload": 6721,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.701,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8060,
+   "payload": 52323,
+   "records_before": 21,
+   "chars_before": 474,
+   "records_after": 21,
+   "chars_after": 474,
+   "plain_score": -1.704,
+   "xor2_score": 2.023
+  },
+  {
+   "scene": 8070,
+   "payload": 231,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8080,
+   "payload": 1066,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.812,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8090,
+   "payload": 3866,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.816,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8091,
+   "payload": 6282,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.522,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8100,
+   "payload": 145,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8110,
+   "payload": 3694,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 4,
+   "chars_after": 24,
+   "plain_score": -1.604,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8120,
+   "payload": 1239,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.604,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8130,
+   "payload": 1335,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.076,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8140,
+   "payload": 3054,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -0.418,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8150,
+   "payload": 35926,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.81,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8151,
+   "payload": 22078,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.952,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8152,
+   "payload": 16512,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.095,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8153,
+   "payload": 3416,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.563,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8160,
+   "payload": 174,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8200,
+   "payload": 34744,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.013,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8201,
+   "payload": 6943,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.86,
+   "xor2_score": 0.0
+  },
+  {
+   "scene": 8202,
+   "payload": 10489,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.456,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8203,
+   "payload": 429,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.634,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8204,
+   "payload": 2433,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.894,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8205,
+   "payload": 36088,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.904,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8206,
+   "payload": 5438,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.889,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8207,
+   "payload": 1796,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.993,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8220,
+   "payload": 1079,
+   "records_before": 12,
+   "chars_before": 74,
+   "records_after": 12,
+   "chars_after": 74,
+   "plain_score": -1.571,
+   "xor2_score": 0.189
+  },
+  {
+   "scene": 8230,
+   "payload": 3732,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.765,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8240,
+   "payload": 68090,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.736,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8241,
+   "payload": 51035,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.55,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8242,
+   "payload": 55967,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.976,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8243,
+   "payload": 26380,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.921,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8244,
+   "payload": 825,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.796,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8245,
+   "payload": 3984,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.565,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8246,
+   "payload": 800,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.762,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8250,
+   "payload": 2704,
+   "records_before": 1,
+   "chars_before": 17,
+   "records_after": 1,
+   "chars_after": 17,
+   "plain_score": -1.874,
+   "xor2_score": 2.176
+  },
+  {
+   "scene": 8260,
+   "payload": 3250,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.783,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8270,
+   "payload": 975,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.997,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8500,
+   "payload": 150,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8501,
+   "payload": 118,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8510,
+   "payload": 589,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.681,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8511,
+   "payload": 1331,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.875,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8512,
+   "payload": 160416,
+   "records_before": 2,
+   "chars_before": 16,
+   "records_after": 531,
+   "chars_after": 5826,
+   "plain_score": -1.45,
+   "xor2_score": 0.4
+  },
+  {
+   "scene": 8513,
+   "payload": 10584,
+   "records_before": 5,
+   "chars_before": 89,
+   "records_after": 5,
+   "chars_after": 89,
+   "plain_score": -1.708,
+   "xor2_score": 0.404
+  },
+  {
+   "scene": 8514,
+   "payload": 668,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.66,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8515,
+   "payload": 2035,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.735,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8516,
+   "payload": 8643,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.857,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8517,
+   "payload": 7546,
+   "records_before": 5,
+   "chars_before": 66,
+   "records_after": 5,
+   "chars_after": 66,
+   "plain_score": -1.606,
+   "xor2_score": 0.7
+  },
+  {
+   "scene": 8518,
+   "payload": 363,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.618,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8519,
+   "payload": 2803,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.834,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8520,
+   "payload": 18327,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.97,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8530,
+   "payload": 7643,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.819,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8540,
+   "payload": 16090,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.087,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8550,
+   "payload": 7050,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.827,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8560,
+   "payload": 25918,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.802,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8570,
+   "payload": 4382,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.744,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8580,
+   "payload": 4337,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 3,
+   "chars_after": 12,
+   "plain_score": -1.691,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8590,
+   "payload": 317164,
+   "records_before": 48,
+   "chars_before": 503,
+   "records_after": 930,
+   "chars_after": 11191,
+   "plain_score": -0.195,
+   "xor2_score": 0.134
+  },
+  {
+   "scene": 8591,
+   "payload": 19002,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 2,
+   "chars_after": 9,
+   "plain_score": -1.732,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8600,
+   "payload": 16135,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 24,
+   "chars_after": 222,
+   "plain_score": -1.454,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8601,
+   "payload": 10069,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 1,
+   "chars_after": 8,
+   "plain_score": -1.933,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8610,
+   "payload": 147593,
+   "records_before": 143,
+   "chars_before": 1680,
+   "records_after": 379,
+   "chars_after": 5494,
+   "plain_score": -1.423,
+   "xor2_score": 0.212
+  },
+  {
+   "scene": 8611,
+   "payload": 4661,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.487,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8620,
+   "payload": 12246,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 3,
+   "chars_after": 21,
+   "plain_score": -1.762,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8621,
+   "payload": 2453,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.727,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8630,
+   "payload": 1459,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.97,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8640,
+   "payload": 11315,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 1,
+   "chars_after": 19,
+   "plain_score": -1.819,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8650,
+   "payload": 19802,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.583,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8651,
+   "payload": 10666,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.972,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8652,
+   "payload": 33487,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.647,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8653,
+   "payload": 2582,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.718,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8654,
+   "payload": 8873,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.796,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8655,
+   "payload": 7850,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.8,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8656,
+   "payload": 2868,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.941,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8657,
+   "payload": 1373,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.259,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8660,
+   "payload": 5968,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.858,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8670,
+   "payload": 7046,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.278,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8671,
+   "payload": 2440,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 1,
+   "chars_after": 5,
+   "plain_score": -1.478,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8672,
+   "payload": 1724,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.541,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8673,
+   "payload": 4912,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.904,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8680,
+   "payload": 3319,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.453,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8690,
+   "payload": 726,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.794,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8691,
+   "payload": 22847,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.769,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8692,
+   "payload": 8278,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.62,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8693,
+   "payload": 190803,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.83,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8694,
+   "payload": 46346,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.02,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8695,
+   "payload": 125629,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.797,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8700,
+   "payload": 13693,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.08,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8710,
+   "payload": 16589,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.859,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8720,
+   "payload": 6341,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.699,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8721,
+   "payload": 12667,
+   "records_before": 2,
+   "chars_before": 30,
+   "records_after": 9,
+   "chars_after": 77,
+   "plain_score": -2.526,
+   "xor2_score": 1.312
+  },
+  {
+   "scene": 8722,
+   "payload": 4446,
+   "records_before": 8,
+   "chars_before": 103,
+   "records_after": 8,
+   "chars_after": 103,
+   "plain_score": -1.491,
+   "xor2_score": 0.336
+  },
+  {
+   "scene": 8730,
+   "payload": 12101,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 6,
+   "chars_after": 26,
+   "plain_score": -1.784,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8731,
+   "payload": 42191,
+   "records_before": 12,
+   "chars_before": 221,
+   "records_after": 27,
+   "chars_after": 329,
+   "plain_score": -1.837,
+   "xor2_score": 1.839
+  },
+  {
+   "scene": 8732,
+   "payload": 1948,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.824,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8733,
+   "payload": 161029,
+   "records_before": 622,
+   "chars_before": 10968,
+   "records_after": 619,
+   "chars_after": 11054,
+   "plain_score": 1.489,
+   "xor2_score": 1.558
+  },
+  {
+   "scene": 8734,
+   "payload": 17491,
+   "records_before": 55,
+   "chars_before": 935,
+   "records_after": 60,
+   "chars_after": 1041,
+   "plain_score": -1.853,
+   "xor2_score": 1.648
+  },
+  {
+   "scene": 8735,
+   "payload": 55566,
+   "records_before": 208,
+   "chars_before": 4520,
+   "records_after": 217,
+   "chars_after": 4570,
+   "plain_score": -1.671,
+   "xor2_score": 1.751
+  },
+  {
+   "scene": 8736,
+   "payload": 2397,
+   "records_before": 9,
+   "chars_before": 450,
+   "records_after": 9,
+   "chars_after": 450,
+   "plain_score": -2.281,
+   "xor2_score": 1.66
+  },
+  {
+   "scene": 8737,
+   "payload": 3945,
+   "records_before": 2,
+   "chars_before": 30,
+   "records_after": 4,
+   "chars_after": 48,
+   "plain_score": -1.658,
+   "xor2_score": 0.125
+  },
+  {
+   "scene": 8750,
+   "payload": 10147,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 30,
+   "chars_after": 300,
+   "plain_score": -1.758,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8751,
+   "payload": 6931,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 18,
+   "chars_after": 156,
+   "plain_score": -1.758,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8752,
+   "payload": 355,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.289,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8753,
+   "payload": 10247,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 43,
+   "chars_after": 610,
+   "plain_score": -1.758,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8754,
+   "payload": 1726,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.804,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8755,
+   "payload": 17959,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 57,
+   "chars_after": 549,
+   "plain_score": -1.758,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8756,
+   "payload": 1531,
+   "records_before": 2,
+   "chars_before": 28,
+   "records_after": 2,
+   "chars_after": 28,
+   "plain_score": -2.051,
+   "xor2_score": 0.188
+  },
+  {
+   "scene": 8757,
+   "payload": 2541,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.893,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8758,
+   "payload": 11039,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 39,
+   "chars_after": 468,
+   "plain_score": -1.758,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8760,
+   "payload": 991,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.135,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8761,
+   "payload": 1232,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 2,
+   "chars_after": 12,
+   "plain_score": -1.97,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8770,
+   "payload": 1148,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.724,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 8900,
+   "payload": 5973,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.633,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9000,
+   "payload": 5117,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.96,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9001,
+   "payload": 23714,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.87,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9002,
+   "payload": 4126,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.843,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9010,
+   "payload": 1745,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 1,
+   "chars_after": 66,
+   "plain_score": -1.45,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9011,
+   "payload": 13329,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.116,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9012,
+   "payload": 32830,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.618,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9013,
+   "payload": 23389,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.895,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9014,
+   "payload": 118,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9015,
+   "payload": 368,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.25,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9016,
+   "payload": 368,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.25,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9017,
+   "payload": 368,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.25,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9020,
+   "payload": 36729,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.652,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9021,
+   "payload": 10569,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -0.418,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9022,
+   "payload": 16409,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.058,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9023,
+   "payload": 53745,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.797,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9024,
+   "payload": 78480,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.917,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9030,
+   "payload": 7511,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.222,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9031,
+   "payload": 1753,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9032,
+   "payload": 545,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.861,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9033,
+   "payload": 8167,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.867,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9040,
+   "payload": 4122,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.742,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9050,
+   "payload": 11333,
+   "records_before": 3,
+   "chars_before": 33,
+   "records_after": 3,
+   "chars_after": 33,
+   "plain_score": -1.844,
+   "xor2_score": 0.0
+  },
+  {
+   "scene": 9051,
+   "payload": 7037,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.017,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9052,
+   "payload": 4996,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.28,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9053,
+   "payload": 7042,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.816,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9054,
+   "payload": 2583,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.014,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9055,
+   "payload": 545,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.884,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9056,
+   "payload": 21448,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.563,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9057,
+   "payload": 10610,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9058,
+   "payload": 14100,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.85,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9059,
+   "payload": 1114,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.887,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9070,
+   "payload": 15708,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.738,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9071,
+   "payload": 155638,
+   "records_before": 118,
+   "chars_before": 1811,
+   "records_after": 118,
+   "chars_after": 1811,
+   "plain_score": -1.902,
+   "xor2_score": 1.444
+  },
+  {
+   "scene": 9072,
+   "payload": 17632,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.043,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9073,
+   "payload": 6574,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.681,
+   "xor2_score": 0.0
+  },
+  {
+   "scene": 9100,
+   "payload": 8910,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.715,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9101,
+   "payload": 5974,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.905,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9102,
+   "payload": 58070,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.949,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9103,
+   "payload": 4352,
+   "records_before": 1,
+   "chars_before": 8,
+   "records_after": 1,
+   "chars_after": 8,
+   "plain_score": -1.44,
+   "xor2_score": 0.4
+  },
+  {
+   "scene": 9104,
+   "payload": 11617,
+   "records_before": 2,
+   "chars_before": 20,
+   "records_after": 2,
+   "chars_after": 20,
+   "plain_score": -2.571,
+   "xor2_score": 0.167
+  },
+  {
+   "scene": 9105,
+   "payload": 23470,
+   "records_before": 1,
+   "chars_before": 9,
+   "records_after": 1,
+   "chars_after": 9,
+   "plain_score": -1.828,
+   "xor2_score": 0.364
+  },
+  {
+   "scene": 9106,
+   "payload": 557,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.857,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9107,
+   "payload": 124,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9108,
+   "payload": 37257,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.895,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9109,
+   "payload": 2037,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.883,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9110,
+   "payload": 10394,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 4,
+   "chars_after": 44,
+   "plain_score": -1.694,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9111,
+   "payload": 17192,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.494,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9112,
+   "payload": 3364,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.764,
+   "xor2_score": 0.0
+  },
+  {
+   "scene": 9113,
+   "payload": 1885,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 1,
+   "chars_after": 11,
+   "plain_score": -1.717,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9120,
+   "payload": 2996,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.938,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9121,
+   "payload": 2630,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.935,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9122,
+   "payload": 5987,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.22,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9123,
+   "payload": 4031,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.22,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9124,
+   "payload": 4201,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.938,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9125,
+   "payload": 10768,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.22,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9126,
+   "payload": 14189,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.943,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9127,
+   "payload": 7762,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.22,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9128,
+   "payload": 9927,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.875,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9130,
+   "payload": 3070,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.093,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9131,
+   "payload": 3541,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.046,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9132,
+   "payload": 7698,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.084,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9133,
+   "payload": 4776,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.066,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9134,
+   "payload": 7570,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.061,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9135,
+   "payload": 8465,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.01,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9136,
+   "payload": 11104,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.953,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9137,
+   "payload": 9637,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.042,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9200,
+   "payload": 13794,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.8,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9201,
+   "payload": 3421,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.953,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9202,
+   "payload": 7676,
+   "records_before": 1,
+   "chars_before": 11,
+   "records_after": 1,
+   "chars_after": 11,
+   "plain_score": -1.749,
+   "xor2_score": 0.364
+  },
+  {
+   "scene": 9203,
+   "payload": 18565,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.574,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9204,
+   "payload": 7854,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.812,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9205,
+   "payload": 3898,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.968,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9206,
+   "payload": 97078,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.619,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9210,
+   "payload": 4508,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.978,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9211,
+   "payload": 18830,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.965,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9220,
+   "payload": 7996,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.826,
+   "xor2_score": 0.0
+  },
+  {
+   "scene": 9230,
+   "payload": 27343,
+   "records_before": 2,
+   "chars_before": 18,
+   "records_after": 2,
+   "chars_after": 18,
+   "plain_score": -1.508,
+   "xor2_score": 0.636
+  },
+  {
+   "scene": 9240,
+   "payload": 26884,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.727,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9241,
+   "payload": 3743,
+   "records_before": 1,
+   "chars_before": 9,
+   "records_after": 1,
+   "chars_after": 9,
+   "plain_score": -1.562,
+   "xor2_score": 0.636
+  },
+  {
+   "scene": 9242,
+   "payload": 29825,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.029,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9250,
+   "payload": 37857,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.837,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9260,
+   "payload": 21528,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.134,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9270,
+   "payload": 8058,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.385,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9280,
+   "payload": 4169,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.766,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9501,
+   "payload": 2176,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.018,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9502,
+   "payload": 3515,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1000000000.0,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9503,
+   "payload": 13147,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.857,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9504,
+   "payload": 1937,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -2.282,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9505,
+   "payload": 12966,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.986,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9506,
+   "payload": 22128,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.751,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9510,
+   "payload": 8089,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 3,
+   "chars_after": 54,
+   "plain_score": -2.111,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9515,
+   "payload": 31420,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.629,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9516,
+   "payload": 12113,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.783,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9517,
+   "payload": 8943,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 2,
+   "chars_after": 11,
+   "plain_score": -1.3,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9600,
+   "payload": 79404,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 1,
+   "chars_after": 19,
+   "plain_score": -1.793,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9602,
+   "payload": 33044,
+   "records_before": 0,
+   "chars_before": 0,
+   "records_after": 0,
+   "chars_after": 0,
+   "plain_score": -1.623,
+   "xor2_score": -1000000000.0
+  },
+  {
+   "scene": 9700,
+   "payload": 1806,
+   "records_before": 2,
+   "chars_before": 36,
+   "records_after": 2,
+   "chars_after": 36,
+   "plain_score": -0.99,
+   "xor2_score": 2.389
+  }
+ ]
+}

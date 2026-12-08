@@ -1,0 +1,4250 @@
+{
+ "slug": "struct_demonbane",
+ "root": "058-Demonbane",
+ "engine": "N2System (Nitro+)",
+ "source": "F:\\Galgame\\_extract\\058-Demonbane\\nss.npa (581 .nss, GBK, no compression)",
+ "method": "解析每个 .nss 的 `$GameName` 判定链（if/else if/else），以 ($ヒロイン) 为状态做可达性遍历；`$ヒロイン` 由 d0706al/le/ru 三幕写入，而 d0705 按好感计数选这三幕之一，因此先算 h=0 / h=1 / h=2 / h=3 四组可达集合，再按集合归类。",
+ "route_rule": {
+  "decision_scene": "d0705",
+  "code": "if($アル==2){d0706al} else if($アル==3){d0706al} else if($ライカ==3){d0706le} else {d0706ru}",
+  "reading": "アル好感≥2 → アル线；否则 ライカ好感==3 → レイカ线；否则（默认）→ 瑠璃线",
+  "affection_counters": {
+   "$アル": [
+    "d0105_21",
+    "d0204_21",
+    "d0311_01"
+   ],
+   "$ライカ": [
+    "d0206_11",
+    "d0301_21",
+    "d0407_21"
+   ],
+   "$瑠璃": "脚本里没有任何赋值点，瑠璃线是 else 分支的默认线"
+  },
+  "route_lock": {
+   "d0706al": 1,
+   "d0706le": 2,
+   "d0706ru": 3
+  },
+  "rejoin_checks": [
+   "d0714",
+   "d0723",
+   "d0903al_01",
+   "d1502al_51",
+   "d1513ru_01"
+  ]
+ },
+ "counts": {
+  "scripts": 581,
+  "scripts_reachable": 552,
+  "book_scenes": 520,
+  "by_class": {
+   "common": 140,
+   "al": 105,
+   "le": 117,
+   "ru": 123,
+   "al+le": 8,
+   "al+ru": 26,
+   "extra": 1
+  },
+  "by_part": {
+   "trunk": 140,
+   "al": 110,
+   "le": 123,
+   "ru": 146,
+   "extra": 1
+  },
+  "chars_by_part": {
+   "trunk": 283110,
+   "al": 280920,
+   "le": 317238,
+   "ru": 297646,
+   "extra": 86
+  },
+  "hosted_shared": {
+   "trunk": {},
+   "al": {
+    "al+le": 2,
+    "al+ru": 3
+   },
+   "le": {
+    "al+le": 6
+   },
+   "ru": {
+    "al+ru": 23
+   },
+   "extra": {}
+  },
+  "sections": {
+   "part": 5,
+   "chapter_banner": 25,
+   "chapter_banner_reconstructed": 1,
+   "divergence": 24,
+   "crossing_pointer": 23,
+   "intro": 6
+  }
+ },
+ "chapters": {
+  "d01": {
+   "trunk": {
+    "scenes": 17,
+    "records": 1974,
+    "chars": 39333
+   }
+  },
+  "d02": {
+   "trunk": {
+    "scenes": 15,
+    "records": 1546,
+    "chars": 31075
+   }
+  },
+  "d03": {
+   "trunk": {
+    "scenes": 29,
+    "records": 2359,
+    "chars": 45272
+   }
+  },
+  "d04": {
+   "trunk": {
+    "scenes": 22,
+    "records": 2572,
+    "chars": 44623
+   }
+  },
+  "d05": {
+   "trunk": {
+    "scenes": 11,
+    "records": 1180,
+    "chars": 23597
+   }
+  },
+  "d06": {
+   "trunk": {
+    "scenes": 15,
+    "records": 1584,
+    "chars": 29980
+   }
+  },
+  "d07": {
+   "trunk": {
+    "scenes": 27,
+    "records": 3408,
+    "chars": 62046
+   },
+   "al": {
+    "scenes": 6,
+    "records": 1117,
+    "chars": 20087
+   },
+   "le": {
+    "scenes": 4,
+    "records": 1118,
+    "chars": 19246
+   },
+   "ru": {
+    "scenes": 9,
+    "records": 1406,
+    "chars": 26501
+   }
+  },
+  "d08": {
+   "al": {
+    "scenes": 12,
+    "records": 2744,
+    "chars": 47445
+   },
+   "le": {
+    "scenes": 22,
+    "records": 2673,
+    "chars": 44180
+   },
+   "ru": {
+    "scenes": 19,
+    "records": 1701,
+    "chars": 30823
+   }
+  },
+  "d09": {
+   "al": {
+    "scenes": 11,
+    "records": 1426,
+    "chars": 24689
+   },
+   "le": {
+    "scenes": 9,
+    "records": 1295,
+    "chars": 22259
+   },
+   "ru": {
+    "scenes": 12,
+    "records": 1931,
+    "chars": 32574
+   },
+   "trunk": {
+    "scenes": 4,
+    "records": 415,
+    "chars": 7184
+   }
+  },
+  "d10": {
+   "al": {
+    "scenes": 5,
+    "records": 573,
+    "chars": 9603
+   },
+   "le": {
+    "scenes": 7,
+    "records": 675,
+    "chars": 12353
+   },
+   "ru": {
+    "scenes": 6,
+    "records": 685,
+    "chars": 12422
+   }
+  },
+  "d11": {
+   "al": {
+    "scenes": 7,
+    "records": 956,
+    "chars": 19021
+   },
+   "le": {
+    "scenes": 15,
+    "records": 2828,
+    "chars": 49769
+   },
+   "ru": {
+    "scenes": 12,
+    "records": 1422,
+    "chars": 26329
+   }
+  },
+  "d12": {
+   "al": {
+    "scenes": 9,
+    "records": 1071,
+    "chars": 18547
+   },
+   "le": {
+    "scenes": 16,
+    "records": 2260,
+    "chars": 38550
+   },
+   "ru": {
+    "scenes": 12,
+    "records": 1300,
+    "chars": 22404
+   }
+  },
+  "d13": {
+   "al": {
+    "scenes": 11,
+    "records": 1983,
+    "chars": 33850
+   },
+   "le": {
+    "scenes": 11,
+    "records": 1545,
+    "chars": 30893
+   },
+   "ru": {
+    "scenes": 14,
+    "records": 2457,
+    "chars": 41764
+   }
+  },
+  "d14": {
+   "al": {
+    "scenes": 11,
+    "records": 1299,
+    "chars": 25345
+   },
+   "le": {
+    "scenes": 18,
+    "records": 2148,
+    "chars": 44771
+   },
+   "ru": {
+    "scenes": 15,
+    "records": 2050,
+    "chars": 39048
+   }
+  },
+  "d15": {
+   "al": {
+    "scenes": 34,
+    "records": 3922,
+    "chars": 67000
+   },
+   "le": {
+    "scenes": 20,
+    "records": 3044,
+    "chars": 51346
+   },
+   "ru": {
+    "scenes": 40,
+    "records": 3044,
+    "chars": 49942
+   }
+  },
+  "ep": {
+   "al": {
+    "scenes": 4,
+    "records": 996,
+    "chars": 15333
+   },
+   "le": {
+    "scenes": 1,
+    "records": 269,
+    "chars": 3871
+   },
+   "ru": {
+    "scenes": 7,
+    "records": 977,
+    "chars": 15839
+   }
+  },
+  "other": {
+   "extra": {
+    "scenes": 1,
+    "records": 2,
+    "chars": 86
+   }
+  }
+ },
+ "menus": [
+  {
+   "scene": "d0010",
+   "options": [
+    "从序章开始",
+    "跳过序章"
+   ],
+   "targets": {
+    "1": "d0100_01",
+    "2": "d0101"
+   }
+  },
+  {
+   "scene": "d0105_10",
+   "options": [
+    "趴下来",
+    "庇护少女"
+   ],
+   "targets": {
+    "1": "d0105_31",
+    "2": "d0105_21"
+   }
+  },
+  {
+   "scene": "d0204_10",
+   "options": [
+    "抱起艾尔逃走",
+    "丢下艾尔逃走"
+   ],
+   "targets": {
+    "1": "d0204_21",
+    "2": "d0204_31"
+   }
+  },
+  {
+   "scene": "d0205_10",
+   "options": [
+    "挡在少年面前",
+    "赶到莱卡身边"
+   ],
+   "targets": {
+    "1": "d0206_01",
+    "2": "d0206_11"
+   }
+  },
+  {
+   "scene": "d0301_10",
+   "options": [
+    "将莱卡背到寝室",
+    "扶起莱卡"
+   ],
+   "targets": {
+    "1": "d0301_21",
+    "2": "d0301_31"
+   }
+  },
+  {
+   "scene": "d0308_10",
+   "options": [
+    "我必须战斗。",
+    "梅塔特隆或许是正确的。"
+   ],
+   "targets": {
+    "1": "d0308_21",
+    "2": "d0308_31"
+   }
+  },
+  {
+   "scene": "d0310_10",
+   "options": [
+    "忍不住射精",
+    "忍耐"
+   ],
+   "targets": {
+    "1": "d0312_01",
+    "2": "d0311_01"
+   }
+  },
+  {
+   "scene": "d0403_10",
+   "options": [
+    "叱责小鬼们",
+    "不叱责"
+   ],
+   "targets": {
+    "1": "d0403_21",
+    "2": "d0403_31"
+   }
+  },
+  {
+   "scene": "d0405_10",
+   "options": [
+    "向艾莉森搭话",
+    "还是算了吧"
+   ],
+   "targets": {
+    "1": "d0405_21",
+    "2": "d0405_31"
+   }
+  },
+  {
+   "scene": "d0407_10",
+   "options": [
+    "叱责二人",
+    "不叱责"
+   ],
+   "targets": {
+    "1": "d0407_21",
+    "2": "d0407_31"
+   }
+  },
+  {
+   "scene": "d0710ru_10",
+   "options": [
+    "寻找",
+    "等待"
+   ],
+   "targets": {
+    "1": "d0711ru_01",
+    "2": "d0710ru_21"
+   }
+  },
+  {
+   "scene": "d0710ru_30",
+   "options": [
+    "寻找",
+    "等待"
+   ],
+   "targets": {
+    "1": "d0711ru_01",
+    "2": "d0710ru_41"
+   }
+  },
+  {
+   "scene": "d0710ru_50",
+   "options": [
+    "寻找",
+    "等待"
+   ],
+   "targets": {
+    "1": "d0711ru_01",
+    "2": "d0711ru_bad_01"
+   }
+  },
+  {
+   "scene": "d0711al_10",
+   "options": [
+    "射精",
+    "还没有享受够"
+   ],
+   "targets": {
+    "1": "d0711al_21",
+    "2": "d0711al_31"
+   }
+  },
+  {
+   "scene": "d0713_10",
+   "options": [
+    "以亚特兰蒂斯飞踢一口气收拾掉",
+    "以阿特拉克·纳克亚封住其行动"
+   ],
+   "targets": {
+    "1": "d0713_21",
+    "2": "d0713_31"
+   }
+  },
+  {
+   "scene": "d0805ru_10",
+   "options": [
+    "恐怖电影",
+    "动作电影",
+    "恋爱电影"
+   ],
+   "targets": {
+    "1": "d0805ru_21",
+    "2": "d0805ru_31",
+    "3": "d0805ru_41"
+   }
+  },
+  {
+   "scene": "d1106le_10",
+   "options": [
+    "夹着射到胸部上",
+    "射到脸上"
+   ],
+   "targets": {
+    "1": "d1106le_21",
+    "2": "d1106le_31"
+   }
+  },
+  {
+   "scene": "d1505al_10",
+   "options": [
+    "抱艾尔",
+    "不抱"
+   ],
+   "targets": {
+    "1": "d1506_01",
+    "2": "d1507ru_11"
+   }
+  },
+  {
+   "scene": "d1505ru_10",
+   "options": [
+    "两人的嘴唇重叠",
+    "她说「请抱我」"
+   ],
+   "targets": {
+    "1": "d1505ru_21",
+    "2": "d1505ru_31"
+   }
+  },
+  {
+   "scene": "d1506ru_10",
+   "options": [
+    "在口中射精",
+    "慌忙拔出来"
+   ],
+   "targets": {
+    "1": "d1506ru_21",
+    "2": "d1506ru_31"
+   }
+  },
+  {
+   "scene": "d1514al_10",
+   "options": [
+    "攻击闪耀之偏方三八面体。",
+    "不攻击。"
+   ],
+   "targets": {
+    "1": "d1515",
+    "2": "d1515"
+   }
+  },
+  {
+   "scene": "d1518al_10",
+   "options": [
+    "唯有此事不可原谅。",
+    "即便如此也想与你在一起。"
+   ],
+   "targets": {
+    "1": "d1519al_01",
+    "2": "d1519al_11"
+   }
+  },
+  {
+   "scene": "ep_nya01_10",
+   "options": [
+    "甚至连绝望都会腐朽至尽",
+    "我依赖着这恶梦而生"
+   ],
+   "targets": {
+    "1": "ep_nya01_11",
+    "2": "ep_nya01_02"
+   }
+  },
+  {
+   "scene": "ep_ruri01_10",
+   "options": [
+    "向九郎传达那话语",
+    "不……还不能放弃！"
+   ],
+   "targets": {
+    "1": "ep_ruri01_21",
+    "2": "ep_ruri02a"
+   }
+  }
+ ],
+ "scenes": [
+  {
+   "key": "d0100_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 204,
+   "chars": 3260
+  },
+  {
+   "key": "d0101",
+   "class": "common",
+   "part": "trunk",
+   "records": 141,
+   "chars": 3129
+  },
+  {
+   "key": "d0102",
+   "class": "common",
+   "part": "trunk",
+   "records": 49,
+   "chars": 1221
+  },
+  {
+   "key": "d0103",
+   "class": "common",
+   "part": "trunk",
+   "records": 157,
+   "chars": 3490
+  },
+  {
+   "key": "d0104",
+   "class": "common",
+   "part": "trunk",
+   "records": 95,
+   "chars": 2118
+  },
+  {
+   "key": "d0105_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 77,
+   "chars": 1309
+  },
+  {
+   "key": "d0105_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 11,
+   "chars": 213
+  },
+  {
+   "key": "d0105_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 15,
+   "chars": 306
+  },
+  {
+   "key": "d0105_41",
+   "class": "common",
+   "part": "trunk",
+   "records": 56,
+   "chars": 1222
+  },
+  {
+   "key": "d0106",
+   "class": "common",
+   "part": "trunk",
+   "records": 149,
+   "chars": 3051
+  },
+  {
+   "key": "d0107",
+   "class": "common",
+   "part": "trunk",
+   "records": 58,
+   "chars": 1264
+  },
+  {
+   "key": "d0108",
+   "class": "common",
+   "part": "trunk",
+   "records": 202,
+   "chars": 4072
+  },
+  {
+   "key": "d0109",
+   "class": "common",
+   "part": "trunk",
+   "records": 103,
+   "chars": 1838
+  },
+  {
+   "key": "d0110",
+   "class": "common",
+   "part": "trunk",
+   "records": 251,
+   "chars": 4569
+  },
+  {
+   "key": "d0111",
+   "class": "common",
+   "part": "trunk",
+   "records": 85,
+   "chars": 1686
+  },
+  {
+   "key": "d0112",
+   "class": "common",
+   "part": "trunk",
+   "records": 96,
+   "chars": 1990
+  },
+  {
+   "key": "d0113",
+   "class": "common",
+   "part": "trunk",
+   "records": 225,
+   "chars": 4595
+  },
+  {
+   "key": "d0201",
+   "class": "common",
+   "part": "trunk",
+   "records": 146,
+   "chars": 3199
+  },
+  {
+   "key": "d0202",
+   "class": "common",
+   "part": "trunk",
+   "records": 100,
+   "chars": 2420
+  },
+  {
+   "key": "d0203",
+   "class": "common",
+   "part": "trunk",
+   "records": 108,
+   "chars": 2234
+  },
+  {
+   "key": "d0204_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 159,
+   "chars": 3087
+  },
+  {
+   "key": "d0204_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 30,
+   "chars": 587
+  },
+  {
+   "key": "d0204_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 178,
+   "chars": 3118
+  },
+  {
+   "key": "d0205_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 61,
+   "chars": 1429
+  },
+  {
+   "key": "d0205_02",
+   "class": "common",
+   "part": "trunk",
+   "records": 52,
+   "chars": 1350
+  },
+  {
+   "key": "d0205_03",
+   "class": "common",
+   "part": "trunk",
+   "records": 54,
+   "chars": 1051
+  },
+  {
+   "key": "d0206_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 58,
+   "chars": 916
+  },
+  {
+   "key": "d0206_11",
+   "class": "common",
+   "part": "trunk",
+   "records": 65,
+   "chars": 1032
+  },
+  {
+   "key": "d0206_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 93,
+   "chars": 1803
+  },
+  {
+   "key": "d0207",
+   "class": "common",
+   "part": "trunk",
+   "records": 230,
+   "chars": 4469
+  },
+  {
+   "key": "d0208",
+   "class": "common",
+   "part": "trunk",
+   "records": 131,
+   "chars": 2813
+  },
+  {
+   "key": "d0209",
+   "class": "common",
+   "part": "trunk",
+   "records": 81,
+   "chars": 1567
+  },
+  {
+   "key": "d0301_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 16,
+   "chars": 244
+  },
+  {
+   "key": "d0301_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 90,
+   "chars": 1551
+  },
+  {
+   "key": "d0301_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 51,
+   "chars": 828
+  },
+  {
+   "key": "d0301_41",
+   "class": "common",
+   "part": "trunk",
+   "records": 114,
+   "chars": 2345
+  },
+  {
+   "key": "d0302",
+   "class": "common",
+   "part": "trunk",
+   "records": 102,
+   "chars": 2206
+  },
+  {
+   "key": "d0303",
+   "class": "common",
+   "part": "trunk",
+   "records": 112,
+   "chars": 2293
+  },
+  {
+   "key": "d0304",
+   "class": "common",
+   "part": "trunk",
+   "records": 151,
+   "chars": 2703
+  },
+  {
+   "key": "d0305",
+   "class": "common",
+   "part": "trunk",
+   "records": 49,
+   "chars": 830
+  },
+  {
+   "key": "d0306",
+   "class": "common",
+   "part": "trunk",
+   "records": 71,
+   "chars": 1342
+  },
+  {
+   "key": "d0307",
+   "class": "common",
+   "part": "trunk",
+   "records": 61,
+   "chars": 1185
+  },
+  {
+   "key": "d0308_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 159,
+   "chars": 2832
+  },
+  {
+   "key": "d0308_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 30,
+   "chars": 554
+  },
+  {
+   "key": "d0308_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 38,
+   "chars": 687
+  },
+  {
+   "key": "d0309",
+   "class": "common",
+   "part": "trunk",
+   "records": 167,
+   "chars": 3265
+  },
+  {
+   "key": "d0310_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 93,
+   "chars": 1668
+  },
+  {
+   "key": "d0310_02",
+   "class": "common",
+   "part": "trunk",
+   "records": 41,
+   "chars": 841
+  },
+  {
+   "key": "d0311_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 34,
+   "chars": 693
+  },
+  {
+   "key": "d0311_02",
+   "class": "common",
+   "part": "trunk",
+   "records": 47,
+   "chars": 967
+  },
+  {
+   "key": "d0312_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 24,
+   "chars": 513
+  },
+  {
+   "key": "d0312_02",
+   "class": "common",
+   "part": "trunk",
+   "records": 52,
+   "chars": 1041
+  },
+  {
+   "key": "d0312_11",
+   "class": "common",
+   "part": "trunk",
+   "records": 82,
+   "chars": 1511
+  },
+  {
+   "key": "d0312_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 187,
+   "chars": 3446
+  },
+  {
+   "key": "d0312_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 9,
+   "chars": 230
+  },
+  {
+   "key": "d0313",
+   "class": "common",
+   "part": "trunk",
+   "records": 68,
+   "chars": 1221
+  },
+  {
+   "key": "d0314",
+   "class": "common",
+   "part": "trunk",
+   "records": 74,
+   "chars": 1639
+  },
+  {
+   "key": "d0315",
+   "class": "common",
+   "part": "trunk",
+   "records": 143,
+   "chars": 2779
+  },
+  {
+   "key": "d0316",
+   "class": "common",
+   "part": "trunk",
+   "records": 82,
+   "chars": 1509
+  },
+  {
+   "key": "d0317",
+   "class": "common",
+   "part": "trunk",
+   "records": 141,
+   "chars": 3091
+  },
+  {
+   "key": "d0318",
+   "class": "common",
+   "part": "trunk",
+   "records": 71,
+   "chars": 1258
+  },
+  {
+   "key": "d0401",
+   "class": "common",
+   "part": "trunk",
+   "records": 339,
+   "chars": 5796
+  },
+  {
+   "key": "d0402",
+   "class": "common",
+   "part": "trunk",
+   "records": 218,
+   "chars": 4387
+  },
+  {
+   "key": "d0403_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 159,
+   "chars": 2738
+  },
+  {
+   "key": "d0403_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 14,
+   "chars": 166
+  },
+  {
+   "key": "d0403_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 4,
+   "chars": 71
+  },
+  {
+   "key": "d0403_41",
+   "class": "common",
+   "part": "trunk",
+   "records": 63,
+   "chars": 1095
+  },
+  {
+   "key": "d0404",
+   "class": "common",
+   "part": "trunk",
+   "records": 98,
+   "chars": 1593
+  },
+  {
+   "key": "d0405_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 40,
+   "chars": 675
+  },
+  {
+   "key": "d0405_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 48,
+   "chars": 698
+  },
+  {
+   "key": "d0405_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 12,
+   "chars": 214
+  },
+  {
+   "key": "d0406",
+   "class": "common",
+   "part": "trunk",
+   "records": 99,
+   "chars": 1484
+  },
+  {
+   "key": "d0407_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 220,
+   "chars": 3752
+  },
+  {
+   "key": "d0407_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 67,
+   "chars": 1093
+  },
+  {
+   "key": "d0407_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 57,
+   "chars": 888
+  },
+  {
+   "key": "d0408",
+   "class": "common",
+   "part": "trunk",
+   "records": 69,
+   "chars": 1408
+  },
+  {
+   "key": "d0409",
+   "class": "common",
+   "part": "trunk",
+   "records": 240,
+   "chars": 4321
+  },
+  {
+   "key": "d0410",
+   "class": "common",
+   "part": "trunk",
+   "records": 106,
+   "chars": 2073
+  },
+  {
+   "key": "d0411",
+   "class": "common",
+   "part": "trunk",
+   "records": 113,
+   "chars": 2333
+  },
+  {
+   "key": "d0412",
+   "class": "common",
+   "part": "trunk",
+   "records": 160,
+   "chars": 2599
+  },
+  {
+   "key": "d0413",
+   "class": "common",
+   "part": "trunk",
+   "records": 139,
+   "chars": 2687
+  },
+  {
+   "key": "d0414",
+   "class": "common",
+   "part": "trunk",
+   "records": 211,
+   "chars": 3286
+  },
+  {
+   "key": "d0415",
+   "class": "common",
+   "part": "trunk",
+   "records": 96,
+   "chars": 1266
+  },
+  {
+   "key": "d0501",
+   "class": "common",
+   "part": "trunk",
+   "records": 362,
+   "chars": 6590
+  },
+  {
+   "key": "d0502",
+   "class": "common",
+   "part": "trunk",
+   "records": 65,
+   "chars": 1670
+  },
+  {
+   "key": "d0503",
+   "class": "common",
+   "part": "trunk",
+   "records": 27,
+   "chars": 749
+  },
+  {
+   "key": "d0504",
+   "class": "common",
+   "part": "trunk",
+   "records": 77,
+   "chars": 1468
+  },
+  {
+   "key": "d0505",
+   "class": "common",
+   "part": "trunk",
+   "records": 72,
+   "chars": 1289
+  },
+  {
+   "key": "d0506",
+   "class": "common",
+   "part": "trunk",
+   "records": 49,
+   "chars": 996
+  },
+  {
+   "key": "d0507",
+   "class": "common",
+   "part": "trunk",
+   "records": 179,
+   "chars": 3497
+  },
+  {
+   "key": "d0508",
+   "class": "common",
+   "part": "trunk",
+   "records": 65,
+   "chars": 1208
+  },
+  {
+   "key": "d0509",
+   "class": "common",
+   "part": "trunk",
+   "records": 98,
+   "chars": 2205
+  },
+  {
+   "key": "d0510",
+   "class": "common",
+   "part": "trunk",
+   "records": 143,
+   "chars": 3048
+  },
+  {
+   "key": "d0511",
+   "class": "common",
+   "part": "trunk",
+   "records": 43,
+   "chars": 877
+  },
+  {
+   "key": "d0601",
+   "class": "common",
+   "part": "trunk",
+   "records": 75,
+   "chars": 1261
+  },
+  {
+   "key": "d0602",
+   "class": "common",
+   "part": "trunk",
+   "records": 70,
+   "chars": 1257
+  },
+  {
+   "key": "d0603",
+   "class": "common",
+   "part": "trunk",
+   "records": 70,
+   "chars": 1561
+  },
+  {
+   "key": "d0604",
+   "class": "common",
+   "part": "trunk",
+   "records": 69,
+   "chars": 1282
+  },
+  {
+   "key": "d0605",
+   "class": "common",
+   "part": "trunk",
+   "records": 148,
+   "chars": 3395
+  },
+  {
+   "key": "d0606",
+   "class": "common",
+   "part": "trunk",
+   "records": 165,
+   "chars": 3203
+  },
+  {
+   "key": "d0607",
+   "class": "common",
+   "part": "trunk",
+   "records": 212,
+   "chars": 3914
+  },
+  {
+   "key": "d0608",
+   "class": "common",
+   "part": "trunk",
+   "records": 59,
+   "chars": 1175
+  },
+  {
+   "key": "d0609",
+   "class": "common",
+   "part": "trunk",
+   "records": 92,
+   "chars": 1802
+  },
+  {
+   "key": "d0610",
+   "class": "common",
+   "part": "trunk",
+   "records": 84,
+   "chars": 1448
+  },
+  {
+   "key": "d0611",
+   "class": "common",
+   "part": "trunk",
+   "records": 48,
+   "chars": 936
+  },
+  {
+   "key": "d0612",
+   "class": "common",
+   "part": "trunk",
+   "records": 115,
+   "chars": 1961
+  },
+  {
+   "key": "d0613",
+   "class": "common",
+   "part": "trunk",
+   "records": 193,
+   "chars": 3389
+  },
+  {
+   "key": "d0614",
+   "class": "common",
+   "part": "trunk",
+   "records": 26,
+   "chars": 568
+  },
+  {
+   "key": "d0615",
+   "class": "common",
+   "part": "trunk",
+   "records": 158,
+   "chars": 2828
+  },
+  {
+   "key": "d0701",
+   "class": "common",
+   "part": "trunk",
+   "records": 227,
+   "chars": 4470
+  },
+  {
+   "key": "d0702",
+   "class": "common",
+   "part": "trunk",
+   "records": 242,
+   "chars": 4273
+  },
+  {
+   "key": "d0703",
+   "class": "common",
+   "part": "trunk",
+   "records": 77,
+   "chars": 1430
+  },
+  {
+   "key": "d0704_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 223,
+   "chars": 4348
+  },
+  {
+   "key": "d0704_02",
+   "class": "common",
+   "part": "trunk",
+   "records": 199,
+   "chars": 3364
+  },
+  {
+   "key": "d0705",
+   "class": "common",
+   "part": "trunk",
+   "records": 86,
+   "chars": 1601
+  },
+  {
+   "key": "d0706al",
+   "class": "common",
+   "part": "trunk",
+   "records": 48,
+   "chars": 971
+  },
+  {
+   "key": "d0706le",
+   "class": "common",
+   "part": "trunk",
+   "records": 80,
+   "chars": 1132
+  },
+  {
+   "key": "d0706ru",
+   "class": "common",
+   "part": "trunk",
+   "records": 66,
+   "chars": 975
+  },
+  {
+   "key": "d0707",
+   "class": "common",
+   "part": "trunk",
+   "records": 49,
+   "chars": 934
+  },
+  {
+   "key": "d0708",
+   "class": "common",
+   "part": "trunk",
+   "records": 38,
+   "chars": 973
+  },
+  {
+   "key": "d0709",
+   "class": "common",
+   "part": "trunk",
+   "records": 167,
+   "chars": 2775
+  },
+  {
+   "key": "d0710al",
+   "class": "al",
+   "part": "al",
+   "records": 269,
+   "chars": 4566
+  },
+  {
+   "key": "d0710le",
+   "class": "le",
+   "part": "le",
+   "records": 225,
+   "chars": 3335
+  },
+  {
+   "key": "d0710ru_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 176,
+   "chars": 2833
+  },
+  {
+   "key": "d0710ru_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 4,
+   "chars": 63
+  },
+  {
+   "key": "d0710ru_41",
+   "class": "ru",
+   "part": "ru",
+   "records": 5,
+   "chars": 62
+  },
+  {
+   "key": "d0711al_01",
+   "class": "al",
+   "part": "al",
+   "records": 195,
+   "chars": 3565
+  },
+  {
+   "key": "d0711al_21",
+   "class": "al",
+   "part": "al",
+   "records": 34,
+   "chars": 566
+  },
+  {
+   "key": "d0711al_31",
+   "class": "al",
+   "part": "al",
+   "records": 65,
+   "chars": 1317
+  },
+  {
+   "key": "d0711le_01",
+   "class": "le",
+   "part": "le",
+   "records": 313,
+   "chars": 5889
+  },
+  {
+   "key": "d0711ru_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 243,
+   "chars": 5070
+  },
+  {
+   "key": "d0711ru_bad_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 59,
+   "chars": 1112
+  },
+  {
+   "key": "d0711ru_bad_02",
+   "class": "ru",
+   "part": "ru",
+   "records": 283,
+   "chars": 6103
+  },
+  {
+   "key": "d0711ru_bad_03",
+   "class": "ru",
+   "part": "ru",
+   "records": 69,
+   "chars": 1117
+  },
+  {
+   "key": "d0712al",
+   "class": "al",
+   "part": "al",
+   "records": 396,
+   "chars": 7230
+  },
+  {
+   "key": "d0712le",
+   "class": "le",
+   "part": "le",
+   "records": 454,
+   "chars": 8063
+  },
+  {
+   "key": "d0712ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 469,
+   "chars": 8418
+  },
+  {
+   "key": "d0713_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 95,
+   "chars": 1729
+  },
+  {
+   "key": "d0713_21",
+   "class": "common",
+   "part": "trunk",
+   "records": 37,
+   "chars": 586
+  },
+  {
+   "key": "d0713_31",
+   "class": "common",
+   "part": "trunk",
+   "records": 28,
+   "chars": 432
+  },
+  {
+   "key": "d0713_41",
+   "class": "common",
+   "part": "trunk",
+   "records": 38,
+   "chars": 588
+  },
+  {
+   "key": "d0714",
+   "class": "common",
+   "part": "trunk",
+   "records": 348,
+   "chars": 6725
+  },
+  {
+   "key": "d0715al",
+   "class": "al",
+   "part": "al",
+   "records": 158,
+   "chars": 2843
+  },
+  {
+   "key": "d0715le",
+   "class": "le",
+   "part": "le",
+   "records": 126,
+   "chars": 1959
+  },
+  {
+   "key": "d0715ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 98,
+   "chars": 1723
+  },
+  {
+   "key": "d0716",
+   "class": "common",
+   "part": "trunk",
+   "records": 113,
+   "chars": 1794
+  },
+  {
+   "key": "d0717",
+   "class": "common",
+   "part": "trunk",
+   "records": 110,
+   "chars": 1987
+  },
+  {
+   "key": "d0718",
+   "class": "common",
+   "part": "trunk",
+   "records": 42,
+   "chars": 802
+  },
+  {
+   "key": "d0719",
+   "class": "common",
+   "part": "trunk",
+   "records": 251,
+   "chars": 4344
+  },
+  {
+   "key": "d0720_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 112,
+   "chars": 2028
+  },
+  {
+   "key": "d0720_02",
+   "class": "common",
+   "part": "trunk",
+   "records": 96,
+   "chars": 1864
+  },
+  {
+   "key": "d0721_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 144,
+   "chars": 2532
+  },
+  {
+   "key": "d0722_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 300,
+   "chars": 6144
+  },
+  {
+   "key": "d0722_02",
+   "class": "common",
+   "part": "trunk",
+   "records": 36,
+   "chars": 548
+  },
+  {
+   "key": "d0723",
+   "class": "common",
+   "part": "trunk",
+   "records": 156,
+   "chars": 2697
+  },
+  {
+   "key": "d0801al",
+   "class": "al",
+   "part": "al",
+   "records": 228,
+   "chars": 4011
+  },
+  {
+   "key": "d0801le",
+   "class": "le",
+   "part": "le",
+   "records": 137,
+   "chars": 1870
+  },
+  {
+   "key": "d0801ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 261,
+   "chars": 4273
+  },
+  {
+   "key": "d0802al",
+   "class": "al",
+   "part": "al",
+   "records": 108,
+   "chars": 1777
+  },
+  {
+   "key": "d0802le",
+   "class": "le",
+   "part": "le",
+   "records": 74,
+   "chars": 1249
+  },
+  {
+   "key": "d0802ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 117,
+   "chars": 2395
+  },
+  {
+   "key": "d0803al",
+   "class": "al",
+   "part": "al",
+   "records": 182,
+   "chars": 3404
+  },
+  {
+   "key": "d0803le",
+   "class": "le",
+   "part": "le",
+   "records": 51,
+   "chars": 1069
+  },
+  {
+   "key": "d0803ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 86,
+   "chars": 1408
+  },
+  {
+   "key": "d0804al",
+   "class": "al",
+   "part": "al",
+   "records": 110,
+   "chars": 2068
+  },
+  {
+   "key": "d0804le",
+   "class": "le",
+   "part": "le",
+   "records": 104,
+   "chars": 1635
+  },
+  {
+   "key": "d0804ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 127,
+   "chars": 2337
+  },
+  {
+   "key": "d0805al",
+   "class": "al",
+   "part": "al",
+   "records": 49,
+   "chars": 1026
+  },
+  {
+   "key": "d0805le",
+   "class": "le",
+   "part": "le",
+   "records": 80,
+   "chars": 1700
+  },
+  {
+   "key": "d0805ru_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 35,
+   "chars": 864
+  },
+  {
+   "key": "d0805ru_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 6,
+   "chars": 199
+  },
+  {
+   "key": "d0805ru_31",
+   "class": "ru",
+   "part": "ru",
+   "records": 8,
+   "chars": 177
+  },
+  {
+   "key": "d0805ru_41",
+   "class": "ru",
+   "part": "ru",
+   "records": 9,
+   "chars": 187
+  },
+  {
+   "key": "d0806al",
+   "class": "al",
+   "part": "al",
+   "records": 273,
+   "chars": 4883
+  },
+  {
+   "key": "d0806le",
+   "class": "le",
+   "part": "le",
+   "records": 150,
+   "chars": 2810
+  },
+  {
+   "key": "d0806ru_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 24,
+   "chars": 368
+  },
+  {
+   "key": "d0806ru_11",
+   "class": "ru",
+   "part": "ru",
+   "records": 10,
+   "chars": 165
+  },
+  {
+   "key": "d0806ru_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 50,
+   "chars": 955
+  },
+  {
+   "key": "d0807al",
+   "class": "al",
+   "part": "al",
+   "records": 176,
+   "chars": 2814
+  },
+  {
+   "key": "d0807le",
+   "class": "le",
+   "part": "le",
+   "records": 137,
+   "chars": 2325
+  },
+  {
+   "key": "d0807ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 142,
+   "chars": 2652
+  },
+  {
+   "key": "d0808al",
+   "class": "al",
+   "part": "al",
+   "records": 257,
+   "chars": 4773
+  },
+  {
+   "key": "d0808le",
+   "class": "le",
+   "part": "le",
+   "records": 47,
+   "chars": 636
+  },
+  {
+   "key": "d0808ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 109,
+   "chars": 1980
+  },
+  {
+   "key": "d0809al",
+   "class": "al",
+   "part": "al",
+   "records": 665,
+   "chars": 10414
+  },
+  {
+   "key": "d0809le",
+   "class": "le",
+   "part": "le",
+   "records": 257,
+   "chars": 4170
+  },
+  {
+   "key": "d0809ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 104,
+   "chars": 1908
+  },
+  {
+   "key": "d0810al",
+   "class": "al",
+   "part": "al",
+   "records": 404,
+   "chars": 7232
+  },
+  {
+   "key": "d0810le",
+   "class": "le",
+   "part": "le",
+   "records": 50,
+   "chars": 879
+  },
+  {
+   "key": "d0810ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 95,
+   "chars": 1936
+  },
+  {
+   "key": "d0811al",
+   "class": "al",
+   "part": "al",
+   "records": 130,
+   "chars": 2327
+  },
+  {
+   "key": "d0811le",
+   "class": "le",
+   "part": "le",
+   "records": 76,
+   "chars": 1274
+  },
+  {
+   "key": "d0811ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 182,
+   "chars": 3337
+  },
+  {
+   "key": "d0812al",
+   "class": "al",
+   "part": "al",
+   "records": 162,
+   "chars": 2716
+  },
+  {
+   "key": "d0812le",
+   "class": "le",
+   "part": "le",
+   "records": 228,
+   "chars": 3920
+  },
+  {
+   "key": "d0812ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 105,
+   "chars": 1783
+  },
+  {
+   "key": "d0813le",
+   "class": "le",
+   "part": "le",
+   "records": 37,
+   "chars": 563
+  },
+  {
+   "key": "d0813ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 167,
+   "chars": 2657
+  },
+  {
+   "key": "d0814le",
+   "class": "le",
+   "part": "le",
+   "records": 87,
+   "chars": 1514
+  },
+  {
+   "key": "d0814ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 64,
+   "chars": 1242
+  },
+  {
+   "key": "d0815le",
+   "class": "le",
+   "part": "le",
+   "records": 48,
+   "chars": 1090
+  },
+  {
+   "key": "d0816le",
+   "class": "le",
+   "part": "le",
+   "records": 254,
+   "chars": 4319
+  },
+  {
+   "key": "d0817le",
+   "class": "le",
+   "part": "le",
+   "records": 100,
+   "chars": 1871
+  },
+  {
+   "key": "d0818le",
+   "class": "le",
+   "part": "le",
+   "records": 125,
+   "chars": 2017
+  },
+  {
+   "key": "d0819le",
+   "class": "le",
+   "part": "le",
+   "records": 156,
+   "chars": 2388
+  },
+  {
+   "key": "d0820le",
+   "class": "le",
+   "part": "le",
+   "records": 145,
+   "chars": 2032
+  },
+  {
+   "key": "d0821le",
+   "class": "le",
+   "part": "le",
+   "records": 232,
+   "chars": 2901
+  },
+  {
+   "key": "d0822le",
+   "class": "le",
+   "part": "le",
+   "records": 98,
+   "chars": 1948
+  },
+  {
+   "key": "d0901al",
+   "class": "al",
+   "part": "al",
+   "records": 76,
+   "chars": 1322
+  },
+  {
+   "key": "d0901le",
+   "class": "le",
+   "part": "le",
+   "records": 156,
+   "chars": 2368
+  },
+  {
+   "key": "d0901ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 216,
+   "chars": 3935
+  },
+  {
+   "key": "d0902al_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 72,
+   "chars": 1013
+  },
+  {
+   "key": "d0902al_02",
+   "class": "common",
+   "part": "trunk",
+   "records": 282,
+   "chars": 5125
+  },
+  {
+   "key": "d0902al_03",
+   "class": "common",
+   "part": "trunk",
+   "records": 15,
+   "chars": 276
+  },
+  {
+   "key": "d0902le",
+   "class": "le",
+   "part": "le",
+   "records": 89,
+   "chars": 1848
+  },
+  {
+   "key": "d0902ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 165,
+   "chars": 2865
+  },
+  {
+   "key": "d0903al_01",
+   "class": "common",
+   "part": "trunk",
+   "records": 46,
+   "chars": 770
+  },
+  {
+   "key": "d0903al_02",
+   "class": "al",
+   "part": "al",
+   "records": 176,
+   "chars": 3172
+  },
+  {
+   "key": "d0904al",
+   "class": "al",
+   "part": "al",
+   "records": 155,
+   "chars": 2860
+  },
+  {
+   "key": "d0904le",
+   "class": "le",
+   "part": "le",
+   "records": 178,
+   "chars": 2957
+  },
+  {
+   "key": "d0904ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 70,
+   "chars": 1018
+  },
+  {
+   "key": "d0905al",
+   "class": "al",
+   "part": "al",
+   "records": 72,
+   "chars": 1276
+  },
+  {
+   "key": "d0905le",
+   "class": "le",
+   "part": "le",
+   "records": 162,
+   "chars": 2967
+  },
+  {
+   "key": "d0905ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 186,
+   "chars": 3041
+  },
+  {
+   "key": "d0906al",
+   "class": "al",
+   "part": "al",
+   "records": 103,
+   "chars": 1905
+  },
+  {
+   "key": "d0906le",
+   "class": "le",
+   "part": "le",
+   "records": 71,
+   "chars": 1248
+  },
+  {
+   "key": "d0906ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 139,
+   "chars": 2298
+  },
+  {
+   "key": "d0907al",
+   "class": "al",
+   "part": "al",
+   "records": 261,
+   "chars": 4557
+  },
+  {
+   "key": "d0907le",
+   "class": "le",
+   "part": "le",
+   "records": 341,
+   "chars": 5903
+  },
+  {
+   "key": "d0907ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 95,
+   "chars": 1634
+  },
+  {
+   "key": "d0908al_01",
+   "class": "al+le",
+   "part": "al",
+   "records": 200,
+   "chars": 3320
+  },
+  {
+   "key": "d0908al_11",
+   "class": "al",
+   "part": "al",
+   "records": 1,
+   "chars": 17
+  },
+  {
+   "key": "d0908al_21",
+   "class": "le",
+   "part": "le",
+   "records": 1,
+   "chars": 14
+  },
+  {
+   "key": "d0908al_31",
+   "class": "al+le",
+   "part": "al",
+   "records": 3,
+   "chars": 24
+  },
+  {
+   "key": "d0908ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 101,
+   "chars": 1897
+  },
+  {
+   "key": "d0909al",
+   "class": "al",
+   "part": "al",
+   "records": 288,
+   "chars": 4756
+  },
+  {
+   "key": "d0909le",
+   "class": "le",
+   "part": "le",
+   "records": 209,
+   "chars": 3474
+  },
+  {
+   "key": "d0909ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 69,
+   "chars": 1260
+  },
+  {
+   "key": "d0910al",
+   "class": "al",
+   "part": "al",
+   "records": 91,
+   "chars": 1480
+  },
+  {
+   "key": "d0910le",
+   "class": "le",
+   "part": "le",
+   "records": 88,
+   "chars": 1480
+  },
+  {
+   "key": "d0910ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 350,
+   "chars": 6087
+  },
+  {
+   "key": "d0911ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 210,
+   "chars": 3173
+  },
+  {
+   "key": "d0912ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 212,
+   "chars": 3505
+  },
+  {
+   "key": "d0913ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 118,
+   "chars": 1861
+  },
+  {
+   "key": "d1001al",
+   "class": "al",
+   "part": "al",
+   "records": 62,
+   "chars": 1373
+  },
+  {
+   "key": "d1001le_01",
+   "class": "le",
+   "part": "le",
+   "records": 8,
+   "chars": 217
+  },
+  {
+   "key": "d1001le_02",
+   "class": "al+le",
+   "part": "le",
+   "records": 70,
+   "chars": 1493
+  },
+  {
+   "key": "d1001ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 75,
+   "chars": 1650
+  },
+  {
+   "key": "d1002le",
+   "class": "al+le",
+   "part": "le",
+   "records": 80,
+   "chars": 1423
+  },
+  {
+   "key": "d1002ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 81,
+   "chars": 1438
+  },
+  {
+   "key": "d1003al",
+   "class": "al",
+   "part": "al",
+   "records": 160,
+   "chars": 2755
+  },
+  {
+   "key": "d1003le",
+   "class": "le",
+   "part": "le",
+   "records": 222,
+   "chars": 3694
+  },
+  {
+   "key": "d1003ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 199,
+   "chars": 3248
+  },
+  {
+   "key": "d1004al",
+   "class": "al",
+   "part": "al",
+   "records": 78,
+   "chars": 1264
+  },
+  {
+   "key": "d1004le",
+   "class": "le",
+   "part": "le",
+   "records": 28,
+   "chars": 427
+  },
+  {
+   "key": "d1004ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 76,
+   "chars": 1412
+  },
+  {
+   "key": "d1005le",
+   "class": "le",
+   "part": "le",
+   "records": 161,
+   "chars": 3274
+  },
+  {
+   "key": "d1005ru",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 139,
+   "chars": 2806
+  },
+  {
+   "key": "d1006al",
+   "class": "al",
+   "part": "al",
+   "records": 75,
+   "chars": 1077
+  },
+  {
+   "key": "d1006le",
+   "class": "le",
+   "part": "le",
+   "records": 106,
+   "chars": 1825
+  },
+  {
+   "key": "d1006ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 115,
+   "chars": 1868
+  },
+  {
+   "key": "d1007al",
+   "class": "al",
+   "part": "al",
+   "records": 198,
+   "chars": 3134
+  },
+  {
+   "key": "d1101al",
+   "class": "al",
+   "part": "al",
+   "records": 172,
+   "chars": 3323
+  },
+  {
+   "key": "d1101le",
+   "class": "le",
+   "part": "le",
+   "records": 170,
+   "chars": 2558
+  },
+  {
+   "key": "d1101ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 136,
+   "chars": 2435
+  },
+  {
+   "key": "d1102al",
+   "class": "al",
+   "part": "al",
+   "records": 113,
+   "chars": 2107
+  },
+  {
+   "key": "d1102le",
+   "class": "le",
+   "part": "le",
+   "records": 58,
+   "chars": 1235
+  },
+  {
+   "key": "d1102ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 70,
+   "chars": 1173
+  },
+  {
+   "key": "d1103al",
+   "class": "al",
+   "part": "al",
+   "records": 116,
+   "chars": 2608
+  },
+  {
+   "key": "d1103le",
+   "class": "le",
+   "part": "le",
+   "records": 332,
+   "chars": 5468
+  },
+  {
+   "key": "d1103ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 59,
+   "chars": 1112
+  },
+  {
+   "key": "d1104al",
+   "class": "al",
+   "part": "al",
+   "records": 115,
+   "chars": 2483
+  },
+  {
+   "key": "d1104le",
+   "class": "le",
+   "part": "le",
+   "records": 268,
+   "chars": 4942
+  },
+  {
+   "key": "d1104ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 114,
+   "chars": 1946
+  },
+  {
+   "key": "d1105al",
+   "class": "al",
+   "part": "al",
+   "records": 118,
+   "chars": 2398
+  },
+  {
+   "key": "d1105le",
+   "class": "le",
+   "part": "le",
+   "records": 277,
+   "chars": 5027
+  },
+  {
+   "key": "d1105ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 90,
+   "chars": 1480
+  },
+  {
+   "key": "d1106al",
+   "class": "al",
+   "part": "al",
+   "records": 253,
+   "chars": 4850
+  },
+  {
+   "key": "d1106le_01",
+   "class": "le",
+   "part": "le",
+   "records": 279,
+   "chars": 4980
+  },
+  {
+   "key": "d1106le_21",
+   "class": "le",
+   "part": "le",
+   "records": 34,
+   "chars": 632
+  },
+  {
+   "key": "d1106le_31",
+   "class": "le",
+   "part": "le",
+   "records": 20,
+   "chars": 403
+  },
+  {
+   "key": "d1106ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 49,
+   "chars": 909
+  },
+  {
+   "key": "d1107al",
+   "class": "al",
+   "part": "al",
+   "records": 69,
+   "chars": 1252
+  },
+  {
+   "key": "d1107le_01",
+   "class": "le",
+   "part": "le",
+   "records": 583,
+   "chars": 9703
+  },
+  {
+   "key": "d1107le_02",
+   "class": "le",
+   "part": "le",
+   "records": 70,
+   "chars": 965
+  },
+  {
+   "key": "d1107ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 144,
+   "chars": 3134
+  },
+  {
+   "key": "d1108le",
+   "class": "le",
+   "part": "le",
+   "records": 183,
+   "chars": 3397
+  },
+  {
+   "key": "d1108ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 97,
+   "chars": 1934
+  },
+  {
+   "key": "d1109le",
+   "class": "le",
+   "part": "le",
+   "records": 119,
+   "chars": 2334
+  },
+  {
+   "key": "d1109ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 203,
+   "chars": 3682
+  },
+  {
+   "key": "d1110le",
+   "class": "le",
+   "part": "le",
+   "records": 104,
+   "chars": 1777
+  },
+  {
+   "key": "d1110ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 268,
+   "chars": 4835
+  },
+  {
+   "key": "d1111le",
+   "class": "le",
+   "part": "le",
+   "records": 225,
+   "chars": 4196
+  },
+  {
+   "key": "d1111ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 112,
+   "chars": 1998
+  },
+  {
+   "key": "d1112le",
+   "class": "le",
+   "part": "le",
+   "records": 106,
+   "chars": 2152
+  },
+  {
+   "key": "d1112ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 80,
+   "chars": 1691
+  },
+  {
+   "key": "d1201al",
+   "class": "al",
+   "part": "al",
+   "records": 139,
+   "chars": 2714
+  },
+  {
+   "key": "d1201le",
+   "class": "le",
+   "part": "le",
+   "records": 115,
+   "chars": 2238
+  },
+  {
+   "key": "d1201ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 147,
+   "chars": 2648
+  },
+  {
+   "key": "d1202al",
+   "class": "al",
+   "part": "al",
+   "records": 151,
+   "chars": 2769
+  },
+  {
+   "key": "d1202le",
+   "class": "le",
+   "part": "le",
+   "records": 63,
+   "chars": 1117
+  },
+  {
+   "key": "d1202ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 74,
+   "chars": 1383
+  },
+  {
+   "key": "d1203le",
+   "class": "le",
+   "part": "le",
+   "records": 82,
+   "chars": 1481
+  },
+  {
+   "key": "d1203ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 121,
+   "chars": 1997
+  },
+  {
+   "key": "d1204al",
+   "class": "al",
+   "part": "al",
+   "records": 116,
+   "chars": 1927
+  },
+  {
+   "key": "d1204le",
+   "class": "le",
+   "part": "le",
+   "records": 98,
+   "chars": 1604
+  },
+  {
+   "key": "d1204ru_01",
+   "class": "al",
+   "part": "al",
+   "records": 2,
+   "chars": 46
+  },
+  {
+   "key": "d1204ru_11",
+   "class": "ru",
+   "part": "ru",
+   "records": 1,
+   "chars": 57
+  },
+  {
+   "key": "d1204ru_21",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 222,
+   "chars": 4451
+  },
+  {
+   "key": "d1205le",
+   "class": "le",
+   "part": "le",
+   "records": 119,
+   "chars": 1955
+  },
+  {
+   "key": "d1205ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 128,
+   "chars": 2309
+  },
+  {
+   "key": "d1206al",
+   "class": "al",
+   "part": "al",
+   "records": 74,
+   "chars": 1215
+  },
+  {
+   "key": "d1206le",
+   "class": "le",
+   "part": "le",
+   "records": 92,
+   "chars": 1528
+  },
+  {
+   "key": "d1206ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 114,
+   "chars": 1528
+  },
+  {
+   "key": "d1207al",
+   "class": "al",
+   "part": "al",
+   "records": 113,
+   "chars": 1492
+  },
+  {
+   "key": "d1207le",
+   "class": "le",
+   "part": "le",
+   "records": 180,
+   "chars": 2931
+  },
+  {
+   "key": "d1207ru",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 57,
+   "chars": 1089
+  },
+  {
+   "key": "d1208al",
+   "class": "al",
+   "part": "al",
+   "records": 229,
+   "chars": 4273
+  },
+  {
+   "key": "d1208le",
+   "class": "le",
+   "part": "le",
+   "records": 114,
+   "chars": 1499
+  },
+  {
+   "key": "d1208ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 140,
+   "chars": 2166
+  },
+  {
+   "key": "d1209al",
+   "class": "al",
+   "part": "al",
+   "records": 57,
+   "chars": 994
+  },
+  {
+   "key": "d1209le",
+   "class": "le",
+   "part": "le",
+   "records": 54,
+   "chars": 836
+  },
+  {
+   "key": "d1209ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 97,
+   "chars": 1568
+  },
+  {
+   "key": "d1210al",
+   "class": "al",
+   "part": "al",
+   "records": 190,
+   "chars": 3117
+  },
+  {
+   "key": "d1210le",
+   "class": "le",
+   "part": "le",
+   "records": 401,
+   "chars": 6636
+  },
+  {
+   "key": "d1210ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 61,
+   "chars": 943
+  },
+  {
+   "key": "d1211le",
+   "class": "le",
+   "part": "le",
+   "records": 99,
+   "chars": 1822
+  },
+  {
+   "key": "d1211ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 138,
+   "chars": 2265
+  },
+  {
+   "key": "d1212le",
+   "class": "le",
+   "part": "le",
+   "records": 166,
+   "chars": 2880
+  },
+  {
+   "key": "d1213le",
+   "class": "le",
+   "part": "le",
+   "records": 342,
+   "chars": 5859
+  },
+  {
+   "key": "d1214le",
+   "class": "le",
+   "part": "le",
+   "records": 39,
+   "chars": 811
+  },
+  {
+   "key": "d1215le",
+   "class": "le",
+   "part": "le",
+   "records": 221,
+   "chars": 4152
+  },
+  {
+   "key": "d1216le",
+   "class": "le",
+   "part": "le",
+   "records": 75,
+   "chars": 1201
+  },
+  {
+   "key": "d1301al",
+   "class": "al",
+   "part": "al",
+   "records": 160,
+   "chars": 2290
+  },
+  {
+   "key": "d1301le",
+   "class": "le",
+   "part": "le",
+   "records": 184,
+   "chars": 3630
+  },
+  {
+   "key": "d1301ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 225,
+   "chars": 3476
+  },
+  {
+   "key": "d1302al",
+   "class": "al",
+   "part": "al",
+   "records": 217,
+   "chars": 3949
+  },
+  {
+   "key": "d1302le",
+   "class": "le",
+   "part": "le",
+   "records": 87,
+   "chars": 1466
+  },
+  {
+   "key": "d1302ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 155,
+   "chars": 2209
+  },
+  {
+   "key": "d1303al",
+   "class": "al",
+   "part": "al",
+   "records": 76,
+   "chars": 1199
+  },
+  {
+   "key": "d1303le",
+   "class": "le",
+   "part": "le",
+   "records": 96,
+   "chars": 2571
+  },
+  {
+   "key": "d1303ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 179,
+   "chars": 3150
+  },
+  {
+   "key": "d1304al",
+   "class": "al",
+   "part": "al",
+   "records": 163,
+   "chars": 2942
+  },
+  {
+   "key": "d1304le",
+   "class": "le",
+   "part": "le",
+   "records": 196,
+   "chars": 3861
+  },
+  {
+   "key": "d1304ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 132,
+   "chars": 2702
+  },
+  {
+   "key": "d1305al",
+   "class": "al",
+   "part": "al",
+   "records": 176,
+   "chars": 2915
+  },
+  {
+   "key": "d1305le",
+   "class": "le",
+   "part": "le",
+   "records": 135,
+   "chars": 2690
+  },
+  {
+   "key": "d1305ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 299,
+   "chars": 4396
+  },
+  {
+   "key": "d1306al",
+   "class": "al",
+   "part": "al",
+   "records": 115,
+   "chars": 2346
+  },
+  {
+   "key": "d1306le",
+   "class": "le",
+   "part": "le",
+   "records": 88,
+   "chars": 1796
+  },
+  {
+   "key": "d1306ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 146,
+   "chars": 2042
+  },
+  {
+   "key": "d1307al",
+   "class": "al",
+   "part": "al",
+   "records": 121,
+   "chars": 1970
+  },
+  {
+   "key": "d1307le",
+   "class": "le",
+   "part": "le",
+   "records": 194,
+   "chars": 3563
+  },
+  {
+   "key": "d1307ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 236,
+   "chars": 4284
+  },
+  {
+   "key": "d1308al",
+   "class": "al",
+   "part": "al",
+   "records": 222,
+   "chars": 2812
+  },
+  {
+   "key": "d1308le",
+   "class": "le",
+   "part": "le",
+   "records": 109,
+   "chars": 2434
+  },
+  {
+   "key": "d1308ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 57,
+   "chars": 810
+  },
+  {
+   "key": "d1309al",
+   "class": "al",
+   "part": "al",
+   "records": 295,
+   "chars": 5355
+  },
+  {
+   "key": "d1309le",
+   "class": "le",
+   "part": "le",
+   "records": 241,
+   "chars": 4541
+  },
+  {
+   "key": "d1309ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 276,
+   "chars": 4794
+  },
+  {
+   "key": "d1310al",
+   "class": "al",
+   "part": "al",
+   "records": 122,
+   "chars": 2298
+  },
+  {
+   "key": "d1310le",
+   "class": "le",
+   "part": "le",
+   "records": 184,
+   "chars": 3745
+  },
+  {
+   "key": "d1310ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 112,
+   "chars": 2411
+  },
+  {
+   "key": "d1311al",
+   "class": "al",
+   "part": "al",
+   "records": 316,
+   "chars": 5774
+  },
+  {
+   "key": "d1311le",
+   "class": "le",
+   "part": "le",
+   "records": 31,
+   "chars": 596
+  },
+  {
+   "key": "d1311ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 171,
+   "chars": 3335
+  },
+  {
+   "key": "d1312ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 243,
+   "chars": 4257
+  },
+  {
+   "key": "d1313ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 169,
+   "chars": 2911
+  },
+  {
+   "key": "d1314ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 57,
+   "chars": 987
+  },
+  {
+   "key": "d1401al",
+   "class": "al",
+   "part": "al",
+   "records": 267,
+   "chars": 5007
+  },
+  {
+   "key": "d1401le",
+   "class": "le",
+   "part": "le",
+   "records": 222,
+   "chars": 4647
+  },
+  {
+   "key": "d1401ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 205,
+   "chars": 3381
+  },
+  {
+   "key": "d1402al",
+   "class": "al",
+   "part": "al",
+   "records": 70,
+   "chars": 1522
+  },
+  {
+   "key": "d1402le",
+   "class": "le",
+   "part": "le",
+   "records": 68,
+   "chars": 1607
+  },
+  {
+   "key": "d1402ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 182,
+   "chars": 2713
+  },
+  {
+   "key": "d1403al",
+   "class": "al",
+   "part": "al",
+   "records": 68,
+   "chars": 1529
+  },
+  {
+   "key": "d1403le",
+   "class": "le",
+   "part": "le",
+   "records": 68,
+   "chars": 1330
+  },
+  {
+   "key": "d1403ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 74,
+   "chars": 1697
+  },
+  {
+   "key": "d1404al",
+   "class": "al",
+   "part": "al",
+   "records": 128,
+   "chars": 2749
+  },
+  {
+   "key": "d1404le",
+   "class": "le",
+   "part": "le",
+   "records": 125,
+   "chars": 2537
+  },
+  {
+   "key": "d1404ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 156,
+   "chars": 3295
+  },
+  {
+   "key": "d1405al",
+   "class": "al",
+   "part": "al",
+   "records": 72,
+   "chars": 1593
+  },
+  {
+   "key": "d1405le",
+   "class": "le",
+   "part": "le",
+   "records": 143,
+   "chars": 2425
+  },
+  {
+   "key": "d1405ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 93,
+   "chars": 1526
+  },
+  {
+   "key": "d1406le",
+   "class": "le",
+   "part": "le",
+   "records": 150,
+   "chars": 3303
+  },
+  {
+   "key": "d1406ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 73,
+   "chars": 1610
+  },
+  {
+   "key": "d1407le",
+   "class": "le",
+   "part": "le",
+   "records": 222,
+   "chars": 4861
+  },
+  {
+   "key": "d1407ru",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 151,
+   "chars": 3467
+  },
+  {
+   "key": "d1408le_01",
+   "class": "le",
+   "part": "le",
+   "records": 114,
+   "chars": 2814
+  },
+  {
+   "key": "d1408le_11",
+   "class": "al+le",
+   "part": "le",
+   "records": 12,
+   "chars": 250
+  },
+  {
+   "key": "d1408le_21",
+   "class": "le",
+   "part": "le",
+   "records": 16,
+   "chars": 443
+  },
+  {
+   "key": "d1408le_31",
+   "class": "al+le",
+   "part": "le",
+   "records": 18,
+   "chars": 423
+  },
+  {
+   "key": "d1408le_41",
+   "class": "le",
+   "part": "le",
+   "records": 27,
+   "chars": 588
+  },
+  {
+   "key": "d1408ru_01",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 104,
+   "chars": 2304
+  },
+  {
+   "key": "d1408ru_11",
+   "class": "ru",
+   "part": "ru",
+   "records": 158,
+   "chars": 2723
+  },
+  {
+   "key": "d1408ru_21",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 31,
+   "chars": 634
+  },
+  {
+   "key": "d1409al",
+   "class": "al",
+   "part": "al",
+   "records": 64,
+   "chars": 898
+  },
+  {
+   "key": "d1409le",
+   "class": "al+le",
+   "part": "le",
+   "records": 30,
+   "chars": 767
+  },
+  {
+   "key": "d1409ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 114,
+   "chars": 2056
+  },
+  {
+   "key": "d1410le",
+   "class": "al+le",
+   "part": "le",
+   "records": 147,
+   "chars": 2683
+  },
+  {
+   "key": "d1410ru_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 30,
+   "chars": 741
+  },
+  {
+   "key": "d1410ru_11",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 168,
+   "chars": 3146
+  },
+  {
+   "key": "d1411le",
+   "class": "le",
+   "part": "le",
+   "records": 218,
+   "chars": 4479
+  },
+  {
+   "key": "d1411ru_01",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 377,
+   "chars": 7119
+  },
+  {
+   "key": "d1411ru_11",
+   "class": "ru",
+   "part": "ru",
+   "records": 134,
+   "chars": 2636
+  },
+  {
+   "key": "d1412al",
+   "class": "al",
+   "part": "al",
+   "records": 180,
+   "chars": 3285
+  },
+  {
+   "key": "d1412le",
+   "class": "le",
+   "part": "le",
+   "records": 140,
+   "chars": 2924
+  },
+  {
+   "key": "d1413al",
+   "class": "al",
+   "part": "al",
+   "records": 66,
+   "chars": 1295
+  },
+  {
+   "key": "d1413le",
+   "class": "le",
+   "part": "le",
+   "records": 239,
+   "chars": 4898
+  },
+  {
+   "key": "d1414al",
+   "class": "al",
+   "part": "al",
+   "records": 154,
+   "chars": 2956
+  },
+  {
+   "key": "d1414le",
+   "class": "le",
+   "part": "le",
+   "records": 189,
+   "chars": 3792
+  },
+  {
+   "key": "d1415al",
+   "class": "al",
+   "part": "al",
+   "records": 101,
+   "chars": 2175
+  },
+  {
+   "key": "d1416al",
+   "class": "al",
+   "part": "al",
+   "records": 129,
+   "chars": 2336
+  },
+  {
+   "key": "d1501al",
+   "class": "al",
+   "part": "al",
+   "records": 289,
+   "chars": 4460
+  },
+  {
+   "key": "d1501le",
+   "class": "le",
+   "part": "le",
+   "records": 186,
+   "chars": 3165
+  },
+  {
+   "key": "d1501ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 255,
+   "chars": 4164
+  },
+  {
+   "key": "d1502al_01",
+   "class": "al+ru",
+   "part": "al",
+   "records": 151,
+   "chars": 2812
+  },
+  {
+   "key": "d1502al_11",
+   "class": "al",
+   "part": "al",
+   "records": 1,
+   "chars": 10
+  },
+  {
+   "key": "d1502al_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 1,
+   "chars": 12
+  },
+  {
+   "key": "d1502al_31",
+   "class": "al+ru",
+   "part": "al",
+   "records": 90,
+   "chars": 1488
+  },
+  {
+   "key": "d1502al_41",
+   "class": "al",
+   "part": "al",
+   "records": 39,
+   "chars": 579
+  },
+  {
+   "key": "d1502al_51",
+   "class": "al+ru",
+   "part": "al",
+   "records": 56,
+   "chars": 1062
+  },
+  {
+   "key": "d1502le",
+   "class": "le",
+   "part": "le",
+   "records": 287,
+   "chars": 4682
+  },
+  {
+   "key": "d1503al",
+   "class": "al",
+   "part": "al",
+   "records": 163,
+   "chars": 2894
+  },
+  {
+   "key": "d1503le",
+   "class": "le",
+   "part": "le",
+   "records": 133,
+   "chars": 2367
+  },
+  {
+   "key": "d1503ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 88,
+   "chars": 1465
+  },
+  {
+   "key": "d1504al",
+   "class": "al",
+   "part": "al",
+   "records": 342,
+   "chars": 5584
+  },
+  {
+   "key": "d1504le",
+   "class": "le",
+   "part": "le",
+   "records": 161,
+   "chars": 3049
+  },
+  {
+   "key": "d1504ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 161,
+   "chars": 2397
+  },
+  {
+   "key": "d1505al_01",
+   "class": "al",
+   "part": "al",
+   "records": 210,
+   "chars": 3974
+  },
+  {
+   "key": "d1505le",
+   "class": "le",
+   "part": "le",
+   "records": 406,
+   "chars": 6549
+  },
+  {
+   "key": "d1505ru_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 66,
+   "chars": 1122
+  },
+  {
+   "key": "d1505ru_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 23,
+   "chars": 355
+  },
+  {
+   "key": "d1505ru_31",
+   "class": "ru",
+   "part": "ru",
+   "records": 16,
+   "chars": 264
+  },
+  {
+   "key": "d1506le",
+   "class": "le",
+   "part": "le",
+   "records": 68,
+   "chars": 1347
+  },
+  {
+   "key": "d1506ru_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 439,
+   "chars": 7080
+  },
+  {
+   "key": "d1506ru_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 85,
+   "chars": 1528
+  },
+  {
+   "key": "d1506ru_31",
+   "class": "ru",
+   "part": "ru",
+   "records": 77,
+   "chars": 1285
+  },
+  {
+   "key": "d1506ru_41",
+   "class": "ru",
+   "part": "ru",
+   "records": 523,
+   "chars": 8485
+  },
+  {
+   "key": "d1506_01",
+   "class": "al",
+   "part": "al",
+   "records": 585,
+   "chars": 10354
+  },
+  {
+   "key": "d1506_02",
+   "class": "al",
+   "part": "al",
+   "records": 75,
+   "chars": 1401
+  },
+  {
+   "key": "d1506_03",
+   "class": "al",
+   "part": "al",
+   "records": 259,
+   "chars": 4664
+  },
+  {
+   "key": "d1507le_02true",
+   "class": "le",
+   "part": "le",
+   "records": 30,
+   "chars": 412
+  },
+  {
+   "key": "d1507ru_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 23,
+   "chars": 382
+  },
+  {
+   "key": "d1507ru_11",
+   "class": "al",
+   "part": "al",
+   "records": 19,
+   "chars": 330
+  },
+  {
+   "key": "d1507ru_21",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 4,
+   "chars": 59
+  },
+  {
+   "key": "d1507ru_31",
+   "class": "ru",
+   "part": "ru",
+   "records": 2,
+   "chars": 16
+  },
+  {
+   "key": "d1507ru_41",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 17,
+   "chars": 358
+  },
+  {
+   "key": "d1507ru_51",
+   "class": "ru",
+   "part": "ru",
+   "records": 6,
+   "chars": 104
+  },
+  {
+   "key": "d1507ru_61",
+   "class": "al",
+   "part": "al",
+   "records": 6,
+   "chars": 82
+  },
+  {
+   "key": "d1507ru_71",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 49,
+   "chars": 949
+  },
+  {
+   "key": "d1508le",
+   "class": "le",
+   "part": "le",
+   "records": 97,
+   "chars": 1631
+  },
+  {
+   "key": "d1508ru_01",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 66,
+   "chars": 1163
+  },
+  {
+   "key": "d1508ru_11",
+   "class": "al",
+   "part": "al",
+   "records": 2,
+   "chars": 31
+  },
+  {
+   "key": "d1508ru_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 2,
+   "chars": 35
+  },
+  {
+   "key": "d1508ru_31",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 3,
+   "chars": 29
+  },
+  {
+   "key": "d1508ru_41",
+   "class": "al",
+   "part": "al",
+   "records": 9,
+   "chars": 230
+  },
+  {
+   "key": "d1508ru_51",
+   "class": "ru",
+   "part": "ru",
+   "records": 5,
+   "chars": 102
+  },
+  {
+   "key": "d1508ru_61",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 8,
+   "chars": 161
+  },
+  {
+   "key": "d1508ru_71",
+   "class": "al",
+   "part": "al",
+   "records": 3,
+   "chars": 56
+  },
+  {
+   "key": "d1508ru_81",
+   "class": "ru",
+   "part": "ru",
+   "records": 2,
+   "chars": 43
+  },
+  {
+   "key": "d1508ru_91",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 53,
+   "chars": 738
+  },
+  {
+   "key": "d1509le",
+   "class": "le",
+   "part": "le",
+   "records": 152,
+   "chars": 3105
+  },
+  {
+   "key": "d1509ru",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 216,
+   "chars": 3710
+  },
+  {
+   "key": "d1510le",
+   "class": "le",
+   "part": "le",
+   "records": 177,
+   "chars": 2885
+  },
+  {
+   "key": "d1510ru_01",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 8,
+   "chars": 246
+  },
+  {
+   "key": "d1510ru_11",
+   "class": "al",
+   "part": "al",
+   "records": 5,
+   "chars": 74
+  },
+  {
+   "key": "d1510ru_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 2,
+   "chars": 54
+  },
+  {
+   "key": "d1510ru_31",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 125,
+   "chars": 2591
+  },
+  {
+   "key": "d1511le",
+   "class": "le",
+   "part": "le",
+   "records": 86,
+   "chars": 1502
+  },
+  {
+   "key": "d1511ru_01",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 155,
+   "chars": 2512
+  },
+  {
+   "key": "d1511ru_11",
+   "class": "al",
+   "part": "al",
+   "records": 20,
+   "chars": 368
+  },
+  {
+   "key": "d1511ru_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 8,
+   "chars": 135
+  },
+  {
+   "key": "d1511ru_31",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 41,
+   "chars": 887
+  },
+  {
+   "key": "d1511ru_41",
+   "class": "al",
+   "part": "al",
+   "records": 10,
+   "chars": 116
+  },
+  {
+   "key": "d1511ru_51",
+   "class": "ru",
+   "part": "ru",
+   "records": 8,
+   "chars": 102
+  },
+  {
+   "key": "d1511ru_61",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 8,
+   "chars": 148
+  },
+  {
+   "key": "d1511ru_71",
+   "class": "al",
+   "part": "al",
+   "records": 1,
+   "chars": 20
+  },
+  {
+   "key": "d1511ru_81",
+   "class": "ru",
+   "part": "ru",
+   "records": 1,
+   "chars": 20
+  },
+  {
+   "key": "d1511ru_91",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 14,
+   "chars": 235
+  },
+  {
+   "key": "d1511ru_a1",
+   "class": "al",
+   "part": "al",
+   "records": 12,
+   "chars": 183
+  },
+  {
+   "key": "d1511ru_b1",
+   "class": "ru",
+   "part": "ru",
+   "records": 11,
+   "chars": 182
+  },
+  {
+   "key": "d1512",
+   "class": "al",
+   "part": "al",
+   "records": 50,
+   "chars": 985
+  },
+  {
+   "key": "d1512le",
+   "class": "le",
+   "part": "le",
+   "records": 116,
+   "chars": 2353
+  },
+  {
+   "key": "d1512ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 38,
+   "chars": 547
+  },
+  {
+   "key": "d1513al",
+   "class": "al",
+   "part": "al",
+   "records": 76,
+   "chars": 1307
+  },
+  {
+   "key": "d1513le",
+   "class": "le",
+   "part": "le",
+   "records": 138,
+   "chars": 2592
+  },
+  {
+   "key": "d1513ru_01",
+   "class": "al+ru",
+   "part": "ru",
+   "records": 142,
+   "chars": 2281
+  },
+  {
+   "key": "d1513ru_11",
+   "class": "ru",
+   "part": "ru",
+   "records": 65,
+   "chars": 796
+  },
+  {
+   "key": "d1514al_01",
+   "class": "al",
+   "part": "al",
+   "records": 206,
+   "chars": 3446
+  },
+  {
+   "key": "d1514le",
+   "class": "le",
+   "part": "le",
+   "records": 125,
+   "chars": 2358
+  },
+  {
+   "key": "d1514ru",
+   "class": "ru",
+   "part": "ru",
+   "records": 228,
+   "chars": 3200
+  },
+  {
+   "key": "d1515",
+   "class": "al",
+   "part": "al",
+   "records": 57,
+   "chars": 822
+  },
+  {
+   "key": "d1515le",
+   "class": "le",
+   "part": "le",
+   "records": 98,
+   "chars": 1288
+  },
+  {
+   "key": "d1516le",
+   "class": "le",
+   "part": "le",
+   "records": 161,
+   "chars": 2533
+  },
+  {
+   "key": "d1516_01",
+   "class": "al",
+   "part": "al",
+   "records": 96,
+   "chars": 1837
+  },
+  {
+   "key": "d1516_11",
+   "class": "al",
+   "part": "al",
+   "records": 24,
+   "chars": 394
+  },
+  {
+   "key": "d1516_21nya",
+   "class": "al",
+   "part": "al",
+   "records": 91,
+   "chars": 1472
+  },
+  {
+   "key": "d1516_22nya",
+   "class": "al",
+   "part": "al",
+   "records": 459,
+   "chars": 7903
+  },
+  {
+   "key": "d1517al",
+   "class": "al",
+   "part": "al",
+   "records": 108,
+   "chars": 1849
+  },
+  {
+   "key": "d1517le",
+   "class": "le",
+   "part": "le",
+   "records": 153,
+   "chars": 2335
+  },
+  {
+   "key": "d1518al_01",
+   "class": "al",
+   "part": "al",
+   "records": 176,
+   "chars": 2865
+  },
+  {
+   "key": "d1518le",
+   "class": "le",
+   "part": "le",
+   "records": 121,
+   "chars": 1713
+  },
+  {
+   "key": "d1519al_01",
+   "class": "al",
+   "part": "al",
+   "records": 107,
+   "chars": 1635
+  },
+  {
+   "key": "d1519al_11",
+   "class": "al",
+   "part": "al",
+   "records": 125,
+   "chars": 1713
+  },
+  {
+   "key": "d1519le",
+   "class": "le",
+   "part": "le",
+   "records": 180,
+   "chars": 2682
+  },
+  {
+   "key": "d1520le",
+   "class": "le",
+   "part": "le",
+   "records": 169,
+   "chars": 2798
+  },
+  {
+   "key": "ep_al01_01",
+   "class": "al",
+   "part": "al",
+   "records": 499,
+   "chars": 8603
+  },
+  {
+   "key": "ep_al02_01",
+   "class": "al",
+   "part": "al",
+   "records": 232,
+   "chars": 3631
+  },
+  {
+   "key": "ep_leica01_01",
+   "class": "le",
+   "part": "le",
+   "records": 269,
+   "chars": 3871
+  },
+  {
+   "key": "ep_nya01_01",
+   "class": "al",
+   "part": "al",
+   "records": 15,
+   "chars": 397
+  },
+  {
+   "key": "ep_nya01_02",
+   "class": "al",
+   "part": "al",
+   "records": 250,
+   "chars": 2702
+  },
+  {
+   "key": "ep_ruri01_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 472,
+   "chars": 7761
+  },
+  {
+   "key": "ep_ruri01_21",
+   "class": "ru",
+   "part": "ru",
+   "records": 1,
+   "chars": 10
+  },
+  {
+   "key": "ep_ruri01_22",
+   "class": "ru",
+   "part": "ru",
+   "records": 4,
+   "chars": 69
+  },
+  {
+   "key": "ep_ruri02a",
+   "class": "ru",
+   "part": "ru",
+   "records": 62,
+   "chars": 952
+  },
+  {
+   "key": "ep_ruri02b",
+   "class": "ru",
+   "part": "ru",
+   "records": 192,
+   "chars": 3154
+  },
+  {
+   "key": "ep_ruri02c_01",
+   "class": "ru",
+   "part": "ru",
+   "records": 72,
+   "chars": 1108
+  },
+  {
+   "key": "ep_ruri02c_02",
+   "class": "ru",
+   "part": "ru",
+   "records": 174,
+   "chars": 2785
+  },
+  {
+   "key": "sys_config",
+   "class": "extra",
+   "part": "extra",
+   "records": 2,
+   "chars": 86
+  }
+ ],
+ "verification": {
+  "flat_records": 65955,
+  "tree_records": 65955,
+  "flat_chars": 1179000,
+  "tree_chars": 1179000,
+  "char_delta": 0,
+  "prose_multiset_equal": true,
+  "scenes_emitted_once": true,
+  "menus_with_targets": 24
+ },
+ "doubts": [
+  "d1514al_10 由 `$アルH==0` 开启：初回限定还是二周目限定，脚本没写注释，判不准。",
+  "d1516_21nya / d1516_22nya / ep_nya01_* 由 `#トラペゾヘドロンを殴つ==1` 开启，属恶搞分支，是否算正式结局存疑。",
+  "d1505ru_10 / d1505ru_31 / d1506ru_01..41 / ep_ruri01_10 由 `#瑠璃エンド1==true` 开启，应为二周目追加，未验证。",
+  "d0706al/le/ru 三幕在 h=0 时也会被走到（它们自己写入 $ヒロイン），归部按“写入值”而非进入状态。",
+  "双线共用段按场景 id 的 al/le/ru 后缀归部；d1513ru_01（al+ru）因此归瑠璃线，アル线用接续标。",
+  "d1512 / d1515 / d1516_01 / d1516_11 无路线后缀但按可达性只属アル线，说明不能只靠文件名判线。",
+  "File05 横幅原文内嵌 <PRE>，抽取时断成散文片段 `【File05:I,`，本树补了 section 但片段原样保留。",
+  "File08 横幅在 d0716 与 d0723 各印一次，两处都保留。",
+  "`回想モード` 相关边全部跳过（回想mode.nss 是菜单，不是剧情）。",
+  "sys_config 的 2 段 86 字是配置界面文本，归附录。"
+ ]
+}

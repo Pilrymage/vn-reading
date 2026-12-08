@@ -1,0 +1,3834 @@
+{
+ "chapters": [
+  {
+   "part": "第 1 章",
+   "phase": "PHASE01",
+   "label": "共通",
+   "scripts": "RN01",
+   "records": 4803,
+   "chars": 101521,
+   "scenes": [
+    {
+     "id": "RN01_00A",
+     "kind": "本編",
+     "file": "RN01_00A_00.msb",
+     "records": 64,
+     "chars": 1130
+    },
+    {
+     "id": "RN01_01A",
+     "kind": "本編",
+     "file": "RN01_01A_00.msb",
+     "records": 292,
+     "chars": 7196
+    },
+    {
+     "id": "RN01_01I",
+     "kind": "幕間",
+     "file": "RN01_01I_00.msb",
+     "records": 94,
+     "chars": 2396
+    },
+    {
+     "id": "RN01_02A",
+     "kind": "本編",
+     "file": "RN01_02A_00.msb",
+     "records": 122,
+     "chars": 2776
+    },
+    {
+     "id": "RN01_03A",
+     "kind": "本編",
+     "file": "RN01_03A_00.msb",
+     "records": 81,
+     "chars": 2122
+    },
+    {
+     "id": "RN01_04A",
+     "kind": "本編",
+     "file": "RN01_04A_00.msb",
+     "records": 65,
+     "chars": 1323
+    },
+    {
+     "id": "RN01_05A",
+     "kind": "本編",
+     "file": "RN01_05A_00.msb",
+     "records": 216,
+     "chars": 5326
+    },
+    {
+     "id": "RN01_05I",
+     "kind": "幕間",
+     "file": "RN01_05I_00.msb",
+     "records": 25,
+     "chars": 512
+    },
+    {
+     "id": "RN01_06A",
+     "kind": "本編",
+     "file": "RN01_06A_00.msb",
+     "records": 64,
+     "chars": 1294
+    },
+    {
+     "id": "RN01_07A",
+     "kind": "本編",
+     "file": "RN01_07A_00.msb",
+     "records": 229,
+     "chars": 4972
+    },
+    {
+     "id": "RN01_08A",
+     "kind": "本編",
+     "file": "RN01_08A_00.msb",
+     "records": 15,
+     "chars": 277
+    },
+    {
+     "id": "RN01_09A",
+     "kind": "本編",
+     "file": "RN01_09A_00.msb",
+     "records": 70,
+     "chars": 1284
+    },
+    {
+     "id": "RN01_09I",
+     "kind": "幕間",
+     "file": "RN01_09I_00.msb",
+     "records": 138,
+     "chars": 3215
+    },
+    {
+     "id": "RN01_10A",
+     "kind": "本編",
+     "file": "RN01_10A_00.msb",
+     "records": 139,
+     "chars": 3216
+    },
+    {
+     "id": "RN01_11A",
+     "kind": "本編",
+     "file": "RN01_11A_00.msb",
+     "records": 152,
+     "chars": 2841
+    },
+    {
+     "id": "RN01_12A",
+     "kind": "本編",
+     "file": "RN01_12A_00.msb",
+     "records": 138,
+     "chars": 3026
+    },
+    {
+     "id": "RN01_12I",
+     "kind": "幕間",
+     "file": "RN01_12I_00.msb",
+     "records": 32,
+     "chars": 701
+    },
+    {
+     "id": "RN01_13A",
+     "kind": "本編",
+     "file": "RN01_13A_00.msb",
+     "records": 89,
+     "chars": 1973
+    },
+    {
+     "id": "RN01_14A",
+     "kind": "本編",
+     "file": "RN01_14A_00.msb",
+     "records": 33,
+     "chars": 731
+    },
+    {
+     "id": "RN01_14I",
+     "kind": "幕間",
+     "file": "RN01_14I_00.msb",
+     "records": 90,
+     "chars": 1814
+    },
+    {
+     "id": "RN01_15A",
+     "kind": "本編",
+     "file": "RN01_15A_00.msb",
+     "records": 52,
+     "chars": 1076
+    },
+    {
+     "id": "RN01_15I",
+     "kind": "幕間",
+     "file": "RN01_15I_00.msb",
+     "records": 135,
+     "chars": 2595
+    },
+    {
+     "id": "RN01_16A",
+     "kind": "本編",
+     "file": "RN01_16A_00.msb",
+     "records": 39,
+     "chars": 981
+    },
+    {
+     "id": "RN01_17A",
+     "kind": "本編",
+     "file": "RN01_17A_00.msb",
+     "records": 67,
+     "chars": 1398
+    },
+    {
+     "id": "RN01_18A",
+     "kind": "本編",
+     "file": "RN01_18A_00.msb",
+     "records": 168,
+     "chars": 3309
+    },
+    {
+     "id": "RN01_19A",
+     "kind": "本編",
+     "file": "RN01_19A_00.msb",
+     "records": 173,
+     "chars": 3187
+    },
+    {
+     "id": "RN01_20A",
+     "kind": "本編",
+     "file": "RN01_20A_00.msb",
+     "records": 101,
+     "chars": 2371
+    },
+    {
+     "id": "RN01_21A",
+     "kind": "本編",
+     "file": "RN01_21A_00.msb",
+     "records": 70,
+     "chars": 1437
+    },
+    {
+     "id": "RN01_22A",
+     "kind": "本編",
+     "file": "RN01_22A_00.msb",
+     "records": 152,
+     "chars": 3082
+    },
+    {
+     "id": "RN01_22I",
+     "kind": "幕間",
+     "file": "RN01_22I_00.msb",
+     "records": 37,
+     "chars": 744
+    },
+    {
+     "id": "RN01_23A",
+     "kind": "本編",
+     "file": "RN01_23A_00.msb",
+     "records": 185,
+     "chars": 4134
+    },
+    {
+     "id": "RN01_23I",
+     "kind": "幕間",
+     "file": "RN01_23I_00.msb",
+     "records": 50,
+     "chars": 901
+    },
+    {
+     "id": "RN01_24A",
+     "kind": "本編",
+     "file": "RN01_24A_00.msb",
+     "records": 131,
+     "chars": 2533
+    },
+    {
+     "id": "RN01_25A",
+     "kind": "本編",
+     "file": "RN01_25A_00.msb",
+     "records": 284,
+     "chars": 5273
+    },
+    {
+     "id": "RN01_26A",
+     "kind": "本編",
+     "file": "RN01_26A_00.msb",
+     "records": 120,
+     "chars": 2446
+    },
+    {
+     "id": "RN01_27A",
+     "kind": "本編",
+     "file": "RN01_27A_00.msb",
+     "records": 117,
+     "chars": 2684
+    },
+    {
+     "id": "RN01_28A",
+     "kind": "本編",
+     "file": "RN01_28A_00.msb",
+     "records": 315,
+     "chars": 5972
+    },
+    {
+     "id": "RN01_28I",
+     "kind": "幕間",
+     "file": "RN01_28I_00.msb",
+     "records": 37,
+     "chars": 702
+    },
+    {
+     "id": "RN01_29A",
+     "kind": "本編",
+     "file": "RN01_29A_00.msb",
+     "records": 61,
+     "chars": 1238
+    },
+    {
+     "id": "RN01_30A",
+     "kind": "本編",
+     "file": "RN01_30A_00.msb",
+     "records": 71,
+     "chars": 1268
+    },
+    {
+     "id": "RN01_31A",
+     "kind": "本編",
+     "file": "RN01_31A_00.msb",
+     "records": 290,
+     "chars": 6065
+    }
+   ]
+  },
+  {
+   "part": "第 2 章",
+   "phase": "PHASE02",
+   "label": "共通",
+   "scripts": "RN02",
+   "records": 3157,
+   "chars": 63211,
+   "scenes": [
+    {
+     "id": "RN02_01A",
+     "kind": "本編",
+     "file": "RN02_01A_00.msb",
+     "records": 49,
+     "chars": 1077
+    },
+    {
+     "id": "RN02_01I",
+     "kind": "幕間",
+     "file": "RN02_01I_00.msb",
+     "records": 124,
+     "chars": 2737
+    },
+    {
+     "id": "RN02_02A",
+     "kind": "本編",
+     "file": "RN02_02A_00.msb",
+     "records": 139,
+     "chars": 3162
+    },
+    {
+     "id": "RN02_02I",
+     "kind": "幕間",
+     "file": "RN02_02I_00.msb",
+     "records": 74,
+     "chars": 1082
+    },
+    {
+     "id": "RN02_03A",
+     "kind": "本編",
+     "file": "RN02_03A_00.msb",
+     "records": 86,
+     "chars": 1597
+    },
+    {
+     "id": "RN02_03I",
+     "kind": "幕間",
+     "file": "RN02_03I_00.msb",
+     "records": 53,
+     "chars": 1174
+    },
+    {
+     "id": "RN02_04A",
+     "kind": "本編",
+     "file": "RN02_04A_00.msb",
+     "records": 200,
+     "chars": 3561
+    },
+    {
+     "id": "RN02_04I",
+     "kind": "幕間",
+     "file": "RN02_04I_00.msb",
+     "records": 223,
+     "chars": 4707
+    },
+    {
+     "id": "RN02_05A",
+     "kind": "本編",
+     "file": "RN02_05A_00.msb",
+     "records": 94,
+     "chars": 1784
+    },
+    {
+     "id": "RN02_06A",
+     "kind": "本編",
+     "file": "RN02_06A_00.msb",
+     "records": 120,
+     "chars": 2520
+    },
+    {
+     "id": "RN02_07A",
+     "kind": "本編",
+     "file": "RN02_07A_00.msb",
+     "records": 137,
+     "chars": 2733
+    },
+    {
+     "id": "RN02_08A",
+     "kind": "本編",
+     "file": "RN02_08A_00.msb",
+     "records": 264,
+     "chars": 5344
+    },
+    {
+     "id": "RN02_08I",
+     "kind": "幕間",
+     "file": "RN02_08I_00.msb",
+     "records": 102,
+     "chars": 2063
+    },
+    {
+     "id": "RN02_09A",
+     "kind": "本編",
+     "file": "RN02_09A_00.msb",
+     "records": 98,
+     "chars": 1838
+    },
+    {
+     "id": "RN02_10A",
+     "kind": "本編",
+     "file": "RN02_10A_00.msb",
+     "records": 163,
+     "chars": 3092
+    },
+    {
+     "id": "RN02_11A",
+     "kind": "本編",
+     "file": "RN02_11A_00.msb",
+     "records": 102,
+     "chars": 2041
+    },
+    {
+     "id": "RN02_12A",
+     "kind": "本編",
+     "file": "RN02_12A_00.msb",
+     "records": 169,
+     "chars": 3357
+    },
+    {
+     "id": "RN02_12I",
+     "kind": "幕間",
+     "file": "RN02_12I_00.msb",
+     "records": 25,
+     "chars": 354
+    },
+    {
+     "id": "RN02_13A",
+     "kind": "本編",
+     "file": "RN02_13A_00.msb",
+     "records": 252,
+     "chars": 5812
+    },
+    {
+     "id": "RN02_14A",
+     "kind": "本編",
+     "file": "RN02_14A_00.msb",
+     "records": 485,
+     "chars": 9036
+    },
+    {
+     "id": "RN02_14I",
+     "kind": "幕間",
+     "file": "RN02_14I_00.msb",
+     "records": 52,
+     "chars": 1026
+    },
+    {
+     "id": "RN02_15A",
+     "kind": "本編",
+     "file": "RN02_15A_00.msb",
+     "records": 61,
+     "chars": 1542
+    },
+    {
+     "id": "RN02_16A",
+     "kind": "本編",
+     "file": "RN02_16A_00.msb",
+     "records": 38,
+     "chars": 606
+    },
+    {
+     "id": "RN02_16I",
+     "kind": "幕間",
+     "file": "RN02_16I_00.msb",
+     "records": 47,
+     "chars": 966
+    }
+   ]
+  },
+  {
+   "part": "第 3 章",
+   "phase": "PHASE03",
+   "label": "共通",
+   "scripts": "RN03",
+   "records": 3195,
+   "chars": 61152,
+   "scenes": [
+    {
+     "id": "RN03_01I",
+     "kind": "幕間",
+     "file": "RN03_01I_00.msb",
+     "records": 56,
+     "chars": 1306
+    },
+    {
+     "id": "RN03_02A",
+     "kind": "本編",
+     "file": "RN03_02A_00.msb",
+     "records": 143,
+     "chars": 2684
+    },
+    {
+     "id": "RN03_03A",
+     "kind": "本編",
+     "file": "RN03_03A_00.msb",
+     "records": 207,
+     "chars": 3901
+    },
+    {
+     "id": "RN03_04A",
+     "kind": "本編",
+     "file": "RN03_04A_00.msb",
+     "records": 455,
+     "chars": 8296
+    },
+    {
+     "id": "RN03_04I",
+     "kind": "幕間",
+     "file": "RN03_04I_00.msb",
+     "records": 128,
+     "chars": 1940
+    },
+    {
+     "id": "RN03_05A",
+     "kind": "本編",
+     "file": "RN03_05A_00.msb",
+     "records": 111,
+     "chars": 2301
+    },
+    {
+     "id": "RN03_05I",
+     "kind": "幕間",
+     "file": "RN03_05I_00.msb",
+     "records": 120,
+     "chars": 2517
+    },
+    {
+     "id": "RN03_06A",
+     "kind": "本編",
+     "file": "RN03_06A_00.msb",
+     "records": 82,
+     "chars": 1764
+    },
+    {
+     "id": "RN03_07A",
+     "kind": "本編",
+     "file": "RN03_07A_00.msb",
+     "records": 460,
+     "chars": 8852
+    },
+    {
+     "id": "RN03_08A",
+     "kind": "本編",
+     "file": "RN03_08A_00.msb",
+     "records": 87,
+     "chars": 2172
+    },
+    {
+     "id": "RN03_08I",
+     "kind": "幕間",
+     "file": "RN03_08I_00.msb",
+     "records": 88,
+     "chars": 1625
+    },
+    {
+     "id": "RN03_09A",
+     "kind": "本編",
+     "file": "RN03_09A_00.msb",
+     "records": 173,
+     "chars": 3404
+    },
+    {
+     "id": "RN03_10A",
+     "kind": "本編",
+     "file": "RN03_10A_00.msb",
+     "records": 338,
+     "chars": 6215
+    },
+    {
+     "id": "RN03_11A",
+     "kind": "本編",
+     "file": "RN03_11A_00.msb",
+     "records": 59,
+     "chars": 1063
+    },
+    {
+     "id": "RN03_12A",
+     "kind": "本編",
+     "file": "RN03_12A_00.msb",
+     "records": 138,
+     "chars": 3140
+    },
+    {
+     "id": "RN03_13A",
+     "kind": "本編",
+     "file": "RN03_13A_00.msb",
+     "records": 60,
+     "chars": 972
+    },
+    {
+     "id": "RN03_14A",
+     "kind": "本編",
+     "file": "RN03_14A_00.msb",
+     "records": 73,
+     "chars": 1223
+    },
+    {
+     "id": "RN03_14I",
+     "kind": "幕間",
+     "file": "RN03_14I_00.msb",
+     "records": 136,
+     "chars": 2454
+    },
+    {
+     "id": "RN03_15A",
+     "kind": "本編",
+     "file": "RN03_15A_00.msb",
+     "records": 149,
+     "chars": 2778
+    },
+    {
+     "id": "RN03_16A",
+     "kind": "本編",
+     "file": "RN03_16A_00.msb",
+     "records": 132,
+     "chars": 2545
+    }
+   ]
+  },
+  {
+   "part": "第 4 章",
+   "phase": "PHASE04",
+   "label": "共通",
+   "scripts": "RN04",
+   "records": 3518,
+   "chars": 68596,
+   "scenes": [
+    {
+     "id": "RN04_02A",
+     "kind": "本編",
+     "file": "RN04_02A_00.msb",
+     "records": 344,
+     "chars": 7316
+    },
+    {
+     "id": "RN04_02I",
+     "kind": "幕間",
+     "file": "RN04_02I_00.msb",
+     "records": 144,
+     "chars": 3329
+    },
+    {
+     "id": "RN04_03A",
+     "kind": "本編",
+     "file": "RN04_03A_00.msb",
+     "records": 172,
+     "chars": 3781
+    },
+    {
+     "id": "RN04_04A",
+     "kind": "本編",
+     "file": "RN04_04A_00.msb",
+     "records": 81,
+     "chars": 1425
+    },
+    {
+     "id": "RN04_04I",
+     "kind": "幕間",
+     "file": "RN04_04I_00.msb",
+     "records": 57,
+     "chars": 819
+    },
+    {
+     "id": "RN04_05A",
+     "kind": "本編",
+     "file": "RN04_05A_00.msb",
+     "records": 248,
+     "chars": 4294
+    },
+    {
+     "id": "RN04_06A",
+     "kind": "本編",
+     "file": "RN04_06A_00.msb",
+     "records": 105,
+     "chars": 2080
+    },
+    {
+     "id": "RN04_07A",
+     "kind": "本編",
+     "file": "RN04_07A_00.msb",
+     "records": 195,
+     "chars": 3989
+    },
+    {
+     "id": "RN04_07I",
+     "kind": "幕間",
+     "file": "RN04_07I_00.msb",
+     "records": 99,
+     "chars": 2051
+    },
+    {
+     "id": "RN04_08A",
+     "kind": "本編",
+     "file": "RN04_08A_00.msb",
+     "records": 105,
+     "chars": 1854
+    },
+    {
+     "id": "RN04_09A",
+     "kind": "本編",
+     "file": "RN04_09A_00.msb",
+     "records": 90,
+     "chars": 1732
+    },
+    {
+     "id": "RN04_09I",
+     "kind": "幕間",
+     "file": "RN04_09I_00.msb",
+     "records": 229,
+     "chars": 4361
+    },
+    {
+     "id": "RN04_10A",
+     "kind": "本編",
+     "file": "RN04_10A_00.msb",
+     "records": 279,
+     "chars": 5048
+    },
+    {
+     "id": "RN04_10I",
+     "kind": "幕間",
+     "file": "RN04_10I_00.msb",
+     "records": 217,
+     "chars": 4612
+    },
+    {
+     "id": "RN04_11A",
+     "kind": "本編",
+     "file": "RN04_11A_00.msb",
+     "records": 168,
+     "chars": 3415
+    },
+    {
+     "id": "RN04_12A",
+     "kind": "本編",
+     "file": "RN04_12A_00.msb",
+     "records": 101,
+     "chars": 2295
+    },
+    {
+     "id": "RN04_13A",
+     "kind": "本編",
+     "file": "RN04_13A_00.msb",
+     "records": 52,
+     "chars": 990
+    },
+    {
+     "id": "RN04_14A",
+     "kind": "本編",
+     "file": "RN04_14A_00.msb",
+     "records": 82,
+     "chars": 1535
+    },
+    {
+     "id": "RN04_15A",
+     "kind": "本編",
+     "file": "RN04_15A_00.msb",
+     "records": 346,
+     "chars": 6419
+    },
+    {
+     "id": "RN04_15I",
+     "kind": "幕間",
+     "file": "RN04_15I_00.msb",
+     "records": 158,
+     "chars": 3073
+    },
+    {
+     "id": "RN04_16A",
+     "kind": "本編",
+     "file": "RN04_16A_00.msb",
+     "records": 135,
+     "chars": 2445
+    },
+    {
+     "id": "RN04_16I",
+     "kind": "幕間",
+     "file": "RN04_16I_00.msb",
+     "records": 33,
+     "chars": 513
+    },
+    {
+     "id": "RN04_17A",
+     "kind": "本編",
+     "file": "RN04_17A_00.msb",
+     "records": 78,
+     "chars": 1220
+    }
+   ]
+  },
+  {
+   "part": "第 5 章",
+   "phase": "PHASE05",
+   "label": "綯線",
+   "scripts": "RN05",
+   "records": 4329,
+   "chars": 85495,
+   "scenes": [
+    {
+     "id": "RN05_01A",
+     "kind": "本編",
+     "file": "RN05_01A_00.msb",
+     "records": 152,
+     "chars": 3563
+    },
+    {
+     "id": "RN05_02A",
+     "kind": "本編",
+     "file": "RN05_02A_00.msb",
+     "records": 276,
+     "chars": 5438
+    },
+    {
+     "id": "RN05_03A",
+     "kind": "本編",
+     "file": "RN05_03A_00.msb",
+     "records": 288,
+     "chars": 5457
+    },
+    {
+     "id": "RN05_03I",
+     "kind": "幕間",
+     "file": "RN05_03I_00.msb",
+     "records": 37,
+     "chars": 722
+    },
+    {
+     "id": "RN05_04A",
+     "kind": "本編",
+     "file": "RN05_04A_00.msb",
+     "records": 85,
+     "chars": 1831
+    },
+    {
+     "id": "RN05_05A",
+     "kind": "本編",
+     "file": "RN05_05A_00.msb",
+     "records": 860,
+     "chars": 17622
+    },
+    {
+     "id": "RN05_05I",
+     "kind": "幕間",
+     "file": "RN05_05I_00.msb",
+     "records": 69,
+     "chars": 1198
+    },
+    {
+     "id": "RN05_06A",
+     "kind": "本編",
+     "file": "RN05_06A_00.msb",
+     "records": 260,
+     "chars": 5722
+    },
+    {
+     "id": "RN05_06I",
+     "kind": "幕間",
+     "file": "RN05_06I_00.msb",
+     "records": 120,
+     "chars": 2141
+    },
+    {
+     "id": "RN05_07A",
+     "kind": "本編",
+     "file": "RN05_07A_00.msb",
+     "records": 163,
+     "chars": 3473
+    },
+    {
+     "id": "RN05_08A",
+     "kind": "本編",
+     "file": "RN05_08A_00.msb",
+     "records": 69,
+     "chars": 1385
+    },
+    {
+     "id": "RN05_09A",
+     "kind": "本編",
+     "file": "RN05_09A_00.msb",
+     "records": 49,
+     "chars": 1105
+    },
+    {
+     "id": "RN05_10A",
+     "kind": "本編",
+     "file": "RN05_10A_00.msb",
+     "records": 38,
+     "chars": 678
+    },
+    {
+     "id": "RN05_11A",
+     "kind": "本編",
+     "file": "RN05_11A_00.msb",
+     "records": 12,
+     "chars": 308
+    },
+    {
+     "id": "RN05_12A",
+     "kind": "本編",
+     "file": "RN05_12A_00.msb",
+     "records": 93,
+     "chars": 1395
+    },
+    {
+     "id": "RN05_13A",
+     "kind": "本編",
+     "file": "RN05_13A_00.msb",
+     "records": 150,
+     "chars": 3027
+    },
+    {
+     "id": "RN05_14A",
+     "kind": "本編",
+     "file": "RN05_14A_00.msb",
+     "records": 113,
+     "chars": 2086
+    },
+    {
+     "id": "RN05_15A",
+     "kind": "本編",
+     "file": "RN05_15A_00.msb",
+     "records": 50,
+     "chars": 987
+    },
+    {
+     "id": "RN05_16A",
+     "kind": "本編",
+     "file": "RN05_16A_00.msb",
+     "records": 9,
+     "chars": 84
+    },
+    {
+     "id": "RN05_17A",
+     "kind": "本編",
+     "file": "RN05_17A_00.msb",
+     "records": 132,
+     "chars": 3094
+    },
+    {
+     "id": "RN05_17I",
+     "kind": "幕間",
+     "file": "RN05_17I_00.msb",
+     "records": 36,
+     "chars": 787
+    },
+    {
+     "id": "RN05_18A",
+     "kind": "本編",
+     "file": "RN05_18A_00.msb",
+     "records": 55,
+     "chars": 853
+    },
+    {
+     "id": "RN05_19A",
+     "kind": "本編",
+     "file": "RN05_19A_00.msb",
+     "records": 115,
+     "chars": 2027
+    },
+    {
+     "id": "RN05_19I",
+     "kind": "幕間",
+     "file": "RN05_19I_00.msb",
+     "records": 38,
+     "chars": 600
+    },
+    {
+     "id": "RN05_20A",
+     "kind": "本編",
+     "file": "RN05_20A_00.msb",
+     "records": 62,
+     "chars": 1236
+    },
+    {
+     "id": "RN05_21A",
+     "kind": "本編",
+     "file": "RN05_21A_00.msb",
+     "records": 321,
+     "chars": 6319
+    },
+    {
+     "id": "RN05_22A",
+     "kind": "本編",
+     "file": "RN05_22A_00.msb",
+     "records": 24,
+     "chars": 381
+    },
+    {
+     "id": "RN05_23A",
+     "kind": "本編",
+     "file": "RN05_23A_00.msb",
+     "records": 87,
+     "chars": 1677
+    },
+    {
+     "id": "RN05_24A",
+     "kind": "本編",
+     "file": "RN05_24A_00.msb",
+     "records": 126,
+     "chars": 2353
+    },
+    {
+     "id": "RN05_25A",
+     "kind": "本編",
+     "file": "RN05_25A_00.msb",
+     "records": 60,
+     "chars": 1080
+    },
+    {
+     "id": "RN05_25I",
+     "kind": "幕間",
+     "file": "RN05_25I_00.msb",
+     "records": 25,
+     "chars": 537
+    },
+    {
+     "id": "RN05_26A",
+     "kind": "本編",
+     "file": "RN05_26A_00.msb",
+     "records": 138,
+     "chars": 2568
+    },
+    {
+     "id": "RN05_27A",
+     "kind": "本編",
+     "file": "RN05_27A_00.msb",
+     "records": 125,
+     "chars": 2100
+    },
+    {
+     "id": "RN05_28A",
+     "kind": "本編",
+     "file": "RN05_28A_00.msb",
+     "records": 92,
+     "chars": 1661
+    }
+   ]
+  },
+  {
+   "part": "第 6 章",
+   "phase": "PHASE06",
+   "label": "淳和線",
+   "scripts": "RN06",
+   "records": 2437,
+   "chars": 47160,
+   "scenes": [
+    {
+     "id": "RN06_01I",
+     "kind": "幕間",
+     "file": "RN06_01I_00.msb",
+     "records": 49,
+     "chars": 941
+    },
+    {
+     "id": "RN06_02A",
+     "kind": "本編",
+     "file": "RN06_02A_00.msb",
+     "records": 78,
+     "chars": 1996
+    },
+    {
+     "id": "RN06_03A",
+     "kind": "本編",
+     "file": "RN06_03A_00.msb",
+     "records": 195,
+     "chars": 4042
+    },
+    {
+     "id": "RN06_03I",
+     "kind": "幕間",
+     "file": "RN06_03I_00.msb",
+     "records": 92,
+     "chars": 1586
+    },
+    {
+     "id": "RN06_04A",
+     "kind": "本編",
+     "file": "RN06_04A_00.msb",
+     "records": 181,
+     "chars": 3283
+    },
+    {
+     "id": "RN06_04I",
+     "kind": "幕間",
+     "file": "RN06_04I_00.msb",
+     "records": 101,
+     "chars": 2205
+    },
+    {
+     "id": "RN06_05A",
+     "kind": "本編",
+     "file": "RN06_05A_00.msb",
+     "records": 250,
+     "chars": 4781
+    },
+    {
+     "id": "RN06_06A",
+     "kind": "本編",
+     "file": "RN06_06A_00.msb",
+     "records": 89,
+     "chars": 1654
+    },
+    {
+     "id": "RN06_07A",
+     "kind": "本編",
+     "file": "RN06_07A_00.msb",
+     "records": 60,
+     "chars": 1081
+    },
+    {
+     "id": "RN06_08A",
+     "kind": "本編",
+     "file": "RN06_08A_00.msb",
+     "records": 38,
+     "chars": 822
+    },
+    {
+     "id": "RN06_09A",
+     "kind": "本編",
+     "file": "RN06_09A_00.msb",
+     "records": 62,
+     "chars": 1371
+    },
+    {
+     "id": "RN06_10A",
+     "kind": "本編",
+     "file": "RN06_10A_00.msb",
+     "records": 22,
+     "chars": 429
+    },
+    {
+     "id": "RN06_11A",
+     "kind": "本編",
+     "file": "RN06_11A_00.msb",
+     "records": 7,
+     "chars": 182
+    },
+    {
+     "id": "RN06_11I",
+     "kind": "幕間",
+     "file": "RN06_11I_00.msb",
+     "records": 80,
+     "chars": 1419
+    },
+    {
+     "id": "RN06_12A",
+     "kind": "本編",
+     "file": "RN06_12A_00.msb",
+     "records": 124,
+     "chars": 2015
+    },
+    {
+     "id": "RN06_13A",
+     "kind": "本編",
+     "file": "RN06_13A_00.msb",
+     "records": 69,
+     "chars": 1363
+    },
+    {
+     "id": "RN06_14A",
+     "kind": "本編",
+     "file": "RN06_14A_00.msb",
+     "records": 7,
+     "chars": 93
+    },
+    {
+     "id": "RN06_15A",
+     "kind": "本編",
+     "file": "RN06_15A_00.msb",
+     "records": 57,
+     "chars": 1193
+    },
+    {
+     "id": "RN06_16A",
+     "kind": "本編",
+     "file": "RN06_16A_00.msb",
+     "records": 150,
+     "chars": 2916
+    },
+    {
+     "id": "RN06_17A",
+     "kind": "本編",
+     "file": "RN06_17A_00.msb",
+     "records": 111,
+     "chars": 2189
+    },
+    {
+     "id": "RN06_18A",
+     "kind": "本編",
+     "file": "RN06_18A_00.msb",
+     "records": 81,
+     "chars": 1710
+    },
+    {
+     "id": "RN06_18I",
+     "kind": "幕間",
+     "file": "RN06_18I_00.msb",
+     "records": 186,
+     "chars": 3493
+    },
+    {
+     "id": "RN06_19A",
+     "kind": "本編",
+     "file": "RN06_19A_00.msb",
+     "records": 90,
+     "chars": 1552
+    },
+    {
+     "id": "RN06_20A",
+     "kind": "本編",
+     "file": "RN06_20A_00.msb",
+     "records": 134,
+     "chars": 2619
+    },
+    {
+     "id": "RN06_21A",
+     "kind": "本編",
+     "file": "RN06_21A_00.msb",
+     "records": 124,
+     "chars": 2225
+    }
+   ]
+  },
+  {
+   "part": "第 7 章",
+   "phase": "PHASE07",
+   "label": "芙勞線",
+   "scripts": "RN07",
+   "records": 2953,
+   "chars": 57217,
+   "scenes": [
+    {
+     "id": "RN07_01I",
+     "kind": "幕間",
+     "file": "RN07_01I_00.msb",
+     "records": 88,
+     "chars": 1664
+    },
+    {
+     "id": "RN07_02A",
+     "kind": "本編",
+     "file": "RN07_02A_00.msb",
+     "records": 107,
+     "chars": 2074
+    },
+    {
+     "id": "RN07_02I",
+     "kind": "幕間",
+     "file": "RN07_02I_00.msb",
+     "records": 203,
+     "chars": 3775
+    },
+    {
+     "id": "RN07_03A",
+     "kind": "本編",
+     "file": "RN07_03A_00.msb",
+     "records": 51,
+     "chars": 1084
+    },
+    {
+     "id": "RN07_04A",
+     "kind": "本編",
+     "file": "RN07_04A_00.msb",
+     "records": 381,
+     "chars": 7848
+    },
+    {
+     "id": "RN07_05A",
+     "kind": "本編",
+     "file": "RN07_05A_00.msb",
+     "records": 98,
+     "chars": 2340
+    },
+    {
+     "id": "RN07_06A",
+     "kind": "本編",
+     "file": "RN07_06A_00.msb",
+     "records": 7,
+     "chars": 52
+    },
+    {
+     "id": "RN07_07A",
+     "kind": "本編",
+     "file": "RN07_07A_00.msb",
+     "records": 60,
+     "chars": 1194
+    },
+    {
+     "id": "RN07_07I",
+     "kind": "幕間",
+     "file": "RN07_07I_00.msb",
+     "records": 118,
+     "chars": 2041
+    },
+    {
+     "id": "RN07_08A",
+     "kind": "本編",
+     "file": "RN07_08A_00.msb",
+     "records": 70,
+     "chars": 1690
+    },
+    {
+     "id": "RN07_08I",
+     "kind": "幕間",
+     "file": "RN07_08I_00.msb",
+     "records": 240,
+     "chars": 5013
+    },
+    {
+     "id": "RN07_09A",
+     "kind": "本編",
+     "file": "RN07_09A_00.msb",
+     "records": 144,
+     "chars": 2514
+    },
+    {
+     "id": "RN07_10A",
+     "kind": "本編",
+     "file": "RN07_10A_00.msb",
+     "records": 286,
+     "chars": 6080
+    },
+    {
+     "id": "RN07_10I",
+     "kind": "幕間",
+     "file": "RN07_10I_00.msb",
+     "records": 40,
+     "chars": 830
+    },
+    {
+     "id": "RN07_11A",
+     "kind": "本編",
+     "file": "RN07_11A_00.msb",
+     "records": 117,
+     "chars": 2311
+    },
+    {
+     "id": "RN07_12A",
+     "kind": "本編",
+     "file": "RN07_12A_00.msb",
+     "records": 32,
+     "chars": 458
+    },
+    {
+     "id": "RN07_13A",
+     "kind": "本編",
+     "file": "RN07_13A_00.msb",
+     "records": 102,
+     "chars": 1910
+    },
+    {
+     "id": "RN07_14A",
+     "kind": "本編",
+     "file": "RN07_14A_00.msb",
+     "records": 309,
+     "chars": 5739
+    },
+    {
+     "id": "RN07_15A",
+     "kind": "本編",
+     "file": "RN07_15A_00.msb",
+     "records": 107,
+     "chars": 1988
+    },
+    {
+     "id": "RN07_16A",
+     "kind": "本編",
+     "file": "RN07_16A_00.msb",
+     "records": 99,
+     "chars": 1582
+    },
+    {
+     "id": "RN07_17A",
+     "kind": "本編",
+     "file": "RN07_17A_00.msb",
+     "records": 210,
+     "chars": 3349
+    },
+    {
+     "id": "RN07_18A",
+     "kind": "本編",
+     "file": "RN07_18A_00.msb",
+     "records": 84,
+     "chars": 1681
+    }
+   ]
+  },
+  {
+   "part": "第 8 章",
+   "phase": "PHASE08",
+   "label": "愛理線",
+   "scripts": "RN08",
+   "records": 2614,
+   "chars": 51451,
+   "scenes": [
+    {
+     "id": "RN08_01I",
+     "kind": "幕間",
+     "file": "RN08_01I_00.msb",
+     "records": 32,
+     "chars": 598
+    },
+    {
+     "id": "RN08_02A",
+     "kind": "本編",
+     "file": "RN08_02A_00.msb",
+     "records": 120,
+     "chars": 2933
+    },
+    {
+     "id": "RN08_03A",
+     "kind": "本編",
+     "file": "RN08_03A_00.msb",
+     "records": 166,
+     "chars": 3478
+    },
+    {
+     "id": "RN08_03I",
+     "kind": "幕間",
+     "file": "RN08_03I_00.msb",
+     "records": 128,
+     "chars": 2649
+    },
+    {
+     "id": "RN08_04A",
+     "kind": "本編",
+     "file": "RN08_04A_00.msb",
+     "records": 212,
+     "chars": 3693
+    },
+    {
+     "id": "RN08_05A",
+     "kind": "本編",
+     "file": "RN08_05A_00.msb",
+     "records": 122,
+     "chars": 2529
+    },
+    {
+     "id": "RN08_06A",
+     "kind": "本編",
+     "file": "RN08_06A_00.msb",
+     "records": 74,
+     "chars": 1572
+    },
+    {
+     "id": "RN08_07A",
+     "kind": "本編",
+     "file": "RN08_07A_00.msb",
+     "records": 101,
+     "chars": 2042
+    },
+    {
+     "id": "RN08_07I",
+     "kind": "幕間",
+     "file": "RN08_07I_00.msb",
+     "records": 17,
+     "chars": 494
+    },
+    {
+     "id": "RN08_08A",
+     "kind": "本編",
+     "file": "RN08_08A_00.msb",
+     "records": 114,
+     "chars": 2122
+    },
+    {
+     "id": "RN08_08I",
+     "kind": "幕間",
+     "file": "RN08_08I_00.msb",
+     "records": 147,
+     "chars": 3518
+    },
+    {
+     "id": "RN08_09A",
+     "kind": "本編",
+     "file": "RN08_09A_00.msb",
+     "records": 196,
+     "chars": 3800
+    },
+    {
+     "id": "RN08_10A",
+     "kind": "本編",
+     "file": "RN08_10A_00.msb",
+     "records": 121,
+     "chars": 2736
+    },
+    {
+     "id": "RN08_11A",
+     "kind": "本編",
+     "file": "RN08_11A_00.msb",
+     "records": 17,
+     "chars": 365
+    },
+    {
+     "id": "RN08_12A",
+     "kind": "本編",
+     "file": "RN08_12A_00.msb",
+     "records": 5,
+     "chars": 48
+    },
+    {
+     "id": "RN08_13A",
+     "kind": "本編",
+     "file": "RN08_13A_00.msb",
+     "records": 75,
+     "chars": 1333
+    },
+    {
+     "id": "RN08_14A",
+     "kind": "本編",
+     "file": "RN08_14A_00.msb",
+     "records": 28,
+     "chars": 578
+    },
+    {
+     "id": "RN08_15A",
+     "kind": "本編",
+     "file": "RN08_15A_00.msb",
+     "records": 236,
+     "chars": 3925
+    },
+    {
+     "id": "RN08_15I",
+     "kind": "幕間",
+     "file": "RN08_15I_00.msb",
+     "records": 91,
+     "chars": 2138
+    },
+    {
+     "id": "RN08_16A",
+     "kind": "本編",
+     "file": "RN08_16A_00.msb",
+     "records": 91,
+     "chars": 1949
+    },
+    {
+     "id": "RN08_17A",
+     "kind": "本編",
+     "file": "RN08_17A_00.msb",
+     "records": 28,
+     "chars": 664
+    },
+    {
+     "id": "RN08_18A",
+     "kind": "本編",
+     "file": "RN08_18A_00.msb",
+     "records": 83,
+     "chars": 1377
+    },
+    {
+     "id": "RN08_19A",
+     "kind": "本編",
+     "file": "RN08_19A_00.msb",
+     "records": 219,
+     "chars": 3170
+    },
+    {
+     "id": "RN08_20A",
+     "kind": "本編",
+     "file": "RN08_20A_00.msb",
+     "records": 191,
+     "chars": 3740
+    }
+   ]
+  },
+  {
+   "part": "第 9 章",
+   "phase": "PHASE09",
+   "label": "トゥルー",
+   "scripts": "RN09",
+   "records": 2915,
+   "chars": 55944,
+   "scenes": [
+    {
+     "id": "RN09_01I",
+     "kind": "幕間",
+     "file": "RN09_01I_00.msb",
+     "records": 44,
+     "chars": 1008
+    },
+    {
+     "id": "RN09_02A",
+     "kind": "本編",
+     "file": "RN09_02A_00.msb",
+     "records": 370,
+     "chars": 8117
+    },
+    {
+     "id": "RN09_03A",
+     "kind": "本編",
+     "file": "RN09_03A_00.msb",
+     "records": 177,
+     "chars": 3987
+    },
+    {
+     "id": "RN09_04A",
+     "kind": "本編",
+     "file": "RN09_04A_00.msb",
+     "records": 40,
+     "chars": 886
+    },
+    {
+     "id": "RN09_05A",
+     "kind": "本編",
+     "file": "RN09_05A_00.msb",
+     "records": 178,
+     "chars": 3918
+    },
+    {
+     "id": "RN09_05I",
+     "kind": "幕間",
+     "file": "RN09_05I_00.msb",
+     "records": 98,
+     "chars": 2047
+    },
+    {
+     "id": "RN09_06A",
+     "kind": "本編",
+     "file": "RN09_06A_00.msb",
+     "records": 175,
+     "chars": 3495
+    },
+    {
+     "id": "RN09_07A",
+     "kind": "本編",
+     "file": "RN09_07A_00.msb",
+     "records": 55,
+     "chars": 1304
+    },
+    {
+     "id": "RN09_08A",
+     "kind": "本編",
+     "file": "RN09_08A_00.msb",
+     "records": 34,
+     "chars": 704
+    },
+    {
+     "id": "RN09_09A",
+     "kind": "本編",
+     "file": "RN09_09A_00.msb",
+     "records": 13,
+     "chars": 126
+    },
+    {
+     "id": "RN09_10A",
+     "kind": "本編",
+     "file": "RN09_10A_00.msb",
+     "records": 63,
+     "chars": 1306
+    },
+    {
+     "id": "RN09_10I",
+     "kind": "幕間",
+     "file": "RN09_10I_00.msb",
+     "records": 307,
+     "chars": 5441
+    },
+    {
+     "id": "RN09_11A",
+     "kind": "本編",
+     "file": "RN09_11A_00.msb",
+     "records": 314,
+     "chars": 5213
+    },
+    {
+     "id": "RN09_12A",
+     "kind": "本編",
+     "file": "RN09_12A_00.msb",
+     "records": 193,
+     "chars": 3147
+    },
+    {
+     "id": "RN09_12I",
+     "kind": "幕間",
+     "file": "RN09_12I_00.msb",
+     "records": 70,
+     "chars": 1180
+    },
+    {
+     "id": "RN09_13A",
+     "kind": "本編",
+     "file": "RN09_13A_00.msb",
+     "records": 65,
+     "chars": 1208
+    },
+    {
+     "id": "RN09_14A",
+     "kind": "本編",
+     "file": "RN09_14A_00.msb",
+     "records": 84,
+     "chars": 1581
+    },
+    {
+     "id": "RN09_15A",
+     "kind": "本編",
+     "file": "RN09_15A_00.msb",
+     "records": 175,
+     "chars": 3197
+    },
+    {
+     "id": "RN09_15I",
+     "kind": "幕間",
+     "file": "RN09_15I_00.msb",
+     "records": 67,
+     "chars": 1255
+    },
+    {
+     "id": "RN09_16A",
+     "kind": "本編",
+     "file": "RN09_16A_00.msb",
+     "records": 393,
+     "chars": 6824
+    }
+   ]
+  },
+  {
+   "part": "第 10 章",
+   "phase": "PHASE10",
+   "label": "トゥルー",
+   "scripts": "RN10",
+   "records": 1988,
+   "chars": 38384,
+   "scenes": [
+    {
+     "id": "RN10_01A",
+     "kind": "本編",
+     "file": "RN10_01A_00.msb",
+     "records": 34,
+     "chars": 637
+    },
+    {
+     "id": "RN10_02A",
+     "kind": "本編",
+     "file": "RN10_02A_00.msb",
+     "records": 135,
+     "chars": 3244
+    },
+    {
+     "id": "RN10_03A",
+     "kind": "本編",
+     "file": "RN10_03A_00.msb",
+     "records": 128,
+     "chars": 2313
+    },
+    {
+     "id": "RN10_04A",
+     "kind": "本編",
+     "file": "RN10_04A_00.msb",
+     "records": 28,
+     "chars": 433
+    },
+    {
+     "id": "RN10_05A",
+     "kind": "本編",
+     "file": "RN10_05A_00.msb",
+     "records": 59,
+     "chars": 905
+    },
+    {
+     "id": "RN10_06A",
+     "kind": "本編",
+     "file": "RN10_06A_00.msb",
+     "records": 60,
+     "chars": 1237
+    },
+    {
+     "id": "RN10_07A",
+     "kind": "本編",
+     "file": "RN10_07A_00.msb",
+     "records": 89,
+     "chars": 1580
+    },
+    {
+     "id": "RN10_08A",
+     "kind": "本編",
+     "file": "RN10_08A_00.msb",
+     "records": 23,
+     "chars": 513
+    },
+    {
+     "id": "RN10_09A",
+     "kind": "本編",
+     "file": "RN10_09A_00.msb",
+     "records": 99,
+     "chars": 2220
+    },
+    {
+     "id": "RN10_10A",
+     "kind": "本編",
+     "file": "RN10_10A_00.msb",
+     "records": 112,
+     "chars": 1840
+    },
+    {
+     "id": "RN10_11A",
+     "kind": "本編",
+     "file": "RN10_11A_00.msb",
+     "records": 148,
+     "chars": 3581
+    },
+    {
+     "id": "RN10_12A",
+     "kind": "本編",
+     "file": "RN10_12A_00.msb",
+     "records": 257,
+     "chars": 5312
+    },
+    {
+     "id": "RN10_13A",
+     "kind": "本編",
+     "file": "RN10_13A_00.msb",
+     "records": 75,
+     "chars": 1656
+    },
+    {
+     "id": "RN10_13I",
+     "kind": "幕間",
+     "file": "RN10_13I_00.msb",
+     "records": 31,
+     "chars": 468
+    },
+    {
+     "id": "RN10_14A",
+     "kind": "本編",
+     "file": "RN10_14A_00.msb",
+     "records": 359,
+     "chars": 6053
+    },
+    {
+     "id": "RN10_14I",
+     "kind": "幕間",
+     "file": "RN10_14I_00.msb",
+     "records": 212,
+     "chars": 3812
+    },
+    {
+     "id": "RN10_15A",
+     "kind": "本編",
+     "file": "RN10_15A_00.msb",
+     "records": 118,
+     "chars": 1994
+    },
+    {
+     "id": "RN10_15I",
+     "kind": "幕間",
+     "file": "RN10_15I_00.msb",
+     "records": 21,
+     "chars": 586
+    }
+   ]
+  },
+  {
+   "part": "第 11 章",
+   "phase": "PHASE11",
+   "label": "トゥルー",
+   "scripts": "RN11",
+   "records": 2230,
+   "chars": 41336,
+   "scenes": [
+    {
+     "id": "RN11_01I",
+     "kind": "幕間",
+     "file": "RN11_01I_00.msb",
+     "records": 79,
+     "chars": 1744
+    },
+    {
+     "id": "RN11_02A",
+     "kind": "本編",
+     "file": "RN11_02A_00.msb",
+     "records": 232,
+     "chars": 4587
+    },
+    {
+     "id": "RN11_02I",
+     "kind": "幕間",
+     "file": "RN11_02I_00.msb",
+     "records": 106,
+     "chars": 1818
+    },
+    {
+     "id": "RN11_03A",
+     "kind": "本編",
+     "file": "RN11_03A_00.msb",
+     "records": 175,
+     "chars": 3507
+    },
+    {
+     "id": "RN11_03I",
+     "kind": "幕間",
+     "file": "RN11_03I_00.msb",
+     "records": 64,
+     "chars": 1155
+    },
+    {
+     "id": "RN11_04A",
+     "kind": "本編",
+     "file": "RN11_04A_00.msb",
+     "records": 54,
+     "chars": 1317
+    },
+    {
+     "id": "RN11_04I",
+     "kind": "幕間",
+     "file": "RN11_04I_00.msb",
+     "records": 134,
+     "chars": 2511
+    },
+    {
+     "id": "RN11_05A",
+     "kind": "本編",
+     "file": "RN11_05A_00.msb",
+     "records": 194,
+     "chars": 3889
+    },
+    {
+     "id": "RN11_05I",
+     "kind": "幕間",
+     "file": "RN11_05I_00.msb",
+     "records": 125,
+     "chars": 2469
+    },
+    {
+     "id": "RN11_06A",
+     "kind": "本編",
+     "file": "RN11_06A_00.msb",
+     "records": 167,
+     "chars": 3222
+    },
+    {
+     "id": "RN11_07A",
+     "kind": "本編",
+     "file": "RN11_07A_00.msb",
+     "records": 207,
+     "chars": 3563
+    },
+    {
+     "id": "RN11_08A",
+     "kind": "本編",
+     "file": "RN11_08A_00.msb",
+     "records": 38,
+     "chars": 667
+    },
+    {
+     "id": "RN11_09A",
+     "kind": "本編",
+     "file": "RN11_09A_00.msb",
+     "records": 340,
+     "chars": 5728
+    },
+    {
+     "id": "RN11_09I",
+     "kind": "幕間",
+     "file": "RN11_09I_00.msb",
+     "records": 218,
+     "chars": 3560
+    },
+    {
+     "id": "RN11_10A",
+     "kind": "本編",
+     "file": "RN11_10A_00.msb",
+     "records": 97,
+     "chars": 1599
+    }
+   ]
+  },
+  {
+   "part": "第 12 章",
+   "phase": "PHASE12",
+   "label": "トゥルー",
+   "scripts": "RN12",
+   "records": 3672,
+   "chars": 65207,
+   "scenes": [
+    {
+     "id": "RN12_01A",
+     "kind": "本編",
+     "file": "RN12_01A_00.msb",
+     "records": 94,
+     "chars": 1685
+    },
+    {
+     "id": "RN12_02A",
+     "kind": "本編",
+     "file": "RN12_02A_00.msb",
+     "records": 341,
+     "chars": 7300
+    },
+    {
+     "id": "RN12_03A",
+     "kind": "本編",
+     "file": "RN12_03A_00.msb",
+     "records": 200,
+     "chars": 3946
+    },
+    {
+     "id": "RN12_03I",
+     "kind": "幕間",
+     "file": "RN12_03I_00.msb",
+     "records": 188,
+     "chars": 3465
+    },
+    {
+     "id": "RN12_04A",
+     "kind": "本編",
+     "file": "RN12_04A_00.msb",
+     "records": 377,
+     "chars": 7071
+    },
+    {
+     "id": "RN12_04I",
+     "kind": "幕間",
+     "file": "RN12_04I_00.msb",
+     "records": 48,
+     "chars": 1200
+    },
+    {
+     "id": "RN12_05A",
+     "kind": "本編",
+     "file": "RN12_05A_00.msb",
+     "records": 132,
+     "chars": 1969
+    },
+    {
+     "id": "RN12_07A",
+     "kind": "本編",
+     "file": "RN12_07A_00.msb",
+     "records": 110,
+     "chars": 2464
+    },
+    {
+     "id": "RN12_07I",
+     "kind": "幕間",
+     "file": "RN12_07I_00.msb",
+     "records": 61,
+     "chars": 985
+    },
+    {
+     "id": "RN12_08A",
+     "kind": "本編",
+     "file": "RN12_08A_00.msb",
+     "records": 24,
+     "chars": 510
+    },
+    {
+     "id": "RN12_09A",
+     "kind": "本編",
+     "file": "RN12_09A_00.msb",
+     "records": 328,
+     "chars": 6732
+    },
+    {
+     "id": "RN12_10A",
+     "kind": "本編",
+     "file": "RN12_10A_00.msb",
+     "records": 123,
+     "chars": 1627
+    },
+    {
+     "id": "RN12_11A",
+     "kind": "本編",
+     "file": "RN12_11A_00.msb",
+     "records": 70,
+     "chars": 1248
+    },
+    {
+     "id": "RN12_12A",
+     "kind": "本編",
+     "file": "RN12_12A_00.msb",
+     "records": 111,
+     "chars": 2258
+    },
+    {
+     "id": "RN12_13I",
+     "kind": "幕間",
+     "file": "RN12_13I_00.msb",
+     "records": 91,
+     "chars": 1656
+    },
+    {
+     "id": "RN12_14A",
+     "kind": "本編",
+     "file": "RN12_14A_00.msb",
+     "records": 81,
+     "chars": 1330
+    },
+    {
+     "id": "RN12_15A",
+     "kind": "本編",
+     "file": "RN12_15A_00.msb",
+     "records": 99,
+     "chars": 1602
+    },
+    {
+     "id": "RN12_15B",
+     "kind": "分歧",
+     "file": "RN12_15B_00.msb",
+     "records": 65,
+     "chars": 867
+    },
+    {
+     "id": "RN12_15C",
+     "kind": "分歧",
+     "file": "RN12_15C_00.msb",
+     "records": 208,
+     "chars": 2988
+    },
+    {
+     "id": "RN12_15D",
+     "kind": "分歧",
+     "file": "RN12_15D_00.msb",
+     "records": 77,
+     "chars": 1357
+    },
+    {
+     "id": "RN12_15E",
+     "kind": "分歧",
+     "file": "RN12_15E_00.msb",
+     "records": 408,
+     "chars": 5460
+    },
+    {
+     "id": "RN12_15I",
+     "kind": "幕間",
+     "file": "RN12_15I_00.msb",
+     "records": 75,
+     "chars": 1372
+    },
+    {
+     "id": "RN12_15J",
+     "kind": "分歧",
+     "file": "RN12_15J_00.msb",
+     "records": 120,
+     "chars": 1887
+    },
+    {
+     "id": "RN12_15K",
+     "kind": "分歧",
+     "file": "RN12_15K_00.msb",
+     "records": 73,
+     "chars": 1283
+    },
+    {
+     "id": "RN12_15L",
+     "kind": "分歧",
+     "file": "RN12_15L_00.msb",
+     "records": 65,
+     "chars": 1136
+    },
+    {
+     "id": "RN12_16A",
+     "kind": "本編",
+     "file": "RN12_16A_00.msb",
+     "records": 103,
+     "chars": 1809
+    }
+   ]
+  }
+ ],
+ "appendix": [
+  {
+   "part": "附錄：ＴＩＰＳ用語集",
+   "bank": "_TIPS",
+   "records": 913,
+   "chars": 25339,
+   "sections": [
+    "全 1 節　_TIPS（附錄）"
+   ]
+  },
+  {
+   "part": "附錄：Ｔｗｉｐｏ（使用者名冊與貼文）",
+   "bank": "_TWIPO",
+   "records": 4978,
+   "chars": 130940,
+   "sections": [
+    "▸ 使用者名冊（handle ↔ 顯示名）",
+    "▸ 貼文（原文以「正文」為界）",
+    "▸ 測試字串"
+   ]
+  },
+  {
+   "part": "附錄：郵件",
+   "bank": "_MAIL",
+   "records": 222,
+   "chars": 9937,
+   "sections": [
+    "全 1 節　_MAIL（附錄）"
+   ]
+  },
+  {
+   "part": "附錄：地標與資料",
+   "bank": "_GEOTAG",
+   "records": 414,
+   "chars": 7136,
+   "sections": [
+    "全 1 節　_GEOTAG（附錄）"
+   ]
+  }
+ ],
+ "scenes": 292,
+ "flat": {
+  "records": 44334,
+  "chars": 909902
+ },
+ "tree": {
+  "records": 44334,
+  "chars": 909902,
+  "parts": 16,
+  "sections": 299,
+  "raw_replay_records": 44338
+ },
+ "layers": [
+  {
+   "part": "第 1 章　ＰＨＡＳＥ01（共通）",
+   "records": 4803,
+   "chars": 101521,
+   "sections": [
+    {
+     "title": "第 1 節　RN01_00A（本編）",
+     "records": 64,
+     "chars": 1130
+    },
+    {
+     "title": "第 2 節　RN01_01A（本編）",
+     "records": 292,
+     "chars": 7196
+    },
+    {
+     "title": "第 3 節　RN01_01I（幕間）",
+     "records": 94,
+     "chars": 2396
+    },
+    {
+     "title": "第 4 節　RN01_02A（本編）",
+     "records": 122,
+     "chars": 2776
+    },
+    {
+     "title": "第 5 節　RN01_03A（本編）",
+     "records": 81,
+     "chars": 2122
+    },
+    {
+     "title": "第 6 節　RN01_04A（本編）",
+     "records": 65,
+     "chars": 1323
+    },
+    {
+     "title": "第 7 節　RN01_05A（本編）",
+     "records": 216,
+     "chars": 5326
+    },
+    {
+     "title": "第 8 節　RN01_05I（幕間）",
+     "records": 25,
+     "chars": 512
+    },
+    {
+     "title": "第 9 節　RN01_06A（本編）",
+     "records": 64,
+     "chars": 1294
+    },
+    {
+     "title": "第 10 節　RN01_07A（本編）",
+     "records": 229,
+     "chars": 4972
+    },
+    {
+     "title": "第 11 節　RN01_08A（本編）",
+     "records": 15,
+     "chars": 277
+    },
+    {
+     "title": "第 12 節　RN01_09A（本編）",
+     "records": 70,
+     "chars": 1284
+    },
+    {
+     "title": "第 13 節　RN01_09I（幕間）",
+     "records": 138,
+     "chars": 3215
+    },
+    {
+     "title": "第 14 節　RN01_10A（本編）",
+     "records": 139,
+     "chars": 3216
+    },
+    {
+     "title": "第 15 節　RN01_11A（本編）",
+     "records": 152,
+     "chars": 2841
+    },
+    {
+     "title": "第 16 節　RN01_12A（本編）",
+     "records": 138,
+     "chars": 3026
+    },
+    {
+     "title": "第 17 節　RN01_12I（幕間）",
+     "records": 32,
+     "chars": 701
+    },
+    {
+     "title": "第 18 節　RN01_13A（本編）",
+     "records": 89,
+     "chars": 1973
+    },
+    {
+     "title": "第 19 節　RN01_14A（本編）",
+     "records": 33,
+     "chars": 731
+    },
+    {
+     "title": "第 20 節　RN01_14I（幕間）",
+     "records": 90,
+     "chars": 1814
+    },
+    {
+     "title": "第 21 節　RN01_15A（本編）",
+     "records": 52,
+     "chars": 1076
+    },
+    {
+     "title": "第 22 節　RN01_15I（幕間）",
+     "records": 135,
+     "chars": 2595
+    },
+    {
+     "title": "第 23 節　RN01_16A（本編）",
+     "records": 39,
+     "chars": 981
+    },
+    {
+     "title": "第 24 節　RN01_17A（本編）",
+     "records": 67,
+     "chars": 1398
+    },
+    {
+     "title": "第 25 節　RN01_18A（本編）",
+     "records": 168,
+     "chars": 3309
+    },
+    {
+     "title": "第 26 節　RN01_19A（本編）",
+     "records": 173,
+     "chars": 3187
+    },
+    {
+     "title": "第 27 節　RN01_20A（本編）",
+     "records": 101,
+     "chars": 2371
+    },
+    {
+     "title": "第 28 節　RN01_21A（本編）",
+     "records": 70,
+     "chars": 1437
+    },
+    {
+     "title": "第 29 節　RN01_22A（本編）",
+     "records": 152,
+     "chars": 3082
+    },
+    {
+     "title": "第 30 節　RN01_22I（幕間）",
+     "records": 37,
+     "chars": 744
+    },
+    {
+     "title": "第 31 節　RN01_23A（本編）",
+     "records": 185,
+     "chars": 4134
+    },
+    {
+     "title": "第 32 節　RN01_23I（幕間）",
+     "records": 50,
+     "chars": 901
+    },
+    {
+     "title": "第 33 節　RN01_24A（本編）",
+     "records": 131,
+     "chars": 2533
+    },
+    {
+     "title": "第 34 節　RN01_25A（本編）",
+     "records": 284,
+     "chars": 5273
+    },
+    {
+     "title": "第 35 節　RN01_26A（本編）",
+     "records": 120,
+     "chars": 2446
+    },
+    {
+     "title": "第 36 節　RN01_27A（本編）",
+     "records": 117,
+     "chars": 2684
+    },
+    {
+     "title": "第 37 節　RN01_28A（本編）",
+     "records": 315,
+     "chars": 5972
+    },
+    {
+     "title": "第 38 節　RN01_28I（幕間）",
+     "records": 37,
+     "chars": 702
+    },
+    {
+     "title": "第 39 節　RN01_29A（本編）",
+     "records": 61,
+     "chars": 1238
+    },
+    {
+     "title": "第 40 節　RN01_30A（本編）",
+     "records": 71,
+     "chars": 1268
+    },
+    {
+     "title": "第 41 節　RN01_31A（本編）",
+     "records": 290,
+     "chars": 6065
+    }
+   ]
+  },
+  {
+   "part": "第 2 章　ＰＨＡＳＥ02（共通）",
+   "records": 3157,
+   "chars": 63211,
+   "sections": [
+    {
+     "title": "第 1 節　RN02_01A（本編）",
+     "records": 49,
+     "chars": 1077
+    },
+    {
+     "title": "第 2 節　RN02_01I（幕間）",
+     "records": 124,
+     "chars": 2737
+    },
+    {
+     "title": "第 3 節　RN02_02A（本編）",
+     "records": 139,
+     "chars": 3162
+    },
+    {
+     "title": "第 4 節　RN02_02I（幕間）",
+     "records": 74,
+     "chars": 1082
+    },
+    {
+     "title": "第 5 節　RN02_03A（本編）",
+     "records": 86,
+     "chars": 1597
+    },
+    {
+     "title": "第 6 節　RN02_03I（幕間）",
+     "records": 53,
+     "chars": 1174
+    },
+    {
+     "title": "第 7 節　RN02_04A（本編）",
+     "records": 200,
+     "chars": 3561
+    },
+    {
+     "title": "第 8 節　RN02_04I（幕間）",
+     "records": 223,
+     "chars": 4707
+    },
+    {
+     "title": "第 9 節　RN02_05A（本編）",
+     "records": 94,
+     "chars": 1784
+    },
+    {
+     "title": "第 10 節　RN02_06A（本編）",
+     "records": 120,
+     "chars": 2520
+    },
+    {
+     "title": "第 11 節　RN02_07A（本編）",
+     "records": 137,
+     "chars": 2733
+    },
+    {
+     "title": "第 12 節　RN02_08A（本編）",
+     "records": 264,
+     "chars": 5344
+    },
+    {
+     "title": "第 13 節　RN02_08I（幕間）",
+     "records": 102,
+     "chars": 2063
+    },
+    {
+     "title": "第 14 節　RN02_09A（本編）",
+     "records": 98,
+     "chars": 1838
+    },
+    {
+     "title": "第 15 節　RN02_10A（本編）",
+     "records": 163,
+     "chars": 3092
+    },
+    {
+     "title": "第 16 節　RN02_11A（本編）",
+     "records": 102,
+     "chars": 2041
+    },
+    {
+     "title": "第 17 節　RN02_12A（本編）",
+     "records": 169,
+     "chars": 3357
+    },
+    {
+     "title": "第 18 節　RN02_12I（幕間）",
+     "records": 25,
+     "chars": 354
+    },
+    {
+     "title": "第 19 節　RN02_13A（本編）",
+     "records": 252,
+     "chars": 5812
+    },
+    {
+     "title": "第 20 節　RN02_14A（本編）",
+     "records": 485,
+     "chars": 9036
+    },
+    {
+     "title": "第 21 節　RN02_14I（幕間）",
+     "records": 52,
+     "chars": 1026
+    },
+    {
+     "title": "第 22 節　RN02_15A（本編）",
+     "records": 61,
+     "chars": 1542
+    },
+    {
+     "title": "第 23 節　RN02_16A（本編）",
+     "records": 38,
+     "chars": 606
+    },
+    {
+     "title": "第 24 節　RN02_16I（幕間）",
+     "records": 47,
+     "chars": 966
+    }
+   ]
+  },
+  {
+   "part": "第 3 章　ＰＨＡＳＥ03（共通）",
+   "records": 3195,
+   "chars": 61152,
+   "sections": [
+    {
+     "title": "第 1 節　RN03_01I（幕間）",
+     "records": 56,
+     "chars": 1306
+    },
+    {
+     "title": "第 2 節　RN03_02A（本編）",
+     "records": 143,
+     "chars": 2684
+    },
+    {
+     "title": "第 3 節　RN03_03A（本編）",
+     "records": 207,
+     "chars": 3901
+    },
+    {
+     "title": "第 4 節　RN03_04A（本編）",
+     "records": 455,
+     "chars": 8296
+    },
+    {
+     "title": "第 5 節　RN03_04I（幕間）",
+     "records": 128,
+     "chars": 1940
+    },
+    {
+     "title": "第 6 節　RN03_05A（本編）",
+     "records": 111,
+     "chars": 2301
+    },
+    {
+     "title": "第 7 節　RN03_05I（幕間）",
+     "records": 120,
+     "chars": 2517
+    },
+    {
+     "title": "第 8 節　RN03_06A（本編）",
+     "records": 82,
+     "chars": 1764
+    },
+    {
+     "title": "第 9 節　RN03_07A（本編）",
+     "records": 460,
+     "chars": 8852
+    },
+    {
+     "title": "第 10 節　RN03_08A（本編）",
+     "records": 87,
+     "chars": 2172
+    },
+    {
+     "title": "第 11 節　RN03_08I（幕間）",
+     "records": 88,
+     "chars": 1625
+    },
+    {
+     "title": "第 12 節　RN03_09A（本編）",
+     "records": 173,
+     "chars": 3404
+    },
+    {
+     "title": "第 13 節　RN03_10A（本編）",
+     "records": 338,
+     "chars": 6215
+    },
+    {
+     "title": "第 14 節　RN03_11A（本編）",
+     "records": 59,
+     "chars": 1063
+    },
+    {
+     "title": "第 15 節　RN03_12A（本編）",
+     "records": 138,
+     "chars": 3140
+    },
+    {
+     "title": "第 16 節　RN03_13A（本編）",
+     "records": 60,
+     "chars": 972
+    },
+    {
+     "title": "第 17 節　RN03_14A（本編）",
+     "records": 73,
+     "chars": 1223
+    },
+    {
+     "title": "第 18 節　RN03_14I（幕間）",
+     "records": 136,
+     "chars": 2454
+    },
+    {
+     "title": "第 19 節　RN03_15A（本編）",
+     "records": 149,
+     "chars": 2778
+    },
+    {
+     "title": "第 20 節　RN03_16A（本編）",
+     "records": 132,
+     "chars": 2545
+    }
+   ]
+  },
+  {
+   "part": "第 4 章　ＰＨＡＳＥ04（共通）",
+   "records": 3518,
+   "chars": 68596,
+   "sections": [
+    {
+     "title": "第 1 節　RN04_02A（本編）",
+     "records": 344,
+     "chars": 7316
+    },
+    {
+     "title": "第 2 節　RN04_02I（幕間）",
+     "records": 144,
+     "chars": 3329
+    },
+    {
+     "title": "第 3 節　RN04_03A（本編）",
+     "records": 172,
+     "chars": 3781
+    },
+    {
+     "title": "第 4 節　RN04_04A（本編）",
+     "records": 81,
+     "chars": 1425
+    },
+    {
+     "title": "第 5 節　RN04_04I（幕間）",
+     "records": 57,
+     "chars": 819
+    },
+    {
+     "title": "第 6 節　RN04_05A（本編）",
+     "records": 248,
+     "chars": 4294
+    },
+    {
+     "title": "第 7 節　RN04_06A（本編）",
+     "records": 105,
+     "chars": 2080
+    },
+    {
+     "title": "第 8 節　RN04_07A（本編）",
+     "records": 195,
+     "chars": 3989
+    },
+    {
+     "title": "第 9 節　RN04_07I（幕間）",
+     "records": 99,
+     "chars": 2051
+    },
+    {
+     "title": "第 10 節　RN04_08A（本編）",
+     "records": 105,
+     "chars": 1854
+    },
+    {
+     "title": "第 11 節　RN04_09A（本編）",
+     "records": 90,
+     "chars": 1732
+    },
+    {
+     "title": "第 12 節　RN04_09I（幕間）",
+     "records": 229,
+     "chars": 4361
+    },
+    {
+     "title": "第 13 節　RN04_10A（本編）",
+     "records": 279,
+     "chars": 5048
+    },
+    {
+     "title": "第 14 節　RN04_10I（幕間）",
+     "records": 217,
+     "chars": 4612
+    },
+    {
+     "title": "第 15 節　RN04_11A（本編）",
+     "records": 168,
+     "chars": 3415
+    },
+    {
+     "title": "第 16 節　RN04_12A（本編）",
+     "records": 101,
+     "chars": 2295
+    },
+    {
+     "title": "第 17 節　RN04_13A（本編）",
+     "records": 52,
+     "chars": 990
+    },
+    {
+     "title": "第 18 節　RN04_14A（本編）",
+     "records": 82,
+     "chars": 1535
+    },
+    {
+     "title": "第 19 節　RN04_15A（本編）",
+     "records": 346,
+     "chars": 6419
+    },
+    {
+     "title": "第 20 節　RN04_15I（幕間）",
+     "records": 158,
+     "chars": 3073
+    },
+    {
+     "title": "第 21 節　RN04_16A（本編）",
+     "records": 135,
+     "chars": 2445
+    },
+    {
+     "title": "第 22 節　RN04_16I（幕間）",
+     "records": 33,
+     "chars": 513
+    },
+    {
+     "title": "第 23 節　RN04_17A（本編）",
+     "records": 78,
+     "chars": 1220
+    }
+   ]
+  },
+  {
+   "part": "第 5 章　ＰＨＡＳＥ05（綯線）",
+   "records": 4329,
+   "chars": 85495,
+   "sections": [
+    {
+     "title": "第 1 節　RN05_01A（本編）",
+     "records": 152,
+     "chars": 3563
+    },
+    {
+     "title": "第 2 節　RN05_02A（本編）",
+     "records": 276,
+     "chars": 5438
+    },
+    {
+     "title": "第 3 節　RN05_03A（本編）",
+     "records": 288,
+     "chars": 5457
+    },
+    {
+     "title": "第 4 節　RN05_03I（幕間）",
+     "records": 37,
+     "chars": 722
+    },
+    {
+     "title": "第 5 節　RN05_04A（本編）",
+     "records": 85,
+     "chars": 1831
+    },
+    {
+     "title": "第 6 節　RN05_05A（本編）",
+     "records": 860,
+     "chars": 17622
+    },
+    {
+     "title": "第 7 節　RN05_05I（幕間）",
+     "records": 69,
+     "chars": 1198
+    },
+    {
+     "title": "第 8 節　RN05_06A（本編）",
+     "records": 260,
+     "chars": 5722
+    },
+    {
+     "title": "第 9 節　RN05_06I（幕間）",
+     "records": 120,
+     "chars": 2141
+    },
+    {
+     "title": "第 10 節　RN05_07A（本編）",
+     "records": 163,
+     "chars": 3473
+    },
+    {
+     "title": "第 11 節　RN05_08A（本編）",
+     "records": 69,
+     "chars": 1385
+    },
+    {
+     "title": "第 12 節　RN05_09A（本編）",
+     "records": 49,
+     "chars": 1105
+    },
+    {
+     "title": "第 13 節　RN05_10A（本編）",
+     "records": 38,
+     "chars": 678
+    },
+    {
+     "title": "第 14 節　RN05_11A（本編）",
+     "records": 12,
+     "chars": 308
+    },
+    {
+     "title": "第 15 節　RN05_12A（本編）",
+     "records": 93,
+     "chars": 1395
+    },
+    {
+     "title": "第 16 節　RN05_13A（本編）",
+     "records": 150,
+     "chars": 3027
+    },
+    {
+     "title": "第 17 節　RN05_14A（本編）",
+     "records": 113,
+     "chars": 2086
+    },
+    {
+     "title": "第 18 節　RN05_15A（本編）",
+     "records": 50,
+     "chars": 987
+    },
+    {
+     "title": "第 19 節　RN05_16A（本編）",
+     "records": 9,
+     "chars": 84
+    },
+    {
+     "title": "第 20 節　RN05_17A（本編）",
+     "records": 132,
+     "chars": 3094
+    },
+    {
+     "title": "第 21 節　RN05_17I（幕間）",
+     "records": 36,
+     "chars": 787
+    },
+    {
+     "title": "第 22 節　RN05_18A（本編）",
+     "records": 55,
+     "chars": 853
+    },
+    {
+     "title": "第 23 節　RN05_19A（本編）",
+     "records": 115,
+     "chars": 2027
+    },
+    {
+     "title": "第 24 節　RN05_19I（幕間）",
+     "records": 38,
+     "chars": 600
+    },
+    {
+     "title": "第 25 節　RN05_20A（本編）",
+     "records": 62,
+     "chars": 1236
+    },
+    {
+     "title": "第 26 節　RN05_21A（本編）",
+     "records": 321,
+     "chars": 6319
+    },
+    {
+     "title": "第 27 節　RN05_22A（本編）",
+     "records": 24,
+     "chars": 381
+    },
+    {
+     "title": "第 28 節　RN05_23A（本編）",
+     "records": 87,
+     "chars": 1677
+    },
+    {
+     "title": "第 29 節　RN05_24A（本編）",
+     "records": 126,
+     "chars": 2353
+    },
+    {
+     "title": "第 30 節　RN05_25A（本編）",
+     "records": 60,
+     "chars": 1080
+    },
+    {
+     "title": "第 31 節　RN05_25I（幕間）",
+     "records": 25,
+     "chars": 537
+    },
+    {
+     "title": "第 32 節　RN05_26A（本編）",
+     "records": 138,
+     "chars": 2568
+    },
+    {
+     "title": "第 33 節　RN05_27A（本編）",
+     "records": 125,
+     "chars": 2100
+    },
+    {
+     "title": "第 34 節　RN05_28A（本編）",
+     "records": 92,
+     "chars": 1661
+    }
+   ]
+  },
+  {
+   "part": "第 6 章　ＰＨＡＳＥ06（淳和線）",
+   "records": 2437,
+   "chars": 47160,
+   "sections": [
+    {
+     "title": "第 1 節　RN06_01I（幕間）",
+     "records": 49,
+     "chars": 941
+    },
+    {
+     "title": "第 2 節　RN06_02A（本編）",
+     "records": 78,
+     "chars": 1996
+    },
+    {
+     "title": "第 3 節　RN06_03A（本編）",
+     "records": 195,
+     "chars": 4042
+    },
+    {
+     "title": "第 4 節　RN06_03I（幕間）",
+     "records": 92,
+     "chars": 1586
+    },
+    {
+     "title": "第 5 節　RN06_04A（本編）",
+     "records": 181,
+     "chars": 3283
+    },
+    {
+     "title": "第 6 節　RN06_04I（幕間）",
+     "records": 101,
+     "chars": 2205
+    },
+    {
+     "title": "第 7 節　RN06_05A（本編）",
+     "records": 250,
+     "chars": 4781
+    },
+    {
+     "title": "第 8 節　RN06_06A（本編）",
+     "records": 89,
+     "chars": 1654
+    },
+    {
+     "title": "第 9 節　RN06_07A（本編）",
+     "records": 60,
+     "chars": 1081
+    },
+    {
+     "title": "第 10 節　RN06_08A（本編）",
+     "records": 38,
+     "chars": 822
+    },
+    {
+     "title": "第 11 節　RN06_09A（本編）",
+     "records": 62,
+     "chars": 1371
+    },
+    {
+     "title": "第 12 節　RN06_10A（本編）",
+     "records": 22,
+     "chars": 429
+    },
+    {
+     "title": "第 13 節　RN06_11A（本編）",
+     "records": 7,
+     "chars": 182
+    },
+    {
+     "title": "第 14 節　RN06_11I（幕間）",
+     "records": 80,
+     "chars": 1419
+    },
+    {
+     "title": "第 15 節　RN06_12A（本編）",
+     "records": 124,
+     "chars": 2015
+    },
+    {
+     "title": "第 16 節　RN06_13A（本編）",
+     "records": 69,
+     "chars": 1363
+    },
+    {
+     "title": "第 17 節　RN06_14A（本編）",
+     "records": 7,
+     "chars": 93
+    },
+    {
+     "title": "第 18 節　RN06_15A（本編）",
+     "records": 57,
+     "chars": 1193
+    },
+    {
+     "title": "第 19 節　RN06_16A（本編）",
+     "records": 150,
+     "chars": 2916
+    },
+    {
+     "title": "第 20 節　RN06_17A（本編）",
+     "records": 111,
+     "chars": 2189
+    },
+    {
+     "title": "第 21 節　RN06_18A（本編）",
+     "records": 81,
+     "chars": 1710
+    },
+    {
+     "title": "第 22 節　RN06_18I（幕間）",
+     "records": 186,
+     "chars": 3493
+    },
+    {
+     "title": "第 23 節　RN06_19A（本編）",
+     "records": 90,
+     "chars": 1552
+    },
+    {
+     "title": "第 24 節　RN06_20A（本編）",
+     "records": 134,
+     "chars": 2619
+    },
+    {
+     "title": "第 25 節　RN06_21A（本編）",
+     "records": 124,
+     "chars": 2225
+    }
+   ]
+  },
+  {
+   "part": "第 7 章　ＰＨＡＳＥ07（芙勞線）",
+   "records": 2953,
+   "chars": 57217,
+   "sections": [
+    {
+     "title": "第 1 節　RN07_01I（幕間）",
+     "records": 88,
+     "chars": 1664
+    },
+    {
+     "title": "第 2 節　RN07_02A（本編）",
+     "records": 107,
+     "chars": 2074
+    },
+    {
+     "title": "第 3 節　RN07_02I（幕間）",
+     "records": 203,
+     "chars": 3775
+    },
+    {
+     "title": "第 4 節　RN07_03A（本編）",
+     "records": 51,
+     "chars": 1084
+    },
+    {
+     "title": "第 5 節　RN07_04A（本編）",
+     "records": 381,
+     "chars": 7848
+    },
+    {
+     "title": "第 6 節　RN07_05A（本編）",
+     "records": 98,
+     "chars": 2340
+    },
+    {
+     "title": "第 7 節　RN07_06A（本編）",
+     "records": 7,
+     "chars": 52
+    },
+    {
+     "title": "第 8 節　RN07_07A（本編）",
+     "records": 60,
+     "chars": 1194
+    },
+    {
+     "title": "第 9 節　RN07_07I（幕間）",
+     "records": 118,
+     "chars": 2041
+    },
+    {
+     "title": "第 10 節　RN07_08A（本編）",
+     "records": 70,
+     "chars": 1690
+    },
+    {
+     "title": "第 11 節　RN07_08I（幕間）",
+     "records": 240,
+     "chars": 5013
+    },
+    {
+     "title": "第 12 節　RN07_09A（本編）",
+     "records": 144,
+     "chars": 2514
+    },
+    {
+     "title": "第 13 節　RN07_10A（本編）",
+     "records": 286,
+     "chars": 6080
+    },
+    {
+     "title": "第 14 節　RN07_10I（幕間）",
+     "records": 40,
+     "chars": 830
+    },
+    {
+     "title": "第 15 節　RN07_11A（本編）",
+     "records": 117,
+     "chars": 2311
+    },
+    {
+     "title": "第 16 節　RN07_12A（本編）",
+     "records": 32,
+     "chars": 458
+    },
+    {
+     "title": "第 17 節　RN07_13A（本編）",
+     "records": 102,
+     "chars": 1910
+    },
+    {
+     "title": "第 18 節　RN07_14A（本編）",
+     "records": 309,
+     "chars": 5739
+    },
+    {
+     "title": "第 19 節　RN07_15A（本編）",
+     "records": 107,
+     "chars": 1988
+    },
+    {
+     "title": "第 20 節　RN07_16A（本編）",
+     "records": 99,
+     "chars": 1582
+    },
+    {
+     "title": "第 21 節　RN07_17A（本編）",
+     "records": 210,
+     "chars": 3349
+    },
+    {
+     "title": "第 22 節　RN07_18A（本編）",
+     "records": 84,
+     "chars": 1681
+    }
+   ]
+  },
+  {
+   "part": "第 8 章　ＰＨＡＳＥ08（愛理線）",
+   "records": 2614,
+   "chars": 51451,
+   "sections": [
+    {
+     "title": "第 1 節　RN08_01I（幕間）",
+     "records": 32,
+     "chars": 598
+    },
+    {
+     "title": "第 2 節　RN08_02A（本編）",
+     "records": 120,
+     "chars": 2933
+    },
+    {
+     "title": "第 3 節　RN08_03A（本編）",
+     "records": 166,
+     "chars": 3478
+    },
+    {
+     "title": "第 4 節　RN08_03I（幕間）",
+     "records": 128,
+     "chars": 2649
+    },
+    {
+     "title": "第 5 節　RN08_04A（本編）",
+     "records": 212,
+     "chars": 3693
+    },
+    {
+     "title": "第 6 節　RN08_05A（本編）",
+     "records": 122,
+     "chars": 2529
+    },
+    {
+     "title": "第 7 節　RN08_06A（本編）",
+     "records": 74,
+     "chars": 1572
+    },
+    {
+     "title": "第 8 節　RN08_07A（本編）",
+     "records": 101,
+     "chars": 2042
+    },
+    {
+     "title": "第 9 節　RN08_07I（幕間）",
+     "records": 17,
+     "chars": 494
+    },
+    {
+     "title": "第 10 節　RN08_08A（本編）",
+     "records": 114,
+     "chars": 2122
+    },
+    {
+     "title": "第 11 節　RN08_08I（幕間）",
+     "records": 147,
+     "chars": 3518
+    },
+    {
+     "title": "第 12 節　RN08_09A（本編）",
+     "records": 196,
+     "chars": 3800
+    },
+    {
+     "title": "第 13 節　RN08_10A（本編）",
+     "records": 121,
+     "chars": 2736
+    },
+    {
+     "title": "第 14 節　RN08_11A（本編）",
+     "records": 17,
+     "chars": 365
+    },
+    {
+     "title": "第 15 節　RN08_12A（本編）",
+     "records": 5,
+     "chars": 48
+    },
+    {
+     "title": "第 16 節　RN08_13A（本編）",
+     "records": 75,
+     "chars": 1333
+    },
+    {
+     "title": "第 17 節　RN08_14A（本編）",
+     "records": 28,
+     "chars": 578
+    },
+    {
+     "title": "第 18 節　RN08_15A（本編）",
+     "records": 236,
+     "chars": 3925
+    },
+    {
+     "title": "第 19 節　RN08_15I（幕間）",
+     "records": 91,
+     "chars": 2138
+    },
+    {
+     "title": "第 20 節　RN08_16A（本編）",
+     "records": 91,
+     "chars": 1949
+    },
+    {
+     "title": "第 21 節　RN08_17A（本編）",
+     "records": 28,
+     "chars": 664
+    },
+    {
+     "title": "第 22 節　RN08_18A（本編）",
+     "records": 83,
+     "chars": 1377
+    },
+    {
+     "title": "第 23 節　RN08_19A（本編）",
+     "records": 219,
+     "chars": 3170
+    },
+    {
+     "title": "第 24 節　RN08_20A（本編）",
+     "records": 191,
+     "chars": 3740
+    }
+   ]
+  },
+  {
+   "part": "第 9 章　ＰＨＡＳＥ09（トゥルー）",
+   "records": 2915,
+   "chars": 55944,
+   "sections": [
+    {
+     "title": "第 1 節　RN09_01I（幕間）",
+     "records": 44,
+     "chars": 1008
+    },
+    {
+     "title": "第 2 節　RN09_02A（本編）",
+     "records": 370,
+     "chars": 8117
+    },
+    {
+     "title": "第 3 節　RN09_03A（本編）",
+     "records": 177,
+     "chars": 3987
+    },
+    {
+     "title": "第 4 節　RN09_04A（本編）",
+     "records": 40,
+     "chars": 886
+    },
+    {
+     "title": "第 5 節　RN09_05A（本編）",
+     "records": 178,
+     "chars": 3918
+    },
+    {
+     "title": "第 6 節　RN09_05I（幕間）",
+     "records": 98,
+     "chars": 2047
+    },
+    {
+     "title": "第 7 節　RN09_06A（本編）",
+     "records": 175,
+     "chars": 3495
+    },
+    {
+     "title": "第 8 節　RN09_07A（本編）",
+     "records": 55,
+     "chars": 1304
+    },
+    {
+     "title": "第 9 節　RN09_08A（本編）",
+     "records": 34,
+     "chars": 704
+    },
+    {
+     "title": "第 10 節　RN09_09A（本編）",
+     "records": 13,
+     "chars": 126
+    },
+    {
+     "title": "第 11 節　RN09_10A（本編）",
+     "records": 63,
+     "chars": 1306
+    },
+    {
+     "title": "第 12 節　RN09_10I（幕間）",
+     "records": 307,
+     "chars": 5441
+    },
+    {
+     "title": "第 13 節　RN09_11A（本編）",
+     "records": 314,
+     "chars": 5213
+    },
+    {
+     "title": "第 14 節　RN09_12A（本編）",
+     "records": 193,
+     "chars": 3147
+    },
+    {
+     "title": "第 15 節　RN09_12I（幕間）",
+     "records": 70,
+     "chars": 1180
+    },
+    {
+     "title": "第 16 節　RN09_13A（本編）",
+     "records": 65,
+     "chars": 1208
+    },
+    {
+     "title": "第 17 節　RN09_14A（本編）",
+     "records": 84,
+     "chars": 1581
+    },
+    {
+     "title": "第 18 節　RN09_15A（本編）",
+     "records": 175,
+     "chars": 3197
+    },
+    {
+     "title": "第 19 節　RN09_15I（幕間）",
+     "records": 67,
+     "chars": 1255
+    },
+    {
+     "title": "第 20 節　RN09_16A（本編）",
+     "records": 393,
+     "chars": 6824
+    }
+   ]
+  },
+  {
+   "part": "第 10 章　ＰＨＡＳＥ10（トゥルー）",
+   "records": 1988,
+   "chars": 38384,
+   "sections": [
+    {
+     "title": "第 1 節　RN10_01A（本編）",
+     "records": 34,
+     "chars": 637
+    },
+    {
+     "title": "第 2 節　RN10_02A（本編）",
+     "records": 135,
+     "chars": 3244
+    },
+    {
+     "title": "第 3 節　RN10_03A（本編）",
+     "records": 128,
+     "chars": 2313
+    },
+    {
+     "title": "第 4 節　RN10_04A（本編）",
+     "records": 28,
+     "chars": 433
+    },
+    {
+     "title": "第 5 節　RN10_05A（本編）",
+     "records": 59,
+     "chars": 905
+    },
+    {
+     "title": "第 6 節　RN10_06A（本編）",
+     "records": 60,
+     "chars": 1237
+    },
+    {
+     "title": "第 7 節　RN10_07A（本編）",
+     "records": 89,
+     "chars": 1580
+    },
+    {
+     "title": "第 8 節　RN10_08A（本編）",
+     "records": 23,
+     "chars": 513
+    },
+    {
+     "title": "第 9 節　RN10_09A（本編）",
+     "records": 99,
+     "chars": 2220
+    },
+    {
+     "title": "第 10 節　RN10_10A（本編）",
+     "records": 112,
+     "chars": 1840
+    },
+    {
+     "title": "第 11 節　RN10_11A（本編）",
+     "records": 148,
+     "chars": 3581
+    },
+    {
+     "title": "第 12 節　RN10_12A（本編）",
+     "records": 257,
+     "chars": 5312
+    },
+    {
+     "title": "第 13 節　RN10_13A（本編）",
+     "records": 75,
+     "chars": 1656
+    },
+    {
+     "title": "第 14 節　RN10_13I（幕間）",
+     "records": 31,
+     "chars": 468
+    },
+    {
+     "title": "第 15 節　RN10_14A（本編）",
+     "records": 359,
+     "chars": 6053
+    },
+    {
+     "title": "第 16 節　RN10_14I（幕間）",
+     "records": 212,
+     "chars": 3812
+    },
+    {
+     "title": "第 17 節　RN10_15A（本編）",
+     "records": 118,
+     "chars": 1994
+    },
+    {
+     "title": "第 18 節　RN10_15I（幕間）",
+     "records": 21,
+     "chars": 586
+    }
+   ]
+  },
+  {
+   "part": "第 11 章　ＰＨＡＳＥ11（トゥルー）",
+   "records": 2230,
+   "chars": 41336,
+   "sections": [
+    {
+     "title": "第 1 節　RN11_01I（幕間）",
+     "records": 79,
+     "chars": 1744
+    },
+    {
+     "title": "第 2 節　RN11_02A（本編）",
+     "records": 232,
+     "chars": 4587
+    },
+    {
+     "title": "第 3 節　RN11_02I（幕間）",
+     "records": 106,
+     "chars": 1818
+    },
+    {
+     "title": "第 4 節　RN11_03A（本編）",
+     "records": 175,
+     "chars": 3507
+    },
+    {
+     "title": "第 5 節　RN11_03I（幕間）",
+     "records": 64,
+     "chars": 1155
+    },
+    {
+     "title": "第 6 節　RN11_04A（本編）",
+     "records": 54,
+     "chars": 1317
+    },
+    {
+     "title": "第 7 節　RN11_04I（幕間）",
+     "records": 134,
+     "chars": 2511
+    },
+    {
+     "title": "第 8 節　RN11_05A（本編）",
+     "records": 194,
+     "chars": 3889
+    },
+    {
+     "title": "第 9 節　RN11_05I（幕間）",
+     "records": 125,
+     "chars": 2469
+    },
+    {
+     "title": "第 10 節　RN11_06A（本編）",
+     "records": 167,
+     "chars": 3222
+    },
+    {
+     "title": "第 11 節　RN11_07A（本編）",
+     "records": 207,
+     "chars": 3563
+    },
+    {
+     "title": "第 12 節　RN11_08A（本編）",
+     "records": 38,
+     "chars": 667
+    },
+    {
+     "title": "第 13 節　RN11_09A（本編）",
+     "records": 340,
+     "chars": 5728
+    },
+    {
+     "title": "第 14 節　RN11_09I（幕間）",
+     "records": 218,
+     "chars": 3560
+    },
+    {
+     "title": "第 15 節　RN11_10A（本編）",
+     "records": 97,
+     "chars": 1599
+    }
+   ]
+  },
+  {
+   "part": "第 12 章　ＰＨＡＳＥ12（トゥルー）",
+   "records": 3672,
+   "chars": 65207,
+   "sections": [
+    {
+     "title": "第 1 節　RN12_01A（本編）",
+     "records": 94,
+     "chars": 1685
+    },
+    {
+     "title": "第 2 節　RN12_02A（本編）",
+     "records": 341,
+     "chars": 7300
+    },
+    {
+     "title": "第 3 節　RN12_03A（本編）",
+     "records": 200,
+     "chars": 3946
+    },
+    {
+     "title": "第 4 節　RN12_03I（幕間）",
+     "records": 188,
+     "chars": 3465
+    },
+    {
+     "title": "第 5 節　RN12_04A（本編）",
+     "records": 377,
+     "chars": 7071
+    },
+    {
+     "title": "第 6 節　RN12_04I（幕間）",
+     "records": 48,
+     "chars": 1200
+    },
+    {
+     "title": "第 7 節　RN12_05A（本編）",
+     "records": 132,
+     "chars": 1969
+    },
+    {
+     "title": "第 8 節　RN12_07A（本編）",
+     "records": 110,
+     "chars": 2464
+    },
+    {
+     "title": "第 9 節　RN12_07I（幕間）",
+     "records": 61,
+     "chars": 985
+    },
+    {
+     "title": "第 10 節　RN12_08A（本編）",
+     "records": 24,
+     "chars": 510
+    },
+    {
+     "title": "第 11 節　RN12_09A（本編）",
+     "records": 328,
+     "chars": 6732
+    },
+    {
+     "title": "第 12 節　RN12_10A（本編）",
+     "records": 123,
+     "chars": 1627
+    },
+    {
+     "title": "第 13 節　RN12_11A（本編）",
+     "records": 70,
+     "chars": 1248
+    },
+    {
+     "title": "第 14 節　RN12_12A（本編）",
+     "records": 111,
+     "chars": 2258
+    },
+    {
+     "title": "第 15 節　RN12_13I（幕間）",
+     "records": 91,
+     "chars": 1656
+    },
+    {
+     "title": "第 16 節　RN12_14A（本編）",
+     "records": 81,
+     "chars": 1330
+    },
+    {
+     "title": "第 17 節　RN12_15A（本編）",
+     "records": 99,
+     "chars": 1602
+    },
+    {
+     "title": "▸ 分歧點：ＰＨＡＳＥ１２ 結末群　15B–15L（依戰鬪指令分歧）",
+     "records": 0,
+     "chars": 0
+    },
+    {
+     "title": "第 18 節　RN12_15B（分歧）",
+     "records": 65,
+     "chars": 867
+    },
+    {
+     "title": "第 19 節　RN12_15C（分歧）",
+     "records": 208,
+     "chars": 2988
+    },
+    {
+     "title": "第 20 節　RN12_15D（分歧）",
+     "records": 77,
+     "chars": 1357
+    },
+    {
+     "title": "第 21 節　RN12_15E（分歧）",
+     "records": 408,
+     "chars": 5460
+    },
+    {
+     "title": "第 22 節　RN12_15I（幕間）",
+     "records": 75,
+     "chars": 1372
+    },
+    {
+     "title": "第 23 節　RN12_15J（分歧）",
+     "records": 120,
+     "chars": 1887
+    },
+    {
+     "title": "第 24 節　RN12_15K（分歧）",
+     "records": 73,
+     "chars": 1283
+    },
+    {
+     "title": "第 25 節　RN12_15L（分歧）",
+     "records": 65,
+     "chars": 1136
+    },
+    {
+     "title": "第 26 節　RN12_16A（本編）",
+     "records": 103,
+     "chars": 1809
+    }
+   ]
+  },
+  {
+   "part": "附錄：ＴＩＰＳ用語集",
+   "records": 913,
+   "chars": 25339,
+   "sections": [
+    {
+     "title": "全 1 節　_TIPS（附錄）",
+     "records": 913,
+     "chars": 25339
+    }
+   ]
+  },
+  {
+   "part": "附錄：Ｔｗｉｐｏ（使用者名冊與貼文）",
+   "records": 4974,
+   "chars": 130816,
+   "sections": [
+    {
+     "title": "▸ 使用者名冊（handle ↔ 顯示名）",
+     "records": 2126,
+     "chars": 20065
+    },
+    {
+     "title": "▸ 貼文（原文以「正文」為界）",
+     "records": 2820,
+     "chars": 110667
+    },
+    {
+     "title": "▸ 測試字串",
+     "records": 28,
+     "chars": 84
+    }
+   ]
+  },
+  {
+   "part": "附錄：郵件",
+   "records": 222,
+   "chars": 9937,
+   "sections": [
+    {
+     "title": "全 1 節　_MAIL（附錄）",
+     "records": 222,
+     "chars": 9937
+    }
+   ]
+  },
+  {
+   "part": "附錄：地標與資料",
+   "records": 414,
+   "chars": 7136,
+   "sections": [
+    {
+     "title": "全 1 節　_GEOTAG（附錄）",
+     "records": 414,
+     "chars": 7136
+    }
+   ]
+  }
+ ],
+ "check": {
+  "char_delta": 0,
+  "record_delta": 0,
+  "method": "replay from .msb with extract_sc3_rn rules, element-wise equal"
+ }
+}

@@ -1,0 +1,2574 @@
+{
+ "071-Dra+Koi-tree": {
+  "book": "071-Dra+Koi-tree",
+  "source": "F:\\Galgame\\_extract\\071-DraKoi\\script.pak",
+  "engine": "nitroplus script.pak (zlib streams)",
+  "parts": [
+   {
+    "part": "第一部　本篇（四十景，archive 第一份脚本）",
+    "sections": [
+     {
+      "section": "第01景　DRAGON'S TAIL TALE -SIN-　（script\\dk0100.nps）",
+      "docs": [
+       0
+      ],
+      "records": 6,
+      "chars": 111
+     },
+     {
+      "section": "第02景　BLUE LIMBO　（script\\dk0101.nps）",
+      "docs": [
+       1
+      ],
+      "records": 34,
+      "chars": 607
+     },
+     {
+      "section": "第03景　FIRST SELECT　（script\\dk0102.nps）",
+      "docs": [
+       2
+      ],
+      "records": 49,
+      "chars": 950,
+      "top_speakers": [
+       [
+        "パイロットＣ",
+        9
+       ],
+       [
+        "？？＝母（師団長）",
+        7
+       ],
+       [
+        "管制官Ｂ",
+        4
+       ]
+      ]
+     },
+     {
+      "section": "第04景　BOY MEETS DRAGON　（script\\dk0103.nps）",
+      "docs": [
+       3
+      ],
+      "records": 61,
+      "chars": 1270,
+      "top_speakers": [
+       [
+        "防衛官Ｂ",
+        4
+       ],
+       [
+        "",
+        1
+       ],
+       [
+        "僕",
+        1
+       ]
+      ]
+     },
+     {
+      "section": "第05景　DRAGON SLAYER　（script\\dk0104.nps）",
+      "docs": [
+       4
+      ],
+      "records": 55,
+      "chars": 1422,
+      "top_speakers": [
+       [
+        "",
+        8
+       ],
+       [
+        "僕",
+        8
+       ]
+      ]
+     },
+     {
+      "section": "第06景　BOY MEETS GIRL　（script\\dk0105.nps）",
+      "docs": [
+       5
+      ],
+      "records": 123,
+      "chars": 1770
+     },
+     {
+      "section": "第07景　GIRL EATS BOY　（script\\dk0106.nps）",
+      "docs": [
+       6
+      ],
+      "records": 107,
+      "chars": 1725,
+      "top_speakers": [
+       [
+        "竜姫",
+        22
+       ],
+       [
+        "僕",
+        21
+       ]
+      ]
+     },
+     {
+      "section": "第08景　SWEET HOME　（script\\dk0107.nps）",
+      "docs": [
+       7
+      ],
+      "records": 80,
+      "chars": 1819,
+      "top_speakers": [
+       [
+        "僕",
+        32
+       ],
+       [
+        "母",
+        11
+       ],
+       [
+        "竜姫",
+        1
+       ]
+      ]
+     },
+     {
+      "section": "第09景　DRAGON'S TAIL TALE -WHEEL-　（script\\dk0200.nps）",
+      "docs": [
+       8
+      ],
+      "records": 3,
+      "chars": 147
+     },
+     {
+      "section": "第10景　SCHOOL RUMBLE　（script\\dk0201.nps）",
+      "docs": [
+       9
+      ],
+      "records": 74,
+      "chars": 1223,
+      "top_speakers": [
+       [
+        "竜姫",
+        50
+       ]
+      ]
+     },
+     {
+      "section": "第11景　DRAGON RUMBLE　（script\\dk0202.nps）",
+      "docs": [
+       10
+      ],
+      "records": 39,
+      "chars": 687,
+      "top_speakers": [
+       [
+        "稲田教師",
+        29
+       ]
+      ]
+     },
+     {
+      "section": "第12景　KISS OF FIRE　（script\\dk0203.nps）",
+      "docs": [
+       11
+      ],
+      "records": 71,
+      "chars": 1104,
+      "top_speakers": [
+       [
+        "竜姫",
+        48
+       ],
+       [
+        "僕",
+        3
+       ]
+      ]
+     },
+     {
+      "section": "第13景　H01_VIRGIN SNOW　（script\\dk0204.nps）",
+      "docs": [
+       12
+      ],
+      "records": 347,
+      "chars": 6259,
+      "top_speakers": [
+       [
+        "僕",
+        80
+       ],
+       [
+        "竜姫",
+        77
+       ],
+       [
+        "",
+        1
+       ]
+      ]
+     },
+     {
+      "section": "第14景　GUNG HO MOM　（script\\dk0205.nps）",
+      "docs": [
+       13
+      ],
+      "records": 57,
+      "chars": 1519,
+      "top_speakers": [
+       [
+        "母（師団長）",
+        16
+       ],
+       [
+        "竜撃装甲服たち",
+        2
+       ],
+       [
+        "",
+        1
+       ]
+      ]
+     },
+     {
+      "section": "第15景　D vs M　（script\\dk0206.nps）",
+      "docs": [
+       14
+      ],
+      "records": 142,
+      "chars": 2260,
+      "top_speakers": [
+       [
+        "母（師団長）",
+        25
+       ],
+       [
+        "竜姫",
+        22
+       ],
+       [
+        "母",
+        7
+       ]
+      ]
+     },
+     {
+      "section": "第16景　SIEGFRIED　（script\\dk0207.nps）",
+      "docs": [
+       15
+      ],
+      "records": 77,
+      "chars": 1487,
+      "top_speakers": [
+       [
+        "竜姫",
+        20
+       ],
+       [
+        "僕",
+        18
+       ],
+       [
+        "竜撃装甲服Ｅ",
+        4
+       ]
+      ]
+     },
+     {
+      "section": "第17景　LINDEN LEAF　（script\\dk0208.nps）",
+      "docs": [
+       16
+      ],
+      "records": 131,
+      "chars": 2442,
+      "top_speakers": [
+       [
+        "竜姫",
+        26
+       ],
+       [
+        "僕",
+        20
+       ],
+       [
+        "",
+        6
+       ]
+      ]
+     },
+     {
+      "section": "第18景　BLOOD OF FEFNIR　（script\\dk0209.nps）",
+      "docs": [
+       17
+      ],
+      "records": 102,
+      "chars": 2018,
+      "top_speakers": [
+       [
+        "僕",
+        73
+       ],
+       [
+        "竜姫",
+        6
+       ]
+      ]
+     },
+     {
+      "section": "第19景　H02_SEXUAL LOLLIPOP　（script\\dk0210.nps）",
+      "docs": [
+       18
+      ],
+      "records": 185,
+      "chars": 3175,
+      "top_speakers": [
+       [
+        "僕",
+        55
+       ],
+       [
+        "竜姫",
+        36
+       ],
+       [
+        "母（司令官）",
+        10
+       ]
+      ]
+     },
+     {
+      "section": "第20景　DRAGON'S TAIL TALE -LEVIATHAN-　（script\\dk0300.nps）",
+      "docs": [
+       19
+      ],
+      "records": 20,
+      "chars": 492
+     },
+     {
+      "section": "第21景　MORNING AFTER KILL　（script\\dk0301.nps）",
+      "docs": [
+       20
+      ],
+      "records": 90,
+      "chars": 1357,
+      "top_speakers": [
+       [
+        "母",
+        67
+       ],
+       [
+        "竜姫",
+        3
+       ],
+       [
+        "僕",
+        2
+       ]
+      ]
+     },
+     {
+      "section": "第22景　MEN'S JUNAN　（script\\dk0302.nps）",
+      "docs": [
+       21
+      ],
+      "records": 37,
+      "chars": 737,
+      "top_speakers": [
+       [
+        "僕",
+        28
+       ]
+      ]
+     },
+     {
+      "section": "第23景　DATE AND DRAGON　（script\\dk0303.nps）",
+      "docs": [
+       22
+      ],
+      "records": 142,
+      "chars": 2028,
+      "top_speakers": [
+       [
+        "僕",
+        81
+       ],
+       [
+        "竜姫",
+        12
+       ]
+      ]
+     },
+     {
+      "section": "第24景　DRAGON'S TAIL TALE -BASILISK-　（script\\dk0400.nps）",
+      "docs": [
+       23
+      ],
+      "records": 1,
+      "chars": 23
+     },
+     {
+      "section": "第25景　DRAGON CHARM　（script\\dk0401.nps）",
+      "docs": [
+       24
+      ],
+      "records": 89,
+      "chars": 1224,
+      "top_speakers": [
+       [
+        "竜姫",
+        48
+       ],
+       [
+        "母",
+        6
+       ]
+      ]
+     },
+     {
+      "section": "第26景　HO3_BEAUTY DRAGON AND THE BEAST　（script\\dk0402.nps）",
+      "docs": [
+       25
+      ],
+      "records": 440,
+      "chars": 8191,
+      "top_speakers": [
+       [
+        "竜姫",
+        121
+       ],
+       [
+        "僕",
+        40
+       ]
+      ]
+     },
+     {
+      "section": "第27景　DRAGON'S TAIL TALE -HERO-　（script\\dk0500.nps）",
+      "docs": [
+       26
+      ],
+      "records": 22,
+      "chars": 330
+     },
+     {
+      "section": "第28景　SHOW AGAIN　（script\\dk0501.nps）",
+      "docs": [
+       27
+      ],
+      "records": 65,
+      "chars": 956,
+      "top_speakers": [
+       [
+        "僕",
+        37
+       ],
+       [
+        "防衛官Ａ",
+        5
+       ],
+       [
+        "竜姫",
+        4
+       ]
+      ]
+     },
+     {
+      "section": "第29景　（无题・本篇终局）　（script\\dk0502a.nps）",
+      "docs": [
+       28
+      ],
+      "records": 119,
+      "chars": 1767,
+      "top_speakers": [
+       [
+        "僕",
+        25
+       ],
+       [
+        "竜姫",
+        24
+       ],
+       [
+        "",
+        3
+       ]
+      ]
+     },
+     {
+      "section": "第30景　ed01_JABBERWOCKY　（script\\dk0502b_ed.nps）",
+      "docs": [
+       29
+      ],
+      "records": 5,
+      "chars": 148,
+      "top_speakers": [
+       [
+        "僕",
+        1
+       ]
+      ]
+     },
+     {
+      "section": "第31景　DRAGON SLAYER SLAYER　（script\\dk0503a.nps）",
+      "docs": [
+       30
+      ],
+      "records": 54,
+      "chars": 785,
+      "top_speakers": [
+       [
+        "竜姫",
+        15
+       ],
+       [
+        "僕",
+        8
+       ],
+       [
+        "竜殺し",
+        5
+       ]
+      ]
+     },
+     {
+      "section": "第32景　ed02_HERO LOST　（script\\dk0503b_ed.nps）",
+      "docs": [
+       31
+      ],
+      "records": 16,
+      "chars": 349,
+      "top_speakers": [
+       [
+        "僕",
+        2
+       ]
+      ]
+     },
+     {
+      "section": "第33景　GOLDEN GENOME　（script\\dk0504.nps）",
+      "docs": [
+       32
+      ],
+      "records": 59,
+      "chars": 777,
+      "top_speakers": [
+       [
+        "竜姫",
+        8
+       ],
+       [
+        "",
+        1
+       ]
+      ]
+     },
+     {
+      "section": "第34景　AUTOMATIC HEROISM　（script\\dk0505.nps）",
+      "docs": [
+       33
+      ],
+      "records": 57,
+      "chars": 1406,
+      "top_speakers": [
+       [
+        "母",
+        8
+       ],
+       [
+        "僕",
+        3
+       ]
+      ]
+     },
+     {
+      "section": "第35景　DANCING WITH DRAGON　（script\\dk0506.nps）",
+      "docs": [
+       34
+      ],
+      "records": 181,
+      "chars": 2614,
+      "top_speakers": [
+       [
+        "",
+        7
+       ],
+       [
+        "母",
+        3
+       ],
+       [
+        "僕",
+        2
+       ]
+      ]
+     },
+     {
+      "section": "第36景　DRAGON'S TAIL TALE -Dra+KoI-　（script\\dk0600.nps）",
+      "docs": [
+       35
+      ],
+      "records": 71,
+      "chars": 890,
+      "top_speakers": [
+       [
+        "竜姫",
+        20
+       ],
+       [
+        "僕",
+        9
+       ]
+      ]
+     },
+     {
+      "section": "第37景　DRAGON ASH　（script\\dk0601a.nps）",
+      "docs": [
+       36
+      ],
+      "records": 10,
+      "chars": 83,
+      "top_speakers": [
+       [
+        "僕",
+        2
+       ]
+      ]
+     },
+     {
+      "section": "第38景　HAPPY HAPPY PULP END　（script\\dk0601b.nps）",
+      "docs": [
+       37
+      ],
+      "records": 123,
+      "chars": 1637,
+      "top_speakers": [
+       [
+        "僕",
+        15
+       ],
+       [
+        "竜姫",
+        6
+       ],
+       [
+        "",
+        4
+       ]
+      ]
+     },
+     {
+      "section": "第39景　DRAGON'S TAIL TALE -MOTE IN EYE-　（script\\dk0701a_ed.nps）",
+      "docs": [
+       38
+      ],
+      "records": 12,
+      "chars": 287
+     },
+     {
+      "section": "第40景　DRAGON'S TAIL TALE -LOVE SONG-　（script\\dk0701b_ed.nps）",
+      "docs": [
+       39
+      ],
+      "records": 7,
+      "chars": 112
+     }
+    ]
+   },
+   {
+    "part": "第二部　回想（ex_rec01–04，四景）",
+    "sections": [
+     {
+      "section": "回想一　script\\ex_rec01.nps",
+      "docs": [
+       43
+      ],
+      "records": 276,
+      "chars": 5233,
+      "top_speakers": [
+       [
+        "僕",
+        70
+       ],
+       [
+        "竜姫",
+        49
+       ],
+       [
+        "",
+        1
+       ]
+      ]
+     },
+     {
+      "section": "回想二　script\\ex_rec02.nps",
+      "docs": [
+       44
+      ],
+      "records": 197,
+      "chars": 3335,
+      "top_speakers": [
+       [
+        "僕",
+        62
+       ],
+       [
+        "竜姫",
+        36
+       ],
+       [
+        "母（司令官）",
+        10
+       ]
+      ]
+     },
+     {
+      "section": "回想三　script\\ex_rec03.nps",
+      "docs": [
+       45
+      ],
+      "records": 250,
+      "chars": 4766,
+      "top_speakers": [
+       [
+        "竜姫",
+        80
+       ],
+       [
+        "僕",
+        7
+       ]
+      ]
+     },
+     {
+      "section": "回想四　script\\ex_rec04.nps",
+      "docs": [
+       46
+      ],
+      "records": 338,
+      "chars": 6223,
+      "top_speakers": [
+       [
+        "竜姫",
+        85
+       ],
+       [
+        "僕",
+        35
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "part": "第三部　複製（archive 第二份脚本，与第一・二部逐字节相同）",
+    "sections": [
+     {
+      "section": "複製スクリプト一式（45 个文档，4424 段 / 77760 字；内容与第一・二部逐字节相同，仅存档冗余，可跳过）",
+      "docs": [
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63,
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71,
+       72,
+       73,
+       74,
+       75,
+       76,
+       77,
+       78,
+       79,
+       80,
+       81,
+       82,
+       83,
+       84,
+       85,
+       86,
+       87,
+       88,
+       89,
+       90,
+       91,
+       92,
+       96,
+       97,
+       98,
+       99,
+       102
+      ],
+      "records": 4424,
+      "chars": 77760,
+      "top_speakers": [
+       [
+        "竜姫",
+        819
+       ],
+       [
+        "僕",
+        744
+       ],
+       [
+        "母",
+        105
+       ]
+      ],
+      "note": "md5 与第一份相同；保留以维持字数守恒"
+     }
+    ]
+   },
+   {
+    "part": "附录　鉴赏模式・选单・引擎残留",
+    "sections": [
+     {
+      "section": "引擎残留（menu.nps 的 // 注释行漏进正文）",
+      "docs": [
+       49
+      ],
+      "records": 1,
+      "chars": 31,
+      "note": "非剧情：界面／引擎文字"
+     }
+    ]
+   }
+  ],
+  "total": {
+   "parts": 4,
+   "records": 8849,
+   "chars": 155536
+  },
+  "flat": {
+   "records": 8849,
+   "chars": 155536
+  },
+  "evidence": {
+   "act_markers": {
+    "script\\dk0100.nps": "#DRAGON'S TAIL TALE -SIN-",
+    "script\\dk0101.nps": "#BLUE LIMBO",
+    "script\\dk0102.nps": "#FIRST SELECT",
+    "script\\dk0103.nps": "#BOY MEETS DRAGON",
+    "script\\dk0104.nps": "#DRAGON SLAYER",
+    "script\\dk0105.nps": "#BOY MEETS GIRL",
+    "script\\dk0106.nps": "#GIRL EATS BOY",
+    "script\\dk0107.nps": "#SWEET HOME",
+    "script\\dk0200.nps": "#DRAGON'S TAIL TALE -WHEEL-",
+    "script\\dk0201.nps": "#SCHOOL RUMBLE",
+    "script\\dk0202.nps": "#DRAGON RUMBLE",
+    "script\\dk0203.nps": "#KISS OF FIRE",
+    "script\\dk0204.nps": "#H01_VIRGIN SNOW",
+    "script\\dk0205.nps": "#GUNG HO MOM",
+    "script\\dk0206.nps": "#D vs M",
+    "script\\dk0207.nps": "#SIEGFRIED",
+    "script\\dk0208.nps": "#LINDEN LEAF",
+    "script\\dk0209.nps": "#BLOOD OF FEFNIR",
+    "script\\dk0210.nps": "#H02_SEXUAL LOLLIPOP",
+    "script\\dk0300.nps": "#DRAGON'S TAIL TALE -LEVIATHAN-",
+    "script\\dk0301.nps": "#MORNING AFTER KILL",
+    "script\\dk0302.nps": "#MEN'S JUNAN",
+    "script\\dk0303.nps": "#DATE AND DRAGON",
+    "script\\dk0400.nps": "#DRAGON'S TAIL TALE -BASILISK-",
+    "script\\dk0401.nps": "#DRAGON CHARM",
+    "script\\dk0402.nps": "#HO3_BEAUTY DRAGON AND THE BEAST",
+    "script\\dk0500.nps": "#DRAGON'S TAIL TALE -HERO-",
+    "script\\dk0501.nps": "#SHOW AGAIN",
+    "script\\dk0502a.nps": "#",
+    "script\\dk0502b_ed.nps": "#ed01_JABBERWOCKY",
+    "script\\dk0503a.nps": "#DRAGON SLAYER SLAYER",
+    "script\\dk0503b_ed.nps": "#ed02_HERO LOST",
+    "script\\dk0504.nps": "#GOLDEN GENOME",
+    "script\\dk0505.nps": "#AUTOMATIC HEROISM",
+    "script\\dk0506.nps": "#DANCING WITH DRAGON",
+    "script\\dk0600.nps": "#DRAGON'S TAIL TALE -Dra+KoI-",
+    "script\\dk0601a.nps": "#DRAGON ASH",
+    "script\\dk0601b.nps": "#HAPPY HAPPY PULP END",
+    "script\\dk0701a_ed.nps": "#DRAGON'S TAIL TALE -MOTE IN EYE-",
+    "script\\dk0701b_ed.nps": "#DRAGON'S TAIL TALE -LOVE SONG-"
+   },
+   "duplicate_copy": "md5(streams 43..82) == md5(streams 0..39)",
+   "flat_split_chars": {
+    "first_copy": 77722,
+    "second_copy": 77791
+   }
+  },
+  "caveats": [
+   "平铺记录把整套脚本印了两遍（archive 内两份逐字节相同），本树保留第三部为「複製」",
+   "两个平铺记录并存：071-DraKoi.json（8,849 段）与 071-Dra+Koi.json（8,847 段，少 2 条 product.ini 残留）",
+   "product.ini / vssver2.scc 被解析成正文（附录最后两节），非剧情"
+  ]
+ },
+ "086-Eden-tree": {
+  "book": "086-Eden-tree",
+  "source": "F:\\Galgame\\_extract\\086-Eden\\eden\\scr_cn.paz",
+  "engine": "minori PAZ (scr_cn.paz, 汉化补丁)",
+  "parts": [
+   {
+    "part": "第一部　序章（A001）",
+    "sections": [
+     {
+      "section": "序章・军港：亮在出发前回想（A001.sc　主：シオン・亮）",
+      "scene": "A001.sc",
+      "records": 274,
+      "chars": 4342,
+      "top_speakers": [
+       [
+        "シオン",
+        68
+       ],
+       [
+        "亮",
+        62
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "part": "第二部　７０３研究所（B001–B006）",
+    "sections": [
+     {
+      "section": "第1幕　B001.sc　（主：亮・エリカ・稲 葉）",
+      "scene": "B001.sc",
+      "records": 487,
+      "chars": 9119,
+      "top_speakers": [
+       [
+        "亮",
+        113
+       ],
+       [
+        "エリカ",
+        80
+       ],
+       [
+        "稲 葉",
+        48
+       ]
+      ]
+     },
+     {
+      "section": "第2幕　B002.sc　（主：亮・ラヴィ・エリカ）",
+      "scene": "B002.sc",
+      "records": 355,
+      "chars": 6935,
+      "top_speakers": [
+       [
+        "亮",
+        75
+       ],
+       [
+        "ラヴィ",
+        75
+       ],
+       [
+        "エリカ",
+        33
+       ]
+      ]
+     },
+     {
+      "section": "第3幕　B003.sc　（主：シオン・稲 葉・亮）",
+      "scene": "B003.sc",
+      "records": 534,
+      "chars": 10068,
+      "top_speakers": [
+       [
+        "シオン",
+        81
+       ],
+       [
+        "稲 葉",
+        71
+       ],
+       [
+        "亮",
+        67
+       ]
+      ]
+     },
+     {
+      "section": "第4幕　B004.sc　（主：亮・シオン・ラヴィ）",
+      "scene": "B004.sc",
+      "records": 680,
+      "chars": 12386,
+      "top_speakers": [
+       [
+        "亮",
+        164
+       ],
+       [
+        "シオン",
+        111
+       ],
+       [
+        "ラヴィ",
+        68
+       ]
+      ]
+     },
+     {
+      "section": "第5幕　B005.sc　（主：亮・エリカ・稲 葉）",
+      "scene": "B005.sc",
+      "records": 879,
+      "chars": 16402,
+      "top_speakers": [
+       [
+        "亮",
+        172
+       ],
+       [
+        "エリカ",
+        98
+       ],
+       [
+        "稲 葉",
+        60
+       ]
+      ]
+     },
+     {
+      "section": "第6幕　B006.sc　（主：エリカ・亮・ラヴィ）",
+      "scene": "B006.sc",
+      "records": 791,
+      "chars": 14221,
+      "top_speakers": [
+       [
+        "エリカ",
+        124
+       ],
+       [
+        "亮",
+        97
+       ],
+       [
+        "ラヴィ",
+        94
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "part": "第三部　湖畔（C001–C013）",
+    "sections": [
+     {
+      "section": "第1幕　C001.sc　（主：亮・シオン）",
+      "scene": "C001.sc",
+      "records": 278,
+      "chars": 5114,
+      "top_speakers": [
+       [
+        "亮",
+        60
+       ],
+       [
+        "シオン",
+        54
+       ]
+      ]
+     },
+     {
+      "section": "第2幕　C002.sc　（主：シオン・亮）",
+      "scene": "C002.sc",
+      "records": 201,
+      "chars": 3838,
+      "top_speakers": [
+       [
+        "シオン",
+        69
+       ],
+       [
+        "亮",
+        49
+       ]
+      ]
+     },
+     {
+      "section": "第3幕　C003.sc　（主：シオン・亮・エリカ）",
+      "scene": "C003.sc",
+      "records": 354,
+      "chars": 6372,
+      "top_speakers": [
+       [
+        "シオン",
+        128
+       ],
+       [
+        "亮",
+        82
+       ],
+       [
+        "エリカ",
+        1
+       ]
+      ]
+     },
+     {
+      "section": "第4幕　C004.sc　（主：亮・シオン・真 夜）",
+      "scene": "C004.sc",
+      "records": 537,
+      "chars": 9015,
+      "top_speakers": [
+       [
+        "亮",
+        126
+       ],
+       [
+        "シオン",
+        101
+       ],
+       [
+        "真 夜",
+        87
+       ]
+      ]
+     },
+     {
+      "section": "第5幕　C005.sc　（主：真 夜・亮・シオン）",
+      "scene": "C005.sc",
+      "records": 342,
+      "chars": 5954,
+      "top_speakers": [
+       [
+        "真 夜",
+        89
+       ],
+       [
+        "亮",
+        74
+       ],
+       [
+        "シオン",
+        54
+       ]
+      ]
+     },
+     {
+      "section": "第6幕　C006.sc　（主：亮・真 夜・シオン）",
+      "scene": "C006.sc",
+      "records": 558,
+      "chars": 9609,
+      "top_speakers": [
+       [
+        "亮",
+        147
+       ],
+       [
+        "真 夜",
+        143
+       ],
+       [
+        "シオン",
+        52
+       ]
+      ]
+     },
+     {
+      "section": "第7幕　C007.sc　（主：シオン・亮・真 夜）",
+      "scene": "C007.sc",
+      "records": 633,
+      "chars": 11127,
+      "top_speakers": [
+       [
+        "シオン",
+        136
+       ],
+       [
+        "亮",
+        118
+       ],
+       [
+        "真 夜",
+        110
+       ]
+      ]
+     },
+     {
+      "section": "第8幕　C008.sc　（主：亮・シオン・真 夜）",
+      "scene": "C008.sc",
+      "records": 350,
+      "chars": 5713,
+      "top_speakers": [
+       [
+        "亮",
+        88
+       ],
+       [
+        "シオン",
+        45
+       ],
+       [
+        "真 夜",
+        28
+       ]
+      ]
+     },
+     {
+      "section": "第9幕　C009.sc　（主：真 夜・亮・シオン）",
+      "scene": "C009.sc",
+      "records": 234,
+      "chars": 3902,
+      "top_speakers": [
+       [
+        "真 夜",
+        68
+       ],
+       [
+        "亮",
+        34
+       ],
+       [
+        "シオン",
+        29
+       ]
+      ]
+     },
+     {
+      "section": "第10幕　C010.sc　（主：シオン・亮）",
+      "scene": "C010.sc",
+      "records": 190,
+      "chars": 3159,
+      "top_speakers": [
+       [
+        "シオン",
+        57
+       ],
+       [
+        "亮",
+        47
+       ]
+      ]
+     },
+     {
+      "section": "第11幕　C011.sc　（主：シオン・亮）",
+      "scene": "C011.sc",
+      "records": 379,
+      "chars": 5657,
+      "top_speakers": [
+       [
+        "シオン",
+        117
+       ],
+       [
+        "亮",
+        104
+       ]
+      ]
+     },
+     {
+      "section": "第12幕　C012.sc　（主：シオン・亮）",
+      "scene": "C012.sc",
+      "records": 298,
+      "chars": 4286,
+      "top_speakers": [
+       [
+        "シオン",
+        88
+       ],
+       [
+        "亮",
+        85
+       ]
+      ]
+     },
+     {
+      "section": "第13幕　C013.sc　（主：亮・シオン・エリカ）",
+      "scene": "C013.sc",
+      "records": 415,
+      "chars": 6355,
+      "top_speakers": [
+       [
+        "亮",
+        108
+       ],
+       [
+        "シオン",
+        102
+       ],
+       [
+        "エリカ",
+        21
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "part": "終章（D001）",
+    "sections": [
+     {
+      "section": "終章・诗音的墓前，归途（D001.sc　主：亮）",
+      "scene": "D001.sc",
+      "records": 89,
+      "chars": 1399,
+      "top_speakers": [
+       [
+        "亮",
+        18
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "total": {
+   "parts": 4,
+   "records": 8858,
+   "chars": 154973
+  },
+  "flat": {
+   "records": 8858,
+   "chars": 154973
+  },
+  "evidence": {
+   "chain": {
+    "A001.sc": "B001.sc",
+    "B001.sc": "B002.sc",
+    "B002.sc": "B003.sc",
+    "B003.sc": "B004.sc",
+    "B004.sc": "B005.sc",
+    "B005.sc": "B006.sc",
+    "B006.sc": "C001.sc",
+    "C001.sc": "C002.sc",
+    "C002.sc": "C003.sc",
+    "C003.sc": "C004.sc",
+    "C004.sc": "C005.sc",
+    "C005.sc": "C006.sc",
+    "C006.sc": "C007.sc",
+    "C007.sc": "C008.sc",
+    "C008.sc": "C009.sc",
+    "C009.sc": "C010.sc",
+    "C010.sc": "C011.sc",
+    "C011.sc": "C012.sc",
+    "C012.sc": "C013.sc",
+    "C013.sc": "D001.sc"
+   },
+   "select": 0,
+   "scenes": 21
+  },
+  "caveats": [
+   "脚本里没有内建章名（全套 .sc 无「第N章」字样，sys_cn.paz 只有 2 张图），部名由文件名 A/B/C/D 组 + 剧情地标给出；C 部 13 幕可再按 C010「最后一幕」二分，未做",
+   "二周目追加块（.if eden_D001 == 1）留在原场景，未单独成幕"
+  ]
+ },
+ "064-Hanachirasu-tree": {
+  "book": "064-Hanachirasu-tree",
+  "source": "F:\\Galgame\\_extract\\064-Hanachirasu\\script",
+  "engine": "nitroplus loose .nps (GBK 汉化补丁)",
+  "parts": [
+   {
+    "part": "第一部　序章（プロローグ・标题选单・操作说明）",
+    "sections": [
+     {
+      "section": "序章　プロローグ（时值战国…不死军现身旧帝都；含「野望」模式入口与操作说明）",
+      "file": "cn_游戏开始.nps",
+      "records": 121,
+      "chars": 2399,
+      "top_speakers": [
+       [
+        "",
+        8
+       ]
+      ],
+      "chapter_card": "",
+      "marker_count": 10,
+      "branch_markers": [],
+      "note": "同一文件里还有 #開始選択 选单、#マニュアル 操作说明、#ヒント Ｑ＆Ａ"
+     }
+    ]
+   },
+   {
+    "part": "第二部　本篇　五章",
+    "sections": [
+     {
+      "section": "第一章　花の刻　（第一章　花の刻・cn_刃鸣_01.nps）",
+      "file": "cn_刃鸣_01.nps",
+      "records": 807,
+      "chars": 14477,
+      "top_speakers": [
+       [
+        "赤音",
+        75
+       ],
+       [
+        "桂叶",
+        39
+       ],
+       [
+        "弓",
+        37
+       ]
+      ],
+      "chapter_card": "第一章_花の刻",
+      "marker_count": 2,
+      "branch_markers": [
+       "#桂葉ＥＤ分岐終了"
+      ],
+      "note": "章末分歧：桂葉ＥＤ分岐終了"
+     },
+     {
+      "section": "第二章　火炎陣　（第二章　火炎陣・cn_刃鸣_02.nps）",
+      "file": "cn_刃鸣_02.nps",
+      "records": 1473,
+      "chars": 31583,
+      "top_speakers": [
+       [
+        "赤音",
+        182
+       ],
+       [
+        "大隊長",
+        85
+       ],
+       [
+        "女会士",
+        60
+       ]
+      ],
+      "chapter_card": "第二章_火炎陣",
+      "marker_count": 4,
+      "branch_markers": []
+     },
+     {
+      "section": "第三章　昼の月　（第三章　昼の月・cn_刃鸣_03.nps）",
+      "file": "cn_刃鸣_03.nps",
+      "records": 1584,
+      "chars": 39853,
+      "top_speakers": [
+       [
+        "赤音",
+        146
+       ],
+       [
+        "弓",
+        85
+       ],
+       [
+        "一轮",
+        50
+       ]
+      ],
+      "chapter_card": "第三章_昼の月",
+      "marker_count": 2,
+      "branch_markers": [
+       "#弓ＥＤ分岐終了"
+      ],
+      "note": "章末分歧：弓ＥＤ分岐終了"
+     },
+     {
+      "section": "第四章　鬼哭街　（第四章　鬼哭街・cn_刃鸣_04.nps）",
+      "file": "cn_刃鸣_04.nps",
+      "records": 856,
+      "chars": 19977,
+      "top_speakers": [
+       [
+        "赤音",
+        90
+       ],
+       [
+        "一轮",
+        46
+       ],
+       [
+        "大隊長",
+        13
+       ]
+      ],
+      "chapter_card": "第四章_鬼哭街",
+      "marker_count": 2,
+      "branch_markers": [
+       "#一輪ＥＤ分岐終了"
+      ],
+      "note": "章末分歧：一輪ＥＤ分岐終了"
+     },
+     {
+      "section": "終章　風の塔　（終章　風の塔・cn_刃鸣_05.nps）",
+      "file": "cn_刃鸣_05.nps",
+      "records": 889,
+      "chars": 18043,
+      "top_speakers": [
+       [
+        "渡",
+        49
+       ],
+       [
+        "赤音",
+        36
+       ],
+       [
+        "伊乌",
+        33
+       ]
+      ],
+      "chapter_card": "終章_風の塔",
+      "marker_count": 5,
+      "branch_markers": [
+       "#笙ＥＤ分岐終了",
+       "#ハナチラスＥＤ分岐終了"
+      ],
+      "note": "章末分歧：笙ＥＤ分岐終了／ハナチラスＥＤ分岐終了"
+     }
+    ]
+   },
+   {
+    "part": "第三部　各结局（ED02–ED06）",
+    "sections": [
+     {
+      "section": "ＥＤ02　（cn_刃鸣_ed02.nps）",
+      "file": "cn_刃鸣_ed02.nps",
+      "records": 43,
+      "chars": 737,
+      "top_speakers": [
+       [
+        "弓",
+        12
+       ],
+       [
+        "赤音",
+        11
+       ]
+      ],
+      "chapter_card": "",
+      "marker_count": 1,
+      "branch_markers": [
+       "#ed02"
+      ]
+     },
+     {
+      "section": "ＥＤ03　（cn_刃鸣_ed03.nps）",
+      "file": "cn_刃鸣_ed03.nps",
+      "records": 37,
+      "chars": 293,
+      "top_speakers": [
+       [
+        "一轮",
+        17
+       ],
+       [
+        "赤音",
+        15
+       ],
+       [
+        "",
+        3
+       ]
+      ],
+      "chapter_card": "",
+      "marker_count": 1,
+      "branch_markers": [
+       "#ed03"
+      ]
+     },
+     {
+      "section": "ＥＤ04　（cn_刃鸣_ed04.nps）",
+      "file": "cn_刃鸣_ed04.nps",
+      "records": 29,
+      "chars": 446,
+      "top_speakers": [
+       [
+        "赤音",
+        8
+       ],
+       [
+        "伊乌",
+        6
+       ],
+       [
+        "桂叶",
+        3
+       ]
+      ],
+      "chapter_card": "",
+      "marker_count": 1,
+      "branch_markers": [
+       "#ed04"
+      ]
+     },
+     {
+      "section": "ＥＤ05　（cn_刃鸣_ed05.nps）",
+      "file": "cn_刃鸣_ed05.nps",
+      "records": 26,
+      "chars": 350,
+      "top_speakers": [
+       [
+        "伊乌",
+        8
+       ],
+       [
+        "",
+        8
+       ],
+       [
+        "赤音",
+        6
+       ]
+      ],
+      "chapter_card": "",
+      "marker_count": 1,
+      "branch_markers": [
+       "#ed05"
+      ]
+     },
+     {
+      "section": "ＥＤ06（真・结局）　（cn_刃鸣_ed06.nps）",
+      "file": "cn_刃鸣_ed06.nps",
+      "records": 199,
+      "chars": 3405,
+      "top_speakers": [
+       [
+        "赤音",
+        24
+       ],
+       [
+        "戒厳",
+        16
+       ],
+       [
+        "",
+        9
+       ]
+      ],
+      "chapter_card": "",
+      "marker_count": 3,
+      "branch_markers": [
+       "#ed06"
+      ]
+     }
+    ]
+   },
+   {
+    "part": "第四部　戦略層「尼子野望」模式",
+    "sections": [
+     {
+      "section": "势力选择・行动国决定（含 内政／行动选择 指令行）　（cn_决定行动国.nps）",
+      "file": "cn_决定行动国.nps",
+      "records": 1,
+      "chars": 5,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 7,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "回合头（各势力收支）　（cn_回头.nps）",
+      "file": "cn_回头.nps",
+      "records": 343,
+      "chars": 3084,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 221,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "地图视图（支配状况）　（cn_地图视图.nps）",
+      "file": "cn_地图视图.nps",
+      "records": 109,
+      "chars": 1401,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 75,
+      "branch_markers": [
+       "#瀧川ＥＤ",
+       "#矛ＥＤ",
+       "#府庁ＥＤ",
+       "#戒厳ＥＤ",
+       "#真・戒厳ＥＤ",
+       "#滅亡ＥＤ"
+      ],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "外交　（cn_外交.nps）",
+      "file": "cn_外交.nps",
+      "records": 86,
+      "chars": 1013,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 45,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "情报　（cn_情报.nps）",
+      "file": "cn_情报.nps",
+      "records": 5,
+      "chars": 545,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 23,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "谋略　（cn_谋略.nps）",
+      "file": "cn_谋略.nps",
+      "records": 221,
+      "chars": 2311,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 96,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "战争（侵略）　（cn_战争.nps）",
+      "file": "cn_战争.nps",
+      "records": 222,
+      "chars": 2437,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 454,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "迎击　（cn_迎击.nps）",
+      "file": "cn_迎击.nps",
+      "records": 215,
+      "chars": 2371,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 413,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "战斗前事件　（cn_战斗前ev.nps）",
+      "file": "cn_战斗前ev.nps",
+      "records": 78,
+      "chars": 873,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 47,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "ＣＰＵ：府厅　（cn_CPU府厅.nps）",
+      "file": "cn_CPU府厅.nps",
+      "records": 11,
+      "chars": 107,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 293,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "ＣＰＵ：戒严　（cn_CPU戒严.nps）",
+      "file": "cn_CPU戒严.nps",
+      "records": 12,
+      "chars": 118,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 298,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "ＣＰＵ：泷川　（cn_CPU泷川.nps）",
+      "file": "cn_CPU泷川.nps",
+      "records": 12,
+      "chars": 129,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 292,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     },
+     {
+      "section": "ＣＰＵ：矛　（cn_CPU矛.nps）",
+      "file": "cn_CPU矛.nps",
+      "records": 11,
+      "chars": 111,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 293,
+      "branch_markers": [],
+      "note": "非剧情：战略层事件与提示文本"
+     }
+    ]
+   },
+   {
+    "part": "附录　鉴赏模式与菜单",
+    "sections": [
+     {
+      "section": "主菜单　（cn_h_menu.nps）",
+      "file": "cn_h_menu.nps",
+      "records": 2,
+      "chars": 71,
+      "top_speakers": [],
+      "chapter_card": "",
+      "marker_count": 11,
+      "branch_markers": [],
+      "note": "非剧情：界面文字"
+     }
+    ]
+   }
+  ],
+  "total": {
+   "parts": 5,
+   "records": 7392,
+   "chars": 146139
+  },
+  "flat": {
+   "records": 7392,
+   "chars": 146139
+  },
+  "evidence": {
+   "chapter_cards": {
+    "cn_刃鸣_01.nps": "第一章_花の刻",
+    "cn_刃鸣_02.nps": "第二章_火炎陣",
+    "cn_刃鸣_03.nps": "第三章_昼の月",
+    "cn_刃鸣_04.nps": "第四章_鬼哭街",
+    "cn_刃鸣_05.nps": "終章_風の塔"
+   },
+   "chain": {
+    "cn_刃鸣_01.nps": [
+     "#桂葉ＥＤ分岐終了",
+     "cn_刃鸣_02.nps"
+    ],
+    "cn_刃鸣_02.nps": [
+     "#戒厳演説無声",
+     "cn_h_menu.nps",
+     "cn_刃鸣_03.nps"
+    ],
+    "cn_刃鸣_03.nps": [
+     "cn_刃鸣_04.nps"
+    ],
+    "cn_刃鸣_04.nps": [
+     "cn_刃鸣_05.nps"
+    ],
+    "cn_刃鸣_05.nps": [
+     "#笙ＥＤ分岐終了",
+     "#ハナチラスＥＤ分岐終了",
+     "#２回目以降",
+     "#共通に",
+     "#共通に",
+     "cn_h_menu.nps"
+    ]
+   },
+   "strategy_files": [
+    "cn_决定行动国.nps",
+    "cn_行动选择.nps",
+    "cn_回头.nps",
+    "cn_地图视图.nps",
+    "cn_内政.nps",
+    "cn_外交.nps",
+    "cn_情报.nps",
+    "cn_谋略.nps",
+    "cn_战争.nps",
+    "cn_迎击.nps",
+    "cn_战斗前ev.nps",
+    "cn_CPU府厅.nps",
+    "cn_CPU戒严.nps",
+    "cn_CPU泷川.nps",
+    "cn_CPU矛.nps",
+    "cn_游戏结束.nps"
+   ]
+  },
+  "caveats": [
+   "平铺本按文件名排序，开篇是战略层；本树把本篇（5 章）提到前面，战略层单列",
+   "章内 <MARKER> 只有章号与章末分歧点（桂葉／弓／一輪／笙／ハナチラスＥＤ），没有更细的场景边界，故一幕=一章",
+   "战略层 13 个脚本的文本是事件提示而非叙事，已单列第四部，读者可跳过"
+  ]
+ },
+ "98001-narcissu-tree": {
+  "book": "98001-narcissu-tree",
+  "source": "F:\\Galgame\\_extract\\98001-narcissu\\ナルキッソス\\nscript.dat",
+  "engine": "nscripter nscript.dat",
+  "parts": [
+   {
+    "part": "第一部　正篇（无配音）",
+    "sections": [
+     {
+      "section": "序章",
+      "labels": [
+       "image"
+      ],
+      "records": 150,
+      "chars": 2364
+     },
+     {
+      "section": "第1章　７Ｆ",
+      "labels": [
+       "honpen2"
+      ],
+      "records": 351,
+      "chars": 4740
+     },
+     {
+      "section": "第2章　银色的酷派",
+      "labels": [
+       "honpen3"
+      ],
+      "records": 520,
+      "chars": 6645
+     },
+     {
+      "section": "第3章　地图",
+      "labels": [
+       "honpen4"
+      ],
+      "records": 438,
+      "chars": 5738
+     },
+     {
+      "section": "第4章　翡翠色的大海（一〜三）",
+      "labels": [
+       "honpen5"
+      ],
+      "records": 320,
+      "chars": 4034
+     },
+     {
+      "section": "第5章　一号公路（一〜三）",
+      "labels": [
+       "honpen6"
+      ],
+      "records": 381,
+      "chars": 5025
+     },
+     {
+      "section": "第6章　艾歌",
+      "labels": [
+       "honpen7"
+      ],
+      "records": 333,
+      "chars": 3908
+     },
+     {
+      "section": "第7章　那耳喀索斯",
+      "labels": [
+       "honpen8"
+      ],
+      "records": 342,
+      "chars": 4631
+     },
+     {
+      "section": "第8章　白石建筑公司",
+      "labels": [
+       "honpen9"
+      ],
+      "records": 151,
+      "chars": 1779
+     }
+    ]
+   },
+   {
+    "part": "第二部　正篇（有配音版　ＶＯＩＣＥＤ；同一剧本的另一次汉化，用词有细微差异）",
+    "sections": [
+     {
+      "section": "序章　ＶＯＩＣＥＤ",
+      "labels": [
+       "image_voice"
+      ],
+      "records": 152,
+      "chars": 2380
+     },
+     {
+      "section": "第1章　７Ｆ　ＶＯＩＣＥＤ",
+      "labels": [
+       "honpen2_voice"
+      ],
+      "records": 351,
+      "chars": 4744
+     },
+     {
+      "section": "第2章　银色的酷派　ＶＯＩＣＥＤ",
+      "labels": [
+       "honpen3_voice"
+      ],
+      "records": 520,
+      "chars": 6643
+     },
+     {
+      "section": "第3章　地图　ＶＯＩＣＥＤ",
+      "labels": [
+       "honpen4_voice"
+      ],
+      "records": 439,
+      "chars": 5738
+     },
+     {
+      "section": "第4章　翡翠色的大海（一〜三）　ＶＯＩＣＥＤ",
+      "labels": [
+       "honpen5_voice"
+      ],
+      "records": 320,
+      "chars": 4034
+     },
+     {
+      "section": "第5章　一号公路（一〜三）　ＶＯＩＣＥＤ",
+      "labels": [
+       "honpen6_voice"
+      ],
+      "records": 381,
+      "chars": 5024
+     },
+     {
+      "section": "第6章　艾歌　ＶＯＩＣＥＤ",
+      "labels": [
+       "honpen7_voice"
+      ],
+      "records": 333,
+      "chars": 3908
+     },
+     {
+      "section": "第7章　那耳喀索斯　ＶＯＩＣＥＤ",
+      "labels": [
+       "honpen8_voice"
+      ],
+      "records": 342,
+      "chars": 4631
+     },
+     {
+      "section": "第8章　白石建筑公司　ＶＯＩＣＥＤ",
+      "labels": [
+       "honpen9_voice"
+      ],
+      "records": 151,
+      "chars": 1779
+     }
+    ]
+   },
+   {
+    "part": "附录一　原作「制作创意・后记・鸣谢・关于中文化」",
+    "sections": [
+     {
+      "section": "标题画面署名（ＳＴＡＧＥ　ＮＡＮＡ　ＶＯＬ２４）",
+      "labels": [
+       "tc1"
+      ],
+      "records": 2,
+      "chars": 33,
+      "note": "非剧情：制作组说明"
+     },
+     {
+      "section": "选单：制作创意／制作后记／关于内容／鸣谢／关于中文化",
+      "labels": [
+       "tc12"
+      ],
+      "records": 6,
+      "chars": 37,
+      "note": "非剧情：制作组说明"
+     },
+     {
+      "section": "制作创意",
+      "labels": [
+       "ns01"
+      ],
+      "records": 19,
+      "chars": 317,
+      "note": "非剧情：制作组说明"
+     },
+     {
+      "section": "制作后记",
+      "labels": [
+       "ns02"
+      ],
+      "records": 47,
+      "chars": 691,
+      "note": "非剧情：制作组说明"
+     },
+     {
+      "section": "关于内容",
+      "labels": [
+       "ns03"
+      ],
+      "records": 17,
+      "chars": 227,
+      "note": "非剧情：制作组说明"
+     },
+     {
+      "section": "鸣谢",
+      "labels": [
+       "ns04"
+      ],
+      "records": 19,
+      "chars": 296,
+      "note": "非剧情：制作组说明"
+     },
+     {
+      "section": "关于中文化（ＫＦＣ 组介绍入口）",
+      "labels": [
+       "ns06"
+      ],
+      "records": 9,
+      "chars": 89,
+      "note": "非剧情：制作组说明"
+     }
+    ]
+   },
+   {
+    "part": "附录二　汉化组「ＫＦＣ」感言",
+    "sections": [
+     {
+      "section": "汉化组：关于ＫＥＹ　ＦＡＮＳ　ＣＬＵＢ（kfc01）",
+      "labels": [
+       "kfc01"
+      ],
+      "records": 31,
+      "chars": 719,
+      "note": "非剧情：汉化组感言"
+     },
+     {
+      "section": "汉化组：关于策划／翻译（kfc02）",
+      "labels": [
+       "kfc02"
+      ],
+      "records": 42,
+      "chars": 724,
+      "note": "非剧情：汉化组感言"
+     },
+     {
+      "section": "汉化组：关于润色（kfc04）",
+      "labels": [
+       "kfc04"
+      ],
+      "records": 58,
+      "chars": 1142,
+      "note": "非剧情：汉化组感言"
+     },
+     {
+      "section": "汉化组：关于美工（kfc05）",
+      "labels": [
+       "kfc05"
+      ],
+      "records": 53,
+      "chars": 1119,
+      "note": "非剧情：汉化组感言"
+     },
+     {
+      "section": "汉化组：关于繁体版制作（kfc06）",
+      "labels": [
+       "kfc06"
+      ],
+      "records": 18,
+      "chars": 264,
+      "note": "非剧情：汉化组感言"
+     },
+     {
+      "section": "汉化组：关于ＭＡＤ／屏幕保护程序（kfc07）",
+      "labels": [
+       "kfc07"
+      ],
+      "records": 43,
+      "chars": 632,
+      "note": "非剧情：汉化组感言"
+     },
+     {
+      "section": "汉化组：关于ＭＡＤ插图（kfc08）",
+      "labels": [
+       "kfc08"
+      ],
+      "records": 56,
+      "chars": 745,
+      "note": "非剧情：汉化组感言"
+     },
+     {
+      "section": "汉化组：关于系统主题套件（kfc09）",
+      "labels": [
+       "kfc09"
+      ],
+      "records": 11,
+      "chars": 237,
+      "note": "非剧情：汉化组感言"
+     },
+     {
+      "section": "汉化组：kfc10（脚本只有 goto，无正文）",
+      "labels": [
+       "kfc10"
+      ],
+      "records": 0,
+      "chars": 0,
+      "note": "非剧情：汉化组感言"
+     }
+    ]
+   }
+  ],
+  "total": {
+   "parts": 4,
+   "records": 6406,
+   "chars": 85017
+  },
+  "flat": {
+   "records": 6406,
+   "chars": 85017
+  },
+  "evidence": {
+   "labels": 77,
+   "chapter_titles": {
+    "image": "序章",
+    "honpen2": "第1章　７Ｆ",
+    "honpen3": "第2章　银色的酷派",
+    "honpen4": "第3章　地图",
+    "honpen5": "第4章　翡翠色的大海（一〜三）",
+    "honpen6": "第5章　一号公路（一〜三）",
+    "honpen7": "第6章　艾歌",
+    "honpen8": "第7章　那耳喀索斯",
+    "honpen9": "第8章　白石建筑公司"
+   },
+   "voiced": {
+    "image_voice": "序章　ＶＯＩＣＥＤ",
+    "honpen2_voice": "第1章　７Ｆ　ＶＯＩＣＥＤ",
+    "honpen3_voice": "第2章　银色的酷派　ＶＯＩＣＥＤ",
+    "honpen4_voice": "第3章　地图　ＶＯＩＣＥＤ",
+    "honpen5_voice": "第4章　翡翠色的大海（一〜三）　ＶＯＩＣＥＤ",
+    "honpen6_voice": "第5章　一号公路（一〜三）　ＶＯＩＣＥＤ",
+    "honpen7_voice": "第6章　艾歌　ＶＯＩＣＥＤ",
+    "honpen8_voice": "第7章　那耳喀索斯　ＶＯＩＣＥＤ",
+    "honpen9_voice": "第8章　白石建筑公司　ＶＯＩＣＥＤ"
+   }
+  },
+  "voiced_vs_plain": {
+   "image": {
+    "records": [
+     150,
+     152
+    ],
+    "chars": [
+     2364,
+     2380
+    ],
+    "only_plain": 0,
+    "only_voiced": 2,
+    "examples": [
+     "一段灿烂的回忆…",
+     "一个冬日的故事…"
+    ]
+   },
+   "honpen2": {
+    "records": [
+     351,
+     351
+    ],
+    "chars": [
+     4740,
+     4744
+    ],
+    "only_plain": 3,
+    "only_voiced": 3,
+    "examples": [
+     "「不过，下一次就是第３次了…",
+     "或许，我们不会再见面了」",
+     "「…不过，下一次就是第３次了…」",
+     "「…或许，我们不会再见面了」"
+    ]
+   },
+   "honpen3": {
+    "records": [
+     520,
+     520
+    ],
+    "chars": [
+     6645,
+     6643
+    ],
+    "only_plain": 2,
+    "only_voiced": 2,
+    "examples": [
+     "尽管早已失去了作用，但我依然时刻将它带在身边…",
+     "「…你希望我害怕吗？」",
+     "尽管早已作用，但我依然时刻将它带在身边…",
+     "「…你希望我…害怕吗？」"
+    ]
+   },
+   "honpen4": {
+    "records": [
+     438,
+     439
+    ],
+    "chars": [
+     5738,
+     5738
+    ],
+    "only_plain": 1,
+    "only_voiced": 2,
+    "examples": [
+     "「那么…假如我现在走进海里去的话…」",
+     "「那么…",
+     "假如我现在走进海里去的话…」"
+    ]
+   },
+   "honpen5": {
+    "records": [
+     320,
+     320
+    ],
+    "chars": [
+     4034,
+     4034
+    ],
+    "only_plain": 0,
+    "only_voiced": 0,
+    "examples": []
+   },
+   "honpen6": {
+    "records": [
+     381,
+     381
+    ],
+    "chars": [
+     5025,
+     5024
+    ],
+    "only_plain": 1,
+    "only_voiced": 1,
+    "examples": [
+     "「…日产…阿特拉斯１０型」",
+     "「…日产阿特拉斯１０型」"
+    ]
+   },
+   "honpen7": {
+    "records": [
+     333,
+     333
+    ],
+    "chars": [
+     3908,
+     3908
+    ],
+    "only_plain": 0,
+    "only_voiced": 0,
+    "examples": []
+   },
+   "honpen8": {
+    "records": [
+     342,
+     342
+    ],
+    "chars": [
+     4631,
+     4631
+    ],
+    "only_plain": 0,
+    "only_voiced": 0,
+    "examples": []
+   },
+   "honpen9": {
+    "records": [
+     151,
+     151
+    ],
+    "chars": [
+     1779,
+     1779
+    ],
+    "only_plain": 1,
+    "only_voiced": 1,
+    "examples": [
+     "她的笑容，",
+     "他的笑容，"
+    ]
+   }
+  },
+  "caveats": [
+   "平铺记录把全篇印了两遍（无配音 + 有配音），本树保留第二部为 ＶＯＩＣＥＤ，读者只看第一部",
+   "有/无配音两份是同一剧本的两次汉化：用词差异约 10 处（见 voiced_vs_plain，例如「早已失去了作用」对「早已作用」、「她的笑容」对「他的笑容」），序章有配音版另多 2 段",
+   "「汉化组 KFC 感言」与「原作 staff 说明」是文档而非剧情，已放两个附录"
+  ]
+ },
+ "063-Kikokugai-tree": {
+  "book": "063-Kikokugai-tree",
+  "source": "F:\\Galgame\\_extract\\063-Kikokugai\\script.chs",
+  "engine": "nitroplus ARCVE (INDX offset+size)",
+  "parts": [
+   {
+    "part": "第一部　残篇（原作 9 个脚本块中的 3 块：脚本2_2／脚本4／脚本5_1）",
+    "sections": [
+     {
+      "section": "第1幕　脚本1　（archive 第 1/9 块；前接 （本篇开头）、后接 脚本2）",
+      "chunk": 1,
+      "script": "脚本1",
+      "records": 707,
+      "chars": 15193,
+      "decompressed_bytes": 58420
+     },
+     {
+      "section": "第2幕　脚本2　（archive 第 2/9 块；前接 脚本1、后接 脚本2_2）",
+      "chunk": 2,
+      "script": "脚本2",
+      "records": 515,
+      "chars": 12731,
+      "decompressed_bytes": 54438
+     },
+     {
+      "section": "第3幕　脚本2_2　（archive 第 3/9 块；前接 脚本2、后接 脚本3）",
+      "chunk": 3,
+      "script": "脚本2_2",
+      "records": 528,
+      "chars": 12001,
+      "decompressed_bytes": 45807
+     },
+     {
+      "section": "第4幕　脚本3　（archive 第 4/9 块；前接 脚本2_2、后接 脚本4）",
+      "chunk": 4,
+      "script": "脚本3",
+      "records": 693,
+      "chars": 17515,
+      "decompressed_bytes": 82037
+     },
+     {
+      "section": "第5幕　脚本4　（archive 第 5/9 块；前接 脚本3、后接 脚本4_2）",
+      "chunk": 5,
+      "script": "脚本4",
+      "records": 443,
+      "chars": 10549,
+      "decompressed_bytes": 51990
+     },
+     {
+      "section": "第6幕　脚本4_2　（archive 第 6/9 块；前接 脚本4、后接 脚本5_1）",
+      "chunk": 6,
+      "script": "脚本4_2",
+      "records": 731,
+      "chars": 20001,
+      "decompressed_bytes": 72818
+     },
+     {
+      "section": "第7幕　脚本5_1　（archive 第 7/9 块；前接 脚本4_2、后接 脚本5_2）",
+      "chunk": 7,
+      "script": "脚本5_1",
+      "records": 310,
+      "chars": 7489,
+      "decompressed_bytes": 31353
+     },
+     {
+      "section": "第8幕　脚本5_2　（archive 第 8/9 块；前接 脚本5_1、后接 脚本6）",
+      "chunk": 8,
+      "script": "脚本5_2",
+      "records": 696,
+      "chars": 16109,
+      "decompressed_bytes": 70667
+     },
+     {
+      "section": "第9幕　脚本6　（archive 第 9/9 块；前接 脚本5_2、后接 （本篇结尾））",
+      "chunk": 9,
+      "script": "脚本6",
+      "records": 820,
+      "chars": 21738,
+      "decompressed_bytes": 84381
+     }
+    ]
+   },
+   {
+    "part": "附录　残缺清单（本书缺 脚本1・2・3・4_2・5_2・6 六块）",
+    "sections": [
+     {
+      "section": "残缺清单与补齐方法（2 节，无正文）",
+      "records": 0,
+      "chars": 0
+     }
+    ]
+   }
+  ],
+  "total": {
+   "parts": 2,
+   "records": 5443,
+   "chars": 133326
+  },
+  "flat": {
+   "records": 5443,
+   "chars": 133326
+  },
+  "evidence": {
+   "indx_chunks": [
+    {
+     "chunk": 1,
+     "script": "脚本1",
+     "bytes": 58420,
+     "status": "已收（707 段 / 15193 字）"
+    },
+    {
+     "chunk": 2,
+     "script": "脚本2",
+     "bytes": 54438,
+     "status": "已收（515 段 / 12731 字）"
+    },
+    {
+     "chunk": 3,
+     "script": "脚本2_2",
+     "bytes": 45807,
+     "status": "已收（528 段 / 12001 字）"
+    },
+    {
+     "chunk": 4,
+     "script": "脚本3",
+     "bytes": 82037,
+     "status": "已收（693 段 / 17515 字）"
+    },
+    {
+     "chunk": 5,
+     "script": "脚本4",
+     "bytes": 51990,
+     "status": "已收（443 段 / 10549 字）"
+    },
+    {
+     "chunk": 6,
+     "script": "脚本4_2",
+     "bytes": 72818,
+     "status": "已收（731 段 / 20001 字）"
+    },
+    {
+     "chunk": 7,
+     "script": "脚本5_1",
+     "bytes": 31353,
+     "status": "已收（310 段 / 7489 字）"
+    },
+    {
+     "chunk": 8,
+     "script": "脚本5_2",
+     "bytes": 70667,
+     "status": "已收（696 段 / 16109 字）"
+    },
+    {
+     "chunk": 9,
+     "script": "脚本6",
+     "bytes": 84381,
+     "status": "已收（820 段 / 21738 字）"
+    }
+   ],
+   "chain": [
+    "脚本1",
+    "脚本2",
+    "脚本2_2",
+    "脚本3",
+    "脚本4",
+    "脚本4_2",
+    "脚本5_1",
+    "脚本5_2",
+    "脚本6"
+   ],
+   "doc_to_chunk": {
+    "doc0": 0,
+    "doc1": 1,
+    "doc2": 2,
+    "doc3": 3,
+    "doc4": 4,
+    "doc5": 5,
+    "doc6": 6,
+    "doc7": 7,
+    "doc8": 8,
+    "doc9": 9
+   },
+   "leaf8_walk_records_found": 4
+  },
+  "blocking_issue": "平铺记录只含 9 个脚本块中的 3 个（脚本2_2／脚本4／脚本5_1）；缺 脚本1・2・3・4_2・5_2・6，约 9.9 万字未进正文本。补齐方法与证据见 build_kikokugai_probe.py／indx_chunks。"
+ }
+}

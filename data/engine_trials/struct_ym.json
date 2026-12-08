@@ -1,0 +1,1390 @@
+{
+ "book": "106-Yume Miru Kusuri",
+ "tree": "106-Yume Miru Kusuri-tree",
+ "archive": "rio.arc",
+ "container": {
+  "count": 164,
+  "index_off": 16,
+  "index_end": 2804,
+  "first_off": 2804,
+  "max_end": 1658736,
+  "size": 1658736
+ },
+ "parts": [
+  {
+   "part": "第一部　共通線",
+   "family": "T001",
+   "sections": 14,
+   "scripts": 65,
+   "chars": 147416,
+   "chapters": 12
+  },
+  {
+   "part": "第二部　喵子線",
+   "family": "N003",
+   "sections": 18,
+   "scripts": 22,
+   "chars": 85213,
+   "chapters": 14
+  },
+  {
+   "part": "第三部　亞繪香線",
+   "family": "A002",
+   "sections": 16,
+   "scripts": 16,
+   "chars": 91176,
+   "chapters": 12
+  },
+  {
+   "part": "第四部　彌津紀線",
+   "family": "M004",
+   "sections": 14,
+   "scripts": 33,
+   "chars": 106750,
+   "chapters": 11
+  }
+ ],
+ "tail_plan": {
+  "T001": [
+   [
+    "fork",
+    "▸ 分歧点：無作為（T001_13）／喵子線／亞繪香線／彌津紀線"
+   ],
+   [
+    "ending",
+    "T001_13",
+    "◆ 結局・無作為　第13章：只聽得見鐵軌聲（BAD END）"
+   ]
+  ],
+  "N003": [
+   [
+    "ending",
+    "N003_15A",
+    "◆ 第15章　妖精鄉前的最後對話（15A・兩結局共用）"
+   ],
+   [
+    "fork",
+    "▸ 分歧点：妖精鄉（15B）／地上に残る（15C）"
+   ],
+   [
+    "ending",
+    "N003_15C",
+    "◆ 結局・別離　15C：她獨自走上階梯（地上に残る）"
+   ],
+   [
+    "ending",
+    "N003_15B",
+    "◆ 結局・妖精鄉　15B：歡迎來到妖精鄉（TRUE END）"
+   ]
+  ],
+  "A002": [
+   [
+    "fork",
+    "▸ 分歧点：BAD END 其一（13）／其二（14）／TRUE END（15）"
+   ],
+   [
+    "ending",
+    "A002_13",
+    "◆ 結局・BAD END 其一　第13章：在漢堡店等人（亞繪香跳樓）"
+   ],
+   [
+    "ending",
+    "A002_14",
+    "◆ 結局・BAD END 其二　第14章：在校舍裡找她（太遲）"
+   ],
+   [
+    "ending",
+    "A002_15",
+    "◆ 結局・TRUE END　第15章：幾個月後（休學・家族和解）"
+   ]
+  ],
+  "M004": [
+   [
+    "fork",
+    "▸ 分歧点：BAD END（12）／TRUE END（13）"
+   ],
+   [
+    "ending",
+    "M004_12",
+    "◆ 結局・BAD END　第12章：妊娠中毒死（幻聽吞沒）"
+   ],
+   [
+    "ending",
+    "M004_13",
+    "◆ 結局・TRUE END　第13章：她挺著肚子回來（結婚・出產）"
+   ]
+  ]
+ },
+ "body_last_chapter": {
+  "T001": 12,
+  "N003": 14,
+  "A002": 12,
+  "M004": 11
+ },
+ "checks": {
+  "old_records": 22096,
+  "new_records": 22096,
+  "old_chars": 430555,
+  "new_chars": 430555,
+  "chars_delta": 0,
+  "multiset_equal": true,
+  "old_stats": {
+   "records": 22096,
+   "chars": 430555,
+   "speech": 9554,
+   "narration": 12539,
+   "choice": 3,
+   "speakers": 106,
+   "kana_ratio": 0.0,
+   "han_ratio": 0.843,
+   "latin_ratio": 0.0,
+   "tag": "熟肉"
+  },
+  "new_stats": {
+   "records": 22096,
+   "chars": 430555,
+   "speech": 9554,
+   "narration": 12539,
+   "choice": 3,
+   "speakers": 106,
+   "kana_ratio": 0.0,
+   "han_ratio": 0.843,
+   "latin_ratio": 0.0,
+   "tag": "熟肉"
+  },
+  "old_parts": 4,
+  "old_sections": 56,
+  "new_parts": 4,
+  "new_sections": 62,
+  "new_pagebreaks": 136,
+  "new_body_chars_excl_headings": 430555,
+  "heading_chars": 589,
+  "old_heading_chars": 218
+ },
+ "opcode_census": {
+  "A002_01": {
+   "size": 41589,
+   "runs": 8942,
+   "op41_narration_runs": 259,
+   "op42_speech_runs": 265,
+   "speaker_labels": 263,
+   "records": 518,
+   "chars": 10217
+  },
+  "A002_02": {
+   "size": 20132,
+   "runs": 5194,
+   "op41_narration_runs": 103,
+   "op42_speech_runs": 135,
+   "speaker_labels": 135,
+   "records": 234,
+   "chars": 4266
+  },
+  "A002_03A": {
+   "size": 519,
+   "runs": 130,
+   "op41_narration_runs": 4,
+   "op42_speech_runs": 2,
+   "speaker_labels": 2,
+   "records": 8,
+   "chars": 109
+  },
+  "A002_03B": {
+   "size": 25577,
+   "runs": 5244,
+   "op41_narration_runs": 153,
+   "op42_speech_runs": 184,
+   "speaker_labels": 183,
+   "records": 334,
+   "chars": 6588
+  },
+  "A002_04": {
+   "size": 18823,
+   "runs": 3948,
+   "op41_narration_runs": 166,
+   "op42_speech_runs": 86,
+   "speaker_labels": 85,
+   "records": 249,
+   "chars": 4962
+  },
+  "A002_05": {
+   "size": 52839,
+   "runs": 9508,
+   "op41_narration_runs": 396,
+   "op42_speech_runs": 361,
+   "speaker_labels": 360,
+   "records": 753,
+   "chars": 14643
+  },
+  "A002_06": {
+   "size": 11409,
+   "runs": 2934,
+   "op41_narration_runs": 51,
+   "op42_speech_runs": 67,
+   "speaker_labels": 67,
+   "records": 117,
+   "chars": 2392
+  },
+  "A002_07": {
+   "size": 23663,
+   "runs": 4309,
+   "op41_narration_runs": 185,
+   "op42_speech_runs": 124,
+   "speaker_labels": 123,
+   "records": 306,
+   "chars": 6776
+  },
+  "A002_08": {
+   "size": 8678,
+   "runs": 2077,
+   "op41_narration_runs": 40,
+   "op42_speech_runs": 74,
+   "speaker_labels": 73,
+   "records": 106,
+   "chars": 1805
+  },
+  "A002_09": {
+   "size": 6001,
+   "runs": 1183,
+   "op41_narration_runs": 51,
+   "op42_speech_runs": 37,
+   "speaker_labels": 37,
+   "records": 90,
+   "chars": 1652
+  },
+  "A002_10": {
+   "size": 29186,
+   "runs": 4806,
+   "op41_narration_runs": 189,
+   "op42_speech_runs": 186,
+   "speaker_labels": 185,
+   "records": 373,
+   "chars": 8701
+  },
+  "A002_11": {
+   "size": 23752,
+   "runs": 5336,
+   "op41_narration_runs": 158,
+   "op42_speech_runs": 131,
+   "speaker_labels": 130,
+   "records": 288,
+   "chars": 5835
+  },
+  "A002_12": {
+   "size": 51682,
+   "runs": 7536,
+   "op41_narration_runs": 424,
+   "op42_speech_runs": 309,
+   "speaker_labels": 306,
+   "records": 729,
+   "chars": 16271
+  },
+  "A002_13": {
+   "size": 5000,
+   "runs": 1225,
+   "op41_narration_runs": 30,
+   "op42_speech_runs": 28,
+   "speaker_labels": 28,
+   "records": 57,
+   "chars": 1135
+  },
+  "A002_14": {
+   "size": 4102,
+   "runs": 962,
+   "op41_narration_runs": 31,
+   "op42_speech_runs": 15,
+   "speaker_labels": 15,
+   "records": 46,
+   "chars": 1015
+  },
+  "A002_15": {
+   "size": 17184,
+   "runs": 3136,
+   "op41_narration_runs": 108,
+   "op42_speech_runs": 101,
+   "speaker_labels": 101,
+   "records": 206,
+   "chars": 4809
+  },
+  "M004_01A": {
+   "size": 25488,
+   "runs": 4800,
+   "op41_narration_runs": 210,
+   "op42_speech_runs": 114,
+   "speaker_labels": 113,
+   "records": 325,
+   "chars": 7095
+  },
+  "M004_01B": {
+   "size": 643,
+   "runs": 168,
+   "op41_narration_runs": 2,
+   "op42_speech_runs": 5,
+   "speaker_labels": 5,
+   "records": 7,
+   "chars": 131
+  },
+  "M004_01C": {
+   "size": 948,
+   "runs": 233,
+   "op41_narration_runs": 5,
+   "op42_speech_runs": 4,
+   "speaker_labels": 4,
+   "records": 9,
+   "chars": 194
+  },
+  "M004_01D": {
+   "size": 316,
+   "runs": 79,
+   "op41_narration_runs": 2,
+   "op42_speech_runs": 2,
+   "speaker_labels": 2,
+   "records": 4,
+   "chars": 67
+  },
+  "M004_01E": {
+   "size": 430,
+   "runs": 83,
+   "op41_narration_runs": 4,
+   "op42_speech_runs": 1,
+   "speaker_labels": 1,
+   "records": 5,
+   "chars": 113
+  },
+  "M004_01F": {
+   "size": 1912,
+   "runs": 505,
+   "op41_narration_runs": 11,
+   "op42_speech_runs": 12,
+   "speaker_labels": 12,
+   "records": 23,
+   "chars": 388
+  },
+  "M004_02A": {
+   "size": 13828,
+   "runs": 2027,
+   "op41_narration_runs": 142,
+   "op42_speech_runs": 58,
+   "speaker_labels": 58,
+   "records": 205,
+   "chars": 4471
+  },
+  "M004_02B": {
+   "size": 328,
+   "runs": 44,
+   "op41_narration_runs": 4,
+   "op42_speech_runs": 1,
+   "speaker_labels": 1,
+   "records": 5,
+   "chars": 112
+  },
+  "M004_02C": {
+   "size": 252,
+   "runs": 38,
+   "op41_narration_runs": 2,
+   "op42_speech_runs": 1,
+   "speaker_labels": 1,
+   "records": 3,
+   "chars": 80
+  },
+  "M004_02D": {
+   "size": 209,
+   "runs": 22,
+   "op41_narration_runs": 2,
+   "op42_speech_runs": 1,
+   "speaker_labels": 1,
+   "records": 3,
+   "chars": 73
+  },
+  "M004_02E": {
+   "size": 6438,
+   "runs": 901,
+   "op41_narration_runs": 63,
+   "op42_speech_runs": 41,
+   "speaker_labels": 40,
+   "records": 104,
+   "chars": 2034
+  },
+  "M004_03A": {
+   "size": 25875,
+   "runs": 4021,
+   "op41_narration_runs": 225,
+   "op42_speech_runs": 146,
+   "speaker_labels": 145,
+   "records": 363,
+   "chars": 7884
+  },
+  "M004_03B": {
+   "size": 3454,
+   "runs": 687,
+   "op41_narration_runs": 30,
+   "op42_speech_runs": 16,
+   "speaker_labels": 16,
+   "records": 45,
+   "chars": 931
+  },
+  "M004_03C": {
+   "size": 413,
+   "runs": 90,
+   "op41_narration_runs": 4,
+   "op42_speech_runs": 3,
+   "speaker_labels": 3,
+   "records": 7,
+   "chars": 102
+  },
+  "M004_03D": {
+   "size": 1412,
+   "runs": 334,
+   "op41_narration_runs": 14,
+   "op42_speech_runs": 2,
+   "speaker_labels": 2,
+   "records": 16,
+   "chars": 344
+  },
+  "M004_04": {
+   "size": 17349,
+   "runs": 3288,
+   "op41_narration_runs": 175,
+   "op42_speech_runs": 83,
+   "speaker_labels": 83,
+   "records": 256,
+   "chars": 4854
+  },
+  "M004_05": {
+   "size": 19701,
+   "runs": 2931,
+   "op41_narration_runs": 244,
+   "op42_speech_runs": 84,
+   "speaker_labels": 82,
+   "records": 325,
+   "chars": 6228
+  },
+  "M004_06A": {
+   "size": 35079,
+   "runs": 6166,
+   "op41_narration_runs": 275,
+   "op42_speech_runs": 199,
+   "speaker_labels": 199,
+   "records": 469,
+   "chars": 10037
+  },
+  "M004_06B": {
+   "size": 1044,
+   "runs": 126,
+   "op41_narration_runs": 10,
+   "op42_speech_runs": 9,
+   "speaker_labels": 9,
+   "records": 19,
+   "chars": 348
+  },
+  "M004_06C": {
+   "size": 1447,
+   "runs": 120,
+   "op41_narration_runs": 20,
+   "op42_speech_runs": 5,
+   "speaker_labels": 5,
+   "records": 25,
+   "chars": 574
+  },
+  "M004_06D": {
+   "size": 1155,
+   "runs": 290,
+   "op41_narration_runs": 11,
+   "op42_speech_runs": 3,
+   "speaker_labels": 3,
+   "records": 14,
+   "chars": 264
+  },
+  "M004_07A": {
+   "size": 11413,
+   "runs": 1729,
+   "op41_narration_runs": 126,
+   "op42_speech_runs": 67,
+   "speaker_labels": 67,
+   "records": 191,
+   "chars": 3633
+  },
+  "M004_07B": {
+   "size": 11658,
+   "runs": 1222,
+   "op41_narration_runs": 116,
+   "op42_speech_runs": 83,
+   "speaker_labels": 82,
+   "records": 194,
+   "chars": 4142
+  },
+  "M004_07C": {
+   "size": 2177,
+   "runs": 247,
+   "op41_narration_runs": 30,
+   "op42_speech_runs": 12,
+   "speaker_labels": 12,
+   "records": 42,
+   "chars": 778
+  },
+  "M004_08": {
+   "size": 46744,
+   "runs": 8389,
+   "op41_narration_runs": 293,
+   "op42_speech_runs": 289,
+   "speaker_labels": 286,
+   "records": 576,
+   "chars": 13151
+  },
+  "M004_09A": {
+   "size": 8534,
+   "runs": 1175,
+   "op41_narration_runs": 113,
+   "op42_speech_runs": 23,
+   "speaker_labels": 23,
+   "records": 138,
+   "chars": 2957
+  },
+  "M004_09B": {
+   "size": 2049,
+   "runs": 377,
+   "op41_narration_runs": 15,
+   "op42_speech_runs": 13,
+   "speaker_labels": 13,
+   "records": 28,
+   "chars": 574
+  },
+  "M004_09C": {
+   "size": 2044,
+   "runs": 434,
+   "op41_narration_runs": 17,
+   "op42_speech_runs": 12,
+   "speaker_labels": 12,
+   "records": 29,
+   "chars": 535
+  },
+  "M004_09D": {
+   "size": 9491,
+   "runs": 1828,
+   "op41_narration_runs": 90,
+   "op42_speech_runs": 49,
+   "speaker_labels": 48,
+   "records": 139,
+   "chars": 2650
+  },
+  "M004_10": {
+   "size": 43857,
+   "runs": 6248,
+   "op41_narration_runs": 464,
+   "op42_speech_runs": 244,
+   "speaker_labels": 242,
+   "records": 707,
+   "chars": 14048
+  },
+  "M004_11": {
+   "size": 6906,
+   "runs": 831,
+   "op41_narration_runs": 97,
+   "op42_speech_runs": 29,
+   "speaker_labels": 29,
+   "records": 126,
+   "chars": 2449
+  },
+  "M004_12": {
+   "size": 3989,
+   "runs": 377,
+   "op41_narration_runs": 78,
+   "op42_speech_runs": 4,
+   "speaker_labels": 3,
+   "records": 82,
+   "chars": 1605
+  },
+  "M004_13": {
+   "size": 49408,
+   "runs": 8735,
+   "op41_narration_runs": 410,
+   "op42_speech_runs": 285,
+   "speaker_labels": 283,
+   "records": 690,
+   "chars": 13904
+  },
+  "N003_01A": {
+   "size": 11110,
+   "runs": 2161,
+   "op41_narration_runs": 84,
+   "op42_speech_runs": 78,
+   "speaker_labels": 78,
+   "records": 164,
+   "chars": 3024
+  },
+  "N003_01B": {
+   "size": 2267,
+   "runs": 336,
+   "op41_narration_runs": 30,
+   "op42_speech_runs": 9,
+   "speaker_labels": 9,
+   "records": 37,
+   "chars": 760
+  },
+  "N003_01C": {
+   "size": 1531,
+   "runs": 279,
+   "op41_narration_runs": 17,
+   "op42_speech_runs": 14,
+   "speaker_labels": 14,
+   "records": 30,
+   "chars": 425
+  },
+  "N003_01D": {
+   "size": 14351,
+   "runs": 3505,
+   "op41_narration_runs": 85,
+   "op42_speech_runs": 69,
+   "speaker_labels": 69,
+   "records": 154,
+   "chars": 3195
+  },
+  "N003_02": {
+   "size": 34318,
+   "runs": 6056,
+   "op41_narration_runs": 195,
+   "op42_speech_runs": 287,
+   "speaker_labels": 286,
+   "records": 479,
+   "chars": 9378
+  },
+  "N003_03": {
+   "size": 1903,
+   "runs": 326,
+   "op41_narration_runs": 22,
+   "op42_speech_runs": 9,
+   "speaker_labels": 9,
+   "records": 31,
+   "chars": 578
+  },
+  "N003_04": {
+   "size": 37762,
+   "runs": 6743,
+   "op41_narration_runs": 235,
+   "op42_speech_runs": 284,
+   "speaker_labels": 283,
+   "records": 516,
+   "chars": 10246
+  },
+  "N003_05": {
+   "size": 4369,
+   "runs": 1021,
+   "op41_narration_runs": 24,
+   "op42_speech_runs": 34,
+   "speaker_labels": 34,
+   "records": 56,
+   "chars": 947
+  },
+  "N003_06": {
+   "size": 22822,
+   "runs": 3638,
+   "op41_narration_runs": 165,
+   "op42_speech_runs": 171,
+   "speaker_labels": 169,
+   "records": 335,
+   "chars": 6845
+  },
+  "N003_07": {
+   "size": 8338,
+   "runs": 1665,
+   "op41_narration_runs": 90,
+   "op42_speech_runs": 29,
+   "speaker_labels": 29,
+   "records": 121,
+   "chars": 2284
+  },
+  "N003_08": {
+   "size": 36750,
+   "runs": 6754,
+   "op41_narration_runs": 181,
+   "op42_speech_runs": 332,
+   "speaker_labels": 330,
+   "records": 509,
+   "chars": 9723
+  },
+  "N003_09": {
+   "size": 22173,
+   "runs": 5810,
+   "op41_narration_runs": 84,
+   "op42_speech_runs": 153,
+   "speaker_labels": 153,
+   "records": 234,
+   "chars": 4235
+  },
+  "N003_10": {
+   "size": 8037,
+   "runs": 1594,
+   "op41_narration_runs": 69,
+   "op42_speech_runs": 44,
+   "speaker_labels": 43,
+   "records": 112,
+   "chars": 2143
+  },
+  "N003_11": {
+   "size": 7186,
+   "runs": 1965,
+   "op41_narration_runs": 28,
+   "op42_speech_runs": 40,
+   "speaker_labels": 39,
+   "records": 67,
+   "chars": 1327
+  },
+  "N003_12": {
+   "size": 8475,
+   "runs": 1796,
+   "op41_narration_runs": 33,
+   "op42_speech_runs": 61,
+   "speaker_labels": 60,
+   "records": 94,
+   "chars": 2101
+  },
+  "N003_13A": {
+   "size": 7300,
+   "runs": 1366,
+   "op41_narration_runs": 40,
+   "op42_speech_runs": 45,
+   "speaker_labels": 44,
+   "records": 91,
+   "chars": 1962
+  },
+  "N003_13B": {
+   "size": 4693,
+   "runs": 767,
+   "op41_narration_runs": 24,
+   "op42_speech_runs": 43,
+   "speaker_labels": 42,
+   "records": 66,
+   "chars": 1331
+  },
+  "N003_13C": {
+   "size": 8088,
+   "runs": 2258,
+   "op41_narration_runs": 50,
+   "op42_speech_runs": 54,
+   "speaker_labels": 54,
+   "records": 103,
+   "chars": 1446
+  },
+  "N003_14": {
+   "size": 15332,
+   "runs": 2953,
+   "op41_narration_runs": 121,
+   "op42_speech_runs": 97,
+   "speaker_labels": 96,
+   "records": 215,
+   "chars": 4156
+  },
+  "N003_15A": {
+   "size": 21563,
+   "runs": 3359,
+   "op41_narration_runs": 193,
+   "op42_speech_runs": 132,
+   "speaker_labels": 130,
+   "records": 320,
+   "chars": 6550
+  },
+  "N003_15B": {
+   "size": 43783,
+   "runs": 7954,
+   "op41_narration_runs": 317,
+   "op42_speech_runs": 351,
+   "speaker_labels": 351,
+   "records": 648,
+   "chars": 11662
+  },
+  "N003_15C": {
+   "size": 3557,
+   "runs": 802,
+   "op41_narration_runs": 41,
+   "op42_speech_runs": 11,
+   "speaker_labels": 11,
+   "records": 54,
+   "chars": 895
+  },
+  "T001_01": {
+   "size": 33402,
+   "runs": 7838,
+   "op41_narration_runs": 220,
+   "op42_speech_runs": 175,
+   "speaker_labels": 173,
+   "records": 392,
+   "chars": 7500
+  },
+  "T001_02A": {
+   "size": 30493,
+   "runs": 6790,
+   "op41_narration_runs": 201,
+   "op42_speech_runs": 162,
+   "speaker_labels": 160,
+   "records": 365,
+   "chars": 7172
+  },
+  "T001_02B": {
+   "size": 3008,
+   "runs": 717,
+   "op41_narration_runs": 19,
+   "op42_speech_runs": 15,
+   "speaker_labels": 15,
+   "records": 34,
+   "chars": 679
+  },
+  "T001_02C": {
+   "size": 5215,
+   "runs": 1074,
+   "op41_narration_runs": 37,
+   "op42_speech_runs": 28,
+   "speaker_labels": 28,
+   "records": 64,
+   "chars": 1341
+  },
+  "T001_02D": {
+   "size": 18188,
+   "runs": 3970,
+   "op41_narration_runs": 122,
+   "op42_speech_runs": 89,
+   "speaker_labels": 88,
+   "records": 211,
+   "chars": 4466
+  },
+  "T001_03A": {
+   "size": 15101,
+   "runs": 3200,
+   "op41_narration_runs": 111,
+   "op42_speech_runs": 79,
+   "speaker_labels": 78,
+   "records": 186,
+   "chars": 3717
+  },
+  "T001_03B": {
+   "size": 4367,
+   "runs": 981,
+   "op41_narration_runs": 27,
+   "op42_speech_runs": 21,
+   "speaker_labels": 21,
+   "records": 48,
+   "chars": 1063
+  },
+  "T001_03C": {
+   "size": 4158,
+   "runs": 916,
+   "op41_narration_runs": 23,
+   "op42_speech_runs": 22,
+   "speaker_labels": 22,
+   "records": 45,
+   "chars": 1022
+  },
+  "T001_03D": {
+   "size": 14281,
+   "runs": 3480,
+   "op41_narration_runs": 87,
+   "op42_speech_runs": 74,
+   "speaker_labels": 73,
+   "records": 160,
+   "chars": 3179
+  },
+  "T001_04A": {
+   "size": 19767,
+   "runs": 4508,
+   "op41_narration_runs": 133,
+   "op42_speech_runs": 105,
+   "speaker_labels": 104,
+   "records": 238,
+   "chars": 4657
+  },
+  "T001_04B": {
+   "size": 5328,
+   "runs": 1388,
+   "op41_narration_runs": 29,
+   "op42_speech_runs": 27,
+   "speaker_labels": 27,
+   "records": 55,
+   "chars": 1081
+  },
+  "T001_04C": {
+   "size": 7502,
+   "runs": 1517,
+   "op41_narration_runs": 49,
+   "op42_speech_runs": 45,
+   "speaker_labels": 44,
+   "records": 95,
+   "chars": 1934
+  },
+  "T001_04D": {
+   "size": 10482,
+   "runs": 2267,
+   "op41_narration_runs": 73,
+   "op42_speech_runs": 61,
+   "speaker_labels": 61,
+   "records": 131,
+   "chars": 2560
+  },
+  "T001_05A": {
+   "size": 10374,
+   "runs": 2234,
+   "op41_narration_runs": 80,
+   "op42_speech_runs": 62,
+   "speaker_labels": 62,
+   "records": 143,
+   "chars": 2521
+  },
+  "T001_05B": {
+   "size": 6895,
+   "runs": 1890,
+   "op41_narration_runs": 29,
+   "op42_speech_runs": 58,
+   "speaker_labels": 58,
+   "records": 85,
+   "chars": 1272
+  },
+  "T001_05C": {
+   "size": 5187,
+   "runs": 1541,
+   "op41_narration_runs": 18,
+   "op42_speech_runs": 42,
+   "speaker_labels": 42,
+   "records": 60,
+   "chars": 869
+  },
+  "T001_05D": {
+   "size": 1264,
+   "runs": 436,
+   "op41_narration_runs": 3,
+   "op42_speech_runs": 9,
+   "speaker_labels": 9,
+   "records": 14,
+   "chars": 129
+  },
+  "T001_05E": {
+   "size": 7073,
+   "runs": 1881,
+   "op41_narration_runs": 25,
+   "op42_speech_runs": 58,
+   "speaker_labels": 57,
+   "records": 83,
+   "chars": 1347
+  },
+  "T001_05F": {
+   "size": 7515,
+   "runs": 1659,
+   "op41_narration_runs": 55,
+   "op42_speech_runs": 48,
+   "speaker_labels": 47,
+   "records": 103,
+   "chars": 1731
+  },
+  "T001_05G": {
+   "size": 11016,
+   "runs": 2739,
+   "op41_narration_runs": 57,
+   "op42_speech_runs": 70,
+   "speaker_labels": 68,
+   "records": 125,
+   "chars": 2339
+  },
+  "T001_06A": {
+   "size": 7571,
+   "runs": 1815,
+   "op41_narration_runs": 55,
+   "op42_speech_runs": 43,
+   "speaker_labels": 42,
+   "records": 100,
+   "chars": 1693
+  },
+  "T001_06B": {
+   "size": 15720,
+   "runs": 4165,
+   "op41_narration_runs": 55,
+   "op42_speech_runs": 144,
+   "speaker_labels": 144,
+   "records": 197,
+   "chars": 2965
+  },
+  "T001_06C": {
+   "size": 13624,
+   "runs": 3575,
+   "op41_narration_runs": 42,
+   "op42_speech_runs": 119,
+   "speaker_labels": 118,
+   "records": 159,
+   "chars": 2393
+  },
+  "T001_07A": {
+   "size": 937,
+   "runs": 173,
+   "op41_narration_runs": 12,
+   "op42_speech_runs": 2,
+   "speaker_labels": 2,
+   "records": 16,
+   "chars": 277
+  },
+  "T001_07B": {
+   "size": 16260,
+   "runs": 3634,
+   "op41_narration_runs": 102,
+   "op42_speech_runs": 102,
+   "speaker_labels": 102,
+   "records": 204,
+   "chars": 3842
+  },
+  "T001_07C": {
+   "size": 1589,
+   "runs": 428,
+   "op41_narration_runs": 8,
+   "op42_speech_runs": 8,
+   "speaker_labels": 8,
+   "records": 16,
+   "chars": 311
+  },
+  "T001_07D": {
+   "size": 2133,
+   "runs": 392,
+   "op41_narration_runs": 22,
+   "op42_speech_runs": 12,
+   "speaker_labels": 12,
+   "records": 34,
+   "chars": 601
+  },
+  "T001_07E": {
+   "size": 40262,
+   "runs": 5571,
+   "op41_narration_runs": 383,
+   "op42_speech_runs": 291,
+   "speaker_labels": 289,
+   "records": 671,
+   "chars": 12515
+  },
+  "T001_07F": {
+   "size": 12537,
+   "runs": 2647,
+   "op41_narration_runs": 114,
+   "op42_speech_runs": 73,
+   "speaker_labels": 72,
+   "records": 183,
+   "chars": 3286
+  },
+  "T001_08A": {
+   "size": 7652,
+   "runs": 1636,
+   "op41_narration_runs": 65,
+   "op42_speech_runs": 32,
+   "speaker_labels": 31,
+   "records": 99,
+   "chars": 1900
+  },
+  "T001_08B": {
+   "size": 30136,
+   "runs": 7031,
+   "op41_narration_runs": 184,
+   "op42_speech_runs": 269,
+   "speaker_labels": 269,
+   "records": 449,
+   "chars": 6406
+  },
+  "T001_08C": {
+   "size": 5856,
+   "runs": 1363,
+   "op41_narration_runs": 33,
+   "op42_speech_runs": 36,
+   "speaker_labels": 35,
+   "records": 69,
+   "chars": 1347
+  },
+  "T001_08D": {
+   "size": 14273,
+   "runs": 3009,
+   "op41_narration_runs": 108,
+   "op42_speech_runs": 104,
+   "speaker_labels": 103,
+   "records": 210,
+   "chars": 3568
+  },
+  "T001_08E": {
+   "size": 3053,
+   "runs": 890,
+   "op41_narration_runs": 11,
+   "op42_speech_runs": 16,
+   "speaker_labels": 16,
+   "records": 24,
+   "chars": 507
+  },
+  "T001_08F": {
+   "size": 2174,
+   "runs": 428,
+   "op41_narration_runs": 28,
+   "op42_speech_runs": 2,
+   "speaker_labels": 2,
+   "records": 30,
+   "chars": 591
+  },
+  "T001_09A": {
+   "size": 8754,
+   "runs": 2009,
+   "op41_narration_runs": 60,
+   "op42_speech_runs": 45,
+   "speaker_labels": 45,
+   "records": 107,
+   "chars": 2041
+  },
+  "T001_09B": {
+   "size": 4099,
+   "runs": 844,
+   "op41_narration_runs": 46,
+   "op42_speech_runs": 20,
+   "speaker_labels": 20,
+   "records": 65,
+   "chars": 1082
+  },
+  "T001_09C": {
+   "size": 1866,
+   "runs": 513,
+   "op41_narration_runs": 19,
+   "op42_speech_runs": 7,
+   "speaker_labels": 7,
+   "records": 26,
+   "chars": 382
+  },
+  "T001_09D": {
+   "size": 9678,
+   "runs": 2314,
+   "op41_narration_runs": 58,
+   "op42_speech_runs": 53,
+   "speaker_labels": 52,
+   "records": 113,
+   "chars": 2144
+  },
+  "T001_09E": {
+   "size": 5638,
+   "runs": 1017,
+   "op41_narration_runs": 56,
+   "op42_speech_runs": 30,
+   "speaker_labels": 29,
+   "records": 85,
+   "chars": 1615
+  },
+  "T001_09F": {
+   "size": 2444,
+   "runs": 631,
+   "op41_narration_runs": 12,
+   "op42_speech_runs": 16,
+   "speaker_labels": 16,
+   "records": 28,
+   "chars": 511
+  },
+  "T001_09G": {
+   "size": 5247,
+   "runs": 914,
+   "op41_narration_runs": 58,
+   "op42_speech_runs": 25,
+   "speaker_labels": 24,
+   "records": 83,
+   "chars": 1578
+  },
+  "T001_10A": {
+   "size": 4927,
+   "runs": 1244,
+   "op41_narration_runs": 41,
+   "op42_speech_runs": 14,
+   "speaker_labels": 13,
+   "records": 57,
+   "chars": 1074
+  },
+  "T001_10B": {
+   "size": 975,
+   "runs": 236,
+   "op41_narration_runs": 13,
+   "op42_speech_runs": 0,
+   "speaker_labels": 0,
+   "records": 13,
+   "chars": 243
+  },
+  "T001_10C": {
+   "size": 21787,
+   "runs": 3879,
+   "op41_narration_runs": 131,
+   "op42_speech_runs": 222,
+   "speaker_labels": 222,
+   "records": 353,
+   "chars": 5721
+  },
+  "T001_10D": {
+   "size": 2660,
+   "runs": 631,
+   "op41_narration_runs": 23,
+   "op42_speech_runs": 14,
+   "speaker_labels": 14,
+   "records": 37,
+   "chars": 614
+  },
+  "T001_11A": {
+   "size": 8186,
+   "runs": 1877,
+   "op41_narration_runs": 67,
+   "op42_speech_runs": 29,
+   "speaker_labels": 29,
+   "records": 96,
+   "chars": 1960
+  },
+  "T001_11B": {
+   "size": 11981,
+   "runs": 2547,
+   "op41_narration_runs": 101,
+   "op42_speech_runs": 65,
+   "speaker_labels": 65,
+   "records": 166,
+   "chars": 3006
+  },
+  "T001_11C": {
+   "size": 36175,
+   "runs": 5663,
+   "op41_narration_runs": 313,
+   "op42_speech_runs": 274,
+   "speaker_labels": 272,
+   "records": 585,
+   "chars": 10617
+  },
+  "T001_11D": {
+   "size": 2955,
+   "runs": 633,
+   "op41_narration_runs": 26,
+   "op42_speech_runs": 13,
+   "speaker_labels": 13,
+   "records": 39,
+   "chars": 758
+  },
+  "T001_11E": {
+   "size": 1863,
+   "runs": 478,
+   "op41_narration_runs": 13,
+   "op42_speech_runs": 6,
+   "speaker_labels": 6,
+   "records": 23,
+   "chars": 396
+  },
+  "T001_11F": {
+   "size": 12148,
+   "runs": 2252,
+   "op41_narration_runs": 94,
+   "op42_speech_runs": 76,
+   "speaker_labels": 76,
+   "records": 169,
+   "chars": 3339
+  },
+  "T001_11G": {
+   "size": 2819,
+   "runs": 602,
+   "op41_narration_runs": 28,
+   "op42_speech_runs": 11,
+   "speaker_labels": 11,
+   "records": 39,
+   "chars": 724
+  },
+  "T001_11H": {
+   "size": 1378,
+   "runs": 448,
+   "op41_narration_runs": 8,
+   "op42_speech_runs": 1,
+   "speaker_labels": 1,
+   "records": 9,
+   "chars": 193
+  },
+  "T001_12A": {
+   "size": 16102,
+   "runs": 3505,
+   "op41_narration_runs": 117,
+   "op42_speech_runs": 88,
+   "speaker_labels": 87,
+   "records": 207,
+   "chars": 3774
+  },
+  "T001_12B": {
+   "size": 21464,
+   "runs": 3869,
+   "op41_narration_runs": 145,
+   "op42_speech_runs": 177,
+   "speaker_labels": 175,
+   "records": 318,
+   "chars": 5799
+  },
+  "T001_12C": {
+   "size": 1705,
+   "runs": 393,
+   "op41_narration_runs": 17,
+   "op42_speech_runs": 6,
+   "speaker_labels": 6,
+   "records": 23,
+   "chars": 431
+  },
+  "T001_12D": {
+   "size": 1514,
+   "runs": 401,
+   "op41_narration_runs": 10,
+   "op42_speech_runs": 10,
+   "speaker_labels": 10,
+   "records": 20,
+   "chars": 308
+  },
+  "T001_12E": {
+   "size": 655,
+   "runs": 165,
+   "op41_narration_runs": 6,
+   "op42_speech_runs": 0,
+   "speaker_labels": 0,
+   "records": 6,
+   "chars": 135
+  },
+  "T001_12F": {
+   "size": 7476,
+   "runs": 1389,
+   "op41_narration_runs": 50,
+   "op42_speech_runs": 44,
+   "speaker_labels": 43,
+   "records": 93,
+   "chars": 1989
+  },
+  "T001_12G": {
+   "size": 1563,
+   "runs": 386,
+   "op41_narration_runs": 9,
+   "op42_speech_runs": 7,
+   "speaker_labels": 7,
+   "records": 18,
+   "chars": 338
+  },
+  "T001_12H": {
+   "size": 6094,
+   "runs": 1479,
+   "op41_narration_runs": 34,
+   "op42_speech_runs": 36,
+   "speaker_labels": 35,
+   "records": 70,
+   "chars": 1359
+  },
+  "T001_12I": {
+   "size": 1867,
+   "runs": 366,
+   "op41_narration_runs": 19,
+   "op42_speech_runs": 10,
+   "speaker_labels": 10,
+   "records": 29,
+   "chars": 510
+  },
+  "T001_12K": {
+   "size": 1142,
+   "runs": 323,
+   "op41_narration_runs": 5,
+   "op42_speech_runs": 4,
+   "speaker_labels": 4,
+   "records": 9,
+   "chars": 220
+  },
+  "T001_13": {
+   "size": 4561,
+   "runs": 496,
+   "op41_narration_runs": 87,
+   "op42_speech_runs": 1,
+   "speaker_labels": 0,
+   "records": 88,
+   "chars": 1774
+  }
+ }
+}

@@ -1,0 +1,2867 @@
+[
+ {
+  "idx": 513,
+  "blen": 43635,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 514,
+  "blen": 186873,
+  "arg_strings": 4,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 515,
+  "blen": 244218,
+  "arg_strings": 16,
+  "prose": 3,
+  "prose_chars": 53,
+  "sample": [
+   "鈴は『神なるノーコン』の称号を得た！",
+   "鈴は『ただのノーコン』の称号を得た！",
+   "真人は『クズ』の称号を手に入れた！"
+  ]
+ },
+ {
+  "idx": 516,
+  "blen": 514868,
+  "arg_strings": 14,
+  "prose": 4,
+  "prose_chars": 88,
+  "sample": [
+   "神北が練習に加わった！",
+   "同時に神北がバトルランキングに参戦した！",
+   "鈴の称号が『マウンド上の精密機械』にランクアップした！"
+  ]
+ },
+ {
+  "idx": 517,
+  "blen": 434023,
+  "arg_strings": 34,
+  "prose": 9,
+  "prose_chars": 204,
+  "sample": [
+   "鈴の称号が『乙女まっしぐら！』になった！",
+   "鈴の称号が『猫まっしぐら！』になった！",
+   "鈴の称号が『乙女まっしぐら！』に戻った！"
+  ]
+ },
+ {
+  "idx": 518,
+  "blen": 580771,
+  "arg_strings": 14,
+  "prose": 5,
+  "prose_chars": 75,
+  "sample": [
+   "来ヶ谷が練習に加わった！",
+   "同時に来ヶ谷がバトルランキングに参戦した！",
+   "理樹のランキング順位が最下位になった！"
+  ]
+ },
+ {
+  "idx": 519,
+  "blen": 533869,
+  "arg_strings": 6,
+  "prose": 2,
+  "prose_chars": 31,
+  "sample": [
+   "三枝が練習に加わった！",
+   "同時に三枝がバトルランキングに参戦した！"
+  ]
+ },
+ {
+  "idx": 520,
+  "blen": 253567,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 521,
+  "blen": 773573,
+  "arg_strings": 10,
+  "prose": 3,
+  "prose_chars": 50,
+  "sample": [
+   "クドが練習に加わった！",
+   "同時にクドがバトルランキングに参戦した！",
+   "理樹は『おっぱい魔人』の称号を得た！！"
+  ]
+ },
+ {
+  "idx": 522,
+  "blen": 637513,
+  "arg_strings": 12,
+  "prose": 4,
+  "prose_chars": 63,
+  "sample": [
+   "謙吾は『手負いの獅子』の称号を手に入れた！",
+   "謙吾が練習に加わった！",
+   "西園が練習に加わった！"
+  ]
+ },
+ {
+  "idx": 523,
+  "blen": 772358,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 524,
+  "blen": 596685,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 525,
+  "blen": 172399,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 526,
+  "blen": 113079,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 527,
+  "blen": 229030,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 528,
+  "blen": 71748,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1000,
+  "blen": 320178,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1001,
+  "blen": 229387,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1002,
+  "blen": 92623,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1003,
+  "blen": 212934,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1004,
+  "blen": 57428,
+  "arg_strings": 25,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1200,
+  "blen": 326115,
+  "arg_strings": 5,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1201,
+  "blen": 337494,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1202,
+  "blen": 271598,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 1203,
+  "blen": 234142,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2000,
+  "blen": 312077,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2001,
+  "blen": 365094,
+  "arg_strings": 5,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2004,
+  "blen": 74700,
+  "arg_strings": 14,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2005,
+  "blen": 94498,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2100,
+  "blen": 28006,
+  "arg_strings": 12,
+  "prose": 6,
+  "prose_chars": 85,
+  "sample": [
+   "鈴はニャーブを修得した！",
+   "鈴はシュートを修得した！",
+   "鈴はスライニャーを修得した！"
+  ]
+ },
+ {
+  "idx": 2500,
+  "blen": 44532,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2513,
+  "blen": 20047,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2514,
+  "blen": 90922,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2515,
+  "blen": 72380,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2516,
+  "blen": 36534,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2517,
+  "blen": 21622,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2518,
+  "blen": 53021,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2520,
+  "blen": 196691,
+  "arg_strings": 4,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2521,
+  "blen": 374700,
+  "arg_strings": 4,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2522,
+  "blen": 183809,
+  "arg_strings": 9,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2523,
+  "blen": 91170,
+  "arg_strings": 59,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2600,
+  "blen": 111482,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2601,
+  "blen": 97928,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2602,
+  "blen": 80635,
+  "arg_strings": 11,
+  "prose": 1,
+  "prose_chars": 5,
+  "sample": [
+   "最後のゆめ"
+  ]
+ },
+ {
+  "idx": 2603,
+  "blen": 261950,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2700,
+  "blen": 1574,
+  "arg_strings": 8,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2800,
+  "blen": 132535,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2801,
+  "blen": 79425,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2802,
+  "blen": 31613,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2803,
+  "blen": 37790,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2804,
+  "blen": 78170,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2805,
+  "blen": 115222,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2806,
+  "blen": 101193,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2807,
+  "blen": 100065,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2808,
+  "blen": 51255,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2809,
+  "blen": 16132,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2810,
+  "blen": 35650,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2811,
+  "blen": 29813,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2812,
+  "blen": 65764,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2813,
+  "blen": 42416,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2814,
+  "blen": 27252,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2815,
+  "blen": 58493,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2816,
+  "blen": 69921,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2817,
+  "blen": 66512,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2818,
+  "blen": 89415,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2819,
+  "blen": 23986,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2830,
+  "blen": 36845,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 2888,
+  "blen": 11444,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 3000,
+  "blen": 1161752,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 3524,
+  "blen": 34227,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 3600,
+  "blen": 1162402,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 3800,
+  "blen": 12342,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 3900,
+  "blen": 109790,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 4000,
+  "blen": 679579,
+  "arg_strings": 3,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 4001,
+  "blen": 240979,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 4002,
+  "blen": 228729,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 4003,
+  "blen": 203179,
+  "arg_strings": 30,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 4102,
+  "blen": 52255,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 4103,
+  "blen": 261968,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 4444,
+  "blen": 7023,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 5000,
+  "blen": 216645,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 5001,
+  "blen": 191757,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 5002,
+  "blen": 58753,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 5003,
+  "blen": 134782,
+  "arg_strings": 4,
+  "prose": 1,
+  "prose_chars": 16,
+  "sample": [
+   "恭介は『ロリ容疑』の称号を得た！"
+  ]
+ },
+ {
+  "idx": 5004,
+  "blen": 130587,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 5005,
+  "blen": 102565,
+  "arg_strings": 11,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 5006,
+  "blen": 279459,
+  "arg_strings": 23,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 5522,
+  "blen": 93918,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6000,
+  "blen": 408116,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6001,
+  "blen": 46516,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6002,
+  "blen": 176930,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6003,
+  "blen": 224786,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6010,
+  "blen": 38236,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6100,
+  "blen": 10175,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6101,
+  "blen": 38186,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6102,
+  "blen": 7978,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 6518,
+  "blen": 18471,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7000,
+  "blen": 135,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7010,
+  "blen": 917,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7020,
+  "blen": 818,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7030,
+  "blen": 3567,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7040,
+  "blen": 513,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7100,
+  "blen": 919,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7110,
+  "blen": 4426,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7111,
+  "blen": 12481,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7120,
+  "blen": 3767,
+  "arg_strings": 6,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7130,
+  "blen": 187,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7140,
+  "blen": 118,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7200,
+  "blen": 298,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7300,
+  "blen": 2294,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7310,
+  "blen": 439,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7320,
+  "blen": 2879,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7340,
+  "blen": 4722,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7350,
+  "blen": 2640,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7360,
+  "blen": 2117,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7380,
+  "blen": 1377,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7410,
+  "blen": 3183,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7420,
+  "blen": 14256,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7430,
+  "blen": 1558,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7440,
+  "blen": 3018,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7450,
+  "blen": 12933,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7460,
+  "blen": 2764,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7470,
+  "blen": 2356,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7500,
+  "blen": 13532,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7501,
+  "blen": 14373,
+  "arg_strings": 1,
+  "prose": 1,
+  "prose_chars": 38,
+  "sample": [
+   "キャラの配置に失敗しました！　ゲームを終了せずに、開発者に知らせてください。"
+  ]
+ },
+ {
+  "idx": 7700,
+  "blen": 2383,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7800,
+  "blen": 10395,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7900,
+  "blen": 1352,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7910,
+  "blen": 792,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7921,
+  "blen": 109447,
+  "arg_strings": 25,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7922,
+  "blen": 14015,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 7940,
+  "blen": 4403,
+  "arg_strings": 72,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8000,
+  "blen": 150,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8001,
+  "blen": 118,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8010,
+  "blen": 224,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8011,
+  "blen": 5635,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8020,
+  "blen": 21441,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8030,
+  "blen": 130652,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8040,
+  "blen": 17393,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8050,
+  "blen": 11362,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8051,
+  "blen": 571,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8052,
+  "blen": 1703,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8053,
+  "blen": 210,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8054,
+  "blen": 6721,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8060,
+  "blen": 52323,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8070,
+  "blen": 231,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8080,
+  "blen": 1066,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8090,
+  "blen": 3866,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8091,
+  "blen": 6282,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8100,
+  "blen": 145,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8110,
+  "blen": 3694,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8120,
+  "blen": 1239,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8130,
+  "blen": 1335,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8140,
+  "blen": 3054,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8150,
+  "blen": 35926,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8151,
+  "blen": 22078,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8152,
+  "blen": 16512,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8153,
+  "blen": 3416,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8160,
+  "blen": 174,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8200,
+  "blen": 34744,
+  "arg_strings": 23,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8201,
+  "blen": 6943,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8202,
+  "blen": 10489,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8203,
+  "blen": 429,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8204,
+  "blen": 2433,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8205,
+  "blen": 36088,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8206,
+  "blen": 5438,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8207,
+  "blen": 1796,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8220,
+  "blen": 1079,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8230,
+  "blen": 3732,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8240,
+  "blen": 68090,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8241,
+  "blen": 51035,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8242,
+  "blen": 55967,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8243,
+  "blen": 26380,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8244,
+  "blen": 825,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8245,
+  "blen": 3984,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8246,
+  "blen": 800,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8250,
+  "blen": 2704,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8260,
+  "blen": 3250,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8270,
+  "blen": 975,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8500,
+  "blen": 150,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8501,
+  "blen": 118,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8510,
+  "blen": 589,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8511,
+  "blen": 1331,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8512,
+  "blen": 160416,
+  "arg_strings": 63,
+  "prose": 13,
+  "prose_chars": 155,
+  "sample": [
+   "なかなか人に懐かない気高き仔猫",
+   "ほんわりきゅーとなメルヘン少女",
+   "ちょっぴりお茶目な姉御肌"
+  ]
+ },
+ {
+  "idx": 8513,
+  "blen": 10584,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8514,
+  "blen": 668,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8515,
+  "blen": 2035,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8516,
+  "blen": 8643,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8517,
+  "blen": 7546,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8518,
+  "blen": 363,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8519,
+  "blen": 2803,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8520,
+  "blen": 18327,
+  "arg_strings": 6,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8530,
+  "blen": 7643,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8540,
+  "blen": 16090,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8550,
+  "blen": 7050,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8560,
+  "blen": 25918,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8570,
+  "blen": 4382,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8580,
+  "blen": 4337,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8590,
+  "blen": 317164,
+  "arg_strings": 15,
+  "prose": 15,
+  "prose_chars": 473,
+  "sample": [
+   "授業中にちぎって投げつける奴がいるからな、それは許可しよう(By恭介)",
+   "まあ、投げつけてもいいだろ。教師もそうする奴がいるからな(By恭介)",
+   "枕投げの要領で投げつけてよし(By恭介)"
+  ]
+ },
+ {
+  "idx": 8591,
+  "blen": 19002,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8600,
+  "blen": 16135,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8601,
+  "blen": 10069,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8610,
+  "blen": 147593,
+  "arg_strings": 2,
+  "prose": 1,
+  "prose_chars": 28,
+  "sample": [
+   "は『＃Ａ００名作劇場シリーズ DVD-BOX』を使った！"
+  ]
+ },
+ {
+  "idx": 8611,
+  "blen": 4661,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8620,
+  "blen": 12246,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8621,
+  "blen": 2453,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8630,
+  "blen": 1459,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8640,
+  "blen": 11315,
+  "arg_strings": 3,
+  "prose": 1,
+  "prose_chars": 19,
+  "sample": [
+   "野次馬達から次々と武器が投げ込まれる！"
+  ]
+ },
+ {
+  "idx": 8650,
+  "blen": 19802,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8651,
+  "blen": 10666,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8652,
+  "blen": 33487,
+  "arg_strings": 3,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8653,
+  "blen": 2582,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8654,
+  "blen": 8873,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8655,
+  "blen": 7850,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8656,
+  "blen": 2868,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8657,
+  "blen": 1373,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8660,
+  "blen": 5968,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8670,
+  "blen": 7046,
+  "arg_strings": 5,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8671,
+  "blen": 2440,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8672,
+  "blen": 1724,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8673,
+  "blen": 4912,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8680,
+  "blen": 3319,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8690,
+  "blen": 726,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8691,
+  "blen": 22847,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8692,
+  "blen": 8278,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8693,
+  "blen": 190803,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8694,
+  "blen": 46346,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8695,
+  "blen": 125629,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8700,
+  "blen": 13693,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8710,
+  "blen": 16589,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8720,
+  "blen": 6341,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8721,
+  "blen": 12667,
+  "arg_strings": 5,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8722,
+  "blen": 4446,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8730,
+  "blen": 12101,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8731,
+  "blen": 42191,
+  "arg_strings": 6,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8732,
+  "blen": 1948,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8733,
+  "blen": 161029,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8734,
+  "blen": 17491,
+  "arg_strings": 13,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8735,
+  "blen": 55566,
+  "arg_strings": 3,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8736,
+  "blen": 2397,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8737,
+  "blen": 3945,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8750,
+  "blen": 10147,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8751,
+  "blen": 6931,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8752,
+  "blen": 355,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8753,
+  "blen": 10247,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8754,
+  "blen": 1726,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8755,
+  "blen": 17959,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8756,
+  "blen": 1531,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8757,
+  "blen": 2541,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8758,
+  "blen": 11039,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8760,
+  "blen": 991,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8761,
+  "blen": 1232,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8770,
+  "blen": 1148,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 8900,
+  "blen": 5973,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9000,
+  "blen": 5117,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9001,
+  "blen": 23714,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9002,
+  "blen": 4126,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9010,
+  "blen": 1745,
+  "arg_strings": 4,
+  "prose": 1,
+  "prose_chars": 66,
+  "sample": [
+   "『 リトルバスターズ！エクスタシー 』 の 『 Ｄｉｓｃ２ 』 をセットしてください。\\n\\n（※プロテクトの誤認識ではありません）"
+  ]
+ },
+ {
+  "idx": 9011,
+  "blen": 13329,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9012,
+  "blen": 32830,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9013,
+  "blen": 23389,
+  "arg_strings": 3,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9014,
+  "blen": 118,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9015,
+  "blen": 368,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9016,
+  "blen": 368,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9017,
+  "blen": 368,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9020,
+  "blen": 36729,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9021,
+  "blen": 10569,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9022,
+  "blen": 16409,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9023,
+  "blen": 53745,
+  "arg_strings": 17,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9024,
+  "blen": 78480,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9030,
+  "blen": 7511,
+  "arg_strings": 12,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9031,
+  "blen": 1753,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9032,
+  "blen": 545,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9033,
+  "blen": 8167,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9040,
+  "blen": 4122,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9050,
+  "blen": 11333,
+  "arg_strings": 3,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9051,
+  "blen": 7037,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9052,
+  "blen": 4996,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9053,
+  "blen": 7042,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9054,
+  "blen": 2583,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9055,
+  "blen": 545,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9056,
+  "blen": 21448,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9057,
+  "blen": 10610,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9058,
+  "blen": 14100,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9059,
+  "blen": 1114,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9070,
+  "blen": 15708,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9071,
+  "blen": 155638,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9072,
+  "blen": 17632,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9073,
+  "blen": 6574,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9100,
+  "blen": 8910,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9101,
+  "blen": 5974,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9102,
+  "blen": 58070,
+  "arg_strings": 18,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9103,
+  "blen": 4352,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9104,
+  "blen": 11617,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9105,
+  "blen": 23470,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9106,
+  "blen": 557,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9107,
+  "blen": 124,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9108,
+  "blen": 37257,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9109,
+  "blen": 2037,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9110,
+  "blen": 10394,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9111,
+  "blen": 17192,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9112,
+  "blen": 3364,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9113,
+  "blen": 1885,
+  "arg_strings": 2,
+  "prose": 1,
+  "prose_chars": 11,
+  "sample": [
+   "沙耶はＭに目覚めました"
+  ]
+ },
+ {
+  "idx": 9120,
+  "blen": 2996,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9121,
+  "blen": 2630,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9122,
+  "blen": 5987,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9123,
+  "blen": 4031,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9124,
+  "blen": 4201,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9125,
+  "blen": 10768,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9126,
+  "blen": 14189,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9127,
+  "blen": 7762,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9128,
+  "blen": 9927,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9130,
+  "blen": 3070,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9131,
+  "blen": 3541,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9132,
+  "blen": 7698,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9133,
+  "blen": 4776,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9134,
+  "blen": 7570,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9135,
+  "blen": 8465,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9136,
+  "blen": 11104,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9137,
+  "blen": 9637,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9200,
+  "blen": 13794,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9201,
+  "blen": 3421,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9202,
+  "blen": 7676,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9203,
+  "blen": 18565,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9204,
+  "blen": 7854,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9205,
+  "blen": 3898,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9206,
+  "blen": 97078,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9210,
+  "blen": 4508,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9211,
+  "blen": 18830,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9220,
+  "blen": 7996,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9230,
+  "blen": 27343,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9240,
+  "blen": 26884,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9241,
+  "blen": 3743,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9242,
+  "blen": 29825,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9250,
+  "blen": 37857,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9260,
+  "blen": 21528,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9270,
+  "blen": 8058,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9280,
+  "blen": 4169,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9501,
+  "blen": 2176,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9502,
+  "blen": 3515,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9503,
+  "blen": 13147,
+  "arg_strings": 10,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9504,
+  "blen": 1937,
+  "arg_strings": 1,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9505,
+  "blen": 12966,
+  "arg_strings": 9,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9506,
+  "blen": 22128,
+  "arg_strings": 2,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9510,
+  "blen": 8089,
+  "arg_strings": 3,
+  "prose": 3,
+  "prose_chars": 54,
+  "sample": [
+   "小毬０１：ここを通ったらエラー　末次",
+   "小毬０１：ここを通ったらエラー　末次",
+   "小毬０１：ここを通ったらエラー　末次"
+  ]
+ },
+ {
+  "idx": 9515,
+  "blen": 31420,
+  "arg_strings": 557,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9516,
+  "blen": 12113,
+  "arg_strings": 3,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9517,
+  "blen": 8943,
+  "arg_strings": 16,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9600,
+  "blen": 79404,
+  "arg_strings": 45,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9602,
+  "blen": 33044,
+  "arg_strings": 10,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ },
+ {
+  "idx": 9700,
+  "blen": 1806,
+  "arg_strings": 0,
+  "prose": 0,
+  "prose_chars": 0,
+  "sample": []
+ }
+]

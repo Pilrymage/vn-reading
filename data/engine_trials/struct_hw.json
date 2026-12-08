@@ -1,0 +1,7643 @@
+{
+ "work": "024-Himawari",
+ "engine": "CatSystem2",
+ "source": "update02.int (unencrypted KIF, 464 .cst, GBK)",
+ "record": "data/nitro_records/024-Himawari.json",
+ "tree": "data/nitro_records/024-Himawari-tree.json",
+ "evidence": {
+  "walkthrough": "补丁＆附件\\ひまわり -Pebble in the sky- PC版 攻略.mhtml （同目录 中文攻略.html 为同源中文版）",
+  "route_order_quote": "攻略順が決まっているので注意。アリエス⇒Restart⇒アクア⇒西園寺明香の順にクリアしてください。キャラ名以外のENDはBADENDなので回収しながら進めるといいかと。",
+  "archive_order": "KIF 条目名按字母序，故 AK/AO/AQ/AR/CO/EX/PA 是字母序而非 play 顺序",
+  "chapter_heads": "`<PREFIX>_<NN>.cst` 视为章节文件；`_L_S*`/`_<NN>_L_*` 为章内片段，`_END`/`_SKIPOK`/`_NOCHANGE` 为影片与结局后的回收脚本"
+ },
+ "permutation": {
+  "CO": 0,
+  "PA": 1,
+  "AQ": 2,
+  "AR": 3,
+  "AK": 4,
+  "AO": 5,
+  "EX": 6
+ },
+ "blocks": {
+  "CO": {
+   "order": 0,
+   "title": "第一部　共通线「1st Episode」",
+   "span": "CO_01.cst–CO_16.cst",
+   "chapters": [
+    {
+     "key": "CO_01",
+     "recs": 605,
+     "chars": 8733
+    },
+    {
+     "key": "CO_02",
+     "recs": 1229,
+     "chars": 17065
+    },
+    {
+     "key": "CO_03",
+     "recs": 997,
+     "chars": 13839
+    },
+    {
+     "key": "CO_04",
+     "recs": 1144,
+     "chars": 14991
+    },
+    {
+     "key": "CO_05",
+     "recs": 1150,
+     "chars": 14592
+    },
+    {
+     "key": "CO_06",
+     "recs": 1014,
+     "chars": 12884
+    },
+    {
+     "key": "CO_07",
+     "recs": 717,
+     "chars": 9944
+    },
+    {
+     "key": "CO_08",
+     "recs": 1078,
+     "chars": 15990
+    },
+    {
+     "key": "CO_09",
+     "recs": 1671,
+     "chars": 24302
+    },
+    {
+     "key": "CO_10",
+     "recs": 2052,
+     "chars": 29843
+    },
+    {
+     "key": "CO_11",
+     "recs": 575,
+     "chars": 8094
+    },
+    {
+     "key": "CO_12",
+     "recs": 1525,
+     "chars": 21389
+    },
+    {
+     "key": "CO_13",
+     "recs": 591,
+     "chars": 8105
+    },
+    {
+     "key": "CO_14",
+     "recs": 353,
+     "chars": 4795
+    },
+    {
+     "key": "CO_15",
+     "recs": 120,
+     "chars": 1691
+    },
+    {
+     "key": "CO_16",
+     "recs": 0,
+     "chars": 0
+    }
+   ],
+   "recs": 14821,
+   "chars": 206257,
+   "speakers": [
+    [
+     "阳一",
+     2721
+    ],
+    [
+     "Aries",
+     1515
+    ],
+    [
+     "银河",
+     960
+    ],
+    [
+     "Aqua",
+     946
+    ],
+    [
+     "明香",
+     914
+    ],
+    [
+     "乔尼",
+     83
+    ],
+    [
+     "西园寺明",
+     66
+    ],
+    [
+     "？",
+     54
+    ]
+   ]
+  },
+  "PA": {
+   "order": 1,
+   "title": "第二部　大吾篇（Restart／2nd Episode）",
+   "span": "PA_00.cst–PA_17_NOSRSET.cst",
+   "chapters": [
+    {
+     "key": "PA_00",
+     "recs": 77,
+     "chars": 1118
+    },
+    {
+     "key": "PA_01",
+     "recs": 986,
+     "chars": 14659
+    },
+    {
+     "key": "PA_02",
+     "recs": 1220,
+     "chars": 16984
+    },
+    {
+     "key": "PA_03",
+     "recs": 1318,
+     "chars": 17817
+    },
+    {
+     "key": "PA_04",
+     "recs": 1262,
+     "chars": 18872
+    },
+    {
+     "key": "PA_05",
+     "recs": 1066,
+     "chars": 15215
+    },
+    {
+     "key": "PA_06",
+     "recs": 1206,
+     "chars": 17624
+    },
+    {
+     "key": "PA_07",
+     "recs": 1009,
+     "chars": 15631
+    },
+    {
+     "key": "PA_08",
+     "recs": 823,
+     "chars": 11953
+    },
+    {
+     "key": "PA_09",
+     "recs": 651,
+     "chars": 9271
+    },
+    {
+     "key": "PA_10",
+     "recs": 112,
+     "chars": 1552
+    },
+    {
+     "key": "PA_11",
+     "recs": 539,
+     "chars": 7290
+    },
+    {
+     "key": "PA_12",
+     "recs": 454,
+     "chars": 7365
+    },
+    {
+     "key": "PA_13",
+     "recs": 603,
+     "chars": 9557
+    },
+    {
+     "key": "PA_14",
+     "recs": 558,
+     "chars": 8929
+    },
+    {
+     "key": "PA_15",
+     "recs": 1040,
+     "chars": 13661
+    },
+    {
+     "key": "PA_16",
+     "recs": 1142,
+     "chars": 14804
+    },
+    {
+     "key": "PA_17",
+     "recs": 1761,
+     "chars": 23041
+    }
+   ],
+   "recs": 15827,
+   "chars": 225343,
+   "speakers": [
+    [
+     "Aqua",
+     2835
+    ],
+    [
+     "大吾",
+     2040
+    ],
+    [
+     "Aries",
+     699
+    ],
+    [
+     "宗一郎",
+     601
+    ],
+    [
+     "Aoi",
+     520
+    ],
+    [
+     "明",
+     492
+    ],
+    [
+     "明香里",
+     413
+    ],
+    [
+     "男人",
+     230
+    ]
+   ]
+  },
+  "AQ": {
+   "order": 2,
+   "title": "第三部　アクア线",
+   "span": "AQ_01.cst–AQ_08_NOSRSET.cst",
+   "chapters": [
+    {
+     "key": "AQ_01",
+     "recs": 497,
+     "chars": 7662
+    },
+    {
+     "key": "AQ_02",
+     "recs": 1283,
+     "chars": 19679
+    },
+    {
+     "key": "AQ_03",
+     "recs": 1187,
+     "chars": 17006
+    },
+    {
+     "key": "AQ_04",
+     "recs": 1511,
+     "chars": 20324
+    },
+    {
+     "key": "AQ_05",
+     "recs": 2210,
+     "chars": 31452
+    },
+    {
+     "key": "AQ_06",
+     "recs": 1872,
+     "chars": 28569
+    },
+    {
+     "key": "AQ_07",
+     "recs": 704,
+     "chars": 11017
+    },
+    {
+     "key": "AQ_08",
+     "recs": 237,
+     "chars": 3910
+    }
+   ],
+   "recs": 9501,
+   "chars": 139619,
+   "speakers": [
+    [
+     "Aqua",
+     2105
+    ],
+    [
+     "阳一",
+     1900
+    ],
+    [
+     "Aries",
+     515
+    ],
+    [
+     "银河",
+     408
+    ],
+    [
+     "明香",
+     205
+    ],
+    [
+     "宗一郎",
+     120
+    ],
+    [
+     "明",
+     113
+    ],
+    [
+     "乔尼",
+     35
+    ]
+   ]
+  },
+  "AR": {
+   "order": 3,
+   "title": "第四部　アリエス结末「摘出」",
+   "span": "AR_01.cst–AR_01_L_S01.cst",
+   "chapters": [
+    {
+     "key": "AR_01",
+     "recs": 633,
+     "chars": 9411
+    }
+   ],
+   "recs": 633,
+   "chars": 9411,
+   "speakers": [
+    [
+     "Aries",
+     184
+    ],
+    [
+     "阳一",
+     104
+    ],
+    [
+     "？",
+     19
+    ],
+    [
+     "葵",
+     17
+    ]
+   ]
+  },
+  "AK": {
+   "order": 4,
+   "title": "第五部　明香线",
+   "span": "AK_01.cst–AK_08_NOSRSET.cst",
+   "chapters": [
+    {
+     "key": "AK_01",
+     "recs": 229,
+     "chars": 3165
+    },
+    {
+     "key": "AK_02",
+     "recs": 915,
+     "chars": 13685
+    },
+    {
+     "key": "AK_03",
+     "recs": 1075,
+     "chars": 15702
+    },
+    {
+     "key": "AK_04",
+     "recs": 1339,
+     "chars": 18702
+    },
+    {
+     "key": "AK_05",
+     "recs": 1882,
+     "chars": 25252
+    },
+    {
+     "key": "AK_06",
+     "recs": 1274,
+     "chars": 19182
+    },
+    {
+     "key": "AK_07",
+     "recs": 182,
+     "chars": 2633
+    },
+    {
+     "key": "AK_08",
+     "recs": 71,
+     "chars": 1039
+    }
+   ],
+   "recs": 6967,
+   "chars": 99360,
+   "speakers": [
+    [
+     "阳一",
+     1431
+    ],
+    [
+     "明香",
+     855
+    ],
+    [
+     "明",
+     474
+    ],
+    [
+     "银河",
+     313
+    ],
+    [
+     "Aqua",
+     257
+    ],
+    [
+     "乔尼",
+     232
+    ],
+    [
+     "Aries",
+     147
+    ],
+    [
+     "秋樱",
+     40
+    ]
+   ]
+  },
+  "AO": {
+   "order": 5,
+   "title": "第六部　葵篇（36 话短篇）",
+   "span": "AO_01.cst–AO_36.cst",
+   "chapters": [
+    {
+     "key": "AO_01",
+     "recs": 14,
+     "chars": 176
+    },
+    {
+     "key": "AO_02",
+     "recs": 16,
+     "chars": 203
+    },
+    {
+     "key": "AO_03",
+     "recs": 13,
+     "chars": 166
+    },
+    {
+     "key": "AO_04",
+     "recs": 20,
+     "chars": 262
+    },
+    {
+     "key": "AO_05",
+     "recs": 13,
+     "chars": 140
+    },
+    {
+     "key": "AO_06",
+     "recs": 10,
+     "chars": 186
+    },
+    {
+     "key": "AO_07",
+     "recs": 14,
+     "chars": 259
+    },
+    {
+     "key": "AO_08",
+     "recs": 20,
+     "chars": 199
+    },
+    {
+     "key": "AO_09",
+     "recs": 15,
+     "chars": 210
+    },
+    {
+     "key": "AO_10",
+     "recs": 24,
+     "chars": 299
+    },
+    {
+     "key": "AO_11",
+     "recs": 18,
+     "chars": 222
+    },
+    {
+     "key": "AO_12",
+     "recs": 5,
+     "chars": 38
+    },
+    {
+     "key": "AO_13",
+     "recs": 21,
+     "chars": 234
+    },
+    {
+     "key": "AO_14",
+     "recs": 7,
+     "chars": 69
+    },
+    {
+     "key": "AO_15",
+     "recs": 13,
+     "chars": 133
+    },
+    {
+     "key": "AO_16",
+     "recs": 15,
+     "chars": 216
+    },
+    {
+     "key": "AO_17",
+     "recs": 18,
+     "chars": 249
+    },
+    {
+     "key": "AO_18",
+     "recs": 21,
+     "chars": 245
+    },
+    {
+     "key": "AO_19",
+     "recs": 17,
+     "chars": 218
+    },
+    {
+     "key": "AO_20",
+     "recs": 29,
+     "chars": 369
+    },
+    {
+     "key": "AO_21",
+     "recs": 43,
+     "chars": 552
+    },
+    {
+     "key": "AO_22",
+     "recs": 3,
+     "chars": 21
+    },
+    {
+     "key": "AO_23",
+     "recs": 27,
+     "chars": 308
+    },
+    {
+     "key": "AO_24",
+     "recs": 36,
+     "chars": 509
+    },
+    {
+     "key": "AO_25",
+     "recs": 19,
+     "chars": 307
+    },
+    {
+     "key": "AO_26",
+     "recs": 27,
+     "chars": 423
+    },
+    {
+     "key": "AO_27",
+     "recs": 53,
+     "chars": 390
+    },
+    {
+     "key": "AO_28",
+     "recs": 16,
+     "chars": 211
+    },
+    {
+     "key": "AO_29",
+     "recs": 29,
+     "chars": 326
+    },
+    {
+     "key": "AO_30",
+     "recs": 10,
+     "chars": 103
+    },
+    {
+     "key": "AO_31",
+     "recs": 17,
+     "chars": 159
+    },
+    {
+     "key": "AO_32",
+     "recs": 24,
+     "chars": 264
+    },
+    {
+     "key": "AO_33",
+     "recs": 29,
+     "chars": 453
+    },
+    {
+     "key": "AO_34",
+     "recs": 17,
+     "chars": 158
+    },
+    {
+     "key": "AO_35",
+     "recs": 17,
+     "chars": 172
+    },
+    {
+     "key": "AO_36",
+     "recs": 138,
+     "chars": 2143
+    }
+   ],
+   "recs": 828,
+   "chars": 10592,
+   "speakers": [
+    [
+     "阳一",
+     367
+    ],
+    [
+     "葵",
+     280
+    ],
+    [
+     "宗一郎",
+     29
+    ],
+    [
+     "Aries",
+     27
+    ],
+    [
+     "葵】",
+     19
+    ],
+    [
+     "小猫",
+     4
+    ],
+    [
+     "桐子",
+     3
+    ],
+    [
+     "女孩子",
+     2
+    ]
+   ]
+  },
+  "EX": {
+   "order": 6,
+   "title": "第七部　附赠剧本（STORY 菜单）",
+   "span": "EX_99.cst–EX_CM_STAFF_END.cst",
+   "chapters": [
+    {
+     "key": "序　完成报告（EX_99）",
+     "recs": 5,
+     "chars": 66
+    },
+    {
+     "key": "Ａ组　島崎与红叶（こもれび／天文部）",
+     "recs": 2166,
+     "chars": 56164
+    },
+    {
+     "key": "Ｂ组　岩鞠岛（かげろう／密室）",
+     "recs": 2703,
+     "chars": 68532
+    },
+    {
+     "key": "Ｃ组　１５７，６８０，０００（倒数短篇）",
+     "recs": 358,
+     "chars": 6124
+    }
+   ],
+   "recs": 5232,
+   "chars": 130886,
+   "speakers": [
+    [
+     "大吾",
+     2
+    ],
+    [
+     "明",
+     1
+    ],
+    [
+     "Aqua",
+     1
+    ],
+    [
+     "Aries",
+     1
+    ]
+   ]
+  }
+ },
+ "files": [
+  {
+   "name": "AK_01.cst",
+   "prefix": "AK",
+   "chapter": "AK_01",
+   "head": true,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_01_L_S01A.cst",
+   "prefix": "AK",
+   "chapter": "AK_01",
+   "head": false,
+   "recs": 229,
+   "chars": 3165,
+   "speakers": [
+    [
+     "阳一",
+     45
+    ],
+    [
+     "明香",
+     19
+    ],
+    [
+     "Aries",
+     19
+    ],
+    [
+     "Aqua",
+     15
+    ]
+   ]
+  },
+  {
+   "name": "AK_02.cst",
+   "prefix": "AK",
+   "chapter": "AK_02",
+   "head": true,
+   "recs": 471,
+   "chars": 7165,
+   "speakers": [
+    [
+     "银河",
+     89
+    ],
+    [
+     "阳一",
+     88
+    ],
+    [
+     "明香",
+     59
+    ],
+    [
+     "Aries",
+     20
+    ]
+   ]
+  },
+  {
+   "name": "AK_02_L_S01A.cst",
+   "prefix": "AK",
+   "chapter": "AK_02",
+   "head": false,
+   "recs": 17,
+   "chars": 217,
+   "speakers": [
+    [
+     "明香",
+     2
+    ],
+    [
+     "银河",
+     1
+    ],
+    [
+     "阳一",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AK_02_L_S01B.cst",
+   "prefix": "AK",
+   "chapter": "AK_02",
+   "head": false,
+   "recs": 36,
+   "chars": 645,
+   "speakers": [
+    [
+     "阳一",
+     11
+    ],
+    [
+     "银河",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "AK_02_L_S01Z.cst",
+   "prefix": "AK",
+   "chapter": "AK_02",
+   "head": false,
+   "recs": 391,
+   "chars": 5658,
+   "speakers": [
+    [
+     "阳一",
+     101
+    ],
+    [
+     "乔尼",
+     39
+    ],
+    [
+     "明香",
+     37
+    ],
+    [
+     "银河",
+     30
+    ]
+   ]
+  },
+  {
+   "name": "AK_03.cst",
+   "prefix": "AK",
+   "chapter": "AK_03",
+   "head": true,
+   "recs": 761,
+   "chars": 11205,
+   "speakers": [
+    [
+     "阳一",
+     204
+    ],
+    [
+     "明香",
+     118
+    ],
+    [
+     "乔尼",
+     38
+    ],
+    [
+     "银河",
+     37
+    ]
+   ]
+  },
+  {
+   "name": "AK_03_L_S01A.cst",
+   "prefix": "AK",
+   "chapter": "AK_03",
+   "head": false,
+   "recs": 10,
+   "chars": 68,
+   "speakers": [
+    [
+     "明",
+     5
+    ],
+    [
+     "阳一",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AK_03_L_S01B.cst",
+   "prefix": "AK",
+   "chapter": "AK_03",
+   "head": false,
+   "recs": 10,
+   "chars": 105,
+   "speakers": [
+    [
+     "阳一",
+     3
+    ],
+    [
+     "明",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AK_03_L_S01C.cst",
+   "prefix": "AK",
+   "chapter": "AK_03",
+   "head": false,
+   "recs": 7,
+   "chars": 121,
+   "speakers": [
+    [
+     "明",
+     4
+    ],
+    [
+     "阳一",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "AK_03_L_S01Z.cst",
+   "prefix": "AK",
+   "chapter": "AK_03",
+   "head": false,
+   "recs": 287,
+   "chars": 4203,
+   "speakers": [
+    [
+     "阳一",
+     50
+    ],
+    [
+     "乔尼",
+     31
+    ],
+    [
+     "明",
+     22
+    ]
+   ]
+  },
+  {
+   "name": "AK_04.cst",
+   "prefix": "AK",
+   "chapter": "AK_04",
+   "head": true,
+   "recs": 1339,
+   "chars": 18702,
+   "speakers": [
+    [
+     "阳一",
+     237
+    ],
+    [
+     "Aqua",
+     157
+    ],
+    [
+     "明",
+     106
+    ],
+    [
+     "明香",
+     87
+    ]
+   ]
+  },
+  {
+   "name": "AK_05.cst",
+   "prefix": "AK",
+   "chapter": "AK_05",
+   "head": true,
+   "recs": 344,
+   "chars": 4319,
+   "speakers": [
+    [
+     "阳一",
+     76
+    ],
+    [
+     "明",
+     67
+    ],
+    [
+     "明香",
+     32
+    ],
+    [
+     "银河",
+     10
+    ]
+   ]
+  },
+  {
+   "name": "AK_05_AK_05_L_S01A.cst",
+   "prefix": "AK",
+   "chapter": "AK_05",
+   "head": false,
+   "recs": 75,
+   "chars": 1027,
+   "speakers": [
+    [
+     "明",
+     21
+    ],
+    [
+     "阳一",
+     11
+    ]
+   ]
+  },
+  {
+   "name": "AK_05_AK_05_L_S01B.cst",
+   "prefix": "AK",
+   "chapter": "AK_05",
+   "head": false,
+   "recs": 337,
+   "chars": 4404,
+   "speakers": [
+    [
+     "阳一",
+     62
+    ],
+    [
+     "明",
+     54
+    ],
+    [
+     "乔尼",
+     17
+    ],
+    [
+     "Aqua",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "AK_05_AK_05_L_S03A.cst",
+   "prefix": "AK",
+   "chapter": "AK_05",
+   "head": false,
+   "recs": 1054,
+   "chars": 14572,
+   "speakers": [
+    [
+     "明香",
+     275
+    ],
+    [
+     "阳一",
+     213
+    ],
+    [
+     "声音",
+     2
+    ],
+    [
+     "乔尼",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AK_05_AK_05_L_S03B.cst",
+   "prefix": "AK",
+   "chapter": "AK_05",
+   "head": false,
+   "recs": 70,
+   "chars": 910,
+   "speakers": [
+    [
+     "阳一",
+     10
+    ],
+    [
+     "明香",
+     10
+    ]
+   ]
+  },
+  {
+   "name": "AK_05_KAISOU_END.cst",
+   "prefix": "AK",
+   "chapter": "AK_05",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_05_L_S01.cst",
+   "prefix": "AK",
+   "chapter": "AK_05",
+   "head": false,
+   "recs": 1,
+   "chars": 6,
+   "speakers": []
+  },
+  {
+   "name": "AK_05_L_S03.cst",
+   "prefix": "AK",
+   "chapter": "AK_05",
+   "head": false,
+   "recs": 1,
+   "chars": 14,
+   "speakers": []
+  },
+  {
+   "name": "AK_06.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": true,
+   "recs": 641,
+   "chars": 9324,
+   "speakers": [
+    [
+     "阳一",
+     133
+    ],
+    [
+     "明香",
+     131
+    ],
+    [
+     "银河",
+     47
+    ],
+    [
+     "明",
+     33
+    ]
+   ]
+  },
+  {
+   "name": "AK_06_AK_06_L_S01A.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 114,
+   "chars": 1631,
+   "speakers": [
+    [
+     "阳一",
+     28
+    ],
+    [
+     "Aqua",
+     22
+    ],
+    [
+     "Aries",
+     19
+    ]
+   ]
+  },
+  {
+   "name": "AK_06_AK_06_L_S01B.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 188,
+   "chars": 2999,
+   "speakers": [
+    [
+     "明",
+     82
+    ],
+    [
+     "阳一",
+     37
+    ],
+    [
+     "明香",
+     12
+    ]
+   ]
+  },
+  {
+   "name": "AK_06_AK_06_L_S01C.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 45,
+   "chars": 706,
+   "speakers": [
+    [
+     "乔尼",
+     12
+    ],
+    [
+     "银河",
+     9
+    ],
+    [
+     "阳一",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "AK_06_AK_06_L_S01Z.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 286,
+   "chars": 4522,
+   "speakers": [
+    [
+     "明",
+     72
+    ],
+    [
+     "阳一",
+     69
+    ],
+    [
+     "明香",
+     32
+    ],
+    [
+     "银河",
+     27
+    ]
+   ]
+  },
+  {
+   "name": "AK_06_L_S01.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_06_L_S01_0.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_06_L_S01_1.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_06_L_S01_2.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_06_L_S01_3.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_06_L_S01_4.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_06_L_S01_5.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_06_L_S01_6.cst",
+   "prefix": "AK",
+   "chapter": "AK_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_07.cst",
+   "prefix": "AK",
+   "chapter": "AK_07",
+   "head": true,
+   "recs": 182,
+   "chars": 2633,
+   "speakers": [
+    [
+     "阳一",
+     41
+    ],
+    [
+     "明香",
+     39
+    ],
+    [
+     "乔尼",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "AK_07_ED00_END.cst",
+   "prefix": "AK",
+   "chapter": "AK_07",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_07_ED00_SKIPOK.cst",
+   "prefix": "AK",
+   "chapter": "AK_07",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_08.cst",
+   "prefix": "AK",
+   "chapter": "AK_08",
+   "head": true,
+   "recs": 71,
+   "chars": 1039,
+   "speakers": [
+    [
+     "秋樱",
+     40
+    ],
+    [
+     "向日葵",
+     12
+    ],
+    [
+     "？",
+     5
+    ],
+    [
+     "女孩子",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AK_08_NO_KAISOU_END.cst",
+   "prefix": "AK",
+   "chapter": "AK_08",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AK_08_NOSRSET.cst",
+   "prefix": "AK",
+   "chapter": "AK_08",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AO_01.cst",
+   "prefix": "AO",
+   "chapter": "AO_01",
+   "head": true,
+   "recs": 14,
+   "chars": 176,
+   "speakers": [
+    [
+     "葵",
+     7
+    ],
+    [
+     "阳一",
+     4
+    ],
+    [
+     "宗一郎",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AO_02.cst",
+   "prefix": "AO",
+   "chapter": "AO_02",
+   "head": true,
+   "recs": 16,
+   "chars": 203,
+   "speakers": [
+    [
+     "葵",
+     8
+    ],
+    [
+     "阳一",
+     4
+    ],
+    [
+     "桐子",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "AO_03.cst",
+   "prefix": "AO",
+   "chapter": "AO_03",
+   "head": true,
+   "recs": 13,
+   "chars": 166,
+   "speakers": [
+    [
+     "葵",
+     7
+    ],
+    [
+     "阳一",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "AO_04.cst",
+   "prefix": "AO",
+   "chapter": "AO_04",
+   "head": true,
+   "recs": 20,
+   "chars": 262,
+   "speakers": [
+    [
+     "葵",
+     10
+    ],
+    [
+     "阳一",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "AO_05.cst",
+   "prefix": "AO",
+   "chapter": "AO_05",
+   "head": true,
+   "recs": 13,
+   "chars": 140,
+   "speakers": [
+    [
+     "阳一",
+     7
+    ],
+    [
+     "葵",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "AO_06.cst",
+   "prefix": "AO",
+   "chapter": "AO_06",
+   "head": true,
+   "recs": 10,
+   "chars": 186,
+   "speakers": [
+    [
+     "阳一",
+     6
+    ],
+    [
+     "葵",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "AO_07.cst",
+   "prefix": "AO",
+   "chapter": "AO_07",
+   "head": true,
+   "recs": 14,
+   "chars": 259,
+   "speakers": [
+    [
+     "葵",
+     8
+    ],
+    [
+     "阳一",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "AO_08.cst",
+   "prefix": "AO",
+   "chapter": "AO_08",
+   "head": true,
+   "recs": 20,
+   "chars": 199,
+   "speakers": [
+    [
+     "葵",
+     12
+    ],
+    [
+     "阳一",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "AO_09.cst",
+   "prefix": "AO",
+   "chapter": "AO_09",
+   "head": true,
+   "recs": 15,
+   "chars": 210,
+   "speakers": [
+    [
+     "葵",
+     7
+    ],
+    [
+     "阳一",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "AO_10.cst",
+   "prefix": "AO",
+   "chapter": "AO_10",
+   "head": true,
+   "recs": 24,
+   "chars": 299,
+   "speakers": [
+    [
+     "阳一",
+     16
+    ],
+    [
+     "葵",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "AO_11.cst",
+   "prefix": "AO",
+   "chapter": "AO_11",
+   "head": true,
+   "recs": 18,
+   "chars": 222,
+   "speakers": [
+    [
+     "葵",
+     8
+    ],
+    [
+     "阳一",
+     7
+    ],
+    [
+     "女孩子",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AO_12.cst",
+   "prefix": "AO",
+   "chapter": "AO_12",
+   "head": true,
+   "recs": 5,
+   "chars": 38,
+   "speakers": [
+    [
+     "葵",
+     3
+    ],
+    [
+     "阳一",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AO_13.cst",
+   "prefix": "AO",
+   "chapter": "AO_13",
+   "head": true,
+   "recs": 21,
+   "chars": 234,
+   "speakers": [
+    [
+     "葵",
+     13
+    ],
+    [
+     "阳一",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "AO_14.cst",
+   "prefix": "AO",
+   "chapter": "AO_14",
+   "head": true,
+   "recs": 7,
+   "chars": 69,
+   "speakers": [
+    [
+     "阳一",
+     4
+    ],
+    [
+     "葵",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "AO_15.cst",
+   "prefix": "AO",
+   "chapter": "AO_15",
+   "head": true,
+   "recs": 13,
+   "chars": 133,
+   "speakers": [
+    [
+     "葵",
+     10
+    ]
+   ]
+  },
+  {
+   "name": "AO_16.cst",
+   "prefix": "AO",
+   "chapter": "AO_16",
+   "head": true,
+   "recs": 15,
+   "chars": 216,
+   "speakers": [
+    [
+     "阳一",
+     15
+    ]
+   ]
+  },
+  {
+   "name": "AO_17.cst",
+   "prefix": "AO",
+   "chapter": "AO_17",
+   "head": true,
+   "recs": 18,
+   "chars": 249,
+   "speakers": [
+    [
+     "葵",
+     9
+    ],
+    [
+     "阳一",
+     9
+    ]
+   ]
+  },
+  {
+   "name": "AO_18.cst",
+   "prefix": "AO",
+   "chapter": "AO_18",
+   "head": true,
+   "recs": 21,
+   "chars": 245,
+   "speakers": [
+    [
+     "阳一",
+     12
+    ],
+    [
+     "葵",
+     9
+    ]
+   ]
+  },
+  {
+   "name": "AO_19.cst",
+   "prefix": "AO",
+   "chapter": "AO_19",
+   "head": true,
+   "recs": 17,
+   "chars": 218,
+   "speakers": [
+    [
+     "阳一",
+     7
+    ],
+    [
+     "葵",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "AO_20.cst",
+   "prefix": "AO",
+   "chapter": "AO_20",
+   "head": true,
+   "recs": 29,
+   "chars": 369,
+   "speakers": [
+    [
+     "阳一",
+     14
+    ],
+    [
+     "葵",
+     12
+    ]
+   ]
+  },
+  {
+   "name": "AO_21.cst",
+   "prefix": "AO",
+   "chapter": "AO_21",
+   "head": true,
+   "recs": 43,
+   "chars": 552,
+   "speakers": [
+    [
+     "葵",
+     23
+    ],
+    [
+     "阳一",
+     19
+    ]
+   ]
+  },
+  {
+   "name": "AO_22.cst",
+   "prefix": "AO",
+   "chapter": "AO_22",
+   "head": true,
+   "recs": 3,
+   "chars": 21,
+   "speakers": [
+    [
+     "葵",
+     1
+    ],
+    [
+     "阳一",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AO_23.cst",
+   "prefix": "AO",
+   "chapter": "AO_23",
+   "head": true,
+   "recs": 27,
+   "chars": 308,
+   "speakers": [
+    [
+     "阳一",
+     11
+    ],
+    [
+     "葵",
+     8
+    ],
+    [
+     "小猫",
+     4
+    ],
+    [
+     "宗一郎",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "AO_24.cst",
+   "prefix": "AO",
+   "chapter": "AO_24",
+   "head": true,
+   "recs": 36,
+   "chars": 509,
+   "speakers": [
+    [
+     "葵",
+     20
+    ],
+    [
+     "阳一",
+     15
+    ],
+    [
+     "葵子",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AO_25.cst",
+   "prefix": "AO",
+   "chapter": "AO_25",
+   "head": true,
+   "recs": 19,
+   "chars": 307,
+   "speakers": [
+    [
+     "阳一",
+     10
+    ],
+    [
+     "葵",
+     9
+    ]
+   ]
+  },
+  {
+   "name": "AO_26.cst",
+   "prefix": "AO",
+   "chapter": "AO_26",
+   "head": true,
+   "recs": 27,
+   "chars": 423,
+   "speakers": [
+    [
+     "阳一",
+     15
+    ],
+    [
+     "葵",
+     10
+    ]
+   ]
+  },
+  {
+   "name": "AO_27.cst",
+   "prefix": "AO",
+   "chapter": "AO_27",
+   "head": true,
+   "recs": 53,
+   "chars": 390,
+   "speakers": [
+    [
+     "阳一",
+     34
+    ],
+    [
+     "葵】",
+     19
+    ]
+   ]
+  },
+  {
+   "name": "AO_28.cst",
+   "prefix": "AO",
+   "chapter": "AO_28",
+   "head": true,
+   "recs": 16,
+   "chars": 211,
+   "speakers": [
+    [
+     "阳一",
+     8
+    ],
+    [
+     "宗一郎",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "AO_29.cst",
+   "prefix": "AO",
+   "chapter": "AO_29",
+   "head": true,
+   "recs": 29,
+   "chars": 326,
+   "speakers": [
+    [
+     "葵",
+     13
+    ],
+    [
+     "阳一",
+     13
+    ]
+   ]
+  },
+  {
+   "name": "AO_30.cst",
+   "prefix": "AO",
+   "chapter": "AO_30",
+   "head": true,
+   "recs": 10,
+   "chars": 103,
+   "speakers": [
+    [
+     "葵",
+     5
+    ],
+    [
+     "阳一",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "AO_31.cst",
+   "prefix": "AO",
+   "chapter": "AO_31",
+   "head": true,
+   "recs": 17,
+   "chars": 159,
+   "speakers": [
+    [
+     "葵",
+     7
+    ],
+    [
+     "阳一",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "AO_32.cst",
+   "prefix": "AO",
+   "chapter": "AO_32",
+   "head": true,
+   "recs": 24,
+   "chars": 264,
+   "speakers": [
+    [
+     "阳一",
+     9
+    ],
+    [
+     "葵",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "AO_33.cst",
+   "prefix": "AO",
+   "chapter": "AO_33",
+   "head": true,
+   "recs": 29,
+   "chars": 453,
+   "speakers": [
+    [
+     "宗一郎",
+     16
+    ],
+    [
+     "葵",
+     8
+    ],
+    [
+     "阳一",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "AO_34.cst",
+   "prefix": "AO",
+   "chapter": "AO_34",
+   "head": true,
+   "recs": 17,
+   "chars": 158,
+   "speakers": [
+    [
+     "阳一",
+     10
+    ],
+    [
+     "葵",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "AO_35.cst",
+   "prefix": "AO",
+   "chapter": "AO_35",
+   "head": true,
+   "recs": 17,
+   "chars": 172,
+   "speakers": [
+    [
+     "葵",
+     8
+    ],
+    [
+     "阳一",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "AO_36.cst",
+   "prefix": "AO",
+   "chapter": "AO_36",
+   "head": true,
+   "recs": 138,
+   "chars": 2143,
+   "speakers": [
+    [
+     "阳一",
+     54
+    ],
+    [
+     "Aries",
+     27
+    ],
+    [
+     "葵",
+     4
+    ],
+    [
+     "？",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AQ_01.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_01",
+   "head": true,
+   "recs": 497,
+   "chars": 7662,
+   "speakers": [
+    [
+     "Aqua",
+     152
+    ],
+    [
+     "阳一",
+     114
+    ],
+    [
+     "Aries",
+     28
+    ],
+    [
+     "父亲",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "AQ_02.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_02",
+   "head": true,
+   "recs": 39,
+   "chars": 484,
+   "speakers": [
+    [
+     "Aries",
+     4
+    ],
+    [
+     "阳一",
+     4
+    ],
+    [
+     "声音",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_02_L_S01A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_02",
+   "head": false,
+   "recs": 39,
+   "chars": 622,
+   "speakers": [
+    [
+     "Aries",
+     14
+    ],
+    [
+     "阳一",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "AQ_02_L_S01B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_02",
+   "head": false,
+   "recs": 22,
+   "chars": 432,
+   "speakers": [
+    [
+     "阳一",
+     2
+    ],
+    [
+     "Aries",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_02_L_S01Z.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_02",
+   "head": false,
+   "recs": 519,
+   "chars": 8137,
+   "speakers": [
+    [
+     "Aqua",
+     114
+    ],
+    [
+     "银河",
+     99
+    ],
+    [
+     "阳一",
+     80
+    ],
+    [
+     "Aries",
+     25
+    ]
+   ]
+  },
+  {
+   "name": "AQ_02_L_S02A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_02",
+   "head": false,
+   "recs": 12,
+   "chars": 190,
+   "speakers": [
+    [
+     "阳一",
+     2
+    ],
+    [
+     "银河",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AQ_02_L_S02B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_02",
+   "head": false,
+   "recs": 16,
+   "chars": 195,
+   "speakers": [
+    [
+     "阳一",
+     2
+    ],
+    [
+     "银河",
+     1
+    ],
+    [
+     "Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_02_L_S02C.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_02",
+   "head": false,
+   "recs": 12,
+   "chars": 182,
+   "speakers": [
+    [
+     "阳一",
+     5
+    ],
+    [
+     "银河",
+     2
+    ],
+    [
+     "Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_02_L_S02Z.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_02",
+   "head": false,
+   "recs": 624,
+   "chars": 9437,
+   "speakers": [
+    [
+     "Aqua",
+     166
+    ],
+    [
+     "阳一",
+     134
+    ],
+    [
+     "银河",
+     69
+    ],
+    [
+     "Aries",
+     33
+    ]
+   ]
+  },
+  {
+   "name": "AQ_03.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_03",
+   "head": true,
+   "recs": 343,
+   "chars": 4506,
+   "speakers": [
+    [
+     "阳一",
+     65
+    ],
+    [
+     "Aqua",
+     63
+    ],
+    [
+     "Aries",
+     29
+    ],
+    [
+     "明香",
+     11
+    ]
+   ]
+  },
+  {
+   "name": "AQ_03_AQ_03_L_S01A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_03",
+   "head": false,
+   "recs": 111,
+   "chars": 1724,
+   "speakers": [
+    [
+     "Aqua",
+     28
+    ],
+    [
+     "阳一",
+     22
+    ],
+    [
+     "明香",
+     15
+    ],
+    [
+     "Aries",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "AQ_03_AQ_03_L_S01B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_03",
+   "head": false,
+   "recs": 732,
+   "chars": 10757,
+   "speakers": [
+    [
+     "阳一",
+     170
+    ],
+    [
+     "Aqua",
+     152
+    ],
+    [
+     "Aries",
+     59
+    ],
+    [
+     "明香",
+     48
+    ]
+   ]
+  },
+  {
+   "name": "AQ_03_KAISOU_END.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_03",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AQ_03_L_S01.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_03",
+   "head": false,
+   "recs": 1,
+   "chars": 19,
+   "speakers": [
+    [
+     "明香",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_04.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_04",
+   "head": true,
+   "recs": 79,
+   "chars": 843,
+   "speakers": [
+    [
+     "Aries",
+     11
+    ],
+    [
+     "阳一",
+     10
+    ],
+    [
+     "Aqua",
+     6
+    ],
+    [
+     "男人",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_04_L_S01A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_04",
+   "head": false,
+   "recs": 14,
+   "chars": 215,
+   "speakers": []
+  },
+  {
+   "name": "AQ_04_L_S01B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_04",
+   "head": false,
+   "recs": 19,
+   "chars": 237,
+   "speakers": [
+    [
+     "Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_04_L_S01C.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_04",
+   "head": false,
+   "recs": 10,
+   "chars": 95,
+   "speakers": [
+    [
+     "阳一",
+     2
+    ],
+    [
+     "Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_04_L_S01Z.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_04",
+   "head": false,
+   "recs": 147,
+   "chars": 2000,
+   "speakers": [
+    [
+     "阳一",
+     37
+    ],
+    [
+     "Aqua",
+     29
+    ],
+    [
+     "Aries",
+     10
+    ],
+    [
+     "Aqua·阳一",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_04_L_S02A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_04",
+   "head": false,
+   "recs": 21,
+   "chars": 348,
+   "speakers": [
+    [
+     "阳一",
+     3
+    ],
+    [
+     "Aqua",
+     3
+    ],
+    [
+     "父亲",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_04_L_S02B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_04",
+   "head": false,
+   "recs": 20,
+   "chars": 355,
+   "speakers": [
+    [
+     "阳一",
+     5
+    ],
+    [
+     "Aqua",
+     5
+    ],
+    [
+     "电视",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AQ_04_L_S02Z.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_04",
+   "head": false,
+   "recs": 1201,
+   "chars": 16231,
+   "speakers": [
+    [
+     "阳一",
+     271
+    ],
+    [
+     "Aqua",
+     268
+    ],
+    [
+     "明香",
+     91
+    ],
+    [
+     "银河",
+     40
+    ]
+   ]
+  },
+  {
+   "name": "AQ_05.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_05",
+   "head": true,
+   "recs": 909,
+   "chars": 12773,
+   "speakers": [
+    [
+     "阳一",
+     159
+    ],
+    [
+     "Aqua",
+     153
+    ],
+    [
+     "银河",
+     77
+    ],
+    [
+     "乔尼",
+     30
+    ]
+   ]
+  },
+  {
+   "name": "AQ_05_AQ_05_L_S01A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_05",
+   "head": false,
+   "recs": 1173,
+   "chars": 16845,
+   "speakers": [
+    [
+     "Aqua",
+     259
+    ],
+    [
+     "阳一",
+     249
+    ],
+    [
+     "银河",
+     56
+    ],
+    [
+     "Aries",
+     22
+    ]
+   ]
+  },
+  {
+   "name": "AQ_05_AQ_05_L_S01B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_05",
+   "head": false,
+   "recs": 127,
+   "chars": 1824,
+   "speakers": [
+    [
+     "Aqua",
+     39
+    ],
+    [
+     "银河",
+     17
+    ],
+    [
+     "阳一",
+     12
+    ]
+   ]
+  },
+  {
+   "name": "AQ_05_KAISOU_END.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_05",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AQ_05_L_S01.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_05",
+   "head": false,
+   "recs": 1,
+   "chars": 10,
+   "speakers": []
+  },
+  {
+   "name": "AQ_06.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": true,
+   "recs": 227,
+   "chars": 2905,
+   "speakers": [
+    [
+     "Aqua",
+     50
+    ],
+    [
+     "阳一",
+     46
+    ],
+    [
+     "Aries",
+     14
+    ],
+    [
+     "葵",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "AQ_06_AQ_06_L_S01A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 40,
+   "chars": 547,
+   "speakers": [
+    [
+     "Aqua",
+     14
+    ],
+    [
+     "阳一",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "AQ_06_AQ_06_L_S01B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 793,
+   "chars": 12953,
+   "speakers": [
+    [
+     "Aqua",
+     166
+    ],
+    [
+     "Aries",
+     153
+    ],
+    [
+     "宗一郎",
+     120
+    ],
+    [
+     "阳一",
+     85
+    ]
+   ]
+  },
+  {
+   "name": "AQ_06_AQ_06_L_S04A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 117,
+   "chars": 1667,
+   "speakers": [
+    [
+     "Aqua",
+     38
+    ],
+    [
+     "阳一",
+     23
+    ]
+   ]
+  },
+  {
+   "name": "AQ_06_AQ_06_L_S04B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 84,
+   "chars": 1343,
+   "speakers": [
+    [
+     "Aqua",
+     22
+    ],
+    [
+     "阳一",
+     13
+    ]
+   ]
+  },
+  {
+   "name": "AQ_06_AQ_06_L_S06A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 111,
+   "chars": 1663,
+   "speakers": [
+    [
+     "Aqua",
+     38
+    ],
+    [
+     "阳一",
+     26
+    ]
+   ]
+  },
+  {
+   "name": "AQ_06_AQ_06_L_S06B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 264,
+   "chars": 3922,
+   "speakers": [
+    [
+     "阳一",
+     62
+    ],
+    [
+     "Aqua",
+     45
+    ],
+    [
+     "银河",
+     18
+    ],
+    [
+     "明香",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "AQ_06_KAISOU_END.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AQ_06_L_S01.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 1,
+   "chars": 9,
+   "speakers": []
+  },
+  {
+   "name": "AQ_06_L_S03A.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 233,
+   "chars": 3543,
+   "speakers": [
+    [
+     "阳一",
+     71
+    ],
+    [
+     "Aqua",
+     44
+    ],
+    [
+     "Aries",
+     21
+    ]
+   ]
+  },
+  {
+   "name": "AQ_06_L_S03B.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AQ_06_L_S04.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 1,
+   "chars": 8,
+   "speakers": []
+  },
+  {
+   "name": "AQ_06_L_S06.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_06",
+   "head": false,
+   "recs": 1,
+   "chars": 9,
+   "speakers": [
+    [
+     "阳一",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "AQ_07.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_07",
+   "head": true,
+   "recs": 704,
+   "chars": 11017,
+   "speakers": [
+    [
+     "Aqua",
+     179
+    ],
+    [
+     "阳一",
+     155
+    ],
+    [
+     "明",
+     113
+    ],
+    [
+     "Aries",
+     31
+    ]
+   ]
+  },
+  {
+   "name": "AQ_07_STAFF_END.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_07",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AQ_08.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_08",
+   "head": true,
+   "recs": 237,
+   "chars": 3910,
+   "speakers": [
+    [
+     "Aqua",
+     68
+    ],
+    [
+     "阳一",
+     57
+    ],
+    [
+     "Aries",
+     18
+    ]
+   ]
+  },
+  {
+   "name": "AQ_08_NO_KAISOU_END.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_08",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AQ_08_NOSRSET.cst",
+   "prefix": "AQ",
+   "chapter": "AQ_08",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AR_01.cst",
+   "prefix": "AR",
+   "chapter": "AR_01",
+   "head": true,
+   "recs": 222,
+   "chars": 3563,
+   "speakers": [
+    [
+     "Aries",
+     90
+    ],
+    [
+     "阳一",
+     27
+    ]
+   ]
+  },
+  {
+   "name": "AR_01_AR_01_L_S01A.cst",
+   "prefix": "AR",
+   "chapter": "AR_01",
+   "head": false,
+   "recs": 314,
+   "chars": 4488,
+   "speakers": [
+    [
+     "阳一",
+     59
+    ],
+    [
+     "Aries",
+     55
+    ],
+    [
+     "？",
+     19
+    ],
+    [
+     "葵",
+     17
+    ]
+   ]
+  },
+  {
+   "name": "AR_01_AR_01_L_S01B.cst",
+   "prefix": "AR",
+   "chapter": "AR_01",
+   "head": false,
+   "recs": 96,
+   "chars": 1353,
+   "speakers": [
+    [
+     "Aries",
+     39
+    ],
+    [
+     "阳一",
+     18
+    ]
+   ]
+  },
+  {
+   "name": "AR_01_KAISOU_END.cst",
+   "prefix": "AR",
+   "chapter": "AR_01",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "AR_01_L_S01.cst",
+   "prefix": "AR",
+   "chapter": "AR_01",
+   "head": false,
+   "recs": 1,
+   "chars": 7,
+   "speakers": []
+  },
+  {
+   "name": "CMMOVIE.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CMMOVIE_END.cst",
+   "prefix": "CMMOVIE",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CMMOVIE_FULL.cst",
+   "prefix": "CMMOVIE",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_01.cst",
+   "prefix": "CO",
+   "chapter": "CO_01",
+   "head": true,
+   "recs": 218,
+   "chars": 3635,
+   "speakers": [
+    [
+     "阳一",
+     45
+    ],
+    [
+     "明香",
+     38
+    ],
+    [
+     "银河",
+     21
+    ],
+    [
+     "男人",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "CO_01_CO_01_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_01",
+   "head": false,
+   "recs": 239,
+   "chars": 2990,
+   "speakers": [
+    [
+     "阳一",
+     45
+    ],
+    [
+     "银河",
+     36
+    ],
+    [
+     "少女",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "CO_01_CO_01_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_01",
+   "head": false,
+   "recs": 53,
+   "chars": 598,
+   "speakers": [
+    [
+     "声音",
+     5
+    ],
+    [
+     "阳一",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "CO_01_KAISOU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_01",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_01_L_S01.cst",
+   "prefix": "CO",
+   "chapter": "CO_01",
+   "head": false,
+   "recs": 1,
+   "chars": 15,
+   "speakers": []
+  },
+  {
+   "name": "CO_01_OP00_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_01",
+   "head": false,
+   "recs": 94,
+   "chars": 1495,
+   "speakers": [
+    [
+     "银河",
+     15
+    ],
+    [
+     "阳一",
+     7
+    ],
+    [
+     "男人",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "CO_01_OP00_SKIPOK.cst",
+   "prefix": "CO",
+   "chapter": "CO_01",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_02.cst",
+   "prefix": "CO",
+   "chapter": "CO_02",
+   "head": true,
+   "recs": 627,
+   "chars": 8447,
+   "speakers": [
+    [
+     "阳一",
+     103
+    ],
+    [
+     "Aries",
+     50
+    ],
+    [
+     "明香",
+     41
+    ],
+    [
+     "银河",
+     20
+    ]
+   ]
+  },
+  {
+   "name": "CO_02_CO_02_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_02",
+   "head": false,
+   "recs": 23,
+   "chars": 306,
+   "speakers": [
+    [
+     "阳一",
+     5
+    ],
+    [
+     "Aries",
+     3
+    ],
+    [
+     "明香",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "CO_02_CO_02_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_02",
+   "head": false,
+   "recs": 28,
+   "chars": 522,
+   "speakers": [
+    [
+     "阳一",
+     6
+    ],
+    [
+     "明香",
+     5
+    ],
+    [
+     "Aries",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_02_CO_02_L_S01C.cst",
+   "prefix": "CO",
+   "chapter": "CO_02",
+   "head": false,
+   "recs": 30,
+   "chars": 374,
+   "speakers": [
+    [
+     "阳一",
+     7
+    ],
+    [
+     "Aries",
+     4
+    ],
+    [
+     "明香",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "CO_02_CO_02_L_S01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_02",
+   "head": false,
+   "recs": 20,
+   "chars": 273,
+   "speakers": [
+    [
+     "明香",
+     5
+    ],
+    [
+     "Aries",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "CO_02_L_J01.cst",
+   "prefix": "CO",
+   "chapter": "CO_02",
+   "head": false,
+   "recs": 500,
+   "chars": 7131,
+   "speakers": [
+    [
+     "阳一",
+     82
+    ],
+    [
+     "Aries",
+     62
+    ],
+    [
+     "明香",
+     59
+    ],
+    [
+     "银河",
+     25
+    ]
+   ]
+  },
+  {
+   "name": "CO_02_L_S01.cst",
+   "prefix": "CO",
+   "chapter": "CO_02",
+   "head": false,
+   "recs": 1,
+   "chars": 12,
+   "speakers": []
+  },
+  {
+   "name": "CO_03.cst",
+   "prefix": "CO",
+   "chapter": "CO_03",
+   "head": true,
+   "recs": 310,
+   "chars": 4137,
+   "speakers": [
+    [
+     "Aries",
+     39
+    ],
+    [
+     "阳一",
+     36
+    ]
+   ]
+  },
+  {
+   "name": "CO_03_CO_03_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_03",
+   "head": false,
+   "recs": 51,
+   "chars": 553,
+   "speakers": [
+    [
+     "阳一",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "CO_03_CO_03_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_03",
+   "head": false,
+   "recs": 635,
+   "chars": 9144,
+   "speakers": [
+    [
+     "阳一",
+     117
+    ],
+    [
+     "明香",
+     72
+    ],
+    [
+     "Aries",
+     51
+    ],
+    [
+     "银河",
+     44
+    ]
+   ]
+  },
+  {
+   "name": "CO_03_KAISOU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_03",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_03_L_S01.cst",
+   "prefix": "CO",
+   "chapter": "CO_03",
+   "head": false,
+   "recs": 1,
+   "chars": 5,
+   "speakers": []
+  },
+  {
+   "name": "CO_04.cst",
+   "prefix": "CO",
+   "chapter": "CO_04",
+   "head": true,
+   "recs": 976,
+   "chars": 12966,
+   "speakers": [
+    [
+     "阳一",
+     169
+    ],
+    [
+     "Aries",
+     142
+    ],
+    [
+     "银河",
+     140
+    ],
+    [
+     "明香",
+     89
+    ]
+   ]
+  },
+  {
+   "name": "CO_04_CO_04_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_04",
+   "head": false,
+   "recs": 50,
+   "chars": 665,
+   "speakers": [
+    [
+     "？",
+     5
+    ],
+    [
+     "阳一",
+     2
+    ],
+    [
+     "Aries",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "CO_04_CO_04_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_04",
+   "head": false,
+   "recs": 117,
+   "chars": 1337,
+   "speakers": [
+    [
+     "阳一",
+     20
+    ],
+    [
+     "Aries",
+     6
+    ],
+    [
+     "女孩子",
+     5
+    ],
+    [
+     "声音",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_04_KAISOU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_04",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_04_L_S01.cst",
+   "prefix": "CO",
+   "chapter": "CO_04",
+   "head": false,
+   "recs": 1,
+   "chars": 23,
+   "speakers": []
+  },
+  {
+   "name": "CO_05.cst",
+   "prefix": "CO",
+   "chapter": "CO_05",
+   "head": true,
+   "recs": 1077,
+   "chars": 13651,
+   "speakers": [
+    [
+     "阳一",
+     198
+    ],
+    [
+     "明香",
+     134
+    ],
+    [
+     "Aries",
+     126
+    ],
+    [
+     "银河",
+     77
+    ]
+   ]
+  },
+  {
+   "name": "CO_05_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_05",
+   "head": false,
+   "recs": 21,
+   "chars": 246,
+   "speakers": [
+    [
+     "明香",
+     8
+    ],
+    [
+     "阳一",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "CO_05_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_05",
+   "head": false,
+   "recs": 17,
+   "chars": 207,
+   "speakers": [
+    [
+     "Aries",
+     5
+    ],
+    [
+     "银河",
+     4
+    ],
+    [
+     "阳一",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "CO_05_L_S01C.cst",
+   "prefix": "CO",
+   "chapter": "CO_05",
+   "head": false,
+   "recs": 15,
+   "chars": 167,
+   "speakers": [
+    [
+     "Aqua",
+     6
+    ],
+    [
+     "阳一",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "CO_05_L_S01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_05",
+   "head": false,
+   "recs": 20,
+   "chars": 321,
+   "speakers": [
+    [
+     "银河",
+     7
+    ],
+    [
+     "Aries",
+     2
+    ],
+    [
+     "明香",
+     2
+    ],
+    [
+     "Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_06.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": true,
+   "recs": 14,
+   "chars": 156,
+   "speakers": []
+  },
+  {
+   "name": "CO_06_CO_06_L_J02Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 62,
+   "chars": 911,
+   "speakers": [
+    [
+     "银河",
+     18
+    ],
+    [
+     "阳一",
+     10
+    ],
+    [
+     "Aqua",
+     9
+    ],
+    [
+     "明香",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_CO_06_L_J04Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 63,
+   "chars": 700,
+   "speakers": [
+    [
+     "阳一",
+     14
+    ],
+    [
+     "Aries",
+     8
+    ],
+    [
+     "Aqua",
+     8
+    ],
+    [
+     "明香",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_J01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 126,
+   "chars": 1277,
+   "speakers": [
+    [
+     "明香",
+     24
+    ],
+    [
+     "阳一",
+     23
+    ],
+    [
+     "Aqua",
+     11
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_J01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 65,
+   "chars": 599,
+   "speakers": [
+    [
+     "阳一",
+     16
+    ],
+    [
+     "Aries",
+     9
+    ],
+    [
+     "Aqua",
+     5
+    ],
+    [
+     "明香",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_J01C.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 41,
+   "chars": 420,
+   "speakers": [
+    [
+     "阳一",
+     12
+    ],
+    [
+     "Aqua",
+     11
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_J01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 215,
+   "chars": 3016,
+   "speakers": [
+    [
+     "银河",
+     47
+    ],
+    [
+     "明香",
+     27
+    ],
+    [
+     "阳一",
+     26
+    ],
+    [
+     "Aqua",
+     23
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_J02.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 21,
+   "chars": 285,
+   "speakers": [
+    [
+     "Aqua",
+     6
+    ],
+    [
+     "阳一",
+     4
+    ],
+    [
+     "Aries",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_J03.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 14,
+   "chars": 171,
+   "speakers": [
+    [
+     "Aqua",
+     2
+    ],
+    [
+     "阳一&Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_J04.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 28,
+   "chars": 510,
+   "speakers": [
+    [
+     "银河",
+     11
+    ],
+    [
+     "Aries",
+     5
+    ],
+    [
+     "阳一",
+     3
+    ],
+    [
+     "明香",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 22,
+   "chars": 304,
+   "speakers": [
+    [
+     "Aqua",
+     7
+    ],
+    [
+     "阳一",
+     2
+    ],
+    [
+     "Aries",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 14,
+   "chars": 191,
+   "speakers": [
+    [
+     "Aqua",
+     4
+    ],
+    [
+     "阳一",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_S01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 99,
+   "chars": 1391,
+   "speakers": [
+    [
+     "银河",
+     15
+    ],
+    [
+     "阳一",
+     15
+    ],
+    [
+     "Aqua",
+     10
+    ],
+    [
+     "阳一&Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_S02A.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 55,
+   "chars": 713,
+   "speakers": [
+    [
+     "阳一",
+     14
+    ],
+    [
+     "银河",
+     13
+    ],
+    [
+     "Aqua",
+     7
+    ],
+    [
+     "明香",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_S02B.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 9,
+   "chars": 90,
+   "speakers": [
+    [
+     "阳一",
+     2
+    ],
+    [
+     "Aqua",
+     2
+    ],
+    [
+     "银河",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_S02Z1.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 76,
+   "chars": 999,
+   "speakers": [
+    [
+     "明香",
+     15
+    ],
+    [
+     "银河",
+     12
+    ],
+    [
+     "Aqua",
+     9
+    ],
+    [
+     "阳一",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "CO_06_L_S02Z2.cst",
+   "prefix": "CO",
+   "chapter": "CO_06",
+   "head": false,
+   "recs": 90,
+   "chars": 1151,
+   "speakers": [
+    [
+     "阳一",
+     22
+    ],
+    [
+     "Aries",
+     14
+    ],
+    [
+     "Aqua",
+     13
+    ]
+   ]
+  },
+  {
+   "name": "CO_07.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": true,
+   "recs": 10,
+   "chars": 122,
+   "speakers": []
+  },
+  {
+   "name": "CO_07_CO_07_L_J01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": false,
+   "recs": 96,
+   "chars": 1201,
+   "speakers": [
+    [
+     "Aries",
+     28
+    ],
+    [
+     "阳一",
+     20
+    ],
+    [
+     "二人",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_07_L_J01.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": false,
+   "recs": 10,
+   "chars": 97,
+   "speakers": []
+  },
+  {
+   "name": "CO_07_L_J02.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": false,
+   "recs": 5,
+   "chars": 79,
+   "speakers": [
+    [
+     "Aries",
+     2
+    ],
+    [
+     "阳一",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_07_L_J03.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": false,
+   "recs": 105,
+   "chars": 1659,
+   "speakers": [
+    [
+     "Aqua",
+     44
+    ],
+    [
+     "阳一",
+     30
+    ]
+   ]
+  },
+  {
+   "name": "CO_07_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_07_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": false,
+   "recs": 16,
+   "chars": 298,
+   "speakers": [
+    [
+     "阳一",
+     7
+    ],
+    [
+     "Aries",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "CO_07_L_S01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": false,
+   "recs": 212,
+   "chars": 2963,
+   "speakers": [
+    [
+     "Aqua",
+     51
+    ],
+    [
+     "阳一",
+     43
+    ],
+    [
+     "Aries",
+     37
+    ],
+    [
+     "阳一&Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_07_L_S02A.cst",
+   "prefix": "CO",
+   "chapter": "CO_07",
+   "head": false,
+   "recs": 263,
+   "chars": 3525,
+   "speakers": [
+    [
+     "Aqua",
+     57
+    ],
+    [
+     "阳一",
+     56
+    ],
+    [
+     "Aries",
+     33
+    ],
+    [
+     "阳一&Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_08.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": true,
+   "recs": 153,
+   "chars": 2081,
+   "speakers": [
+    [
+     "Aries",
+     34
+    ],
+    [
+     "阳一",
+     32
+    ],
+    [
+     "Aqua",
+     22
+    ],
+    [
+     "声音",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_CO_08_L_S02A.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 24,
+   "chars": 362,
+   "speakers": [
+    [
+     "阳一",
+     10
+    ],
+    [
+     "Aqua",
+     5
+    ],
+    [
+     "Aries",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_CO_08_L_S02B.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 38,
+   "chars": 545,
+   "speakers": [
+    [
+     "阳一",
+     11
+    ],
+    [
+     "Aqua",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_CO_08_L_S02Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 474,
+   "chars": 7385,
+   "speakers": [
+    [
+     "银河",
+     100
+    ],
+    [
+     "阳一",
+     92
+    ],
+    [
+     "Aries",
+     51
+    ],
+    [
+     "Aqua",
+     43
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_L_J01.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 43,
+   "chars": 652,
+   "speakers": [
+    [
+     "Aqua",
+     10
+    ],
+    [
+     "阳一",
+     8
+    ],
+    [
+     "Aries",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 20,
+   "chars": 208,
+   "speakers": [
+    [
+     "Aries",
+     8
+    ],
+    [
+     "阳一",
+     6
+    ],
+    [
+     "银河",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 6,
+   "chars": 108,
+   "speakers": [
+    [
+     "阳一",
+     3
+    ],
+    [
+     "银河",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_L_S01C.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 4,
+   "chars": 73,
+   "speakers": [
+    [
+     "阳一",
+     3
+    ],
+    [
+     "银河",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_L_S01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 315,
+   "chars": 4572,
+   "speakers": [
+    [
+     "阳一",
+     79
+    ],
+    [
+     "Aqua",
+     65
+    ],
+    [
+     "Aries",
+     43
+    ],
+    [
+     "银河",
+     12
+    ]
+   ]
+  },
+  {
+   "name": "CO_08_L_S02.cst",
+   "prefix": "CO",
+   "chapter": "CO_08",
+   "head": false,
+   "recs": 1,
+   "chars": 4,
+   "speakers": []
+  },
+  {
+   "name": "CO_09.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": true,
+   "recs": 84,
+   "chars": 1096,
+   "speakers": [
+    [
+     "Aries",
+     22
+    ],
+    [
+     "阳一",
+     13
+    ],
+    [
+     "？",
+     1
+    ],
+    [
+     "Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_KAISOU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_09_L_J01.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 77,
+   "chars": 879,
+   "speakers": [
+    [
+     "阳一",
+     17
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 22,
+   "chars": 264,
+   "speakers": [
+    [
+     "Aries",
+     7
+    ],
+    [
+     "阳一",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 30,
+   "chars": 402,
+   "speakers": [
+    [
+     "Aries",
+     7
+    ],
+    [
+     "阳一",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S01C.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 4,
+   "chars": 25,
+   "speakers": [
+    [
+     "Aries",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S02A.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_09_L_S02B.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_09_L_S02Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 388,
+   "chars": 5809,
+   "speakers": [
+    [
+     "Aries",
+     75
+    ],
+    [
+     "阳一",
+     70
+    ],
+    [
+     "明香",
+     43
+    ],
+    [
+     "乔尼",
+     34
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S03A.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 269,
+   "chars": 3433,
+   "speakers": [
+    [
+     "阳一",
+     53
+    ],
+    [
+     "Aries",
+     43
+    ],
+    [
+     "Aqua",
+     9
+    ],
+    [
+     "明香",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S03B.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 120,
+   "chars": 1642,
+   "speakers": [
+    [
+     "Aqua",
+     28
+    ],
+    [
+     "阳一",
+     25
+    ],
+    [
+     "明香",
+     19
+    ],
+    [
+     "Aries",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S03C.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 393,
+   "chars": 6138,
+   "speakers": [
+    [
+     "阳一",
+     106
+    ],
+    [
+     "明香",
+     97
+    ],
+    [
+     "乔尼",
+     35
+    ],
+    [
+     "Aqua",
+     22
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S03Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 219,
+   "chars": 3666,
+   "speakers": [
+    [
+     "阳一",
+     39
+    ],
+    [
+     "银河",
+     24
+    ],
+    [
+     "Aries",
+     21
+    ],
+    [
+     "明香",
+     18
+    ]
+   ]
+  },
+  {
+   "name": "CO_09_L_S04A.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 2,
+   "chars": 36,
+   "speakers": []
+  },
+  {
+   "name": "CO_09_L_S04B.cst",
+   "prefix": "CO",
+   "chapter": "CO_09",
+   "head": false,
+   "recs": 63,
+   "chars": 912,
+   "speakers": [
+    [
+     "阳一",
+     13
+    ],
+    [
+     "Aqua",
+     12
+    ],
+    [
+     "Aries",
+     10
+    ],
+    [
+     "乔尼",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "CO_10.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": true,
+   "recs": 180,
+   "chars": 3081,
+   "speakers": [
+    [
+     "银河",
+     49
+    ],
+    [
+     "明香",
+     16
+    ],
+    [
+     "Aqua",
+     14
+    ],
+    [
+     "阳一",
+     9
+    ]
+   ]
+  },
+  {
+   "name": "CO_10_CO_10_L_S02A.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 82,
+   "chars": 1195,
+   "speakers": [
+    [
+     "Aries",
+     27
+    ],
+    [
+     "阳一",
+     19
+    ]
+   ]
+  },
+  {
+   "name": "CO_10_CO_10_L_S02B.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 98,
+   "chars": 1204,
+   "speakers": [
+    [
+     "阳一",
+     6
+    ],
+    [
+     "Aries",
+     6
+    ],
+    [
+     "？",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "CO_10_KAISOU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_10_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 132,
+   "chars": 1879,
+   "speakers": [
+    [
+     "银河",
+     30
+    ],
+    [
+     "阳一",
+     19
+    ],
+    [
+     "Aries",
+     7
+    ],
+    [
+     "Aqua",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "CO_10_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 331,
+   "chars": 5231,
+   "speakers": [
+    [
+     "阳一",
+     71
+    ],
+    [
+     "Aqua",
+     61
+    ],
+    [
+     "Aries",
+     27
+    ],
+    [
+     "明香",
+     23
+    ]
+   ]
+  },
+  {
+   "name": "CO_10_L_S01C.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 332,
+   "chars": 4559,
+   "speakers": [
+    [
+     "阳一",
+     49
+    ],
+    [
+     "Aqua",
+     41
+    ],
+    [
+     "Aries",
+     27
+    ],
+    [
+     "明香",
+     11
+    ]
+   ]
+  },
+  {
+   "name": "CO_10_L_S01D.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 315,
+   "chars": 4383,
+   "speakers": [
+    [
+     "明香",
+     64
+    ],
+    [
+     "阳一",
+     55
+    ],
+    [
+     "Aqua",
+     19
+    ],
+    [
+     "Aries",
+     16
+    ]
+   ]
+  },
+  {
+   "name": "CO_10_L_S01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 581,
+   "chars": 8301,
+   "speakers": [
+    [
+     "阳一",
+     114
+    ],
+    [
+     "Aries",
+     101
+    ],
+    [
+     "银河",
+     43
+    ],
+    [
+     "Aqua",
+     25
+    ]
+   ]
+  },
+  {
+   "name": "CO_10_L_S02.cst",
+   "prefix": "CO",
+   "chapter": "CO_10",
+   "head": false,
+   "recs": 1,
+   "chars": 10,
+   "speakers": [
+    [
+     "Aries",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_11.cst",
+   "prefix": "CO",
+   "chapter": "CO_11",
+   "head": true,
+   "recs": 486,
+   "chars": 6802,
+   "speakers": [
+    [
+     "阳一",
+     116
+    ],
+    [
+     "Aries",
+     76
+    ],
+    [
+     "银河",
+     40
+    ],
+    [
+     "明香",
+     16
+    ]
+   ]
+  },
+  {
+   "name": "CO_11_CO_11_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_11",
+   "head": false,
+   "recs": 39,
+   "chars": 526,
+   "speakers": [
+    [
+     "Aries",
+     4
+    ],
+    [
+     "阳一",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "CO_11_CO_11_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_11",
+   "head": false,
+   "recs": 49,
+   "chars": 756,
+   "speakers": [
+    [
+     "阳一",
+     15
+    ],
+    [
+     "Aries",
+     13
+    ]
+   ]
+  },
+  {
+   "name": "CO_11_KAISOU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_11",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_11_L_S01.cst",
+   "prefix": "CO",
+   "chapter": "CO_11",
+   "head": false,
+   "recs": 1,
+   "chars": 10,
+   "speakers": []
+  },
+  {
+   "name": "CO_12.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": true,
+   "recs": 370,
+   "chars": 5444,
+   "speakers": [
+    [
+     "阳一",
+     75
+    ],
+    [
+     "Aries",
+     62
+    ],
+    [
+     "银河",
+     25
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_J01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 49,
+   "chars": 852,
+   "speakers": [
+    [
+     "Aqua",
+     29
+    ],
+    [
+     "阳一",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_S01A.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 107,
+   "chars": 1546,
+   "speakers": [
+    [
+     "Aries",
+     12
+    ],
+    [
+     "阳一",
+     10
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_S01B.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 29,
+   "chars": 348,
+   "speakers": [
+    [
+     "阳一",
+     5
+    ],
+    [
+     "Aries",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_S01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 189,
+   "chars": 3033,
+   "speakers": [
+    [
+     "西园寺明",
+     55
+    ],
+    [
+     "阳一",
+     26
+    ],
+    [
+     "男人",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_S02A.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 41,
+   "chars": 487,
+   "speakers": [
+    [
+     "阳一",
+     15
+    ],
+    [
+     "Aries",
+     10
+    ],
+    [
+     "二人",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_S02B.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 44,
+   "chars": 470,
+   "speakers": []
+  },
+  {
+   "name": "CO_12_CO_12_L_S05A.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 142,
+   "chars": 1927,
+   "speakers": [
+    [
+     "阳一",
+     24
+    ],
+    [
+     "银河",
+     17
+    ],
+    [
+     "Aqua",
+     14
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_S05B.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 32,
+   "chars": 366,
+   "speakers": [
+    [
+     "阳一",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_S05C.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 38,
+   "chars": 454,
+   "speakers": [
+    [
+     "明香",
+     10
+    ],
+    [
+     "阳一",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_CO_12_L_S05Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 16,
+   "chars": 234,
+   "speakers": []
+  },
+  {
+   "name": "CO_12_KAISOU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_12_L_J01.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 5,
+   "chars": 105,
+   "speakers": [
+    [
+     "Aqua",
+     3
+    ],
+    [
+     "阳一",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_L_J02.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 40,
+   "chars": 533,
+   "speakers": [
+    [
+     "阳一",
+     5
+    ],
+    [
+     "Aries",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_L_K01.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 10,
+   "chars": 140,
+   "speakers": []
+  },
+  {
+   "name": "CO_12_L_S01.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 1,
+   "chars": 5,
+   "speakers": []
+  },
+  {
+   "name": "CO_12_L_S02.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 1,
+   "chars": 10,
+   "speakers": []
+  },
+  {
+   "name": "CO_12_L_S05.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 1,
+   "chars": 16,
+   "speakers": []
+  },
+  {
+   "name": "CO_12_L_S07A.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 134,
+   "chars": 1671,
+   "speakers": [
+    [
+     "Aqua",
+     33
+    ],
+    [
+     "阳一",
+     17
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_L_S07B.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 101,
+   "chars": 1336,
+   "speakers": [
+    [
+     "Aqua",
+     27
+    ],
+    [
+     "阳一",
+     23
+    ]
+   ]
+  },
+  {
+   "name": "CO_12_L_S07Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_12",
+   "head": false,
+   "recs": 175,
+   "chars": 2412,
+   "speakers": [
+    [
+     "Aries",
+     60
+    ],
+    [
+     "阳一",
+     30
+    ],
+    [
+     "？",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_13.cst",
+   "prefix": "CO",
+   "chapter": "CO_13",
+   "head": true,
+   "recs": 427,
+   "chars": 5702,
+   "speakers": [
+    [
+     "阳一",
+     107
+    ],
+    [
+     "Aries",
+     35
+    ],
+    [
+     "？",
+     29
+    ],
+    [
+     "明香",
+     23
+    ]
+   ]
+  },
+  {
+   "name": "CO_13_CO_13_L_J01Z.cst",
+   "prefix": "CO",
+   "chapter": "CO_13",
+   "head": false,
+   "recs": 152,
+   "chars": 2210,
+   "speakers": [
+    [
+     "阳一",
+     27
+    ],
+    [
+     "Aqua",
+     25
+    ],
+    [
+     "银河",
+     22
+    ],
+    [
+     "？",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CO_13_L_J01.cst",
+   "prefix": "CO",
+   "chapter": "CO_13",
+   "head": false,
+   "recs": 12,
+   "chars": 193,
+   "speakers": [
+    [
+     "Aqua",
+     6
+    ],
+    [
+     "阳一",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "CO_14.cst",
+   "prefix": "CO",
+   "chapter": "CO_14",
+   "head": true,
+   "recs": 353,
+   "chars": 4795,
+   "speakers": [
+    [
+     "银河",
+     61
+    ],
+    [
+     "阳一",
+     60
+    ],
+    [
+     "Aries",
+     11
+    ]
+   ]
+  },
+  {
+   "name": "CO_14_STAFF_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_14",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_15.cst",
+   "prefix": "CO",
+   "chapter": "CO_15",
+   "head": true,
+   "recs": 120,
+   "chars": 1691,
+   "speakers": [
+    [
+     "阳一",
+     12
+    ],
+    [
+     "Aqua",
+     3
+    ]
+   ]
+  },
+  {
+   "name": "CO_15_NO_KAISOU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_15",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_15_NOSRSET.cst",
+   "prefix": "CO",
+   "chapter": "CO_15",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_15_YOKOKU_END.cst",
+   "prefix": "CO",
+   "chapter": "CO_15",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_15_YOKOKU_SKIPOK.cst",
+   "prefix": "CO",
+   "chapter": "CO_15",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "CO_16.cst",
+   "prefix": "CO",
+   "chapter": "CO_16",
+   "head": true,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_001.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_002.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_003.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_004.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_005.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_006.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_007.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_008.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_009.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_010.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_011.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_012.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_013.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_014.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_015.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_016.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_017.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_018.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_019.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_020.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_021.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_022.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_023.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_024.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_025.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_026.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_100.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_101.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_102.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_103.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_104.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_105.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_106.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_107.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_108.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_109.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_110.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_111.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_112.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_113.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_114.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_115.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_116.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_117.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_118.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_119.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_120.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_121.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_122.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_123.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_124.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_125.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_126.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_127.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_128.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_129.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_130.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_131.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_132.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_133.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_134.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_135.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_136.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_137.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_138.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_139.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_140.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_141.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_142.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_143.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_144.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_145.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_146.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_147.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_148.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_149.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_150.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_151.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_152.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_153.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_154.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_155.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_156.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_157.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_158.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_159.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_160.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_161.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_162.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_163.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_164.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_165.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_166.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_167.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_168.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_169.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_170.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_171.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_172.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_173.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_174.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_175.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_176.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_177.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_178.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_179.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_180.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_181.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_182.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_183.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "END_LIST_L_184.cst",
+   "prefix": "END",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "EX_99.cst",
+   "prefix": "EX",
+   "chapter": "EX_99",
+   "head": true,
+   "recs": 5,
+   "chars": 66,
+   "speakers": [
+    [
+     "大吾",
+     2
+    ],
+    [
+     "明",
+     1
+    ],
+    [
+     "Aqua",
+     1
+    ],
+    [
+     "Aries",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "EX_A0.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 50,
+   "chars": 1170,
+   "speakers": []
+  },
+  {
+   "name": "EX_A1.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 381,
+   "chars": 9923,
+   "speakers": []
+  },
+  {
+   "name": "EX_A1A.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 52,
+   "chars": 1280,
+   "speakers": []
+  },
+  {
+   "name": "EX_A1B.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 67,
+   "chars": 1907,
+   "speakers": []
+  },
+  {
+   "name": "EX_A2.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 222,
+   "chars": 6015,
+   "speakers": []
+  },
+  {
+   "name": "EX_A2A.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 26,
+   "chars": 721,
+   "speakers": []
+  },
+  {
+   "name": "EX_A2B.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 667,
+   "chars": 17510,
+   "speakers": []
+  },
+  {
+   "name": "EX_A2C.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 32,
+   "chars": 1195,
+   "speakers": []
+  },
+  {
+   "name": "EX_A3.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 205,
+   "chars": 4980,
+   "speakers": []
+  },
+  {
+   "name": "EX_A3A.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 33,
+   "chars": 735,
+   "speakers": []
+  },
+  {
+   "name": "EX_A4.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 333,
+   "chars": 8011,
+   "speakers": []
+  },
+  {
+   "name": "EX_A4_STAFF_END.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "EX_A5.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 89,
+   "chars": 2655,
+   "speakers": []
+  },
+  {
+   "name": "EX_A5_NO_KAISOU_END.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 9,
+   "chars": 62,
+   "speakers": []
+  },
+  {
+   "name": "EX_A5_XX_TITLE_NOCHANGE.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "EX_B0.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 56,
+   "chars": 1507,
+   "speakers": []
+  },
+  {
+   "name": "EX_B1.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 346,
+   "chars": 8280,
+   "speakers": []
+  },
+  {
+   "name": "EX_B1A.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 33,
+   "chars": 549,
+   "speakers": []
+  },
+  {
+   "name": "EX_B2.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 350,
+   "chars": 8366,
+   "speakers": []
+  },
+  {
+   "name": "EX_B2A.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 37,
+   "chars": 741,
+   "speakers": []
+  },
+  {
+   "name": "EX_B2B.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 182,
+   "chars": 4163,
+   "speakers": []
+  },
+  {
+   "name": "EX_B3.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 251,
+   "chars": 6421,
+   "speakers": []
+  },
+  {
+   "name": "EX_B3A.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 42,
+   "chars": 1328,
+   "speakers": []
+  },
+  {
+   "name": "EX_B3B.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 366,
+   "chars": 9852,
+   "speakers": []
+  },
+  {
+   "name": "EX_B4.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 114,
+   "chars": 2970,
+   "speakers": []
+  },
+  {
+   "name": "EX_B4A.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 56,
+   "chars": 1802,
+   "speakers": []
+  },
+  {
+   "name": "EX_B4B.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 390,
+   "chars": 9784,
+   "speakers": []
+  },
+  {
+   "name": "EX_B5.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 183,
+   "chars": 4586,
+   "speakers": []
+  },
+  {
+   "name": "EX_B5A.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 41,
+   "chars": 1028,
+   "speakers": []
+  },
+  {
+   "name": "EX_B5B.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 59,
+   "chars": 1285,
+   "speakers": []
+  },
+  {
+   "name": "EX_B6.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 197,
+   "chars": 5870,
+   "speakers": []
+  },
+  {
+   "name": "EX_B6_NO_KAISOU_END.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "EX_B6_STAFF_END.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "EX_B6_XX_HISTROY_NOCHANGE.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "EX_CA.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 22,
+   "chars": 396,
+   "speakers": []
+  },
+  {
+   "name": "EX_CB.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 33,
+   "chars": 622,
+   "speakers": []
+  },
+  {
+   "name": "EX_CC.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 47,
+   "chars": 881,
+   "speakers": []
+  },
+  {
+   "name": "EX_CD.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 34,
+   "chars": 586,
+   "speakers": []
+  },
+  {
+   "name": "EX_CE.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 23,
+   "chars": 361,
+   "speakers": []
+  },
+  {
+   "name": "EX_CF.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 47,
+   "chars": 747,
+   "speakers": []
+  },
+  {
+   "name": "EX_CG.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 22,
+   "chars": 383,
+   "speakers": []
+  },
+  {
+   "name": "EX_CH.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 25,
+   "chars": 350,
+   "speakers": []
+  },
+  {
+   "name": "EX_CI.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 20,
+   "chars": 351,
+   "speakers": []
+  },
+  {
+   "name": "EX_CJ.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 15,
+   "chars": 278,
+   "speakers": []
+  },
+  {
+   "name": "EX_CK.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 23,
+   "chars": 416,
+   "speakers": []
+  },
+  {
+   "name": "EX_CL.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 24,
+   "chars": 377,
+   "speakers": []
+  },
+  {
+   "name": "EX_CM.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 23,
+   "chars": 376,
+   "speakers": []
+  },
+  {
+   "name": "EX_CM_NO_KAISOU_END.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "EX_CM_STAFF_END.cst",
+   "prefix": "EX",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "keyword0_init.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "keyword1_arclr.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "keyword2_paclr.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "keyword3_aqclr.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "keyword4_akclr.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "keyword5_kmclr.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "keyword6_kgclr.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "OMAKE.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "OMAKE_MV_END.cst",
+   "prefix": "OMAKE",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "OMAKE_MV01.cst",
+   "prefix": "OMAKE",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "OMAKE_MV02.cst",
+   "prefix": "OMAKE",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "OMAKE_MV03.cst",
+   "prefix": "OMAKE",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "PA_00.cst",
+   "prefix": "PA",
+   "chapter": "PA_00",
+   "head": true,
+   "recs": 77,
+   "chars": 1118,
+   "speakers": [
+    [
+     "Aqua",
+     16
+    ],
+    [
+     "Aries",
+     12
+    ]
+   ]
+  },
+  {
+   "name": "PA_01.cst",
+   "prefix": "PA",
+   "chapter": "PA_01",
+   "head": true,
+   "recs": 986,
+   "chars": 14659,
+   "speakers": [
+    [
+     "Aqua",
+     187
+    ],
+    [
+     "Aoi",
+     133
+    ],
+    [
+     "宗一郎",
+     71
+    ],
+    [
+     "Aries",
+     65
+    ]
+   ]
+  },
+  {
+   "name": "PA_02.cst",
+   "prefix": "PA",
+   "chapter": "PA_02",
+   "head": true,
+   "recs": 1220,
+   "chars": 16984,
+   "speakers": [
+    [
+     "Aqua",
+     278
+    ],
+    [
+     "大吾",
+     203
+    ],
+    [
+     "Aoi",
+     59
+    ],
+    [
+     "男人",
+     43
+    ]
+   ]
+  },
+  {
+   "name": "PA_03.cst",
+   "prefix": "PA",
+   "chapter": "PA_03",
+   "head": true,
+   "recs": 1318,
+   "chars": 17817,
+   "speakers": [
+    [
+     "Aqua",
+     279
+    ],
+    [
+     "大吾",
+     136
+    ],
+    [
+     "Aoi",
+     114
+    ],
+    [
+     "Aries",
+     84
+    ]
+   ]
+  },
+  {
+   "name": "PA_04.cst",
+   "prefix": "PA",
+   "chapter": "PA_04",
+   "head": true,
+   "recs": 1262,
+   "chars": 18872,
+   "speakers": [
+    [
+     "大吾",
+     249
+    ],
+    [
+     "Aqua",
+     217
+    ],
+    [
+     "Aries",
+     86
+    ],
+    [
+     "明",
+     56
+    ]
+   ]
+  },
+  {
+   "name": "PA_05.cst",
+   "prefix": "PA",
+   "chapter": "PA_05",
+   "head": true,
+   "recs": 1066,
+   "chars": 15215,
+   "speakers": [
+    [
+     "Aqua",
+     181
+    ],
+    [
+     "大吾",
+     118
+    ],
+    [
+     "Aoi",
+     91
+    ],
+    [
+     "Aries",
+     50
+    ]
+   ]
+  },
+  {
+   "name": "PA_06.cst",
+   "prefix": "PA",
+   "chapter": "PA_06",
+   "head": true,
+   "recs": 1206,
+   "chars": 17624,
+   "speakers": [
+    [
+     "Aqua",
+     200
+    ],
+    [
+     "宗一郎",
+     151
+    ],
+    [
+     "Aries",
+     76
+    ],
+    [
+     "大吾",
+     31
+    ]
+   ]
+  },
+  {
+   "name": "PA_07.cst",
+   "prefix": "PA",
+   "chapter": "PA_07",
+   "head": true,
+   "recs": 1009,
+   "chars": 15631,
+   "speakers": [
+    [
+     "男人",
+     155
+    ],
+    [
+     "宗一郎",
+     130
+    ],
+    [
+     "Aqua",
+     121
+    ],
+    [
+     "大吾",
+     95
+    ]
+   ]
+  },
+  {
+   "name": "PA_08.cst",
+   "prefix": "PA",
+   "chapter": "PA_08",
+   "head": true,
+   "recs": 823,
+   "chars": 11953,
+   "speakers": [
+    [
+     "Aqua",
+     131
+    ],
+    [
+     "明",
+     129
+    ],
+    [
+     "Aries",
+     59
+    ],
+    [
+     "Aoi",
+     44
+    ]
+   ]
+  },
+  {
+   "name": "PA_09.cst",
+   "prefix": "PA",
+   "chapter": "PA_09",
+   "head": true,
+   "recs": 651,
+   "chars": 9271,
+   "speakers": [
+    [
+     "Aqua",
+     136
+    ],
+    [
+     "大吾",
+     85
+    ],
+    [
+     "Aries",
+     46
+    ],
+    [
+     "明香里",
+     24
+    ]
+   ]
+  },
+  {
+   "name": "PA_10.cst",
+   "prefix": "PA",
+   "chapter": "PA_10",
+   "head": true,
+   "recs": 112,
+   "chars": 1552,
+   "speakers": [
+    [
+     "明",
+     33
+    ],
+    [
+     "明香里",
+     23
+    ],
+    [
+     "Aqua",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "PA_11.cst",
+   "prefix": "PA",
+   "chapter": "PA_11",
+   "head": true,
+   "recs": 539,
+   "chars": 7290,
+   "speakers": [
+    [
+     "大吾",
+     134
+    ],
+    [
+     "Aqua",
+     63
+    ],
+    [
+     "明香里",
+     16
+    ],
+    [
+     "明",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "PA_12.cst",
+   "prefix": "PA",
+   "chapter": "PA_12",
+   "head": true,
+   "recs": 454,
+   "chars": 7365,
+   "speakers": [
+    [
+     "大吾",
+     142
+    ],
+    [
+     "Aqua",
+     72
+    ],
+    [
+     "明香里",
+     29
+    ],
+    [
+     "宗一郎",
+     28
+    ]
+   ]
+  },
+  {
+   "name": "PA_13.cst",
+   "prefix": "PA",
+   "chapter": "PA_13",
+   "head": true,
+   "recs": 603,
+   "chars": 9557,
+   "speakers": [
+    [
+     "Aqua",
+     111
+    ],
+    [
+     "大吾",
+     75
+    ],
+    [
+     "Aries",
+     48
+    ],
+    [
+     "明香里",
+     35
+    ]
+   ]
+  },
+  {
+   "name": "PA_14.cst",
+   "prefix": "PA",
+   "chapter": "PA_14",
+   "head": true,
+   "recs": 558,
+   "chars": 8929,
+   "speakers": [
+    [
+     "Aqua",
+     101
+    ],
+    [
+     "大吾",
+     86
+    ],
+    [
+     "明香里",
+     22
+    ],
+    [
+     "阳一",
+     19
+    ]
+   ]
+  },
+  {
+   "name": "PA_15.cst",
+   "prefix": "PA",
+   "chapter": "PA_15",
+   "head": true,
+   "recs": 599,
+   "chars": 7986,
+   "speakers": [
+    [
+     "Aqua",
+     101
+    ],
+    [
+     "明香里",
+     77
+    ],
+    [
+     "大吾",
+     41
+    ],
+    [
+     "宗一郎",
+     37
+    ]
+   ]
+  },
+  {
+   "name": "PA_15_KAISOU_END.cst",
+   "prefix": "PA",
+   "chapter": "PA_15",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "PA_15_L_S01.cst",
+   "prefix": "PA",
+   "chapter": "PA_15",
+   "head": false,
+   "recs": 1,
+   "chars": 5,
+   "speakers": []
+  },
+  {
+   "name": "PA_15_PA_15_L_S01A.cst",
+   "prefix": "PA",
+   "chapter": "PA_15",
+   "head": false,
+   "recs": 84,
+   "chars": 1027,
+   "speakers": [
+    [
+     "Aqua",
+     18
+    ],
+    [
+     "Aries",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "PA_15_PA_15_L_S01B.cst",
+   "prefix": "PA",
+   "chapter": "PA_15",
+   "head": false,
+   "recs": 356,
+   "chars": 4643,
+   "speakers": [
+    [
+     "Aqua",
+     93
+    ],
+    [
+     "大吾",
+     60
+    ],
+    [
+     "Aries",
+     7
+    ]
+   ]
+  },
+  {
+   "name": "PA_16.cst",
+   "prefix": "PA",
+   "chapter": "PA_16",
+   "head": true,
+   "recs": 1142,
+   "chars": 14804,
+   "speakers": [
+    [
+     "Aqua",
+     188
+    ],
+    [
+     "大吾",
+     187
+    ],
+    [
+     "明",
+     160
+    ],
+    [
+     "明香里",
+     46
+    ]
+   ]
+  },
+  {
+   "name": "PA_16_STAFF_END.cst",
+   "prefix": "PA",
+   "chapter": "PA_16",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "PA_17.cst",
+   "prefix": "PA",
+   "chapter": "PA_17",
+   "head": true,
+   "recs": 1761,
+   "chars": 23041,
+   "speakers": [
+    [
+     "大吾",
+     398
+    ],
+    [
+     "Aqua",
+     341
+    ],
+    [
+     "Aries",
+     42
+    ],
+    [
+     "明香里",
+     16
+    ]
+   ]
+  },
+  {
+   "name": "PA_17_NO_KAISOU_END.cst",
+   "prefix": "PA",
+   "chapter": "PA_17",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "PA_17_NOSRSET.cst",
+   "prefix": "PA",
+   "chapter": "PA_17",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "start.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "start_ex.cst",
+   "prefix": "START",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "start_exit.cst",
+   "prefix": "START",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "start_go.cst",
+   "prefix": "START",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "start2.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "start2_exit.cst",
+   "prefix": "OTHER",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "Tisp_start.cst",
+   "prefix": "TISP",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "Tisp_start2.cst",
+   "prefix": "TISP",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "Tisp_start3.cst",
+   "prefix": "TISP",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  },
+  {
+   "name": "Tisp_start4.cst",
+   "prefix": "TISP",
+   "chapter": "",
+   "head": false,
+   "recs": 0,
+   "chars": 0,
+   "speakers": []
+  }
+ ],
+ "flat_order": [
+  "AK 章",
+  "AO 章",
+  "AQ 章",
+  "AR 章",
+  "CO 章",
+  "EX 章",
+  "PA 章"
+ ],
+ "conservation": {
+  "body_records": 53809,
+  "body_chars": 821468,
+  "tree_body_records": 53809,
+  "tree_body_chars": 821468,
+  "multiset_equal": true,
+  "char_diff": 0,
+  "duplicate_body_lines": 4477
+ }
+}

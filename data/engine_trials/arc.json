@@ -1,0 +1,52 @@
+{
+  "slug": "arc",
+  "engine": "BGI/Ethornell (DSC) + GSIWin/Silky's-Plus (EVB/MES) + ruf",
+  "titles": [
+    {
+      "root": "080-Kira Kira",
+      "status": "ok",
+      "source": "data01000.arc (BGI PackFile) -> 217 x DSC FORMAT 1.00 -> 解密+Huffman",
+      "codec": "cp932",
+      "records": 35821,
+      "chars": 1205682,
+      "chinese": false,
+      "notes": "无可用汉化脚本：KIRA.chs(295MB) 是汉化组改写过的容器，头部随机字节、无 PackFile/DSC 标记，未解；故抽原文日文生肉。说话人 13412/14911 = 90%（判据：`03 00 00 00`+u32 字符串引用序里，短名字串紧邻引号台词即为该行说话人）。关键坑：references() 原本用全局 seen 去重，而本引擎每行都会重推一次名字串，去重把 96% 的名字丢掉了（4%→90% 就靠去掉它，只折叠“紧邻重复地址”）。剩余 10% 是引擎确实没有下发名字串的台词（如智さん、その他男/女的部分行），不硬猜。",
+      "obstacle": ""
+    },
+    {
+      "root": "090-Nanairo Reincarnation",
+      "status": "ok",
+      "source": "chs.pck (EVB 容器，125 个 *.MES 节点) 内的明文 GBK 正文",
+      "codec": "gbk",
+      "records": 36942,
+      "chars": 567598,
+      "chinese": true,
+      "notes": "全量 16,033,318 B 已读完（旧版只读了 10,485,760 B = 65.4%，是 F: 被并发 job 打满时的短读，已修：cache 只有在长度与源文件一致时才复用）。汉化补丁 chs.pck 的节点表能解析（124 个 *.MES 节点，共 69,332 个 UTF-16 节点名），但节点记录里没有偏移字段，payload 基址推不出来；改用内容定位：严格过滤（汉字+中文标点、无半角片假名、无 U+FFFD、句中 ASCII 串<3）后逐段抽取，文件字节序与打包顺序一致。说话人 14425/21084 = 68%，已接近数据上限：全文件只有 14,500 条名字记录，其中 14,425 条（99.5%）成功配对，余下 6,659 条台词既无名字记录、也没有“名字+引号”同串前缀，属真无名字，不硬猜。判据：.MES 里名字是独立记录（`… 33 d2 c1 d3 e8 00` = 伊予），取“名字记录紧邻引号台词”，并沿连续台词继承，中间夹旁白即清空。",
+      "obstacle": ""
+    },
+    {
+      "root": "038-Adabana Odd Tales",
+      "status": "failed",
+      "source": "script.arc (550,747 B, 1200 条索引)",
+      "codec": "",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "引擎是 GSIWin（目录里就是 GSIWin.exe），索引头部可解：+0 u32=1200，条目 23 字节 = u8 namelen + name[12] + u32 + u32 + u16，name 为替换式混淆（`8FGD*,*JCR` / `8FGD*-*JCR`），首 4 条名字长度全部对得上（namelen=10 且 12 字节字段 NUL 补齐）。但 payload（base=4+1200*23=27604，523,143 B）不是明文、也不是已知压缩。",
+      "obstacle": "payload 字节级证据：64 KiB 采样 distinct=256，最高频字节 0x00(2246)/0xFF(1238)/0x5F(1136)，属高熵；zlib 头 0x78 0x9C 仅出现 3 次（偏移均为偶然，逐点解压全部失败）；无 zstd 魔数 0x28B52FFD、无 EVB/MES/PNG/OggS 标记；cp932 正文扫描（≥4 个假名/汉字、无 U+FFFD）全程只有 62 段 468 字符 ≈ payload 的 0.09%，日文散文应在 40% 以上，故排除“只是没找对编码”。索引后两条 u32（268/50,999、23,817/31,273）既不构成递增偏移也不构成 (size,uncompressed) 对：23817+268≠…，sum(u32)≈2.1e12 远超文件大小，说明条目还有未识别的可变长字段或 payload 被二次压缩。试过的假设：XFL(LB\\x01\\x00) 头、EVB 头、 PackFile 32 字节条目、esize 17~32 全扫、逐条 (size,offset)/(offset,size) 两种解释、zlib/zstd 魔数扫描、GBK/cp932/UTF-16LE 三路正文扫描。"
+    },
+    {
+      "root": "106-Yume Miru Kusuri",
+      "status": "failed",
+      "source": "rio.arc / Bgm.arc / Se.arc / Voice.arc / Chip.arc / *.dat / yumemiru.exe",
+      "codec": "",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "解包目录里没有脚本容器，全部是媒体：",
+      "obstacle": "逐文件字节证据：rio.arc(1,658,736 B) 头 = u32 ver=1 + tag 'WSC\\0' + u32 count=164，条目为 name\\0+u32+u32；tabend=2260 起的 payload 第一层就是另一张索引 `T001_08F\\0`+u32+u32、`T001_09A`、`T001_09B`（纹理表），cp932 正文扫描仅 74 段 338 字符（0.02%）。Bgm.arc/Se.arc/Voice.arc 的 tag 为 'OGG\\0'，payload 首字节 'OggS'，是音频。Chip.arc 头 = u32 ver=5 + tag 'ANM\\0' + u32 16 + u32 64，后接 MOS/MSK/TBL/WIP 四个子块((u32 count,u32 size))，是动画 bank。A_Ed.dat/M_Ed.dat/N_Ed.dat/Op.dat/Mark.mpg 首 4 字节 00 00 01 BA（MPEG-PS pack header），是影片。yumemiru.exe(528,384 B) 只含 101 段 1422 字符 cp932（UI 串），无 PackFile/EVB/MES 标记。结论：脚本不在这批解包文件里（可能在未解出的原盘 PE 资源中），无法抽取。"
+    }
+  ],
+  "format_notes": "本轮打通 3 个格式。(1) BGI/Ethornell `PackFile    ` 头 + u32 count，条目步长 32：name[16]+u32 offset+u32 size+8 字节保留，payload 基址=16+32*count —— 按 24 步长解析会把名字读成 `\\x07-`，是这个格式最常见的坑。(2) 同游戏的 DSC 脚本：'DSC FORMAT 1.00\\0' + u32 hash + u32 解压后长度 + 8 字节 + 512 字节加密 Huffman 树；树字节用 edx=20021*lo16(h)、eax=20021*hi16(h)+346*h+hi16(edx)、h=(lo16(eax)<<16)+lo16(edx)+1，明文=(密文-lo8(eax))&0xFF；树值 0=该符号不出现，≥0x100 表示“回拷 (v&0xFF)+2 字节，距离 (12bit)+2”。KiraKira 是 2007 老版本，解压后没有 BurikoCompiledScriptVer1.00 魔数，字符串表偏移 = 头部某个 u32（选“解出假名最多”的那个，1010 是 0x4d3c），指令引用的是**绝对**文件偏移。(3) GSIWin/Silky's Plus：`EVB\\0`+u32 头长，节点=u16 UTF-16LE 名 + u64 size + 3×u64 FILETIME + 标志，Nanairo 汉化包 125 个 *.MES；.MES = u32 label_count + u32 exlabel_count + 两张 u32 表 + 字节码，cp932 版的 Msg 用自定义压缩串（所以日文原版扫不出明文），而汉化版把串写成**明文 GBK**，可整包扫出。(4) ruf 引擎 .arc = u32 ver + tag[4]('WSC'/'OGG'/'ANM') + u32 count，条目 name\\0+u32+u32。",
+  "blocked": "038 的 payload 压缩算法与 106 的脚本容器位置未定位；090 只覆盖 chs.pck 前 10 MiB（F: 读大文件在 10 MiB 处停滞）。"
+}

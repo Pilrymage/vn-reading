@@ -1,0 +1,3165 @@
+{
+ "root": "019-Ever 17",
+ "generated_by": "tools/build_ever17_tree.py",
+ "info": {
+  "archive": "F:\\Galgame\\_extract\\019-Ever 17\\Ever17\\script.dat",
+  "archive_size": 2576132,
+  "labels_in_archive": 14527,
+  "records": 25020,
+  "offset_found": 24520,
+  "labelled": 22364,
+  "first_off": 305386,
+  "last_off": 2574798,
+  "labels_in_book": 14527,
+  "stats": {
+   "records": 25020,
+   "chars": 391510,
+   "speech": 14293,
+   "narration": 10727,
+   "choice": 0,
+   "speakers": 31,
+   "kana_ratio": 0.0,
+   "han_ratio": 0.723,
+   "latin_ratio": 0.007,
+   "tag": "熟肉"
+  },
+  "parts": [
+   {
+    "side": "S",
+    "n": 60,
+    "chars": 804,
+    "lo": 0,
+    "hi": 60,
+    "absorbed": 0
+   },
+   {
+    "side": "T",
+    "n": 10859,
+    "chars": 155068,
+    "lo": 60,
+    "hi": 10919,
+    "absorbed": 1
+   },
+   {
+    "side": "T",
+    "n": 4307,
+    "chars": 62876,
+    "lo": 10919,
+    "hi": 15226,
+    "absorbed": 4
+   },
+   {
+    "side": "C",
+    "n": 5629,
+    "chars": 100598,
+    "lo": 15226,
+    "hi": 20855,
+    "absorbed": 7
+   },
+   {
+    "side": "C",
+    "n": 2164,
+    "chars": 39206,
+    "lo": 20855,
+    "hi": 23019,
+    "absorbed": 0
+   },
+   {
+    "side": "T",
+    "n": 2001,
+    "chars": 32958,
+    "lo": 23019,
+    "hi": 25020,
+    "absorbed": 0
+   }
+  ],
+  "label_hist": [
+   [
+    "T5C",
+    1598
+   ],
+   [
+    "C4A",
+    1586
+   ],
+   [
+    "C5A",
+    1524
+   ],
+   [
+    "C7A",
+    1451
+   ],
+   [
+    "C3A",
+    1425
+   ],
+   [
+    "T6T",
+    1370
+   ],
+   [
+    "T2C",
+    1174
+   ],
+   [
+    "T6L",
+    1102
+   ],
+   [
+    "T1C",
+    1019
+   ],
+   [
+    "T4B",
+    986
+   ],
+   [
+    "T4C",
+    972
+   ],
+   [
+    "T3A",
+    888
+   ],
+   [
+    "T6B",
+    857
+   ],
+   [
+    "T7T",
+    817
+   ],
+   [
+    "T6A",
+    746
+   ],
+   [
+    "C6A",
+    681
+   ],
+   [
+    "T4A",
+    613
+   ],
+   [
+    "T3B",
+    566
+   ],
+   [
+    "T5A",
+    489
+   ],
+   [
+    "T2B",
+    460
+   ],
+   [
+    "C1T",
+    419
+   ],
+   [
+    "T5B",
+    387
+   ],
+   [
+    "C2T",
+    326
+   ],
+   [
+    "T3C",
+    285
+   ],
+   [
+    "T7L",
+    241
+   ],
+   [
+    "S3A",
+    177
+   ],
+   [
+    "S6A",
+    108
+   ],
+   [
+    "T1A",
+    33
+   ],
+   [
+    "T1B",
+    25
+   ],
+   [
+    "C1S",
+    24
+   ],
+   [
+    "S2A",
+    6
+   ],
+   [
+    "S1C",
+    6
+   ],
+   [
+    "S5A",
+    2
+   ],
+   [
+    "Y4A",
+    1
+   ]
+  ],
+  "unlabelled": 2656,
+  "unlabelled_examples": [
+   {
+    "off": null,
+    "gap": -1,
+    "text": "水面淹过了喉咙，冰冷的海水窜进口中。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "抬着下巴，拼命紧靠着天花板……"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "「鸠！　鸠！」"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "我歇斯底里大喊着。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "视线移向了旁边，看到鸠也相当痛苦。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "铿！　──强烈冲击晃动整个蛋壳。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "『到了！　三楼了！』"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "想要喊出来，可是做不到了。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "已经没有足够喊出来的空气了。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "陷入恐惧慌张，鸠胡乱地伸手拍脚。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "水中……模糊的视线中，我用力抓紧鸠的肩膀。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "『没关系，我会想办法』"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "我知道鸠的气力，正一点一点从身上消失。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "我踏着墙壁，紧抓着闭水闸门的操作杆。"
+   },
+   {
+    "off": null,
+    "gap": -1,
+    "text": "用尽全身的力量想要转动操作杆……"
+   }
+  ],
+  "segments": 365
+ },
+ "windows": [
+  {
+   "name": "s_1a",
+   "lo": 0,
+   "hi": 2820,
+   "n": 2820,
+   "chars": 40495,
+   "first_off": 305386,
+   "last_off": 1347613,
+   "missing": 96,
+   "labels": [
+    [
+     "T2C",
+     1159
+    ],
+    [
+     "T3A",
+     647
+    ],
+    [
+     "T2B",
+     459
+    ],
+    [
+     "T3B",
+     410
+    ],
+    [
+     "S2A",
+     6
+    ],
+    [
+     "S5A",
+     2
+    ],
+    [
+     "S3A",
+     1
+    ],
+    [
+     "Y4A",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "s_1a2",
+   "lo": 2820,
+   "hi": 6239,
+   "n": 3419,
+   "chars": 47334,
+   "first_off": 1347680,
+   "last_off": 1526569,
+   "missing": 9,
+   "labels": [
+    [
+     "T4B",
+     986
+    ],
+    [
+     "T4C",
+     972
+    ],
+    [
+     "T4A",
+     613
+    ],
+    [
+     "T3C",
+     285
+    ],
+    [
+     "T5A",
+     255
+    ],
+    [
+     "T3B",
+     156
+    ],
+    [
+     "T3A",
+     3
+    ],
+    [
+     "T2B",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "s_1b",
+   "lo": 6239,
+   "hi": 10613,
+   "n": 4374,
+   "chars": 62452,
+   "first_off": 1526898,
+   "last_off": 1757203,
+   "missing": 53,
+   "labels": [
+    [
+     "T5C",
+     1598
+    ],
+    [
+     "T6B",
+     735
+    ],
+    [
+     "T6A",
+     734
+    ],
+    [
+     "T5B",
+     387
+    ],
+    [
+     "C1T",
+     333
+    ],
+    [
+     "T5A",
+     215
+    ],
+    [
+     "T1A",
+     33
+    ],
+    [
+     "T1B",
+     25
+    ]
+   ]
+  },
+  {
+   "name": "s_1c",
+   "lo": 10613,
+   "hi": 15724,
+   "n": 5111,
+   "chars": 75845,
+   "first_off": 1757493,
+   "last_off": 2034154,
+   "missing": 20,
+   "labels": [
+    [
+     "T6T",
+     1167
+    ],
+    [
+     "T6L",
+     1069
+    ],
+    [
+     "C3A",
+     1000
+    ],
+    [
+     "T7T",
+     641
+    ],
+    [
+     "C2T",
+     326
+    ],
+    [
+     "T7L",
+     241
+    ],
+    [
+     "T3A",
+     211
+    ],
+    [
+     "S3A",
+     160
+    ]
+   ]
+  },
+  {
+   "name": "s_2a",
+   "lo": 15724,
+   "hi": 20841,
+   "n": 5117,
+   "chars": 92981,
+   "first_off": 2034564,
+   "last_off": 2344953,
+   "missing": 15,
+   "labels": [
+    [
+     "C4A",
+     1586
+    ],
+    [
+     "C5A",
+     1524
+    ],
+    [
+     "C6A",
+     637
+    ],
+    [
+     "C3A",
+     425
+    ],
+    [
+     "T6T",
+     203
+    ],
+    [
+     "C7A",
+     147
+    ],
+    [
+     "T6B",
+     120
+    ],
+    [
+     "T7T",
+     118
+    ]
+   ]
+  },
+  {
+   "name": "s_2b",
+   "lo": 20841,
+   "hi": 25020,
+   "n": 4179,
+   "chars": 72403,
+   "first_off": 2345015,
+   "last_off": 2574781,
+   "missing": 307,
+   "labels": [
+    [
+     "C7A",
+     1304
+    ],
+    [
+     "T1C",
+     939
+    ],
+    [
+     "T7T",
+     58
+    ],
+    [
+     "C6A",
+     44
+    ],
+    [
+     "C1S",
+     24
+    ],
+    [
+     "T6B",
+     2
+    ]
+   ]
+  }
+ ],
+ "label_segments": [
+  {
+   "key": "",
+   "n": 5,
+   "chars": 66,
+   "first": "",
+   "last": ""
+  },
+  {
+   "key": "S2A",
+   "n": 59,
+   "chars": 774,
+   "first": "S2A184",
+   "last": "S2A177"
+  },
+  {
+   "key": "S3A",
+   "n": 8,
+   "chars": 136,
+   "first": "S3A232",
+   "last": "S3A232"
+  },
+  {
+   "key": "S5A",
+   "n": 20,
+   "chars": 279,
+   "first": "S5A019",
+   "last": "S5A050"
+  },
+  {
+   "key": "Y4A",
+   "n": 1,
+   "chars": 4,
+   "first": "Y4A016",
+   "last": "Y4A016"
+  },
+  {
+   "key": "T2B",
+   "n": 468,
+   "chars": 6334,
+   "first": "T2B020",
+   "last": "T2B128"
+  },
+  {
+   "key": "T2C",
+   "n": 1179,
+   "chars": 17954,
+   "first": "T2C002",
+   "last": "T2C443"
+  },
+  {
+   "key": "T3A",
+   "n": 670,
+   "chars": 9182,
+   "first": "T3A000",
+   "last": "T3A206"
+  },
+  {
+   "key": "T3B",
+   "n": 568,
+   "chars": 8371,
+   "first": "T3B000",
+   "last": "T3B233"
+  },
+  {
+   "key": "T3C",
+   "n": 315,
+   "chars": 4761,
+   "first": "T3C000",
+   "last": "T3C111"
+  },
+  {
+   "key": "T4A",
+   "n": 634,
+   "chars": 8211,
+   "first": "T4A000",
+   "last": "T4A190"
+  },
+  {
+   "key": "T4B",
+   "n": 1004,
+   "chars": 14418,
+   "first": "T4B000",
+   "last": "T4B359"
+  },
+  {
+   "key": "T4C",
+   "n": 591,
+   "chars": 8167,
+   "first": "T4C000",
+   "last": "T4C144"
+  },
+  {
+   "key": "T3A",
+   "n": 3,
+   "chars": 52,
+   "first": "T3A107",
+   "last": "T3A107"
+  },
+  {
+   "key": "T4C",
+   "n": 457,
+   "chars": 5748,
+   "first": "T4C146",
+   "last": "T4C253"
+  },
+  {
+   "key": "T5A",
+   "n": 89,
+   "chars": 955,
+   "first": "T5A000",
+   "last": "T5A034"
+  },
+  {
+   "key": "T2B",
+   "n": 1,
+   "chars": 6,
+   "first": "T2B004",
+   "last": "T2B004"
+  },
+  {
+   "key": "T5A",
+   "n": 426,
+   "chars": 5727,
+   "first": "T5A035",
+   "last": "T5A203"
+  },
+  {
+   "key": "T5B",
+   "n": 411,
+   "chars": 6479,
+   "first": "T5B000",
+   "last": "T5B150"
+  },
+  {
+   "key": "T5C",
+   "n": 1605,
+   "chars": 21003,
+   "first": "T5C000",
+   "last": "T5C612"
+  },
+  {
+   "key": "T1A",
+   "n": 79,
+   "chars": 983,
+   "first": "T1A000",
+   "last": "T1A000"
+  },
+  {
+   "key": "T6A",
+   "n": 744,
+   "chars": 10395,
+   "first": "T6A000",
+   "last": "T6A322"
+  },
+  {
+   "key": "T6B",
+   "n": 911,
+   "chars": 14894,
+   "first": "T6B000",
+   "last": "T6B240"
+  },
+  {
+   "key": "C1T",
+   "n": 257,
+   "chars": 3711,
+   "first": "C1T001",
+   "last": "C1T084"
+  },
+  {
+   "key": "T1B",
+   "n": 25,
+   "chars": 359,
+   "first": "T1B005",
+   "last": "T1B017"
+  },
+  {
+   "key": "C1T",
+   "n": 11,
+   "chars": 142,
+   "first": "C1T096",
+   "last": "C1T103"
+  },
+  {
+   "key": "T1C",
+   "n": 2,
+   "chars": 21,
+   "first": "T1C312",
+   "last": "T1C312"
+  },
+  {
+   "key": "C1T",
+   "n": 110,
+   "chars": 2023,
+   "first": "C1T104",
+   "last": "C1T152"
+  },
+  {
+   "key": "T1C",
+   "n": 48,
+   "chars": 755,
+   "first": "T1C336",
+   "last": "T1C342"
+  },
+  {
+   "key": "C2T",
+   "n": 4,
+   "chars": 68,
+   "first": "C2T005",
+   "last": "C2T005"
+  },
+  {
+   "key": "T2C",
+   "n": 15,
+   "chars": 271,
+   "first": "T2C238",
+   "last": "T2C239"
+  },
+  {
+   "key": "C2T",
+   "n": 199,
+   "chars": 3623,
+   "first": "C2T006",
+   "last": "C2T087"
+  },
+  {
+   "key": "T6L",
+   "n": 300,
+   "chars": 4307,
+   "first": "T6L000",
+   "last": "T6L101"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 13,
+   "first": "T6T089",
+   "last": "T6T089"
+  },
+  {
+   "key": "T6L",
+   "n": 1,
+   "chars": 6,
+   "first": "T6L091",
+   "last": "T6L091"
+  },
+  {
+   "key": "T6T",
+   "n": 14,
+   "chars": 191,
+   "first": "T6T089",
+   "last": "T6T094"
+  },
+  {
+   "key": "T6L",
+   "n": 1,
+   "chars": 6,
+   "first": "T6L093",
+   "last": "T6L093"
+  },
+  {
+   "key": "T6T",
+   "n": 40,
+   "chars": 597,
+   "first": "T6T094",
+   "last": "T6T107"
+  },
+  {
+   "key": "T6L",
+   "n": 20,
+   "chars": 315,
+   "first": "T6L102",
+   "last": "T6L110"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 10,
+   "first": "T6T107",
+   "last": "T6T107"
+  },
+  {
+   "key": "T6L",
+   "n": 21,
+   "chars": 238,
+   "first": "T6L110",
+   "last": "T6L110"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 6,
+   "first": "T6T107",
+   "last": "T6T107"
+  },
+  {
+   "key": "T6L",
+   "n": 30,
+   "chars": 379,
+   "first": "T6L116",
+   "last": "T6L116"
+  },
+  {
+   "key": "T6T",
+   "n": 79,
+   "chars": 1206,
+   "first": "T6T222",
+   "last": "T6T239"
+  },
+  {
+   "key": "T6L",
+   "n": 710,
+   "chars": 10432,
+   "first": "T6L117",
+   "last": "T6L309"
+  },
+  {
+   "key": "T7L",
+   "n": 244,
+   "chars": 3501,
+   "first": "T7L000",
+   "last": "T7L057"
+  },
+  {
+   "key": "T6T",
+   "n": 1064,
+   "chars": 15208,
+   "first": "T6T000",
+   "last": "T6T319"
+  },
+  {
+   "key": "T7T",
+   "n": 667,
+   "chars": 8467,
+   "first": "T7T000",
+   "last": "T7T156"
+  },
+  {
+   "key": "T3A",
+   "n": 61,
+   "chars": 1037,
+   "first": "T3A013",
+   "last": "T3A047"
+  },
+  {
+   "key": "C1T",
+   "n": 17,
+   "chars": 268,
+   "first": "C1T024",
+   "last": "C1T030"
+  },
+  {
+   "key": "T3A",
+   "n": 2,
+   "chars": 12,
+   "first": "T3A047",
+   "last": "T3A047"
+  },
+  {
+   "key": "C1T",
+   "n": 29,
+   "chars": 397,
+   "first": "C1T031",
+   "last": "C1T048"
+  },
+  {
+   "key": "C2T",
+   "n": 33,
+   "chars": 757,
+   "first": "C2T008",
+   "last": "C2T030"
+  },
+  {
+   "key": "T1C",
+   "n": 30,
+   "chars": 527,
+   "first": "T1C121",
+   "last": "T1C130"
+  },
+  {
+   "key": "C2T",
+   "n": 96,
+   "chars": 1637,
+   "first": "C2T032",
+   "last": "C2T080"
+  },
+  {
+   "key": "T3A",
+   "n": 1,
+   "chars": 11,
+   "first": "T3A061",
+   "last": "T3A061"
+  },
+  {
+   "key": "C3A",
+   "n": 8,
+   "chars": 108,
+   "first": "C3A001",
+   "last": "C3A005"
+  },
+  {
+   "key": "T3A",
+   "n": 1,
+   "chars": 22,
+   "first": "T3A071",
+   "last": "T3A071"
+  },
+  {
+   "key": "C3A",
+   "n": 7,
+   "chars": 158,
+   "first": "C3A007",
+   "last": "C3A011"
+  },
+  {
+   "key": "T3A",
+   "n": 5,
+   "chars": 93,
+   "first": "T3A076",
+   "last": "T3A077"
+  },
+  {
+   "key": "C3A",
+   "n": 20,
+   "chars": 320,
+   "first": "C3A015",
+   "last": "C3A018"
+  },
+  {
+   "key": "T3A",
+   "n": 2,
+   "chars": 40,
+   "first": "T3A116",
+   "last": "T3A116"
+  },
+  {
+   "key": "C3A",
+   "n": 1,
+   "chars": 6,
+   "first": "C3A020",
+   "last": "C3A020"
+  },
+  {
+   "key": "T3A",
+   "n": 1,
+   "chars": 35,
+   "first": "T3A118",
+   "last": "T3A118"
+  },
+  {
+   "key": "C3A",
+   "n": 6,
+   "chars": 72,
+   "first": "C3A022",
+   "last": "C3A008"
+  },
+  {
+   "key": "T3A",
+   "n": 6,
+   "chars": 108,
+   "first": "T3A125",
+   "last": "T3A128"
+  },
+  {
+   "key": "C3A",
+   "n": 1,
+   "chars": 14,
+   "first": "C3A027",
+   "last": "C3A027"
+  },
+  {
+   "key": "T3A",
+   "n": 15,
+   "chars": 194,
+   "first": "T3A130",
+   "last": "T3A133"
+  },
+  {
+   "key": "C3A",
+   "n": 3,
+   "chars": 40,
+   "first": "C3A032",
+   "last": "C3A032"
+  },
+  {
+   "key": "T3A",
+   "n": 8,
+   "chars": 112,
+   "first": "T3A138",
+   "last": "T3A140"
+  },
+  {
+   "key": "C3A",
+   "n": 1,
+   "chars": 9,
+   "first": "C3A036",
+   "last": "C3A036"
+  },
+  {
+   "key": "T3A",
+   "n": 12,
+   "chars": 157,
+   "first": "T3A142",
+   "last": "T3A142"
+  },
+  {
+   "key": "C3A",
+   "n": 56,
+   "chars": 690,
+   "first": "C3A038",
+   "last": "C3A043"
+  },
+  {
+   "key": "T3A",
+   "n": 8,
+   "chars": 125,
+   "first": "T3A149",
+   "last": "T3A151"
+  },
+  {
+   "key": "C3A",
+   "n": 2,
+   "chars": 12,
+   "first": "C3A047",
+   "last": "C3A047"
+  },
+  {
+   "key": "T3A",
+   "n": 17,
+   "chars": 215,
+   "first": "T3A153",
+   "last": "T3A161"
+  },
+  {
+   "key": "C3A",
+   "n": 9,
+   "chars": 146,
+   "first": "C3A057",
+   "last": "C3A059"
+  },
+  {
+   "key": "T3A",
+   "n": 2,
+   "chars": 12,
+   "first": "T3A159",
+   "last": "T3A159"
+  },
+  {
+   "key": "C3A",
+   "n": 3,
+   "chars": 31,
+   "first": "C3A059",
+   "last": "C3A059"
+  },
+  {
+   "key": "T3A",
+   "n": 27,
+   "chars": 388,
+   "first": "T3A165",
+   "last": "T3A172"
+  },
+  {
+   "key": "C3A",
+   "n": 1,
+   "chars": 6,
+   "first": "C3A059",
+   "last": "C3A059"
+  },
+  {
+   "key": "T3A",
+   "n": 44,
+   "chars": 537,
+   "first": "T3A172",
+   "last": "T3A176"
+  },
+  {
+   "key": "C3A",
+   "n": 415,
+   "chars": 6973,
+   "first": "C3A072",
+   "last": "C3A188"
+  },
+  {
+   "key": "S3A",
+   "n": 162,
+   "chars": 2725,
+   "first": "S3A295",
+   "last": "S3A499"
+  },
+  {
+   "key": "C3A",
+   "n": 625,
+   "chars": 9994,
+   "first": "C3A189",
+   "last": "C3A405"
+  },
+  {
+   "key": "T3A",
+   "n": 27,
+   "chars": 526,
+   "first": "T3A199",
+   "last": "T3A201"
+  },
+  {
+   "key": "C3A",
+   "n": 303,
+   "chars": 4422,
+   "first": "C3A406",
+   "last": "C3A515"
+  },
+  {
+   "key": "C4A",
+   "n": 1453,
+   "chars": 24904,
+   "first": "C4A000",
+   "last": "C4A563"
+  },
+  {
+   "key": "S1C",
+   "n": 6,
+   "chars": 93,
+   "first": "S1C122",
+   "last": "S1C127"
+  },
+  {
+   "key": "C4A",
+   "n": 137,
+   "chars": 2048,
+   "first": "C4A564",
+   "last": "C4A624"
+  },
+  {
+   "key": "C5A",
+   "n": 739,
+   "chars": 12992,
+   "first": "C5A000",
+   "last": "C5A269"
+  },
+  {
+   "key": "T5A",
+   "n": 20,
+   "chars": 1673,
+   "first": "T5A100",
+   "last": "T5A118"
+  },
+  {
+   "key": "C5A",
+   "n": 896,
+   "chars": 20946,
+   "first": "C5A270",
+   "last": "C5A497"
+  },
+  {
+   "key": "T6A",
+   "n": 12,
+   "chars": 187,
+   "first": "T6A305",
+   "last": "T6A316"
+  },
+  {
+   "key": "C6A",
+   "n": 8,
+   "chars": 182,
+   "first": "C6A000",
+   "last": "C6A000"
+  },
+  {
+   "key": "T6B",
+   "n": 7,
+   "chars": 107,
+   "first": "T6B017",
+   "last": "T6B020"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 31,
+   "first": "C6A002",
+   "last": "C6A002"
+  },
+  {
+   "key": "T6B",
+   "n": 1,
+   "chars": 9,
+   "first": "T6B021",
+   "last": "T6B021"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 28,
+   "first": "C6A003",
+   "last": "C6A004"
+  },
+  {
+   "key": "T6B",
+   "n": 2,
+   "chars": 32,
+   "first": "T6B022",
+   "last": "T6B023"
+  },
+  {
+   "key": "C6A",
+   "n": 4,
+   "chars": 62,
+   "first": "C6A005",
+   "last": "C6A006"
+  },
+  {
+   "key": "T6B",
+   "n": 2,
+   "chars": 62,
+   "first": "T6B060",
+   "last": "T6B067"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 24,
+   "first": "C6A007",
+   "last": "C6A007"
+  },
+  {
+   "key": "T6B",
+   "n": 5,
+   "chars": 136,
+   "first": "T6B076",
+   "last": "T6B080"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 40,
+   "first": "C6A008",
+   "last": "C6A010"
+  },
+  {
+   "key": "T6B",
+   "n": 1,
+   "chars": 41,
+   "first": "T6B101",
+   "last": "T6B101"
+  },
+  {
+   "key": "C6A",
+   "n": 7,
+   "chars": 82,
+   "first": "C6A011",
+   "last": "C6A016"
+  },
+  {
+   "key": "T6B",
+   "n": 4,
+   "chars": 46,
+   "first": "T6B102",
+   "last": "T6B102"
+  },
+  {
+   "key": "C6A",
+   "n": 12,
+   "chars": 169,
+   "first": "C6A017",
+   "last": "C6A019"
+  },
+  {
+   "key": "T6B",
+   "n": 2,
+   "chars": 44,
+   "first": "T6B137",
+   "last": "T6B138"
+  },
+  {
+   "key": "C6A",
+   "n": 17,
+   "chars": 256,
+   "first": "C6A020",
+   "last": "C6A025"
+  },
+  {
+   "key": "T6B",
+   "n": 2,
+   "chars": 37,
+   "first": "T6B139",
+   "last": "T6B140"
+  },
+  {
+   "key": "C6A",
+   "n": 22,
+   "chars": 333,
+   "first": "C6A026",
+   "last": "C6A037"
+  },
+  {
+   "key": "T6B",
+   "n": 18,
+   "chars": 386,
+   "first": "T6B151",
+   "last": "T6B161"
+  },
+  {
+   "key": "C6A",
+   "n": 17,
+   "chars": 302,
+   "first": "C6A040",
+   "last": "C6A045"
+  },
+  {
+   "key": "T6B",
+   "n": 1,
+   "chars": 17,
+   "first": "T6B183",
+   "last": "T6B183"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 14,
+   "first": "C6A046",
+   "last": "C6A046"
+  },
+  {
+   "key": "T6B",
+   "n": 1,
+   "chars": 20,
+   "first": "T6B184",
+   "last": "T6B184"
+  },
+  {
+   "key": "C6A",
+   "n": 22,
+   "chars": 409,
+   "first": "C6A047",
+   "last": "C6A063"
+  },
+  {
+   "key": "T6B",
+   "n": 2,
+   "chars": 32,
+   "first": "T6B194",
+   "last": "T6B194"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 7,
+   "first": "C6A064",
+   "last": "C6A064"
+  },
+  {
+   "key": "T6B",
+   "n": 5,
+   "chars": 103,
+   "first": "T6B195",
+   "last": "T6B197"
+  },
+  {
+   "key": "C6A",
+   "n": 5,
+   "chars": 72,
+   "first": "C6A065",
+   "last": "C6A065"
+  },
+  {
+   "key": "T6B",
+   "n": 4,
+   "chars": 43,
+   "first": "T6B198",
+   "last": "T6B200"
+  },
+  {
+   "key": "C6A",
+   "n": 12,
+   "chars": 620,
+   "first": "C6A066",
+   "last": "C6A069"
+  },
+  {
+   "key": "T6B",
+   "n": 4,
+   "chars": 92,
+   "first": "T6B201",
+   "last": "T6B202"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 11,
+   "first": "C6A070",
+   "last": "C6A070"
+  },
+  {
+   "key": "T6B",
+   "n": 4,
+   "chars": 88,
+   "first": "T6B200",
+   "last": "T6B206"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 16,
+   "first": "C6A071",
+   "last": "C6A072"
+  },
+  {
+   "key": "T6B",
+   "n": 9,
+   "chars": 124,
+   "first": "T6B207",
+   "last": "T6B215"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 53,
+   "first": "C6A073",
+   "last": "C6A074"
+  },
+  {
+   "key": "T6B",
+   "n": 8,
+   "chars": 145,
+   "first": "T6B216",
+   "last": "T6B221"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 11,
+   "first": "C6A075",
+   "last": "C6A075"
+  },
+  {
+   "key": "T6B",
+   "n": 15,
+   "chars": 174,
+   "first": "T6B222",
+   "last": "T6B226"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 43,
+   "first": "C6A077",
+   "last": "C6A077"
+  },
+  {
+   "key": "T6B",
+   "n": 4,
+   "chars": 62,
+   "first": "T6B227",
+   "last": "T6B228"
+  },
+  {
+   "key": "C6A",
+   "n": 12,
+   "chars": 165,
+   "first": "C6A079",
+   "last": "C6A085"
+  },
+  {
+   "key": "T6B",
+   "n": 11,
+   "chars": 143,
+   "first": "T6B234",
+   "last": "T6B235"
+  },
+  {
+   "key": "C6A",
+   "n": 6,
+   "chars": 71,
+   "first": "C6A086",
+   "last": "C6A087"
+  },
+  {
+   "key": "T6B",
+   "n": 5,
+   "chars": 30,
+   "first": "T6B224",
+   "last": "T6B224"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 31,
+   "first": "C6A087",
+   "last": "C6A088"
+  },
+  {
+   "key": "T6B",
+   "n": 3,
+   "chars": 44,
+   "first": "T6B238",
+   "last": "T6B239"
+  },
+  {
+   "key": "C6A",
+   "n": 9,
+   "chars": 139,
+   "first": "C6A089",
+   "last": "C6A090"
+  },
+  {
+   "key": "T6B",
+   "n": 2,
+   "chars": 6,
+   "first": "T6B235",
+   "last": "T6B219"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 20,
+   "first": "C6A090",
+   "last": "C6A090"
+  },
+  {
+   "key": "T6L",
+   "n": 3,
+   "chars": 59,
+   "first": "T6L014",
+   "last": "T6L014"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 5,
+   "first": "C6A103",
+   "last": "C6A103"
+  },
+  {
+   "key": "T6L",
+   "n": 3,
+   "chars": 77,
+   "first": "T6L015",
+   "last": "T6L017"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 16,
+   "first": "C6A104",
+   "last": "C6A104"
+  },
+  {
+   "key": "T6L",
+   "n": 3,
+   "chars": 67,
+   "first": "T6L018",
+   "last": "T6L022"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 13,
+   "first": "C6A105",
+   "last": "C6A105"
+  },
+  {
+   "key": "T6L",
+   "n": 3,
+   "chars": 76,
+   "first": "T6L023",
+   "last": "T6L025"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 21,
+   "first": "C6A106",
+   "last": "C6A106"
+  },
+  {
+   "key": "T6L",
+   "n": 5,
+   "chars": 102,
+   "first": "T6L026",
+   "last": "T6L028"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 7,
+   "first": "C6A107",
+   "last": "C6A107"
+  },
+  {
+   "key": "T6L",
+   "n": 2,
+   "chars": 42,
+   "first": "T6L031",
+   "last": "T6L032"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 4,
+   "first": "C6A108",
+   "last": "C6A108"
+  },
+  {
+   "key": "T6L",
+   "n": 2,
+   "chars": 69,
+   "first": "T6L033",
+   "last": "T6L034"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 7,
+   "first": "C6A109",
+   "last": "C6A109"
+  },
+  {
+   "key": "T6L",
+   "n": 8,
+   "chars": 173,
+   "first": "T6L036",
+   "last": "T6L043"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 7,
+   "first": "C6A110",
+   "last": "C6A110"
+  },
+  {
+   "key": "T6L",
+   "n": 4,
+   "chars": 54,
+   "first": "T6L045",
+   "last": "T6L047"
+  },
+  {
+   "key": "C6A",
+   "n": 15,
+   "chars": 245,
+   "first": "C6A110",
+   "last": "C6A127"
+  },
+  {
+   "key": "T6T",
+   "n": 8,
+   "chars": 96,
+   "first": "T6T040",
+   "last": "T6T040"
+  },
+  {
+   "key": "C6A",
+   "n": 7,
+   "chars": 80,
+   "first": "C6A128",
+   "last": "C6A130"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 16,
+   "first": "T6T041",
+   "last": "T6T042"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 3,
+   "first": "C6A131",
+   "last": "C6A131"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 8,
+   "first": "T6T043",
+   "last": "T6T043"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 35,
+   "first": "C6A132",
+   "last": "C6A132"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 24,
+   "first": "T6T044",
+   "last": "T6T044"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 51,
+   "first": "C6A133",
+   "last": "C6A134"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 19,
+   "first": "T6T045",
+   "last": "T6T045"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 40,
+   "first": "C6A135",
+   "last": "C6A136"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 12,
+   "first": "T6T046",
+   "last": "T6T046"
+  },
+  {
+   "key": "C6A",
+   "n": 11,
+   "chars": 162,
+   "first": "C6A137",
+   "last": "C6A142"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 13,
+   "first": "T6T050",
+   "last": "T6T051"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 26,
+   "first": "C6A143",
+   "last": "C6A144"
+  },
+  {
+   "key": "T6T",
+   "n": 3,
+   "chars": 40,
+   "first": "T6T053",
+   "last": "T6T055"
+  },
+  {
+   "key": "C6A",
+   "n": 4,
+   "chars": 59,
+   "first": "C6A145",
+   "last": "C6A145"
+  },
+  {
+   "key": "T6T",
+   "n": 5,
+   "chars": 102,
+   "first": "T6T056",
+   "last": "T6T056"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 35,
+   "first": "C6A171",
+   "last": "C6A171"
+  },
+  {
+   "key": "T6T",
+   "n": 3,
+   "chars": 88,
+   "first": "T6T086",
+   "last": "T6T088"
+  },
+  {
+   "key": "C6A",
+   "n": 9,
+   "chars": 171,
+   "first": "C6A172",
+   "last": "C6A188"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 14,
+   "first": "T6T108",
+   "last": "T6T108"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 6,
+   "first": "C6A189",
+   "last": "C6A189"
+  },
+  {
+   "key": "T6T",
+   "n": 5,
+   "chars": 120,
+   "first": "T6T109",
+   "last": "T6T113"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 12,
+   "first": "C6A190",
+   "last": "C6A190"
+  },
+  {
+   "key": "T6T",
+   "n": 7,
+   "chars": 101,
+   "first": "T6T114",
+   "last": "T6T115"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 12,
+   "first": "C6A191",
+   "last": "C6A191"
+  },
+  {
+   "key": "T6T",
+   "n": 4,
+   "chars": 68,
+   "first": "T6T116",
+   "last": "T6T116"
+  },
+  {
+   "key": "C6A",
+   "n": 120,
+   "chars": 1815,
+   "first": "C6A192",
+   "last": "C6A267"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 11,
+   "first": "T6T170",
+   "last": "T6T170"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 65,
+   "first": "C6A268",
+   "last": "C6A270"
+  },
+  {
+   "key": "T6T",
+   "n": 4,
+   "chars": 83,
+   "first": "T6T171",
+   "last": "T6T174"
+  },
+  {
+   "key": "C6A",
+   "n": 18,
+   "chars": 243,
+   "first": "C6A271",
+   "last": "C6A279"
+  },
+  {
+   "key": "T6T",
+   "n": 11,
+   "chars": 215,
+   "first": "T6T176",
+   "last": "T6T183"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 18,
+   "first": "C6A281",
+   "last": "C6A281"
+  },
+  {
+   "key": "T6T",
+   "n": 6,
+   "chars": 87,
+   "first": "T6T184",
+   "last": "T6T188"
+  },
+  {
+   "key": "C6A",
+   "n": 4,
+   "chars": 69,
+   "first": "C6A282",
+   "last": "C6A285"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 36,
+   "first": "T6T189",
+   "last": "T6T190"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 9,
+   "first": "C6A288",
+   "last": "C6A288"
+  },
+  {
+   "key": "T6T",
+   "n": 6,
+   "chars": 69,
+   "first": "T6T201",
+   "last": "T6T203"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 29,
+   "first": "C6A291",
+   "last": "C6A292"
+  },
+  {
+   "key": "T6T",
+   "n": 11,
+   "chars": 164,
+   "first": "T6T204",
+   "last": "T6T224"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 23,
+   "first": "C6A293",
+   "last": "C6A294"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 54,
+   "first": "T6T226",
+   "last": "T6T227"
+  },
+  {
+   "key": "C6A",
+   "n": 5,
+   "chars": 65,
+   "first": "C6A295",
+   "last": "C6A295"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 36,
+   "first": "T6T228",
+   "last": "T6T228"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 12,
+   "first": "C6A296",
+   "last": "C6A296"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 13,
+   "first": "T6T229",
+   "last": "T6T229"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 18,
+   "first": "C6A297",
+   "last": "C6A297"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 62,
+   "first": "T6T230",
+   "last": "T6T231"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 9,
+   "first": "C6A298",
+   "last": "C6A298"
+  },
+  {
+   "key": "T6T",
+   "n": 3,
+   "chars": 75,
+   "first": "T6T232",
+   "last": "T6T234"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 15,
+   "first": "C6A299",
+   "last": "C6A299"
+  },
+  {
+   "key": "T6T",
+   "n": 3,
+   "chars": 87,
+   "first": "T6T235",
+   "last": "T6T237"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 14,
+   "first": "C6A300",
+   "last": "C6A300"
+  },
+  {
+   "key": "T6T",
+   "n": 3,
+   "chars": 59,
+   "first": "T6T238",
+   "last": "T6T239"
+  },
+  {
+   "key": "C6A",
+   "n": 42,
+   "chars": 598,
+   "first": "C6A301",
+   "last": "C6A318"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 30,
+   "first": "T6T243",
+   "last": "T6T243"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 10,
+   "first": "C6A319",
+   "last": "C6A319"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 21,
+   "first": "T6T244",
+   "last": "T6T244"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 38,
+   "first": "C6A320",
+   "last": "C6A321"
+  },
+  {
+   "key": "T6T",
+   "n": 3,
+   "chars": 73,
+   "first": "T6T245",
+   "last": "T6T247"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 8,
+   "first": "C6A322",
+   "last": "C6A322"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 14,
+   "first": "T6T248",
+   "last": "T6T248"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 5,
+   "first": "C6A323",
+   "last": "C6A323"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 14,
+   "first": "T6T249",
+   "last": "T6T249"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 13,
+   "first": "C6A324",
+   "last": "C6A324"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 24,
+   "first": "T6T250",
+   "last": "T6T251"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 9,
+   "first": "C6A325",
+   "last": "C6A325"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 11,
+   "first": "T6T252",
+   "last": "T6T252"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 9,
+   "first": "C6A326",
+   "last": "C6A326"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 13,
+   "first": "T6T253",
+   "last": "T6T253"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 24,
+   "first": "C6A327",
+   "last": "C6A327"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 26,
+   "first": "T6T254",
+   "last": "T6T254"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 20,
+   "first": "C6A328",
+   "last": "C6A328"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 7,
+   "first": "T6T255",
+   "last": "T6T255"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 12,
+   "first": "C6A329",
+   "last": "C6A329"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 44,
+   "first": "T6T256",
+   "last": "T6T256"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 16,
+   "first": "C6A330",
+   "last": "C6A330"
+  },
+  {
+   "key": "T6T",
+   "n": 7,
+   "chars": 133,
+   "first": "T6T257",
+   "last": "T6T257"
+  },
+  {
+   "key": "C6A",
+   "n": 7,
+   "chars": 86,
+   "first": "C6A331",
+   "last": "C6A334"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 20,
+   "first": "T6T260",
+   "last": "T6T261"
+  },
+  {
+   "key": "C6A",
+   "n": 5,
+   "chars": 115,
+   "first": "C6A335",
+   "last": "C6A336"
+  },
+  {
+   "key": "T6T",
+   "n": 4,
+   "chars": 125,
+   "first": "T6T262",
+   "last": "T6T265"
+  },
+  {
+   "key": "C6A",
+   "n": 10,
+   "chars": 410,
+   "first": "C6A337",
+   "last": "C6A338"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 28,
+   "first": "T6T267",
+   "last": "T6T267"
+  },
+  {
+   "key": "C6A",
+   "n": 4,
+   "chars": 61,
+   "first": "C6A339",
+   "last": "C6A341"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 27,
+   "first": "T6T268",
+   "last": "T6T269"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 25,
+   "first": "C6A342",
+   "last": "C6A343"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 28,
+   "first": "T6T270",
+   "last": "T6T270"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 48,
+   "first": "C6A344",
+   "last": "C6A346"
+  },
+  {
+   "key": "T6T",
+   "n": 3,
+   "chars": 36,
+   "first": "T6T271",
+   "last": "T6T272"
+  },
+  {
+   "key": "C6A",
+   "n": 6,
+   "chars": 104,
+   "first": "C6A347",
+   "last": "C6A351"
+  },
+  {
+   "key": "T6T",
+   "n": 3,
+   "chars": 31,
+   "first": "T6T273",
+   "last": "T6T274"
+  },
+  {
+   "key": "C6A",
+   "n": 5,
+   "chars": 66,
+   "first": "C6A352",
+   "last": "C6A356"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 6,
+   "first": "T6T275",
+   "last": "T6T275"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 19,
+   "first": "C6A357",
+   "last": "C6A358"
+  },
+  {
+   "key": "T6T",
+   "n": 13,
+   "chars": 158,
+   "first": "T6T276",
+   "last": "T6T279"
+  },
+  {
+   "key": "C6A",
+   "n": 40,
+   "chars": 598,
+   "first": "C6A360",
+   "last": "C6A375"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 24,
+   "first": "T6T280",
+   "last": "T6T280"
+  },
+  {
+   "key": "C6A",
+   "n": 37,
+   "chars": 448,
+   "first": "C6A376",
+   "last": "C6A401"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 7,
+   "first": "T6T295",
+   "last": "T6T295"
+  },
+  {
+   "key": "C6A",
+   "n": 6,
+   "chars": 77,
+   "first": "C6A402",
+   "last": "C6A403"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 6,
+   "first": "T6T296",
+   "last": "T6T296"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 17,
+   "first": "C6A404",
+   "last": "C6A404"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 5,
+   "first": "T6T297",
+   "last": "T6T297"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 15,
+   "first": "C6A405",
+   "last": "C6A405"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 7,
+   "first": "T6T298",
+   "last": "T6T298"
+  },
+  {
+   "key": "C6A",
+   "n": 5,
+   "chars": 84,
+   "first": "C6A406",
+   "last": "C6A403"
+  },
+  {
+   "key": "T6T",
+   "n": 5,
+   "chars": 57,
+   "first": "T6T300",
+   "last": "T6T300"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 25,
+   "first": "C6A408",
+   "last": "C6A409"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 11,
+   "first": "T6T301",
+   "last": "T6T301"
+  },
+  {
+   "key": "C6A",
+   "n": 24,
+   "chars": 449,
+   "first": "C6A410",
+   "last": "C6A429"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 9,
+   "first": "T6T313",
+   "last": "T6T313"
+  },
+  {
+   "key": "C6A",
+   "n": 3,
+   "chars": 74,
+   "first": "C6A430",
+   "last": "C6A433"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 24,
+   "first": "T6T314",
+   "last": "T6T314"
+  },
+  {
+   "key": "C6A",
+   "n": 2,
+   "chars": 28,
+   "first": "C6A434",
+   "last": "C6A435"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 7,
+   "first": "T6T315",
+   "last": "T6T315"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 21,
+   "first": "C6A436",
+   "last": "C6A436"
+  },
+  {
+   "key": "T6T",
+   "n": 2,
+   "chars": 22,
+   "first": "T6T316",
+   "last": "T6T317"
+  },
+  {
+   "key": "C6A",
+   "n": 1,
+   "chars": 54,
+   "first": "C6A437",
+   "last": "C6A437"
+  },
+  {
+   "key": "T6T",
+   "n": 1,
+   "chars": 5,
+   "first": "T6T318",
+   "last": "T6T318"
+  },
+  {
+   "key": "C6A",
+   "n": 6,
+   "chars": 61,
+   "first": "C6A438",
+   "last": "C6A441"
+  },
+  {
+   "key": "T6T",
+   "n": 30,
+   "chars": 441,
+   "first": "T6T319",
+   "last": "T6T319"
+  },
+  {
+   "key": "S6A",
+   "n": 115,
+   "chars": 1857,
+   "first": "S6A089",
+   "last": "S6A101"
+  },
+  {
+   "key": "T7T",
+   "n": 3,
+   "chars": 26,
+   "first": "T7T082",
+   "last": "T7T084"
+  },
+  {
+   "key": "C7A",
+   "n": 4,
+   "chars": 51,
+   "first": "C7A072",
+   "last": "C7A072"
+  },
+  {
+   "key": "T7T",
+   "n": 5,
+   "chars": 79,
+   "first": "T7T085",
+   "last": "T7T087"
+  },
+  {
+   "key": "C7A",
+   "n": 1,
+   "chars": 9,
+   "first": "C7A073",
+   "last": "C7A073"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 11,
+   "first": "T7T088",
+   "last": "T7T088"
+  },
+  {
+   "key": "C7A",
+   "n": 5,
+   "chars": 64,
+   "first": "C7A074",
+   "last": "C7A075"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 6,
+   "first": "T7T089",
+   "last": "T7T089"
+  },
+  {
+   "key": "C7A",
+   "n": 8,
+   "chars": 160,
+   "first": "C7A076",
+   "last": "C7A076"
+  },
+  {
+   "key": "S3A",
+   "n": 16,
+   "chars": 357,
+   "first": "S3A040",
+   "last": "S3A043"
+  },
+  {
+   "key": "C7A",
+   "n": 4,
+   "chars": 85,
+   "first": "C7A077",
+   "last": "C7A078"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 13,
+   "first": "T7T091",
+   "last": "T7T091"
+  },
+  {
+   "key": "C7A",
+   "n": 4,
+   "chars": 51,
+   "first": "C7A079",
+   "last": "C7A082"
+  },
+  {
+   "key": "T7T",
+   "n": 4,
+   "chars": 52,
+   "first": "T7T092",
+   "last": "T7T094"
+  },
+  {
+   "key": "C7A",
+   "n": 2,
+   "chars": 44,
+   "first": "C7A083",
+   "last": "C7A084"
+  },
+  {
+   "key": "T7T",
+   "n": 3,
+   "chars": 45,
+   "first": "T7T095",
+   "last": "T7T096"
+  },
+  {
+   "key": "C7A",
+   "n": 6,
+   "chars": 412,
+   "first": "C7A085",
+   "last": "C7A088"
+  },
+  {
+   "key": "T7T",
+   "n": 4,
+   "chars": 77,
+   "first": "T7T098",
+   "last": "T7T100"
+  },
+  {
+   "key": "C7A",
+   "n": 10,
+   "chars": 335,
+   "first": "C7A093",
+   "last": "C7A093"
+  },
+  {
+   "key": "T7T",
+   "n": 3,
+   "chars": 45,
+   "first": "T7T106",
+   "last": "T7T106"
+  },
+  {
+   "key": "C7A",
+   "n": 4,
+   "chars": 62,
+   "first": "C7A094",
+   "last": "C7A096"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 6,
+   "first": "T7T107",
+   "last": "T7T107"
+  },
+  {
+   "key": "C7A",
+   "n": 3,
+   "chars": 39,
+   "first": "C7A097",
+   "last": "C7A098"
+  },
+  {
+   "key": "T7T",
+   "n": 2,
+   "chars": 21,
+   "first": "T7T108",
+   "last": "T7T109"
+  },
+  {
+   "key": "C7A",
+   "n": 6,
+   "chars": 41,
+   "first": "C7A099",
+   "last": "C7A100"
+  },
+  {
+   "key": "T7T",
+   "n": 2,
+   "chars": 22,
+   "first": "T7T110",
+   "last": "T7T110"
+  },
+  {
+   "key": "C7A",
+   "n": 3,
+   "chars": 30,
+   "first": "C7A101",
+   "last": "C7A101"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 15,
+   "first": "T7T111",
+   "last": "T7T111"
+  },
+  {
+   "key": "C7A",
+   "n": 3,
+   "chars": 34,
+   "first": "C7A102",
+   "last": "C7A103"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 11,
+   "first": "T7T112",
+   "last": "T7T112"
+  },
+  {
+   "key": "C7A",
+   "n": 1,
+   "chars": 17,
+   "first": "C7A104",
+   "last": "C7A104"
+  },
+  {
+   "key": "T7T",
+   "n": 3,
+   "chars": 31,
+   "first": "T7T113",
+   "last": "T7T115"
+  },
+  {
+   "key": "C7A",
+   "n": 12,
+   "chars": 172,
+   "first": "C7A105",
+   "last": "C7A109"
+  },
+  {
+   "key": "T7T",
+   "n": 2,
+   "chars": 16,
+   "first": "T7T116",
+   "last": "T7T116"
+  },
+  {
+   "key": "C7A",
+   "n": 15,
+   "chars": 214,
+   "first": "C7A110",
+   "last": "C7A115"
+  },
+  {
+   "key": "T7T",
+   "n": 5,
+   "chars": 92,
+   "first": "T7T117",
+   "last": "T7T121"
+  },
+  {
+   "key": "C7A",
+   "n": 1,
+   "chars": 7,
+   "first": "C7A116",
+   "last": "C7A116"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 10,
+   "first": "T7T122",
+   "last": "T7T122"
+  },
+  {
+   "key": "C7A",
+   "n": 1,
+   "chars": 7,
+   "first": "C7A117",
+   "last": "C7A117"
+  },
+  {
+   "key": "T7T",
+   "n": 2,
+   "chars": 35,
+   "first": "T7T123",
+   "last": "T7T124"
+  },
+  {
+   "key": "C7A",
+   "n": 4,
+   "chars": 106,
+   "first": "C7A118",
+   "last": "C7A121"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 14,
+   "first": "T7T125",
+   "last": "T7T125"
+  },
+  {
+   "key": "C7A",
+   "n": 2,
+   "chars": 48,
+   "first": "C7A122",
+   "last": "C7A123"
+  },
+  {
+   "key": "T7T",
+   "n": 2,
+   "chars": 19,
+   "first": "T7T126",
+   "last": "T7T126"
+  },
+  {
+   "key": "C7A",
+   "n": 5,
+   "chars": 51,
+   "first": "C7A124",
+   "last": "C7A125"
+  },
+  {
+   "key": "T7T",
+   "n": 10,
+   "chars": 114,
+   "first": "T7T127",
+   "last": "T7T133"
+  },
+  {
+   "key": "C7A",
+   "n": 2,
+   "chars": 24,
+   "first": "C7A126",
+   "last": "C7A127"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 18,
+   "first": "T7T134",
+   "last": "T7T134"
+  },
+  {
+   "key": "C7A",
+   "n": 1,
+   "chars": 12,
+   "first": "C7A128",
+   "last": "C7A128"
+  },
+  {
+   "key": "T7T",
+   "n": 3,
+   "chars": 27,
+   "first": "T7T135",
+   "last": "T7T136"
+  },
+  {
+   "key": "C7A",
+   "n": 5,
+   "chars": 60,
+   "first": "C7A129",
+   "last": "C7A131"
+  },
+  {
+   "key": "T7T",
+   "n": 7,
+   "chars": 74,
+   "first": "T7T137",
+   "last": "T7T138"
+  },
+  {
+   "key": "C7A",
+   "n": 5,
+   "chars": 44,
+   "first": "C7A132",
+   "last": "C7A135"
+  },
+  {
+   "key": "T7T",
+   "n": 10,
+   "chars": 148,
+   "first": "T7T139",
+   "last": "T7T141"
+  },
+  {
+   "key": "C7A",
+   "n": 2,
+   "chars": 28,
+   "first": "C7A136",
+   "last": "C7A137"
+  },
+  {
+   "key": "T7T",
+   "n": 4,
+   "chars": 70,
+   "first": "T7T142",
+   "last": "T7T143"
+  },
+  {
+   "key": "C7A",
+   "n": 4,
+   "chars": 66,
+   "first": "C7A138",
+   "last": "C7A141"
+  },
+  {
+   "key": "T7T",
+   "n": 4,
+   "chars": 63,
+   "first": "T7T144",
+   "last": "T7T146"
+  },
+  {
+   "key": "C7A",
+   "n": 4,
+   "chars": 63,
+   "first": "C7A142",
+   "last": "C7A143"
+  },
+  {
+   "key": "T7T",
+   "n": 5,
+   "chars": 46,
+   "first": "T7T147",
+   "last": "T7T150"
+  },
+  {
+   "key": "C7A",
+   "n": 5,
+   "chars": 65,
+   "first": "C7A146",
+   "last": "C7A148"
+  },
+  {
+   "key": "T7T",
+   "n": 3,
+   "chars": 37,
+   "first": "T7T151",
+   "last": "T7T153"
+  },
+  {
+   "key": "C7A",
+   "n": 3,
+   "chars": 39,
+   "first": "C7A149",
+   "last": "C7A150"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 5,
+   "first": "T7T154",
+   "last": "T7T154"
+  },
+  {
+   "key": "C7A",
+   "n": 1,
+   "chars": 19,
+   "first": "C7A151",
+   "last": "C7A151"
+  },
+  {
+   "key": "T7T",
+   "n": 1,
+   "chars": 5,
+   "first": "T7T154",
+   "last": "T7T154"
+  },
+  {
+   "key": "C7A",
+   "n": 13,
+   "chars": 151,
+   "first": "C7A152",
+   "last": "C7A156"
+  },
+  {
+   "key": "T7T",
+   "n": 18,
+   "chars": 192,
+   "first": "T7T156",
+   "last": "T7T156"
+  },
+  {
+   "key": "C7A",
+   "n": 1,
+   "chars": 2,
+   "first": "C7A138",
+   "last": "C7A138"
+  },
+  {
+   "key": "T7T",
+   "n": 63,
+   "chars": 1008,
+   "first": "T7T156",
+   "last": "T7T156"
+  },
+  {
+   "key": "C7A",
+   "n": 281,
+   "chars": 4979,
+   "first": "C7A000",
+   "last": "C7A180"
+  },
+  {
+   "key": "C6A",
+   "n": 13,
+   "chars": 254,
+   "first": "C6A411",
+   "last": "C6A420"
+  },
+  {
+   "key": "C7A",
+   "n": 252,
+   "chars": 4030,
+   "first": "C7A187",
+   "last": "C7A300"
+  },
+  {
+   "key": "T6B",
+   "n": 2,
+   "chars": 58,
+   "first": "T6B219",
+   "last": "T6B220"
+  },
+  {
+   "key": "C7A",
+   "n": 1163,
+   "chars": 19799,
+   "first": "C7A301",
+   "last": "C7A156"
+  },
+  {
+   "key": "C6A",
+   "n": 407,
+   "chars": 9353,
+   "first": "C6A086",
+   "last": "C6A087"
+  },
+  {
+   "key": "T1C",
+   "n": 449,
+   "chars": 7070,
+   "first": "T1C000",
+   "last": "T1C131"
+  },
+  {
+   "key": "C1S",
+   "n": 24,
+   "chars": 273,
+   "first": "C1S296",
+   "last": "C1S301"
+  },
+  {
+   "key": "T1C",
+   "n": 1528,
+   "chars": 25615,
+   "first": "T1C137",
+   "last": "T1C342"
+  }
+ ],
+ "parts": [
+  {
+   "side": "S",
+   "n": 60,
+   "chars": 804,
+   "lo": 0,
+   "hi": 60,
+   "absorbed": 0
+  },
+  {
+   "side": "T",
+   "n": 10859,
+   "chars": 155068,
+   "lo": 60,
+   "hi": 10919,
+   "absorbed": 1
+  },
+  {
+   "side": "T",
+   "n": 4307,
+   "chars": 62876,
+   "lo": 10919,
+   "hi": 15226,
+   "absorbed": 4
+  },
+  {
+   "side": "C",
+   "n": 5629,
+   "chars": 100598,
+   "lo": 15226,
+   "hi": 20855,
+   "absorbed": 7
+  },
+  {
+   "side": "C",
+   "n": 2164,
+   "chars": 39206,
+   "lo": 20855,
+   "hi": 23019,
+   "absorbed": 0
+  },
+  {
+   "side": "T",
+   "n": 2001,
+   "chars": 32958,
+   "lo": 23019,
+   "hi": 25020,
+   "absorbed": 0
+  }
+ ],
+ "doubt": [
+  "六个 part 名来自抽取器 ORDER，不是叙事章：实测为 script.dat 内一段连续字节区间切成 6 段",
+  "标签块 L/T（T6L/T6T/T7L/T7T）语义未定：内容上 T6T 段出现空（Sora）的对话，疑似一种分支；未确认",
+  "书中缺少 script.dat 前半（少年視点 S1/S2、優編 Y4-Y7 大部、武視点 T1 大部），因为平铺本只读到归档尾部",
+  "平铺本漏掉每个文本记录里被 strip_opcodes 截断的尾部（原文仍在 payload，未进书），本树不补"
+ ]
+}

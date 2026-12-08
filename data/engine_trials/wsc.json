@@ -1,0 +1,30 @@
+{
+  "slug": "wsc",
+  "engine": "AdvHD/WillPluss (WSC 'Rio.arc' bytecode, ROTR2-protected) + Kogado Hypatia (HyPack + Cocotte)",
+  "titles": [
+    {
+      "root": "044-IO",
+      "status": "ok",
+      "source": "Rio.arc!287 条 WSC 脚本（AA00..EAxx/TITLE/START/…）",
+      "codec": "gbk",
+      "records": 34592,
+      "chars": 644038,
+      "chinese": true,
+      "notes": "上一轮误判为 CatSystem2 KIF；实为 AdvHD/WillPluss 的 WSC 归档。目录名逐字核对为 044-IO（F:\\Galgame\\_extract\\044-IO）。2020 民间汉化（io_r2_chs.exe + patchchs.dll + Regfile.chs，Rio.arc 本身 2020-05-04 被改写），正文为 GBK 简体中文，熟肉。",
+      "obstacle": ""
+    },
+    {
+      "root": "093-Symphonic Rain",
+      "status": "ok",
+      "source": "Script_Cn.pak!*.kgo（186 个脚本，Cocotte type-2 压缩）",
+      "codec": "utf-8",
+      "records": 34029,
+      "chars": 493484,
+      "chinese": true,
+      "notes": "HyPack 归档 + Cocotte（BWT+MTF+RangeCoder）解压；.kgo 内显示字符串池为 UTF-8。2019 Steam 版自带官方简体中文本地化，熟肉。",
+      "obstacle": ""
+    }
+  ],
+  "format_notes": "044-I/O：Rio.arc 头 = u32 ver(1) + 'WSC\\0' + u32 count(287) + u32 index_off(16)；条目 17 字节 = name[9](NUL 补) + u32 size + u32 offset。index_off+287*17 = 4895 = 首个数据偏移，max(offset+size) = 3461636 = 文件大小（双重自洽）。载荷逐字节 ROTR2（等价 GARbro ArcWILL.DecodeScript 的 RotByteR(x,2)）：未旋转前是无意义的 0c 04/00 01 00 串；ROTR2 后立刻出现明文层名 ADX10 / BGE01NA1 / SE_M010L，这就是旋转方向正确的字节级证据。解保护后为 WS2 式字节码+字符串流：'\\x0f\\x0f<名字>\\0' 设说话人、'\\x0f<正文>\\0' 旁白、'“<台词>”%K%P\\0' 台词；正文 GBK。判定垃圾串的可靠判据是「该 NUL 串是否以 %K%P 结尾」，可省掉整套 opcode VM。\n093-Symphonic Rain：Game/Script*.pak = HyPack，头 16 字节 'HyPack' + u16 ver(0x300) + u32 index_rel + i32 count，条目 48 字节 = name[0x15] + ext[3] + u32 off + u32 unpacked + u32 packed + u8 comp + u8 hascrc + u16 crc + i64 filetime；目录在 0x10+index_rel，尾部 2 字节 CRC（0x11F180+2 = 0x11F182 = 文件长度）。comp=2 是 Cocotte：每块 u16 src_size/u16 dst_size，RangeCoder(QSModel 257 符号, lg_totf=12, rescale=2000) → MTF → 逆 BWT。.kgo = 'SR10' 容器：+0x34/+0x38/+0x3C 是字符串池 offset/size/count，池内是 u16 块长+UTF-8+NUL 填充的链（180/180 脚本链尾精确落在 offset+size）。\n038/其它 AdvHD 作品可直接复用 engine_hy_pack.py（HyPack）与 extract_io.py（ROTR2+字符串流）。",
+  "blocked": ""
+}

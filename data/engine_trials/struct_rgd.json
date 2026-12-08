@@ -1,0 +1,173 @@
+{
+ "kind": "structure-report",
+ "title": "051-Rose Guns Days",
+ "root": "051-Rose Guns Days-story",
+ "source_record": "051-Rose Guns Days",
+ "engine": "nscripter",
+ "script": "F:\\Galgame\\_extract\\051-Rose Guns Days\\Rose Guns Days\\nscript.dat",
+ "builder": "tools/build_rgd_story.py",
+ "probe": "tools/build_rgd_probe.py",
+ "verdict": "linear (season -> chapter), not a tree",
+ "why_not_tree": "剧本只有 10 条 select，全部是引擎菜单（小游戏开关/跨季存档继承/剧本跳转），没有一条改变剧情走向，因此无路线可切分，也无共用段需要按原样重复。",
+ "structure_model": {
+  "part": "Season（第1-4部）+ 序 + 附录",
+  "section": "章（脚本 *rgd*_opning / *rgds*_opning 边界，共 27 个）",
+  "chapter_rule": "一章 = 本章开场标签到下一章开场标签之间的全部记录（含插在其中的 map_N / mapmodeN_end 战斗任务段）"
+ },
+ "replay_verify": {
+  "records": 40990,
+  "raw_parsed": 41492,
+  "pagebreak_dropped": 502,
+  "identical_to_shipped": true,
+  "method": "重放 engine_nscripter.parse_script 并附加 label，逐条比较 (kind,speaker,text)"
+ },
+ "conservation": {
+  "records": 40990,
+  "chars": 1188066,
+  "delta_chars": 0,
+  "multiset_identical": true,
+  "note": "只新增 6 个 part + 29 个 section 标记；正文一字未删、未改、未跨章搬移"
+ },
+ "stats": {
+  "records": 40990,
+  "chars": 1188066,
+  "speech": 26608,
+  "narration": 0,
+  "choice": 10,
+  "speakers": 133,
+  "kana_ratio": 0.589,
+  "han_ratio": 0.222,
+  "latin_ratio": 0.004,
+  "tag": "生肉"
+ },
+ "seasons": {
+  "第0部　序　（操作说明／チュートリアル）": {
+   "sections": [
+    "※ 原文为游戏内操作说明，非剧情"
+   ],
+   "records": 127,
+   "chars": 3993
+  },
+  "第1部　Season 1": {
+   "sections": [
+    "第1章　（脚本 *rgd1_opning）",
+    "第2章　（脚本 *rgd2_opning）",
+    "第3章　（脚本 *rgd3_opning）",
+    "第4章　（脚本 *rgd4_opning）",
+    "第5章　（脚本 *rgd5_opning）",
+    "第6章　（脚本 *rgd6_opning）",
+    "第7章　（脚本 *rgd7_opning）"
+   ],
+   "records": 13829,
+   "chars": 385123
+  },
+  "第2部　Season 2": {
+   "sections": [
+    "第1章　（脚本 *rgds2_1_opning）",
+    "第2章　（脚本 *rgds2_2_opning）",
+    "第3章　（脚本 *rgds2_3_opning）",
+    "第4章　（脚本 *rgds2_4_opning）",
+    "第5章　（脚本 *rgds2_5_opning）",
+    "第6章　（脚本 *rgds2_6_opning）",
+    "第7章　（脚本 *rgds2_7_opning）"
+   ],
+   "records": 11688,
+   "chars": 351656
+  },
+  "第3部　Season 3": {
+   "sections": [
+    "第1章　（脚本 *rgds3_1_opning）",
+    "第2章　（脚本 *rgds3_2_opning）",
+    "第2章（续）　（脚本 *rgds3_2_1_opning）",
+    "第3章　（脚本 *rgds3_3_opning）",
+    "第4章　（脚本 *rgds3_4_opning）",
+    "第4章（续）　（脚本 *rgds3_4_2_opning）",
+    "第5章　（脚本 *rgds3_5_opning）"
+   ],
+   "records": 8543,
+   "chars": 263112
+  },
+  "第4部　Season 4": {
+   "sections": [
+    "第1章　（脚本 *rgds4_1_opning）",
+    "第1章（续）　（脚本 *rgds4_1_2_opning）",
+    "第2章　（脚本 *rgds4_2_opning）",
+    "第3章　（脚本 *rgds4_3_opning）",
+    "第4章　（脚本 *rgds4_4_opning）",
+    "第5章　（脚本 *rgds4_5_opning）"
+   ],
+   "records": 6780,
+   "chars": 183773
+  },
+  "附录　系统残留文本": {
+   "sections": [
+    "※ 引擎菜单／变量残留，保留原文，不从正文删除"
+   ],
+   "records": 23,
+   "chars": 409
+  }
+ },
+ "labels": {
+  "total_labels": 926,
+  "chapter_openings": 27,
+  "story_blocks": [
+   "*_opning",
+   "map_*",
+   "mapmode*_end"
+  ],
+  "appendix_blocks": [
+   "eye1",
+   "eye2",
+   "eye11",
+   "eye12",
+   "r_exit3_ep5",
+   "tutorial_sentaku_lp",
+   "r_exit2_saveandload",
+   "ld_data",
+   "battle_game_yesNo",
+   "hikitugi_yes_or_no",
+   "hikitugi_yes_or_no_s2",
+   "hikitugi_yes_or_no_s3",
+   "scenario_jump_q",
+   "introduction_flg",
+   "jump_start"
+  ]
+ },
+ "ci": {
+  "cmd": "python ci_text.py 051",
+  "story_book": {
+   "records": 41025,
+   "chars": 1188824,
+   "fatal": 0
+  },
+  "original": {
+   "records": 40990,
+   "chars": 1188066,
+   "fatal": 0
+  },
+  "result": "2/2 无硬错误"
+ },
+ "doubts": [
+  "章标题在脚本里是图片，文本无章名 → 节标题只写「第N章（脚本 *rgdN_opning）」，未编造人名。",
+  "*mapmode2_s2_end（1850 段/53617 字，含 Season 2 角色 樹里）物理位置在 *rgds2_1_opning 之前，按标签边界被归入 S1 第7章；若它实属 S2 第1章的战斗后段，则 S1-7 应减 53617 字、S2-1 应加同一批——无证据可判定（mapmode 段由 gosub 调用，非线形流）。",
+  "说话人粘滞：解析器把上一个说话人粘到其后旁白（旁白被标成角色名）。平铺原书既有，本次不允许改 speaker，故未修。",
+  "*scenario_jump_data2 引用 *rgd11_opning，但全脚本只有 rgd1..rgd7，无 rgd11：死引用，未为其造章（也无对应正文）。",
+  "tools/emit.py normalise() 第 82 行 `if not text: continue` 在 pagebreak 分支之前 → 空文本 pagebreak 被丢弃，本版 JSON 无 pagebreak（与原书一致）。",
+  "tools/make_epub.py group() 第 65 行白名单不含 section → EPUB 里看不到章名（只有 part 分隔页）。需改共享文件才能让章进目录，本次未动。",
+  "序（*tutorial，127 段/3993 字）是游戏操作说明，非剧情，已单列。",
+  "附录 23 段/409 字为引擎残留（$tmp、eye1、菜单选项等），保留不删但移到书末。"
+ ],
+ "commands": [
+  "python build_rgd_probe.py --verify",
+  "python build_rgd_story.py",
+  "python ci_text.py 051"
+ ],
+ "written": [
+  "data/nitro_records/051-Rose Guns Days-story.json",
+  "tools/build_rgd_story.py",
+  "tools/build_rgd_probe.py",
+  "tools/build_rgd_probe_chapters.py",
+  "data/剧情结构_RoseGunsDays.md",
+  "data/engine_trials/struct_rgd.json"
+ ]
+}

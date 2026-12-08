@@ -1,0 +1,30 @@
+{
+  "slug": "gsi",
+  "engine": "GSIWin / Silky's Plus（.arc + LZSS + MES/StringMap）；ruf（RIO/ANM .arc + WSC 脚本，未解）",
+  "titles": [
+    {
+      "root": "038-Adabana Odd Tales",
+      "status": "ok",
+      "source": "data.arc 内 39 个 StringMap（UTF-16LE），官方简体中文",
+      "codec": "utf-16le",
+      "records": 6914,
+      "chars": 164859,
+      "chinese": true,
+      "notes": "熟肉，官方简体中文。引擎 GSIWin（Silky's Plus 系）。上一轮卡在「GSIWin 索引 1200 条 × 23B + payload 高熵」，本轮全部打通：容器头 u32 是**索引字节数**不是条目数，记录是 u8 namelen + name + **大端** u32 size + u32 decsize + u32 offset，offset 绝对且记录连续（末条正好收在 EOF，这个自检才证明字段顺序）；每条 payload 是 Okumura LZSS（N=4096/F=18，8 个 flag 一组，12 位距离 + 4 位长度 +3），解压长度 == decsize（52/52 全对得上）。script.arc 的 52 个 .MES 确实没有正文：opcode 走查正好落到 EOF（说明 opcode 表是对的），但 0x0A(Msg) 出现 0 次，只有 0x33(PushString) 的 844 条资源路径（bg10_01.akb / se_1036_loop.wav / /Config/SceneSkip）。正文在 data.arc：StringMap = u32 count + count×(u32 key,u32 offset) + UTF-16LE 串池。**同一场景存了简中/繁中/英/日四份**（索引相邻，只有语言标记字节不同），所以本作自带官方简中。取 name 以 `F$` 开头的 39 个简中场景（`C7D…` 是 42 条人物/用语名表，`FMHJ…`/`GNIK…` 是 UI 帮助串，均排除），索引序=阅读序（序幕夜行列车 → 森林/旧仓库 → 第一巻开花爷爷 → 第二巻龙宫 → 第三巻瓜子姬 → 第四巻桃太郎/终章）。说话人：StringMap 不存逐行说话人（名表单独一张），引号台词按 speech 输出但 speaker 留空，不猜。行内 `\\n`/`\\i` 转义已清除。",
+      "obstacle": ""
+    },
+    {
+      "root": "106-Yume Miru Kusuri",
+      "status": "failed",
+      "source": "rio.arc（'WSC' 容器，164 个编译脚本）+ yumemiru.exe / Chip.arc / *.dat / save00",
+      "codec": "",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "本轮定位到脚本容器：**rio.arc 就是脚本包**（tag 'WSC\\0'，164 条），条目名是场景脚本与系统脚本：A002_01..15 / M004_01A..13 / N003_01A..15C / T001_01..13 + BGMARST,BGMMODE,BGM_INIT,BGM_NUM,BGM_ON,BGM_PLAY,BRAND,CAUTION,CGDISP,CGGRAY,CGMODE,CG_WAIT,EVCHAR,EVCHK,EVEXEC,EVGRAY,EVMODE,EVPLAY,EVREST,EVRET,EXTRA,MAINMENU,NOTICE,RELEASE,RESTBGM,START,TITLE。记录格式 = name[9]（NUL 补齐）+ u32 size + u32 offset，均小端，索引表 16+164×17=2804，offset 连续且末条收在 EOF。A002 系列 15 条正好对应 A 线 15 场。exe 的字符串表还引用 `.wsc`、`title.wsc` 与 `effect.arc`，而这批文件在安装包里根本不存在（7z 列表 14 个文件已核对），说明 .wsc 由 rio.arc 供给、且 effect.arc 缺失。",
+      "obstacle": "文本被变换，未解。字节级证据：(1) 字符串记录形如 `05 <idx> 00 00` + 数据 + `00`，idx 以 4 递增（T001_13: `05 00 00 00`+`86 2d`×6+00、`05 04 00 00`+`86 2d`×4+00、`05 08 00 00`+`86 2d`×2+00，同一字符的 6/4/2 连写，形态就是「…………」）。(2) 数据字节不是 cp932/GBK/UTF-16：cp932 双字节序列密度低于随机期望（rio.arc 的 。=0/、=0/「=0/」=0；UTF-16 平假名命中 229 次，而 1.66 MB 随机数据期望 2178 次，只有 1/10，证明 0x40-0xF6 区间被系统性欠用）。(3) 不是单字节替换/常量变换：XOR k(0..255)、ADD k(0..255)、rotl/rotr 1..7、bit-reverse、nibble-swap 共 530 种逆变换逐条打分（cp932 严格解码 + 假名/汉字占比），最高分只有 0.55 且解出来全是半角片假名 + 生僻汉字（`ｧT猟ｧ…`），无一条成句。(4) 信息量线索：字符串里每个「首字节」几乎都 ≡2 (mod 4)（0x86/0x92/0x9a/0x9e/0xa2/0xae/0xb2/0xba/0xc2/0xe2/0xea/0xee/0xf2/0xf6/0xfe），而 cp932 首字节集合 0x81-0x9F∪0xE0-0xEF 有 63 个值，双射替换不可能把 63 个值压到 64 个「≡2 mod 4」的槽里，故只能是**位打包/带标记位的 6-bit 编码**（低 2 位当类别标签），不是替换密码。下一步建议：反汇编 yumemiru.exe 里读 `05` 记录的那段（或找 exe 内的字形/字符表），把 6-bit→字形 的映射取出来；Chip.arc 是 CG/立绘（ver 5 'ANM'，头后 MOS/MSK/TBL/WIP 四张块表，再跟 CG_P1A/CG_P2A… 数据块，全包 3612 个 'BM' 头），*.dat 是 MPEG-PS，save00 是 516,000 B 定长存档且全程零日文，均与正文无关。"
+    }
+  ],
+  "format_notes": "1) GSIWin/Silky's Plus `.arc`（038 全部 7 个包、090 的 Script.arc 通用）：+0 u32 **索引字节数**（不是条目数！038 script.arc=1200 却只有 52 条、090=3853/125 条）；记录 = u8 namelen + char name[namelen] + **大端** u32 size + u32 decsize + u32 offset，记录长度 = 13+namelen，全部数值大端；offset 绝对、记录连续，末条 offset+size 必须 == 文件长度（这个自检是唯一能证明字段顺序的东西，上一轮把 decsize 当第二偏移所以两种解释都不成立）。表尾就是 payload 起点。\n2) payload 一律是 Okumura LZSS：N=4096、F=18、THRESHOLD=2、每 8 个 token 前面 1 个 flag 字节（LSB 在前，1=字面量），匹配 token 2 字节 = 12 位距离 + 4 位长度（+3），环形窗口初值全 0、r 从 4096-18 起。解压长度必须等于 decsize，能对上就是解对了（038 52/52、090 125/125）。\n3) `.MES`（解压后）：u32 labelCount + u32 exlabelCount + 两张 u32 表 + 代码；代码偏移相对代码起点。opcode 带参的只有 0x0A(Msg,压缩串)/0x0B(Str,明文串)/0x33(PushString,明文串)/0x14,0x15,0x16,0x19,0x1A,0x1B,0x32(4 字节大端)/0x1C(1 字节)，其余 0 参。走查必须正好落到缓冲区末尾，否则表错。\n4) Msg 压缩串：字节 c<0x81（且不在 0xA0-0xDF）时展开成 cp932 双字节 `(c-0x7D62)&0xFFFF`（大端），即 0x01-0x53 = ぁ-ん；首字节 0x81-0x9F 或 0xE0-0xEF 时是字面量双字节；0x00 结束。所以日文原版 .MES 正文「扫不出明文」是正常的，必须按 opcode 走查再解串。\n5) StringMap：u32 count + count×(u32 key, u32 offset) + 串池（UTF-16LE，双零结尾）。038 用它装剧本，且每场存 4 种语言（简中/繁中/英/日），按索引相邻、只有语言标记字节不同；`C7D…` 是人物名表，`FMHJ…`/`GNIK…` 是 UI 帮助串。\n6) 顺带：090 的 Script.arc 现在也能解了（125 条 / 13.9 MB 字节码 / 2259 条 Msg 日文），上一轮是从 chs.pck 的明文 GBK 补丁抽的，日文原版此前一直没解出来。\n7) ruf 引擎：`.arc` = u32 ver + tag[4]（'WSC'/'OGG'/'ANM'）+ u32 count + 条目；WSC 条目 = name[9] + u32 size + u32 offset（小端，连续）；OGG 条目 = name\\0 + u32 + u32；Chip.arc(ANM) = 头 + 若干块表(name[8]+u32 size+u32 offset) + CG 数据（BM）。WSC 里的字符串是**位打包编码**（见 106 的 obstacle），不是 cp932/GBK/UTF-16，也不是常量变换。",
+  "blocked": "106-Yume Miru Kusuri 的 WSC 正文编码未解（位打包/6-bit + 类别标签，需要从 yumemiru.exe 反推解码表）；另该安装包缺 effect.arc 与独立 .wsc 文件。"
+}

@@ -1,0 +1,5585 @@
+[
+{
+"name": "AK_01.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_01_L_S01A.cst",
+"recs": 229,
+"chars": 3165,
+"enc": "gbk",
+"lines": 1905,
+"speakers": {
+"阳一": 45,
+"明香": 19,
+"Aries": 19,
+"Aqua": 15,
+"乔尼": 9,
+"声音": 1
+},
+"first": "咔嚓",
+"last": "哈啊…这之后我会怎么样啊。"
+},
+{
+"name": "AK_02.cst",
+"recs": 471,
+"chars": 7165,
+"enc": "gbk",
+"lines": 4407,
+"speakers": {
+"银河": 89,
+"阳一": 88,
+"明香": 59,
+"Aries": 20,
+"乔尼": 13,
+"Aqua": 10
+},
+"first": "做了个令人怀念的梦。",
+"last": "那，我的选择是……"
+},
+{
+"name": "AK_02_L_S01A.cst",
+"recs": 17,
+"chars": 217,
+"enc": "gbk",
+"lines": 148,
+"speakers": {
+"明香": 2,
+"银河": 1,
+"阳一": 1
+},
+"first": "——我想坚持下去。",
+"last": "可我果然……"
+},
+{
+"name": "AK_02_L_S01B.cst",
+"recs": 36,
+"chars": 645,
+"enc": "gbk",
+"lines": 219,
+"speakers": {
+"阳一": 11,
+"银河": 4
+},
+"first": "「我喜欢观星……」",
+"last": "毕竟……对于现如今的我们，已经没有继续制作向日葵号的意义……"
+},
+{
+"name": "AK_02_L_S01Z.cst",
+"recs": 391,
+"chars": 5658,
+"enc": "gbk",
+"lines": 3351,
+"speakers": {
+"阳一": 101,
+"乔尼": 39,
+"明香": 37,
+"银河": 30,
+"Aqua": 18,
+"Aries": 16
+},
+"first": "「那就都去做啊。」",
+"last": "反正肚子也吃饱了……晚安，小黑影。"
+},
+{
+"name": "AK_03.cst",
+"recs": 761,
+"chars": 11205,
+"enc": "gbk",
+"lines": 6320,
+"speakers": {
+"阳一": 204,
+"明香": 118,
+"乔尼": 38,
+"银河": 37,
+"男人": 32,
+"Aries": 6
+},
+"first": "起初我没认出她是谁。",
+"last": "那我应该怎么叫啊……"
+},
+{
+"name": "AK_03_L_S01A.cst",
+"recs": 10,
+"chars": 68,
+"enc": "gbk",
+"lines": 105,
+"speakers": {
+"明": 5,
+"阳一": 2
+},
+"first": "「我知道了……父亲！」",
+"last": "怎么觉得……他有些失落啊？"
+},
+{
+"name": "AK_03_L_S01B.cst",
+"recs": 10,
+"chars": 105,
+"enc": "gbk",
+"lines": 71,
+"speakers": {
+"阳一": 3,
+"明": 2
+},
+"first": "「我知道了，前辈！」",
+"last": "不是么，看他这阴暗的性格……"
+},
+{
+"name": "AK_03_L_S01C.cst",
+"recs": 7,
+"chars": 121,
+"enc": "gbk",
+"lines": 65,
+"speakers": {
+"明": 4,
+"阳一": 3
+},
+"first": "「我知道了，社长！」",
+"last": "「哈，哈……」"
+},
+{
+"name": "AK_03_L_S01Z.cst",
+"recs": 287,
+"chars": 4203,
+"enc": "gbk",
+"lines": 1888,
+"speakers": {
+"阳一": 50,
+"乔尼": 31,
+"明": 22
+},
+"first": "「——叫部长就行。」",
+"last": "西园寺……到底是个什么啊……"
+},
+{
+"name": "AK_04.cst",
+"recs": 1339,
+"chars": 18702,
+"enc": "gbk",
+"lines": 11263,
+"speakers": {
+"阳一": 237,
+"Aqua": 157,
+"明": 106,
+"明香": 87,
+"银河": 59,
+"乔尼": 56
+},
+"first": "我说我想要用荧光贴纸做个星空。明香吃惊地看着我。",
+"last": "第二次的吻——有股烟味。"
+},
+{
+"name": "AK_05.cst",
+"recs": 344,
+"chars": 4319,
+"enc": "gbk",
+"lines": 2201,
+"speakers": {
+"阳一": 76,
+"明": 67,
+"明香": 32,
+"银河": 10,
+"Aries": 3,
+"Aqua": 2
+},
+"first": "「…疼吗？」",
+"last": "…………"
+},
+{
+"name": "AK_05_AK_05_L_S01A.cst",
+"recs": 75,
+"chars": 1027,
+"enc": "gbk",
+"lines": 469,
+"speakers": {
+"明": 21,
+"阳一": 11
+},
+"first": "「………………」",
+"last": "\\n \\n ＥＮＤ『BeautifulDreamer』"
+},
+{
+"name": "AK_05_AK_05_L_S01B.cst",
+"recs": 337,
+"chars": 4404,
+"enc": "gbk",
+"lines": 2314,
+"speakers": {
+"阳一": 62,
+"明": 54,
+"乔尼": 17,
+"Aqua": 8,
+"Aries": 6,
+"女孩子": 4
+},
+"first": "……这个男人的话总是对的。",
+"last": "如果写的是２０３４年……"
+},
+{
+"name": "AK_05_AK_05_L_S03A.cst",
+"recs": 1054,
+"chars": 14572,
+"enc": "gbk",
+"lines": 5941,
+"speakers": {
+"明香": 275,
+"阳一": 213,
+"声音": 2,
+"乔尼": 1
+},
+"first": "「对不起！我先走一步！」",
+"last": "我抱着她，睡着了。"
+},
+{
+"name": "AK_05_AK_05_L_S03B.cst",
+"recs": 70,
+"chars": 910,
+"enc": "gbk",
+"lines": 470,
+"speakers": {
+"阳一": 10,
+"明香": 10
+},
+"first": "……荒唐。",
+"last": "\\n \\n ＥＮＤ『逃避』"
+},
+{
+"name": "AK_05_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_05_L_S01.cst",
+"recs": 1,
+"chars": 6,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "………………",
+"last": "………………"
+},
+{
+"name": "AK_05_L_S03.cst",
+"recs": 1,
+"chars": 14,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "和我同龄——那我就还有机会。",
+"last": "和我同龄——那我就还有机会。"
+},
+{
+"name": "AK_06.cst",
+"recs": 641,
+"chars": 9324,
+"enc": "gbk",
+"lines": 6393,
+"speakers": {
+"阳一": 133,
+"明香": 131,
+"银河": 47,
+"明": 33,
+"宗一郎": 21,
+"Aries": 15
+},
+"first": "「嗯…哈……」",
+"last": "那么——既然我当了游击部队，就做些什么吧……"
+},
+{
+"name": "AK_06_AK_06_L_S01A.cst",
+"recs": 114,
+"chars": 1631,
+"enc": "gbk",
+"lines": 1160,
+"speakers": {
+"阳一": 28,
+"Aqua": 22,
+"Aries": 19
+},
+"first": "那么Ａｒｉｅｓ和Ａｑｕａ——那两个人没多大问题吧。",
+"last": "那么，下一个是……"
+},
+{
+"name": "AK_06_AK_06_L_S01B.cst",
+"recs": 188,
+"chars": 2999,
+"enc": "gbk",
+"lines": 1828,
+"speakers": {
+"明": 82,
+"阳一": 37,
+"明香": 12
+},
+"first": "仔细一看，明香跟明两人围着望远镜开心地说着话。",
+"last": "喔……不能这么精神恍惚了。"
+},
+{
+"name": "AK_06_AK_06_L_S01C.cst",
+"recs": 45,
+"chars": 706,
+"enc": "gbk",
+"lines": 608,
+"speakers": {
+"乔尼": 12,
+"银河": 9,
+"阳一": 6
+},
+"first": "蛮担心部长的啊。",
+"last": "那……下面该做些什么呢。"
+},
+{
+"name": "AK_06_AK_06_L_S01Z.cst",
+"recs": 286,
+"chars": 4522,
+"enc": "gbk",
+"lines": 3051,
+"speakers": {
+"明": 72,
+"阳一": 69,
+"明香": 32,
+"银河": 27,
+"Aqua": 7,
+"Aries": 4
+},
+"first": "那之后我又在这三组间来来回回转了许多次。",
+"last": "所以，去发现它吧……依附于这千万星辰中的，我们的愿望——"
+},
+{
+"name": "AK_06_L_S01.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_06_L_S01_0.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_06_L_S01_1.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_06_L_S01_2.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_06_L_S01_3.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_06_L_S01_4.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_06_L_S01_5.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_06_L_S01_6.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_07.cst",
+"recs": 182,
+"chars": 2633,
+"enc": "gbk",
+"lines": 1386,
+"speakers": {
+"阳一": 41,
+"明香": 39,
+"乔尼": 7
+},
+"first": "在学校，拿到了志愿调查表。",
+"last": "去寻找——我和明香，降生在这颗星球上的意义——"
+},
+{
+"name": "AK_07_ED00_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_07_ED00_SKIPOK.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_08.cst",
+"recs": 71,
+"chars": 1039,
+"enc": "gbk",
+"lines": 568,
+"speakers": {
+"秋樱": 40,
+"向日葵": 12,
+"？": 5,
+"女孩子": 2
+},
+"first": "…………又是，一个夏天。",
+"last": "「——我不会输给你的，阳哥哥。」"
+},
+{
+"name": "AK_08_NO_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AK_08_NOSRSET.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AO_01.cst",
+"recs": 14,
+"chars": 176,
+"enc": "gbk",
+"lines": 235,
+"speakers": {
+"葵": 7,
+"阳一": 4,
+"宗一郎": 2
+},
+"first": "哒哒哒哒哒哒(脚步声)",
+"last": "「……爸爸你个笨蛋…」"
+},
+{
+"name": "AO_02.cst",
+"recs": 16,
+"chars": 203,
+"enc": "gbk",
+"lines": 223,
+"speakers": {
+"葵": 8,
+"阳一": 4,
+"桐子": 3
+},
+"first": "哒哒哒哒哒哒",
+"last": "「对…对不起…」"
+},
+{
+"name": "AO_03.cst",
+"recs": 13,
+"chars": 166,
+"enc": "gbk",
+"lines": 218,
+"speakers": {
+"葵": 7,
+"阳一": 5
+},
+"first": "「阳一，你知道有向日葵做的纳豆吗？」",
+"last": "「诶诶！？」"
+},
+{
+"name": "AO_04.cst",
+"recs": 20,
+"chars": 262,
+"enc": "gbk",
+"lines": 229,
+"speakers": {
+"葵": 10,
+"阳一": 7
+},
+"first": "哔(切台)—",
+"last": "「……我们家的男人真是…」"
+},
+{
+"name": "AO_05.cst",
+"recs": 13,
+"chars": 140,
+"enc": "gbk",
+"lines": 180,
+"speakers": {
+"阳一": 7,
+"葵": 6
+},
+"first": "「阳一~，这个地方我不会」",
+"last": "「……笨蛋…」"
+},
+{
+"name": "AO_06.cst",
+"recs": 10,
+"chars": 186,
+"enc": "gbk",
+"lines": 142,
+"speakers": {
+"阳一": 6,
+"葵": 4
+},
+"first": "「阳一阳一~，这个地方我不会」",
+"last": "「哭，哭了！？」"
+},
+{
+"name": "AO_07.cst",
+"recs": 14,
+"chars": 259,
+"enc": "gbk",
+"lines": 183,
+"speakers": {
+"葵": 8,
+"阳一": 6
+},
+"first": "「阳一阳一阳一~，这个地方我不会」",
+"last": "「……嗯」"
+},
+{
+"name": "AO_08.cst",
+"recs": 20,
+"chars": 199,
+"enc": "gbk",
+"lines": 245,
+"speakers": {
+"葵": 12,
+"阳一": 7
+},
+"first": "「那个那个，我换座位啦」",
+"last": "「……？为什么突然发怒了？？」"
+},
+{
+"name": "AO_09.cst",
+"recs": 15,
+"chars": 210,
+"enc": "gbk",
+"lines": 199,
+"speakers": {
+"葵": 7,
+"阳一": 7
+},
+"first": "「今天妈妈工作太忙了所以没有给我做便当。」",
+"last": "「……那家伙，原来没有朋友啊」"
+},
+{
+"name": "AO_10.cst",
+"recs": 24,
+"chars": 299,
+"enc": "gbk",
+"lines": 137,
+"speakers": {
+"阳一": 16,
+"葵": 7
+},
+"first": "「～～③」",
+"last": "（这家伙，果然是被别人孤立了呢。）"
+},
+{
+"name": "AO_11.cst",
+"recs": 18,
+"chars": 222,
+"enc": "gbk",
+"lines": 194,
+"speakers": {
+"葵": 8,
+"阳一": 7,
+"女孩子": 2
+},
+"first": "「诶嘿嘿，最后还是我想的那样――」",
+"last": "「喂～，阳一你个笨蛋！！」"
+},
+{
+"name": "AO_12.cst",
+"recs": 5,
+"chars": 38,
+"enc": "gbk",
+"lines": 95,
+"speakers": {
+"葵": 3,
+"阳一": 2
+},
+"first": "「～～③」",
+"last": "「……唔唔～」"
+},
+{
+"name": "AO_13.cst",
+"recs": 21,
+"chars": 234,
+"enc": "gbk",
+"lines": 225,
+"speakers": {
+"葵": 13,
+"阳一": 8
+},
+"first": "「～～③ ～～③ ～～③ ～～～③」",
+"last": "「……总有一天，我会唱给你听的」"
+},
+{
+"name": "AO_14.cst",
+"recs": 7,
+"chars": 69,
+"enc": "gbk",
+"lines": 90,
+"speakers": {
+"阳一": 4,
+"葵": 3
+},
+"first": "「葵的亲生父亲不是我的父亲对吧？」",
+"last": "「…嗯」"
+},
+{
+"name": "AO_15.cst",
+"recs": 13,
+"chars": 133,
+"enc": "gbk",
+"lines": 143,
+"speakers": {
+"葵": 10
+},
+"first": "「阳一，借我这本漫画的下一卷――」",
+"last": "（……全，全都看完了…）"
+},
+{
+"name": "AO_16.cst",
+"recs": 15,
+"chars": 216,
+"enc": "gbk",
+"lines": 134,
+"speakers": {
+"阳一": 15
+},
+"first": "「葵～，我拿了之前你说的漫画后续给你…」",
+"last": "（…总之在倒垃圾之前就发现这件事真是太好了。嗯）"
+},
+{
+"name": "AO_17.cst",
+"recs": 18,
+"chars": 249,
+"enc": "gbk",
+"lines": 212,
+"speakers": {
+"葵": 9,
+"阳一": 9
+},
+"first": "「今天，爸爸妈妈因为工作都回不来了」",
+"last": "「……不愧是你…」"
+},
+{
+"name": "AO_18.cst",
+"recs": 21,
+"chars": 245,
+"enc": "gbk",
+"lines": 251,
+"speakers": {
+"阳一": 12,
+"葵": 9
+},
+"first": "「来，请享用吧」",
+"last": "「才不当嘞！」"
+},
+{
+"name": "AO_19.cst",
+"recs": 17,
+"chars": 218,
+"enc": "gbk",
+"lines": 168,
+"speakers": {
+"阳一": 7,
+"葵": 7
+},
+"first": "（难道――）",
+"last": "「吓啊啊啊！？不要，不要关灯啊笨蛋阳一！」"
+},
+{
+"name": "AO_20.cst",
+"recs": 29,
+"chars": 369,
+"enc": "gbk",
+"lines": 360,
+"speakers": {
+"阳一": 14,
+"葵": 12
+},
+"first": "哒哒哒哒哒哒",
+"last": "「你，你啊啊，别摇啦别摇啦～～！」"
+},
+{
+"name": "AO_21.cst",
+"recs": 43,
+"chars": 552,
+"enc": "gbk",
+"lines": 231,
+"speakers": {
+"葵": 23,
+"阳一": 19
+},
+"first": "「喂—，葵也上来吧。屋顶上很爽哦」",
+"last": "「…绝对，会回到宫浦的。」"
+},
+{
+"name": "AO_22.cst",
+"recs": 3,
+"chars": 21,
+"enc": "gbk",
+"lines": 71,
+"speakers": {
+"葵": 1,
+"阳一": 1
+},
+"first": "哒哒哒哒哒哒",
+"last": "「葵，欢迎回家」"
+},
+{
+"name": "AO_23.cst",
+"recs": 27,
+"chars": 308,
+"enc": "gbk",
+"lines": 273,
+"speakers": {
+"阳一": 11,
+"葵": 8,
+"小猫": 4,
+"宗一郎": 3
+},
+"first": "「咪——…咪——…」",
+"last": "「……阳一大笨蛋…」"
+},
+{
+"name": "AO_24.cst",
+"recs": 36,
+"chars": 509,
+"enc": "gbk",
+"lines": 459,
+"speakers": {
+"葵": 20,
+"阳一": 15,
+"葵子": 1
+},
+"first": "「唔—」",
+"last": "「……话说，我好像明白了幽灵的真身是什么了…」"
+},
+{
+"name": "AO_25.cst",
+"recs": 19,
+"chars": 307,
+"enc": "gbk",
+"lines": 216,
+"speakers": {
+"阳一": 10,
+"葵": 9
+},
+"first": "「《流浪枪手大乔》真帅啊」",
+"last": "「……女孩子真难懂…」"
+},
+{
+"name": "AO_26.cst",
+"recs": 27,
+"chars": 423,
+"enc": "gbk",
+"lines": 232,
+"speakers": {
+"阳一": 15,
+"葵": 10
+},
+"first": "（哼-哼-哼…今晚就让葵那家伙尝尝外星人的厉害…）",
+"last": "「这…不是我，是外星人干的！」"
+},
+{
+"name": "AO_27.cst",
+"recs": 53,
+"chars": 390,
+"enc": "gbk",
+"lines": 735,
+"speakers": {
+"阳一": 34,
+"葵】": 19
+},
+"first": "（…我昨天真是干了不得了的事情啊…）",
+"last": "（我真是笨蛋…）"
+},
+{
+"name": "AO_28.cst",
+"recs": 16,
+"chars": 211,
+"enc": "gbk",
+"lines": 214,
+"speakers": {
+"阳一": 8,
+"宗一郎": 8
+},
+"first": "「欸？老妈去哪了…」",
+"last": "「……也，也不是特别想…」"
+},
+{
+"name": "AO_29.cst",
+"recs": 29,
+"chars": 326,
+"enc": "gbk",
+"lines": 324,
+"speakers": {
+"葵": 13,
+"阳一": 13
+},
+"first": "「…………」",
+"last": "「真是麻烦的年纪啊」"
+},
+{
+"name": "AO_30.cst",
+"recs": 10,
+"chars": 103,
+"enc": "gbk",
+"lines": 128,
+"speakers": {
+"葵": 5,
+"阳一": 5
+},
+"first": "「呐呐，阳一阳一！」",
+"last": "「对话完全不成立啊喂——！」"
+},
+{
+"name": "AO_31.cst",
+"recs": 17,
+"chars": 159,
+"enc": "gbk",
+"lines": 195,
+"speakers": {
+"葵": 7,
+"阳一": 5
+},
+"first": "「听说喝太多酒对身体不好」",
+"last": "「你被拉拢了吧」"
+},
+{
+"name": "AO_32.cst",
+"recs": 24,
+"chars": 264,
+"enc": "gbk",
+"lines": 239,
+"speakers": {
+"阳一": 9,
+"葵": 8
+},
+"first": "「听说吸太多烟对身体不好」",
+"last": "「…葵那家伙可能会先死也说不定」"
+},
+{
+"name": "AO_33.cst",
+"recs": 29,
+"chars": 453,
+"enc": "gbk",
+"lines": 426,
+"speakers": {
+"宗一郎": 16,
+"葵": 8,
+"阳一": 4
+},
+"first": "「终于…终于入手了…」",
+"last": "咔嚓"
+},
+{
+"name": "AO_34.cst",
+"recs": 17,
+"chars": 158,
+"enc": "gbk",
+"lines": 194,
+"speakers": {
+"阳一": 10,
+"葵": 6
+},
+"first": "「哈…好困……」",
+"last": "「…普通地笑的话，明明很可爱嘛」"
+},
+{
+"name": "AO_35.cst",
+"recs": 17,
+"chars": 172,
+"enc": "gbk",
+"lines": 103,
+"speakers": {
+"葵": 8,
+"阳一": 7
+},
+"first": "「我喜欢星空」",
+"last": "………………"
+},
+{
+"name": "AO_36.cst",
+"recs": 138,
+"chars": 2143,
+"enc": "gbk",
+"lines": 872,
+"speakers": {
+"阳一": 54,
+"Aries": 27,
+"葵": 4,
+"？": 2
+},
+"first": "「………………」",
+"last": "――离开了向日葵盛开的山丘――。"
+},
+{
+"name": "AQ_01.cst",
+"recs": 497,
+"chars": 7662,
+"enc": "gbk",
+"lines": 4823,
+"speakers": {
+"Aqua": 152,
+"阳一": 114,
+"Aries": 28,
+"父亲": 3,
+"乔尼": 1,
+"声音": 1
+},
+"first": "「然后就看着星星在阳一的床上睡着了而已」",
+"last": "自从捡了Ａｒｉｅｓ后，我的日常也太不日常了…"
+},
+{
+"name": "AQ_02.cst",
+"recs": 39,
+"chars": 484,
+"enc": "gbk",
+"lines": 414,
+"speakers": {
+"Aries": 4,
+"阳一": 4,
+"声音": 1
+},
+"first": "第一次一个人前往医院。",
+"last": "「Ａｒｉｅｓ先开动了哟！」"
+},
+{
+"name": "AQ_02_L_S01A.cst",
+"recs": 39,
+"chars": 622,
+"enc": "gbk",
+"lines": 408,
+"speakers": {
+"Aries": 14,
+"阳一": 5
+},
+"first": "「抱歉，我马上下去」",
+"last": "饭桌上竖起了火柱。"
+},
+{
+"name": "AQ_02_L_S01B.cst",
+"recs": 22,
+"chars": 432,
+"enc": "gbk",
+"lines": 122,
+"speakers": {
+"阳一": 2,
+"Aries": 1
+},
+"first": "可恶的怪盗Ｇ！到底偷走了什么！？",
+"last": "…总之先去吃早餐吧，嗯。"
+},
+{
+"name": "AQ_02_L_S01Z.cst",
+"recs": 519,
+"chars": 8137,
+"enc": "gbk",
+"lines": 5108,
+"speakers": {
+"Aqua": 114,
+"银河": 99,
+"阳一": 80,
+"Aries": 25,
+"山内": 2,
+"Aqua·阳一": 1
+},
+"first": "然后，吃完早晨――。",
+"last": "但可能性最高的是……"
+},
+{
+"name": "AQ_02_L_S02A.cst",
+"recs": 12,
+"chars": 190,
+"enc": "gbk",
+"lines": 107,
+"speakers": {
+"阳一": 2,
+"银河": 2
+},
+"first": "避上双眼的瞬间，眼皮下浮现的是部长用针插进钥匙洞的身姿。",
+"last": "怎么是预料以外的常识般回答。"
+},
+{
+"name": "AQ_02_L_S02B.cst",
+"recs": 16,
+"chars": 195,
+"enc": "gbk",
+"lines": 130,
+"speakers": {
+"阳一": 2,
+"银河": 1,
+"Aqua": 1
+},
+"first": "…………",
+"last": "我，说了什么奇怪的话吗？"
+},
+{
+"name": "AQ_02_L_S02C.cst",
+"recs": 12,
+"chars": 182,
+"enc": "gbk",
+"lines": 108,
+"speakers": {
+"阳一": 5,
+"银河": 2,
+"Aqua": 1
+},
+"first": "「我家下面有一个地下室」",
+"last": "现代日本的住宅区怎么可能有秘密的地下通道呢…"
+},
+{
+"name": "AQ_02_L_S02Z.cst",
+"recs": 624,
+"chars": 9437,
+"enc": "gbk",
+"lines": 5228,
+"speakers": {
+"Aqua": 166,
+"阳一": 134,
+"银河": 69,
+"Aries": 33,
+"小猫": 4,
+"？": 1
+},
+"first": "「答案就是――我『并没有潜入』日向家」",
+"last": "这肯定是Ａｑｕａ的体温的份量吧……"
+},
+{
+"name": "AQ_03.cst",
+"recs": 343,
+"chars": 4506,
+"enc": "gbk",
+"lines": 3305,
+"speakers": {
+"阳一": 65,
+"Aqua": 63,
+"Aries": 29,
+"明香": 11,
+"？": 8,
+"大吾郎": 8
+},
+"first": "「这是……什么？」",
+"last": "要不要…告诉明香呢？"
+},
+{
+"name": "AQ_03_AQ_03_L_S01A.cst",
+"recs": 111,
+"chars": 1724,
+"enc": "gbk",
+"lines": 1206,
+"speakers": {
+"Aqua": 28,
+"阳一": 22,
+"明香": 15,
+"Aries": 6
+},
+"first": "还是第一次见到这么惊慌的明香。",
+"last": "\\n \\n ＥＮＤ『最糟糕的结局』"
+},
+{
+"name": "AQ_03_AQ_03_L_S01B.cst",
+"recs": 732,
+"chars": 10757,
+"enc": "gbk",
+"lines": 5957,
+"speakers": {
+"阳一": 170,
+"Aqua": 152,
+"Aries": 59,
+"明香": 48,
+"？": 6,
+"大吾郎": 1
+},
+"first": "内心刺痛了起来。",
+"last": "被子里，还残留着Ａｑｕａ的味道和体温…"
+},
+{
+"name": "AQ_03_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AQ_03_L_S01.cst",
+"recs": 1,
+"chars": 19,
+"enc": "gbk",
+"lines": 15,
+"speakers": {
+"明香": 1
+},
+"first": "「啊啊…Ａｑｕａ，到底去哪儿了…！？」",
+"last": "「啊啊…Ａｑｕａ，到底去哪儿了…！？」"
+},
+{
+"name": "AQ_04.cst",
+"recs": 79,
+"chars": 843,
+"enc": "gbk",
+"lines": 708,
+"speakers": {
+"Aries": 11,
+"阳一": 10,
+"Aqua": 6,
+"男人": 1,
+"？": 1
+},
+"first": "―――又被带走了。",
+"last": "那么，要挠哪里呢？"
+},
+{
+"name": "AQ_04_L_S01A.cst",
+"recs": 14,
+"chars": 215,
+"enc": "gbk",
+"lines": 76,
+"speakers": {},
+"first": "――上面…胸，胸！？",
+"last": "记得是要把Ａｑｕａ叫醒来着…"
+},
+{
+"name": "AQ_04_L_S01B.cst",
+"recs": 19,
+"chars": 237,
+"enc": "gbk",
+"lines": 96,
+"speakers": {
+"Aqua": 1
+},
+"first": "――肚子，嗯，适当的选择。",
+"last": "我的工作，是叫醒Ａｑｕａ来着…？"
+},
+{
+"name": "AQ_04_L_S01C.cst",
+"recs": 10,
+"chars": 95,
+"enc": "gbk",
+"lines": 73,
+"speakers": {
+"阳一": 2,
+"Aqua": 1
+},
+"first": "――『下面』！？",
+"last": "这样做就能吹飞这种奇怪的感情了。"
+},
+{
+"name": "AQ_04_L_S01Z.cst",
+"recs": 147,
+"chars": 2000,
+"enc": "gbk",
+"lines": 1292,
+"speakers": {
+"阳一": 37,
+"Aqua": 29,
+"Aries": 10,
+"Aqua·阳一": 1
+},
+"first": "「Ａｑｕａ，早上了快起来」",
+"last": "来试试吧――。"
+},
+{
+"name": "AQ_04_L_S02A.cst",
+"recs": 21,
+"chars": 348,
+"enc": "gbk",
+"lines": 267,
+"speakers": {
+"阳一": 3,
+"Aqua": 3,
+"父亲": 1
+},
+"first": "沉睡在我体内的魔术回路啊。",
+"last": "不需要魔法咒文，好好用言语来传达不就好了吗。"
+},
+{
+"name": "AQ_04_L_S02B.cst",
+"recs": 20,
+"chars": 355,
+"enc": "gbk",
+"lines": 158,
+"speakers": {
+"阳一": 5,
+"Aqua": 5,
+"电视": 2
+},
+"first": "不对，我取回记忆也好使用能力也好，对Ａｑｕａ来说都是紧急事态。",
+"last": "说起来，我是过来叫Ａｑｕａ的。"
+},
+{
+"name": "AQ_04_L_S02Z.cst",
+"recs": 1201,
+"chars": 16231,
+"enc": "gbk",
+"lines": 8614,
+"speakers": {
+"阳一": 271,
+"Aqua": 268,
+"明香": 91,
+"银河": 40,
+"Aries": 23,
+"乔尼": 4
+},
+"first": "「…扫除？」",
+"last": "「……我……刚才，到底说了什么……」"
+},
+{
+"name": "AQ_05.cst",
+"recs": 909,
+"chars": 12773,
+"enc": "gbk",
+"lines": 7587,
+"speakers": {
+"阳一": 159,
+"Aqua": 153,
+"银河": 77,
+"乔尼": 30,
+"明香": 22,
+"Aries": 13
+},
+"first": "Ａｏｉ从医院回来了。",
+"last": "这是撕心裂肺般痛苦的音色。"
+},
+{
+"name": "AQ_05_AQ_05_L_S01A.cst",
+"recs": 1173,
+"chars": 16845,
+"enc": "gbk",
+"lines": 6970,
+"speakers": {
+"Aqua": 259,
+"阳一": 249,
+"银河": 56,
+"Aries": 22,
+"？": 13,
+"明香": 4
+},
+"first": "「部长，快住手吧…」",
+"last": "——然后，两人紧紧地贴在一起等着清晨的到来。"
+},
+{
+"name": "AQ_05_AQ_05_L_S01B.cst",
+"recs": 127,
+"chars": 1824,
+"enc": "gbk",
+"lines": 809,
+"speakers": {
+"Aqua": 39,
+"银河": 17,
+"阳一": 12
+},
+"first": "我——动弹不得。",
+"last": "\\n \\n ＥＮＤ『ＧｏｏｄＢｙｅ，ＭｙＦｒｉｅｎｄ』"
+},
+{
+"name": "AQ_05_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AQ_05_L_S01.cst",
+"recs": 1,
+"chars": 10,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "胸口有点痛…没办法。",
+"last": "胸口有点痛…没办法。"
+},
+{
+"name": "AQ_06.cst",
+"recs": 227,
+"chars": 2905,
+"enc": "gbk",
+"lines": 2023,
+"speakers": {
+"Aqua": 50,
+"阳一": 46,
+"Aries": 14,
+"葵": 2
+},
+"first": "葵要回来了。",
+"last": "Ａｑｕａ的脸贴了过来。"
+},
+{
+"name": "AQ_06_AQ_06_L_S01A.cst",
+"recs": 40,
+"chars": 547,
+"enc": "gbk",
+"lines": 377,
+"speakers": {
+"Aqua": 14,
+"阳一": 8
+},
+"first": "「你在想什么啊！」",
+"last": "\\n \\n ＥＮＤ『创伤』"
+},
+{
+"name": "AQ_06_AQ_06_L_S01B.cst",
+"recs": 793,
+"chars": 12953,
+"enc": "gbk",
+"lines": 5534,
+"speakers": {
+"Aqua": 166,
+"Aries": 153,
+"宗一郎": 120,
+"阳一": 85,
+"秋樱": 13,
+"葵": 2
+},
+"first": "「Ａｑｕａ，你在干嘛！」",
+"last": "那么，我该…………"
+},
+{
+"name": "AQ_06_AQ_06_L_S04A.cst",
+"recs": 117,
+"chars": 1667,
+"enc": "gbk",
+"lines": 527,
+"speakers": {
+"Aqua": 38,
+"阳一": 23
+},
+"first": "…我无法替代的最重要的人是——葵。",
+"last": "「要，要去哪里呀」"
+},
+{
+"name": "AQ_06_AQ_06_L_S04B.cst",
+"recs": 84,
+"chars": 1343,
+"enc": "gbk",
+"lines": 350,
+"speakers": {
+"Aqua": 22,
+"阳一": 13
+},
+"first": "「真想再喝一次Ａｑｕａ做的味增汤啊」",
+"last": "\\n \\n ＥＮＤ『梦所在的地方』"
+},
+{
+"name": "AQ_06_AQ_06_L_S06A.cst",
+"recs": 111,
+"chars": 1663,
+"enc": "gbk",
+"lines": 502,
+"speakers": {
+"Aqua": 38,
+"阳一": 26
+},
+"first": "「――去机场！」",
+"last": "\\n \\n ＥＮＤ『伟大的一步』"
+},
+{
+"name": "AQ_06_AQ_06_L_S06B.cst",
+"recs": 264,
+"chars": 3922,
+"enc": "gbk",
+"lines": 1884,
+"speakers": {
+"阳一": 62,
+"Aqua": 45,
+"银河": 18,
+"明香": 8
+},
+"first": "「――是学校！」",
+"last": "我一定——会把这片星空变成真正的星空。"
+},
+{
+"name": "AQ_06_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AQ_06_L_S01.cst",
+"recs": 1,
+"chars": 9,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "朝着这张脸，我——",
+"last": "朝着这张脸，我——"
+},
+{
+"name": "AQ_06_L_S03A.cst",
+"recs": 233,
+"chars": 3543,
+"enc": "gbk",
+"lines": 1249,
+"speakers": {
+"阳一": 71,
+"Aqua": 44,
+"Aries": 21
+},
+"first": "这小小的手中包含着相当的思念。",
+"last": "绝对……不会输得。"
+},
+{
+"name": "AQ_06_L_S03B.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AQ_06_L_S04.cst",
+"recs": 1,
+"chars": 8,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "我的愿望是——。",
+"last": "我的愿望是——。"
+},
+{
+"name": "AQ_06_L_S06.cst",
+"recs": 1,
+"chars": 9,
+"enc": "gbk",
+"lines": 15,
+"speakers": {
+"阳一": 1
+},
+"first": "「那当然是――！」",
+"last": "「那当然是――！」"
+},
+{
+"name": "AQ_07.cst",
+"recs": 704,
+"chars": 11017,
+"enc": "gbk",
+"lines": 6613,
+"speakers": {
+"Aqua": 179,
+"阳一": 155,
+"明": 113,
+"Aries": 31,
+"银河": 25,
+"明香": 5
+},
+"first": "悠闲地，只是悠闲地仰望星空。",
+"last": "————绝不松开这双引发过奇迹的手。"
+},
+{
+"name": "AQ_07_STAFF_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AQ_08.cst",
+"recs": 237,
+"chars": 3910,
+"enc": "gbk",
+"lines": 1612,
+"speakers": {
+"Aqua": 68,
+"阳一": 57,
+"Aries": 18
+},
+"first": "——时间飞逝。",
+"last": "——紧紧地牵着，这双手——。"
+},
+{
+"name": "AQ_08_NO_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AQ_08_NOSRSET.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AR_01.cst",
+"recs": 222,
+"chars": 3563,
+"enc": "gbk",
+"lines": 1272,
+"speakers": {
+"Aries": 90,
+"阳一": 27
+},
+"first": "轻轻地，抱住了Ａｒｉｅｓ的身体。",
+"last": "…………"
+},
+{
+"name": "AR_01_AR_01_L_S01A.cst",
+"recs": 314,
+"chars": 4488,
+"enc": "gbk",
+"lines": 1748,
+"speakers": {
+"阳一": 59,
+"Aries": 55,
+"？": 19,
+"葵": 17
+},
+"first": "「……呀？！」",
+"last": "\\n \\n ＴＨＥ ＥＮＤ『日向葵』"
+},
+{
+"name": "AR_01_AR_01_L_S01B.cst",
+"recs": 96,
+"chars": 1353,
+"enc": "gbk",
+"lines": 587,
+"speakers": {
+"Aries": 39,
+"阳一": 18
+},
+"first": "我——喜欢着Ａｒｉｅｓ。",
+"last": "\\n \\n ＥＮＤ『摘出』"
+},
+{
+"name": "AR_01_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "AR_01_L_S01.cst",
+"recs": 1,
+"chars": 7,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "………………。",
+"last": "………………。"
+},
+{
+"name": "CMMOVIE.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CMMOVIE_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CMMOVIE_FULL.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_01.cst",
+"recs": 218,
+"chars": 3635,
+"enc": "gbk",
+"lines": 1404,
+"speakers": {
+"阳一": 45,
+"明香": 38,
+"银河": 21,
+"男人": 4,
+"？": 1
+},
+"first": "「我这边准备完成了」",
+"last": "那么，我的愿望是――。"
+},
+{
+"name": "CO_01_CO_01_L_S01A.cst",
+"recs": 239,
+"chars": 2990,
+"enc": "gbk",
+"lines": 1310,
+"speakers": {
+"阳一": 45,
+"银河": 36,
+"少女": 3
+},
+"first": "「这样啊…日向君在这个地方呆着很不舒服呢」",
+"last": "拥有星之名的少女之间的相遇。"
+},
+{
+"name": "CO_01_CO_01_L_S01B.cst",
+"recs": 53,
+"chars": 598,
+"enc": "gbk",
+"lines": 345,
+"speakers": {
+"声音": 5,
+"阳一": 4
+},
+"first": "……",
+"last": "\\n \\n ＥＮＤ『黑色的巨人』"
+},
+{
+"name": "CO_01_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_01_L_S01.cst",
+"recs": 1,
+"chars": 15,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "――要以那高远之处为目标，吗。",
+"last": "――要以那高远之处为目标，吗。"
+},
+{
+"name": "CO_01_OP00_END.cst",
+"recs": 94,
+"chars": 1495,
+"enc": "gbk",
+"lines": 655,
+"speakers": {
+"银河": 15,
+"阳一": 7,
+"男人": 2
+},
+"first": "默念愿望三次完毕。",
+"last": "――即使如此也要前进吗。"
+},
+{
+"name": "CO_01_OP00_SKIPOK.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_02.cst",
+"recs": 627,
+"chars": 8447,
+"enc": "gbk",
+"lines": 3879,
+"speakers": {
+"阳一": 103,
+"Aries": 50,
+"明香": 41,
+"银河": 20,
+"少女": 13,
+"？": 6
+},
+"first": "………………",
+"last": "…要怎么办呢。"
+},
+{
+"name": "CO_02_CO_02_L_S01A.cst",
+"recs": 23,
+"chars": 306,
+"enc": "gbk",
+"lines": 200,
+"speakers": {
+"阳一": 5,
+"Aries": 3,
+"明香": 2
+},
+"first": "看过去，Ａｒｉｅｓ已经急的夹紧双腿扭扭捏捏的了。",
+"last": "Ａｒｉｅｓ的事，要怎样跟明香说明呢……"
+},
+{
+"name": "CO_02_CO_02_L_S01B.cst",
+"recs": 28,
+"chars": 522,
+"enc": "gbk",
+"lines": 240,
+"speakers": {
+"阳一": 6,
+"明香": 5,
+"Aries": 1
+},
+"first": "「阳一君……难道说……」",
+"last": "我当时是怎样来着――试着回想一下但记得不太清楚。"
+},
+{
+"name": "CO_02_CO_02_L_S01C.cst",
+"recs": 30,
+"chars": 374,
+"enc": "gbk",
+"lines": 273,
+"speakers": {
+"阳一": 7,
+"Aries": 4,
+"明香": 3
+},
+"first": "「嗯嗯，果然明香做的炒饭很好吃呢！」",
+"last": "Ａｒｉｅｓ的事，要怎样跟明香说明呢……"
+},
+{
+"name": "CO_02_CO_02_L_S01Z.cst",
+"recs": 20,
+"chars": 273,
+"enc": "gbk",
+"lines": 208,
+"speakers": {
+"明香": 5,
+"Aries": 5
+},
+"first": "………………",
+"last": "…总觉得哪里有什么不对。"
+},
+{
+"name": "CO_02_L_J01.cst",
+"recs": 500,
+"chars": 7131,
+"enc": "gbk",
+"lines": 2876,
+"speakers": {
+"阳一": 82,
+"Aries": 62,
+"明香": 59,
+"银河": 25
+},
+"first": "「那个…明香，说明呢？」",
+"last": "这就是我跟Ａｒｉｅｓ相遇的第一天。"
+},
+{
+"name": "CO_02_L_S01.cst",
+"recs": 1,
+"chars": 12,
+"enc": "gbk",
+"lines": 14,
+"speakers": {},
+"first": "总之现在最要紧的是……。",
+"last": "总之现在最要紧的是……。"
+},
+{
+"name": "CO_03.cst",
+"recs": 310,
+"chars": 4137,
+"enc": "gbk",
+"lines": 1862,
+"speakers": {
+"Aries": 39,
+"阳一": 36
+},
+"first": "那一天，多了个家人。",
+"last": "我真的可以相信这一切吗？"
+},
+{
+"name": "CO_03_CO_03_L_S01A.cst",
+"recs": 51,
+"chars": 553,
+"enc": "gbk",
+"lines": 266,
+"speakers": {
+"阳一": 5
+},
+"first": "原来是这样啊。",
+"last": "\\n \\n ＥＮＤ『见星之梦』"
+},
+{
+"name": "CO_03_CO_03_L_S01B.cst",
+"recs": 635,
+"chars": 9144,
+"enc": "gbk",
+"lines": 3952,
+"speakers": {
+"阳一": 117,
+"明香": 72,
+"Aries": 51,
+"银河": 44,
+"女孩子": 3,
+"声音": 1
+},
+"first": "证明？",
+"last": "想着这种事，我沉入了梦乡。"
+},
+{
+"name": "CO_03_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_03_L_S01.cst",
+"recs": 1,
+"chars": 5,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "啊啊……。",
+"last": "啊啊……。"
+},
+{
+"name": "CO_04.cst",
+"recs": 976,
+"chars": 12966,
+"enc": "gbk",
+"lines": 7414,
+"speakers": {
+"阳一": 169,
+"Aries": 142,
+"银河": 140,
+"明香": 89,
+"报道": 2,
+"声音": 2
+},
+"first": "——来到我家已经很久了。",
+"last": "那只手上刻着些什么。"
+},
+{
+"name": "CO_04_CO_04_L_S01A.cst",
+"recs": 50,
+"chars": 665,
+"enc": "gbk",
+"lines": 325,
+"speakers": {
+"？": 5,
+"阳一": 2,
+"Aries": 2
+},
+"first": "「…Ａｒｉｅｓ」",
+"last": "\\n \\n ＥＮＤ『别碰我』"
+},
+{
+"name": "CO_04_CO_04_L_S01B.cst",
+"recs": 117,
+"chars": 1337,
+"enc": "gbk",
+"lines": 783,
+"speakers": {
+"阳一": 20,
+"Aries": 6,
+"女孩子": 5,
+"声音": 1
+},
+"first": "我没能抓住那只手。",
+"last": "「……跟踪狂？」"
+},
+{
+"name": "CO_04_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_04_L_S01.cst",
+"recs": 1,
+"chars": 23,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "…想要确认的话，现在在这里，牵过她的手就好了。",
+"last": "…想要确认的话，现在在这里，牵过她的手就好了。"
+},
+{
+"name": "CO_05.cst",
+"recs": 1077,
+"chars": 13651,
+"enc": "gbk",
+"lines": 9137,
+"speakers": {
+"阳一": 198,
+"明香": 134,
+"Aries": 126,
+"银河": 77,
+"Aqua": 71,
+"女孩子": 20
+},
+"first": "红色的，不仅是—的眼睛。",
+"last": "…我们今天喝的确实超标了。"
+},
+{
+"name": "CO_05_L_S01A.cst",
+"recs": 21,
+"chars": 246,
+"enc": "gbk",
+"lines": 146,
+"speakers": {
+"明香": 8,
+"阳一": 5
+},
+"first": "「啊，我已经够了—」",
+"last": "不过，好吃这一点是毋庸置疑的。"
+},
+{
+"name": "CO_05_L_S01B.cst",
+"recs": 17,
+"chars": 207,
+"enc": "gbk",
+"lines": 162,
+"speakers": {
+"Aries": 5,
+"银河": 4,
+"阳一": 3
+},
+"first": "「Ａｒｉｅｓ，你没感觉不舒服吗？」",
+"last": "…让人担心啊。"
+},
+{
+"name": "CO_05_L_S01C.cst",
+"recs": 15,
+"chars": 167,
+"enc": "gbk",
+"lines": 143,
+"speakers": {
+"Aqua": 6,
+"阳一": 5
+},
+"first": "好了，这个问题儿童该怎么办呢……",
+"last": "「给，给我等着…」"
+},
+{
+"name": "CO_05_L_S01Z.cst",
+"recs": 20,
+"chars": 321,
+"enc": "gbk",
+"lines": 169,
+"speakers": {
+"银河": 7,
+"Aries": 2,
+"明香": 2,
+"Aqua": 1
+},
+"first": "「好了，大家都拿到了吗？」",
+"last": "――干杯。"
+},
+{
+"name": "CO_06.cst",
+"recs": 14,
+"chars": 156,
+"enc": "gbk",
+"lines": 239,
+"speakers": {},
+"first": "过了很久了。",
+"last": "不知不觉，——也笑了。"
+},
+{
+"name": "CO_06_CO_06_L_J02Z.cst",
+"recs": 62,
+"chars": 911,
+"enc": "gbk",
+"lines": 666,
+"speakers": {
+"银河": 18,
+"阳一": 10,
+"Aqua": 9,
+"明香": 7,
+"Aries": 1
+},
+"first": "「……」",
+"last": "…回过神来，视线已经停在回家的分叉路上了。"
+},
+{
+"name": "CO_06_CO_06_L_J04Z.cst",
+"recs": 63,
+"chars": 700,
+"enc": "gbk",
+"lines": 608,
+"speakers": {
+"阳一": 14,
+"Aries": 8,
+"Aqua": 8,
+"明香": 5,
+"银河": 2
+},
+"first": "「那我就此失礼了」",
+"last": "Ａｑｕａ没有回答什么，只是看着先走一步的那两人的背后。"
+},
+{
+"name": "CO_06_L_J01A.cst",
+"recs": 126,
+"chars": 1277,
+"enc": "gbk",
+"lines": 705,
+"speakers": {
+"明香": 24,
+"阳一": 23,
+"Aqua": 11
+},
+"first": "…………",
+"last": "——ＵＦＯ的挖掘调查。"
+},
+{
+"name": "CO_06_L_J01B.cst",
+"recs": 65,
+"chars": 599,
+"enc": "gbk",
+"lines": 349,
+"speakers": {
+"阳一": 16,
+"Aries": 9,
+"Aqua": 5,
+"明香": 1
+},
+"first": "…………",
+"last": "—是ＵＦＯ的挖掘调查。"
+},
+{
+"name": "CO_06_L_J01C.cst",
+"recs": 41,
+"chars": 420,
+"enc": "gbk",
+"lines": 278,
+"speakers": {
+"阳一": 12,
+"Aqua": 11
+},
+"first": "…………",
+"last": "—是ＵＦＯ的挖掘调查。"
+},
+{
+"name": "CO_06_L_J01Z.cst",
+"recs": 215,
+"chars": 3016,
+"enc": "gbk",
+"lines": 2022,
+"speakers": {
+"银河": 47,
+"明香": 27,
+"阳一": 26,
+"Aqua": 23,
+"Aries": 15
+},
+"first": "…该怎么说呢",
+"last": "啊，不过这是Ａｒｉｅｓ特意挑选的…"
+},
+{
+"name": "CO_06_L_J02.cst",
+"recs": 21,
+"chars": 285,
+"enc": "gbk",
+"lines": 184,
+"speakers": {
+"Aqua": 6,
+"阳一": 4,
+"Aries": 2
+},
+"first": "到最后，Ａｒｉｅｓ获得一只戒指，失去了大量的葵花籽。",
+"last": "Ａｒｉｅｓ举着手指向天空说道。"
+},
+{
+"name": "CO_06_L_J03.cst",
+"recs": 14,
+"chars": 171,
+"enc": "gbk",
+"lines": 112,
+"speakers": {
+"Aqua": 2,
+"阳一&Aqua": 1
+},
+"first": "Ａｑｕａ叹息着把铲子铲向地面。",
+"last": "但她的低语，让我感受到了一些悲伤的感情。"
+},
+{
+"name": "CO_06_L_J04.cst",
+"recs": 28,
+"chars": 510,
+"enc": "gbk",
+"lines": 375,
+"speakers": {
+"银河": 11,
+"Aries": 5,
+"阳一": 3,
+"明香": 1,
+"Aqua": 1
+},
+"first": "「呐部长，大家一起去看星象仪怎么样？」",
+"last": "刚说完这句话，归家的分歧路就到了眼前了。"
+},
+{
+"name": "CO_06_L_S01A.cst",
+"recs": 22,
+"chars": 304,
+"enc": "gbk",
+"lines": 176,
+"speakers": {
+"Aqua": 7,
+"阳一": 2,
+"Aries": 2
+},
+"first": "真要说的话我也想把这便当跟谁交换。",
+"last": "听到没，市长？"
+},
+{
+"name": "CO_06_L_S01B.cst",
+"recs": 14,
+"chars": 191,
+"enc": "gbk",
+"lines": 133,
+"speakers": {
+"Aqua": 4,
+"阳一": 3
+},
+"first": "「抱歉，这是Ａｒｉｅｓ特意给我挑的…」",
+"last": "到头来到底搞什么啊。"
+},
+{
+"name": "CO_06_L_S01Z.cst",
+"recs": 99,
+"chars": 1391,
+"enc": "gbk",
+"lines": 666,
+"speakers": {
+"银河": 15,
+"阳一": 15,
+"Aqua": 10,
+"阳一&Aqua": 1
+},
+"first": "「差不多要重新开始作业了」",
+"last": "我——。"
+},
+{
+"name": "CO_06_L_S02A.cst",
+"recs": 55,
+"chars": 713,
+"enc": "gbk",
+"lines": 580,
+"speakers": {
+"阳一": 14,
+"银河": 13,
+"Aqua": 7,
+"明香": 1,
+"Aries": 1
+},
+"first": "「不…我不会告诉部长的」",
+"last": "「呼姆，女性们已经累得不行了。现在起就是男人的世界了」"
+},
+{
+"name": "CO_06_L_S02B.cst",
+"recs": 9,
+"chars": 90,
+"enc": "gbk",
+"lines": 74,
+"speakers": {
+"阳一": 2,
+"Aqua": 2,
+"银河": 1
+},
+"first": "「部长！过来一下！」",
+"last": "接着——就看你怎么选择了。"
+},
+{
+"name": "CO_06_L_S02Z1.cst",
+"recs": 76,
+"chars": 999,
+"enc": "gbk",
+"lines": 811,
+"speakers": {
+"明香": 15,
+"银河": 12,
+"Aqua": 9,
+"阳一": 7,
+"Aries": 7
+},
+"first": "「挖到了吗Ａｑｕａ小姐！！」",
+"last": "「呼姆，这是剩下的工作。日向君，打起精神来吧」"
+},
+{
+"name": "CO_06_L_S02Z2.cst",
+"recs": 90,
+"chars": 1151,
+"enc": "gbk",
+"lines": 763,
+"speakers": {
+"阳一": 22,
+"Aries": 14,
+"Aqua": 13
+},
+"first": "「……哈」",
+"last": "这样就打听不了戒指的事了…"
+},
+{
+"name": "CO_07.cst",
+"recs": 10,
+"chars": 122,
+"enc": "gbk",
+"lines": 189,
+"speakers": {},
+"first": "―――笑了。",
+"last": "于是我便将种子种在了庭院里。"
+},
+{
+"name": "CO_07_CO_07_L_J01Z.cst",
+"recs": 96,
+"chars": 1201,
+"enc": "gbk",
+"lines": 764,
+"speakers": {
+"Aries": 28,
+"阳一": 20,
+"二人": 1
+},
+"first": "「今天也是好天气！」\\@",
+"last": "明香的腕力能不能提着都成问题啊。"
+},
+{
+"name": "CO_07_L_J01.cst",
+"recs": 10,
+"chars": 97,
+"enc": "gbk",
+"lines": 21,
+"speakers": {},
+"first": "——倒下了。",
+"last": "我，要把——带回来。"
+},
+{
+"name": "CO_07_L_J02.cst",
+"recs": 5,
+"chars": 79,
+"enc": "gbk",
+"lines": 31,
+"speakers": {
+"Aries": 2,
+"阳一": 1
+},
+"first": "总之杂七杂八的事情也都了结的差不多了。",
+"last": "「打算去什么地方呢？」"
+},
+{
+"name": "CO_07_L_J03.cst",
+"recs": 105,
+"chars": 1659,
+"enc": "gbk",
+"lines": 778,
+"speakers": {
+"Aqua": 44,
+"阳一": 30
+},
+"first": "……",
+"last": "「果然，当我的哥哥会感到…困扰吗？」"
+},
+{
+"name": "CO_07_L_S01A.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_07_L_S01B.cst",
+"recs": 16,
+"chars": 298,
+"enc": "gbk",
+"lines": 93,
+"speakers": {
+"阳一": 7,
+"Aries": 3
+},
+"first": "「是啊…去宇宙博物馆怎么样？」",
+"last": "毕竟那是『西园寺』宇宙博物館嘛。"
+},
+{
+"name": "CO_07_L_S01Z.cst",
+"recs": 212,
+"chars": 2963,
+"enc": "gbk",
+"lines": 1944,
+"speakers": {
+"Aqua": 51,
+"阳一": 43,
+"Aries": 37,
+"阳一&Aqua": 1
+},
+"first": "叮咚",
+"last": "理想很丰满，现实很骨感啊。"
+},
+{
+"name": "CO_07_L_S02A.cst",
+"recs": 263,
+"chars": 3525,
+"enc": "gbk",
+"lines": 2144,
+"speakers": {
+"Aqua": 57,
+"阳一": 56,
+"Aries": 33,
+"阳一&Aqua": 1,
+"？": 1
+},
+"first": "「请尽情地叫哥哥吧！！！！」",
+"last": "这种感觉还真不想共有啊。"
+},
+{
+"name": "CO_08.cst",
+"recs": 153,
+"chars": 2081,
+"enc": "gbk",
+"lines": 1673,
+"speakers": {
+"Aries": 34,
+"阳一": 32,
+"Aqua": 22,
+"声音": 4
+},
+"first": "过了很长时间。",
+"last": "也就是说……"
+},
+{
+"name": "CO_08_CO_08_L_S02A.cst",
+"recs": 24,
+"chars": 362,
+"enc": "gbk",
+"lines": 248,
+"speakers": {
+"阳一": 10,
+"Aqua": 5,
+"Aries": 4
+},
+"first": "「――那就是目标。只有这个我是不会退让的」",
+"last": "也是啊。"
+},
+{
+"name": "CO_08_CO_08_L_S02B.cst",
+"recs": 38,
+"chars": 545,
+"enc": "gbk",
+"lines": 242,
+"speakers": {
+"阳一": 11,
+"Aqua": 8
+},
+"first": "——以月球为目标。",
+"last": "我，就算成为聪明的大人，也大概不会变成英雄…"
+},
+{
+"name": "CO_08_CO_08_L_S02Z.cst",
+"recs": 474,
+"chars": 7385,
+"enc": "gbk",
+"lines": 3465,
+"speakers": {
+"银河": 100,
+"阳一": 92,
+"Aries": 51,
+"Aqua": 43,
+"大吾": 9
+},
+"first": "夕阳照进了房间。",
+"last": "你的身体是用什么做的啊，Ａｒｉｅｓ。"
+},
+{
+"name": "CO_08_L_J01.cst",
+"recs": 43,
+"chars": 652,
+"enc": "gbk",
+"lines": 439,
+"speakers": {
+"Aqua": 10,
+"阳一": 8,
+"Aries": 6
+},
+"first": "「…戒指，真的好吗？」",
+"last": "本想用尽可能明朗的语气说，但是在这沉闷粘稠的空气中，再明朗的话听上去都是那样的无力。"
+},
+{
+"name": "CO_08_L_S01A.cst",
+"recs": 20,
+"chars": 208,
+"enc": "gbk",
+"lines": 188,
+"speakers": {
+"Aries": 8,
+"阳一": 6,
+"银河": 1
+},
+"first": "你认错人了",
+"last": "「那种电话我当然会一下子挂掉啦」"
+},
+{
+"name": "CO_08_L_S01B.cst",
+"recs": 6,
+"chars": 108,
+"enc": "gbk",
+"lines": 45,
+"speakers": {
+"阳一": 3,
+"银河": 1
+},
+"first": "「明香，你嗓子哑了啊。感冒这么严重吗？」",
+"last": "「嗯？那刚才的声音是什么？」"
+},
+{
+"name": "CO_08_L_S01C.cst",
+"recs": 4,
+"chars": 73,
+"enc": "gbk",
+"lines": 41,
+"speakers": {
+"阳一": 3,
+"银河": 1
+},
+"first": "「部长，没品位的笑话就不要再开了」",
+"last": "「刚才那恶心的声音到底是？」"
+},
+{
+"name": "CO_08_L_S01Z.cst",
+"recs": 315,
+"chars": 4572,
+"enc": "gbk",
+"lines": 2490,
+"speakers": {
+"阳一": 79,
+"Aqua": 65,
+"Aries": 43,
+"银河": 12
+},
+"first": "『啊抱歉。我刚刚买了变声器不知不觉就想来试一下了』",
+"last": "所以，我也必须给她真挚的答复——。"
+},
+{
+"name": "CO_08_L_S02.cst",
+"recs": 1,
+"chars": 4,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "我……。",
+"last": "我……。"
+},
+{
+"name": "CO_09.cst",
+"recs": 84,
+"chars": 1096,
+"enc": "gbk",
+"lines": 714,
+"speakers": {
+"Aries": 22,
+"阳一": 13,
+"？": 1,
+"Aqua": 1
+},
+"first": "―――不见了。",
+"last": "怎，怎么办啊…"
+},
+{
+"name": "CO_09_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_09_L_J01.cst",
+"recs": 77,
+"chars": 879,
+"enc": "gbk",
+"lines": 505,
+"speakers": {
+"阳一": 17
+},
+"first": "「……………哈」",
+"last": "\\n \\n ＥＮＤ『梦的延续』"
+},
+{
+"name": "CO_09_L_S01A.cst",
+"recs": 22,
+"chars": 264,
+"enc": "gbk",
+"lines": 149,
+"speakers": {
+"Aries": 7,
+"阳一": 6
+},
+"first": "「那么就失礼了…」",
+"last": "算了，无所谓了，反正明香在意卡路里也是事实。"
+},
+{
+"name": "CO_09_L_S01B.cst",
+"recs": 30,
+"chars": 402,
+"enc": "gbk",
+"lines": 231,
+"speakers": {
+"Aries": 7,
+"阳一": 4
+},
+"first": "…才不会舔。",
+"last": "…好像看到了什么不得了的东西啊。"
+},
+{
+"name": "CO_09_L_S01C.cst",
+"recs": 4,
+"chars": 25,
+"enc": "gbk",
+"lines": 33,
+"speakers": {
+"Aries": 1
+},
+"first": "互，互相舔是什么鬼！？",
+"last": "重新选！"
+},
+{
+"name": "CO_09_L_S02A.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_09_L_S02B.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_09_L_S02Z.cst",
+"recs": 388,
+"chars": 5809,
+"enc": "gbk",
+"lines": 3801,
+"speakers": {
+"Aries": 75,
+"阳一": 70,
+"明香": 43,
+"乔尼": 34,
+"Aqua": 33,
+"声音": 9
+},
+"first": "「雨已经停了」",
+"last": "「问题是，谁去夺取钥匙呢……」"
+},
+{
+"name": "CO_09_L_S03A.cst",
+"recs": 269,
+"chars": 3433,
+"enc": "gbk",
+"lines": 1883,
+"speakers": {
+"阳一": 53,
+"Aries": 43,
+"Aqua": 9,
+"明香": 7,
+"乔尼": 6,
+"明香&Aqua": 1
+},
+"first": "这是与制作火箭相关的我和Ａｒｉｅｓ的问题。",
+"last": "毕竟，地球上的常识对这家伙不适用——。"
+},
+{
+"name": "CO_09_L_S03B.cst",
+"recs": 120,
+"chars": 1642,
+"enc": "gbk",
+"lines": 1522,
+"speakers": {
+"Aqua": 28,
+"阳一": 25,
+"明香": 19,
+"Aries": 8,
+"声音": 2,
+"乔尼": 2
+},
+"first": "——果然，这儿应该与Ａｑｕａ一起去。",
+"last": "——正像是，这片天空一般。"
+},
+{
+"name": "CO_09_L_S03C.cst",
+"recs": 393,
+"chars": 6138,
+"enc": "gbk",
+"lines": 4107,
+"speakers": {
+"阳一": 106,
+"明香": 97,
+"乔尼": 35,
+"Aqua": 22,
+"Aries": 8,
+"声音": 1
+},
+"first": "终于，到了使出这一招的日子了——。",
+"last": "我选择了——。"
+},
+{
+"name": "CO_09_L_S03Z.cst",
+"recs": 219,
+"chars": 3666,
+"enc": "gbk",
+"lines": 1010,
+"speakers": {
+"阳一": 39,
+"银河": 24,
+"Aries": 21,
+"明香": 18,
+"Aqua": 15,
+"声音": 7
+},
+"first": "从乔尼那马不停蹄地逃啊逃，回过神来已经跑到了繁华街那一带。",
+"last": "那个样子，惊人的技术能力，有点…"
+},
+{
+"name": "CO_09_L_S04A.cst",
+"recs": 2,
+"chars": 36,
+"enc": "gbk",
+"lines": 12,
+"speakers": {},
+"first": "是啊，完全没有拘泥于蓝色的必要不是吗。",
+"last": "这里就相信明香的话，按红色的按钮！"
+},
+{
+"name": "CO_09_L_S04B.cst",
+"recs": 63,
+"chars": 912,
+"enc": "gbk",
+"lines": 707,
+"speakers": {
+"阳一": 13,
+"Aqua": 12,
+"Aries": 10,
+"乔尼": 6,
+"明香": 6
+},
+"first": "向着放在蓝色按钮的手指中注入力量！",
+"last": "「嗯，嗯！！」"
+},
+{
+"name": "CO_10.cst",
+"recs": 180,
+"chars": 3081,
+"enc": "gbk",
+"lines": 1822,
+"speakers": {
+"银河": 49,
+"明香": 16,
+"Aqua": 14,
+"阳一": 9,
+"？": 2,
+"Aries": 2
+},
+"first": "―――，不是我的家人。",
+"last": "那么，要和谁组队…？"
+},
+{
+"name": "CO_10_CO_10_L_S02A.cst",
+"recs": 82,
+"chars": 1195,
+"enc": "gbk",
+"lines": 464,
+"speakers": {
+"Aries": 27,
+"阳一": 19
+},
+"first": "「嗯，没关系」",
+"last": "我觉得这样一定就行了。"
+},
+{
+"name": "CO_10_CO_10_L_S02B.cst",
+"recs": 98,
+"chars": 1204,
+"enc": "gbk",
+"lines": 575,
+"speakers": {
+"阳一": 6,
+"Aries": 6,
+"？": 2
+},
+"first": "不行…只有这个是不行的…",
+"last": "\\n \\n ＥＮＤ『消失的Aries』"
+},
+{
+"name": "CO_10_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_10_L_S01A.cst",
+"recs": 132,
+"chars": 1879,
+"enc": "gbk",
+"lines": 1032,
+"speakers": {
+"银河": 30,
+"阳一": 19,
+"Aries": 7,
+"Aqua": 5,
+"明香": 2
+},
+"first": "雨宫银河——。",
+"last": "……抱歉。"
+},
+{
+"name": "CO_10_L_S01B.cst",
+"recs": 331,
+"chars": 5231,
+"enc": "gbk",
+"lines": 2885,
+"speakers": {
+"阳一": 71,
+"Aqua": 61,
+"Aries": 27,
+"明香": 23,
+"银河": 9,
+"？": 1
+},
+"first": "——Ａｑｕａ，谜团重重的少女。",
+"last": "为什么那家伙会如此渴望鲜血啊…"
+},
+{
+"name": "CO_10_L_S01C.cst",
+"recs": 332,
+"chars": 4559,
+"enc": "gbk",
+"lines": 2594,
+"speakers": {
+"阳一": 49,
+"Aqua": 41,
+"Aries": 27,
+"明香": 11,
+"银河": 4,
+"声音": 1
+},
+"first": "——果然，只有选择Ａｒｉｅｓ。",
+"last": "唉，正所谓运气也是实力的一部分啊……"
+},
+{
+"name": "CO_10_L_S01D.cst",
+"recs": 315,
+"chars": 4383,
+"enc": "gbk",
+"lines": 2270,
+"speakers": {
+"明香": 64,
+"阳一": 55,
+"Aqua": 19,
+"Aries": 16,
+"银河": 13
+},
+"first": "回过神来，其他成员已经向各地散去了。",
+"last": "异次元展开，就交给异次元的人们吧。"
+},
+{
+"name": "CO_10_L_S01Z.cst",
+"recs": 581,
+"chars": 8301,
+"enc": "gbk",
+"lines": 3906,
+"speakers": {
+"阳一": 114,
+"Aries": 101,
+"银河": 43,
+"Aqua": 25,
+"明香": 20,
+"声音": 2
+},
+"first": "「……」",
+"last": "那样的话——。"
+},
+{
+"name": "CO_10_L_S02.cst",
+"recs": 1,
+"chars": 10,
+"enc": "gbk",
+"lines": 15,
+"speakers": {
+"Aries": 1
+},
+"first": "「阳一…不行…吗？」",
+"last": "「阳一…不行…吗？」"
+},
+{
+"name": "CO_11.cst",
+"recs": 486,
+"chars": 6802,
+"enc": "gbk",
+"lines": 3276,
+"speakers": {
+"阳一": 116,
+"Aries": 76,
+"银河": 40,
+"明香": 16,
+"秋樱": 6,
+"？": 2
+},
+"first": "―――的身体是炙热的。",
+"last": "是说像昨天那样帮忙制作火箭吗？"
+},
+{
+"name": "CO_11_CO_11_L_S01A.cst",
+"recs": 39,
+"chars": 526,
+"enc": "gbk",
+"lines": 141,
+"speakers": {
+"Aries": 4,
+"阳一": 2
+},
+"first": "眼前是伸手能及的女孩子的身体，已经不能再忍耐了。",
+"last": "\\n \\n ＥＮＤ『FallingStar』"
+},
+{
+"name": "CO_11_CO_11_L_S01B.cst",
+"recs": 49,
+"chars": 756,
+"enc": "gbk",
+"lines": 217,
+"speakers": {
+"阳一": 15,
+"Aries": 13
+},
+"first": "——不对。",
+"last": "我们一直进行着漫无边际的闲聊。"
+},
+{
+"name": "CO_11_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_11_L_S01.cst",
+"recs": 1,
+"chars": 10,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "还是说，更加………。",
+"last": "还是说，更加………。"
+},
+{
+"name": "CO_12.cst",
+"recs": 370,
+"chars": 5444,
+"enc": "gbk",
+"lines": 2577,
+"speakers": {
+"阳一": 75,
+"Aries": 62,
+"银河": 25
+},
+"first": "红色。",
+"last": "……"
+},
+{
+"name": "CO_12_CO_12_L_J01Z.cst",
+"recs": 49,
+"chars": 852,
+"enc": "gbk",
+"lines": 304,
+"speakers": {
+"Aqua": 29,
+"阳一": 7
+},
+"first": "「你要是站在那里不动，我也不会对你做什么」",
+"last": "然而现在……"
+},
+{
+"name": "CO_12_CO_12_L_S01A.cst",
+"recs": 107,
+"chars": 1546,
+"enc": "gbk",
+"lines": 976,
+"speakers": {
+"Aries": 12,
+"阳一": 10
+},
+"first": "照片真是不可思议的东西。",
+"last": "如果说，以我对无聊过往的回忆作为交换，能换来Ａｒｉｅｓ的幸福的话………"
+},
+{
+"name": "CO_12_CO_12_L_S01B.cst",
+"recs": 29,
+"chars": 348,
+"enc": "gbk",
+"lines": 225,
+"speakers": {
+"阳一": 5,
+"Aries": 4
+},
+"first": "这是不能看的东西——我的直觉这样告诉我。",
+"last": "然而那个时候，我真的不该打开门的。"
+},
+{
+"name": "CO_12_CO_12_L_S01Z.cst",
+"recs": 189,
+"chars": 3033,
+"enc": "gbk",
+"lines": 1247,
+"speakers": {
+"西园寺明": 55,
+"阳一": 26,
+"男人": 2
+},
+"first": "「对不起，明香。刚才一直大扫除中…」",
+"last": "失去主人的房间十分寒冷，此刻我的心情如临深渊。"
+},
+{
+"name": "CO_12_CO_12_L_S02A.cst",
+"recs": 41,
+"chars": 487,
+"enc": "gbk",
+"lines": 195,
+"speakers": {
+"阳一": 15,
+"Aries": 10,
+"二人": 1
+},
+"first": "「不行不行不行，不能做这样的事情！」",
+"last": "但是…我们的非日常还远未结束。"
+},
+{
+"name": "CO_12_CO_12_L_S02B.cst",
+"recs": 44,
+"chars": 470,
+"enc": "gbk",
+"lines": 261,
+"speakers": {},
+"first": "已经不想抵抗了。",
+"last": "\\n \\n ＥＮＤ『洁白世界』"
+},
+{
+"name": "CO_12_CO_12_L_S05A.cst",
+"recs": 142,
+"chars": 1927,
+"enc": "gbk",
+"lines": 865,
+"speakers": {
+"阳一": 24,
+"银河": 17,
+"Aqua": 14
+},
+"first": "对了…Ａｒｉｅｓ刚才问过我。",
+"last": "然而——Ａｑｕａ的嘴角，并没有和那日一样洋溢着愉悦的微笑。"
+},
+{
+"name": "CO_12_CO_12_L_S05B.cst",
+"recs": 32,
+"chars": 366,
+"enc": "gbk",
+"lines": 217,
+"speakers": {
+"阳一": 4
+},
+"first": "对了…和Ａｒｉｅｓ相遇的场所…",
+"last": "「Ａｒｉｅｓ………」"
+},
+{
+"name": "CO_12_CO_12_L_S05C.cst",
+"recs": 38,
+"chars": 454,
+"enc": "gbk",
+"lines": 281,
+"speakers": {
+"明香": 10,
+"阳一": 8
+},
+"first": "…回答很简单",
+"last": "我们在房屋前分开，各自朝不同方向奔去。"
+},
+{
+"name": "CO_12_CO_12_L_S05Z.cst",
+"recs": 16,
+"chars": 234,
+"enc": "gbk",
+"lines": 199,
+"speakers": {},
+"first": "你，在哪里—。",
+"last": "\\n \\n ＥＮＤ『烟雨』"
+},
+{
+"name": "CO_12_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_12_L_J01.cst",
+"recs": 5,
+"chars": 105,
+"enc": "gbk",
+"lines": 58,
+"speakers": {
+"Aqua": 3,
+"阳一": 1
+},
+"first": "「啊啦…真让人怀念」",
+"last": "可恶……虚张声势被识破了么。"
+},
+{
+"name": "CO_12_L_J02.cst",
+"recs": 40,
+"chars": 533,
+"enc": "gbk",
+"lines": 209,
+"speakers": {
+"阳一": 5,
+"Aries": 1
+},
+"first": "打开的窗帘。",
+"last": "在一片昏暗中寻找，只要先于那个男人找到就赢了！"
+},
+{
+"name": "CO_12_L_K01.cst",
+"recs": 10,
+"chars": 140,
+"enc": "gbk",
+"lines": 93,
+"speakers": {},
+"first": "……",
+"last": "\\n \\n ＥＮＤ『无钥之锁』"
+},
+{
+"name": "CO_12_L_S01.cst",
+"recs": 1,
+"chars": 5,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "…………。",
+"last": "…………。"
+},
+{
+"name": "CO_12_L_S02.cst",
+"recs": 1,
+"chars": 10,
+"enc": "gbk",
+"lines": 14,
+"speakers": {},
+"first": "那么我将……………。",
+"last": "那么我将……………。"
+},
+{
+"name": "CO_12_L_S05.cst",
+"recs": 1,
+"chars": 16,
+"enc": "gbk",
+"lines": 14,
+"speakers": {},
+"first": "好好想想…Ａｒｉｅｓ现在在哪儿？",
+"last": "好好想想…Ａｒｉｅｓ现在在哪儿？"
+},
+{
+"name": "CO_12_L_S07A.cst",
+"recs": 134,
+"chars": 1671,
+"enc": "gbk",
+"lines": 844,
+"speakers": {
+"Aqua": 33,
+"阳一": 17
+},
+"first": "不……",
+"last": "没错，Ａｒｉｅｓ就在那里！那个地方！！"
+},
+{
+"name": "CO_12_L_S07B.cst",
+"recs": 101,
+"chars": 1336,
+"enc": "gbk",
+"lines": 544,
+"speakers": {
+"Aqua": 27,
+"阳一": 23
+},
+"first": "没错……这么愚蠢的决断我绝对不会做的。",
+"last": "我向那个场所走过去。"
+},
+{
+"name": "CO_12_L_S07Z.cst",
+"recs": 175,
+"chars": 2412,
+"enc": "gbk",
+"lines": 958,
+"speakers": {
+"Aries": 60,
+"阳一": 30,
+"？": 1
+},
+"first": "这是每日必做的功课。",
+"last": "那是意识最深处的，原本不会被触碰到的地方。"
+},
+{
+"name": "CO_13.cst",
+"recs": 427,
+"chars": 5702,
+"enc": "gbk",
+"lines": 2406,
+"speakers": {
+"阳一": 107,
+"Aries": 35,
+"？": 29,
+"明香": 23,
+"西园寺明": 11,
+"Aqua": 10
+},
+"first": "我有个妹妹。",
+"last": "『那还真是荣幸呢。』"
+},
+{
+"name": "CO_13_CO_13_L_J01Z.cst",
+"recs": 152,
+"chars": 2210,
+"enc": "gbk",
+"lines": 864,
+"speakers": {
+"阳一": 27,
+"Aqua": 25,
+"银河": 22,
+"？": 1
+},
+"first": "『只是Ａｒｉｅｓ的事情吗？是啊，她还在这里呢』",
+"last": "「是」"
+},
+{
+"name": "CO_13_L_J01.cst",
+"recs": 12,
+"chars": 193,
+"enc": "gbk",
+"lines": 49,
+"speakers": {
+"Aqua": 6,
+"阳一": 6
+},
+"first": "『昨天也是。你以为我会真的把你杀了吗？』",
+"last": "「真是的，你还真爱捉弄人啊。」"
+},
+{
+"name": "CO_14.cst",
+"recs": 353,
+"chars": 4795,
+"enc": "gbk",
+"lines": 2598,
+"speakers": {
+"银河": 61,
+"阳一": 60,
+"Aries": 11
+},
+"first": "………………",
+"last": "这片天空，是如此的美丽——"
+},
+{
+"name": "CO_14_STAFF_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_15.cst",
+"recs": 120,
+"chars": 1691,
+"enc": "gbk",
+"lines": 644,
+"speakers": {
+"阳一": 12,
+"Aqua": 3
+},
+"first": "２０５０年，初夏。",
+"last": "「你觉得，这样真的好么――？」"
+},
+{
+"name": "CO_15_NO_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_15_NOSRSET.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_15_YOKOKU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_15_YOKOKU_SKIPOK.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "CO_16.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_001.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_002.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_003.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_004.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_005.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_006.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_007.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_008.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_009.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_010.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_011.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_012.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_013.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_014.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_015.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_016.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_017.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_018.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_019.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_020.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_021.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_022.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_023.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_024.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_025.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_026.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_100.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_101.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_102.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_103.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_104.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_105.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_106.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_107.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_108.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_109.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_110.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_111.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_112.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_113.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_114.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_115.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_116.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_117.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_118.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_119.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_120.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_121.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_122.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_123.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_124.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_125.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_126.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_127.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_128.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_129.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_130.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_131.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_132.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_133.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_134.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_135.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_136.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_137.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_138.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_139.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_140.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_141.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_142.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_143.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_144.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_145.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_146.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_147.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_148.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_149.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_150.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_151.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_152.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_153.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_154.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_155.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_156.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_157.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_158.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_159.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_160.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_161.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_162.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_163.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_164.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_165.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_166.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_167.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_168.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_169.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_170.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_171.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_172.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_173.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_174.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_175.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_176.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_177.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_178.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_179.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_180.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_181.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_182.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_183.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "END_LIST_L_184.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "EX_99.cst",
+"recs": 5,
+"chars": 66,
+"enc": "gbk",
+"lines": 124,
+"speakers": {
+"大吾": 2,
+"明": 1,
+"Aqua": 1,
+"Aries": 1
+},
+"first": "「哦，完成了」",
+"last": "「啊哈哈，说的也是啊！」"
+},
+{
+"name": "EX_A0.cst",
+"recs": 50,
+"chars": 1170,
+"enc": "gbk",
+"lines": 501,
+"speakers": {},
+"first": "黯然无光的森林。",
+"last": "被称为宫浦的，比这里更南的城市里发生的事。"
+},
+{
+"name": "EX_A1.cst",
+"recs": 381,
+"chars": 9923,
+"enc": "gbk",
+"lines": 1410,
+"speakers": {},
+"first": "「请起床，大小姐。时间要差不多了」",
+"last": "「大小姐，欢迎来到我们的天文部」"
+},
+{
+"name": "EX_A1A.cst",
+"recs": 52,
+"chars": 1280,
+"enc": "gbk",
+"lines": 256,
+"speakers": {},
+"first": "interlude１",
+"last": "\\n\\n interlude１ END"
+},
+{
+"name": "EX_A1B.cst",
+"recs": 67,
+"chars": 1907,
+"enc": "gbk",
+"lines": 203,
+"speakers": {},
+"first": "在归程的车上，红叶发出了更重的叹息。宛如恋爱中的少女那样娇艳，那么可爱。",
+"last": "红叶坐着的轿车，像滑行一样向市中心驶去。"
+},
+{
+"name": "EX_A2.cst",
+"recs": 222,
+"chars": 6015,
+"enc": "gbk",
+"lines": 823,
+"speakers": {},
+"first": "地球正在被外星人侵略着。他们悄无声息地飞来地球诱拐地球人，进行着难以言喻的人体实验。",
+"last": "手腕的痛楚，不知何时就消失了。"
+},
+{
+"name": "EX_A2A.cst",
+"recs": 26,
+"chars": 721,
+"enc": "gbk",
+"lines": 199,
+"speakers": {},
+"first": "interlude２",
+"last": "\\n\\n interlude２ END"
+},
+{
+"name": "EX_A2B.cst",
+"recs": 667,
+"chars": 17510,
+"enc": "gbk",
+"lines": 2223,
+"speakers": {},
+"first": "从市中心坐电车晃荡了五个多钟。要是坐新干线的话一定会到得更快吧，但红叶坚持一定要坐电车。对红叶来说，旅行就以飞机或者新干线为中心，但合宿=坐",
+"last": "就这样，四个人的合宿带着让人讨厌的余味落幕了。"
+},
+{
+"name": "EX_A2C.cst",
+"recs": 32,
+"chars": 1195,
+"enc": "gbk",
+"lines": 207,
+"speakers": {},
+"first": "interlude３",
+"last": "\\n\\n interlude３ END"
+},
+{
+"name": "EX_A3.cst",
+"recs": 205,
+"chars": 4980,
+"enc": "gbk",
+"lines": 855,
+"speakers": {},
+"first": "就算是漫长的暑假迎来终结，大学再次开学之际，平稳的日常也没有光临东条家。现在的东条家被人当成国贼，战犯一样的存在。东条家的人全都是日本人的敌",
+"last": "于是，红叶的记忆中断了。"
+},
+{
+"name": "EX_A3A.cst",
+"recs": 33,
+"chars": 735,
+"enc": "gbk",
+"lines": 250,
+"speakers": {},
+"first": "interlude４",
+"last": "\\n\\n interlude４ END"
+},
+{
+"name": "EX_A4.cst",
+"recs": 333,
+"chars": 8011,
+"enc": "gbk",
+"lines": 1449,
+"speakers": {},
+"first": "外星人是存在的。",
+"last": "来到了宇宙开发与向日葵的城镇，宫浦————为了总有一天能在此地再会。"
+},
+{
+"name": "EX_A4_STAFF_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "EX_A5.cst",
+"recs": 89,
+"chars": 2655,
+"enc": "gbk",
+"lines": 412,
+"speakers": {},
+"first": "宗一郎今天也在替西邦大学保健中心干杂活。中心早就到了闭馆的时间，因此已经不会有人来诊察室了。但这对宗一郎来说反而是件好事。",
+"last": "\\n to be continued to himawari．．．"
+},
+{
+"name": "EX_A5_NO_KAISOU_END.cst",
+"recs": 9,
+"chars": 62,
+"enc": "gbk",
+"lines": 33,
+"speakers": {},
+"first": "\\r",
+"last": "\\nto be continued to himawari丏丏丏"
+},
+{
+"name": "EX_A5_XX_TITLE_NOCHANGE.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "EX_B0.cst",
+"recs": 56,
+"chars": 1507,
+"enc": "gbk",
+"lines": 472,
+"speakers": {},
+"first": "我常常梦想。",
+"last": "发生在日本领空９６００米高处的事件。"
+},
+{
+"name": "EX_B1.cst",
+"recs": 346,
+"chars": 8280,
+"enc": "gbk",
+"lines": 1263,
+"speakers": {},
+"first": "炎热又潮湿的一日。",
+"last": "「这是神的容器。」"
+},
+{
+"name": "EX_B1A.cst",
+"recs": 33,
+"chars": 549,
+"enc": "gbk",
+"lines": 209,
+"speakers": {},
+"first": "interlude１",
+"last": "\\n\\n interlude１ END"
+},
+{
+"name": "EX_B2.cst",
+"recs": 350,
+"chars": 8366,
+"enc": "gbk",
+"lines": 1221,
+"speakers": {},
+"first": "我一直在回忆关于羽芝的种种往事。",
+"last": "我还要在这个被诅咒的小岛上住多久？"
+},
+{
+"name": "EX_B2A.cst",
+"recs": 37,
+"chars": 741,
+"enc": "gbk",
+"lines": 217,
+"speakers": {},
+"first": "interlude２",
+"last": "\\n\\n interlude２ END"
+},
+{
+"name": "EX_B2B.cst",
+"recs": 182,
+"chars": 4163,
+"enc": "gbk",
+"lines": 696,
+"speakers": {},
+"first": "爬上楼梯朝走廊左拐后，我终于从他们俩的回声中解脱了出来。",
+"last": "这便是在岩鞠岛第二天晚上发生的最后一件事。"
+},
+{
+"name": "EX_B3.cst",
+"recs": 251,
+"chars": 6421,
+"enc": "gbk",
+"lines": 928,
+"speakers": {},
+"first": "以前加入空自的时候我能不依靠闹钟在规定的时间醒来。现在我看了眼刚系好的手表：０７:００――一如既往的时间。",
+"last": "我们只出现了一位牺牲者对吧……看起来这些事触发了日向博士的某些开关。"
+},
+{
+"name": "EX_B3A.cst",
+"recs": 42,
+"chars": 1328,
+"enc": "gbk",
+"lines": 227,
+"speakers": {},
+"first": "interlude３",
+"last": "\\n\\n interlude３ END"
+},
+{
+"name": "EX_B3B.cst",
+"recs": 366,
+"chars": 9852,
+"enc": "gbk",
+"lines": 1171,
+"speakers": {},
+"first": "「……密室？」",
+"last": "我在这个时候理解了我必须找出真凶的理由。"
+},
+{
+"name": "EX_B4.cst",
+"recs": 114,
+"chars": 2970,
+"enc": "gbk",
+"lines": 552,
+"speakers": {},
+"first": "「早上好，岛崎君，红叶小姐。今天早上你们是一起来的啊」",
+"last": "我所能做的依然是保护红叶，让她平安地回到本土上去。"
+},
+{
+"name": "EX_B4A.cst",
+"recs": 56,
+"chars": 1802,
+"enc": "gbk",
+"lines": 285,
+"speakers": {},
+"first": "interlude４",
+"last": "\\n\\n interlude４ END"
+},
+{
+"name": "EX_B4B.cst",
+"recs": 390,
+"chars": 9784,
+"enc": "gbk",
+"lines": 1397,
+"speakers": {},
+"first": "在屋内转了一圈后我们回到了房间中，讨论着无聊的问题打发时间。",
+"last": "一声枪响划破了黑夜的宁静。"
+},
+{
+"name": "EX_B5.cst",
+"recs": 183,
+"chars": 4586,
+"enc": "gbk",
+"lines": 860,
+"speakers": {},
+"first": "我们房间和日向博士的房间相距约１５米，可以很清楚地从房间对面的楼梯口那看到。",
+"last": "回头望去，岩鞠岛已消失在地平线的边缘――。"
+},
+{
+"name": "EX_B5A.cst",
+"recs": 41,
+"chars": 1028,
+"enc": "gbk",
+"lines": 232,
+"speakers": {},
+"first": "interlude５",
+"last": "\\n\\n interlude５ END"
+},
+{
+"name": "EX_B5B.cst",
+"recs": 59,
+"chars": 1285,
+"enc": "gbk",
+"lines": 242,
+"speakers": {},
+"first": "盛夏中的鹿儿岛县宫浦市。我再一次踏上这片土地。不管是刺眼的阳光，还是柏油路的反光，还是蝉唧唧的叫声，一切都和往常一样。",
+"last": "我无法原谅他。"
+},
+{
+"name": "EX_B6.cst",
+"recs": 197,
+"chars": 5870,
+"enc": "gbk",
+"lines": 846,
+"speakers": {},
+"first": "那天也是盛夏的日子。",
+"last": "「――――岛崎道之，准备出击」"
+},
+{
+"name": "EX_B6_NO_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "EX_B6_STAFF_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "EX_B6_XX_HISTROY_NOCHANGE.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "EX_CA.cst",
+"recs": 22,
+"chars": 396,
+"enc": "gbk",
+"lines": 263,
+"speakers": {},
+"first": "１５７，６８０，０００",
+"last": "——今天，减算依旧继续着——"
+},
+{
+"name": "EX_CB.cst",
+"recs": 33,
+"chars": 622,
+"enc": "gbk",
+"lines": 317,
+"speakers": {},
+"first": "这是炎热的一天。",
+"last": "意识过来时，梅雨也停了，\\n在即将要迎来夏天的那个时候…"
+},
+{
+"name": "EX_CC.cst",
+"recs": 47,
+"chars": 881,
+"enc": "gbk",
+"lines": 297,
+"speakers": {},
+"first": "『我想造出绝对不会沉没的船』",
+"last": "那时候的我…\\n完全看不到。"
+},
+{
+"name": "EX_CD.cst",
+"recs": 34,
+"chars": 586,
+"enc": "gbk",
+"lines": 242,
+"speakers": {},
+"first": "电视新闻上报道。",
+"last": "别说看这个世界的尽头，\\n还来不及看到下一个陆地之前…"
+},
+{
+"name": "EX_CE.cst",
+"recs": 23,
+"chars": 361,
+"enc": "gbk",
+"lines": 234,
+"speakers": {},
+"first": "这天夜里。\\n。刚过十二点的时候",
+"last": "那天，没有收到千秋的回信。"
+},
+{
+"name": "EX_CF.cst",
+"recs": 47,
+"chars": 747,
+"enc": "gbk",
+"lines": 294,
+"speakers": {},
+"first": "到了第二天早晨，\\n医院立马变得喧闹起来。",
+"last": "我……不，我，一定会——"
+},
+{
+"name": "EX_CG.cst",
+"recs": 22,
+"chars": 383,
+"enc": "gbk",
+"lines": 230,
+"speakers": {},
+"first": "从那以后，\\n几乎每天都在跟阳一君在一块儿玩。",
+"last": "只有我自己，\\n在窗口一直俯瞰着……"
+},
+{
+"name": "EX_CH.cst",
+"recs": 25,
+"chars": 350,
+"enc": "gbk",
+"lines": 223,
+"speakers": {},
+"first": "…减算的日子继续着。",
+"last": "……回过神来，\\n我已经穿上了薄薄的外套——"
+},
+{
+"name": "EX_CI.cst",
+"recs": 20,
+"chars": 351,
+"enc": "gbk",
+"lines": 231,
+"speakers": {},
+"first": "由宫浦去往东京，\\n坐渡轮经过德岛约要一天半。",
+"last": "无论是谁，都在减算着的每天中活着………"
+},
+{
+"name": "EX_CJ.cst",
+"recs": 15,
+"chars": 278,
+"enc": "gbk",
+"lines": 200,
+"speakers": {},
+"first": "——圣诞节的早上。",
+"last": "好想…再一次看见那时的笑容。"
+},
+{
+"name": "EX_CK.cst",
+"recs": 23,
+"chars": 416,
+"enc": "gbk",
+"lines": 216,
+"speakers": {},
+"first": "大学生们已经放了寒假。",
+"last": "……绝不沉没的船，并不存在。"
+},
+{
+"name": "EX_CL.cst",
+"recs": 24,
+"chars": 377,
+"enc": "gbk",
+"lines": 219,
+"speakers": {},
+"first": "这，连航海都称不上。",
+"last": "与曾经的那个男孩再会了。"
+},
+{
+"name": "EX_CM.cst",
+"recs": 23,
+"chars": 376,
+"enc": "gbk",
+"lines": 247,
+"speakers": {},
+"first": "１５７，６８０，０００",
+"last": "一定，会灿烂地绽放——"
+},
+{
+"name": "EX_CM_NO_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "EX_CM_STAFF_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "keyword0_init.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "keyword1_arclr.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "keyword2_paclr.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "keyword3_aqclr.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "keyword4_akclr.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "keyword5_kmclr.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "keyword6_kgclr.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "OMAKE.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "OMAKE_MV_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "OMAKE_MV01.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "OMAKE_MV02.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "OMAKE_MV03.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "PA_00.cst",
+"recs": 77,
+"chars": 1118,
+"enc": "gbk",
+"lines": 611,
+"speakers": {
+"Aqua": 16,
+"Aries": 12
+},
+"first": "——这里非常的寒冷。",
+"last": "仅有两名乘客，船正向着汪洋大海扬帆起航——。"
+},
+{
+"name": "PA_01.cst",
+"recs": 986,
+"chars": 14659,
+"enc": "gbk",
+"lines": 7527,
+"speakers": {
+"Aqua": 187,
+"Aoi": 133,
+"宗一郎": 71,
+"Aries": 65,
+"明": 21,
+"男人": 14
+},
+"first": "宇宙。",
+"last": "与神秘男子的相遇。"
+},
+{
+"name": "PA_02.cst",
+"recs": 1220,
+"chars": 16984,
+"enc": "gbk",
+"lines": 9877,
+"speakers": {
+"Aqua": 278,
+"大吾": 203,
+"Aoi": 59,
+"男人": 43,
+"Aries": 32,
+"宗一郎": 27
+},
+"first": "最初觉得，他们是群古怪的人。",
+"last": "………………"
+},
+{
+"name": "PA_03.cst",
+"recs": 1318,
+"chars": 17817,
+"enc": "gbk",
+"lines": 10917,
+"speakers": {
+"Aqua": 279,
+"大吾": 136,
+"Aoi": 114,
+"Aries": 84,
+"宗一郎": 49,
+"？": 14
+},
+"first": "那是废弃屋中的一间屋子。",
+"last": "啊啊，哪怕一次也好，让我过一天普通的生活吧…"
+},
+{
+"name": "PA_04.cst",
+"recs": 1262,
+"chars": 18872,
+"enc": "gbk",
+"lines": 9001,
+"speakers": {
+"大吾": 249,
+"Aqua": 217,
+"Aries": 86,
+"明": 56,
+"Aoi": 25,
+"明香里": 24
+},
+"first": "「明——，把扳手递给我」",
+"last": "「………………」"
+},
+{
+"name": "PA_05.cst",
+"recs": 1066,
+"chars": 15215,
+"enc": "gbk",
+"lines": 8306,
+"speakers": {
+"Aqua": 181,
+"大吾": 118,
+"Aoi": 91,
+"Aries": 50,
+"宗一郎": 45,
+"明香里": 32
+},
+"first": "「前辈，马上就要毕业了呢」",
+"last": "那张脸看起来还是一如既往的开朗，对此，我有些不甘心…"
+},
+{
+"name": "PA_06.cst",
+"recs": 1206,
+"chars": 17624,
+"enc": "gbk",
+"lines": 6934,
+"speakers": {
+"Aqua": 200,
+"宗一郎": 151,
+"Aries": 76,
+"大吾": 31,
+"明香里": 22,
+"明": 15
+},
+"first": "「哇，这夸张的伤是怎么搞得」",
+"last": "随着一声闷响，整个世界开始摇晃，意识瞬间中断。"
+},
+{
+"name": "PA_07.cst",
+"recs": 1009,
+"chars": 15631,
+"enc": "gbk",
+"lines": 7018,
+"speakers": {
+"男人": 155,
+"宗一郎": 130,
+"Aqua": 121,
+"大吾": 95,
+"Aries": 14,
+"明香里": 13
+},
+"first": "………………",
+"last": "宗一郎又摆出了那副有些可爱的为难的表情。"
+},
+{
+"name": "PA_08.cst",
+"recs": 823,
+"chars": 11953,
+"enc": "gbk",
+"lines": 5668,
+"speakers": {
+"Aqua": 131,
+"明": 129,
+"Aries": 59,
+"Aoi": 44,
+"明香里": 33
+},
+"first": "一开始，我认为那里是令人发毛的地方。",
+"last": "——为了让我们，抓住属于自己的Ｈａｐｐｙ Ｅｎｄ。"
+},
+{
+"name": "PA_09.cst",
+"recs": 651,
+"chars": 9271,
+"enc": "gbk",
+"lines": 4594,
+"speakers": {
+"Aqua": 136,
+"大吾": 85,
+"Aries": 46,
+"明香里": 24,
+"Aoi": 16,
+"宗一郎": 15
+},
+"first": "「辉夜计划中止的事是真的吗？」",
+"last": "――――将心给封锁住。"
+},
+{
+"name": "PA_10.cst",
+"recs": 112,
+"chars": 1552,
+"enc": "gbk",
+"lines": 629,
+"speakers": {
+"明": 33,
+"明香里": 23,
+"Aqua": 1
+},
+"first": "前辈乘坐的飞船失去了联络。",
+"last": "……抱歉………"
+},
+{
+"name": "PA_11.cst",
+"recs": 539,
+"chars": 7290,
+"enc": "gbk",
+"lines": 3444,
+"speakers": {
+"大吾": 134,
+"Aqua": 63,
+"明香里": 16,
+"明": 4,
+"？": 3
+},
+"first": "——已经不行了。",
+"last": "所以你会帮忙的吧――明香里。"
+},
+{
+"name": "PA_12.cst",
+"recs": 454,
+"chars": 7365,
+"enc": "gbk",
+"lines": 2634,
+"speakers": {
+"大吾": 142,
+"Aqua": 72,
+"明香里": 29,
+"宗一郎": 28,
+"声音": 1
+},
+"first": "久违地见到了日向老师。",
+"last": "——说不定，这是想要拯救大吾的明香里的思念所引发的奇迹。"
+},
+{
+"name": "PA_13.cst",
+"recs": 603,
+"chars": 9557,
+"enc": "gbk",
+"lines": 4397,
+"speakers": {
+"Aqua": 111,
+"大吾": 75,
+"Aries": 48,
+"明香里": 35,
+"宗一郎": 29,
+"声音": 1
+},
+"first": "我是个体弱多病的人。",
+"last": "那个实验室——曾是我诞生的地方。"
+},
+{
+"name": "PA_14.cst",
+"recs": 558,
+"chars": 8929,
+"enc": "gbk",
+"lines": 3297,
+"speakers": {
+"Aqua": 101,
+"大吾": 86,
+"明香里": 22,
+"阳一": 19,
+"Aries": 18,
+"Aoi": 17
+},
+"first": "一直都在考虑。",
+"last": "「……明香里的……忌日……？」"
+},
+{
+"name": "PA_15.cst",
+"recs": 599,
+"chars": 7986,
+"enc": "gbk",
+"lines": 2943,
+"speakers": {
+"Aqua": 101,
+"明香里": 77,
+"大吾": 41,
+"宗一郎": 37,
+"Aries": 25,
+"Aoi": 17
+},
+"first": "预产期已定。",
+"last": "——现在，所有的手牌，都在我手中。"
+},
+{
+"name": "PA_15_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "PA_15_L_S01.cst",
+"recs": 1,
+"chars": 5,
+"enc": "gbk",
+"lines": 13,
+"speakers": {},
+"first": "我要――。",
+"last": "我要――。"
+},
+{
+"name": "PA_15_PA_15_L_S01A.cst",
+"recs": 84,
+"chars": 1027,
+"enc": "gbk",
+"lines": 520,
+"speakers": {
+"Aqua": 18,
+"Aries": 8
+},
+"first": "「想和大吾在一起」",
+"last": "\\n \\n ＥＮＤ『启程』"
+},
+{
+"name": "PA_15_PA_15_L_S01B.cst",
+"recs": 356,
+"chars": 4643,
+"enc": "gbk",
+"lines": 2179,
+"speakers": {
+"Aqua": 93,
+"大吾": 60,
+"Aries": 7
+},
+"first": "「——别说傻话！」",
+"last": "——谢谢你，大吾。"
+},
+{
+"name": "PA_16.cst",
+"recs": 1142,
+"chars": 14804,
+"enc": "gbk",
+"lines": 8741,
+"speakers": {
+"Aqua": 188,
+"大吾": 187,
+"明": 160,
+"明香里": 46,
+"Aries": 27,
+"声音": 1
+},
+"first": "——我很快就要死了。",
+"last": "——星之海，以及比那更远的地方——。"
+},
+{
+"name": "PA_16_STAFF_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "PA_17.cst",
+"recs": 1761,
+"chars": 23041,
+"enc": "gbk",
+"lines": 11175,
+"speakers": {
+"大吾": 398,
+"Aqua": 341,
+"Aries": 42,
+"明香里": 16,
+"明": 11,
+"声音": 3
+},
+"first": "我是星乃明香里。",
+"last": "――――晚安，大吾。"
+},
+{
+"name": "PA_17_NO_KAISOU_END.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "PA_17_NOSRSET.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "start.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "start_ex.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "start_exit.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "start_go.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "start2.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "start2_exit.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "Tisp_start.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "Tisp_start2.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "Tisp_start3.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+},
+{
+"name": "Tisp_start4.cst",
+"recs": 0,
+"chars": 0,
+"enc": "cp932",
+"lines": 0,
+"speakers": {},
+"first": "",
+"last": ""
+}
+]

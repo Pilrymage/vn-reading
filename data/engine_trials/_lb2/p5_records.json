@@ -1,0 +1,3512 @@
+[
+ {
+  "idx": 513,
+  "blen": 43635,
+  "plain_n": 210,
+  "plain_chars": 4321,
+  "xor2_n": 239,
+  "xor2_chars": 4878,
+  "plain_kanaish": 4308,
+  "xor2_kanaish": 4278
+ },
+ {
+  "idx": 514,
+  "blen": 186873,
+  "plain_n": 883,
+  "plain_chars": 15020,
+  "xor2_n": 882,
+  "xor2_chars": 15014,
+  "plain_kanaish": 13053,
+  "xor2_kanaish": 13033
+ },
+ {
+  "idx": 515,
+  "blen": 244218,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1189,
+  "xor2_chars": 20445,
+  "plain_kanaish": 10,
+  "xor2_kanaish": 17317
+ },
+ {
+  "idx": 516,
+  "blen": 514868,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 2804,
+  "xor2_chars": 50465,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 43653
+ },
+ {
+  "idx": 517,
+  "blen": 434023,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 2075,
+  "xor2_chars": 36345,
+  "plain_kanaish": 7,
+  "xor2_kanaish": 30959
+ },
+ {
+  "idx": 518,
+  "blen": 580771,
+  "plain_n": 2759,
+  "plain_chars": 48695,
+  "xor2_n": 2792,
+  "xor2_chars": 49241,
+  "plain_kanaish": 42693,
+  "xor2_kanaish": 42685
+ },
+ {
+  "idx": 519,
+  "blen": 533869,
+  "plain_n": 4,
+  "plain_chars": 14,
+  "xor2_n": 2625,
+  "xor2_chars": 45237,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 38315
+ },
+ {
+  "idx": 520,
+  "blen": 253567,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 1022,
+  "xor2_chars": 17994,
+  "plain_kanaish": 5,
+  "xor2_kanaish": 16013
+ },
+ {
+  "idx": 521,
+  "blen": 773573,
+  "plain_n": 3885,
+  "plain_chars": 68204,
+  "xor2_n": 3885,
+  "xor2_chars": 68204,
+  "plain_kanaish": 58285,
+  "xor2_kanaish": 58275
+ },
+ {
+  "idx": 522,
+  "blen": 637513,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 3150,
+  "xor2_chars": 54418,
+  "plain_kanaish": 6,
+  "xor2_kanaish": 46301
+ },
+ {
+  "idx": 523,
+  "blen": 772358,
+  "plain_n": 3299,
+  "plain_chars": 57277,
+  "xor2_n": 3299,
+  "xor2_chars": 57277,
+  "plain_kanaish": 48325,
+  "xor2_kanaish": 48315
+ },
+ {
+  "idx": 524,
+  "blen": 596685,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 2483,
+  "xor2_chars": 41015,
+  "plain_kanaish": 1,
+  "xor2_kanaish": 34679
+ },
+ {
+  "idx": 525,
+  "blen": 172399,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 769,
+  "xor2_chars": 13969,
+  "plain_kanaish": 16,
+  "xor2_kanaish": 11994
+ },
+ {
+  "idx": 526,
+  "blen": 113079,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 461,
+  "xor2_chars": 7988,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 6145
+ },
+ {
+  "idx": 527,
+  "blen": 229030,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1075,
+  "xor2_chars": 18537,
+  "plain_kanaish": 16,
+  "xor2_kanaish": 15025
+ },
+ {
+  "idx": 528,
+  "blen": 71748,
+  "plain_n": 313,
+  "plain_chars": 4949,
+  "xor2_n": 311,
+  "xor2_chars": 4938,
+  "plain_kanaish": 4070,
+  "xor2_kanaish": 4040
+ },
+ {
+  "idx": 1000,
+  "blen": 320178,
+  "plain_n": 6,
+  "plain_chars": 56,
+  "xor2_n": 1562,
+  "xor2_chars": 27582,
+  "plain_kanaish": 55,
+  "xor2_kanaish": 23368
+ },
+ {
+  "idx": 1001,
+  "blen": 229387,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1214,
+  "xor2_chars": 22025,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 19404
+ },
+ {
+  "idx": 1002,
+  "blen": 92623,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 529,
+  "xor2_chars": 8636,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 7628
+ },
+ {
+  "idx": 1003,
+  "blen": 212934,
+  "plain_n": 1,
+  "plain_chars": 6,
+  "xor2_n": 1530,
+  "xor2_chars": 23199,
+  "plain_kanaish": 26,
+  "xor2_kanaish": 20068
+ },
+ {
+  "idx": 1004,
+  "blen": 57428,
+  "plain_n": 444,
+  "plain_chars": 7261,
+  "xor2_n": 444,
+  "xor2_chars": 7261,
+  "plain_kanaish": 6349,
+  "xor2_kanaish": 6324
+ },
+ {
+  "idx": 1200,
+  "blen": 326115,
+  "plain_n": 1701,
+  "plain_chars": 30713,
+  "xor2_n": 1701,
+  "xor2_chars": 30713,
+  "plain_kanaish": 26120,
+  "xor2_kanaish": 26095
+ },
+ {
+  "idx": 1201,
+  "blen": 337494,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 1778,
+  "xor2_chars": 30345,
+  "plain_kanaish": 16,
+  "xor2_kanaish": 25754
+ },
+ {
+  "idx": 1202,
+  "blen": 271598,
+  "plain_n": 1579,
+  "plain_chars": 25243,
+  "xor2_n": 1579,
+  "xor2_chars": 25243,
+  "plain_kanaish": 21688,
+  "xor2_kanaish": 21679
+ },
+ {
+  "idx": 1203,
+  "blen": 234142,
+  "plain_n": 1613,
+  "plain_chars": 26450,
+  "xor2_n": 1626,
+  "xor2_chars": 26691,
+  "plain_kanaish": 22786,
+  "xor2_kanaish": 22786
+ },
+ {
+  "idx": 2000,
+  "blen": 312077,
+  "plain_n": 1643,
+  "plain_chars": 26170,
+  "xor2_n": 1641,
+  "xor2_chars": 26159,
+  "plain_kanaish": 24081,
+  "xor2_kanaish": 24069
+ },
+ {
+  "idx": 2001,
+  "blen": 365094,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 2426,
+  "xor2_chars": 41866,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 38764
+ },
+ {
+  "idx": 2004,
+  "blen": 74700,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 472,
+  "xor2_chars": 6488,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 5459
+ },
+ {
+  "idx": 2005,
+  "blen": 94498,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 498,
+  "xor2_chars": 12317,
+  "plain_kanaish": 9,
+  "xor2_kanaish": 9221
+ },
+ {
+  "idx": 2100,
+  "blen": 28006,
+  "plain_n": 47,
+  "plain_chars": 757,
+  "xor2_n": 51,
+  "xor2_chars": 822,
+  "plain_kanaish": 667,
+  "xor2_kanaish": 638
+ },
+ {
+  "idx": 2500,
+  "blen": 44532,
+  "plain_n": 3,
+  "plain_chars": 24,
+  "xor2_n": 133,
+  "xor2_chars": 1864,
+  "plain_kanaish": 37,
+  "xor2_kanaish": 1609
+ },
+ {
+  "idx": 2513,
+  "blen": 20047,
+  "plain_n": 1,
+  "plain_chars": 11,
+  "xor2_n": 138,
+  "xor2_chars": 2338,
+  "plain_kanaish": 26,
+  "xor2_kanaish": 2080
+ },
+ {
+  "idx": 2514,
+  "blen": 90922,
+  "plain_n": 566,
+  "plain_chars": 10799,
+  "xor2_n": 566,
+  "xor2_chars": 10799,
+  "plain_kanaish": 9557,
+  "xor2_kanaish": 9543
+ },
+ {
+  "idx": 2515,
+  "blen": 72380,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 402,
+  "xor2_chars": 7640,
+  "plain_kanaish": 18,
+  "xor2_kanaish": 6556
+ },
+ {
+  "idx": 2516,
+  "blen": 36534,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 175,
+  "xor2_chars": 3347,
+  "plain_kanaish": 3,
+  "xor2_kanaish": 2857
+ },
+ {
+  "idx": 2517,
+  "blen": 21622,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 152,
+  "xor2_chars": 2601,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 2263
+ },
+ {
+  "idx": 2518,
+  "blen": 53021,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 330,
+  "xor2_chars": 5163,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 4383
+ },
+ {
+  "idx": 2520,
+  "blen": 196691,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1395,
+  "xor2_chars": 22818,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 19587
+ },
+ {
+  "idx": 2521,
+  "blen": 374700,
+  "plain_n": 2335,
+  "plain_chars": 39445,
+  "xor2_n": 2335,
+  "xor2_chars": 39504,
+  "plain_kanaish": 34383,
+  "xor2_kanaish": 34349
+ },
+ {
+  "idx": 2522,
+  "blen": 183809,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1277,
+  "xor2_chars": 19114,
+  "plain_kanaish": 26,
+  "xor2_kanaish": 16615
+ },
+ {
+  "idx": 2523,
+  "blen": 91170,
+  "plain_n": 3,
+  "plain_chars": 15,
+  "xor2_n": 596,
+  "xor2_chars": 8384,
+  "plain_kanaish": 33,
+  "xor2_kanaish": 7137
+ },
+ {
+  "idx": 2600,
+  "blen": 111482,
+  "plain_n": 2,
+  "plain_chars": 16,
+  "xor2_n": 386,
+  "xor2_chars": 6508,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 7427
+ },
+ {
+  "idx": 2601,
+  "blen": 97928,
+  "plain_n": 354,
+  "plain_chars": 6397,
+  "xor2_n": 353,
+  "xor2_chars": 6386,
+  "plain_kanaish": 5324,
+  "xor2_kanaish": 5300
+ },
+ {
+  "idx": 2602,
+  "blen": 80635,
+  "plain_n": 3,
+  "plain_chars": 14,
+  "xor2_n": 417,
+  "xor2_chars": 6519,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 5599
+ },
+ {
+  "idx": 2603,
+  "blen": 261950,
+  "plain_n": 3,
+  "plain_chars": 14,
+  "xor2_n": 1917,
+  "xor2_chars": 26099,
+  "plain_kanaish": 47,
+  "xor2_kanaish": 21923
+ },
+ {
+  "idx": 2700,
+  "blen": 1574,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 2800,
+  "blen": 132535,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 786,
+  "xor2_chars": 14003,
+  "plain_kanaish": 4,
+  "xor2_kanaish": 11875
+ },
+ {
+  "idx": 2801,
+  "blen": 79425,
+  "plain_n": 671,
+  "plain_chars": 10417,
+  "xor2_n": 670,
+  "xor2_chars": 10406,
+  "plain_kanaish": 9493,
+  "xor2_kanaish": 9462
+ },
+ {
+  "idx": 2802,
+  "blen": 31613,
+  "plain_n": 133,
+  "plain_chars": 2927,
+  "xor2_n": 139,
+  "xor2_chars": 3008,
+  "plain_kanaish": 2443,
+  "xor2_kanaish": 2427
+ },
+ {
+  "idx": 2803,
+  "blen": 37790,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 187,
+  "xor2_chars": 3581,
+  "plain_kanaish": 30,
+  "xor2_kanaish": 3231
+ },
+ {
+  "idx": 2804,
+  "blen": 78170,
+  "plain_n": 4,
+  "plain_chars": 45,
+  "xor2_n": 431,
+  "xor2_chars": 7439,
+  "plain_kanaish": 60,
+  "xor2_kanaish": 6598
+ },
+ {
+  "idx": 2805,
+  "blen": 115222,
+  "plain_n": 611,
+  "plain_chars": 10701,
+  "xor2_n": 611,
+  "xor2_chars": 10701,
+  "plain_kanaish": 9450,
+  "xor2_kanaish": 9450
+ },
+ {
+  "idx": 2806,
+  "blen": 101193,
+  "plain_n": 483,
+  "plain_chars": 9301,
+  "xor2_n": 483,
+  "xor2_chars": 9301,
+  "plain_kanaish": 8282,
+  "xor2_kanaish": 8282
+ },
+ {
+  "idx": 2807,
+  "blen": 100065,
+  "plain_n": 508,
+  "plain_chars": 9764,
+  "xor2_n": 505,
+  "xor2_chars": 9748,
+  "plain_kanaish": 8409,
+  "xor2_kanaish": 8392
+ },
+ {
+  "idx": 2808,
+  "blen": 51255,
+  "plain_n": 1,
+  "plain_chars": 11,
+  "xor2_n": 294,
+  "xor2_chars": 4855,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 4193
+ },
+ {
+  "idx": 2809,
+  "blen": 16132,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 58,
+  "xor2_chars": 786,
+  "plain_kanaish": 3,
+  "xor2_kanaish": 573
+ },
+ {
+  "idx": 2810,
+  "blen": 35650,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 191,
+  "xor2_chars": 3054,
+  "plain_kanaish": 7,
+  "xor2_kanaish": 2562
+ },
+ {
+  "idx": 2811,
+  "blen": 29813,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 147,
+  "xor2_chars": 2589,
+  "plain_kanaish": 33,
+  "xor2_kanaish": 2258
+ },
+ {
+  "idx": 2812,
+  "blen": 65764,
+  "plain_n": 292,
+  "plain_chars": 5016,
+  "xor2_n": 292,
+  "xor2_chars": 5033,
+  "plain_kanaish": 4395,
+  "xor2_kanaish": 4380
+ },
+ {
+  "idx": 2813,
+  "blen": 42416,
+  "plain_n": 2,
+  "plain_chars": 15,
+  "xor2_n": 228,
+  "xor2_chars": 3886,
+  "plain_kanaish": 32,
+  "xor2_kanaish": 3350
+ },
+ {
+  "idx": 2814,
+  "blen": 27252,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 145,
+  "xor2_chars": 2294,
+  "plain_kanaish": 14,
+  "xor2_kanaish": 1964
+ },
+ {
+  "idx": 2815,
+  "blen": 58493,
+  "plain_n": 237,
+  "plain_chars": 4053,
+  "xor2_n": 243,
+  "xor2_chars": 4144,
+  "plain_kanaish": 3543,
+  "xor2_kanaish": 3587
+ },
+ {
+  "idx": 2816,
+  "blen": 69921,
+  "plain_n": 1,
+  "plain_chars": 17,
+  "xor2_n": 337,
+  "xor2_chars": 5414,
+  "plain_kanaish": 39,
+  "xor2_kanaish": 4585
+ },
+ {
+  "idx": 2817,
+  "blen": 66512,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 244,
+  "xor2_chars": 3985,
+  "plain_kanaish": 45,
+  "xor2_kanaish": 3412
+ },
+ {
+  "idx": 2818,
+  "blen": 89415,
+  "plain_n": 405,
+  "plain_chars": 7455,
+  "xor2_n": 407,
+  "xor2_chars": 7517,
+  "plain_kanaish": 6143,
+  "xor2_kanaish": 6152
+ },
+ {
+  "idx": 2819,
+  "blen": 23986,
+  "plain_n": 4,
+  "plain_chars": 14,
+  "xor2_n": 145,
+  "xor2_chars": 2229,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 1942
+ },
+ {
+  "idx": 2830,
+  "blen": 36845,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 295,
+  "xor2_chars": 7088,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 6718
+ },
+ {
+  "idx": 2888,
+  "blen": 11444,
+  "plain_n": 2,
+  "plain_chars": 15,
+  "xor2_n": 46,
+  "xor2_chars": 782,
+  "plain_kanaish": 50,
+  "xor2_kanaish": 677
+ },
+ {
+  "idx": 3000,
+  "blen": 1161752,
+  "plain_n": 7915,
+  "plain_chars": 138008,
+  "xor2_n": 7918,
+  "xor2_chars": 138040,
+  "plain_kanaish": 122651,
+  "xor2_kanaish": 122659
+ },
+ {
+  "idx": 3524,
+  "blen": 34227,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 177,
+  "xor2_chars": 3081,
+  "plain_kanaish": 9,
+  "xor2_kanaish": 2676
+ },
+ {
+  "idx": 3600,
+  "blen": 1162402,
+  "plain_n": 7965,
+  "plain_chars": 128198,
+  "xor2_n": 7964,
+  "xor2_chars": 128187,
+  "plain_kanaish": 113420,
+  "xor2_kanaish": 113394
+ },
+ {
+  "idx": 3800,
+  "blen": 12342,
+  "plain_n": 160,
+  "plain_chars": 2624,
+  "xor2_n": 161,
+  "xor2_chars": 2630,
+  "plain_kanaish": 2318,
+  "xor2_kanaish": 2294
+ },
+ {
+  "idx": 3900,
+  "blen": 109790,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 754,
+  "xor2_chars": 11508,
+  "plain_kanaish": 30,
+  "xor2_kanaish": 10135
+ },
+ {
+  "idx": 4000,
+  "blen": 679579,
+  "plain_n": 3241,
+  "plain_chars": 59530,
+  "xor2_n": 3241,
+  "xor2_chars": 59530,
+  "plain_kanaish": 49162,
+  "xor2_kanaish": 49159
+ },
+ {
+  "idx": 4001,
+  "blen": 240979,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1536,
+  "xor2_chars": 28142,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 22081
+ },
+ {
+  "idx": 4002,
+  "blen": 228729,
+  "plain_n": 1635,
+  "plain_chars": 27214,
+  "xor2_n": 1633,
+  "xor2_chars": 27276,
+  "plain_kanaish": 21591,
+  "xor2_kanaish": 21601
+ },
+ {
+  "idx": 4003,
+  "blen": 203179,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1676,
+  "xor2_chars": 28403,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 23053
+ },
+ {
+  "idx": 4102,
+  "blen": 52255,
+  "plain_n": 1,
+  "plain_chars": 16,
+  "xor2_n": 322,
+  "xor2_chars": 5427,
+  "plain_kanaish": 14,
+  "xor2_kanaish": 4447
+ },
+ {
+  "idx": 4103,
+  "blen": 261968,
+  "plain_n": 5,
+  "plain_chars": 81,
+  "xor2_n": 2039,
+  "xor2_chars": 33062,
+  "plain_kanaish": 73,
+  "xor2_kanaish": 26945
+ },
+ {
+  "idx": 4444,
+  "blen": 7023,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 5,
+  "xor2_chars": 62,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 124
+ },
+ {
+  "idx": 5000,
+  "blen": 216645,
+  "plain_n": 1,
+  "plain_chars": 11,
+  "xor2_n": 1169,
+  "xor2_chars": 21282,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 18365
+ },
+ {
+  "idx": 5001,
+  "blen": 191757,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 544,
+  "xor2_chars": 8391,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 6892
+ },
+ {
+  "idx": 5002,
+  "blen": 58753,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 302,
+  "xor2_chars": 5314,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 4708
+ },
+ {
+  "idx": 5003,
+  "blen": 134782,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 611,
+  "xor2_chars": 10976,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 9235
+ },
+ {
+  "idx": 5004,
+  "blen": 130587,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 564,
+  "xor2_chars": 10112,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 8766
+ },
+ {
+  "idx": 5005,
+  "blen": 102565,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 582,
+  "xor2_chars": 9665,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 8352
+ },
+ {
+  "idx": 5006,
+  "blen": 279459,
+  "plain_n": 1785,
+  "plain_chars": 25984,
+  "xor2_n": 1784,
+  "xor2_chars": 25978,
+  "plain_kanaish": 21954,
+  "xor2_kanaish": 21929
+ },
+ {
+  "idx": 5522,
+  "blen": 93918,
+  "plain_n": 266,
+  "plain_chars": 4781,
+  "xor2_n": 265,
+  "xor2_chars": 4770,
+  "plain_kanaish": 3990,
+  "xor2_kanaish": 3958
+ },
+ {
+  "idx": 6000,
+  "blen": 408116,
+  "plain_n": 2546,
+  "plain_chars": 45651,
+  "xor2_n": 2545,
+  "xor2_chars": 45647,
+  "plain_kanaish": 40395,
+  "xor2_kanaish": 40372
+ },
+ {
+  "idx": 6001,
+  "blen": 46516,
+  "plain_n": 226,
+  "plain_chars": 4232,
+  "xor2_n": 226,
+  "xor2_chars": 4232,
+  "plain_kanaish": 3702,
+  "xor2_kanaish": 3675
+ },
+ {
+  "idx": 6002,
+  "blen": 176930,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 1295,
+  "xor2_chars": 22113,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 19485
+ },
+ {
+  "idx": 6003,
+  "blen": 224786,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 2295,
+  "xor2_chars": 35892,
+  "plain_kanaish": 30,
+  "xor2_kanaish": 31743
+ },
+ {
+  "idx": 6010,
+  "blen": 38236,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 85,
+  "xor2_chars": 996,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 880
+ },
+ {
+  "idx": 6100,
+  "blen": 10175,
+  "plain_n": 3,
+  "plain_chars": 39,
+  "xor2_n": 81,
+  "xor2_chars": 1735,
+  "plain_kanaish": 65,
+  "xor2_kanaish": 1432
+ },
+ {
+  "idx": 6101,
+  "blen": 38186,
+  "plain_n": 2,
+  "plain_chars": 29,
+  "xor2_n": 257,
+  "xor2_chars": 4487,
+  "plain_kanaish": 49,
+  "xor2_kanaish": 3432
+ },
+ {
+  "idx": 6102,
+  "blen": 7978,
+  "plain_n": 68,
+  "plain_chars": 1139,
+  "xor2_n": 73,
+  "xor2_chars": 1269,
+  "plain_kanaish": 1016,
+  "xor2_kanaish": 1060
+ },
+ {
+  "idx": 6518,
+  "blen": 18471,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 57,
+  "xor2_chars": 1147,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 970
+ },
+ {
+  "idx": 7000,
+  "blen": 135,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7010,
+  "blen": 917,
+  "plain_n": 1,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7020,
+  "blen": 818,
+  "plain_n": 2,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7030,
+  "blen": 3567,
+  "plain_n": 2,
+  "plain_chars": 7,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7040,
+  "blen": 513,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7100,
+  "blen": 919,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 9,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7110,
+  "blen": 4426,
+  "plain_n": 1,
+  "plain_chars": 10,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7111,
+  "blen": 12481,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 31,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7120,
+  "blen": 3767,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7130,
+  "blen": 187,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7140,
+  "blen": 118,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7200,
+  "blen": 298,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 7,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7300,
+  "blen": 2294,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7310,
+  "blen": 439,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7320,
+  "blen": 2879,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7340,
+  "blen": 4722,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7350,
+  "blen": 2640,
+  "plain_n": 1,
+  "plain_chars": 11,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7360,
+  "blen": 2117,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 15,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7380,
+  "blen": 1377,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7410,
+  "blen": 3183,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7420,
+  "blen": 14256,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7430,
+  "blen": 1558,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 13,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7440,
+  "blen": 3018,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7450,
+  "blen": 12933,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7460,
+  "blen": 2764,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7470,
+  "blen": 2356,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 26,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7500,
+  "blen": 13532,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7501,
+  "blen": 14373,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 13,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7700,
+  "blen": 2383,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7800,
+  "blen": 10395,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 13,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7900,
+  "blen": 1352,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7910,
+  "blen": 792,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 7921,
+  "blen": 109447,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 626,
+  "xor2_chars": 8830,
+  "plain_kanaish": 9,
+  "xor2_kanaish": 5893
+ },
+ {
+  "idx": 7922,
+  "blen": 14015,
+  "plain_n": 2,
+  "plain_chars": 2,
+  "xor2_n": 25,
+  "xor2_chars": 413,
+  "plain_kanaish": 32,
+  "xor2_kanaish": 343
+ },
+ {
+  "idx": 7940,
+  "blen": 4403,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 6,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8000,
+  "blen": 150,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8001,
+  "blen": 118,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8010,
+  "blen": 224,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8011,
+  "blen": 5635,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 15,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8020,
+  "blen": 21441,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 8,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8030,
+  "blen": 130652,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 598,
+  "xor2_chars": 8136,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 4055
+ },
+ {
+  "idx": 8040,
+  "blen": 17393,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8050,
+  "blen": 11362,
+  "plain_n": 2,
+  "plain_chars": 10,
+  "xor2_n": 4,
+  "xor2_chars": 52,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 36
+ },
+ {
+  "idx": 8051,
+  "blen": 571,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8052,
+  "blen": 1703,
+  "plain_n": 2,
+  "plain_chars": 5,
+  "xor2_n": 1,
+  "xor2_chars": 13,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 8
+ },
+ {
+  "idx": 8053,
+  "blen": 210,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8054,
+  "blen": 6721,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8060,
+  "blen": 52323,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 21,
+  "xor2_chars": 474,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 381
+ },
+ {
+  "idx": 8070,
+  "blen": 231,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8080,
+  "blen": 1066,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8090,
+  "blen": 3866,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8091,
+  "blen": 6282,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 35,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8100,
+  "blen": 145,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8110,
+  "blen": 3694,
+  "plain_n": 2,
+  "plain_chars": 7,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8120,
+  "blen": 1239,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8130,
+  "blen": 1335,
+  "plain_n": 1,
+  "plain_chars": 12,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8140,
+  "blen": 3054,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8150,
+  "blen": 35926,
+  "plain_n": 2,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 14,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8151,
+  "blen": 22078,
+  "plain_n": 2,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 10,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8152,
+  "blen": 16512,
+  "plain_n": 3,
+  "plain_chars": 18,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8153,
+  "blen": 3416,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8160,
+  "blen": 174,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8200,
+  "blen": 34744,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8201,
+  "blen": 6943,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8202,
+  "blen": 10489,
+  "plain_n": 3,
+  "plain_chars": 10,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8203,
+  "blen": 429,
+  "plain_n": 2,
+  "plain_chars": 19,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 16,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8204,
+  "blen": 2433,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8205,
+  "blen": 36088,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 14,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8206,
+  "blen": 5438,
+  "plain_n": 1,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8207,
+  "blen": 1796,
+  "plain_n": 1,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8220,
+  "blen": 1079,
+  "plain_n": 4,
+  "plain_chars": 18,
+  "xor2_n": 12,
+  "xor2_chars": 74,
+  "plain_kanaish": 36,
+  "xor2_kanaish": 12
+ },
+ {
+  "idx": 8230,
+  "blen": 3732,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8240,
+  "blen": 68090,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 13,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8241,
+  "blen": 51035,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8242,
+  "blen": 55967,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8243,
+  "blen": 26380,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8244,
+  "blen": 825,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 14,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8245,
+  "blen": 3984,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 26,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8246,
+  "blen": 800,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 4,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8250,
+  "blen": 2704,
+  "plain_n": 2,
+  "plain_chars": 4,
+  "xor2_n": 1,
+  "xor2_chars": 17,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 15
+ },
+ {
+  "idx": 8260,
+  "blen": 3250,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8270,
+  "blen": 975,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8500,
+  "blen": 150,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8501,
+  "blen": 118,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8510,
+  "blen": 589,
+  "plain_n": 2,
+  "plain_chars": 4,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 15,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8511,
+  "blen": 1331,
+  "plain_n": 2,
+  "plain_chars": 9,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 15,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8512,
+  "blen": 160416,
+  "plain_n": 6,
+  "plain_chars": 38,
+  "xor2_n": 2,
+  "xor2_chars": 16,
+  "plain_kanaish": 33,
+  "xor2_kanaish": 8
+ },
+ {
+  "idx": 8513,
+  "blen": 10584,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 5,
+  "xor2_chars": 89,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 28
+ },
+ {
+  "idx": 8514,
+  "blen": 668,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8515,
+  "blen": 2035,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8516,
+  "blen": 8643,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8517,
+  "blen": 7546,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 5,
+  "xor2_chars": 66,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 35
+ },
+ {
+  "idx": 8518,
+  "blen": 363,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8519,
+  "blen": 2803,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8520,
+  "blen": 18327,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 10,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8530,
+  "blen": 7643,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8540,
+  "blen": 16090,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8550,
+  "blen": 7050,
+  "plain_n": 2,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8560,
+  "blen": 25918,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8570,
+  "blen": 4382,
+  "plain_n": 2,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8580,
+  "blen": 4337,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8590,
+  "blen": 317164,
+  "plain_n": 48,
+  "plain_chars": 503,
+  "xor2_n": 48,
+  "xor2_chars": 503,
+  "plain_kanaish": 332,
+  "xor2_kanaish": 322
+ },
+ {
+  "idx": 8591,
+  "blen": 19002,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 26,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8600,
+  "blen": 16135,
+  "plain_n": 1,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8601,
+  "blen": 10069,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8610,
+  "blen": 147593,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 143,
+  "xor2_chars": 1680,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 577
+ },
+ {
+  "idx": 8611,
+  "blen": 4661,
+  "plain_n": 3,
+  "plain_chars": 11,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8620,
+  "blen": 12246,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 13,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8621,
+  "blen": 2453,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 5,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8630,
+  "blen": 1459,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8640,
+  "blen": 11315,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8650,
+  "blen": 19802,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8651,
+  "blen": 10666,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8652,
+  "blen": 33487,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 18,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8653,
+  "blen": 2582,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 13,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8654,
+  "blen": 8873,
+  "plain_n": 3,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8655,
+  "blen": 7850,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8656,
+  "blen": 2868,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 18,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8657,
+  "blen": 1373,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8660,
+  "blen": 5968,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 15,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8670,
+  "blen": 7046,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 8,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8671,
+  "blen": 2440,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 15,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8672,
+  "blen": 1724,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 4,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8673,
+  "blen": 4912,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8680,
+  "blen": 3319,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8690,
+  "blen": 726,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 31,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8691,
+  "blen": 22847,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8692,
+  "blen": 8278,
+  "plain_n": 1,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 32,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8693,
+  "blen": 190803,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8694,
+  "blen": 46346,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 15,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8695,
+  "blen": 125629,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 15,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8700,
+  "blen": 13693,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8710,
+  "blen": 16589,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 14,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8720,
+  "blen": 6341,
+  "plain_n": 1,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8721,
+  "blen": 12667,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 2,
+  "xor2_chars": 30,
+  "plain_kanaish": 8,
+  "xor2_kanaish": 16
+ },
+ {
+  "idx": 8722,
+  "blen": 4446,
+  "plain_n": 1,
+  "plain_chars": 13,
+  "xor2_n": 8,
+  "xor2_chars": 103,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 40
+ },
+ {
+  "idx": 8730,
+  "blen": 12101,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8731,
+  "blen": 42191,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 12,
+  "xor2_chars": 221,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 162
+ },
+ {
+  "idx": 8732,
+  "blen": 1948,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 6,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8733,
+  "blen": 161029,
+  "plain_n": 622,
+  "plain_chars": 10968,
+  "xor2_n": 622,
+  "xor2_chars": 10968,
+  "plain_kanaish": 9173,
+  "xor2_kanaish": 9141
+ },
+ {
+  "idx": 8734,
+  "blen": 17491,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 55,
+  "xor2_chars": 935,
+  "plain_kanaish": 18,
+  "xor2_kanaish": 779
+ },
+ {
+  "idx": 8735,
+  "blen": 55566,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 208,
+  "xor2_chars": 4520,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 3762
+ },
+ {
+  "idx": 8736,
+  "blen": 2397,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 9,
+  "xor2_chars": 450,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 376
+ },
+ {
+  "idx": 8737,
+  "blen": 3945,
+  "plain_n": 2,
+  "plain_chars": 3,
+  "xor2_n": 2,
+  "xor2_chars": 30,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 4
+ },
+ {
+  "idx": 8750,
+  "blen": 10147,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8751,
+  "blen": 6931,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8752,
+  "blen": 355,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 13,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8753,
+  "blen": 10247,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8754,
+  "blen": 1726,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8755,
+  "blen": 17959,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8756,
+  "blen": 1531,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 2,
+  "xor2_chars": 28,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 6
+ },
+ {
+  "idx": 8757,
+  "blen": 2541,
+  "plain_n": 1,
+  "plain_chars": 9,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 10,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8758,
+  "blen": 11039,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8760,
+  "blen": 991,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 8,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8761,
+  "blen": 1232,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 9,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8770,
+  "blen": 1148,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 8900,
+  "blen": 5973,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9000,
+  "blen": 5117,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9001,
+  "blen": 23714,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9002,
+  "blen": 4126,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9010,
+  "blen": 1745,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 14,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9011,
+  "blen": 13329,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 8,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9012,
+  "blen": 32830,
+  "plain_n": 2,
+  "plain_chars": 7,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 18,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9013,
+  "blen": 23389,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9014,
+  "blen": 118,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9015,
+  "blen": 368,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 3,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9016,
+  "blen": 368,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 3,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9017,
+  "blen": 368,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 3,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9020,
+  "blen": 36729,
+  "plain_n": 2,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9021,
+  "blen": 10569,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 30,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9022,
+  "blen": 16409,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 8,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9023,
+  "blen": 53745,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 26,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9024,
+  "blen": 78480,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9030,
+  "blen": 7511,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9031,
+  "blen": 1753,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9032,
+  "blen": 545,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9033,
+  "blen": 8167,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9040,
+  "blen": 4122,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9050,
+  "blen": 11333,
+  "plain_n": 3,
+  "plain_chars": 5,
+  "xor2_n": 3,
+  "xor2_chars": 33,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9051,
+  "blen": 7037,
+  "plain_n": 1,
+  "plain_chars": 4,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9052,
+  "blen": 4996,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 16,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9053,
+  "blen": 7042,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 9,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9054,
+  "blen": 2583,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9055,
+  "blen": 545,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9056,
+  "blen": 21448,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9057,
+  "blen": 10610,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9058,
+  "blen": 14100,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9059,
+  "blen": 1114,
+  "plain_n": 1,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9070,
+  "blen": 15708,
+  "plain_n": 2,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9071,
+  "blen": 155638,
+  "plain_n": 2,
+  "plain_chars": 3,
+  "xor2_n": 118,
+  "xor2_chars": 1811,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 1608
+ },
+ {
+  "idx": 9072,
+  "blen": 17632,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9073,
+  "blen": 6574,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9100,
+  "blen": 8910,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9101,
+  "blen": 5974,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9102,
+  "blen": 58070,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 18,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9103,
+  "blen": 4352,
+  "plain_n": 3,
+  "plain_chars": 11,
+  "xor2_n": 1,
+  "xor2_chars": 8,
+  "plain_kanaish": 34,
+  "xor2_kanaish": 4
+ },
+ {
+  "idx": 9104,
+  "blen": 11617,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 2,
+  "xor2_chars": 20,
+  "plain_kanaish": 6,
+  "xor2_kanaish": 4
+ },
+ {
+  "idx": 9105,
+  "blen": 23470,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1,
+  "xor2_chars": 9,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 4
+ },
+ {
+  "idx": 9106,
+  "blen": 557,
+  "plain_n": 2,
+  "plain_chars": 7,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 30,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9107,
+  "blen": 124,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9108,
+  "blen": 37257,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9109,
+  "blen": 2037,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9110,
+  "blen": 10394,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 16,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9111,
+  "blen": 17192,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9112,
+  "blen": 3364,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9113,
+  "blen": 1885,
+  "plain_n": 3,
+  "plain_chars": 7,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9120,
+  "blen": 2996,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9121,
+  "blen": 2630,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 17,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9122,
+  "blen": 5987,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9123,
+  "blen": 4031,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9124,
+  "blen": 4201,
+  "plain_n": 1,
+  "plain_chars": 3,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9125,
+  "blen": 10768,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9126,
+  "blen": 14189,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9127,
+  "blen": 7762,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9128,
+  "blen": 9927,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 10,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9130,
+  "blen": 3070,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9131,
+  "blen": 3541,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9132,
+  "blen": 7698,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9133,
+  "blen": 4776,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 18,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9134,
+  "blen": 7570,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9135,
+  "blen": 8465,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9136,
+  "blen": 11104,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9137,
+  "blen": 9637,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9200,
+  "blen": 13794,
+  "plain_n": 1,
+  "plain_chars": 6,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 16,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9201,
+  "blen": 3421,
+  "plain_n": 1,
+  "plain_chars": 7,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9202,
+  "blen": 7676,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 1,
+  "xor2_chars": 11,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 4
+ },
+ {
+  "idx": 9203,
+  "blen": 18565,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 9,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9204,
+  "blen": 7854,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 29,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9205,
+  "blen": 3898,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 10,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9206,
+  "blen": 97078,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 19,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9210,
+  "blen": 4508,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9211,
+  "blen": 18830,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9220,
+  "blen": 7996,
+  "plain_n": 2,
+  "plain_chars": 5,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9230,
+  "blen": 27343,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 2,
+  "xor2_chars": 18,
+  "plain_kanaish": 10,
+  "xor2_kanaish": 10
+ },
+ {
+  "idx": 9240,
+  "blen": 26884,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 3,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9241,
+  "blen": 3743,
+  "plain_n": 2,
+  "plain_chars": 3,
+  "xor2_n": 1,
+  "xor2_chars": 9,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 5
+ },
+ {
+  "idx": 9242,
+  "blen": 29825,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 20,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9250,
+  "blen": 37857,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 6,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9260,
+  "blen": 21528,
+  "plain_n": 1,
+  "plain_chars": 1,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 12,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9270,
+  "blen": 8058,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 27,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9280,
+  "blen": 4169,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9501,
+  "blen": 2176,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 26,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9502,
+  "blen": 3515,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 0,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9503,
+  "blen": 13147,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 1,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9504,
+  "blen": 1937,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 11,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9505,
+  "blen": 12966,
+  "plain_n": 1,
+  "plain_chars": 2,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 21,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9506,
+  "blen": 22128,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 24,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9510,
+  "blen": 8089,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 1,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9515,
+  "blen": 31420,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 22,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9516,
+  "blen": 12113,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 23,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9517,
+  "blen": 8943,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 14,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9600,
+  "blen": 79404,
+  "plain_n": 0,
+  "plain_chars": 0,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 25,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9602,
+  "blen": 33044,
+  "plain_n": 3,
+  "plain_chars": 17,
+  "xor2_n": 0,
+  "xor2_chars": 0,
+  "plain_kanaish": 28,
+  "xor2_kanaish": 0
+ },
+ {
+  "idx": 9700,
+  "blen": 1806,
+  "plain_n": 3,
+  "plain_chars": 37,
+  "xor2_n": 2,
+  "xor2_chars": 36,
+  "plain_kanaish": 55,
+  "xor2_kanaish": 34
+ }
+]

@@ -1,0 +1,74 @@
+{
+  "slug": "unity",
+  "engine": "Unity (TextAsset) / Unity Addressables (.as) / KID LNK / AliceSoft AI5 / Tactics AVG32",
+  "titles": [
+    {
+      "root": "077-Aoishiro",
+      "status": "ok",
+      "source": "StreamingAssets/SCRIPT/AS_zh_cn/AS/**/*.as (1247 文件；WIN_MES / WIN_MES_V / CHA_MES 块)",
+      "codec": "utf-8",
+      "records": 28594,
+      "chars": 580464,
+      "chinese": true,
+      "notes": "官方简体中文脚本目录 AS_zh_cn（与 ja_jp / en_us / zh_tw 平行）。WIN_MES_V(名字, -1, PAN_C, V02_0155){…} 的第一个参数就是说话人名，靠它拿到 118 个角色；WIN_MES() 无参=旁白。结果 13342 句台词 / 15252 段旁白。26 个路线目录做成 part 分段。22347 个 .ab 一个都不用解——文本不在 bundle 里。",
+      "obstacle": ""
+    },
+    {
+      "root": "030-Raging Loop",
+      "status": "partial",
+      "source": "ragingloop_Data/补丁/原版备份/resources.assets → 112 个 TextAsset（scenario01_start…08_bad + extra01…05，UTF-8）",
+      "codec": "utf-8",
+      "records": 36914,
+      "chars": 970137,
+      "chinese": false,
+      "notes": "UnityPy 1.25.4 完整读出 TextAsset，按 #MesName() 归属说话人得到 28619 句台词。引擎按文本框宽度硬折行，已把连续行合并成一条记录；{りかこ} 形注音已剥离。",
+      "obstacle": "黄泉汉化之宴补丁的简体中文正文不可用：是字形级替换，不是编码问题。(1) 补丁版 scenario02_victim 有 41332 个汉字、0 个假名，看似熟肉，但 16 个最高频汉字的总命中率是 0.0%（同源日文原文 2.9%，正常中文 10-15%）；(2) 12 种编码 × 3 步的 BFS 在 2.5KB 样本上最高只有 4 次高频字命中，任何编码链都还原不出；(3) 每字偏移都不同（教 bdcc→鍓 e589 是 +40/-67，程 b3cc→唦 867e 是 -45/-78），不是仿射/异或/表位移；(4) 标点与原文字节完全一致、句长也一致，只换了汉字。另有 64 个 TextAsset 对象在补丁容器里被截断（每段报 Expected to read N, only read N-4），补丁容器本身也读不全。天邈补丁只有英文（StreamingAssets 下无 ZH 目录）。故交付日文原文，标 生肉。"
+    },
+    {
+      "root": "019-Ever 17",
+      "status": "ok",
+      "source": "Ever17/script.dat (KID LNK 容器) → s_1a/1a2/1b/1c/2a/2b.scr 六个剧本",
+      "codec": "gb18030",
+      "records": 25020,
+      "chars": 391510,
+      "chinese": true,
+      "notes": "LNK 容器：magic LNK\\0 + u32 条目数 + u32 头长 0x18，然后每 32 字节 = 文件名[24] + u32 size，载荷顺序拼接（没有 offset 字段）。剧本是记录流，标记是 02 03 [00] 0e 05 80 00 00（两种写法混用），记录体 gb18030；【名字】是说话人（前面常带 T2B019 之类行号前缀）。扁平化后 14293 句台词 / 31 位角色。采用 免CD简中补丁 版 script.dat（与 日文版覆盖文件 同名文件对照：原作假名多、无中文）。",
+      "obstacle": ""
+    },
+    {
+      "root": "047-Moon.",
+      "status": "ok",
+      "source": "MOON..cdi (DiscJuggler 光盘镜像，直读) → AVG32 剧本记录流",
+      "codec": "cp932",
+      "records": 28561,
+      "chars": 421969,
+      "chinese": false,
+      "notes": "7z 不认这个 .cdi（Cannot open the file as archive）。直读发现镜像里有 ISO9660 PVD（CD001 @0x5f5af）但目录记录本身被加密（root extent 5120 处每扇区都不可解析），于是改按内容定位：AVG32 文本记录 = 15 01 02 + cp932 正文 + 05 00，全部剧本集中在 0x2cba937..0x2eabee1（2.0MB）。名字「台词」解析出 10708 句台词 / 29 位角色。资源命令（(BG004、*CGSY01、A_RAD）外溢进记录的已剔除。原文日文，生肉。",
+      "obstacle": ""
+    },
+    {
+      "root": "020-Remember 11",
+      "status": "failed",
+      "source": "File/*.afs + dfe + key.conf + R11_chs.exe",
+      "codec": "",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "剧本归档缺失。",
+      "obstacle": "剧本包是 File/mac.afs，本拷贝里是 0 字节空文件（连 AFS 头都没有；Seek 报 'The parameter is incorrect'）。其余 7 个 .afs 头都是 AFS\\0 + 条目数（bg 974 / bgm 74 / bgmpc 74 / chr 1894 / etc 25 / ev 316 / se 468 / voice 12158），全是 bg/bgm/chr/ev/se/voice 媒体；etc.afs 25 项逐项 hexdump 过，全是 TIM2 图片（7f TIM2 签名）。根目录 dfe = 1,444,312 字节、熵 8.00；R11_chs.exe 里的字符串 '%s\\data_dfe_%08x%08x%08x%08x' 说明它是 SecuROM 风格加密归档。key.conf = 180 字节 = 45 个 u32 的小端清单（0x0d,0x00,0x4d,0x1b,0x6e,0x4e,0x08,0x63,0x4a,0xa3,0x61,0x48…），48 项里 12 项为 0。已试：45/180 字节周期异或、单字节异或、加减，解出熵仍 8.00，gbk/utf-8/cp932 高频字命中全为 0。R11_chs.exe 的 .data 段（vsize 40.6MB、raw 仅 0.12MB）不含剧本明文。另核实 R11 剧本本来在 mac.afs（arsym-dev/Remember11-Script-Editor README：从 FILE/mac-en.afs 取 CMD 文件），故 mac.afs 缺失即剧本缺失，不是格式不通。"
+    },
+    {
+      "root": "014-YU-NO",
+      "status": "failed",
+      "source": "YU-NO/MES.ARC + vMES.ARC + mes_chs.bin + AI5CHS.EXE",
+      "codec": "",
+      "records": 0,
+      "chars": 0,
+      "chinese": false,
+      "notes": "AI5 归档索引可切分，但剧本体是熵编码。",
+      "obstacle": "索引本身已解开：MES.ARC = u32 条目数(903) + 903×28 字节（文件名[20] 以 0x03 填充 + 两个乱序 u32）+ 载荷；vMES.ARC 同构（904 条）。但载荷解不开。(1) mes_chs.bin 是 mes_chs.ini(cp932) 按 ScB 分块打包：7F 3A 00 00 + 9 字节 ScB 头 + CRC32 + 1E 00 00 00 + 9 字节 ScB 头 + CRC32 + 正文，头部熵 7.87，全文 6.7MB；(2) MES.ARC 里确有 107069 个 0x82 与 40782 个 0x83（cp932 假名前导字节），但没有任何连续 6 个假名以上的串，说明是按记录/分块熵编码；(3) 已试：AI5 标准异或 0x5A/0xA5、全 256 单字节异或逐键扫描（最优键解出的假名密度还不如不解码：基线 2897 vs 最佳键 1082）、LZSS 回引（nbits 10/11/12/13，输出 971,636 字节只解出 574 假名）、48 字节周期键——全部无解。AI5CHS.EXE 里只有 Windows API 的 GBK 串（.com/.bat/.cmd 之类），没有剧本明文。"
+    }
+  ],
+  "format_notes": "1) Unity 文本优先找 TextAsset，其次找 StreamingAssets 下的明文脚本目录。Aoishiro 的 1247 个 .as 直接躺在 StreamingAssets/SCRIPT/AS_zh_cn/ 里，比解 22347 个 .ab 快几个数量级；.ab/.manifest 数量爆炸时先看有没有按语言分的目录。\n2) Aoishiro 的台词在 WIN_MES_V(名字, ...)，不是 WIN_MES()；说话人名是第一个参数。\n3) UnityPy 1.25.4 对补丁过的 .assets 会因类型树尾部差 4 字节报 'Expected to read N, only read N-4'，必须逐个对象 try/except，否则整容器读不出。\n4) Raging Loop 黄泉汉化之宴补丁是字形级替换：汉字数正常、假名 0、高频字命中 0%。判中文别只看「汉字多、假名少」，要加一条高频字命中率（正常 ≥0.08，这个补丁 0.000）。\n5) Ever17 的 .dat 全是 KID LNK：LNK\\0 + u32 n + u32 0x18，条目 32 字节（名[24]+size），偏移靠顺序累加。剧本记录标记 02 03 [00] 0e 05 80 00 00 两种写法混用，只 split 一种会切一半。\n6) Moon. 的 .cdi 用 7z 打不开；ISO9660 PVD 有但目录记录加密。可行办法是按记录标记 15 01 02 / 05 00 在镜像里按 4MB 窗口找条目最多的那一段。\n7) R11 的剧本在 FILE/mac.afs；遇到 0 字节的 .afs 先确认是不是剧本包再动手，别死磕 dfe/key.conf。\n8) 路径坑：解包目录是 047-Moon（末尾没有点），文件名才是 MOON..cdi；PowerShell 的 Test-Path 会给 True 但 7z 报找不到，用 Get-ChildItem 取 FullName 再传。",
+  "blocked": "020-Remember 11（File/mac.afs 为 0 字节，剧本包缺失；dfe 熵 8.00 且 key.conf 解不开）与 014-YU-NO（AI5 .ARC 载荷为按记录熵编码，索引与 mes_chs.bin 分块头已解析但正文解不出）需补全文件或拿到 AI5 解密算法后再做。"
+}
