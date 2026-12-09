@@ -88,6 +88,9 @@ def _cg_group_id(stem: str) -> str:
     s = re.sub(r"[^A-Za-z0-9_\-\u4e00-\u9fff\u3040-\u30ff]+", "_", stem.lower()).strip("_")
     if not s:
         return "cg"
+    m_totono = re.match(r"^(ev[a-z]?\d+[^\x00-\x7f]+)[a-z]$", s)
+    if m_totono:
+        return m_totono.group(1)
     m = re.match(r"^([a-z]+_?[efh]?\d+)[_-]?[a-z0-9]*$", s)
     if m and any(ch.isdigit() for ch in m.group(1)):
         base = m.group(1)
@@ -403,6 +406,46 @@ def _collect_pfs(book_id: str, rel_pfs_list: list[str]) -> dict[str, Any]:
     return {"cgs": cgs, "covers": covers, "deferred": ""}
 
 
+def _collect_npa_totono() -> dict[str, Any]:
+    import extract_nitronpa as EN
+
+    npa_path = Path(
+        r"F:\Galgame\_extract_zh\029-Totono\你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\cg.npa"
+    )
+    raw, h, entries = engine_npa.open_npa(npa_path)
+    cgs: list[tuple[str, Callable[[], bytes]]] = []
+    covers: list[tuple[str, Callable[[], bytes]]] = []
+
+    existing_cover = CG_ASSETS_DIR / "029-Totono" / "cover.jpg"
+    if existing_cover.is_file() and existing_cover.stat().st_size > 0:
+        covers.append(("cover.jpg", lambda _p=existing_cover: _p.read_bytes()))
+
+    for e in entries:
+        if not e.is_file:
+            continue
+        norm = _norm_rel(e.name)
+        # Keep only full-size top-level ev/*.jpg (exclude ev/l/, ev/m/, _背景.jpg, and .png cutout layers)
+        if not norm.startswith("ev/") or norm.count("/") != 1:
+            continue
+        if not norm.endswith(".jpg") or "_背景" in norm:
+            continue
+
+        def _make_loader(_r: bytes = raw, _h=h, _e=e) -> Callable[[], bytes]:
+            def _load() -> bytes:
+                blob = engine_npa.read_entry(_r, _h, _e)
+                if _h.encrypted:
+                    blob = EN.decrypt_totono(blob, _h, _e)
+                if _h.compressed:
+                    blob = zlib.decompress(blob)
+                elif _h.encrypted:
+                    blob = blob[: _e.osize]
+                return blob
+            return _load
+
+        cgs.append((norm, _make_loader()))
+    return {"cgs": cgs, "covers": covers, "deferred": ""}
+
+
 def _collect_npa_demonbane() -> dict[str, Any]:
     npa_path = EXTRACT_ROOT / "058-Demonbane" / "cg.npa"
     raw, h, entries = engine_npa.open_npa(npa_path)
@@ -642,6 +685,8 @@ def _collect_for_book(book_id: str) -> dict[str, Any]:
             "Ne no Kami - The Two Princess Knights of Kyoto Part 1/root.pfs",
             "Ne no Kami - The Two Princess Knights of Kyoto Part 1/root.pfs.000",
         ])
+    if book_id == "029-Totono":
+        return _collect_npa_totono()
     if book_id == "058-Demonbane":
         return _collect_npa_demonbane()
     if book_id == "063-Kikokugai":

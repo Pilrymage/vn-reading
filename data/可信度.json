@@ -4,965 +4,972 @@
   "file": "078-Little Busters-tree.json",
   "tag": "生肉",
   "chars": 348254,
-  "bigram_coverage": 0.3152
+  "bigram_coverage": 0.3195
  },
  {
   "root": "078-Little Busters",
   "file": "078-Little Busters.json",
   "tag": "生肉",
   "chars": 348254,
-  "bigram_coverage": 0.3152
- },
- {
-  "root": "034-Flowers-tree",
-  "file": "034-Flowers-tree.json",
-  "tag": "生肉",
-  "chars": 85471,
-  "bigram_coverage": 0.3194
- },
- {
-  "root": "034-Flowers",
-  "file": "034-Flowers.json",
-  "tag": "生肉",
-  "chars": 85471,
-  "bigram_coverage": 0.3194
+  "bigram_coverage": 0.3195
  },
  {
   "root": "043-Forest-named-tree",
   "file": "043-Forest-named-tree.json",
   "tag": "生肉",
   "chars": 70543,
-  "bigram_coverage": 0.3196
+  "bigram_coverage": 0.3227
  },
  {
   "root": "043-Forest-named",
   "file": "043-Forest-named.json",
   "tag": "生肉",
   "chars": 70543,
-  "bigram_coverage": 0.3196
+  "bigram_coverage": 0.3227
  },
  {
   "root": "043-Forest",
   "file": "043-Forest.json",
   "tag": "生肉",
   "chars": 70543,
-  "bigram_coverage": 0.3196
+  "bigram_coverage": 0.3227
+ },
+ {
+  "root": "034-Flowers-tree",
+  "file": "034-Flowers-tree.json",
+  "tag": "生肉",
+  "chars": 85471,
+  "bigram_coverage": 0.323
+ },
+ {
+  "root": "034-Flowers",
+  "file": "034-Flowers.json",
+  "tag": "生肉",
+  "chars": 85471,
+  "bigram_coverage": 0.323
  },
  {
   "root": "071-Dra+Koi-tree",
   "file": "071-Dra+Koi-tree.json",
   "tag": "生肉",
   "chars": 34214,
-  "bigram_coverage": 0.3236
+  "bigram_coverage": 0.3269
  },
  {
   "root": "071-Dra+Koi",
   "file": "071-Dra+Koi.json",
   "tag": "生肉",
   "chars": 34212,
-  "bigram_coverage": 0.3236
+  "bigram_coverage": 0.3269
  },
  {
   "root": "071-DraKoi",
   "file": "071-DraKoi.json",
   "tag": "生肉",
   "chars": 34214,
-  "bigram_coverage": 0.3236
+  "bigram_coverage": 0.3269
  },
  {
   "root": "095-Seven Days-tree",
   "file": "095-Seven Days-tree.json",
   "tag": "生肉",
   "chars": 72303,
-  "bigram_coverage": 0.3344
+  "bigram_coverage": 0.3383
  },
  {
   "root": "095-Seven Days",
   "file": "095-Seven Days.json",
   "tag": "生肉",
   "chars": 72303,
-  "bigram_coverage": 0.3344
+  "bigram_coverage": 0.3383
  },
  {
   "root": "026-Hapymaher-tree",
   "file": "026-Hapymaher-tree.json",
   "tag": "生肉",
   "chars": 263045,
-  "bigram_coverage": 0.3351
+  "bigram_coverage": 0.339
  },
  {
   "root": "026-Hapymaher",
   "file": "026-Hapymaher.json",
   "tag": "生肉",
   "chars": 263045,
-  "bigram_coverage": 0.3351
+  "bigram_coverage": 0.339
  },
  {
   "root": "080-Kira Kira-tree",
   "file": "080-Kira Kira-tree.json",
   "tag": "生肉",
   "chars": 258861,
-  "bigram_coverage": 0.3424
+  "bigram_coverage": 0.3458
  },
  {
   "root": "080-Kira Kira",
   "file": "080-Kira Kira.json",
   "tag": "生肉",
   "chars": 258861,
-  "bigram_coverage": 0.3424
+  "bigram_coverage": 0.3459
  },
  {
   "root": "050-428 Shibuya Scramble-story",
   "file": "050-428 Shibuya Scramble-story.json",
   "tag": "生肉",
   "chars": 166253,
-  "bigram_coverage": 0.3441
+  "bigram_coverage": 0.3489
  },
  {
   "root": "050-428 Shibuya Scramble",
   "file": "050-428 Shibuya Scramble.json",
   "tag": "生肉",
   "chars": 166253,
-  "bigram_coverage": 0.3441
- },
- {
-  "root": "092-Swan Song-story",
-  "file": "092-Swan Song-story.json",
-  "tag": "生肉",
-  "chars": 121698,
-  "bigram_coverage": 0.3456
- },
- {
-  "root": "092-Swan Song",
-  "file": "092-Swan Song.json",
-  "tag": "生肉",
-  "chars": 121698,
-  "bigram_coverage": 0.3456
+  "bigram_coverage": 0.3489
  },
  {
   "root": "030-Raging Loop-story",
   "file": "030-Raging Loop-story.json",
   "tag": "生肉",
   "chars": 223077,
-  "bigram_coverage": 0.3475
+  "bigram_coverage": 0.3509
  },
  {
   "root": "030-Raging Loop",
   "file": "030-Raging Loop.json",
   "tag": "生肉",
   "chars": 223077,
-  "bigram_coverage": 0.3475
+  "bigram_coverage": 0.3509
  },
  {
   "root": "051-Rose Guns Days-story",
   "file": "051-Rose Guns Days-story.json",
   "tag": "生肉",
   "chars": 263759,
-  "bigram_coverage": 0.349
+  "bigram_coverage": 0.3528
  },
  {
   "root": "051-Rose Guns Days",
   "file": "051-Rose Guns Days.json",
   "tag": "生肉",
   "chars": 263759,
-  "bigram_coverage": 0.349
+  "bigram_coverage": 0.3528
  },
  {
   "root": "031-Leyline-tree",
   "file": "031-Leyline-tree.json",
   "tag": "生肉",
   "chars": 82771,
-  "bigram_coverage": 0.3525
+  "bigram_coverage": 0.3557
  },
  {
   "root": "031-Leyline",
   "file": "031-Leyline.json",
   "tag": "生肉",
   "chars": 82771,
-  "bigram_coverage": 0.3525
+  "bigram_coverage": 0.3557
  },
  {
   "root": "040-Ourai no Gahkthun-tree",
   "file": "040-Ourai no Gahkthun-tree.json",
   "tag": "生肉",
   "chars": 181820,
-  "bigram_coverage": 0.3649
+  "bigram_coverage": 0.3682
  },
  {
   "root": "040-Ourai no Gahkthun",
   "file": "040-Ourai no Gahkthun.json",
   "tag": "生肉",
   "chars": 181820,
-  "bigram_coverage": 0.3649
+  "bigram_coverage": 0.3682
  },
  {
   "root": "101-Maggot Baits-tree",
   "file": "101-Maggot Baits-tree.json",
   "tag": "生肉",
   "chars": 196157,
-  "bigram_coverage": 0.365
+  "bigram_coverage": 0.3683
  },
  {
   "root": "101-Maggot Baits",
   "file": "101-Maggot Baits.json",
   "tag": "生肉",
   "chars": 196157,
-  "bigram_coverage": 0.365
+  "bigram_coverage": 0.3683
  },
  {
   "root": "057-Dies Irae-tree",
   "file": "057-Dies Irae-tree.json",
   "tag": "生肉",
   "chars": 422687,
-  "bigram_coverage": 0.3667
+  "bigram_coverage": 0.3703
  },
  {
   "root": "057-Dies Irae",
   "file": "057-Dies Irae.json",
   "tag": "生肉",
   "chars": 422687,
-  "bigram_coverage": 0.3667
- },
- {
-  "root": "096-One To the Radiant Season-tree",
-  "file": "096-One To the Radiant Season-tree.json",
-  "tag": "生肉",
-  "chars": 108295,
-  "bigram_coverage": 0.3683
- },
- {
-  "root": "096-One To the Radiant Season",
-  "file": "096-One To the Radiant Season.json",
-  "tag": "生肉",
-  "chars": 108295,
-  "bigram_coverage": 0.3683
+  "bigram_coverage": 0.3703
  },
  {
   "root": "052-Higanbana no Saku Yoru ni-tree",
   "file": "052-Higanbana no Saku Yoru ni-tree.json",
   "tag": "生肉",
   "chars": 63891,
-  "bigram_coverage": 0.3723
+  "bigram_coverage": 0.3762
  },
  {
   "root": "052-Higanbana no Saku Yoru ni",
   "file": "052-Higanbana no Saku Yoru ni.json",
   "tag": "生肉",
   "chars": 63891,
-  "bigram_coverage": 0.3723
+  "bigram_coverage": 0.3762
  },
  {
   "root": "039-Sekien no Inganock-named-tree",
   "file": "039-Sekien no Inganock-named-tree.json",
   "tag": "生肉",
   "chars": 121911,
-  "bigram_coverage": 0.3735
+  "bigram_coverage": 0.3771
  },
  {
   "root": "039-Sekien no Inganock-named",
   "file": "039-Sekien no Inganock-named.json",
   "tag": "生肉",
   "chars": 121911,
-  "bigram_coverage": 0.3735
+  "bigram_coverage": 0.3771
  },
  {
   "root": "039-Sekien no Inganock",
   "file": "039-Sekien no Inganock.json",
   "tag": "生肉",
   "chars": 121911,
-  "bigram_coverage": 0.3735
- },
- {
-  "root": "029-Totono-tree",
-  "file": "029-Totono-tree.json",
-  "tag": "生肉",
-  "chars": 52918,
-  "bigram_coverage": 0.3746
- },
- {
-  "root": "029-Totono",
-  "file": "029-Totono.json",
-  "tag": "生肉",
-  "chars": 52918,
-  "bigram_coverage": 0.3746
+  "bigram_coverage": 0.3771
  },
  {
   "root": "076-Pygmalion of Overlapping Shadows-tree",
   "file": "076-Pygmalion of Overlapping Shadows-tree.json",
   "tag": "生肉",
   "chars": 129822,
-  "bigram_coverage": 0.3781
+  "bigram_coverage": 0.3821
  },
  {
   "root": "076-Pygmalion of Overlapping Shadows",
   "file": "076-Pygmalion of Overlapping Shadows.json",
   "tag": "生肉",
   "chars": 129822,
-  "bigram_coverage": 0.3781
+  "bigram_coverage": 0.3821
  },
  {
   "root": "047-Moon.",
   "file": "047-Moon..json",
   "tag": "生肉",
   "chars": 90509,
-  "bigram_coverage": 0.3785
+  "bigram_coverage": 0.3833
  },
  {
   "root": "047-Moon.-tree",
   "file": "047-Moon.-tree.json",
   "tag": "生肉",
   "chars": 90509,
-  "bigram_coverage": 0.3786
+  "bigram_coverage": 0.3834
  },
  {
   "root": "069-9 Nine-tree",
   "file": "069-9 Nine-tree.json",
   "tag": "生肉",
   "chars": 42693,
-  "bigram_coverage": 0.3791
+  "bigram_coverage": 0.3836
  },
  {
   "root": "069-9 Nine",
   "file": "069-9 Nine.json",
   "tag": "生肉",
   "chars": 42693,
-  "bigram_coverage": 0.3791
+  "bigram_coverage": 0.3836
  },
  {
   "root": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya-tree",
   "file": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya-tree.json",
   "tag": "生肉",
   "chars": 45779,
-  "bigram_coverage": 0.3815
+  "bigram_coverage": 0.3851
  },
  {
   "root": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya",
   "file": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya.json",
   "tag": "生肉",
   "chars": 45779,
-  "bigram_coverage": 0.3815
+  "bigram_coverage": 0.3851
+ },
+ {
+  "root": "096-One To the Radiant Season",
+  "file": "096-One To the Radiant Season.json",
+  "tag": "生肉",
+  "chars": 108295,
+  "bigram_coverage": 0.388
  },
  {
   "root": "014-YU-NO-tree",
   "file": "014-YU-NO-tree.json",
   "tag": "生肉",
   "chars": 293650,
-  "bigram_coverage": 0.3856
+  "bigram_coverage": 0.3899
  },
  {
   "root": "014-YU-NO",
   "file": "014-YU-NO.json",
   "tag": "生肉",
   "chars": 293650,
-  "bigram_coverage": 0.3856
- },
- {
-  "root": "075-Fatal Twelve",
-  "file": "075-Fatal Twelve.json",
-  "tag": "生肉",
-  "chars": 127178,
-  "bigram_coverage": 0.3875
+  "bigram_coverage": 0.3899
  },
  {
   "root": "075-Fatal Twelve-tree",
   "file": "075-Fatal Twelve-tree.json",
   "tag": "生肉",
   "chars": 127178,
-  "bigram_coverage": 0.3876
+  "bigram_coverage": 0.3916
+ },
+ {
+  "root": "075-Fatal Twelve",
+  "file": "075-Fatal Twelve.json",
+  "tag": "生肉",
+  "chars": 127178,
+  "bigram_coverage": 0.3916
  },
  {
   "root": "048-Myth",
   "file": "048-Myth.json",
   "tag": "生肉",
   "chars": 421900,
-  "bigram_coverage": 0.7867
+  "bigram_coverage": 0.7888
  },
  {
   "root": "033-Ciconia-tree",
   "file": "033-Ciconia-tree.json",
   "tag": "熟肉",
   "chars": 273356,
-  "bigram_coverage": 0.9174
+  "bigram_coverage": 0.9181
  },
  {
   "root": "033-Ciconia",
   "file": "033-Ciconia.json",
   "tag": "熟肉",
   "chars": 273356,
-  "bigram_coverage": 0.9174
- },
- {
-  "root": "063-Kikokugai-tree",
-  "file": "063-Kikokugai-tree.json",
-  "tag": "熟肉",
-  "chars": 116251,
-  "bigram_coverage": 0.9224
- },
- {
-  "root": "063-Kikokugai",
-  "file": "063-Kikokugai.json",
-  "tag": "熟肉",
-  "chars": 116251,
-  "bigram_coverage": 0.9224
+  "bigram_coverage": 0.9181
  },
  {
   "root": "036-Robotics;Notes-tree",
   "file": "036-Robotics;Notes-tree.json",
   "tag": "熟肉",
   "chars": 691295,
-  "bigram_coverage": 0.9237
+  "bigram_coverage": 0.9244
  },
  {
   "root": "036-Robotics;Notes",
   "file": "036-Robotics;Notes.json",
   "tag": "熟肉",
   "chars": 691295,
-  "bigram_coverage": 0.9237
+  "bigram_coverage": 0.9244
+ },
+ {
+  "root": "063-Kikokugai-tree",
+  "file": "063-Kikokugai-tree.json",
+  "tag": "熟肉",
+  "chars": 116251,
+  "bigram_coverage": 0.9246
+ },
+ {
+  "root": "063-Kikokugai",
+  "file": "063-Kikokugai.json",
+  "tag": "熟肉",
+  "chars": 116251,
+  "bigram_coverage": 0.9246
  },
  {
   "root": "45003-WORLD END ECONOMiCA EP.03",
   "file": "45003-WORLD END ECONOMiCA EP.03.json",
   "tag": "熟肉",
   "chars": 256356,
-  "bigram_coverage": 0.9291
+  "bigram_coverage": 0.9296
  },
  {
   "root": "45001-WEE1-tree",
   "file": "45001-WEE1-tree.json",
   "tag": "熟肉",
   "chars": 277068,
-  "bigram_coverage": 0.9294
+  "bigram_coverage": 0.93
  },
  {
   "root": "45001-WEE1",
   "file": "45001-WEE1.json",
   "tag": "熟肉",
   "chars": 285620,
-  "bigram_coverage": 0.9298
+  "bigram_coverage": 0.9304
  },
  {
   "root": "45003-WORLD END ECONOMiCA EP.03-tree",
   "file": "45003-WORLD END ECONOMiCA EP.03-tree.json",
   "tag": "熟肉",
   "chars": 246495,
-  "bigram_coverage": 0.9299
- },
- {
-  "root": "064-Hanachirasu-tree",
-  "file": "064-Hanachirasu-tree.json",
-  "tag": "熟肉",
-  "chars": 123998,
-  "bigram_coverage": 0.9319
- },
- {
-  "root": "064-Hanachirasu",
-  "file": "064-Hanachirasu.json",
-  "tag": "熟肉",
-  "chars": 123998,
-  "bigram_coverage": 0.9319
+  "bigram_coverage": 0.9304
  },
  {
   "root": "106-Yume Miru Kusuri-tree",
   "file": "106-Yume Miru Kusuri-tree.json",
   "tag": "熟肉",
   "chars": 362853,
-  "bigram_coverage": 0.9334
+  "bigram_coverage": 0.9341
  },
  {
   "root": "106-Yume Miru Kusuri",
   "file": "106-Yume Miru Kusuri.json",
   "tag": "熟肉",
   "chars": 362853,
-  "bigram_coverage": 0.9334
+  "bigram_coverage": 0.9341
+ },
+ {
+  "root": "064-Hanachirasu-tree",
+  "file": "064-Hanachirasu-tree.json",
+  "tag": "熟肉",
+  "chars": 123998,
+  "bigram_coverage": 0.9342
+ },
+ {
+  "root": "064-Hanachirasu",
+  "file": "064-Hanachirasu.json",
+  "tag": "熟肉",
+  "chars": 123998,
+  "bigram_coverage": 0.9342
  },
  {
   "root": "45002-WORLD END ECONOMiCA EP.02-tree",
   "file": "45002-WORLD END ECONOMiCA EP.02-tree.json",
   "tag": "熟肉",
   "chars": 221292,
-  "bigram_coverage": 0.9337
+  "bigram_coverage": 0.9343
  },
  {
   "root": "45002-WORLD END ECONOMiCA EP.02",
   "file": "45002-WORLD END ECONOMiCA EP.02.json",
   "tag": "熟肉",
   "chars": 229762,
-  "bigram_coverage": 0.9339
+  "bigram_coverage": 0.9344
  },
  {
   "root": "083-Kanon",
   "file": "083-Kanon.json",
   "tag": "熟肉",
   "chars": 414813,
-  "bigram_coverage": 0.9372
+  "bigram_coverage": 0.938
  },
  {
   "root": "037-Iwaihime-tree",
   "file": "037-Iwaihime-tree.json",
   "tag": "熟肉",
   "chars": 337524,
-  "bigram_coverage": 0.9419
+  "bigram_coverage": 0.9438
  },
  {
   "root": "037-Iwaihime",
   "file": "037-Iwaihime.json",
   "tag": "熟肉",
   "chars": 337524,
-  "bigram_coverage": 0.9419
+  "bigram_coverage": 0.9438
  },
  {
   "root": "094-Atri My Dear Moments-tree",
   "file": "094-Atri My Dear Moments-tree.json",
   "tag": "熟肉",
   "chars": 111070,
-  "bigram_coverage": 0.9473
+  "bigram_coverage": 0.9492
  },
  {
   "root": "094-Atri My Dear Moments",
   "file": "094-Atri My Dear Moments.json",
   "tag": "熟肉",
   "chars": 111070,
-  "bigram_coverage": 0.9473
+  "bigram_coverage": 0.9492
  },
  {
   "root": "038-Adabana Odd Tales-tree",
   "file": "038-Adabana Odd Tales-tree.json",
   "tag": "熟肉",
   "chars": 139630,
-  "bigram_coverage": 0.9534
+  "bigram_coverage": 0.955
  },
  {
   "root": "038-Adabana Odd Tales",
   "file": "038-Adabana Odd Tales.json",
   "tag": "熟肉",
   "chars": 139630,
-  "bigram_coverage": 0.9534
+  "bigram_coverage": 0.955
  },
  {
   "root": "048-Myth-tree",
   "file": "048-Myth-tree.json",
   "tag": "熟肉",
   "chars": 299883,
-  "bigram_coverage": 0.9535
+  "bigram_coverage": 0.955
  },
  {
   "root": "042-Cannonball-tree",
   "file": "042-Cannonball-tree.json",
   "tag": "熟肉",
   "chars": 515376,
-  "bigram_coverage": 0.9537
+  "bigram_coverage": 0.9554
  },
  {
   "root": "042-Cannonball",
   "file": "042-Cannonball.json",
   "tag": "熟肉",
   "chars": 515376,
-  "bigram_coverage": 0.9537
+  "bigram_coverage": 0.9554
  },
  {
   "root": "066-Ikabey-tree",
   "file": "066-Ikabey-tree.json",
   "tag": "熟肉",
   "chars": 141379,
-  "bigram_coverage": 0.9547
+  "bigram_coverage": 0.9563
  },
  {
   "root": "066-Ikabey",
   "file": "066-Ikabey.json",
   "tag": "熟肉",
   "chars": 141379,
-  "bigram_coverage": 0.9547
+  "bigram_coverage": 0.9563
  },
  {
   "root": "044-IO-tree",
   "file": "044-IO-tree.json",
   "tag": "熟肉",
   "chars": 533936,
-  "bigram_coverage": 0.9551
+  "bigram_coverage": 0.9569
  },
  {
   "root": "044-IO",
   "file": "044-IO.json",
   "tag": "熟肉",
   "chars": 533936,
-  "bigram_coverage": 0.9551
- },
- {
-  "root": "021-Chaos;Head-tree",
-  "file": "021-Chaos;Head-tree.json",
-  "tag": "熟肉",
-  "chars": 527755,
-  "bigram_coverage": 0.9567
- },
- {
-  "root": "021-Chaos;Head",
-  "file": "021-Chaos;Head.json",
-  "tag": "熟肉",
-  "chars": 527755,
-  "bigram_coverage": 0.9567
+  "bigram_coverage": 0.9569
  },
  {
   "root": "077-Aoishiro-tree",
   "file": "077-Aoishiro-tree.json",
   "tag": "熟肉",
   "chars": 472867,
-  "bigram_coverage": 0.9568
+  "bigram_coverage": 0.9582
  },
  {
   "root": "077-Aoishiro",
   "file": "077-Aoishiro.json",
   "tag": "熟肉",
   "chars": 472867,
-  "bigram_coverage": 0.9568
+  "bigram_coverage": 0.9582
+ },
+ {
+  "root": "021-Chaos;Head-tree",
+  "file": "021-Chaos;Head-tree.json",
+  "tag": "熟肉",
+  "chars": 527755,
+  "bigram_coverage": 0.9584
+ },
+ {
+  "root": "021-Chaos;Head",
+  "file": "021-Chaos;Head.json",
+  "tag": "熟肉",
+  "chars": 527755,
+  "bigram_coverage": 0.9584
  },
  {
   "root": "073-Ne no Kami-tree",
   "file": "073-Ne no Kami-tree.json",
   "tag": "熟肉",
   "chars": 135740,
-  "bigram_coverage": 0.9572
+  "bigram_coverage": 0.9587
  },
  {
   "root": "073-Ne no Kami",
   "file": "073-Ne no Kami.json",
   "tag": "熟肉",
   "chars": 135740,
-  "bigram_coverage": 0.9572
- },
- {
-  "root": "060-Kagetsu Tohya-tree",
-  "file": "060-Kagetsu Tohya-tree.json",
-  "tag": "熟肉",
-  "chars": 351352,
-  "bigram_coverage": 0.9592
- },
- {
-  "root": "060-Kagetsu Tohya",
-  "file": "060-Kagetsu Tohya.json",
-  "tag": "熟肉",
-  "chars": 351352,
-  "bigram_coverage": 0.9592
+  "bigram_coverage": 0.9587
  },
  {
   "root": "019-Ever 17-tree",
   "file": "019-Ever 17-tree.json",
   "tag": "熟肉",
   "chars": 282973,
-  "bigram_coverage": 0.9593
+  "bigram_coverage": 0.9609
  },
  {
   "root": "019-Ever 17",
   "file": "019-Ever 17.json",
   "tag": "熟肉",
   "chars": 282973,
-  "bigram_coverage": 0.9593
+  "bigram_coverage": 0.9609
+ },
+ {
+  "root": "060-Kagetsu Tohya-tree",
+  "file": "060-Kagetsu Tohya-tree.json",
+  "tag": "熟肉",
+  "chars": 351352,
+  "bigram_coverage": 0.9609
+ },
+ {
+  "root": "060-Kagetsu Tohya",
+  "file": "060-Kagetsu Tohya.json",
+  "tag": "熟肉",
+  "chars": 351352,
+  "bigram_coverage": 0.9609
+ },
+ {
+  "root": "062-Chou Dengeki Stryker-tree",
+  "file": "062-Chou Dengeki Stryker-tree.json",
+  "tag": "熟肉",
+  "chars": 438336,
+  "bigram_coverage": 0.9613
  },
  {
   "root": "091-Summer Pockets-tree",
   "file": "091-Summer Pockets-tree.json",
   "tag": "熟肉",
   "chars": 564407,
-  "bigram_coverage": 0.9601
+  "bigram_coverage": 0.9616
  },
  {
   "root": "091-Summer Pockets",
   "file": "091-Summer Pockets.json",
   "tag": "熟肉",
   "chars": 564407,
-  "bigram_coverage": 0.9601
- },
- {
-  "root": "105-Kana Imouto-tree",
-  "file": "105-Kana Imouto-tree.json",
-  "tag": "熟肉",
-  "chars": 179823,
-  "bigram_coverage": 0.9605
- },
- {
-  "root": "105-Kana Imouto",
-  "file": "105-Kana Imouto.json",
-  "tag": "熟肉",
-  "chars": 179823,
-  "bigram_coverage": 0.9605
- },
- {
-  "root": "068-11 Eyes-tree",
-  "file": "068-11 Eyes-tree.json",
-  "tag": "熟肉",
-  "chars": 768629,
-  "bigram_coverage": 0.9606
- },
- {
-  "root": "068-11 Eyes",
-  "file": "068-11 Eyes.json",
-  "tag": "熟肉",
-  "chars": 768629,
-  "bigram_coverage": 0.9606
+  "bigram_coverage": 0.9616
  },
  {
   "root": "022-Chaos;Child-tree",
   "file": "022-Chaos;Child-tree.json",
   "tag": "熟肉",
   "chars": 693500,
-  "bigram_coverage": 0.9607
+  "bigram_coverage": 0.9621
  },
  {
   "root": "022-Chaos;Child",
   "file": "022-Chaos;Child.json",
   "tag": "熟肉",
   "chars": 693500,
-  "bigram_coverage": 0.9607
+  "bigram_coverage": 0.9621
+ },
+ {
+  "root": "068-11 Eyes-tree",
+  "file": "068-11 Eyes-tree.json",
+  "tag": "熟肉",
+  "chars": 768629,
+  "bigram_coverage": 0.9622
+ },
+ {
+  "root": "068-11 Eyes",
+  "file": "068-11 Eyes.json",
+  "tag": "熟肉",
+  "chars": 768629,
+  "bigram_coverage": 0.9622
+ },
+ {
+  "root": "105-Kana Imouto-tree",
+  "file": "105-Kana Imouto-tree.json",
+  "tag": "熟肉",
+  "chars": 179823,
+  "bigram_coverage": 0.9625
+ },
+ {
+  "root": "105-Kana Imouto",
+  "file": "105-Kana Imouto.json",
+  "tag": "熟肉",
+  "chars": 179823,
+  "bigram_coverage": 0.9625
  },
  {
   "root": "024-Himawari-tree",
   "file": "024-Himawari-tree.json",
   "tag": "熟肉",
   "chars": 614749,
-  "bigram_coverage": 0.9626
+  "bigram_coverage": 0.9643
  },
  {
   "root": "024-Himawari",
   "file": "024-Himawari.json",
   "tag": "熟肉",
   "chars": 614749,
-  "bigram_coverage": 0.9626
+  "bigram_coverage": 0.9643
  },
  {
   "root": "103-Newton And the Apple Tree-tree",
   "file": "103-Newton And the Apple Tree-tree.json",
   "tag": "熟肉",
   "chars": 337572,
-  "bigram_coverage": 0.9645
+  "bigram_coverage": 0.966
  },
  {
   "root": "103-Newton And the Apple Tree",
   "file": "103-Newton And the Apple Tree.json",
   "tag": "熟肉",
   "chars": 337572,
-  "bigram_coverage": 0.9645
+  "bigram_coverage": 0.966
+ },
+ {
+  "root": "096-One To the Radiant Season-tree",
+  "file": "096-One To the Radiant Season-tree.json",
+  "tag": "熟肉",
+  "chars": 343854,
+  "bigram_coverage": 0.9667
+ },
+ {
+  "root": "029-Totono-tree",
+  "file": "029-Totono-tree.json",
+  "tag": "熟肉",
+  "chars": 175769,
+  "bigram_coverage": 0.9669
+ },
+ {
+  "root": "029-Totono",
+  "file": "029-Totono.json",
+  "tag": "熟肉",
+  "chars": 175769,
+  "bigram_coverage": 0.9669
+ },
+ {
+  "root": "092-Swan Song-story",
+  "file": "092-Swan Song-story.json",
+  "tag": "熟肉",
+  "chars": 370699,
+  "bigram_coverage": 0.9671
+ },
+ {
+  "root": "092-Swan Song",
+  "file": "092-Swan Song.json",
+  "tag": "熟肉",
+  "chars": 370699,
+  "bigram_coverage": 0.9671
  },
  {
   "root": "025-Island-tree",
   "file": "025-Island-tree.json",
   "tag": "熟肉",
   "chars": 560434,
-  "bigram_coverage": 0.9666
+  "bigram_coverage": 0.968
  },
  {
   "root": "025-Island",
   "file": "025-Island.json",
   "tag": "熟肉",
   "chars": 560434,
-  "bigram_coverage": 0.9666
+  "bigram_coverage": 0.968
  },
  {
   "root": "099-Majo Koi Nikki-tree",
   "file": "099-Majo Koi Nikki-tree.json",
   "tag": "熟肉",
   "chars": 440795,
-  "bigram_coverage": 0.9676
+  "bigram_coverage": 0.9692
  },
  {
   "root": "099-Majo Koi Nikki",
   "file": "099-Majo Koi Nikki.json",
   "tag": "熟肉",
   "chars": 440795,
-  "bigram_coverage": 0.9676
+  "bigram_coverage": 0.9692
  },
  {
   "root": "035-Meteor World Actor-tree",
   "file": "035-Meteor World Actor-tree.json",
   "tag": "熟肉",
   "chars": 684348,
-  "bigram_coverage": 0.968
+  "bigram_coverage": 0.9695
  },
  {
   "root": "035-Meteor World Actor",
   "file": "035-Meteor World Actor.json",
   "tag": "熟肉",
   "chars": 684348,
-  "bigram_coverage": 0.968
+  "bigram_coverage": 0.9695
  },
  {
   "root": "086-Eden-tree",
   "file": "086-Eden-tree.json",
   "tag": "熟肉",
   "chars": 128775,
-  "bigram_coverage": 0.9682
+  "bigram_coverage": 0.97
  },
  {
   "root": "086-Eden",
   "file": "086-Eden.json",
   "tag": "熟肉",
   "chars": 128775,
-  "bigram_coverage": 0.9682
+  "bigram_coverage": 0.97
  },
  {
   "root": "098-Narcissu-tree",
   "file": "098-Narcissu-tree.json",
   "tag": "熟肉",
   "chars": 439274,
-  "bigram_coverage": 0.969
+  "bigram_coverage": 0.9702
  },
  {
   "root": "098-Narcissu",
   "file": "098-Narcissu.json",
   "tag": "熟肉",
   "chars": 439287,
-  "bigram_coverage": 0.969
+  "bigram_coverage": 0.9702
  },
  {
   "root": "087-Angel Beats! First Beat-tree",
   "file": "087-Angel Beats! First Beat-tree.json",
   "tag": "熟肉",
   "chars": 424850,
-  "bigram_coverage": 0.9716
+  "bigram_coverage": 0.9729
  },
  {
   "root": "087-Angel Beats! First Beat",
   "file": "087-Angel Beats! First Beat.json",
   "tag": "熟肉",
   "chars": 424850,
-  "bigram_coverage": 0.9716
+  "bigram_coverage": 0.9729
  },
  {
   "root": "058-Demonbane-tree",
   "file": "058-Demonbane-tree.json",
   "tag": "熟肉",
   "chars": 931353,
-  "bigram_coverage": 0.9729
+  "bigram_coverage": 0.9734
  },
  {
   "root": "058-Demonbane",
   "file": "058-Demonbane.json",
   "tag": "熟肉",
   "chars": 931353,
-  "bigram_coverage": 0.9729
+  "bigram_coverage": 0.9734
  },
  {
   "root": "054-Killer Queen-tree",
   "file": "054-Killer Queen-tree.json",
   "tag": "熟肉",
   "chars": 617035,
-  "bigram_coverage": 0.9738
+  "bigram_coverage": 0.975
  },
  {
   "root": "054-Killer Queen",
   "file": "054-Killer Queen.json",
   "tag": "熟肉",
   "chars": 617035,
-  "bigram_coverage": 0.9738
+  "bigram_coverage": 0.975
  },
  {
   "root": "093-Symphonic Rain-tree",
   "file": "093-Symphonic Rain-tree.json",
   "tag": "熟肉",
   "chars": 423272,
-  "bigram_coverage": 0.9758
+  "bigram_coverage": 0.9769
  },
  {
   "root": "093-Symphonic Rain",
   "file": "093-Symphonic Rain.json",
   "tag": "熟肉",
   "chars": 423272,
-  "bigram_coverage": 0.9758
+  "bigram_coverage": 0.9769
  },
  {
   "root": "059-Tsukihime-tree",
   "file": "059-Tsukihime-tree.json",
   "tag": "熟肉",
   "chars": 876534,
-  "bigram_coverage": 0.9773
+  "bigram_coverage": 0.9782
  },
  {
   "root": "059-Tsukihime",
   "file": "059-Tsukihime.json",
   "tag": "熟肉",
   "chars": 954412,
-  "bigram_coverage": 0.9779
+  "bigram_coverage": 0.9788
  },
  {
   "root": "090-Nanairo Reincarnation-tree",
   "file": "090-Nanairo Reincarnation-tree.json",
   "tag": "熟肉",
   "chars": 431232,
-  "bigram_coverage": 0.9783
+  "bigram_coverage": 0.9795
  },
  {
   "root": "090-Nanairo Reincarnation",
   "file": "090-Nanairo Reincarnation.json",
   "tag": "熟肉",
   "chars": 431232,
-  "bigram_coverage": 0.9783
+  "bigram_coverage": 0.9795
  },
  {
   "root": "058-Demonbane-al",
   "file": "058-Demonbane-al.json",
   "tag": "熟肉",
   "chars": 483591,
-  "bigram_coverage": 0.9805
+  "bigram_coverage": 0.9809
  },
  {
   "root": "058-Demonbane-le",
   "file": "058-Demonbane-le.json",
   "tag": "熟肉",
   "chars": 479225,
-  "bigram_coverage": 0.9812
+  "bigram_coverage": 0.9815
  },
  {
   "root": "058-Demonbane-ru",
   "file": "058-Demonbane-ru.json",
   "tag": "熟肉",
   "chars": 463427,
-  "bigram_coverage": 0.9818
+  "bigram_coverage": 0.9821
  },
  {
   "root": "059-Tsukihime-hisui-true",
   "file": "059-Tsukihime-hisui-true.json",
   "tag": "熟肉",
   "chars": 43998,
-  "bigram_coverage": 0.984
+  "bigram_coverage": 0.9846
  },
  {
   "root": "059-Tsukihime-kohaku-true",
   "file": "059-Tsukihime-kohaku-true.json",
   "tag": "熟肉",
   "chars": 56624,
-  "bigram_coverage": 0.9842
+  "bigram_coverage": 0.9847
  },
  {
   "root": "059-Tsukihime-arcueid-true",
   "file": "059-Tsukihime-arcueid-true.json",
   "tag": "熟肉",
   "chars": 82270,
-  "bigram_coverage": 0.9849
+  "bigram_coverage": 0.9855
  },
  {
   "root": "059-Tsukihime-ciel-true",
   "file": "059-Tsukihime-ciel-true.json",
   "tag": "熟肉",
   "chars": 40944,
-  "bigram_coverage": 0.9876
+  "bigram_coverage": 0.9882
  },
  {
   "root": "059-Tsukihime-akiha-true",
   "file": "059-Tsukihime-akiha-true.json",
   "tag": "熟肉",
   "chars": 73307,
-  "bigram_coverage": 0.9885
+  "bigram_coverage": 0.9888
  },
  {
   "root": "98001-narcissu-tree",
   "file": "98001-narcissu-tree.json",
   "tag": "熟肉",
   "chars": 69430,
-  "bigram_coverage": 0.9914
+  "bigram_coverage": 0.9915
  },
  {
   "root": "98001-narcissu",
   "file": "98001-narcissu.json",
   "tag": "熟肉",
   "chars": 69430,
-  "bigram_coverage": 0.9914
+  "bigram_coverage": 0.9915
  }
 ]

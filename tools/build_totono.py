@@ -124,7 +124,23 @@ DIARY_STEM = "function_diary"
 
 # appendix: (section title, stems)
 APPENDIX: list[tuple[str, list[str]]] = [
-    ("おまけ　完全攻略後（f0112 / f1111 / f1112a）", ["f0112", "f1111", "f1112a"]),
+    ("おまけ　完全攻略後（f0112 / f1111 / f1112a / f1112b）", ["f0112", "f1111", "f1112a", "f1112b"]),
+    (
+        "おまけ　季節・再会ボイス（z2111–z2220）",
+        [
+            "z2111", "z2112", "z2113", "z2114",
+            "z2211", "z2212", "z2213", "z2214", "z2215",
+            "z2216", "z2217", "z2218", "z2219", "z2220",
+        ],
+    ),
+    (
+        "おまけ　アオイの電波断片（z9001–z9101）",
+        [
+            "z9001", "z9011", "z9021", "z9031", "z9041",
+            "z9051", "z9061", "z9071", "z9081", "z9091", "z9101",
+        ],
+    ),
+    ("システム警告　セーブ・ロード禁止（z9200）", ["z9200"]),
     ("ミユキの日記　function_diary（#diary_read で開く）", [DIARY_STEM]),
     ("システム側の残留テキスト　function / a0000debug", ["function", "a0000debug"]),
 ]
@@ -272,7 +288,7 @@ def main() -> int:
         "slug": "struct_totono",
         "root": "029-Totono",
         "engine": d["engine"],
-        "source": r"F:\Galgame\_extract\029-Totono\nss.npa (676 entries, 586 with prose, CP932)",
+        "source": d.get("file") or "nss-1.npa",
         "method": (
             "把 nss.npa 当代码读：每个 .nss 头部/尾部自带 `//前ファイル` / `//次ファイル`，"
             "并在 `$GameName = \"x.nss\"` 上挂着带注释的 if 分支（`//分岐 \"flアオイ迎える\"がある`）。"

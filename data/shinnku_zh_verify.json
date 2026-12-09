@@ -1,0 +1,5239 @@
+[
+  {
+    "row": 71,
+    "title": "Dra+Koi",
+    "group": "B",
+    "filename": "Dra+KoI v1.2.7z",
+    "size_mb": 140.39,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/Dra%2BKoI%20v1.2.7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\071-DraKoi\\Dra+KoI v1.2.7z",
+      "bytes": 147214372,
+      "expected_bytes": 147214372,
+      "elapsed_s": 13.9,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\071-DraKoi",
+      "file_count": 8,
+      "elapsed_s": 7.8,
+      "error": null
+    },
+    "verify": {
+      "file_count": 8,
+      "total_bytes": 168802974,
+      "total_mb": 160.98,
+      "engines": [
+        "Nitroplus"
+      ],
+      "largest_files": [
+        {
+          "path": "Dra+KoI v1.2\\cg.pak",
+          "bytes": 96029577,
+          "size_mb": 91.58,
+          "magic_hex": "030000004472614b",
+          "magic_ascii": "....DraKoI.."
+        },
+        {
+          "path": "Dra+KoI v1.2\\sound.pak",
+          "bytes": 59166734,
+          "size_mb": 56.43,
+          "magic_hex": "030000004472614b",
+          "magic_ascii": "....DraKoI.."
+        },
+        {
+          "path": "Dra+KoI v1.2\\data.pak",
+          "bytes": 7674958,
+          "size_mb": 7.32,
+          "magic_hex": "030000004472614b",
+          "magic_ascii": "....DraKoI.."
+        },
+        {
+          "path": "Dra+KoI v1.2\\DraKoICHSv1.2.exe",
+          "bytes": 1646445,
+          "size_mb": 1.57,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Dra+KoI v1.2\\script.pak",
+          "bytes": 1219348,
+          "size_mb": 1.16,
+          "magic_hex": "030000004472614b",
+          "magic_ascii": "....DraKoI.."
+        },
+        {
+          "path": "Dra+KoI v1.2\\system.pak",
+          "bytes": 1055834,
+          "size_mb": 1.01,
+          "magic_hex": "030000004472614b",
+          "magic_ascii": "....DraKoI.."
+        },
+        {
+          "path": "Dra+KoI v1.2\\system.dll",
+          "bytes": 1028096,
+          "size_mb": 0.98,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Dra+KoI v1.2\\DraKoI原版.exe",
+          "bytes": 981982,
+          "size_mb": 0.94,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "Dra+KoI v1.2\\script.pak",
+          "bytes": 1219348,
+          "magic_ascii": "....DraKoI.."
+        },
+        {
+          "path": "Dra+KoI v1.2\\DraKoI原版.exe",
+          "bytes": 981982,
+          "magic_ascii": "MZ.........."
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "nitroplus-zlib/pk2",
+          "file": "cg.pak",
+          "streams_sampled": 4,
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 3878,
+            "han": 3431,
+            "kana": 52,
+            "common_zh": 47,
+            "simp": 0,
+            "trad": 3,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.014,
+            "kana_ratio": 0.013,
+            "lang": "unknown"
+          },
+          "samples": [
+            "杣扜屧杢荟腇荛荥律",
+            "杣扜屧杢荟腇荛荥律",
+            "杣扜屧杢荟荇荴荆荎彧綃嚃鎃",
+            "亃枃荟荽荖莓荋従",
+            "杣扜屧杢荟荇荴荆荎彧纃咃",
+            "亃枃荟莉荃彧"
+          ]
+        },
+        {
+          "method": "nitroplus-zlib/pk2",
+          "file": "sound.pak",
+          "streams_sampled": 1,
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 1028,
+            "han": 874,
+            "kana": 41,
+            "common_zh": 3,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.003,
+            "kana_ratio": 0.04,
+            "lang": "unknown"
+          },
+          "samples": [
+            "潳湵層獟彥厐",
+            "諥桜裺蝜裺蝜裺",
+            "猀畯摮獜彥劃纃",
+            "猀畯摮獜彥梃",
+            "猀畯摮獜彥梃覃厃鎃荟荵莌じ",
+            "猀畯摮獜彥梃覃厃鎃荟荵莌じ"
+          ]
+        },
+        {
+          "method": "nitroplus-zlib/pk2",
+          "file": "data.pak",
+          "streams_sampled": 40,
+          "encoding": "gb18030",
+          "score": {
+            "chars": 517404,
+            "han": 425932,
+            "kana": 1416,
+            "common_zh": 28461,
+            "simp": 1782,
+            "trad": 3353,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.067,
+            "kana_ratio": 0.003,
+            "lang": "unknown"
+          },
+          "samples": [
+            "鄝鬬瓈鬬瓈鬬",
+            "png泯ZO側",
+            "png朑Kぺ8H",
+            "Hr彗衟咫裵咫裵",
+            "png膭稞療妪簨妪翃妪翃妪",
+            "軝y咦橿撝檈懼檈懼"
+          ]
+        },
+        {
+          "method": "nitroplus-zlib/pk2",
+          "file": "script.pak",
+          "streams_sampled": 40,
+          "encoding": "cp932",
+          "score": {
+            "chars": 44400,
+            "han": 9457,
+            "kana": 22211,
+            "common_zh": 4149,
+            "simp": 45,
+            "trad": 202,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.439,
+            "kana_ratio": 0.5,
+            "lang": "ja"
+          },
+          "samples": [
+            "竜の創生神話そのいち",
+            "むかし、むかし。",
+            "まだこの世がみずからの尾をかむ竜のように完全だったころ。",
+            "なにもかもが満ち足りてたころ。",
+            "だれもかれもがひとりぼっちで完成していたころ。",
+            "とあるひとりの竜が、くるった。"
+          ]
+        },
+        {
+          "method": "nitroplus-zlib/pk2",
+          "file": "system.pak",
+          "streams_sampled": 1,
+          "encoding": "gb18030",
+          "score": {
+            "chars": 27,
+            "han": 14,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "幔河悖憾洌貉洌貉洌",
+            "ini鞻0煠Z0熲X0烱X0烱X0"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但直接解包的容器 script.pak 仍为日文 (kana=22211)，可能汉化文本在补丁壳/exe/外挂包中"
+    },
+    "checked_at": "2026-12-08 18:37:24"
+  },
+  {
+    "row": 96,
+    "title": "One: To the Radiant Season",
+    "group": "B",
+    "filename": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver.rar",
+    "size_mb": 572.43,
+    "url": "https://zd.shinnku.top/file/shinnku/zd/0001-0500/%5B030124%5D%5BTactics%5D%20ONE%EF%BD%9E%E8%BC%9D%E3%81%8F%E5%AD%A3%E7%AF%80%E3%81%B8%EF%BD%9E%20Full%20Voice%20Ver.rar",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\096-One To the Radiant Season\\[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver.rar",
+      "bytes": 600240922,
+      "expected_bytes": 600240922,
+      "elapsed_s": 31.4,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\096-One To the Radiant Season",
+      "file_count": 66,
+      "elapsed_s": 27.7,
+      "error": null
+    },
+    "verify": {
+      "file_count": 66,
+      "total_bytes": 633432968,
+      "total_mb": 604.09,
+      "engines": [
+        "Unknown"
+      ],
+      "largest_files": [
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\SoundPackSEVo",
+          "bytes": 200612445,
+          "size_mb": 191.32,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\one_cn",
+          "bytes": 126610232,
+          "size_mb": 120.74,
+          "magic_hex": "a6020202d6030202",
+          "magic_ascii": "............"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\补丁\\ONE～光辉的季节～ 汉化重制V1.0\\one_cn",
+          "bytes": 126610232,
+          "size_mb": 120.74,
+          "magic_hex": "a6020202d6030202",
+          "magic_ascii": "............"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\one",
+          "bytes": 126054177,
+          "size_mb": 120.21,
+          "magic_hex": "740e0202a3400202",
+          "magic_ascii": "t....@......"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\snd\\bgm15.ogg",
+          "bytes": 3449831,
+          "size_mb": 3.29,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\snd\\bgm11.ogg",
+          "bytes": 3339069,
+          "size_mb": 3.18,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\snd\\bgm13.ogg",
+          "bytes": 2989991,
+          "size_mb": 2.85,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\snd\\bgm06.ogg",
+          "bytes": 2803461,
+          "size_mb": 2.67,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\snd\\bgm14.ogg",
+          "bytes": 2751915,
+          "size_mb": 2.62,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\snd\\bgm10.ogg",
+          "bytes": 2715374,
+          "size_mb": 2.59,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\snd\\bgm03.ogg",
+          "bytes": 2646386,
+          "size_mb": 2.52,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\snd\\bgm07.ogg",
+          "bytes": 2642519,
+          "size_mb": 2.52,
+          "magic_hex": "4f67675300020000",
+          "magic_ascii": "OggS........"
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\one_cn",
+          "bytes": 126610232,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\补丁\\ONE～光辉的季节～ 汉化重制V1.0\\one_cn",
+          "bytes": 126610232,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\One_cn.exe",
+          "bytes": 696320,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\补丁\\ONE～光辉的季节～ 汉化重制V1.0\\One_cn.exe",
+          "bytes": 696320,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\one_cn.lst",
+          "bytes": 67036,
+          "magic_ascii": "s..........."
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\补丁\\ONE～光辉的季节～ 汉化重制V1.0\\one_cn.lst",
+          "bytes": 67036,
+          "magic_ascii": "s..........."
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\补丁\\ONE～光辉的季节～ 汉化重制V1.0\\附赠：学生会室.txt",
+          "bytes": 3183,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\补丁\\音乐播放问题.txt",
+          "bytes": 355,
+          "magic_ascii": "............"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "1 files (top: 附赠：学生会室.txt)",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 1436,
+            "han": 1179,
+            "kana": 32,
+            "common_zh": 808,
+            "simp": 90,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.685,
+            "kana_ratio": 0.022,
+            "lang": "zh-Hans"
+          },
+          "samples": [
+            "话说七羽叶强烈要求先祭奠一下扮演広濑真希的川上とも子。",
+            "大家好，我是给长森瑞佳配音的木村绫香",
+            "是猪口有佳啊",
+            "有没有和瑞佳坠入爱河了呢？",
+            "青梅竹马真的很令人憧憬呢。",
+            "嗯…瑞佳给人的感觉是超越了夫人级别，而更像妈妈呢。"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\One_cn.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 75252,
+            "han": 68862,
+            "kana": 8,
+            "common_zh": 43,
+            "simp": 0,
+            "trad": 2,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.001,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫虌裌3拦",
+            "脨悙悙悙悙悙悙烫烫烫烫烫烫烫烫V嬹媶",
+            "烫烫烫烫烫烫烫烫",
+            "脨悙悙悙愄烫烫烫烫烫烫烫虌裌3拦",
+            "脨悙悙烫烫烫烫烫烫烫烫媮",
+            "脨悙悙悙悙悙悙愄烫烫烫烫烫烫烫虄"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\补丁\\ONE～光辉的季节～ 汉化重制V1.0\\One_cn.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 75252,
+            "han": 68862,
+            "kana": 8,
+            "common_zh": 43,
+            "simp": 0,
+            "trad": 2,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.001,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫虌裌3拦",
+            "脨悙悙悙悙悙悙烫烫烫烫烫烫烫烫V嬹媶",
+            "烫烫烫烫烫烫烫烫",
+            "脨悙悙悙愄烫烫烫烫烫烫烫虌裌3拦",
+            "脨悙悙烫烫烫烫烫烫烫烫媮",
+            "脨悙悙悙悙悙悙愄烫烫烫烫烫烫烫虄"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "[030124][Tactics] ONE～輝く季節へ～ Full Voice Ver\\one.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 75267,
+            "han": 68877,
+            "kana": 8,
+            "common_zh": 39,
+            "simp": 0,
+            "trad": 2,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.001,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫虌裌3拦",
+            "脨悙悙悙悙悙悙烫烫烫烫烫烫烫烫V嬹媶",
+            "烫烫烫烫烫烫烫烫",
+            "脨悙悙悙愄烫烫烫烫烫烫烫虌裌3拦",
+            "脨悙悙烫烫烫烫烫烫烫烫媮",
+            "脨悙悙悙悙悙悙愄烫烫烫烫烫烫烫虄"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但未直接解出明文脚本，需进一步逆向或挂钩解包"
+    },
+    "checked_at": "2026-12-08 18:38:23"
+  },
+  {
+    "row": 107,
+    "title": "Kazoku Keikaku",
+    "group": "A",
+    "filename": "[050318][D.O.] 家族計画 ～追憶～.rar",
+    "size_mb": 879.58,
+    "url": "https://zd.shinnku.top/file/shinnku/zd/0001-0500/%5B050318%5D%5BD.O.%5D%20%E5%AE%B6%E6%97%8F%E8%A8%88%E7%94%BB%20%EF%BD%9E%E8%BF%BD%E6%86%B6%EF%BD%9E.rar",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\107-Kazoku Keikaku\\[050318][D.O.] 家族計画 ～追憶～.rar",
+      "bytes": 922310132,
+      "expected_bytes": 922310132,
+      "elapsed_s": 45.2,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\107-Kazoku Keikaku",
+      "file_count": 89,
+      "elapsed_s": 62.0,
+      "error": null
+    },
+    "verify": {
+      "file_count": 89,
+      "total_bytes": 1391115102,
+      "total_mb": 1326.67,
+      "engines": [
+        "Unknown"
+      ],
+      "largest_files": [
+        {
+          "path": "家族计画 ～追忆～\\GGD",
+          "bytes": 356090704,
+          "size_mb": 339.59,
+          "magic_hex": "534d324d50583130",
+          "magic_ascii": "SM2MPX10...."
+        },
+        {
+          "path": "家族计画 ～追忆～\\补丁\\原版备份\\GGD",
+          "bytes": 338847472,
+          "size_mb": 323.15,
+          "magic_hex": "534d324d50583130",
+          "magic_ascii": "SM2MPX10J..."
+        },
+        {
+          "path": "家族计画 ～追忆～\\VOICE1",
+          "bytes": 217815376,
+          "size_mb": 207.72,
+          "magic_hex": "534d324d50583130",
+          "magic_ascii": "SM2MPX10.+.."
+        },
+        {
+          "path": "家族计画 ～追忆～\\VOICE2",
+          "bytes": 206041504,
+          "size_mb": 196.5,
+          "magic_hex": "534d324d50583130",
+          "magic_ascii": "SM2MPX10I+.."
+        },
+        {
+          "path": "家族计画 ～追忆～\\FAM_OPHQ.MPG",
+          "bytes": 96970756,
+          "size_mb": 92.48,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!....._W"
+        },
+        {
+          "path": "家族计画 ～追忆～\\WMSC",
+          "bytes": 63941920,
+          "size_mb": 60.98,
+          "magic_hex": "534d324d50583130",
+          "magic_ascii": "SM2MPX10...."
+        },
+        {
+          "path": "家族计画 ～追忆～\\FAM_OP.MPG",
+          "bytes": 28547076,
+          "size_mb": 27.22,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "家族计画 ～追忆～\\GGD2",
+          "bytes": 15031344,
+          "size_mb": 14.34,
+          "magic_hex": "534d324d50583130",
+          "magic_ascii": "SM2MPX10...."
+        },
+        {
+          "path": "家族计画 ～追忆～\\ISF",
+          "bytes": 5903312,
+          "size_mb": 5.63,
+          "magic_hex": "534d324d50583130",
+          "magic_ascii": "SM2MPX10)..."
+        },
+        {
+          "path": "家族计画 ～追忆～\\SE",
+          "bytes": 5324080,
+          "size_mb": 5.08,
+          "magic_hex": "534d324d50583130",
+          "magic_ascii": "SM2MPX10...."
+        },
+        {
+          "path": "家族计画 ～追忆～\\isf_sc.bin",
+          "bytes": 4894216,
+          "size_mb": 4.67,
+          "magic_hex": "362a0200c74d2bfb",
+          "magic_ascii": "6*...M+.|..."
+        },
+        {
+          "path": "家族计画 ～追忆～\\补丁\\汉化补丁V1\\isf_sc.bin",
+          "bytes": 4894216,
+          "size_mb": 4.67,
+          "magic_hex": "362a0200c74d2bfb",
+          "magic_ascii": "6*...M+.|..."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "家族计画 ～追忆～\\isf_sc.bin",
+          "bytes": 4894216,
+          "magic_ascii": "6*...M+.|..."
+        },
+        {
+          "path": "家族计画 ～追忆～\\补丁\\汉化补丁V1\\isf_sc.bin",
+          "bytes": 4894216,
+          "magic_ascii": "6*...M+.|..."
+        },
+        {
+          "path": "家族计画 ～追忆～\\kzn_sc.exe",
+          "bytes": 647168,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "家族计画 ～追忆～\\补丁\\汉化补丁V1\\kzn_sc.exe",
+          "bytes": 647168,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "家族计画 ～追忆～\\注册表恢复.exe",
+          "bytes": 27648,
+          "magic_ascii": "MZP........."
+        },
+        {
+          "path": "家族计画 ～追忆～\\kzn_sc.dll",
+          "bytes": 12288,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "家族计画 ～追忆～\\补丁\\汉化补丁V1\\kzn_sc.dll",
+          "bytes": 12288,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "家族计画 ～追忆～\\补丁\\汉化补丁V1\\汉化说明.txt",
+          "bytes": 1913,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "家族计画 ～追忆～\\补丁\\攻略.txt",
+          "bytes": 1639,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "家族计画 ～追忆～\\kzn_sc.ini",
+          "bytes": 238,
+          "magic_ascii": "[StartUpInfo"
+        },
+        {
+          "path": "家族计画 ～追忆～\\补丁\\汉化补丁V1\\kzn_sc.ini",
+          "bytes": 238,
+          "magic_ascii": "[StartUpInfo"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "2 files (top: 汉化说明.txt)",
+          "encoding": "utf-8",
+          "score": {
+            "chars": 700,
+            "han": 436,
+            "kana": 12,
+            "common_zh": 244,
+            "simp": 31,
+            "trad": 1,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.56,
+            "kana_ratio": 0.017,
+            "lang": "zh-Hans"
+          },
+          "samples": [
+            "《家族計画～追憶～》简体中文完整汉化补丁",
+            "本补丁归家族計画汉化组所有",
+            "请珍惜汉化组的劳动成果",
+            "不得将补丁随意改动。",
+            "本补丁仅供试用",
+            "请支持游戏正版。"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "家族计画 ～追忆～\\isf_sc.bin",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 325781,
+            "han": 158161,
+            "kana": 1311,
+            "common_zh": 5169,
+            "simp": 361,
+            "trad": 305,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "觧扙龔c鶔糴",
+            "桝搳s拞癵獔",
+            "僉裒sZKB",
+            "p骇續鼰n劃粺",
+            "濋湌较6睃幾",
+            "咂Qyｕ倖E"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "家族计画 ～追忆～\\补丁\\汉化补丁V1\\isf_sc.bin",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 325781,
+            "han": 158161,
+            "kana": 1311,
+            "common_zh": 5169,
+            "simp": 361,
+            "trad": 305,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "觧扙龔c鶔糴",
+            "桝搳s拞癵獔",
+            "僉裒sZKB",
+            "p骇續鼰n劃粺",
+            "濋湌较6睃幾",
+            "咂Qyｕ倖E"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "家族计画 ～追忆～\\kzn_sc.exe",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 15461,
+            "han": 11413,
+            "kana": 154,
+            "common_zh": 845,
+            "simp": 74,
+            "trad": 5,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.074,
+            "kana_ratio": 0.01,
+            "lang": "unknown"
+          },
+          "samples": [
+            "桔獩瀠潲牧浡挠湡潮",
+            "退邐邐邐邐邐卑譖",
+            "言廃奛郃邐邐邐邐譖埱",
+            "退邐邐啓譖埱肻",
+            "瓋謈樁！褐茟",
+            "邐邐邐邐邐邐"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "家族计画 ～追忆～\\补丁\\汉化补丁V1\\kzn_sc.exe",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 15461,
+            "han": 11413,
+            "kana": 154,
+            "common_zh": 845,
+            "simp": 74,
+            "trad": 5,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.074,
+            "kana_ratio": 0.01,
+            "lang": "unknown"
+          },
+          "samples": [
+            "桔獩瀠潲牧浡挠湡潮",
+            "退邐邐邐邐邐卑譖",
+            "言廃奛郃邐邐邐邐譖埱",
+            "退邐邐啓譖埱肻",
+            "瓋謈樁！褐茟",
+            "邐邐邐邐邐邐"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "家族计画 ～追忆～\\KIZUNAR.EXE",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 15796,
+            "han": 11017,
+            "kana": 869,
+            "common_zh": 523,
+            "simp": 10,
+            "trad": 16,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.047,
+            "kana_ratio": 0.055,
+            "lang": "unknown"
+          },
+          "samples": [
+            "桔獩瀠潲牧浡挠湡潮",
+            "退邐邐邐邐邐卑譖",
+            "言廃奛郃邐邐邐邐譖埱",
+            "退邐邐啓譖埱肻",
+            "瓋謈樁！褐茟",
+            "邐邐邐邐邐邐"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但未直接解出明文脚本，需进一步逆向或挂钩解包"
+    },
+    "checked_at": "2026-12-08 18:40:15"
+  },
+  {
+    "row": 97,
+    "title": "Winter Polaris",
+    "group": "A",
+    "filename": "冬季北极星(Winter Polaris).7z",
+    "size_mb": 916.59,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/%E5%86%AC%E5%AD%A3%E5%8C%97%E6%9E%81%E6%98%9F(Winter%20Polaris).7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\097-Winter Polaris\\冬季北极星(Winter Polaris).7z",
+      "bytes": 961111755,
+      "expected_bytes": 961111755,
+      "elapsed_s": 56.0,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\097-Winter Polaris",
+      "file_count": 13,
+      "elapsed_s": 55.2,
+      "error": null
+    },
+    "verify": {
+      "file_count": 13,
+      "total_bytes": 1400033353,
+      "total_mb": 1335.18,
+      "engines": [
+        "Unknown"
+      ],
+      "largest_files": [
+        {
+          "path": "冬季北极星(Winter Polaris)\\stream.arc",
+          "bytes": 473054816,
+          "size_mb": 451.14,
+          "magic_hex": "4d616a69726f4172",
+          "magic_ascii": "MajiroArcV3."
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\update.arc",
+          "bytes": 393519440,
+          "size_mb": 375.29,
+          "magic_hex": "4d616a69726f4172",
+          "magic_ascii": "MajiroArcV3."
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\voice.arc",
+          "bytes": 322135226,
+          "size_mb": 307.21,
+          "magic_hex": "4d616a69726f4172",
+          "magic_ascii": "MajiroArcV3."
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\data.arc",
+          "bytes": 144369610,
+          "size_mb": 137.68,
+          "magic_hex": "4d616a69726f4172",
+          "magic_ascii": "MajiroArcV3."
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\font\\NotoSansCJKtc-Regular.otf",
+          "bytes": 16431292,
+          "size_mb": 15.67,
+          "magic_hex": "4f54544f00100100",
+          "magic_ascii": "OTTO........"
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\font\\NotoSansCJKjp-Regular.otf",
+          "bytes": 16427228,
+          "size_mb": 15.67,
+          "magic_hex": "4f54544f00100100",
+          "magic_ascii": "OTTO........"
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\font\\NotoSansCJKsc-Regular.otf",
+          "bytes": 16412332,
+          "size_mb": 15.65,
+          "magic_hex": "4f54544f00100100",
+          "magic_ascii": "OTTO........"
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\fastdata.arc",
+          "bytes": 10212166,
+          "size_mb": 9.74,
+          "magic_hex": "4d616a69726f4172",
+          "magic_ascii": "MajiroArcV3."
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\font\\ZstDam",
+          "bytes": 4811440,
+          "size_mb": 4.59,
+          "magic_hex": "7a686f6e67646961",
+          "magic_ascii": "zhongdian.. "
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\scenario.arc",
+          "bytes": 1294094,
+          "size_mb": 1.23,
+          "magic_hex": "4d616a69726f4172",
+          "magic_ascii": "MajiroArcV3."
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\Polaris.exe",
+          "bytes": 1083392,
+          "size_mb": 1.03,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "冬季北极星(Winter Polaris)\\Majiro.dll",
+          "bytes": 278016,
+          "size_mb": 0.27,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        }
+      ],
+      "feature_files": [],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "1 files (top: LICENSE_OFL.txt)",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 809,
+            "han": 728,
+            "kana": 0,
+            "common_zh": 14,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.019,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "楬散獮摥甠摮牥琠敨匠",
+            "桔獩氠捩湥敳椠",
+            "潣楰摥戠汥睯",
+            "景挠汯慬潢慲楴敶映湯",
+            "潴猠灵潰瑲琠敨映湯",
+            "牣慥楴湯攠晦牯獴漠"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "冬季北极星(Winter Polaris)\\stream.arc",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 470162,
+            "han": 411602,
+            "kana": 12,
+            "common_zh": 6021,
+            "simp": 195,
+            "trad": 985,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.015,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "佝埠1吤覩3",
+            "gj8諟H允l",
+            "仐仜僼儖儈僢僋僗",
+            "鶄鶕鵫鶅鵚鶇鵒鶏鵆鶞",
+            "鰨餮鯃鳈鮧鳝鮴",
+            "鎏耠鮥穹觞饉酰餖"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "冬季北极星(Winter Polaris)\\update.arc",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 649335,
+            "han": 310742,
+            "kana": 2939,
+            "common_zh": 9739,
+            "simp": 893,
+            "trad": 550,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.031,
+            "kana_ratio": 0.005,
+            "lang": "unknown"
+          },
+          "samples": [
+            "諏n祠怮伣D",
+            "鍁眗Y豮俠痸",
+            "a0c褱傛B",
+            "倥莁蜊詢1ui",
+            "螵HK璯圑嗼",
+            "缦挶zQ媹筽"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "冬季北极星(Winter Polaris)\\voice.arc",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 548398,
+            "han": 262124,
+            "kana": 2490,
+            "common_zh": 8236,
+            "simp": 764,
+            "trad": 466,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.031,
+            "kana_ratio": 0.005,
+            "lang": "unknown"
+          },
+          "samples": [
+            "諏n祠怮乮伀",
+            "蓣鍡瞑佮WH",
+            "翓悽寈醽BJ",
+            "摭峜龑C倉d",
+            "鍁眗Y豮偗饗",
+            "a0c褱偤2"
+          ]
+        },
+        {
+          "method": "generic-zlib-probe",
+          "file": "冬季北极星(Winter Polaris)\\data.arc",
+          "streams_sampled": 6,
+          "encoding": "gb18030",
+          "score": {
+            "chars": 515,
+            "han": 354,
+            "kana": 0,
+            "common_zh": 15,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.042,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "AjA珹頑0BrB礏鰿",
+            "FgF獸餑5G",
+            "QPQ決鍾1R",
+            "S猄鯰BT廡踀",
+            "鮞Ib渂餭Cc梒雂",
+            "h杊靑Ci歩駄Hj焜鱧Ok"
+          ]
+        },
+        {
+          "method": "generic-zlib-probe",
+          "file": "冬季北极星(Winter Polaris)\\fastdata.arc",
+          "streams_sampled": 15,
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 1901,
+            "han": 1762,
+            "kana": 0,
+            "common_zh": 59,
+            "simp": 0,
+            "trad": 6,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "睥敬瑴倭捡慫摲",
+            "眯睷椮捥挮h",
+            "潣潬牵猠慰散",
+            "刬晥牥湥散嘠敩楷杮",
+            "伀吀夀帀挀栀洀爀眀簀脀蘀謀退销騀鼀",
+            "刁夁态朁渁甁簁茁謁鈁騁"
+          ]
+        }
+      ],
+      "verdict": "待人工复核",
+      "verdict_reason": "未探测到明显中文或日文剧本流，可能使用未知自定义压缩/加密"
+    },
+    "checked_at": "2026-12-08 18:42:17"
+  },
+  {
+    "row": 92,
+    "title": "Swan Song",
+    "group": "B",
+    "filename": "[050729][Le.Chocolat meets FlyingShine] SWAN SONG.rar",
+    "size_mb": 953.54,
+    "url": "https://zd.shinnku.top/file/shinnku/zd/0001-0500/%5B050729%5D%5BLe.Chocolat%20meets%20FlyingShine%5D%20SWAN%20SONG.rar",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\092-Swan Song\\[050729][Le.Chocolat meets FlyingShine] SWAN SONG.rar",
+      "bytes": 999858028,
+      "expected_bytes": 999858028,
+      "elapsed_s": 49.8,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\092-Swan Song",
+      "file_count": 25,
+      "elapsed_s": 46.3,
+      "error": null
+    },
+    "verify": {
+      "file_count": 25,
+      "total_bytes": 1052278745,
+      "total_mb": 1003.53,
+      "engines": [
+        "Kirikiri/KAG"
+      ],
+      "largest_files": [
+        {
+          "path": "SWANSONG\\voice.xp3",
+          "bytes": 341597398,
+          "size_mb": 325.77,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "SWANSONG\\bgm.xp3",
+          "bytes": 171679090,
+          "size_mb": 163.73,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "SWANSONG\\video\\swansong.mpg",
+          "bytes": 129732612,
+          "size_mb": 123.72,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!.....T["
+        },
+        {
+          "path": "SWANSONG\\cg.xp3",
+          "bytes": 123691190,
+          "size_mb": 117.96,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "SWANSONG\\se.xp3",
+          "bytes": 89803023,
+          "size_mb": 85.64,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "SWANSONG\\face.xp3",
+          "bytes": 86388979,
+          "size_mb": 82.39,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "SWANSONG\\video\\swan_op.mpg",
+          "bytes": 60270596,
+          "size_mb": 57.48,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......="
+        },
+        {
+          "path": "SWANSONG\\video\\swan_trial.mpg",
+          "bytes": 16914436,
+          "size_mb": 16.13,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!.....@C"
+        },
+        {
+          "path": "SWANSONG\\patch2.xp3",
+          "bytes": 13545197,
+          "size_mb": 12.92,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "SWANSONG\\cgx.xp3",
+          "bytes": 11438171,
+          "size_mb": 10.91,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.r"
+        },
+        {
+          "path": "SWANSONG\\SWANSONG.exe",
+          "bytes": 3238912,
+          "size_mb": 3.09,
+          "magic_hex": "4d5a500002000000",
+          "magic_ascii": "MZP........."
+        },
+        {
+          "path": "SWANSONG\\patch3.xp3",
+          "bytes": 1626924,
+          "size_mb": 1.55,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "SWANSONG\\patch2.xp3",
+          "bytes": 13545197,
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "SWANSONG\\patch3.xp3",
+          "bytes": 1626924,
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "SWANSONG\\エンジン設定.exe",
+          "bytes": 10752,
+          "magic_ascii": "MZP........."
+        },
+        {
+          "path": "SWANSONG\\SWANSONG个人汉化补丁最终版V2.0说明.txt",
+          "bytes": 2399,
+          "magic_ascii": "SWANSONG...."
+        },
+        {
+          "path": "SWANSONG\\攻略\\汉化攻略.txt",
+          "bytes": 1375,
+          "magic_ascii": "SWANSONG ..."
+        },
+        {
+          "path": "SWANSONG\\全CG存档\\使用说明.txt",
+          "bytes": 507,
+          "magic_ascii": "............"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "2 files (top: SWANSONG个人汉化补丁最终版V2.0说明.txt)",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 1408,
+            "han": 1088,
+            "kana": 6,
+            "common_zh": 782,
+            "simp": 123,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.719,
+            "kana_ratio": 0.004,
+            "lang": "zh-Hans"
+          },
+          "samples": [
+            "SWANSONG个人汉化补丁最终版V2",
+            "汉化staff",
+            "翻译：尘昏白羽",
+            "校对：尘昏白羽",
+            "测试：尘昏白羽",
+            "特别鸣谢：JK"
+          ]
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "voice.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 325.8,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "bgm.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 163.7,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "cg.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 118.0,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "se.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 85.6,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "face.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 82.4,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "patch2.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 12.9,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "cgx.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 10.9,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "patch3.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 1.6,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "data.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 0.9,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "generic-zlib-probe",
+          "file": "SWANSONG\\SWANSONG.exe",
+          "streams_sampled": 2,
+          "encoding": "cp932",
+          "score": {
+            "chars": 5345,
+            "han": 1311,
+            "kana": 3173,
+            "common_zh": 1026,
+            "simp": 20,
+            "trad": 41,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.783,
+            "kana_ratio": 0.594,
+            "lang": "ja"
+          },
+          "samples": [
+            "システム全般",
+            "メモリ使用量",
+            "使用するメモリの使用量の設定です。「低い」を選択すると「通常」を選択したときよりもメモリを節約して使用するようになりますが、パフォーマンスは低下します。「低い」を選択すると、「グラフィック",
+            "画像キャッシュ制限」は強制的に「キャッシュを行わない」の設定であると見なされます。",
+            "システム全般",
+            "タイマの精度"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "SWANSONG\\エンジン設定.exe",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 156,
+            "han": 117,
+            "kana": 0,
+            "common_zh": 6,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.051,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "邐桔獩瀠潲牧浡洠獵",
+            "敢爠湵甠摮牥圠湩",
+            "幟譛工郃邐噓腗",
+            "橒樀樀樀樀樀贀",
+            "甭敳捲湯f潃汵",
+            "楦摮欠物歩物"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化补丁/中文特征文件，但脚本封包加密或不可直读"
+    },
+    "checked_at": "2026-12-08 18:43:55"
+  },
+  {
+    "row": 14,
+    "title": "YU-NO",
+    "group": "B",
+    "filename": "[010101][エルフ] この世の果てで恋を唄う少女YU-NO.rar",
+    "size_mb": 1029.48,
+    "url": "https://zd.shinnku.top/file/shinnku/zd/0001-0500/%5B010101%5D%5B%E3%82%A8%E3%83%AB%E3%83%95%5D%20%E3%81%93%E3%81%AE%E4%B8%96%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%A7%E6%81%8B%E3%82%92%E5%94%84%E3%81%86%E5%B0%91%E5%A5%B3YU-NO.rar",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\014-YU-NO\\[010101][エルフ] この世の果てで恋を唄う少女YU-NO.rar",
+      "bytes": 1079490773,
+      "expected_bytes": 1079490773,
+      "elapsed_s": 52.9,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\014-YU-NO",
+      "file_count": 30957,
+      "elapsed_s": 149.0,
+      "error": null
+    },
+    "verify": {
+      "file_count": 30957,
+      "total_bytes": 1190825273,
+      "total_mb": 1135.66,
+      "engines": [
+        "AI5WIN"
+      ],
+      "largest_files": [
+        {
+          "path": "YU-NO\\MUSIC.ARC",
+          "bytes": 430895382,
+          "size_mb": 410.93,
+          "magic_hex": "6b0000005a564d4c",
+          "magic_ascii": "k...ZVML\\22-"
+        },
+        {
+          "path": "YU-NO\\vBG.ARC",
+          "bytes": 23974466,
+          "size_mb": 22.86,
+          "magic_hex": "6504000033333336",
+          "magic_ascii": "e...3336-DS;"
+        },
+        {
+          "path": "YU-NO\\BG.ARC",
+          "bytes": 23171622,
+          "size_mb": 22.1,
+          "magic_hex": "5b04000050533230",
+          "magic_ascii": "[...PS203BM-"
+        },
+        {
+          "path": "YU-NO\\mes_chs.bin",
+          "bytes": 6710980,
+          "size_mb": 6.4,
+          "magic_hex": "7f3a0000e9d3e2ab",
+          "magic_ascii": ".:.........."
+        },
+        {
+          "path": "YU-NO\\汉化补丁\\20160812Ver0.97.rar",
+          "bytes": 4410244,
+          "size_mb": 4.21,
+          "magic_hex": "526172211a0700cf",
+          "magic_ascii": "Rar!.....s.."
+        },
+        {
+          "path": "YU-NO\\vMES.ARC",
+          "bytes": 4341156,
+          "size_mb": 4.14,
+          "magic_hex": "8803000033322d4e",
+          "magic_ascii": "....32-NFP.."
+        },
+        {
+          "path": "YU-NO\\MES.ARC",
+          "bytes": 4110549,
+          "size_mb": 3.92,
+          "magic_hex": "8703000033325c33",
+          "magic_ascii": "....32\\32-NF"
+        },
+        {
+          "path": "YU-NO\\EFFECT.ARC",
+          "bytes": 3278094,
+          "size_mb": 3.13,
+          "magic_hex": "3300000050463235",
+          "magic_ascii": "3...PF25-TBU"
+        },
+        {
+          "path": "YU-NO\\SFX\\SFX091.wav",
+          "bytes": 691532,
+          "size_mb": 0.66,
+          "magic_hex": "52494646448d0a00",
+          "magic_ascii": "RIFFD...WAVE"
+        },
+        {
+          "path": "YU-NO\\SE46.WAV",
+          "bytes": 636118,
+          "size_mb": 0.61,
+          "magic_hex": "52494646ceb40900",
+          "magic_ascii": "RIFF....WAVE"
+        },
+        {
+          "path": "YU-NO\\AI5WIN.EXE",
+          "bytes": 483328,
+          "size_mb": 0.46,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "YU-NO\\AI5CHS.EXE",
+          "bytes": 462848,
+          "size_mb": 0.44,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "YU-NO\\mes_chs.bin",
+          "bytes": 6710980,
+          "magic_ascii": ".:.........."
+        },
+        {
+          "path": "YU-NO\\vMES.ARC",
+          "bytes": 4341156,
+          "magic_ascii": "....32-NFP.."
+        },
+        {
+          "path": "YU-NO\\MES.ARC",
+          "bytes": 4110549,
+          "magic_ascii": "....32\\32-NF"
+        },
+        {
+          "path": "YU-NO\\AI5CHS.EXE",
+          "bytes": 462848,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "YU-NO\\注册表恢复.exe",
+          "bytes": 208896,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "YU-NO\\请读我.txt",
+          "bytes": 2298,
+          "magic_ascii": "...]Sb.eHr.."
+        },
+        {
+          "path": "YU-NO\\卸载汉化.bat",
+          "bytes": 201,
+          "magic_ascii": "@echo off..e"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "1 files (top: 请读我.txt)",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 719,
+            "han": 509,
+            "kana": 2,
+            "common_zh": 345,
+            "simp": 54,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.678,
+            "kana_ratio": 0.003,
+            "lang": "zh-Hans"
+          },
+          "samples": [
+            "已打日版语音补丁",
+            "已打【樱花飞舞的季节中文化小组】汉化补丁v0",
+            "汉化运行程序【AI5CHS",
+            "需要恢复以前的存档请覆盖旧存档文件FLAG00",
+            "FLAG38即可",
+            "汉化版文本已直接修正添加隐语内容（不要问有没打隐语修正补丁，因为不需要）"
+          ]
+        },
+        {
+          "method": "ai5win-arc-failed",
+          "file": "vMES.ARC",
+          "error": "'Ai5Arc' object has no attribute 'names'",
+          "encoding": "unknown",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "ai5win-arc-failed",
+          "file": "MES.ARC",
+          "error": "'Ai5Arc' object has no attribute 'names'",
+          "encoding": "unknown",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "YU-NO\\mes_chs.bin",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 496625,
+            "han": 240206,
+            "kana": 1787,
+            "common_zh": 6913,
+            "simp": 430,
+            "trad": 441,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.029,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "飂lxz崵k檓硠",
+            "伝w9斵筶V虿堨癀4N蔜凒钿蓿Id",
+            "yh妏鍉脜r槽D",
+            "E簍粎U纙妥",
+            "X幑蹒O偞F2",
+            "苘棕Nz鷭硋T"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "YU-NO\\AI5CHS.EXE",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 63458,
+            "han": 59593,
+            "kana": 38,
+            "common_zh": 158,
+            "simp": 8,
+            "trad": 3,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.003,
+            "kana_ratio": 0.001,
+            "lang": "unknown"
+          },
+          "samples": [
+            "橔麠軟暷軟暷軟暷",
+            "櫮輿暷伖災譀暷",
+            "嚊钠洉膩篃沫洉磨簽您洉能洉恼洉能洈腢殨木剢奈洉膮竼闹洉膬篂睦洉",
+            "潛妮洉腞ich軟暷",
+            "烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫烫虌",
+            "騙Mg鬸t刟姎榶る"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "YU-NO\\MUSIC.ARC",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 77615,
+            "han": 62211,
+            "kana": 55,
+            "common_zh": 1106,
+            "simp": 56,
+            "trad": 152,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.018,
+            "kana_ratio": 0.001,
+            "lang": "unknown"
+          },
+          "samples": [
+            "iL83屮蘦ZVML",
+            "蓳iZVML",
+            "3箰鏸ZVML",
+            "i榁31鰢jZVML",
+            "L3M趸jZVML",
+            "3塮醞ZVML"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "YU-NO\\vBG.ARC",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 393330,
+            "han": 204626,
+            "kana": 1364,
+            "common_zh": 6384,
+            "simp": 319,
+            "trad": 468,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.031,
+            "kana_ratio": 0.003,
+            "lang": "unknown"
+          },
+          "samples": [
+            "s俬3323",
+            "騻h3323A",
+            "C僪3323",
+            "硟h3313",
+            "唄3363BM",
+            "e3t穯h3363A"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "YU-NO\\BG.ARC",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 388979,
+            "han": 199782,
+            "kana": 1360,
+            "common_zh": 6189,
+            "simp": 319,
+            "trad": 452,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.031,
+            "kana_ratio": 0.003,
+            "lang": "unknown"
+          },
+          "samples": [
+            "qqe3閝俬3216",
+            "槀h3216G",
+            "飩h3216F",
+            "e3癬僪3203",
+            "僪3203B",
+            "泙h3203A"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但未直接解出明文脚本，需进一步逆向或挂钩解包"
+    },
+    "checked_at": "2026-12-08 18:47:30"
+  },
+  {
+    "row": 46,
+    "title": "Suika",
+    "group": "A",
+    "filename": "水夏 A.S.+.7z",
+    "size_mb": 1426.02,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/%E6%B0%B4%E5%A4%8F%20A.S.%2B.7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\046-Suika\\水夏 A.S.+.7z",
+      "bytes": 1495289331,
+      "expected_bytes": 1495289331,
+      "elapsed_s": 67.8,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\046-Suika",
+      "file_count": 1966,
+      "elapsed_s": 80.8,
+      "error": null
+    },
+    "verify": {
+      "file_count": 1966,
+      "total_bytes": 2102799368,
+      "total_mb": 2005.39,
+      "engines": [
+        "AI5WIN"
+      ],
+      "largest_files": [
+        {
+          "path": "水夏 A.S.+\\AdvData\\VOICE.DAT",
+          "bytes": 521297920,
+          "size_mb": 497.15,
+          "magic_hex": "4c20000030343139",
+          "magic_ascii": "L ..04198.pc"
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MOVIE\\opening.mpg",
+          "bytes": 89008132,
+          "size_mb": 84.88,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!.....g."
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_22.pcm",
+          "bytes": 45540256,
+          "size_mb": 43.43,
+          "magic_hex": "5850434d84e3b602",
+          "magic_ascii": "XPCM........"
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_20.pcm",
+          "bytes": 37577932,
+          "size_mb": 35.84,
+          "magic_hex": "5850434db0643d02",
+          "magic_ascii": "XPCM.d=....."
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_25.pcm",
+          "bytes": 37262944,
+          "size_mb": 35.54,
+          "magic_hex": "5850434d44963802",
+          "magic_ascii": "XPCMD.8....."
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_18.pcm",
+          "bytes": 33497212,
+          "size_mb": 31.95,
+          "magic_hex": "5850434d6020ff01",
+          "magic_ascii": "XPCM` ......"
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_06.pcm",
+          "bytes": 28722652,
+          "size_mb": 27.39,
+          "magic_hex": "5850434dc045b601",
+          "magic_ascii": "XPCM.E......"
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_01.pcm",
+          "bytes": 28101724,
+          "size_mb": 26.8,
+          "magic_hex": "5850434d40ccac01",
+          "magic_ascii": "XPCM@......."
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_05.pcm",
+          "bytes": 27805372,
+          "size_mb": 26.52,
+          "magic_hex": "5850434da046a801",
+          "magic_ascii": "XPCM.F......"
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_09.pcm",
+          "bytes": 27440812,
+          "size_mb": 26.17,
+          "magic_hex": "5850434d90b6a201",
+          "magic_ascii": "XPCM........"
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_02.pcm",
+          "bytes": 26953948,
+          "size_mb": 25.71,
+          "magic_hex": "5850434dc0489b01",
+          "magic_ascii": "XPCM.H......"
+        },
+        {
+          "path": "水夏 A.S.+\\AdvData\\MUSIC\\SUIKA_03.pcm",
+          "bytes": 26921020,
+          "size_mb": 25.67,
+          "magic_hex": "5850434d20c89a01",
+          "magic_ascii": "XPCM ......."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "水夏 A.S.+\\Suika ASPLUS CN.exe",
+          "bytes": 13513396,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "水夏 A.S.+\\水夏A.S+ Serial(序列号）.txt",
+          "bytes": 11,
+          "magic_ascii": "A8Q8FFVL7TP"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "generic-raw-probe",
+          "file": "水夏 A.S.+\\Suika ASPLUS CN.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 679322,
+            "han": 334446,
+            "kana": 2832,
+            "common_zh": 10821,
+            "simp": 687,
+            "trad": 715,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.032,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "悙悙悙悙悙悙愯",
+            "肬夊WVS冹",
+            "笁垐堶閴E鄩U鋶",
+            "FC笁垐堶雺E鄩U鋴E鋶",
+            "FC笁垐堶雺E鄩U鋴E鋶",
+            "笁垐堶雺E鄩U鋴E鋶"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "水夏 A.S.+\\AdvData\\VOICE.DAT",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 35651,
+            "han": 25964,
+            "kana": 1096,
+            "common_zh": 1290,
+            "simp": 27,
+            "trad": 46,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.05,
+            "kana_ratio": 0.031,
+            "lang": "unknown"
+          },
+          "samples": [
+            "慮慮楳尰〰〷弱",
+            "慮慮楳尰〰〷弱",
+            "慮慮楳尰〰〷弱",
+            "慮慮楳尰〰〷弱",
+            "慮慮楳尰〰〷弱",
+            "慮慮楳尰〰〷弱"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "水夏 A.S.+\\Suika_ASPLUS.EXE",
+          "encoding": "cp932",
+          "score": {
+            "chars": 8224,
+            "han": 3126,
+            "kana": 1857,
+            "common_zh": 1468,
+            "simp": 13,
+            "trad": 22,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.47,
+            "kana_ratio": 0.226,
+            "lang": "ja"
+          },
+          "samples": [
+            "瑞瑞瑞瑞瑞瑞遂D",
+            "瑞瑞瑞瑞瑞瑞瑞寸",
+            "瑞瑞瑞瑞瑞瑞瑞寝汽",
+            "瑞瑞瑞瑞瑞帥",
+            "tYUVW弓",
+            "tYUVW弓"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "水夏 A.S.+\\AdvData\\DAT\\names.dat",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 13,
+            "han": 8,
+            "kana": 0,
+            "common_zh": 3,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.375,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "慢正獜〱彡1",
+            "慢正獜〱形1"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "水夏 A.S.+\\uinst.exe",
+          "encoding": "cp932",
+          "score": {
+            "chars": 841,
+            "han": 281,
+            "kana": 320,
+            "common_zh": 44,
+            "simp": 0,
+            "trad": 1,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.157,
+            "kana_ratio": 0.38,
+            "lang": "ja"
+          },
+          "samples": [
+            "瑞瑞瑞SU詰",
+            "瑞瑞瑞瑞瑞瑞吹",
+            "瑞瑞瑞瑞瑞瑞瑞VW",
+            "瑞瑞瑞瑞遂D",
+            "瑞瑞瑞瑞SVW",
+            "瑞瑞瑞瑞瑞帥"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但直接解包的容器 水夏 A.S.+\\Suika_ASPLUS.EXE 仍为日文 (kana=1857)，可能汉化文本在补丁壳/exe/外挂包中"
+    },
+    "checked_at": "2026-12-08 18:50:04"
+  },
+  {
+    "row": 20,
+    "title": "Remember 11",
+    "group": "B",
+    "filename": "Remember11 无限轮回的时光.7z",
+    "size_mb": 1715.8,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/Remember11%20%E6%97%A0%E9%99%90%E8%BD%AE%E5%9B%9E%E7%9A%84%E6%97%B6%E5%85%89.7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\020-Remember 11\\Remember11 无限轮回的时光.7z",
+      "bytes": 1799142804,
+      "expected_bytes": 1799142804,
+      "elapsed_s": 81.9,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\020-Remember 11",
+      "file_count": 36,
+      "elapsed_s": 85.6,
+      "error": null
+    },
+    "verify": {
+      "file_count": 36,
+      "total_bytes": 2275917729,
+      "total_mb": 2170.48,
+      "engines": [
+        "KID(AFS)"
+      ],
+      "largest_files": [
+        {
+          "path": "Remember11 无限轮回的时光\\File\\bgmpc.afs",
+          "bytes": 413034496,
+          "size_mb": 393.9,
+          "magic_hex": "414653004a000000",
+          "magic_ascii": "AFS.J......."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\voice.afs",
+          "bytes": 347623424,
+          "size_mb": 331.52,
+          "magic_hex": "414653007e2f0000",
+          "magic_ascii": "AFS.~/......"
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\movie\\mved2.avi",
+          "bytes": 347436160,
+          "size_mb": 331.34,
+          "magic_hex": "524946467874b514",
+          "magic_ascii": "RIFFxt..AVI "
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\movie\\mved1.avi",
+          "bytes": 347404676,
+          "size_mb": 331.31,
+          "magic_hex": "524946467cf9b414",
+          "magic_ascii": "RIFF|...AVI "
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\bg.afs",
+          "bytes": 218357760,
+          "size_mb": 208.24,
+          "magic_hex": "41465300ce030000",
+          "magic_ascii": "AFS...... .."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\chr.afs",
+          "bytes": 192204800,
+          "size_mb": 183.3,
+          "magic_hex": "4146530066070000",
+          "magic_ascii": "AFS.f....@.."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\ev.afs",
+          "bytes": 125839360,
+          "size_mb": 120.01,
+          "magic_hex": "414653003c010000",
+          "magic_ascii": "AFS.<......."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\movie\\mved3.avi",
+          "bytes": 102144858,
+          "size_mb": 97.41,
+          "magic_hex": "52494646529b1606",
+          "magic_ascii": "RIFFR...AVI "
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\movie\\op.avi",
+          "bytes": 58487590,
+          "size_mb": 55.78,
+          "magic_hex": "524946461e737c03",
+          "magic_ascii": "RIFF.s|.AVI "
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\bgm.afs",
+          "bytes": 45000704,
+          "size_mb": 42.92,
+          "magic_hex": "414653004a000000",
+          "magic_ascii": "AFS.J......."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\se.afs",
+          "bytes": 29992960,
+          "size_mb": 28.6,
+          "magic_hex": "41465300d4010000",
+          "magic_ascii": "AFS........."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\etc.afs",
+          "bytes": 7528448,
+          "size_mb": 7.18,
+          "magic_hex": "4146530019000000",
+          "magic_ascii": "AFS........."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "Remember11 无限轮回的时光\\File\\etc.afs",
+          "bytes": 7528448,
+          "magic_ascii": "AFS........."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\R11_chs.exe",
+          "bytes": 6479872,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\r11_sc_beta.exe",
+          "bytes": 1822932,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\mac.afs",
+          "bytes": 0,
+          "magic_ascii": ""
+        }
+      ],
+      "afs_files": [
+        {
+          "path": "Remember11 无限轮回的时光\\File\\bgmpc.afs",
+          "bytes": 413034496
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\voice.afs",
+          "bytes": 347623424
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\bg.afs",
+          "bytes": 218357760
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\chr.afs",
+          "bytes": 192204800
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\ev.afs",
+          "bytes": 125839360
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\bgm.afs",
+          "bytes": 45000704
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\se.afs",
+          "bytes": 29992960
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\etc.afs",
+          "bytes": 7528448
+        },
+        {
+          "path": "Remember11 无限轮回的时光\\File\\mac.afs",
+          "bytes": 0
+        }
+      ],
+      "probes": [
+        {
+          "method": "afs-entries",
+          "file": "etc.afs",
+          "bytes": 7528448,
+          "entries": 25,
+          "encoding": "gb18030",
+          "score": {
+            "chars": 142023,
+            "han": 79395,
+            "kana": 341,
+            "common_zh": 2829,
+            "simp": 146,
+            "trad": 223,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.036,
+            "kana_ratio": 0.002,
+            "lang": "unknown"
+          },
+          "samples": [
+            "CS焏aeH",
+            "腽D腽L腽T腽",
+            "2轚掾3眢鰽",
+            "E縏2DVdeN吏",
+            "0痧A酧鸾p",
+            "C褫1狺M梆"
+          ]
+        },
+        {
+          "method": "afs-empty",
+          "file": "Remember11 无限轮回的时光\\File\\mac.afs",
+          "bytes": 0,
+          "encoding": "empty",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Remember11 无限轮回的时光\\R11_chs.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 445532,
+            "han": 220553,
+            "kana": 1942,
+            "common_zh": 7860,
+            "simp": 530,
+            "trad": 467,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.036,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "郤itext",
+            "郤idata",
+            "疃6鹂hq长",
+            "鰀z听q备l",
+            "k俪fc栃k飛U旒幥3",
+            "k俪fK7泓"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Remember11 无限轮回的时光\\r11_sc_beta.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 149989,
+            "han": 74103,
+            "kana": 607,
+            "common_zh": 2447,
+            "simp": 177,
+            "trad": 180,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "郿wing1",
+            "郿wing2",
+            "鋿踈i圖U慱皮n蕃",
+            "蓱髶Zd荷JI",
+            "U者鼙g迚u驔",
+            "韨渔蔙鍦GGカz葁謻"
+          ]
+        }
+      ],
+      "verdict": "残缺包",
+      "verdict_reason": "关键脚本包 mac.afs 为 0 字节，且未探测到可直抽中文剧本"
+    },
+    "checked_at": "2026-12-08 18:52:55"
+  },
+  {
+    "row": 39,
+    "title": "Sekien no Inganock",
+    "group": "B",
+    "filename": "[111222][Liar-soft] 赫炎のインガノック～What a beautiful people～ Full voice ReBORN.rar",
+    "size_mb": 2097.42,
+    "url": "https://zd.shinnku.top/file/shinnku/zd/0501-1000/%5B111222%5D%5BLiar-soft%5D%20%E8%B5%AB%E7%82%8E%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%AC%E3%83%8E%E3%83%83%E3%82%AF%EF%BD%9EWhat%20a%20beautiful%20people%EF%BD%9E%20Full%20voice%20ReBORN.rar",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\039-Sekien no Inganock\\[111222][Liar-soft] 赫炎のインガノック～What a beautiful people～ Full voice ReBORN.rar",
+      "bytes": 2199300696,
+      "expected_bytes": 2199300696,
+      "elapsed_s": 97.1,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\039-Sekien no Inganock",
+      "file_count": 43,
+      "elapsed_s": 103.5,
+      "error": null
+    },
+    "verify": {
+      "file_count": 43,
+      "total_bytes": 2459145250,
+      "total_mb": 2345.22,
+      "engines": [
+        "Liar-soft"
+      ],
+      "largest_files": [
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\voice.xfl",
+          "bytes": 821220570,
+          "size_mb": 783.18,
+          "magic_hex": "4c42010038170100",
+          "magic_ascii": "LB..8......."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\inganock_FVR_cn.xfl",
+          "bytes": 259696700,
+          "size_mb": 247.67,
+          "magic_hex": "3ca87a0f29000000",
+          "magic_ascii": "<.z.)...#H.."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\grpo_fc.xfl",
+          "bytes": 210153401,
+          "size_mb": 200.42,
+          "magic_hex": "4c420100a0550000",
+          "magic_ascii": "LB...U..$..."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\mov\\0022.mpg",
+          "bytes": 165216260,
+          "size_mb": 157.56,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......a"
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\grpe.xfl",
+          "bytes": 152839739,
+          "size_mb": 145.76,
+          "magic_hex": "4c420100681a0000",
+          "magic_ascii": "LB..h......."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\grps.xfl",
+          "bytes": 115426403,
+          "size_mb": 110.08,
+          "magic_hex": "4c420100c8370000",
+          "magic_ascii": "LB...7..e..."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\mov\\0001.mpg",
+          "bytes": 104411140,
+          "size_mb": 99.57,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\bgm.xfl",
+          "bytes": 73110876,
+          "size_mb": 69.72,
+          "magic_hex": "4c420100d0020000",
+          "magic_ascii": "LB.........."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\mov\\0013.mpg",
+          "bytes": 31823876,
+          "size_mb": 30.35,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......a"
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\mov\\0021.mpg",
+          "bytes": 31821828,
+          "size_mb": 30.35,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......a"
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\mov\\0020.mpg",
+          "bytes": 31819780,
+          "size_mb": 30.35,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......a"
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\mov\\0019.mpg",
+          "bytes": 31817732,
+          "size_mb": 30.34,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......a"
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\inganock_FVR_cn.xfl",
+          "bytes": 259696700,
+          "magic_ascii": "<.z.)...#H.."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎のインガノックFVR.exe",
+          "bytes": 565248,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克FVR.exe",
+          "bytes": 315392,
+          "magic_ascii": "MZ.........."
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "1 files (top: COPYING.txt)",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 182,
+            "han": 167,
+            "kana": 0,
+            "common_zh": 5,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.03,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "刊摥獩牴扩瑵潩",
+            "楢慮祲映牯獭",
+            "洊摯晩捩瑡潩",
+            "愠敲瀠牥業瑴摥瀠潲楶敤",
+            "桴瑡琠敨映汯潬楷杮挠湯楤楴湯",
+            "删摥獩牴扩瑵潩獮漠"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎のインガノックFVR.exe",
+          "encoding": "cp932",
+          "score": {
+            "chars": 12236,
+            "han": 7876,
+            "kana": 271,
+            "common_zh": 435,
+            "simp": 1,
+            "trad": 13,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.055,
+            "kana_ratio": 0.022,
+            "lang": "unknown"
+          },
+          "samples": [
+            "SUVW3寀",
+            "QSV虞W液",
+            "SUV虞W3",
+            "瑞瑞瑞瑞瑞SVW緊鑁",
+            "瑞瑞瑞瑞瑞瑞瑞汽",
+            "瑞瑞瑞瑞瑞瑞瑞汽"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克 ～What a beautiful people～Full voice ReBORN\\赫炎的印加诺克FVR.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 22344,
+            "han": 11105,
+            "kana": 86,
+            "common_zh": 332,
+            "simp": 21,
+            "trad": 28,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.03,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "oRich漫",
+            "滀O堘蕶X闎匮",
+            "攬r瑺讣駉jH士R崵",
+            "試r豎c茓项",
+            "9p唎4鴇牑詌",
+            "1Pf濬銉4"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但未直接解出明文脚本，需进一步逆向或挂钩解包"
+    },
+    "checked_at": "2026-12-08 19:04:18"
+  },
+  {
+    "row": 34,
+    "title": "Flowers",
+    "group": "B",
+    "filename": "FLOWERS 秋篇.7z",
+    "size_mb": 2689.08,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/FLOWERS%20%E7%A7%8B%E7%AF%87.7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\034-Flowers\\FLOWERS 秋篇.7z",
+      "bytes": 2819705144,
+      "expected_bytes": 2819705144,
+      "elapsed_s": 116.1,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\034-Flowers",
+      "file_count": 26,
+      "elapsed_s": 117.3,
+      "error": null
+    },
+    "verify": {
+      "file_count": 26,
+      "total_bytes": 3380745107,
+      "total_mb": 3224.13,
+      "engines": [
+        "Unknown"
+      ],
+      "largest_files": [
+        {
+          "path": "FLOWERS 秋篇\\voice.iga",
+          "bytes": 1586047306,
+          "size_mb": 1512.57,
+          "magic_hex": "49474130b591b18f",
+          "magic_ascii": "IGA0........"
+        },
+        {
+          "path": "FLOWERS 秋篇\\bgimage.iga",
+          "bytes": 655275685,
+          "size_mb": 624.92,
+          "magic_hex": "49474130e3ee4cfd",
+          "magic_ascii": "IGA0..L....."
+        },
+        {
+          "path": "FLOWERS 秋篇\\fgimage.iga",
+          "bytes": 409542648,
+          "size_mb": 390.57,
+          "magic_hex": "49474130e2ee4cfd",
+          "magic_ascii": "IGA0..L....."
+        },
+        {
+          "path": "FLOWERS 秋篇\\bgm.iga",
+          "bytes": 302390908,
+          "size_mb": 288.38,
+          "magic_hex": "494741304b652aca",
+          "magic_ascii": "IGA0Ke*....."
+        },
+        {
+          "path": "FLOWERS 秋篇\\video.iga",
+          "bytes": 187539490,
+          "size_mb": 178.85,
+          "magic_hex": "494741307631858f",
+          "magic_ascii": "IGA0v1......"
+        },
+        {
+          "path": "FLOWERS 秋篇\\补丁\\《Flowers》大百科（第三版）.pdf",
+          "bytes": 56454755,
+          "size_mb": 53.84,
+          "magic_hex": "255044462d312e37",
+          "magic_ascii": "%PDF-1.7.%.."
+        },
+        {
+          "path": "FLOWERS 秋篇\\system.iga",
+          "bytes": 50616543,
+          "size_mb": 48.27,
+          "magic_hex": "494741302d65c415",
+          "magic_ascii": "IGA0-e......"
+        },
+        {
+          "path": "FLOWERS 秋篇\\补丁\\FLOWERS 秋篇 汉化正式版V1.0.exe",
+          "bytes": 44492800,
+          "size_mb": 42.43,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "FLOWERS 秋篇\\FLOWERS_CHS.exe",
+          "bytes": 36551168,
+          "size_mb": 34.86,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "FLOWERS 秋篇\\se.iga",
+          "bytes": 25684359,
+          "size_mb": 24.49,
+          "magic_hex": "494741308b68d54a",
+          "magic_ascii": "IGA0.h.J...."
+        },
+        {
+          "path": "FLOWERS 秋篇\\FLOWERS.TTF",
+          "bytes": 11459492,
+          "size_mb": 10.93,
+          "magic_hex": "00010000000f0080",
+          "magic_ascii": "...........p"
+        },
+        {
+          "path": "FLOWERS 秋篇\\FLOWERS-automne-_manual.pdf",
+          "bytes": 9096674,
+          "size_mb": 8.68,
+          "magic_hex": "255044462d312e37",
+          "magic_ascii": "%PDF-1.7.%.."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "FLOWERS 秋篇\\补丁\\FLOWERS 秋篇 汉化正式版V1.0.exe",
+          "bytes": 44492800,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "FLOWERS 秋篇\\FLOWERS_CHS.exe",
+          "bytes": 36551168,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "FLOWERS 秋篇\\FLOWERS 秋篇.exe",
+          "bytes": 277504,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "FLOWERS 秋篇\\字体问题，请安装FLOWERS.TTF.txt",
+          "bytes": 0,
+          "magic_ascii": ""
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "generic-raw-probe",
+          "file": "FLOWERS 秋篇\\补丁\\FLOWERS 秋篇 汉化正式版V1.0.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 678075,
+            "han": 334183,
+            "kana": 2786,
+            "common_zh": 10782,
+            "simp": 673,
+            "trad": 658,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.032,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "b03f5f7f11d50a3aBj洑",
+            "繅悞gl抔l抔l抔l抔l抔l抔l抔l抔l抔l抔l抔l抔l抔l繅悞gl迤",
+            "眘迤粧gl抔l",
+            "眘抔l抔lL硢",
+            "vG摌喸椅彐",
+            "眘抔l抔l迤"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "FLOWERS 秋篇\\FLOWERS_CHS.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 929958,
+            "han": 496607,
+            "kana": 3412,
+            "common_zh": 16597,
+            "simp": 1199,
+            "trad": 1897,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "烫烫烫烫烫烫婰",
+            "胈3繼锰烫烫烫烫烫蘪",
+            "烫烫烫烫烫烫烫儁",
+            "锰烫烫烫烫烫烫QV媡",
+            "烫烫烫烫烫烫蘪",
+            "烫烫烫烫烫烫烫蘍V嬹"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "FLOWERS 秋篇\\FLOWERS 秋篇.exe",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 3686,
+            "han": 2866,
+            "kana": 159,
+            "common_zh": 107,
+            "simp": 2,
+            "trad": 1,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.037,
+            "kana_ratio": 0.043,
+            "lang": "unknown"
+          },
+          "samples": [
+            "桔獩瀠潲牧浡挠湡潮",
+            "襔偞庈襀灆庉衬属",
+            "褀灾庉衬属渹牔謌",
+            "藿瓀謊謐诈樂！櫐樀",
+            "M蔀瓶謊謆樐謁",
+            "譓蔘盿圍橓倐"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "FLOWERS 秋篇\\save\\config.dat",
+          "encoding": "none",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "FLOWERS 秋篇\\save_chs\\config.dat",
+          "encoding": "none",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但未直接解出明文脚本，需进一步逆向或挂钩解包"
+    },
+    "checked_at": "2026-12-08 19:08:16"
+  },
+  {
+    "row": 41,
+    "title": "Shikkoku no Sharnoth",
+    "group": "A",
+    "filename": "[111222][Liar-soft] 漆黒のシャルノス～What a beautiful tomorrow～ Full voice ReBORN.rar",
+    "size_mb": 2898.18,
+    "url": "https://zd.shinnku.top/file/shinnku/zd/0501-1000/%5B111222%5D%5BLiar-soft%5D%20%E6%BC%86%E9%BB%92%E3%81%AE%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%8E%E3%82%B9%EF%BD%9EWhat%20a%20beautiful%20tomorrow%EF%BD%9E%20Full%20voice%20ReBORN.rar",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\041-Shikkoku no Sharnoth\\[111222][Liar-soft] 漆黒のシャルノス～What a beautiful tomorrow～ Full voice ReBORN.rar",
+      "bytes": 3038958046,
+      "expected_bytes": 3038958046,
+      "elapsed_s": 121.5,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\041-Shikkoku no Sharnoth",
+      "file_count": 32,
+      "elapsed_s": 154.4,
+      "error": null
+    },
+    "verify": {
+      "file_count": 32,
+      "total_bytes": 3962205906,
+      "total_mb": 3778.65,
+      "engines": [
+        "Liar-soft"
+      ],
+      "largest_files": [
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\grpe.xfl",
+          "bytes": 1169092227,
+          "size_mb": 1114.93,
+          "magic_hex": "4c420100d02f0000",
+          "magic_ascii": "LB.../..2..."
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\voice.xfl",
+          "bytes": 874905164,
+          "size_mb": 834.37,
+          "magic_hex": "4c42010008e60200",
+          "magic_ascii": "LB.........."
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\sharnoth_FVR_cn.xfl",
+          "bytes": 400401079,
+          "size_mb": 381.85,
+          "magic_hex": "b7a2dd1723480000",
+          "magic_ascii": "....#H......"
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\补丁\\汉化补丁\\sharnoth_FVR_cn.xfl",
+          "bytes": 400401079,
+          "size_mb": 381.85,
+          "magic_hex": "b7a2dd1723480000",
+          "magic_ascii": "....#H......"
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\grpo_an.xfl",
+          "bytes": 227741750,
+          "size_mb": 217.19,
+          "magic_hex": "4c420100406f0000",
+          "magic_ascii": "LB..@o......"
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\mov\\0015.mpg",
+          "bytes": 223574020,
+          "size_mb": 213.22,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......a"
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\grpo_fc0.xfl",
+          "bytes": 181634710,
+          "size_mb": 173.22,
+          "magic_hex": "4c42010028500000",
+          "magic_ascii": "LB..(P......"
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\mov\\0001.mpg",
+          "bytes": 91801604,
+          "size_mb": 87.55,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\bgm.xfl",
+          "bytes": 75807050,
+          "size_mb": 72.3,
+          "magic_hex": "4c420100a8020000",
+          "magic_ascii": "LB.........."
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\grpo_cd.xfl",
+          "bytes": 61422599,
+          "size_mb": 58.58,
+          "magic_hex": "4c42010088450000",
+          "magic_ascii": "LB...E......"
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\grpo_fc2.xfl",
+          "bytes": 47345073,
+          "size_mb": 45.15,
+          "magic_hex": "4c42010030160000",
+          "magic_ascii": "LB..0......."
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\grps.xfl",
+          "bytes": 43575609,
+          "size_mb": 41.56,
+          "magic_hex": "4c420100b0130000",
+          "magic_ascii": "LB......~..."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\sharnoth_FVR_cn.xfl",
+          "bytes": 400401079,
+          "magic_ascii": "....#H......"
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\补丁\\汉化补丁\\sharnoth_FVR_cn.xfl",
+          "bytes": 400401079,
+          "magic_ascii": "....#H......"
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\漆黒のシャルノスFVR.exe",
+          "bytes": 565248,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\漆黑的夏尔诺斯FVR.exe",
+          "bytes": 323584,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\补丁\\汉化补丁\\漆黑的夏尔诺斯FVR.exe",
+          "bytes": 323584,
+          "magic_ascii": "MZ.........."
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "1 files (top: COPYING.txt)",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 182,
+            "han": 167,
+            "kana": 0,
+            "common_zh": 5,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.03,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "刊摥獩牴扩瑵潩",
+            "楢慮祲映牯獭",
+            "洊摯晩捩瑡潩",
+            "愠敲瀠牥業瑴摥瀠潲楶敤",
+            "桴瑡琠敨映汯潬楷杮挠湯楤楴湯",
+            "删摥獩牴扩瑵潩獮漠"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\漆黒のシャルノスFVR.exe",
+          "encoding": "cp932",
+          "score": {
+            "chars": 12235,
+            "han": 7876,
+            "kana": 270,
+            "common_zh": 435,
+            "simp": 1,
+            "trad": 13,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.055,
+            "kana_ratio": 0.022,
+            "lang": "unknown"
+          },
+          "samples": [
+            "SUVW3寀",
+            "QSV虞W液",
+            "SUV虞W3",
+            "瑞瑞瑞瑞瑞SVW緊鑁",
+            "瑞瑞瑞瑞瑞瑞瑞汽",
+            "瑞瑞瑞瑞瑞瑞瑞汽"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\漆黑的夏尔诺斯FVR.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 22935,
+            "han": 11241,
+            "kana": 85,
+            "common_zh": 380,
+            "simp": 22,
+            "trad": 25,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.034,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "oRich漫",
+            "靥X鴏刧岑嘧",
+            "厦躄QZPlH昭",
+            "禟鷖漗I掵P觴h",
+            "嵈Z濼3D榞6垧絆u踧t",
+            "冂夆5衇トb芙"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "漆黑的夏尔诺斯～何等美好的明日～全语音重生版\\补丁\\汉化补丁\\漆黑的夏尔诺斯FVR.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 22935,
+            "han": 11241,
+            "kana": 85,
+            "common_zh": 380,
+            "simp": 22,
+            "trad": 25,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.034,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "oRich漫",
+            "靥X鴏刧岑嘧",
+            "厦躄QZPlH昭",
+            "禟鷖漗I掵P觴h",
+            "嵈Z濼3D榞6垧絆u踧t",
+            "冂夆5衇トb芙"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但未直接解出明文脚本，需进一步逆向或挂钩解包"
+    },
+    "checked_at": "2026-12-08 19:12:52"
+  },
+  {
+    "row": 69,
+    "title": "9 Nine",
+    "group": "B",
+    "filename": "9-nine-春色春恋春熙风(樱空) Ver1.1.7z",
+    "size_mb": 2912.93,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/9-nine-%E6%98%A5%E8%89%B2%E6%98%A5%E6%81%8B%E6%98%A5%E7%86%99%E9%A3%8E/9-nine-%E6%98%A5%E8%89%B2%E6%98%A5%E6%81%8B%E6%98%A5%E7%86%99%E9%A3%8E(%E6%A8%B1%E7%A9%BA)%20Ver1.1.7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\069-9 Nine\\9-nine-春色春恋春熙风(樱空) Ver1.1.7z",
+      "bytes": 3054424523,
+      "expected_bytes": 3054424523,
+      "elapsed_s": 119.8,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\069-9 Nine",
+      "file_count": 69,
+      "elapsed_s": 120.5,
+      "error": null
+    },
+    "verify": {
+      "file_count": 69,
+      "total_bytes": 3814478639,
+      "total_mb": 3637.77,
+      "engines": [
+        "Kirikiri/KAG"
+      ],
+      "largest_files": [
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\video.xp3",
+          "bytes": 1241376076,
+          "size_mb": 1183.87,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\evimage.xp3",
+          "bytes": 596172541,
+          "size_mb": 568.55,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\data.xp3",
+          "bytes": 527268664,
+          "size_mb": 502.84,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\fgimage.xp3",
+          "bytes": 524255025,
+          "size_mb": 499.97,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\voice.xp3",
+          "bytes": 320705005,
+          "size_mb": 305.85,
+          "magic_hex": "5850330d0a200a1a",
+          "magic_ascii": "XP3.. ...g.."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\cnvideo.pck",
+          "bytes": 246375035,
+          "size_mb": 234.96,
+          "magic_hex": "4556420040000000",
+          "magic_ascii": "EVB.@....7.l"
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\补丁＆附件\\[樱空汉化组]9-nine-春色春恋春熙风 汉化补丁 Ver.1.1\\cnvideo.pck",
+          "bytes": 246375035,
+          "size_mb": 234.96,
+          "magic_hex": "4556420040000000",
+          "magic_ascii": "EVB.@....7.l"
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\nine_haruiro_CHS.exe",
+          "bytes": 45768192,
+          "size_mb": 43.65,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\补丁＆附件\\[樱空汉化组]9-nine-春色春恋春熙风 汉化补丁 Ver.1.1\\nine_haruiro_CHS.exe",
+          "bytes": 45768192,
+          "size_mb": 43.65,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\fcxzzd.xp3",
+          "bytes": 4969834,
+          "size_mb": 4.74,
+          "magic_hex": "cdf2d0b0d6aed7f0",
+          "magic_ascii": "............"
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\nine_haruiro.exe",
+          "bytes": 4410880,
+          "size_mb": 4.21,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\补丁＆附件\\原版破解\\nine_haruiro.exe",
+          "bytes": 4410880,
+          "size_mb": 4.21,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\nine_haruiro_CHS.exe",
+          "bytes": 45768192,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\补丁＆附件\\[樱空汉化组]9-nine-春色春恋春熙风 汉化补丁 Ver.1.1\\nine_haruiro_CHS.exe",
+          "bytes": 45768192,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "9-nine-春色春恋春熙风(樱空) Ver1.1\\补丁＆附件\\中文攻略.txt",
+          "bytes": 398,
+          "magic_ascii": ".......%.N.e"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "1 files (top: readme.txt)",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 1362,
+            "han": 295,
+            "kana": 697,
+            "common_zh": 184,
+            "simp": 4,
+            "trad": 6,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.624,
+            "kana_ratio": 0.512,
+            "lang": "ja"
+          },
+          "samples": [
+            "はるいろはるこいはるのかぜ",
+            "この度は本ソフト『9",
+            "はるいろはるこいはるのかぜ』をご購入いただき、",
+            "誠にありがとうございます。",
+            "本ソフトにつきまして以下の説明をお読みいただき、ご同意の上、",
+            "お楽しみ下さいますよう、よろしくお願い致します。"
+          ]
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "video.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 1183.9,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "evimage.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 568.6,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "data.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 502.8,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "fgimage.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 500.0,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-encrypted-or-no-text",
+          "file": "voice.xp3",
+          "probe_info": {
+            "ok": false,
+            "encrypted": true,
+            "size_mib": 305.8,
+            "entries": 0,
+            "scripts": 0,
+            "reason": "index is encrypted or non-standard"
+          },
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "kirikiri-xp3-failed",
+          "file": "fcxzzd.xp3",
+          "error": "not an XP3 archive",
+          "encoding": "encrypted",
+          "score": {
+            "chars": 0,
+            "han": 0,
+            "kana": 0,
+            "common_zh": 0,
+            "simp": 0,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "zh_density": 0.0,
+            "kana_ratio": 0.0,
+            "lang": "empty"
+          },
+          "samples": []
+        },
+        {
+          "method": "generic-zlib-probe",
+          "file": "9-nine-春色春恋春熙风(樱空) Ver1.1\\nine_haruiro_CHS.exe",
+          "streams_sampled": 2,
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 9954,
+            "han": 8632,
+            "kana": 123,
+            "common_zh": 372,
+            "simp": 0,
+            "trad": 1,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.043,
+            "kana_ratio": 0.012,
+            "lang": "unknown"
+          },
+          "samples": [
+            "桔獩瀠潲牧浡挠湡潮",
+            "蓿瓀樨機橞橛橙譚",
+            "ｒ诐蔆瓀謋謈",
+            "瓁計訙蠐蠘謑",
+            "瓁計訙蠐蠘謑",
+            "嚋倜亍圔ｑ菒"
+          ]
+        },
+        {
+          "method": "generic-zlib-probe",
+          "file": "9-nine-春色春恋春熙风(樱空) Ver1.1\\补丁＆附件\\[樱空汉化组]9-nine-春色春恋春熙风 汉化补丁 Ver.1.1\\nine_haruiro_CHS.exe",
+          "streams_sampled": 2,
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 9954,
+            "han": 8632,
+            "kana": 123,
+            "common_zh": 372,
+            "simp": 0,
+            "trad": 1,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.043,
+            "kana_ratio": 0.012,
+            "lang": "unknown"
+          },
+          "samples": [
+            "桔獩瀠潲牧浡挠湡潮",
+            "蓿瓀樨機橞橛橙譚",
+            "ｒ诐蔆瓀謋謈",
+            "瓁計訙蠐蠘謑",
+            "瓁計訙蠐蠘謑",
+            "嚋倜亍圔ｑ菒"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "9-nine-春色春恋春熙风(樱空) Ver1.1\\cnvideo.pck",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 491510,
+            "han": 227362,
+            "kana": 2617,
+            "common_zh": 7524,
+            "simp": 432,
+            "trad": 443,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.005,
+            "lang": "unknown"
+          },
+          "samples": [
+            "翴唋諮錊翴唋諮錊鵒唋諮錊",
+            "鵒唋諮錊鵒唋諮錊鵒唋諮錊",
+            "8單狫錊虃澸狫錊虃澸狫錊",
+            "le沬覬錊x漒",
+            "J錊蜚懍覬錊",
+            "檉fwf坵fvvw鹠口"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "9-nine-春色春恋春熙风(樱空) Ver1.1\\补丁＆附件\\[樱空汉化组]9-nine-春色春恋春熙风 汉化补丁 Ver.1.1\\cnvideo.pck",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 491510,
+            "han": 227362,
+            "kana": 2617,
+            "common_zh": 7524,
+            "simp": 432,
+            "trad": 443,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.005,
+            "lang": "unknown"
+          },
+          "samples": [
+            "翴唋諮錊翴唋諮錊鵒唋諮錊",
+            "鵒唋諮錊鵒唋諮錊鵒唋諮錊",
+            "8單狫錊虃澸狫錊虃澸狫錊",
+            "le沬覬錊x漒",
+            "J錊蜚懍覬錊",
+            "檉fwf坵fvvw鹠口"
+          ]
+        },
+        {
+          "method": "generic-zlib-probe",
+          "file": "9-nine-春色春恋春熙风(樱空) Ver1.1\\nine_haruiro.exe",
+          "streams_sampled": 2,
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 9954,
+            "han": 8632,
+            "kana": 123,
+            "common_zh": 372,
+            "simp": 0,
+            "trad": 1,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.043,
+            "kana_ratio": 0.012,
+            "lang": "unknown"
+          },
+          "samples": [
+            "桔獩瀠潲牧浡挠湡潮",
+            "蓿瓀樨機橞橛橙譚",
+            "ｒ诐蔆瓀謋謈",
+            "瓁計訙蠐蠘謑",
+            "瓁計訙蠐蠘謑",
+            "嚋倜亍圔ｑ菒"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化补丁/中文特征文件，但脚本封包加密或不可直读"
+    },
+    "checked_at": "2026-12-08 19:17:08"
+  },
+  {
+    "row": 78,
+    "title": "Little Busters",
+    "group": "B",
+    "filename": "Little Busters! EX.7z",
+    "size_mb": 3569.44,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/Little%20Busters!%20EX.7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\078-Little Busters\\Little Busters! EX.7z",
+      "bytes": 3742826960,
+      "expected_bytes": 3742826960,
+      "elapsed_s": 133.4,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\078-Little Busters",
+      "file_count": 13782,
+      "elapsed_s": 235.0,
+      "error": null
+    },
+    "verify": {
+      "file_count": 13782,
+      "total_bytes": 5216651511,
+      "total_mb": 4974.99,
+      "engines": [
+        "RealLive"
+      ],
+      "largest_files": [
+        {
+          "path": "Little Busters! EX\\MOV\\op00.mpg",
+          "bytes": 223191044,
+          "size_mb": 212.85,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......e"
+        },
+        {
+          "path": "Little Busters! EX\\KOE\\z3000.ovk",
+          "bytes": 126775757,
+          "size_mb": 120.9,
+          "magic_hex": "580d0000de920000",
+          "magic_ascii": "X..........."
+        },
+        {
+          "path": "Little Busters! EX\\KOE\\z3600.ovk",
+          "bytes": 106851723,
+          "size_mb": 101.9,
+          "magic_hex": "c70c00001bb70000",
+          "magic_ascii": "........t..."
+        },
+        {
+          "path": "Little Busters! EX\\KOE\\z0521.ovk",
+          "bytes": 61531377,
+          "size_mb": 58.68,
+          "magic_hex": "670600009d370000",
+          "magic_ascii": "g....7..tf.."
+        },
+        {
+          "path": "Little Busters! EX\\KOE\\z0523.ovk",
+          "bytes": 58292466,
+          "size_mb": 55.59,
+          "magic_hex": "73060000d8810000",
+          "magic_ascii": "s.......4g.."
+        },
+        {
+          "path": "Little Busters! EX\\KOE\\z4000.ovk",
+          "bytes": 57845983,
+          "size_mb": 55.17,
+          "magic_hex": "810500002ff60000",
+          "magic_ascii": "..../....X.."
+        },
+        {
+          "path": "Little Busters! EX\\KOE\\z0522.ovk",
+          "bytes": 51690886,
+          "size_mb": 49.3,
+          "magic_hex": "97050000bc9a0000",
+          "magic_ascii": "........tY.."
+        },
+        {
+          "path": "Little Busters! EX\\BGM\\BGM31.nwa",
+          "bytes": 51318141,
+          "size_mb": 48.94,
+          "magic_hex": "0200100044ac0000",
+          "magic_ascii": "....D......."
+        },
+        {
+          "path": "Little Busters! EX\\汉化补丁\\【CK-GAL中文化小组】Little Busters!EX 简体中文汉化包v4.7z",
+          "bytes": 44908427,
+          "size_mb": 42.83,
+          "magic_hex": "526172211a07006f",
+          "magic_ascii": "Rar!...o.s@."
+        },
+        {
+          "path": "Little Busters! EX\\KOE\\z0518.ovk",
+          "bytes": 43150840,
+          "size_mb": 41.15,
+          "magic_hex": "ce04000039550000",
+          "magic_ascii": "....9U...L.."
+        },
+        {
+          "path": "Little Busters! EX\\BGM\\BGM41.nwa",
+          "bytes": 42143801,
+          "size_mb": 40.19,
+          "magic_hex": "0200100044ac0000",
+          "magic_ascii": "....D......."
+        },
+        {
+          "path": "Little Busters! EX\\KOE\\z0524.ovk",
+          "bytes": 40828949,
+          "size_mb": 38.94,
+          "magic_hex": "9704000025190100",
+          "magic_ascii": "....%...tI.."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "Little Busters! EX\\汉化补丁\\【CK-GAL中文化小组】Little Busters!EX 简体中文汉化包v4.7z",
+          "bytes": 44908427,
+          "magic_ascii": "Rar!...o.s@."
+        },
+        {
+          "path": "Little Busters! EX\\SEEN.TXT",
+          "bytes": 11700305,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "Little Busters! EX\\seen_sc.bin",
+          "bytes": 5846524,
+          "magic_ascii": "w.....0.\\..."
+        },
+        {
+          "path": "Little Busters! EX\\LBEX中文化攻略Ver1.01.chm",
+          "bytes": 2403618,
+          "magic_ascii": "ITSF....`..."
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_BG00.g00",
+          "bytes": 834413,
+          "magic_ascii": ". .X.h....L."
+        },
+        {
+          "path": "Little Busters! EX\\LBEX_CHS.exe",
+          "bytes": 734544,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Little Busters! EX\\汉化补丁\\lbex_sc.7z",
+          "bytes": 608481,
+          "magic_ascii": "7z..'......%"
+        },
+        {
+          "path": "Little Busters! EX\\lbex_sc.exe",
+          "bytes": 594944,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Little Busters! EX\\WAV\\MG_HZ_KOE_CN00.nwa",
+          "bytes": 91982,
+          "magic_ascii": "....D......."
+        },
+        {
+          "path": "Little Busters! EX\\WAV\\MG_HZ_KOE_CN01.nwa",
+          "bytes": 77282,
+          "magic_ascii": "....D......."
+        },
+        {
+          "path": "Little Busters! EX\\lbex_sc.ini",
+          "bytes": 75769,
+          "magic_ascii": "#SCREENSIZE_"
+        },
+        {
+          "path": "Little Busters! EX\\卸载汉化补丁.exe",
+          "bytes": 71767,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Little Busters! EX\\WAV\\GM_KOE_GBK01.nwa",
+          "bytes": 57399,
+          "magic_ascii": "....D......."
+        },
+        {
+          "path": "Little Busters! EX\\G00\\GM_SCB_BG00.g00",
+          "bytes": 54784,
+          "magic_ascii": ".|.........."
+        },
+        {
+          "path": "Little Busters! EX\\WAV\\GM_KOE_GBK02.nwa",
+          "bytes": 51231,
+          "magic_ascii": "....D......."
+        },
+        {
+          "path": "Little Busters! EX\\g00_sc\\GM_SCB_BG00.g00",
+          "bytes": 50470,
+          "magic_ascii": ".|.........."
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGKD11A.g00",
+          "bytes": 43217,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGSY13B.g00",
+          "bytes": 42060,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGKD10B.g00",
+          "bytes": 41893,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGKN06E.g00",
+          "bytes": 41690,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGKD12D.g00",
+          "bytes": 41397,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGSS07A.g00",
+          "bytes": 39969,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGMO12A.g00",
+          "bytes": 39780,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\WAV\\GM_KOE_GBK00.nwa",
+          "bytes": 39579,
+          "magic_ascii": "....D......."
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGYK12A.g00",
+          "bytes": 39074,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGMO10A.g00",
+          "bytes": 38803,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGKM13.g00",
+          "bytes": 38721,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGHR12B.g00",
+          "bytes": 38558,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGRN12F.g00",
+          "bytes": 38053,
+          "magic_ascii": ".|.`........"
+        },
+        {
+          "path": "Little Busters! EX\\G00\\O_SCM_FGHR10A.g00",
+          "bytes": 37982,
+          "magic_ascii": ".|.`........"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "2 files (top: 请读我.txt)",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 1164,
+            "han": 770,
+            "kana": 5,
+            "common_zh": 509,
+            "simp": 52,
+            "trad": 1,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.661,
+            "kana_ratio": 0.004,
+            "lang": "zh-Hans"
+          },
+          "samples": [
+            "01升级补丁",
+            "GAL中文化小组】Little",
+            "简体中文汉化包v4",
+            "汉化启动程序【LBEX",
+            "若打开【LBEX",
+            "exe】没任何反应，请尝试运行另一启动程序【lbex"
+          ]
+        },
+        {
+          "method": "seen-raw-scan",
+          "file": "SEEN.TXT",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 310570,
+            "han": 151127,
+            "kana": 1238,
+            "common_zh": 4663,
+            "simp": 310,
+            "trad": 307,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.031,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "羶橳IE笊D矯",
+            "喪ru廕L崶俉魣",
+            "皦譚聨荏鷰啮v鶕u",
+            "H錐獎箔桷倚e",
+            "嫪z鬌寖s獃",
+            "JVk檇衋鬣RL7q"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Little Busters! EX\\seen_sc.bin",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 383962,
+            "han": 186729,
+            "kana": 1550,
+            "common_zh": 5986,
+            "simp": 406,
+            "trad": 385,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.032,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "x烜cd0戰k炪羟嬿Z",
+            "8吻胾沪辂骔",
+            "Ksh珩鏷泬鴛晖",
+            "aeH道U搞2",
+            "4凛卺芉竆嬱tN忂檇",
+            "梇鶲Tl鹤d"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Little Busters! EX\\LBEX_CHS.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 58332,
+            "han": 28842,
+            "kana": 230,
+            "common_zh": 972,
+            "simp": 55,
+            "trad": 74,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.034,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "岴郟岴豍岴訮",
+            "YY脣e鑻u袃",
+            "3繞脣e鑳M",
+            "3繞脣e鑳M",
+            "郤VW婨鴫e鑀婨",
+            "塃鴯E饗p葖"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Little Busters! EX\\lbex_sc.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 47508,
+            "han": 23174,
+            "kana": 197,
+            "common_zh": 719,
+            "simp": 31,
+            "trad": 50,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.031,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "郿wing1",
+            "郿wing2",
+            "87车庸i徒",
+            "谛S蒮孺8p",
+            "客敲憱UI倵C萶讳",
+            "靂mh鲡鏴諕鹎"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Little Busters! EX\\卸载汉化补丁.exe",
+          "encoding": "utf-16le",
+          "score": {
+            "chars": 1119,
+            "han": 911,
+            "kana": 0,
+            "common_zh": 65,
+            "simp": 2,
+            "trad": 0,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.071,
+            "kana_ratio": 0.0,
+            "lang": "unknown"
+          },
+          "samples": [
+            "桔獩瀠潲牧浡挠湡潮",
+            "糈謂僈摪ｑ〕",
+            "湉瑳恵綁珤景畴腗",
+            "B纍樼謈姇、草",
+            "譕菬壬噓疋圔綋褐",
+            "龬B綋圔痿０"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Little Busters! EX\\REALLIVE.EXE",
+          "encoding": "cp932",
+          "score": {
+            "chars": 45334,
+            "han": 21458,
+            "kana": 7430,
+            "common_zh": 2476,
+            "simp": 24,
+            "trad": 54,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.115,
+            "kana_ratio": 0.164,
+            "lang": "ja"
+          },
+          "samples": [
+            "瑞瑞瑞瑞瑞瑞",
+            "瑞瑞瑞瑞瑞瑞遂L",
+            "瑞瑞瑞瑞瑞瑞瑞新逆",
+            "瑞瑞瑞瑞瑞瑞寸",
+            "瑞瑞瑞瑞瑞瑞",
+            "瑞瑞瑞瑞瑞瑞陋"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但直接解包的容器 Little Busters! EX\\REALLIVE.EXE 仍为日文 (kana=7430)，可能汉化文本在补丁壳/exe/外挂包中"
+    },
+    "checked_at": "2026-12-08 19:23:29"
+  },
+  {
+    "row": 29,
+    "title": "Totono",
+    "group": "B",
+    "filename": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵).7z",
+    "size_mb": 6755.92,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/%E5%90%9B%E4%B8%8E%E5%BD%BC%E5%A5%B3%E4%B8%8E%E5%BD%BC%E5%A5%B3%E4%B9%8B%E6%81%8B%E3%80%82%26%E4%BD%A0%E4%B8%8E%E5%BD%BC%E5%A5%B3%E5%92%8C%E5%BD%BC%E5%A5%B3%E4%B9%8B%E6%81%8B%E3%80%82%26%E4%BD%A0%E5%92%8C%E5%A5%B9%E5%92%8C%E5%A5%B9%E7%9A%84%E6%81%8B%E7%88%B1%E3%80%82/%E4%BD%A0%E4%B8%8E%E5%BD%BC%E5%A5%B3%E5%92%8C%E5%BD%BC%E5%A5%B3%E4%B9%8B%E6%81%8B%E2%95%B1%E5%90%9B%E4%B8%8E%E5%BD%BC%E5%A5%B3%E4%B8%8E%E5%BD%BC%E5%A5%B3%E4%B9%8B%E6%81%8B(%E5%8F%8C%E7%89%88%E6%B1%89%E5%8C%96%E6%AD%A5%E5%85%B5).7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\029-Totono\\你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵).7z",
+      "bytes": 7084097562,
+      "expected_bytes": 7084097562,
+      "elapsed_s": 309.0,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\029-Totono",
+      "file_count": 174,
+      "elapsed_s": 329.2,
+      "error": null
+    },
+    "verify": {
+      "file_count": 174,
+      "total_bytes": 8640190661,
+      "total_mb": 8239.93,
+      "engines": [
+        "Nitroplus"
+      ],
+      "largest_files": [
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\原版备份\\cg.npa",
+          "bytes": 1974747239,
+          "size_mb": 1883.27,
+          "magic_hex": "4e50410100000073",
+          "magic_ascii": "NPA....s...."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\cg.npa",
+          "bytes": 1928890178,
+          "size_mb": 1839.53,
+          "magic_hex": "4e5041010000004e",
+          "magic_ascii": "NPA....NAGAT"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\步兵补丁\\cg.npa",
+          "bytes": 1928890178,
+          "size_mb": 1839.53,
+          "magic_hex": "4e5041010000004e",
+          "magic_ascii": "NPA....NAGAT"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\cg2.npa",
+          "bytes": 502470981,
+          "size_mb": 479.19,
+          "magic_hex": "4e50410100000073",
+          "magic_ascii": "NPA....s...u"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\voice.npa",
+          "bytes": 385084139,
+          "size_mb": 367.24,
+          "magic_hex": "4e50410100000072",
+          "magic_ascii": "NPA....r...."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\sound.npa",
+          "bytes": 132797591,
+          "size_mb": 126.65,
+          "magic_hex": "4e50410100000072",
+          "magic_ascii": "NPA....r...V"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_t04.ngs",
+          "bytes": 90945540,
+          "size_mb": 86.73,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\原版备份\\dx\\mv_t04.ngs",
+          "bytes": 90945540,
+          "size_mb": 86.73,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_t02.ngs",
+          "bytes": 76875780,
+          "size_mb": 73.31,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\原版备份\\dx\\mv_t02.ngs",
+          "bytes": 76875780,
+          "size_mb": 73.31,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_z01.ngs",
+          "bytes": 75763716,
+          "size_mb": 72.25,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\原版备份\\dx\\mv_z01.ngs",
+          "bytes": 75763716,
+          "size_mb": 72.25,
+          "magic_hex": "000001ba21000100",
+          "magic_ascii": "....!......."
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_op_cn.ngs",
+          "bytes": 71149568,
+          "magic_ascii": "....!......m"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\TOTONOCHSV1.4\\dx\\mv_op_cn.ngs",
+          "bytes": 71149568,
+          "magic_ascii": "....!......m"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_n8gk60l_cn.ngs",
+          "bytes": 71018496,
+          "magic_ascii": "....!......m"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\TOTONOCHSV1.4\\dx\\mv_n8gk60l_cn.ngs",
+          "bytes": 71018496,
+          "magic_ascii": "....!......m"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_36ek60l_cn.ngs",
+          "bytes": 71016448,
+          "magic_ascii": "....!......m"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\TOTONOCHSV1.4\\dx\\mv_36ek60l_cn.ngs",
+          "bytes": 71016448,
+          "magic_ascii": "....!......m"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_logo2_black_cn.ngs",
+          "bytes": 468996,
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\TOTONOCHSV1.4\\dx\\mv_logo2_black_cn.ngs",
+          "bytes": 468996,
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_logo2_white_cn.ngs",
+          "bytes": 399364,
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\TOTONOCHSV1.4\\dx\\mv_logo2_white_cn.ngs",
+          "bytes": 399364,
+          "magic_ascii": "....!......."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_logo1_black_cn.ngs",
+          "bytes": 385028,
+          "magic_ascii": "....!......E"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\TOTONOCHSV1.4\\dx\\mv_logo1_black_cn.ngs",
+          "bytes": 385028,
+          "magic_ascii": "....!......E"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\dx\\mv_logo1_white_cn.ngs",
+          "bytes": 348164,
+          "magic_ascii": "....!......g"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\TOTONOCHSV1.4\\dx\\mv_logo1_white_cn.ngs",
+          "bytes": 348164,
+          "magic_ascii": "....!......g"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\君と彼女と彼女の恋_详细中文攻略.pdf",
+          "bytes": 202125,
+          "magic_ascii": "%PDF-1.4.%.."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\Manual\\img\\img_play_library_scene.jpg",
+          "bytes": 6856,
+          "magic_ascii": "......Exif.."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\汉化说明.txt",
+          "bytes": 2005,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\TOTONOCHSV1.4\\汉化说明.txt",
+          "bytes": 2005,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\汉化版本切换.bat",
+          "bytes": 1849,
+          "magic_ascii": "@echo off..."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\骑兵╱步兵切换.bat",
+          "bytes": 663,
+          "magic_ascii": "@echo off..."
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\totonoVer1.00汉化补丁\\汉化说明.txt",
+          "bytes": 582,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\vobsubV2.23\\说明.txt",
+          "bytes": 144,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\汉化补丁\\totonoVer1.00汉化补丁\\vobsub V2.23\\说明.txt",
+          "bytes": 144,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\补丁\\步兵补丁\\使用说明.txt",
+          "bytes": 50,
+          "magic_ascii": "............"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "3 files (top: 汉化说明.txt)",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 2240,
+            "han": 1462,
+            "kana": 20,
+            "common_zh": 902,
+            "simp": 79,
+            "trad": 2,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.617,
+            "kana_ratio": 0.009,
+            "lang": "zh-Hans"
+          },
+          "samples": [
+            "你与彼女和彼女之恋。",
+            "汉化补丁V1",
+            "　　策划：crhellsing",
+            "　　程序：kyuu、crhellsing",
+            "　　翻译：四羽守彼方、牙刷、Reafves、脑残猫褪色了、夢時、王二大甲鱼、萌风、片足猫、ZERO、白石",
+            "　　校对：约定、牙刷、四羽守彼方、wiki908"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\sdrt5030.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 689620,
+            "han": 340978,
+            "kana": 2807,
+            "common_zh": 10918,
+            "simp": 735,
+            "trad": 699,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.032,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "嬄锰烫烫烫烫烫烫烫婦",
+            "烫烫烫烫烫烫WVS3",
+            "烫烫烫WVU3",
+            "嬍嬘嬞嬋嬈Ou",
+            "黢嬄3襉yN隨嬝婰",
+            "烫烫烫烫烫烫烫Q峀"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\sdrt5030\\sdrt5030_x64.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 354900,
+            "han": 179039,
+            "kana": 1518,
+            "common_zh": 6417,
+            "simp": 355,
+            "trad": 311,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.036,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "扶oV蟫o5濇o",
+            "蟫oRich",
+            "锰烫烫烫蘒嬱",
+            "锰烫烫烫烫烫U嬱",
+            "胗3繻锰烫烫烫烫蘒嬱",
+            "氪3繻锰烫烫烫烫烫U嬱婨"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\sdrt5030\\ISSetupPrerequisites\\{8D61397C-2AD6-4210-8E43-C2793010DC35}\\vcredist_x64.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 410949,
+            "han": 202945,
+            "kana": 1701,
+            "common_zh": 6606,
+            "simp": 437,
+            "trad": 416,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "綆蚄茑濳茑濳茑炄越濪茑濳茚",
+            "茑炁钥瀇茑炄跃濲茑炄院濲茑濺ichK茑",
+            "SV3跾SSP",
+            "吚tf9u黸a",
+            "謪缐E宼sh8",
+            "謪缐E坱dSh"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\sdrt5030\\sdrt5030_win32.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 328414,
+            "han": 166315,
+            "kana": 1356,
+            "common_zh": 6137,
+            "simp": 329,
+            "trad": 287,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.037,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "扶oV蟫o5濇o",
+            "蟫oRich",
+            "锰烫烫烫蘒嬱",
+            "锰烫烫烫烫烫U嬱",
+            "胗3繻锰烫烫烫烫蘒嬱",
+            "氪3繻锰烫烫烫烫烫U嬱婨"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)\\sdrt5030\\ISSetupPrerequisites\\{0BE9572E-8558-404f-B0A5-8C347D145655}\\vcredist_x86.exe",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 349390,
+            "han": 173042,
+            "kana": 1399,
+            "common_zh": 5495,
+            "simp": 371,
+            "trad": 351,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.032,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "綆蚄茑濳茑濳茑炄越濪茑濳茚",
+            "茑炁钥瀇茑炄跃濲茑炄院濲茑濺ichK茑",
+            "SV3跾SSP",
+            "吚tf9u黸a",
+            "謪缐E宼sh8",
+            "謪缐E坱dSh"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但未直接解出明文脚本，需进一步逆向或挂钩解包"
+    },
+    "checked_at": "2026-12-08 19:34:17"
+  },
+  {
+    "row": 88,
+    "title": "Trinoline",
+    "group": "B",
+    "filename": "Trinoline v2.0.7z",
+    "size_mb": 7482.28,
+    "url": "https://zd.shinnku.top/file/shinnku/0/win/Trinoline%20v2.0.7z",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\088-Trinoline\\Trinoline v2.0.7z",
+      "bytes": 7845738642,
+      "expected_bytes": 7845738642,
+      "elapsed_s": 327.2,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\088-Trinoline",
+      "file_count": 42,
+      "elapsed_s": 302.5,
+      "error": null
+    },
+    "verify": {
+      "file_count": 42,
+      "total_bytes": 7940024457,
+      "total_mb": 7572.2,
+      "engines": [
+        "minori(PAZ)"
+      ],
+      "largest_files": [
+        {
+          "path": "Trinoline v2.0\\mov.paz",
+          "bytes": 1127832574,
+          "size_mb": 1075.58,
+          "magic_hex": "9593888f8e8d888f",
+          "magic_ascii": "...........Z"
+        },
+        {
+          "path": "Trinoline v2.0\\bg.paz",
+          "bytes": 1048531996,
+          "size_mb": 999.96,
+          "magic_hex": "9593888f8e8d888f",
+          "magic_ascii": "...........4"
+        },
+        {
+          "path": "Trinoline v2.0\\st.paz",
+          "bytes": 1048439996,
+          "size_mb": 999.87,
+          "magic_hex": "9593888f8e8d888f",
+          "magic_ascii": "............"
+        },
+        {
+          "path": "Trinoline v2.0\\bg.pazA",
+          "bytes": 1047894064,
+          "size_mb": 999.35,
+          "magic_hex": "ad58b5ff39f6aa7f",
+          "magic_ascii": ".X..9...n..."
+        },
+        {
+          "path": "Trinoline v2.0\\st.pazA",
+          "bytes": 1025430232,
+          "size_mb": 977.93,
+          "magic_hex": "c828bce10e5a49e1",
+          "magic_ascii": ".(...ZI..l.C"
+        },
+        {
+          "path": "Trinoline v2.0\\voice.paz",
+          "bytes": 620279804,
+          "size_mb": 591.54,
+          "magic_hex": "9593888f8e8d888f",
+          "magic_ascii": "...........n"
+        },
+        {
+          "path": "Trinoline v2.0\\st.pazB",
+          "bytes": 554490960,
+          "size_mb": 528.8,
+          "magic_hex": "f5f3e850a08f6e92",
+          "magic_ascii": "...P..n....."
+        },
+        {
+          "path": "Trinoline v2.0\\bg.pazB",
+          "bytes": 526657040,
+          "size_mb": 502.26,
+          "magic_hex": "9df6a5cffba9fda9",
+          "magic_ascii": ".........!F."
+        },
+        {
+          "path": "Trinoline v2.0\\bgm.paz",
+          "bytes": 305436788,
+          "size_mb": 291.29,
+          "magic_hex": "9593888f8e8d888f",
+          "magic_ascii": "..........Yh"
+        },
+        {
+          "path": "Trinoline v2.0\\cnsys.paz",
+          "bytes": 124946324,
+          "size_mb": 119.16,
+          "magic_hex": "9593888f8e8d888f",
+          "magic_ascii": "............"
+        },
+        {
+          "path": "Trinoline v2.0\\补丁＆附件\\trinoline_cn_patch_v2.0\\cnsys.paz",
+          "bytes": 124946324,
+          "size_mb": 119.16,
+          "magic_hex": "9593888f8e8d888f",
+          "magic_ascii": "............"
+        },
+        {
+          "path": "Trinoline v2.0\\sys.paz",
+          "bytes": 79770516,
+          "size_mb": 76.08,
+          "magic_hex": "9593888f8e8d888f",
+          "magic_ascii": "............"
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "Trinoline v2.0\\汉化人员名单.png",
+          "bytes": 3707297,
+          "magic_ascii": ".PNG........"
+        },
+        {
+          "path": "Trinoline v2.0\\补丁＆附件\\trinoline_cn_patch_v2.0\\汉化人员名单.png",
+          "bytes": 3707297,
+          "magic_ascii": ".PNG........"
+        },
+        {
+          "path": "Trinoline v2.0\\trinoline_chs.exe",
+          "bytes": 2536448,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Trinoline v2.0\\补丁＆附件\\trinoline_cn_patch_v2.0\\trinoline_chs.exe",
+          "bytes": 2536448,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Trinoline v2.0\\MinoriPatch.dll",
+          "bytes": 170496,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Trinoline v2.0\\补丁＆附件\\trinoline_cn_patch_v2.0\\MinoriPatch.dll",
+          "bytes": 170496,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "Trinoline v2.0\\补丁＆附件\\修复注册表.bat",
+          "bytes": 907,
+          "magic_ascii": "@echo off..."
+        },
+        {
+          "path": "Trinoline v2.0\\游戏启动说明（必看）.txt",
+          "bytes": 623,
+          "magic_ascii": ".......... ."
+        },
+        {
+          "path": "Trinoline v2.0\\补丁＆附件\\清除注册表.bat",
+          "bytes": 610,
+          "magic_ascii": "@echo off..."
+        },
+        {
+          "path": "Trinoline v2.0\\补丁＆附件\\日文攻略.txt",
+          "bytes": 520,
+          "magic_ascii": "............"
+        },
+        {
+          "path": "Trinoline v2.0\\更新日志.txt",
+          "bytes": 380,
+          "magic_ascii": "v1.0..2018.."
+        },
+        {
+          "path": "Trinoline v2.0\\补丁＆附件\\trinoline_cn_patch_v2.0\\更新日志.txt",
+          "bytes": 380,
+          "magic_ascii": "v1.0..2018.."
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "loose-text-scripts",
+          "file": "2 files (top: 游戏启动说明（必看）.txt)",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 494,
+            "han": 330,
+            "kana": 33,
+            "common_zh": 210,
+            "simp": 28,
+            "trad": 2,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.636,
+            "kana_ratio": 0.067,
+            "lang": "unknown"
+          },
+          "samples": [
+            "流風の舞大大的破解补丁",
+            "神风小队汉化组的汉化补丁v1",
+            "直接打开trinoline",
+            "exe运行游戏。（如有问题请参考",
+            "生肉硬盘版启动说明）",
+            "汉化组建议用楷体（其他字体也可以使用，初步测试下来楷体最合适）。"
+          ]
+        },
+        {
+          "method": "generic-zlib-probe",
+          "file": "Trinoline v2.0\\trinoline_chs.exe",
+          "streams_sampled": 2,
+          "encoding": "cp932",
+          "score": {
+            "chars": 114599,
+            "han": 21524,
+            "kana": 70878,
+            "common_zh": 11169,
+            "simp": 165,
+            "trad": 412,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.519,
+            "kana_ratio": 0.618,
+            "lang": "ja"
+          },
+          "samples": [
+            "n流れている間に、３回願いごとを唱えると、その願いは叶う。",
+            "nでも本当は、そんなこと出来ない。",
+            "n言葉を繰り返している間に、夜空の向こうへ、消え去ってしまうからだ。",
+            "nだから、私は。",
+            "n流れ星なんかに、思いを込めたりはしない。",
+            "nこの手で未来を掴み、自らの願いを叶える。"
+          ]
+        },
+        {
+          "method": "generic-zlib-probe",
+          "file": "Trinoline v2.0\\补丁＆附件\\trinoline_cn_patch_v2.0\\trinoline_chs.exe",
+          "streams_sampled": 2,
+          "encoding": "cp932",
+          "score": {
+            "chars": 114599,
+            "han": 21524,
+            "kana": 70878,
+            "common_zh": 11169,
+            "simp": 165,
+            "trad": 412,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.519,
+            "kana_ratio": 0.618,
+            "lang": "ja"
+          },
+          "samples": [
+            "n流れている間に、３回願いごとを唱えると、その願いは叶う。",
+            "nでも本当は、そんなこと出来ない。",
+            "n言葉を繰り返している間に、夜空の向こうへ、消え去ってしまうからだ。",
+            "nだから、私は。",
+            "n流れ星なんかに、思いを込めたりはしない。",
+            "nこの手で未来を掴み、自らの願いを叶える。"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Trinoline v2.0\\mov.paz",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 681860,
+            "han": 335959,
+            "kana": 2790,
+            "common_zh": 10726,
+            "simp": 722,
+            "trad": 687,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.032,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "晸垙帊垙勧瀂",
+            "甭ug灄锽侣郾",
+            "襻犫uaYc",
+            "NC7呙梤恞妮喤",
+            "问V癝U狶訧氃",
+            "算9孺酉蘉z"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Trinoline v2.0\\bg.paz",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 686485,
+            "han": 338624,
+            "kana": 2946,
+            "common_zh": 10823,
+            "simp": 688,
+            "trad": 706,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.032,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "蜱2虞檉M徭",
+            "得煭j鉢P皠c",
+            "櫢9疾琣y臒櫯",
+            "Y6靸埚趼蓔醢",
+            "q伩6q鸭P",
+            "Wiq窻慖U"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "Trinoline v2.0\\st.paz",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 689648,
+            "han": 339962,
+            "kana": 2792,
+            "common_zh": 10947,
+            "simp": 699,
+            "trad": 728,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.032,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "D籶攁薅趆Q",
+            "女矐諾櫌秫KdFBp燇阅櫬",
+            "樽oU鰷KIa淋7攌",
+            "3賰谰k聵Q鑥",
+            "2萠2咾嗝I1酒",
+            "4bz厡j邧M媄膌K4盟"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但直接解包的容器 Trinoline v2.0\\trinoline_chs.exe 仍为日文 (kana=70878)，可能汉化文本在补丁壳/exe/外挂包中"
+    },
+    "checked_at": "2026-12-08 19:45:04"
+  },
+  {
+    "row": 62,
+    "title": "Chou Dengeki Stryker",
+    "group": "A",
+    "filename": "[120727][OVERDRIVE] 超電激ストライカー.rar",
+    "size_mb": 8451.58,
+    "url": "https://zd.shinnku.top/file/shinnku/zd/0501-1000/%5B120727%5D%5BOVERDRIVE%5D%20%E8%B6%85%E9%9B%BB%E6%BF%80%E3%82%B9%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AB%E3%83%BC.rar",
+    "download": {
+      "status": "ok",
+      "path": "F:\\Galgame\\_zh_candidates\\062-Chou Dengeki Stryker\\[120727][OVERDRIVE] 超電激ストライカー.rar",
+      "bytes": 8862119710,
+      "expected_bytes": 8862119710,
+      "elapsed_s": 276.9,
+      "error": null
+    },
+    "extract": {
+      "status": "ok",
+      "dir": "F:\\Galgame\\_extract_zh\\062-Chou Dengeki Stryker",
+      "file_count": 115,
+      "elapsed_s": 392.6,
+      "error": null
+    },
+    "verify": {
+      "file_count": 115,
+      "total_bytes": 9419808590,
+      "total_mb": 8983.43,
+      "engines": [
+        "Unknown"
+      ],
+      "largest_files": [
+        {
+          "path": "超电激冲锋卫士\\BGI_CHS.EXE",
+          "bytes": 1958572032,
+          "size_mb": 1867.84,
+          "magic_hex": "4d5a900003000000",
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "超电激冲锋卫士\\data02998.arc",
+          "bytes": 1240873027,
+          "size_mb": 1183.39,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\补丁\\原版备份\\data02001.arc",
+          "bytes": 792619705,
+          "size_mb": 755.9,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\data02001.arc",
+          "bytes": 791220541,
+          "size_mb": 754.57,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\补丁\\步兵补丁2\\data02001.arc",
+          "bytes": 791220541,
+          "size_mb": 754.57,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\补丁\\原版备份\\data02000.arc",
+          "bytes": 651555698,
+          "size_mb": 621.37,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\data02000.arc",
+          "bytes": 650769415,
+          "size_mb": 620.62,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\补丁\\步兵补丁2\\data02000.arc",
+          "bytes": 650769415,
+          "size_mb": 620.62,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\data02999.arc",
+          "bytes": 571724924,
+          "size_mb": 545.24,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\data04000.arc",
+          "bytes": 552627890,
+          "size_mb": 527.03,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\data04001.arc",
+          "bytes": 549626536,
+          "size_mb": 524.16,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        },
+        {
+          "path": "超电激冲锋卫士\\data05000.arc",
+          "bytes": 89321109,
+          "size_mb": 85.18,
+          "magic_hex": "5061636b46696c65",
+          "magic_ascii": "PackFile    "
+        }
+      ],
+      "feature_files": [
+        {
+          "path": "超电激冲锋卫士\\BGI_CHS.EXE",
+          "bytes": 1958572032,
+          "magic_ascii": "MZ.........."
+        },
+        {
+          "path": "超电激冲锋卫士\\骑兵╱步兵切换.bat",
+          "bytes": 850,
+          "magic_ascii": "@echo off..."
+        },
+        {
+          "path": "超电激冲锋卫士\\注册表（首次需点击）.bat",
+          "bytes": 638,
+          "magic_ascii": "@echo off..s"
+        }
+      ],
+      "afs_files": [],
+      "probes": [
+        {
+          "method": "generic-raw-probe",
+          "file": "超电激冲锋卫士\\BGI_CHS.EXE",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 446148,
+            "han": 238889,
+            "kana": 2001,
+            "common_zh": 12366,
+            "simp": 1087,
+            "trad": 557,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.052,
+            "kana_ratio": 0.004,
+            "lang": "unknown"
+          },
+          "samples": [
+            "脨悙悙悙悙恏P",
+            "脨悙悙悙悙悙悙怴W兿",
+            "脨悙悙悺劌L",
+            "吚u趺悙悙悙怶媩",
+            "VjdRP栩i",
+            "脨悙悙悙悺弗L"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "超电激冲锋卫士\\data02998.arc",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 431505,
+            "han": 199154,
+            "kana": 2169,
+            "common_zh": 6501,
+            "simp": 434,
+            "trad": 494,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.005,
+            "lang": "unknown"
+          },
+          "samples": [
+            "4Gw膋瞇掉",
+            "锣7忈qqt嚂耞1",
+            "养昂RQq硼",
+            "暬毎笓毵嘃o",
+            "d殏Vw醩蟒",
+            "灡鎱腪乛V9"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "超电激冲锋卫士\\补丁\\原版备份\\data02001.arc",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 908489,
+            "han": 473672,
+            "kana": 4578,
+            "common_zh": 15656,
+            "simp": 1137,
+            "trad": 958,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.005,
+            "lang": "unknown"
+          },
+          "samples": [
+            "儎儅僩nla",
+            "儎儅僩nlb",
+            "暫巑暡嵱a1",
+            "暫巑暡嵱a2",
+            "暫巑暡嵱b1",
+            "暫巑暡嵱b2"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "超电激冲锋卫士\\data02001.arc",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 908489,
+            "han": 473672,
+            "kana": 4578,
+            "common_zh": 15656,
+            "simp": 1137,
+            "trad": 958,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.005,
+            "lang": "unknown"
+          },
+          "samples": [
+            "儎儅僩nla",
+            "儎儅僩nlb",
+            "暫巑暡嵱a1",
+            "暫巑暡嵱a2",
+            "暫巑暡嵱b1",
+            "暫巑暡嵱b2"
+          ]
+        },
+        {
+          "method": "generic-raw-probe",
+          "file": "超电激冲锋卫士\\补丁\\步兵补丁2\\data02001.arc",
+          "encoding": "gb18030",
+          "score": {
+            "chars": 908489,
+            "han": 473672,
+            "kana": 4578,
+            "common_zh": 15656,
+            "simp": 1137,
+            "trad": 958,
+            "half_kana": 0,
+            "odd": 0,
+            "bad": 0,
+            "zh_density": 0.033,
+            "kana_ratio": 0.005,
+            "lang": "unknown"
+          },
+          "samples": [
+            "儎儅僩nla",
+            "儎儅僩nlb",
+            "暫巑暡嵱a1",
+            "暫巑暡嵱a2",
+            "暫巑暡嵱b1",
+            "暫巑暡嵱b2"
+          ]
+        }
+      ],
+      "verdict": "带加密壳中文补丁",
+      "verdict_reason": "存在汉化特征文件，但未直接解出明文脚本，需进一步逆向或挂钩解包"
+    },
+    "checked_at": "2026-12-08 19:56:26"
+  }
+]

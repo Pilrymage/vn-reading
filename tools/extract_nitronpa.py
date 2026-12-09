@@ -53,7 +53,7 @@ UNKNOWN_NAMES = {"不明", "？？", "??", "謎", ""}
 # N2System statements that share the line with prose. A line shaped like
 # `Ident(...)` / `$var = ...` / `if(...)` is engine code, never a sentence:
 # real dialogue always carries CJK, and CJK is not an ASCII identifier.
-CODE_CALL = re.compile(r"^\s*[A-Za-z_][A-Za-z0-9_]*\s*\(.*\)\s*;?\s*$", re.S)
+CODE_CALL = re.compile(r"^\s*/?\s*[A-Za-z_][A-Za-z0-9_]*\s*\(.*\)\s*;?\s*(?://.*)?$", re.S)
 CODE_KEYWORD = re.compile(
     r"^\s*(?:if|else|for|while|switch|case|default|return|break|continue|"
     r"goto|function|scene|chapter|select|call_scene|SetText|TypeBegin)\b"
@@ -101,7 +101,8 @@ def detect_codec(blobs: list[bytes]) -> str:
 def clean_text(text: str) -> str:
     text = RUBY.sub(lambda m: m.group(1), text)
     text = TAG.sub("", text)
-    text = text.replace("\u3000", " ")
+    # 0x81 0x40 (Shift-JIS ideographic space) decodes as '丂' (U+4E02) under GBK.
+    text = text.replace("\u3000", " ").replace("丂", " ")
     text = re.sub(r"[ \t]{2,}", " ", text)
     return text.strip()
 
@@ -134,7 +135,7 @@ def parse_pre(body: str, codec: str) -> list[dict]:
                 speaker = ""
             line = BRACE.sub("", line)
             line = line.replace("{", "").replace("}", "").strip()
-            if not line:
+            if not line or line.startswith("//"):
                 continue
         vm = VOICE_TAG.search(line)
         if vm:
@@ -144,7 +145,7 @@ def parse_pre(body: str, codec: str) -> list[dict]:
                 name = NP.resolve_speaker(name, "cp932")
                 speaker = "" if name.strip() in UNKNOWN_NAMES else name.strip()
             line = VOICE_TAG.sub("", line).strip()
-            if not line:
+            if not line or line.startswith("//"):
                 continue
         body_text = clean_text(line)
         if not body_text or is_code_line(body_text):
@@ -236,12 +237,16 @@ def book(root: str, npa: str, *, engine: str, note: str) -> None:
 
 if __name__ == "__main__":
     base = Path(r"F:\Galgame\_extract")
+    totono_v14 = Path(
+        r"F:\Galgame\_extract_zh\029-Totono\你与彼女和彼女之恋╱君与彼女与彼女之恋(双版汉化步兵)"
+        r"\补丁\汉化补丁\TOTONOCHSV1.4\nss-1.npa"
+    )
     jobs = [
         (
             "029-Totono",
-            base / "029-Totono" / "nss.npa",
+            totono_v14,
             "N2System (Nitro+)",
-            "nss.npa: zlib + Totono table-cipher; 原著日文 CP932，无汉化脚本",
+            "nss-1.npa: zlib + Totono table-cipher; Gallium Nitride V1.4 简体中文汉化补丁 (GBK)",
         ),
         (
             "058-Demonbane",
