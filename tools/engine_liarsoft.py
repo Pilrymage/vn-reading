@@ -44,7 +44,9 @@ from __future__ import annotations
 
 import re
 import struct
+import zlib
 from pathlib import Path
+from typing import Callable
 
 XFL_MAGIC = 0x0001424C
 XFL_ENTRY = 40
@@ -290,3 +292,256 @@ def detect_codec(blob: bytes) -> str:
 
 def label_for_slot(slot: str) -> str:
     return "旁白" if slot == NARRATOR_ID else f"角色{slot}"
+
+
+# --------------------------------------------------------------------------
+# MoleBox FVR CN archives (*_FVR_cn.xfl) & indexed FVR .gsc records
+# --------------------------------------------------------------------------
+
+FVR_TAG = re.compile(r"\^(?:g\d{3}|[dst]\d{1,3}|[nmb])")
+
+# Per-title MoleBox VFS parameters recovered statically from the wrapper EXEs:
+# - 039-Sekien no Inganock: MoleBox 2.6 Evaluation, 128-bit IDEA ECB
+# - 041-Shikkoku no Sharnoth: MoleBox Pro, 8-round 64-bit S-box Feistel
+MOLEBOX_SPECS = {
+    "039": {
+        "cipher": "idea",
+        "key_hex": "8339f4b5af9fa8fec7c4690c882cf1fc",
+    },
+    "041": {
+        "cipher": "sbox",
+        "key_hex": "fbc5a4c5cededf15a49b5cc36ed787",
+        "sbox_hex": (
+            "2089efbc667ddd48d444512556ed939546e5117c73cf21147a8f19d733b78a8e"
+            "92d36ead01e4bd0e674ea224fda774ff9e2db93262a8faeb368dc3f7f03f9402"
+            "e0a9d6b43e16756c13aca19fa02f2babc2afb238c47017dc5915a4829d0855fb"
+            "d82c5eb3e2265a7728ca22ce2345e7f61d6d4a47b0063c91410d4d970c7f5fc7"
+            "396505e896d28118b50a79bb30c18bfcdb4058e960805035bf90da0b6a849b68"
+            "5b881f2af3427e871e1a57bab69af27b52a6d02798be71cd7269e15449a3636f"
+            "cc3dc8d9aa0fc61cc0fe86eade07ecf8c929b19c5c8343f9f5b8cb09f1001b2e"
+            "85ae4b125dd164784cd51053046b8c343a3703f461c5eee376314fe6dfa5993b"
+        ),
+    },
+}
+
+
+def _idea_mul(a: int, b: int) -> int:
+    a &= 0xFFFF
+    b &= 0xFFFF
+    if a == 0:
+        a = 0x10000
+    if b == 0:
+        b = 0x10000
+    r = (a * b) % 0x10001
+    return 0 if r == 0x10000 else r
+
+
+def _idea_dec_keys(k16: bytes) -> list[int]:
+    z = list(struct.unpack(">8H", k16))
+    for i in range(8, 52):
+        if (i & 7) < 6:
+            z.append(((z[i - 7] << 9) | (z[i - 6] >> 7)) & 0xFFFF)
+        elif (i & 7) == 6:
+            z.append(((z[i - 7] << 9) | (z[i - 14] >> 7)) & 0xFFFF)
+        else:
+            z.append(((z[i - 15] << 9) | (z[i - 14] >> 7)) & 0xFFFF)
+    inv_mul = lambda a: a if (a & 0xFFFF) <= 1 else pow(a & 0xFFFF, -1, 0x10001) & 0xFFFF
+    inv_add = lambda a: (-a) & 0xFFFF
+    dk = [0] * 52
+    dk[0], dk[1], dk[2], dk[3] = inv_mul(z[48]), inv_add(z[49]), inv_add(z[50]), inv_mul(z[51])
+    for r in range(7):
+        j = 48 - (r + 1) * 6
+        dk[4 + r * 6], dk[5 + r * 6] = z[j + 4], z[j + 5]
+        dk[6 + r * 6], dk[7 + r * 6] = inv_mul(z[j]), inv_add(z[j + 2])
+        dk[8 + r * 6], dk[9 + r * 6] = inv_add(z[j + 1]), inv_mul(z[j + 3])
+    dk[46], dk[47] = z[4], z[5]
+    dk[48], dk[49], dk[50], dk[51] = inv_mul(z[0]), inv_add(z[1]), inv_add(z[2]), inv_mul(z[3])
+    return dk
+
+
+def _make_idea_decryptor(key_hex: str) -> Callable[[bytes], bytes]:
+    dk = _idea_dec_keys(bytes.fromhex(key_hex))
+
+    def dec(block: bytes) -> bytes:
+        x1, x2, x3, x4 = struct.unpack(">4H", block)
+        p = 0
+        for _ in range(8):
+            x1 = _idea_mul(x1, dk[p])
+            x2 = (x2 + dk[p + 1]) & 0xFFFF
+            x3 = (x3 + dk[p + 2]) & 0xFFFF
+            x4 = _idea_mul(x4, dk[p + 3])
+            t0 = _idea_mul(dk[p + 4], x1 ^ x3)
+            t1 = _idea_mul(dk[p + 5], (t0 + (x2 ^ x4)) & 0xFFFF)
+            t0 = (t0 + t1) & 0xFFFF
+            x1 ^= t1
+            x4 ^= t0
+            x2, x3 = x3 ^ t1, x2 ^ t0
+            p += 6
+        x1 = _idea_mul(x1, dk[p])
+        x3 = (x3 + dk[p + 1]) & 0xFFFF
+        x2 = (x2 + dk[p + 2]) & 0xFFFF
+        x4 = _idea_mul(x4, dk[p + 3])
+        return struct.pack(">4H", x1, x3, x2, x4)
+
+    return dec
+
+
+def _make_sbox_decryptor(key_hex: str, sbox_hex: str) -> Callable[[bytes], bytes]:
+    k15 = bytes.fromhex(key_hex)
+    sbox = bytes.fromhex(sbox_hex)
+    sched = bytearray()
+    edx = 0xB
+    while True:
+        for _ in range(3):
+            sched.append(k15[edx])
+            edx = (edx + 1) % 15
+        sched.append(k15[edx])
+        edx = (edx + 9) % 15
+        if edx == 0xC:
+            break
+        sched.append(k15[edx])
+        sched.append(k15[edx + 1])
+        edx += 1
+        sched.append(k15[edx + 1])
+        edx += 1
+        edx = (edx + 9) % 15
+    sched_b = bytes(sched)
+
+    def dec(block: bytes) -> bytes:
+        a = bytearray(block)
+        si = 0
+        for _ in range(8):
+            a[4] ^= sbox[a[0] ^ sched_b[si]]; si += 1
+            a[5] ^= sbox[a[1] ^ sched_b[si]]; si += 1
+            a[6] ^= sbox[a[2] ^ sched_b[si]]; si += 1
+            a[7] ^= sbox[a[3] ^ sched_b[si]]; si += 1
+            a[1] ^= sbox[a[4] ^ sched_b[si]]; si += 1
+            a[2] ^= sbox[a[5] ^ a[4]]
+            a[3] ^= sbox[a[6] ^ sched_b[si]]; si += 1
+            a[0] ^= sbox[a[7] ^ sched_b[si]]; si += 1
+        a[4] ^= sbox[a[0] ^ sched_b[si]]; si += 1
+        a[5] ^= sbox[a[1] ^ sched_b[si]]; si += 1
+        a[6] ^= sbox[a[2] ^ sched_b[si]]; si += 1
+        a[7] ^= sbox[a[3] ^ sched_b[si]]; si += 1
+        return bytes(a)
+
+    return dec
+
+
+def read_molebox(
+    path: str | Path,
+    spec_key: str,
+    prefixes: tuple[str, ...] = ("scr\\", "grps\\gf", "grpo\\"),
+) -> dict[str, bytes]:
+    """Read matching VFS entries from a MoleBox `*_FVR_cn.xfl` archive."""
+    spec = MOLEBOX_SPECS[spec_key]
+    if spec["cipher"] == "idea":
+        dec_fn = _make_idea_decryptor(spec["key_hex"])
+    else:
+        dec_fn = _make_sbox_decryptor(spec["key_hex"], spec["sbox_hex"])
+
+    p = Path(path)
+    sz = p.stat().st_size
+    out: dict[str, bytes] = {}
+    with p.open("rb") as f:
+        f.seek(sz - 44)
+        dir_sz1, _dir_sz2, dir_off, str_sz, n_files, fsz = struct.unpack("<IIIIII", f.read(24))
+        if fsz != sz:
+            raise ValueError(f"{p}: footer file_size {fsz} != {sz}")
+        f.seek(dir_off)
+        raw = bytearray(f.read(dir_sz1))
+        for i in range(0, (len(raw) // 8) * 8, 8):
+            raw[i:i + 8] = dec_fn(bytes(raw[i:i + 8]))
+        raw_b = bytes(raw)
+        base_va = struct.unpack_from("<I", raw_b, str_sz)[0]
+        for i in range(n_files):
+            np, off, usz, fl = struct.unpack_from("<IIII", raw_b, str_sz + i * 16)
+            nm = raw_b[np - base_va:].split(b"\0")[0].decode("ascii", "replace").lower()
+            if prefixes and not any(nm.startswith(pref) for pref in prefixes):
+                continue
+            if fl & 0x02:
+                n_chunks = (usz + 0xFFFF) >> 16
+                f.seek(off - n_chunks * 4)
+                cszs = struct.unpack(f"<{n_chunks}I", f.read(n_chunks * 4))
+                pos = off
+                data = bytearray()
+                for c in cszs:
+                    raw_flag = bool(c & 0x80000000)
+                    csz = c & 0x7FFFFFFF
+                    f.seek(pos)
+                    buf = bytearray(f.read(csz))
+                    if fl & 0x20:
+                        for j in range(0, (csz // 8) * 8, 8):
+                            buf[j:j + 8] = dec_fn(bytes(buf[j:j + 8]))
+                    chunk = bytes(buf)
+                    if not raw_flag:
+                        chunk = zlib.decompress(chunk)
+                    data += chunk
+                    pos += csz
+                out[nm] = bytes(data)
+            else:
+                f.seek(off)
+                buf = bytearray(f.read(usz))
+                if fl & 0x20:
+                    for j in range(0, (usz // 8) * 8, 8):
+                        buf[j:j + 8] = dec_fn(bytes(buf[j:j + 8]))
+                out[nm] = bytes(buf)
+    return out
+
+
+def clean_fvr_text(s: str) -> str:
+    """Strip FVR inline codes safely without eating numeric prose like `^n10`."""
+    s = FVR_TAG.sub("", s)
+    s = s.replace("\u3000", " ")
+    s = s.replace("\r", "")
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    s = re.sub(r"\n{3,}", "\n\n", s)
+    return s.strip()
+
+
+def gsc_fvr_records(blob: bytes, codec: str = "gbk", slot_map: dict[str, str] | None = None) -> list[dict]:
+    """Parse an FVR `.gsc` using its header string-offset index table."""
+    if len(blob) < 20:
+        return []
+    _fsz, hdr_sz, code_sz, idx_sz, _str_sz = struct.unpack_from("<5I", blob, 0)
+    idx_off = hdr_sz + code_sz
+    str_off = idx_off + idx_sz
+    if idx_sz == 0 or str_off > len(blob):
+        return []
+    offsets = struct.unpack_from(f"<{idx_sz // 4}I", blob, idx_off)
+    strs = [blob[str_off + o:].split(b"\0")[0].decode(codec, "replace") for o in offsets]
+
+    out: list[dict] = []
+    i = 0
+    while i < len(strs):
+        s = strs[i]
+        m = re.match(r"^\^g(\d{2,4})$", s)
+        slot = ""
+        if m and i + 1 < len(strs):
+            slot = m.group(1)
+            raw_txt = strs[i + 1]
+            i += 2
+        else:
+            raw_txt = s
+            i += 1
+
+        if raw_txt.startswith("<"):
+            m_ch = re.match(r"^<\d+>(.*)$", raw_txt)
+            if not m_ch:
+                continue
+            ch_txt = clean_fvr_text(m_ch.group(1))
+            if ch_txt:
+                out.append({"kind": "choice", "speaker": "", "text": ch_txt})
+            continue
+
+        if not _is_text_chunk(raw_txt):
+            continue
+        text = clean_fvr_text(raw_txt)
+        if not text:
+            continue
+        if slot and slot != NARRATOR_ID:
+            spk = (slot_map or {}).get(slot, f"角色{slot}")
+            out.append({"kind": "speech", "speaker": spk, "text": text})
+        else:
+            out.append({"kind": "narration", "speaker": "", "text": text})
+    return out

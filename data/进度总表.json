@@ -648,11 +648,11 @@
    "039-Sekien no Inganock-named.json",
    "039-Sekien no Inganock.json"
   ],
-  "records": 17766,
-  "chars": 471520,
-  "chinese": false,
+  "records": 17255,
+  "chars": 375604,
+  "chinese": true,
   "record_engine": "liarsoft",
-  "record_source": "scr.xfl (408 .gsc) + grpo.xfl (12 章卡)",
+  "record_source": "inganock_FVR_cn.xfl (MoleBox 2.6 / IDEA, 399 .gsc) + grpo.xfl (12 章卡)",
   "structure": "13 部 421 节",
   "structure_builder": "build_inganock.py",
   "epub_count": 3,
@@ -712,17 +712,23 @@
   "trial_slug": "",
   "trial_status": "",
   "trial_obstacle": "",
-  "extracted": false,
-  "record_files": [],
-  "records": 0,
-  "chars": 0,
-  "chinese": false,
-  "record_engine": "",
-  "record_source": "",
-  "structure": "",
+  "extracted": true,
+  "record_files": [
+   "041-Shikkoku no Sharnoth-tree.json",
+   "041-Shikkoku no Sharnoth.json"
+  ],
+  "records": 20420,
+  "chars": 450341,
+  "chinese": true,
+  "record_engine": "liarsoft",
+  "record_source": "sharnoth_FVR_cn.xfl (MoleBox Pro / S-box, 159 .gsc) + grpe.xfl (WCG)",
+  "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 0,
-  "epubs": [],
+  "epub_count": 2,
+  "epubs": [
+   "Shikkoku no Sharnoth.epub",
+   "Shikkoku no Sharnoth-tree.epub"
+  ],
   "proofread": "未校对"
  },
  {
@@ -872,17 +878,21 @@
   "trial_slug": "",
   "trial_status": "",
   "trial_obstacle": "",
-  "extracted": false,
-  "record_files": [],
-  "records": 0,
-  "chars": 0,
-  "chinese": false,
-  "record_engine": "",
-  "record_source": "",
-  "structure": "",
+  "extracted": true,
+  "record_files": [
+   "046-Suika-tree.json"
+  ],
+  "records": 31331,
+  "chars": 644428,
+  "chinese": true,
+  "record_engine": "circus",
+  "record_source": "Suika ASPLUS CN.exe",
+  "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 0,
-  "epubs": [],
+  "epub_count": 1,
+  "epubs": [
+   "Suika-tree.epub"
+  ],
   "proofread": "未校对"
  },
  {
@@ -1600,14 +1610,14 @@
   "trial_obstacle": "",
   "extracted": true,
   "record_files": [
-   "071-Dra+Koi-tree.json",
    "071-DraKoi.json",
-   "071-Dra+Koi.json"
+   "071-Dra+Koi.json",
+   "071-Dra+Koi-tree.json"
   ],
   "records": 8849,
   "chars": 155536,
-  "chinese": false,
-  "record_engine": "nitroplus",
+  "chinese": true,
+  "record_engine": "",
   "record_source": "script.pak",
   "structure": "4 部 46 节",
   "structure_builder": "build_drakoi.py",
@@ -2051,12 +2061,12 @@
   "trial_obstacle": "",
   "extracted": true,
   "record_files": [
-   "088-Trinoline-tree.json",
-   "088-Trinoline.json"
+   "088-Trinoline.json",
+   "088-Trinoline-tree.json"
   ],
   "records": 22564,
   "chars": 1210448,
-  "chinese": false,
+  "chinese": true,
   "record_engine": "minori-paz",
   "record_source": "scr.paz",
   "structure": "4 部（共通+三线）",
@@ -2641,17 +2651,21 @@
   "trial_slug": "",
   "trial_status": "",
   "trial_obstacle": "",
-  "extracted": false,
-  "record_files": [],
-  "records": 0,
-  "chars": 0,
-  "chinese": false,
-  "record_engine": "",
-  "record_source": "",
-  "structure": "",
+  "extracted": true,
+  "record_files": [
+   "107-Kazoku Keikaku-tree.json"
+  ],
+  "records": 62545,
+  "chars": 725399,
+  "chinese": true,
+  "record_engine": "ikura-gdl+dwing",
+  "record_source": "ISF (SM2MPX10) + isf_sc.bin (dwing)",
+  "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 0,
-  "epubs": [],
+  "epub_count": 1,
+  "epubs": [
+   "Kazoku Keikaku-tree.epub"
+  ],
   "proofread": "未校对"
  },
  {
