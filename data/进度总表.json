@@ -16,12 +16,12 @@
   "trial_obstacle": "索引本身已解开：MES.ARC = u32 条目数(903) + 903×28 字节（文件名[20] 以 0x03 填充 + 两个乱序 u32）+ 载荷；vMES.ARC 同构（904 条）。但载荷解不开。(1) mes_chs.bin 是 mes_chs.ini(cp932) 按 ScB 分块打包：7F 3A 00 00 + 9 字节 ScB 头 + CRC32 + 1E 00 00 00 + 9 字节 ScB 头 + CRC32 + 正文，头部熵 7.87，全文 6.7MB；(2) MES.ARC 里确有 107069 个 0x82 与 40782 个 0x83（cp932 假名前导字节），但没有任何连续 6 个假名以上的串，说明是按记录/分块熵编码；(3) 已试：AI5 标准异或 0x5A/0xA5、全 256 单字节异或逐键扫描（最优键解出的假名密度还不如不解码：基线 2897 v",
   "extracted": true,
   "record_files": [
-   "014-YU-NO-tree.json",
-   "014-YU-NO.json"
+   "014-YU-NO.json",
+   "014-YU-NO-tree.json"
   ],
   "records": 91319,
   "chars": 1578621,
-  "chinese": false,
+  "chinese": true,
   "record_engine": "ai5win",
   "record_source": "YU-NO/vMES.ARC",
   "structure": "7 部 236 节 885 幕",
@@ -1827,12 +1827,12 @@
   "trial_obstacle": "",
   "extracted": true,
   "record_files": [
-   "078-Little Busters-tree.json",
-   "078-Little Busters.json"
+   "078-Little Busters.json",
+   "078-Little Busters-tree.json"
   ],
   "records": 110026,
   "chars": 1855823,
-  "chinese": false,
+  "chinese": true,
   "record_engine": "reallive",
   "record_source": "SEEN.TXT",
   "structure": "12 部 127 幕（6+3 线）",
@@ -2349,17 +2349,21 @@
   "trial_slug": "",
   "trial_status": "",
   "trial_obstacle": "",
-  "extracted": false,
-  "record_files": [],
-  "records": 0,
-  "chars": 0,
-  "chinese": false,
-  "record_engine": "",
-  "record_source": "",
-  "structure": "",
+  "extracted": true,
+  "record_files": [
+   "097-Winter Polaris-tree.json"
+  ],
+  "records": 6984,
+  "chars": 150013,
+  "chinese": true,
+  "record_engine": "majiro",
+  "record_source": "scenario.arc",
+  "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 0,
-  "epubs": [],
+  "epub_count": 1,
+  "epubs": [
+   "Winter Polaris-tree.epub"
+  ],
   "proofread": "未校对"
  },
  {

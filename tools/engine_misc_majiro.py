@@ -34,6 +34,7 @@ from __future__ import annotations
 
 import re
 import struct
+from pathlib import Path
 
 
 def _crc32_lut() -> bytes:
@@ -186,12 +187,15 @@ def read_arc(blob: bytes) -> list[MjEntry]:
     if not magic.startswith(b"MajiroArc"):
         raise ValueError(f"not a MajiroArc archive: {magic!r}")
     count, name_off, data_off = struct.unpack("<III", blob[16:28])
+    is_v3 = magic.startswith(b"MajiroArcV3") or (count > 0 and name_off == 28 + count * 16)
+    entry_fmt = "<QII" if is_v3 else "<III"
+    entry_size = 16 if is_v3 else 12
     out: list[MjEntry] = []
     at = 28
     raw = []
     for _ in range(count):
-        h, off, size = struct.unpack("<III", blob[at:at + 12])
-        at += 12
+        h, off, size = struct.unpack(entry_fmt, blob[at:at + entry_size])
+        at += entry_size
         raw.append((h, off, size))
     pos = name_off
     for h, off, size in raw:

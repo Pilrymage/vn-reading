@@ -2,27 +2,27 @@
  {
   "root": "014-YU-NO-tree",
   "file": "014-YU-NO-tree.json",
-  "tag": "生肉",
-  "engine": "ai5win",
+  "tag": "熟肉",
+  "engine": "ai5win+dwing",
   "records": 91319,
-  "chars": 1578621,
-  "han": 0.186,
-  "kana": 0.619,
+  "chars": 1324893,
+  "han": 0.765,
+  "kana": 0.001,
   "half_kana": 0,
   "latin": 0.0,
   "bad": 0,
   "chapters": 7,
-  "leak_chapters": 7,
-  "zh_chapters": 0,
-  "speech": 26534,
+  "leak_chapters": 0,
+  "zh_chapters": 7,
+  "speech": 26592,
   "named_ratio": 1.0,
   "slot_names": 0,
-  "script": "混",
-  "jp_lines": 83936,
+  "script": "简",
+  "jp_lines": 174,
   "en_lines": 0,
-  "dup_sentences": 20419,
+  "dup_sentences": 17245,
   "verdict": "ok",
-  "rare_ratio": 0.1584
+  "rare_ratio": 0.0068
  },
  {
   "root": "014-YU-NO",
@@ -47,7 +47,7 @@
   "en_lines": 0,
   "dup_sentences": 20419,
   "verdict": "ok",
-  "rare_ratio": 0.1584
+  "rare_ratio": 0.1426
  },
  {
   "root": "019-Ever 17-tree",
@@ -72,7 +72,7 @@
   "en_lines": 0,
   "dup_sentences": 498,
   "verdict": "ok",
-  "rare_ratio": 0.0069
+  "rare_ratio": 0.0072
  },
  {
   "root": "019-Ever 17",
@@ -97,7 +97,7 @@
   "en_lines": 0,
   "dup_sentences": 498,
   "verdict": "ok",
-  "rare_ratio": 0.0069
+  "rare_ratio": 0.0072
  },
  {
   "root": "021-Chaos;Head-tree",
@@ -122,7 +122,7 @@
   "en_lines": 49,
   "dup_sentences": 1346,
   "verdict": "ok",
-  "rare_ratio": 0.0089
+  "rare_ratio": 0.0088
  },
  {
   "root": "021-Chaos;Head",
@@ -147,7 +147,7 @@
   "en_lines": 49,
   "dup_sentences": 1346,
   "verdict": "ok",
-  "rare_ratio": 0.0089
+  "rare_ratio": 0.0088
  },
  {
   "root": "022-Chaos;Child-tree",
@@ -222,7 +222,7 @@
   "en_lines": 24,
   "dup_sentences": 106,
   "verdict": "ok",
-  "rare_ratio": 0.0061
+  "rare_ratio": 0.006
  },
  {
   "root": "024-Himawari",
@@ -247,7 +247,7 @@
   "en_lines": 24,
   "dup_sentences": 106,
   "verdict": "ok",
-  "rare_ratio": 0.0061
+  "rare_ratio": 0.006
  },
  {
   "root": "025-Island-tree",
@@ -272,7 +272,7 @@
   "en_lines": 168,
   "dup_sentences": 120,
   "verdict": "ok",
-  "rare_ratio": 0.0072
+  "rare_ratio": 0.007
  },
  {
   "root": "025-Island",
@@ -297,7 +297,7 @@
   "en_lines": 168,
   "dup_sentences": 120,
   "verdict": "ok",
-  "rare_ratio": 0.0072
+  "rare_ratio": 0.007
  },
  {
   "root": "026-Hapymaher-tree",
@@ -322,7 +322,7 @@
   "en_lines": 3,
   "dup_sentences": 465,
   "verdict": "ok",
-  "rare_ratio": 0.1691
+  "rare_ratio": 0.1408
  },
  {
   "root": "026-Hapymaher",
@@ -347,7 +347,7 @@
   "en_lines": 3,
   "dup_sentences": 465,
   "verdict": "ok",
-  "rare_ratio": 0.1691
+  "rare_ratio": 0.1408
  },
  {
   "root": "029-Totono-tree",
@@ -372,7 +372,7 @@
   "en_lines": 19,
   "dup_sentences": 352,
   "verdict": "ok",
-  "rare_ratio": 0.0053
+  "rare_ratio": 0.0054
  },
  {
   "root": "029-Totono",
@@ -397,7 +397,7 @@
   "en_lines": 19,
   "dup_sentences": 352,
   "verdict": "ok",
-  "rare_ratio": 0.0053
+  "rare_ratio": 0.0054
  },
  {
   "root": "030-Raging Loop-story",
@@ -422,7 +422,7 @@
   "en_lines": 0,
   "dup_sentences": 319,
   "verdict": "ok",
-  "rare_ratio": 0.1702
+  "rare_ratio": 0.1694
  },
  {
   "root": "030-Raging Loop",
@@ -447,7 +447,7 @@
   "en_lines": 0,
   "dup_sentences": 319,
   "verdict": "ok",
-  "rare_ratio": 0.1702
+  "rare_ratio": 0.1694
  },
  {
   "root": "031-Leyline-tree",
@@ -472,7 +472,7 @@
   "en_lines": 0,
   "dup_sentences": 92,
   "verdict": "ok",
-  "rare_ratio": 0.1865
+  "rare_ratio": 0.1701
  },
  {
   "root": "031-Leyline",
@@ -497,7 +497,7 @@
   "en_lines": 0,
   "dup_sentences": 92,
   "verdict": "ok",
-  "rare_ratio": 0.1865
+  "rare_ratio": 0.1701
  },
  {
   "root": "033-Ciconia-tree",
@@ -522,7 +522,7 @@
   "en_lines": 5,
   "dup_sentences": 35,
   "verdict": "ok",
-  "rare_ratio": 0.0313
+  "rare_ratio": 0.0328
  },
  {
   "root": "033-Ciconia",
@@ -547,7 +547,7 @@
   "en_lines": 5,
   "dup_sentences": 35,
   "verdict": "ok",
-  "rare_ratio": 0.0313
+  "rare_ratio": 0.0328
  },
  {
   "root": "034-Flowers-tree",
@@ -572,7 +572,7 @@
   "en_lines": 0,
   "dup_sentences": 31,
   "verdict": "ok",
-  "rare_ratio": 0.1823
+  "rare_ratio": 0.183
  },
  {
   "root": "034-Flowers",
@@ -597,7 +597,7 @@
   "en_lines": 0,
   "dup_sentences": 31,
   "verdict": "ok",
-  "rare_ratio": 0.1823
+  "rare_ratio": 0.183
  },
  {
   "root": "035-Meteor World Actor-tree",
@@ -622,7 +622,7 @@
   "en_lines": 19,
   "dup_sentences": 91,
   "verdict": "ok",
-  "rare_ratio": 0.0051
+  "rare_ratio": 0.005
  },
  {
   "root": "035-Meteor World Actor",
@@ -647,7 +647,7 @@
   "en_lines": 19,
   "dup_sentences": 91,
   "verdict": "ok",
-  "rare_ratio": 0.0051
+  "rare_ratio": 0.005
  },
  {
   "root": "036-Robotics;Notes-tree",
@@ -672,7 +672,7 @@
   "en_lines": 2273,
   "dup_sentences": 470,
   "verdict": "ok",
-  "rare_ratio": 0.0243
+  "rare_ratio": 0.0257
  },
  {
   "root": "036-Robotics;Notes",
@@ -697,7 +697,7 @@
   "en_lines": 2273,
   "dup_sentences": 470,
   "verdict": "ok",
-  "rare_ratio": 0.0243
+  "rare_ratio": 0.0257
  },
  {
   "root": "037-Iwaihime-tree",
@@ -722,7 +722,7 @@
   "en_lines": 16,
   "dup_sentences": 154,
   "verdict": "ok",
-  "rare_ratio": 0.012
+  "rare_ratio": 0.0119
  },
  {
   "root": "037-Iwaihime",
@@ -747,7 +747,7 @@
   "en_lines": 16,
   "dup_sentences": 154,
   "verdict": "ok",
-  "rare_ratio": 0.012
+  "rare_ratio": 0.0119
  },
  {
   "root": "038-Adabana Odd Tales-tree",
@@ -772,7 +772,7 @@
   "en_lines": 0,
   "dup_sentences": 203,
   "verdict": "ok",
-  "rare_ratio": 0.01
+  "rare_ratio": 0.0108
  },
  {
   "root": "038-Adabana Odd Tales",
@@ -797,7 +797,7 @@
   "en_lines": 0,
   "dup_sentences": 203,
   "verdict": "ok",
-  "rare_ratio": 0.01
+  "rare_ratio": 0.0108
  },
  {
   "root": "039-Sekien no Inganock-named-tree",
@@ -822,7 +822,7 @@
   "en_lines": 0,
   "dup_sentences": 1054,
   "verdict": "ok",
-  "rare_ratio": 0.1758
+  "rare_ratio": 0.1731
  },
  {
   "root": "039-Sekien no Inganock-named",
@@ -847,7 +847,7 @@
   "en_lines": 0,
   "dup_sentences": 1054,
   "verdict": "ok",
-  "rare_ratio": 0.1758
+  "rare_ratio": 0.1731
  },
  {
   "root": "039-Sekien no Inganock",
@@ -872,7 +872,7 @@
   "en_lines": 0,
   "dup_sentences": 1054,
   "verdict": "ok",
-  "rare_ratio": 0.1758
+  "rare_ratio": 0.1731
  },
  {
   "root": "040-Ourai no Gahkthun-tree",
@@ -897,7 +897,7 @@
   "en_lines": 0,
   "dup_sentences": 5679,
   "verdict": "ok",
-  "rare_ratio": 0.1652
+  "rare_ratio": 0.1653
  },
  {
   "root": "040-Ourai no Gahkthun",
@@ -922,7 +922,7 @@
   "en_lines": 0,
   "dup_sentences": 5679,
   "verdict": "ok",
-  "rare_ratio": 0.1652
+  "rare_ratio": 0.1653
  },
  {
   "root": "042-Cannonball-tree",
@@ -947,7 +947,7 @@
   "en_lines": 7,
   "dup_sentences": 3001,
   "verdict": "ok",
-  "rare_ratio": 0.015
+  "rare_ratio": 0.0148
  },
  {
   "root": "042-Cannonball",
@@ -972,7 +972,7 @@
   "en_lines": 7,
   "dup_sentences": 3001,
   "verdict": "ok",
-  "rare_ratio": 0.015
+  "rare_ratio": 0.0148
  },
  {
   "root": "043-Forest-named-tree",
@@ -997,7 +997,7 @@
   "en_lines": 5,
   "dup_sentences": 669,
   "verdict": "ok",
-  "rare_ratio": 0.1804
+  "rare_ratio": 0.1739
  },
  {
   "root": "043-Forest-named",
@@ -1022,7 +1022,7 @@
   "en_lines": 5,
   "dup_sentences": 669,
   "verdict": "ok",
-  "rare_ratio": 0.1804
+  "rare_ratio": 0.1739
  },
  {
   "root": "043-Forest",
@@ -1047,7 +1047,7 @@
   "en_lines": 5,
   "dup_sentences": 669,
   "verdict": "ok",
-  "rare_ratio": 0.1804
+  "rare_ratio": 0.1739
  },
  {
   "root": "044-IO-tree",
@@ -1122,7 +1122,7 @@
   "en_lines": 1,
   "dup_sentences": 5551,
   "verdict": "ok",
-  "rare_ratio": 0.1364
+  "rare_ratio": 0.1362
  },
  {
   "root": "047-Moon.",
@@ -1147,7 +1147,7 @@
   "en_lines": 1,
   "dup_sentences": 5551,
   "verdict": "ok",
-  "rare_ratio": 0.1364
+  "rare_ratio": 0.1362
  },
  {
   "root": "048-Myth-tree",
@@ -1172,7 +1172,7 @@
   "en_lines": 1,
   "dup_sentences": 358,
   "verdict": "ok",
-  "rare_ratio": 0.0071
+  "rare_ratio": 0.0066
  },
  {
   "root": "048-Myth",
@@ -1197,7 +1197,7 @@
   "en_lines": 19414,
   "dup_sentences": 3779,
   "verdict": "ok",
-  "rare_ratio": 0.0531
+  "rare_ratio": 0.0494
  },
  {
   "root": "050-428 Shibuya Scramble-story",
@@ -1222,7 +1222,7 @@
   "en_lines": 0,
   "dup_sentences": 0,
   "verdict": "ok",
-  "rare_ratio": 0.1753
+  "rare_ratio": 0.1709
  },
  {
   "root": "050-428 Shibuya Scramble",
@@ -1247,7 +1247,7 @@
   "en_lines": 0,
   "dup_sentences": 0,
   "verdict": "ok",
-  "rare_ratio": 0.1753
+  "rare_ratio": 0.1709
  },
  {
   "root": "051-Rose Guns Days-story",
@@ -1272,7 +1272,7 @@
   "en_lines": 38,
   "dup_sentences": 456,
   "verdict": "ok",
-  "rare_ratio": 0.1722
+  "rare_ratio": 0.1663
  },
  {
   "root": "051-Rose Guns Days",
@@ -1297,7 +1297,7 @@
   "en_lines": 38,
   "dup_sentences": 456,
   "verdict": "ok",
-  "rare_ratio": 0.1722
+  "rare_ratio": 0.1663
  },
  {
   "root": "052-Higanbana no Saku Yoru ni-tree",
@@ -1322,7 +1322,7 @@
   "en_lines": 6,
   "dup_sentences": 48,
   "verdict": "ok",
-  "rare_ratio": 0.1567
+  "rare_ratio": 0.1498
  },
  {
   "root": "052-Higanbana no Saku Yoru ni",
@@ -1347,7 +1347,7 @@
   "en_lines": 6,
   "dup_sentences": 48,
   "verdict": "ok",
-  "rare_ratio": 0.1567
+  "rare_ratio": 0.1498
  },
  {
   "root": "054-Killer Queen-tree",
@@ -1372,7 +1372,7 @@
   "en_lines": 11,
   "dup_sentences": 73,
   "verdict": "ok",
-  "rare_ratio": 0.0037
+  "rare_ratio": 0.0036
  },
  {
   "root": "054-Killer Queen",
@@ -1397,7 +1397,7 @@
   "en_lines": 11,
   "dup_sentences": 73,
   "verdict": "ok",
-  "rare_ratio": 0.0037
+  "rare_ratio": 0.0036
  },
  {
   "root": "057-Dies Irae-tree",
@@ -1422,7 +1422,7 @@
   "en_lines": 549,
   "dup_sentences": 1527,
   "verdict": "ok",
-  "rare_ratio": 0.1749
+  "rare_ratio": 0.1623
  },
  {
   "root": "057-Dies Irae",
@@ -1447,7 +1447,7 @@
   "en_lines": 549,
   "dup_sentences": 1527,
   "verdict": "ok",
-  "rare_ratio": 0.1749
+  "rare_ratio": 0.1623
  },
  {
   "root": "058-Demonbane-al",
@@ -1472,7 +1472,7 @@
   "en_lines": 311,
   "dup_sentences": 304,
   "verdict": "ok",
-  "rare_ratio": 0.0126
+  "rare_ratio": 0.0127
  },
  {
   "root": "058-Demonbane-le",
@@ -1497,7 +1497,7 @@
   "en_lines": 248,
   "dup_sentences": 294,
   "verdict": "ok",
-  "rare_ratio": 0.0117
+  "rare_ratio": 0.0118
  },
  {
   "root": "058-Demonbane-ru",
@@ -1622,7 +1622,7 @@
   "en_lines": 1,
   "dup_sentences": 7,
   "verdict": "ok",
-  "rare_ratio": 0.0057
+  "rare_ratio": 0.0054
  },
  {
   "root": "059-Tsukihime-ciel-true",
@@ -1672,7 +1672,7 @@
   "en_lines": 0,
   "dup_sentences": 16,
   "verdict": "ok",
-  "rare_ratio": 0.0063
+  "rare_ratio": 0.0062
  },
  {
   "root": "059-Tsukihime-kohaku-true",
@@ -1697,7 +1697,7 @@
   "en_lines": 0,
   "dup_sentences": 21,
   "verdict": "ok",
-  "rare_ratio": 0.0042
+  "rare_ratio": 0.0041
  },
  {
   "root": "059-Tsukihime-tree",
@@ -1722,7 +1722,7 @@
   "en_lines": 19,
   "dup_sentences": 2540,
   "verdict": "ok",
-  "rare_ratio": 0.005
+  "rare_ratio": 0.0049
  },
  {
   "root": "059-Tsukihime",
@@ -1772,7 +1772,7 @@
   "en_lines": 10,
   "dup_sentences": 578,
   "verdict": "ok",
-  "rare_ratio": 0.0069
+  "rare_ratio": 0.0068
  },
  {
   "root": "060-Kagetsu Tohya",
@@ -1797,7 +1797,7 @@
   "en_lines": 10,
   "dup_sentences": 578,
   "verdict": "ok",
-  "rare_ratio": 0.0069
+  "rare_ratio": 0.0068
  },
  {
   "root": "062-Chou Dengeki Stryker-tree",
@@ -1822,7 +1822,7 @@
   "en_lines": 2,
   "dup_sentences": 263,
   "verdict": "ok",
-  "rare_ratio": 0.0063
+  "rare_ratio": 0.006
  },
  {
   "root": "063-Kikokugai-tree",
@@ -1847,7 +1847,7 @@
   "en_lines": 1,
   "dup_sentences": 1,
   "verdict": "ok",
-  "rare_ratio": 0.0208
+  "rare_ratio": 0.0209
  },
  {
   "root": "063-Kikokugai",
@@ -1872,7 +1872,7 @@
   "en_lines": 1,
   "dup_sentences": 1,
   "verdict": "ok",
-  "rare_ratio": 0.0208
+  "rare_ratio": 0.0209
  },
  {
   "root": "064-Hanachirasu-tree",
@@ -1947,7 +1947,7 @@
   "en_lines": 59,
   "dup_sentences": 8,
   "verdict": "ok",
-  "rare_ratio": 0.0106
+  "rare_ratio": 0.0107
  },
  {
   "root": "066-Ikabey",
@@ -1972,7 +1972,7 @@
   "en_lines": 59,
   "dup_sentences": 8,
   "verdict": "ok",
-  "rare_ratio": 0.0106
+  "rare_ratio": 0.0107
  },
  {
   "root": "068-11 Eyes-tree",
@@ -1997,7 +1997,7 @@
   "en_lines": 52,
   "dup_sentences": 465,
   "verdict": "ok",
-  "rare_ratio": 0.0069
+  "rare_ratio": 0.0073
  },
  {
   "root": "068-11 Eyes",
@@ -2022,7 +2022,7 @@
   "en_lines": 52,
   "dup_sentences": 465,
   "verdict": "ok",
-  "rare_ratio": 0.0069
+  "rare_ratio": 0.0073
  },
  {
   "root": "069-9 Nine-tree",
@@ -2047,7 +2047,7 @@
   "en_lines": 0,
   "dup_sentences": 28,
   "verdict": "ok",
-  "rare_ratio": 0.1827
+  "rare_ratio": 0.1643
  },
  {
   "root": "069-9 Nine",
@@ -2072,7 +2072,7 @@
   "en_lines": 0,
   "dup_sentences": 28,
   "verdict": "ok",
-  "rare_ratio": 0.1827
+  "rare_ratio": 0.1643
  },
  {
   "root": "071-Dra+Koi-tree",
@@ -2097,7 +2097,7 @@
   "en_lines": 4,
   "dup_sentences": 3847,
   "verdict": "ok",
-  "rare_ratio": 0.2116
+  "rare_ratio": 0.213
  },
  {
   "root": "071-Dra+Koi",
@@ -2122,7 +2122,7 @@
   "en_lines": 4,
   "dup_sentences": 3847,
   "verdict": "ok",
-  "rare_ratio": 0.2116
+  "rare_ratio": 0.213
  },
  {
   "root": "071-DraKoi",
@@ -2147,7 +2147,7 @@
   "en_lines": 4,
   "dup_sentences": 3847,
   "verdict": "ok",
-  "rare_ratio": 0.2116
+  "rare_ratio": 0.213
  },
  {
   "root": "073-Ne no Kami-tree",
@@ -2222,7 +2222,7 @@
   "en_lines": 0,
   "dup_sentences": 364,
   "verdict": "ok",
-  "rare_ratio": 0.1251
+  "rare_ratio": 0.1258
  },
  {
   "root": "075-Fatal Twelve",
@@ -2247,7 +2247,7 @@
   "en_lines": 0,
   "dup_sentences": 364,
   "verdict": "ok",
-  "rare_ratio": 0.1251
+  "rare_ratio": 0.1258
  },
  {
   "root": "076-Pygmalion of Overlapping Shadows-tree",
@@ -2352,27 +2352,27 @@
  {
   "root": "078-Little Busters-tree",
   "file": "078-Little Busters-tree.json",
-  "tag": "生肉",
-  "engine": "reallive",
-  "records": 110026,
-  "chars": 1855823,
-  "han": 0.188,
-  "kana": 0.645,
+  "tag": "熟肉",
+  "engine": "reallive+dwing",
+  "records": 110023,
+  "chars": 1511142,
+  "han": 0.784,
+  "kana": 0.001,
   "half_kana": 0,
-  "latin": 0.001,
+  "latin": 0.007,
   "bad": 0,
   "chapters": 12,
-  "leak_chapters": 12,
-  "zh_chapters": 0,
-  "speech": 62400,
+  "leak_chapters": 0,
+  "zh_chapters": 12,
+  "speech": 62399,
   "named_ratio": 1.0,
   "slot_names": 0,
-  "script": "繁",
-  "jp_lines": 102661,
-  "en_lines": 7,
-  "dup_sentences": 4037,
+  "script": "简",
+  "jp_lines": 112,
+  "en_lines": 329,
+  "dup_sentences": 2036,
   "verdict": "ok",
-  "rare_ratio": 0.1863
+  "rare_ratio": 0.0065
  },
  {
   "root": "078-Little Busters",
@@ -2397,7 +2397,7 @@
   "en_lines": 7,
   "dup_sentences": 4037,
   "verdict": "ok",
-  "rare_ratio": 0.1863
+  "rare_ratio": 0.1787
  },
  {
   "root": "080-Kira Kira-tree",
@@ -2422,7 +2422,7 @@
   "en_lines": 1,
   "dup_sentences": 215,
   "verdict": "ok",
-  "rare_ratio": 0.1902
+  "rare_ratio": 0.1863
  },
  {
   "root": "080-Kira Kira",
@@ -2447,7 +2447,7 @@
   "en_lines": 1,
   "dup_sentences": 215,
   "verdict": "ok",
-  "rare_ratio": 0.1902
+  "rare_ratio": 0.1863
  },
  {
   "root": "083-Kanon",
@@ -2472,7 +2472,7 @@
   "en_lines": 29,
   "dup_sentences": 562,
   "verdict": "ok",
-  "rare_ratio": 0.0205
+  "rare_ratio": 0.0214
  },
  {
   "root": "086-Eden-tree",
@@ -2497,7 +2497,7 @@
   "en_lines": 0,
   "dup_sentences": 3,
   "verdict": "ok",
-  "rare_ratio": 0.0064
+  "rare_ratio": 0.0063
  },
  {
   "root": "086-Eden",
@@ -2522,7 +2522,7 @@
   "en_lines": 0,
   "dup_sentences": 3,
   "verdict": "ok",
-  "rare_ratio": 0.0064
+  "rare_ratio": 0.0063
  },
  {
   "root": "087-Angel Beats! First Beat-tree",
@@ -2547,7 +2547,7 @@
   "en_lines": 181,
   "dup_sentences": 1529,
   "verdict": "ok",
-  "rare_ratio": 0.0057
+  "rare_ratio": 0.0056
  },
  {
   "root": "087-Angel Beats! First Beat",
@@ -2572,7 +2572,7 @@
   "en_lines": 181,
   "dup_sentences": 1529,
   "verdict": "ok",
-  "rare_ratio": 0.0057
+  "rare_ratio": 0.0056
  },
  {
   "root": "088-Trinoline-tree",
@@ -2647,7 +2647,7 @@
   "en_lines": 0,
   "dup_sentences": 8275,
   "verdict": "ok",
-  "rare_ratio": 0.0052
+  "rare_ratio": 0.0051
  },
  {
   "root": "090-Nanairo Reincarnation",
@@ -2672,7 +2672,7 @@
   "en_lines": 0,
   "dup_sentences": 8275,
   "verdict": "ok",
-  "rare_ratio": 0.0052
+  "rare_ratio": 0.0051
  },
  {
   "root": "091-Summer Pockets-tree",
@@ -2747,7 +2747,7 @@
   "en_lines": 16,
   "dup_sentences": 115,
   "verdict": "ok",
-  "rare_ratio": 0.0076
+  "rare_ratio": 0.0078
  },
  {
   "root": "092-Swan Song",
@@ -2772,7 +2772,7 @@
   "en_lines": 16,
   "dup_sentences": 115,
   "verdict": "ok",
-  "rare_ratio": 0.0076
+  "rare_ratio": 0.0078
  },
  {
   "root": "093-Symphonic Rain-tree",
@@ -2797,7 +2797,7 @@
   "en_lines": 0,
   "dup_sentences": 480,
   "verdict": "ok",
-  "rare_ratio": 0.0031
+  "rare_ratio": 0.003
  },
  {
   "root": "093-Symphonic Rain",
@@ -2822,7 +2822,7 @@
   "en_lines": 0,
   "dup_sentences": 480,
   "verdict": "ok",
-  "rare_ratio": 0.0031
+  "rare_ratio": 0.003
  },
  {
   "root": "094-Atri My Dear Moments-tree",
@@ -2847,7 +2847,7 @@
   "en_lines": 0,
   "dup_sentences": 6,
   "verdict": "ok",
-  "rare_ratio": 0.0102
+  "rare_ratio": 0.0104
  },
  {
   "root": "094-Atri My Dear Moments",
@@ -2872,7 +2872,7 @@
   "en_lines": 0,
   "dup_sentences": 6,
   "verdict": "ok",
-  "rare_ratio": 0.0102
+  "rare_ratio": 0.0104
  },
  {
   "root": "095-Seven Days-tree",
@@ -2897,7 +2897,7 @@
   "en_lines": 7061,
   "dup_sentences": 750,
   "verdict": "ok",
-  "rare_ratio": 0.1698
+  "rare_ratio": 0.141
  },
  {
   "root": "095-Seven Days",
@@ -2922,7 +2922,7 @@
   "en_lines": 7061,
   "dup_sentences": 750,
   "verdict": "ok",
-  "rare_ratio": 0.1698
+  "rare_ratio": 0.141
  },
  {
   "root": "096-One To the Radiant Season-tree",
@@ -2947,7 +2947,7 @@
   "en_lines": 0,
   "dup_sentences": 1068,
   "verdict": "ok",
-  "rare_ratio": 0.0063
+  "rare_ratio": 0.0062
  },
  {
   "root": "096-One To the Radiant Season",
@@ -2972,7 +2972,32 @@
   "en_lines": 0,
   "dup_sentences": 1099,
   "verdict": "ok",
-  "rare_ratio": 0.152
+  "rare_ratio": 0.1523
+ },
+ {
+  "root": "097-Winter Polaris-tree",
+  "file": "097-Winter Polaris-tree.json",
+  "tag": "熟肉",
+  "engine": "majiro",
+  "records": 6984,
+  "chars": 150013,
+  "han": 0.847,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.003,
+  "bad": 0,
+  "chapters": 27,
+  "leak_chapters": 0,
+  "zh_chapters": 27,
+  "speech": 2834,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 8,
+  "dup_sentences": 8,
+  "verdict": "ok",
+  "rare_ratio": 0.0079
  },
  {
   "root": "098-Narcissu-tree",
@@ -3047,7 +3072,7 @@
   "en_lines": 52,
   "dup_sentences": 612,
   "verdict": "ok",
-  "rare_ratio": 0.0063
+  "rare_ratio": 0.0062
  },
  {
   "root": "099-Majo Koi Nikki",
@@ -3072,7 +3097,7 @@
   "en_lines": 52,
   "dup_sentences": 612,
   "verdict": "ok",
-  "rare_ratio": 0.0063
+  "rare_ratio": 0.0062
  },
  {
   "root": "101-Maggot Baits-tree",
@@ -3097,7 +3122,7 @@
   "en_lines": 0,
   "dup_sentences": 14,
   "verdict": "ok",
-  "rare_ratio": 0.1788
+  "rare_ratio": 0.1782
  },
  {
   "root": "101-Maggot Baits",
@@ -3122,7 +3147,7 @@
   "en_lines": 0,
   "dup_sentences": 14,
   "verdict": "ok",
-  "rare_ratio": 0.1788
+  "rare_ratio": 0.1782
  },
  {
   "root": "103-Newton And the Apple Tree-tree",
@@ -3247,7 +3272,7 @@
   "en_lines": 2,
   "dup_sentences": 49,
   "verdict": "ok",
-  "rare_ratio": 0.0249
+  "rare_ratio": 0.0261
  },
  {
   "root": "106-Yume Miru Kusuri",
@@ -3272,7 +3297,7 @@
   "en_lines": 2,
   "dup_sentences": 49,
   "verdict": "ok",
-  "rare_ratio": 0.0249
+  "rare_ratio": 0.0261
  },
  {
   "root": "45001-WEE1-tree",
@@ -3297,7 +3322,7 @@
   "en_lines": 0,
   "dup_sentences": 1,
   "verdict": "ok",
-  "rare_ratio": 0.0256
+  "rare_ratio": 0.0266
  },
  {
   "root": "45001-WEE1",
@@ -3322,7 +3347,7 @@
   "en_lines": 0,
   "dup_sentences": 25,
   "verdict": "ok",
-  "rare_ratio": 0.0248
+  "rare_ratio": 0.0258
  },
  {
   "root": "45002-WORLD END ECONOMiCA EP.02-tree",
@@ -3347,7 +3372,7 @@
   "en_lines": 0,
   "dup_sentences": 2,
   "verdict": "ok",
-  "rare_ratio": 0.0265
+  "rare_ratio": 0.0275
  },
  {
   "root": "45002-WORLD END ECONOMiCA EP.02",
@@ -3372,7 +3397,7 @@
   "en_lines": 0,
   "dup_sentences": 12,
   "verdict": "ok",
-  "rare_ratio": 0.0256
+  "rare_ratio": 0.0268
  },
  {
   "root": "45003-WORLD END ECONOMiCA EP.03-tree",
@@ -3397,7 +3422,7 @@
   "en_lines": 0,
   "dup_sentences": 2,
   "verdict": "ok",
-  "rare_ratio": 0.0273
+  "rare_ratio": 0.0284
  },
  {
   "root": "45003-WORLD END ECONOMiCA EP.03",
@@ -3422,7 +3447,7 @@
   "en_lines": 0,
   "dup_sentences": 6,
   "verdict": "ok",
-  "rare_ratio": 0.0267
+  "rare_ratio": 0.0278
  },
  {
   "root": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya-tree",
@@ -3447,7 +3472,7 @@
   "en_lines": 4,
   "dup_sentences": 91,
   "verdict": "ok",
-  "rare_ratio": 0.1555
+  "rare_ratio": 0.148
  },
  {
   "root": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya",
@@ -3472,7 +3497,7 @@
   "en_lines": 4,
   "dup_sentences": 91,
   "verdict": "ok",
-  "rare_ratio": 0.1555
+  "rare_ratio": 0.148
  },
  {
   "root": "98001-narcissu-tree",
@@ -3497,7 +3522,7 @@
   "en_lines": 2,
   "dup_sentences": 1777,
   "verdict": "ok",
-  "rare_ratio": 0.007
+  "rare_ratio": 0.0069
  },
  {
   "root": "98001-narcissu",
@@ -3522,6 +3547,6 @@
   "en_lines": 2,
   "dup_sentences": 1777,
   "verdict": "ok",
-  "rare_ratio": 0.007
+  "rare_ratio": 0.0069
  }
 ]
