@@ -80,6 +80,8 @@ def _copy_optional_meta(src: dict, dst: dict) -> dict:
             val = val.strip()
         if val:
             dst[str_key] = val
+    if src.get("soft") is True:
+        dst["soft"] = True
     alt = src.get("alt")
     if isinstance(alt, list) and alt:
         cleaned_alt = [str(x).strip() for x in alt if str(x).strip()]

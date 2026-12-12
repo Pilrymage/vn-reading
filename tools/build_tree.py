@@ -53,10 +53,29 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--epub",
         type=Path,
-        default=DEFAULT_EPUB_PATH,
-        help=f"Output EPUB path (default: {DEFAULT_EPUB_PATH})",
+        default=None,
+        help=f"Output EPUB path (default: {DEFAULT_EPUB_PATH} for tree, out/Tsukihime-walkthrough.epub for walkthrough)",
+    )
+    parser.add_argument(
+        "--mode",
+        choices=("tree", "walkthrough"),
+        default="tree",
+        help="Compilation mode: tree (default) or walkthrough",
     )
     args = parser.parse_args(argv)
+
+    if args.epub is None:
+        args.epub = (
+            ROOT_DIR / "out" / "Tsukihime-walkthrough.epub"
+            if args.mode == "walkthrough"
+            else DEFAULT_EPUB_PATH
+        )
+    output_root = "Tsukihime-walkthrough" if args.mode == "walkthrough" else OUTPUT_ROOT
+    book_title = (
+        "月姬（攻略路线合订本）"
+        if args.mode == "walkthrough"
+        else (None)
+    )
 
     if not args.no_import:
         db_stats = import_tsukihime_graph.import_to_db(args.script, args.db)
@@ -68,19 +87,20 @@ def main(argv: list[str] | None = None) -> int:
 
     db = StoryGraphDB(args.db)
     book = db.load_book(import_tsukihime_graph.BOOK_ID)
-    records, report = graph_compile.compile_book(book)
+    records, report = graph_compile.compile_book(book, mode=args.mode)
 
     print("[compile]", json.dumps(report, ensure_ascii=False))
 
+    resolved_title = book_title or book.get("title") or "月姬（树状合订本）"
     json_path = emit.write_book(
-        root=OUTPUT_ROOT,
+        root=output_root,
         records=records,
         file=f"story_graph:{book['book_id']}",
         codec="utf-8",
         tag="熟肉",
-        title=book.get("title") or "月姬（树状合订本）",
+        title=resolved_title,
         engine=book.get("engine") or "nscripter",
-        note="Compiled from StoryGraphDB via graph_compile.py",
+        note=f"Compiled from StoryGraphDB via graph_compile.py (mode={args.mode})",
         cover=report.get("cover") or None,
     )
     print(f"[json] wrote {json_path}")
@@ -90,7 +110,7 @@ def main(argv: list[str] | None = None) -> int:
     make_epub.build(
         body + status,
         args.epub,
-        title=book.get("title") or "月姬（树状合订本）",
+        title=resolved_title,
         cover=report.get("cover") or None,
     )
     print(f"[epub] wrote {args.epub} ({args.epub.stat().st_size} bytes)")

@@ -65,6 +65,7 @@ CG_KIND_NAMES: dict[str, str] = {
     "h": "特别剧情",
 }
 _CG_MARKER_RE = re.compile(r"^<<TSUKIHIME_CG:([A-Za-z0-9_.-]+)>>$")
+_BG_MARKER_RE = re.compile(r"^<<TSUKIHIME_BG:([A-Za-z0-9_.-]+)>>$")
 
 # Authoritative endings in 0.txt
 TRUE_ENDS: dict[str, str] = {
@@ -360,24 +361,59 @@ def _inject_cg_markers(s_body: str, assets_by_id: dict[str, dict[str, Any]]) -> 
     return "\n".join(out_lines)
 
 
+def _inject_bg_markers(s_body: str) -> str:
+    """Replace location/time `bg "image\\bg\\bg_*.jpg"` commands with markers.
+
+    Dramatic flash/effect backgrounds (`ima_*`, `image\\word\\...`) are left
+    untouched so they are ignored and do not overwrite `prev_bg`.
+    """
+    out_lines: list[str] = []
+    for line in s_body.splitlines():
+        m = re.match(r'^\s*bg\s+"([^"]+)"', line, re.I)
+        if m:
+            norm = m.group(1).replace("/", "\\").lstrip("\\").lower()
+            fname = norm.rsplit("\\", 1)[-1]
+            if norm.startswith("image\\bg\\") and fname.startswith("bg_"):
+                out_lines.append(f"<<TSUKIHIME_BG:{fname}>>")
+                continue
+        out_lines.append(line)
+    return "\n".join(out_lines)
+
+
 def _clean_scene_records(
     s_body: str,
     assets_by_id: dict[str, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
-    """Parse scene text using engine_nscripter rules and convert CG markers in-place."""
-    preprocessed = _inject_cg_markers(s_body, assets_by_id or {})
+    """Parse scene text using engine_nscripter rules, converting CG & scene-sep markers."""
+    preprocessed = _inject_bg_markers(_inject_cg_markers(s_body, assets_by_id or {}))
     raw_recs = NS.parse_script(preprocessed)
     out: list[dict[str, Any]] = []
+    prev_bg: str | None = None
+    prose_since_sep = 0
+    pending_sep = False
     for r in raw_recs:
         txt = (r.get("text") or "").strip()
         if not txt:
             continue
         if "\ufffd" in txt:
             continue
+        m_bg = _BG_MARKER_RE.match(txt)
+        if m_bg:
+            bg_name = m_bg.group(1)
+            if prev_bg is not None:
+                if bg_name != prev_bg and prose_since_sep >= 2:
+                    pending_sep = True
+            elif prose_since_sep >= 3:
+                pending_sep = True
+            prev_bg = bg_name
+            continue
         m_cg = _CG_MARKER_RE.match(txt)
         if m_cg and assets_by_id:
             asset = assets_by_id.get(m_cg.group(1))
             if asset is not None:
+                # Avoid emitting scene_sep immediately adjacent to an Event CG
+                pending_sep = False
+                prose_since_sep = 0
                 out.append({
                     "kind": "image",
                     "asset_id": asset["asset_id"],
@@ -389,11 +425,23 @@ def _clean_scene_records(
         kind = r.get("kind") or "text"
         if kind == "pagebreak":
             continue
+        if pending_sep:
+            if out and out[-1].get("kind") != "image" and not (
+                out[-1].get("kind") == "section" and out[-1].get("role") == "scene_sep"
+            ):
+                out.append({
+                    "kind": "section",
+                    "role": "scene_sep",
+                    "text": "— ✦ —",
+                })
+            pending_sep = False
+            prose_since_sep = 0
         out.append({
             "kind": kind,
             "speaker": (r.get("speaker") or "").strip(),
             "text": txt,
         })
+        prose_since_sep += 1
     return out
 
 
@@ -900,6 +948,64 @@ def build_tsukihime_graph(
                     "f106": ["part2_ciel"],
                 },
             }
+        ],
+        "walkthrough_routes": [
+            {
+                "id": "route_arcueid",
+                "part_title": "第一部　爱尔奎特线",
+                "divider_title": "■ 爱尔奎特线",
+                "entry": "f135",
+                "target_ends": ["f52a"],
+                "clear_effects": {
+                    "已通关爱尔奎特线": "+1",
+                    "已通关爱尔奎特 True End": "+1",
+                    "已通关路线数": "+1",
+                },
+            },
+            {
+                "id": "route_ciel",
+                "part_title": "第二部　希耶尔线",
+                "divider_title": "■ 希耶尔线",
+                "entry": "f244",
+                "target_ends": ["f310"],
+                "clear_effects": {
+                    "已通关希尔线": "+1",
+                    "已通关路线数": "+1",
+                },
+            },
+            {
+                "id": "route_akiha",
+                "part_title": "第三部　秋叶线",
+                "divider_title": "■ 秋叶线",
+                "entry": "f322",
+                "target_ends": ["f385"],
+                "clear_effects": {
+                    "已通关秋叶线": "+1",
+                    "已通关路线数": "+1",
+                },
+            },
+            {
+                "id": "route_hisui",
+                "part_title": "第四部　翡翠线",
+                "divider_title": "■ 翡翠线",
+                "entry": "f323",
+                "target_ends": ["f412"],
+                "clear_effects": {
+                    "已通关翡翠线": "+1",
+                    "已通关路线数": "+1",
+                },
+            },
+            {
+                "id": "route_kohaku",
+                "part_title": "第五部　琥珀线",
+                "divider_title": "■ 琥珀线",
+                "entry": "f324",
+                "target_ends": ["f429"],
+                "clear_effects": {
+                    "已通关琥珀线": "+1",
+                    "已通关路线数": "+1",
+                },
+            },
         ],
     }
 

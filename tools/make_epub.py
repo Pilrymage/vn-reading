@@ -20,6 +20,24 @@ from pathlib import Path
 
 CHUNK_LINES = 400
 MAX_CHAPTER_IMAGES = 20
+
+SOFT_TARGET_CHARS = 11000
+SOFT_TARGET_LINES = 650
+SOFT_TARGET_IMAGES = 18
+
+RETRO_SPLIT_CHARS = 14000
+RETRO_SPLIT_LINES = 850
+RETRO_SPLIT_IMAGES = 22
+RETRO_MIN_PREFIX_CHARS = 4000
+RETRO_MIN_PREFIX_LINES = 200
+
+INTERNAL_SPLIT_CHARS = 16000
+INTERNAL_SPLIT_LINES = 950
+
+HARD_CAP_CHARS = 24000
+HARD_CAP_LINES = 1300
+HARD_CAP_IMAGES = 28
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 MIME_BY_EXT = {
@@ -77,39 +95,238 @@ def safe_id(raw: str) -> str:
     return s
 
 
+def _rec_chars(rec: dict) -> int:
+    if rec.get("kind") == "image":
+        return len((rec.get("caption") or rec.get("text") or "").strip())
+    return len((rec.get("text") or "").strip())
+
+
+def _find_internal_transition_split(
+    cur: list[dict],
+    min_chars: int = 5000,
+    min_lines: int = 250,
+) -> int | None:
+    """Find the best recent internal transition split index (after choice, image, or section)."""
+    n = len(cur)
+    if n < 2:
+        return None
+    char_prefix = [0] * (n + 1)
+    for i, r in enumerate(cur):
+        char_prefix[i + 1] = char_prefix[i] + _rec_chars(r)
+    total_chars = char_prefix[n]
+
+    best: tuple[int, int] | None = None  # (priority, idx)
+    for idx in range(n - 1, 0, -1):
+        p_chars = char_prefix[idx]
+        s_chars = total_chars - p_chars
+        if not (p_chars >= min_chars or idx >= min_lines):
+            continue
+        if s_chars < 600 and (n - idx) < 12:
+            continue
+        prev_r = cur[idx - 1]
+        next_r = cur[idx]
+        prev_k = prev_r.get("kind")
+        next_k = next_r.get("kind")
+        score = 0
+        if next_k == "section" and next_r.get("role") == "scene_sep":
+            score = 4
+        elif (
+            next_k == "section"
+            and next_r.get("role") not in ("branch_end", "badend_end", "fork_note", "diff_sep")
+        ) or (
+            prev_k == "section"
+            and prev_r.get("role") in ("branch_end", "badend_end", "fork_note")
+        ):
+            score = 3
+        elif next_k == "image" or (prev_k == "image" and next_k != "image"):
+            score = 2
+        elif prev_k == "choice" and next_k != "choice":
+            score = 1
+        if score > 0:
+            cand = (score, idx)
+            if best is None or cand > best:
+                best = cand
+    return best[1] if best is not None else None
+
+
+def _find_nonspeech_split(
+    cur: list[dict],
+    min_chars: int = 6000,
+    min_lines: int = 300,
+) -> int | None:
+    """Find the nearest non-speech narration/text boundary for the L4 safety cap."""
+    n = len(cur)
+    if n < 2:
+        return None
+    char_prefix = [0] * (n + 1)
+    for i, r in enumerate(cur):
+        char_prefix[i + 1] = char_prefix[i] + _rec_chars(r)
+    for idx in range(n - 1, 0, -1):
+        if not (char_prefix[idx] >= min_chars or idx >= min_lines):
+            continue
+        if (n - idx) < 10:
+            continue
+        prev_r = cur[idx - 1]
+        next_r = cur[idx]
+        if (
+            next_r.get("kind") in ("narration", "text")
+            and not next_r.get("speaker")
+            and (
+                prev_r.get("kind") != "section"
+                or prev_r.get("role") in ("branch_end", "badend_end", "fork_note", "scene_sep")
+            )
+        ):
+            return idx
+    return None
+
+
+def _to_cn_num(num: int) -> str:
+    digits = "零一二三四五六七八九"
+    if num <= 0:
+        return str(num)
+    if num < 10:
+        return digits[num]
+    if num == 10:
+        return "十"
+    if num < 20:
+        return "十" + digits[num % 10]
+    if num < 100:
+        tens, ones = divmod(num, 10)
+        return digits[tens] + "十" + (digits[ones] if ones else "")
+    return str(num)
+
+
+def _format_sub_title(base: str, idx: int, total: int) -> str:
+    if total <= 1:
+        return base
+    if total == 2:
+        suf = ("上", "下")[idx]
+    elif total == 3:
+        suf = ("上", "中", "下")[idx]
+    else:
+        suf = _to_cn_num(idx + 1)
+    if base.endswith("）") and "（" in base:
+        return f"{base[:-1]} · {suf}）"
+    return f"{base}（{suf}）"
+
+
 def group(
     records: list[dict],
-    chunk: int = CHUNK_LINES,
-    max_images: int = MAX_CHAPTER_IMAGES,
+    chunk: int = HARD_CAP_LINES,
+    max_images: int = HARD_CAP_IMAGES,
 ) -> list[dict]:
-    """Collect readable records into fixed-size chapters, honouring `part`.
+    """Collect readable records into cohesive event- & scene-aligned chapters.
 
-    Backends emit `kind` values of text/pagebreak/speech/narration/choice/status/image;
-    only the ones carrying text or images are kept, and a pagebreak closes the current
-    chapter. A `part` record starts a new section of the book (共通线, a route),
-    so chapter numbering restarts under it and the navigation shows the tree.
+    4-tier splitting hierarchy:
+      L1: Hard `pagebreak` (soft != True) / `part` / `section` with `chapter_title`
+      L2: Soft `pagebreak` (`soft=True`) at scene boundaries (>=11k chars / 650 lines / 18 imgs),
+          or retroactive split at the most recent soft boundary when hitting >=14k chars / 850 lines / 22 imgs
+      L3: Internal transition split (section / image / choice) when >=16k chars / 950 lines with no L2 boundary
+      L4: Hard safety cap at `chunk` (1300 lines) / 24k chars / `max_images` (28 images)
     """
-    chapters, cur, n, img_count = [], [], 0, 0
+    chapters: list[dict] = []
+    cur: list[dict] = []
+    n = 0
+    cur_chars = 0
+    img_count = 0
     part = ""
     next_title = ""
+    current_base_title = ""
     next_anchors: list[str] = []
+    last_soft_idx: int | None = None
+    last_soft_chars = 0
+    last_soft_n = 0
 
-    def close(title: str = "") -> None:
-        nonlocal cur, n, img_count, next_title, next_anchors
+    def close(title: str = "", *, keep_base: bool = False) -> None:
+        nonlocal cur, n, cur_chars, img_count, next_title, current_base_title
+        nonlocal next_anchors, last_soft_idx, last_soft_chars, last_soft_n
         if cur:
-            ch: dict = {"title": title or next_title, "lines": cur, "part": part}
+            resolved_title = title or next_title
+            ch: dict = {
+                "title": resolved_title,
+                "lines": cur,
+                "part": part,
+                "_base_title": current_base_title,
+            }
             if next_anchors:
                 ch["anchors"] = list(next_anchors)
             chapters.append(ch)
-            cur, n, img_count = [], 0, 0
+            cur, n, cur_chars, img_count = [], 0, 0, 0
             next_title = ""
             next_anchors = []
+            last_soft_idx = None
+            last_soft_chars = 0
+            last_soft_n = 0
+            if not keep_base:
+                current_base_title = ""
+
+    def split_at(split_idx: int) -> None:
+        nonlocal cur, n, cur_chars, img_count, next_title, next_anchors
+        nonlocal last_soft_idx, last_soft_chars, last_soft_n
+        prefix = cur[:split_idx]
+        suffix = cur[split_idx:]
+        if prefix:
+            ch: dict = {
+                "title": next_title,
+                "lines": prefix,
+                "part": part,
+                "_base_title": current_base_title,
+            }
+            if next_anchors:
+                ch["anchors"] = list(next_anchors)
+            chapters.append(ch)
+        cur = suffix
+        n = len(cur)
+        cur_chars = sum(_rec_chars(r) for r in cur)
+        img_count = sum(1 for r in cur if r.get("kind") == "image")
+        next_title = ""
+        next_anchors = []
+        if last_soft_idx is not None and last_soft_idx > split_idx:
+            new_soft_idx = last_soft_idx - split_idx
+            last_soft_idx = new_soft_idx
+            last_soft_chars = sum(_rec_chars(r) for r in cur[:new_soft_idx])
+            last_soft_n = new_soft_idx
+        else:
+            last_soft_idx = None
+            last_soft_chars = 0
+            last_soft_n = 0
+
+    def maybe_split_after_append() -> None:
+        # L2 retroactive split at last_soft_idx
+        if (
+            cur_chars >= RETRO_SPLIT_CHARS
+            or n >= RETRO_SPLIT_LINES
+            or img_count >= RETRO_SPLIT_IMAGES
+        ):
+            if (
+                last_soft_idx is not None
+                and 0 < last_soft_idx < n
+                and (last_soft_chars >= RETRO_MIN_PREFIX_CHARS or last_soft_n >= RETRO_MIN_PREFIX_LINES)
+            ):
+                split_at(last_soft_idx)
+                return
+
+        # L3 internal transition split for monolithic scenes
+        if cur_chars >= INTERNAL_SPLIT_CHARS or n >= INTERNAL_SPLIT_LINES:
+            trans_idx = _find_internal_transition_split(cur)
+            if trans_idx is not None and 0 < trans_idx < n:
+                split_at(trans_idx)
+                return
+
+        # L4 hard safety cap
+        if cur_chars >= HARD_CAP_CHARS or n >= chunk or img_count >= max_images:
+            ns_idx = _find_nonspeech_split(cur)
+            if ns_idx is not None and 0 < ns_idx < n:
+                split_at(ns_idx)
+            else:
+                close(keep_base=True)
 
     for rec in records:
         kind = rec.get("kind")
         if kind == "part" and rec.get("text"):
             close()
             next_title = ""
+            current_base_title = ""
             next_anchors = []
             part = rec["text"]
             ch_part: dict = {"title": part, "lines": [], "part": part, "parthead": True}
@@ -119,48 +336,128 @@ def group(
                 ch_part["links"] = rec["links"]
             chapters.append(ch_part)
             continue
+
         if kind == "section" and rec.get("chapter_title") and rec.get("text"):
             close()
             next_title = rec["chapter_title"]
+            current_base_title = next_title
             if rec.get("anchor"):
                 next_anchors.append(rec["anchor"])
             cur.append(rec)
             n += 1
-            if n >= chunk:
-                close()
+            cur_chars += _rec_chars(rec)
+            maybe_split_after_append()
             continue
+
         if kind == "image" and rec.get("src"):
             cur.append(rec)
             n += 1
+            cur_chars += _rec_chars(rec)
             img_count += 1
-            if n >= chunk or img_count >= max_images:
-                close()
+            maybe_split_after_append()
             continue
+
         if kind in ("text", "speech", "narration", "choice", "section") and rec.get("text"):
             cur.append(rec)
             n += 1
-            if n >= chunk:
+            cur_chars += _rec_chars(rec)
+            maybe_split_after_append()
+            continue
+
+        if kind == "pagebreak":
+            if rec.get("soft"):
+                if cur and (
+                    cur_chars >= SOFT_TARGET_CHARS
+                    or n >= SOFT_TARGET_LINES
+                    or img_count >= SOFT_TARGET_IMAGES
+                ):
+                    close(keep_base=True)
+                    if rec.get("anchor"):
+                        next_anchors.append(rec["anchor"])
+                elif cur:
+                    last_soft_idx = len(cur)
+                    last_soft_chars = cur_chars
+                    last_soft_n = n
+            else:
                 close()
-        elif kind == "pagebreak":
-            close()
-            if rec.get("chapter_title"):
-                next_title = rec["chapter_title"]
-            if rec.get("anchor"):
-                next_anchors.append(rec["anchor"])
+                if rec.get("chapter_title"):
+                    next_title = rec["chapter_title"]
+                    current_base_title = next_title
+                else:
+                    current_base_title = ""
+                if rec.get("anchor"):
+                    next_anchors.append(rec["anchor"])
+
     close()
     # an appendix keeps simulation feedback out of the narrative
     status = [r for r in records if r.get("kind") == "status" and r.get("text")]
     if status:
         chapters.append({"title": "附录：战况与状态提示", "lines": status, "appendix": True, "part": ""})
 
+    # Post-process semantic sub-chapter titles for grouped L1 events & appendices
+    idx = 0
+    while idx < len(chapters):
+        ch = chapters[idx]
+        if ch.get("parthead") or ch.get("appendix"):
+            idx += 1
+            continue
+        base = ch.get("_base_title") or ""
+        p = ch.get("part") or ""
+        if base:
+            end = idx + 1
+            while (
+                end < len(chapters)
+                and not chapters[end].get("parthead")
+                and not chapters[end].get("appendix")
+                and (chapters[end].get("part") or "") == p
+                and (chapters[end].get("_base_title") or "") == base
+            ):
+                end += 1
+            group_len = end - idx
+            for k in range(group_len):
+                chapters[idx + k]["title"] = _format_sub_title(base, k, group_len)
+            idx = end
+        else:
+            idx += 1
+
     seq: dict[str, int] = {}
     for ch in chapters:
+        ch.pop("_base_title", None)
         if ch.get("parthead") or ch.get("appendix"):
             continue
         p = ch.get("part") or ""
         seq[p] = seq.get(p, 0) + 1
         if not ch.get("title"):
-            ch["title"] = f"第 {seq[p]} 节"
+            if p == "附录：未读选项拾遗":
+                ch["title"] = f"未读拾遗（第 {seq[p]} 节）"
+            elif p == "附录：Bad End 与死胡同分支":
+                ch["title"] = f"Bad End 录（第 {seq[p]} 节）"
+            else:
+                ch["title"] = f"第 {seq[p]} 节"
+
+    def _is_scene_sep(rec: dict) -> bool:
+        return rec.get("kind") == "section" and rec.get("role") == "scene_sep"
+
+    for ch in chapters:
+        lines = ch.get("lines")
+        if not lines:
+            continue
+        while lines and _is_scene_sep(lines[0]):
+            popped = lines.pop(0)
+            if popped.get("anchor"):
+                ch.setdefault("anchors", []).append(popped["anchor"])
+        while lines and _is_scene_sep(lines[-1]):
+            popped = lines.pop()
+            if popped.get("anchor"):
+                ch.setdefault("anchors", []).append(popped["anchor"])
+        deduped: list[dict] = []
+        for r in lines:
+            if _is_scene_sep(r) and deduped and _is_scene_sep(deduped[-1]):
+                if r.get("anchor") and not deduped[-1].get("anchor"):
+                    deduped[-1]["anchor"] = r["anchor"]
+                continue
+            deduped.append(r)
+        ch["lines"] = deduped
     return chapters
 
 
@@ -195,6 +492,7 @@ div.variant p:not(.variant-tag) { text-indent: 0; margin-bottom: .25em; }
 p.jump { text-indent: 0; margin: .4em 0 .7em 1.2em; font-size: .92em; font-weight: bold; }
 p.jump a { color: #1f5a8a; text-decoration: none; border-bottom: 1px dotted #1f5a8a; }
 p.diff-sep { text-align: center; text-indent: 0; color: #888; margin: 0.6em 0; letter-spacing: 0.4em; }
+p.scene-sep { text-align: center; text-indent: 0; color: #7a7a7a; margin: 1.2em 0; letter-spacing: 0.15em; break-after: avoid; page-break-after: avoid; }
 span.jump-missing { color: #888; }
 figure.cg { margin: 1em 0; text-align: center; page-break-inside: avoid; }
 figure.cg img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
@@ -333,6 +631,8 @@ def chapter_body(
                 main_el = f'<p class="jump"{elem_id}><strong>{text}</strong></p>'
             elif role == "diff_sep":
                 main_el = f'<p class="diff-sep"{elem_id}>{text or "· · ·"}</p>'
+            elif role == "scene_sep":
+                main_el = f'<p class="scene-sep"{elem_id}>{text or "— ✦ —"}</p>'
             elif role == "branch_start":
                 main_el = f'<p class="branch-marker branch-start"{elem_id}><strong>{text}</strong></p>'
             elif role == "branch_item":
