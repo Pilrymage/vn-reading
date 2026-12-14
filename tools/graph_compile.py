@@ -85,6 +85,9 @@ def _format_edges_summary(edges: list[dict[str, Any]], default: str) -> str:
 _EVENT_DAY_RE = re.compile(
     r"^(序章|终章|第\s*([0-9]+|[一二三四五六七八九十百]+)\s*([日章话幕天]))(?=$|[·・:\s：])"
 )
+_EVENT_NIGHT_RE = re.compile(
+    r"^第\s*([0-9]+|[一二三四五六七八九十百]+)\s*夜(?=$|[·・:\s：])"
+)
 
 
 def _extract_event_heading(node: dict[str, Any]) -> tuple[str, str] | None:
@@ -97,6 +100,13 @@ def _extract_event_heading(node: dict[str, Any]) -> tuple[str, str] | None:
         return None
     if ntype in ("end_true", "end_good"):
         return (f"end:{raw_title}", raw_title)
+    m_night = _EVENT_NIGHT_RE.match(raw_title)
+    if m_night:
+        return (f"夜:{m_night.group(1)}", raw_title)
+    if raw_title == "宵梦月":
+        return ("yoiyumetsuki", raw_title)
+    if raw_title.startswith(("夏之名残", "知得留老师教室", "琥珀的问答")):
+        return (f"extra:{raw_title}", raw_title)
     m = _EVENT_DAY_RE.match(raw_title)
     if not m:
         return None
@@ -117,13 +127,16 @@ def _compute_reachability(
     nodes: dict[str, dict[str, Any]],
     out_edges: dict[str, list[dict[str, Any]]],
     in_edges: dict[str, list[dict[str, Any]]],
+    *,
+    extra_entries: list[str] | tuple[str, ...] | None = None,
 ) -> tuple[set[str], set[str], set[str]]:
     """Return (reachable, surviving_nodes, dead_end_nodes)."""
-    if not entry_node or entry_node not in nodes:
+    seeds = [s for s in ([entry_node] + list(extra_entries or ())) if s and s in nodes]
+    if not seeds:
         return set(), set(), set()
 
     reachable: set[str] = set()
-    q = deque([entry_node])
+    q = deque(seeds)
     while q:
         u = q.popleft()
         if u in reachable or u not in nodes:
@@ -271,14 +284,88 @@ def _collect_bubble_interior(
     return {x for x in rset if x not in stops and x not in already_emitted}
 
 
-def _eval_condition_clause(clause: str, state: dict[str, int]) -> bool:
+_FALLBACK_COND_RE = re.compile(r"^(?:否则(?:（[^）]*）)?)?$")
+_OP_NORMALIZE = {
+    "=": "==",
+    "≠": "!=",
+    "≥": ">=",
+    "≤": "<=",
+}
+
+
+def _is_fallback_condition(cond: str) -> bool:
+    return bool(_FALLBACK_COND_RE.match((cond or "").strip()))
+
+
+def _extract_condition_vars(cond_str: str) -> list[dict[str, Any]]:
+    """Extract referenced variable names, operators, and thresholds from `cond_str`."""
+    c = (cond_str or "").strip()
+    if _is_fallback_condition(c):
+        return []
+    if c.startswith("若"):
+        c = c[1:].strip()
+    clauses: list[dict[str, Any]] = []
+    for raw_cl in re.split(r"\s+且\s+|\s*&&\s*", c):
+        cl = re.sub(r"（[^）]*）$", "", raw_cl.strip()).strip()
+        if not cl:
+            continue
+        m_not = re.match(r"^未达成「(.+)」$", cl)
+        if m_not:
+            clauses.append({
+                "var": m_not.group(1).strip(),
+                "op": "==",
+                "threshold": 0,
+                "rhs_var": None,
+            })
+            continue
+        m_cmp = re.match(
+            r"^(.+?)\s*(=|≠|≥|≤|>|<|==|!=|>=|<=)\s*(-?\d+|.+)$",
+            cl,
+        )
+        if m_cmp:
+            lhs = m_cmp.group(1).strip()
+            op = _OP_NORMALIZE.get(m_cmp.group(2), m_cmp.group(2))
+            rhs = m_cmp.group(3).strip()
+            if re.match(r"^-?\d+$", rhs):
+                clauses.append({
+                    "var": lhs,
+                    "op": op,
+                    "threshold": int(rhs),
+                    "rhs_var": None,
+                })
+            else:
+                clauses.append({
+                    "var": lhs,
+                    "op": op,
+                    "threshold": None,
+                    "rhs_var": rhs,
+                })
+            continue
+        clauses.append({
+            "var": cl,
+            "op": "!=",
+            "threshold": 0,
+            "rhs_var": None,
+        })
+    return clauses
+
+
+def _eval_condition_clause(
+    clause: str,
+    state: dict[str, int],
+    *,
+    unwritable_vars: set[str] | None = None,
+) -> bool:
     """Evaluate one atomic condition clause against integer variable `state`."""
     c = re.sub(r"（[^）]*）$", "", clause.strip()).strip()
     if not c:
         return True
     m_not = re.match(r"^未达成「(.+)」$", c)
     if m_not:
-        return state.get(m_not.group(1).strip(), 0) == 0
+        v = m_not.group(1).strip()
+        if unwritable_vars and v in unwritable_vars:
+            return True
+        return state.get(v, 0) == 0
     m_cmp = re.match(
         r"^(.+?)\s*(=|≠|≥|≤|>|<|==|!=|>=|<=)\s*(-?\d+|.+)$",
         c,
@@ -287,8 +374,11 @@ def _eval_condition_clause(clause: str, state: dict[str, int]) -> bool:
         lhs = m_cmp.group(1).strip()
         op = m_cmp.group(2)
         rhs = m_cmp.group(3).strip()
+        is_rhs_int = bool(re.match(r"^-?\d+$", rhs))
+        if unwritable_vars and (lhs in unwritable_vars or (not is_rhs_int and rhs in unwritable_vars)):
+            return True
         lv = state.get(lhs, 0)
-        rv = int(rhs) if re.match(r"^-?\d+$", rhs) else state.get(rhs, 0)
+        rv = int(rhs) if is_rhs_int else state.get(rhs, 0)
         if op in ("=", "=="):
             return lv == rv
         if op in ("≠", "!="):
@@ -301,27 +391,41 @@ def _eval_condition_clause(clause: str, state: dict[str, int]) -> bool:
             return lv > rv
         if op == "<":
             return lv < rv
+    if unwritable_vars and c in unwritable_vars:
+        return True
     return state.get(c, 0) != 0
 
 
-def _eval_condition(cond: str, state: dict[str, int]) -> bool:
+def _eval_condition(
+    cond: str,
+    state: dict[str, int],
+    *,
+    unwritable_vars: set[str] | None = None,
+) -> bool:
     """Evaluate a readable condition expression (e.g. `若A ≥ 1 且 B = 0`)."""
     c = (cond or "").strip()
-    if not c or c == "否则":
+    if _is_fallback_condition(c):
         return True
     if c.startswith("若"):
         c = c[1:].strip()
     clauses = [p.strip() for p in re.split(r"\s+且\s+|\s*&&\s*", c) if p.strip()]
-    return all(_eval_condition_clause(cl, state) for cl in clauses)
+    return all(_eval_condition_clause(cl, state, unwritable_vars=unwritable_vars) for cl in clauses)
 
 
-def _apply_effects(effects: Any, state: dict[str, int]) -> dict[str, int]:
+def _apply_effects(
+    effects: Any,
+    state: dict[str, int],
+    *,
+    skip_vars: set[str] | None = None,
+) -> dict[str, int]:
     """Return updated variable state after applying edge `effects`."""
     if not isinstance(effects, dict) or not effects:
         return state
     ns = dict(state)
     for k, v in effects.items():
         if str(k).startswith("%clear_"):
+            continue
+        if skip_vars and k in skip_vars:
             continue
         vs = str(v).strip()
         try:
@@ -338,6 +442,158 @@ def _apply_effects(effects: Any, state: dict[str, int]) -> dict[str, int]:
     return ns
 
 
+def _analyze_def_use(
+    nodes: dict[str, dict[str, Any]],
+    out_edges: dict[str, list[dict[str, Any]]],
+    entry_node: str,
+) -> tuple[set[str], dict[str, list[tuple[str, str, str]]], dict[str, list[tuple[str, str, dict[str, Any]]]]]:
+    """Run single-pass Def-Use analysis from `entry_node` (excluding back-edges).
+
+    Returns `(v_persist, defs, uses)` where `v_persist` contains all variables
+    whose write happens outside a single-pass forward path to a downstream read,
+    or whose required threshold exceeds the maximum gain along any single DAG path.
+    """
+    if not entry_node or entry_node not in nodes:
+        return set(), {}, {}
+
+    # 1. Identify back-edges via DFS from entry_node
+    dfs_state: dict[str, int] = {}
+    back_edges: set[tuple[str, int]] = set()
+    sys.setrecursionlimit(max(sys.getrecursionlimit(), len(nodes) + 500))
+
+    def _dfs_back(u: str) -> None:
+        dfs_state[u] = 1
+        for idx, e in enumerate(out_edges.get(u, [])):
+            v = e["dst_node"]
+            if v not in nodes:
+                continue
+            st = dfs_state.get(v, 0)
+            if st == 1:
+                back_edges.add((u, idx))
+            elif st == 0:
+                _dfs_back(v)
+        dfs_state[u] = 2
+
+    _dfs_back(entry_node)
+
+    # 2. Build forward DAG excluding back-edges
+    fwd_adj: dict[str, list[str]] = defaultdict(list)
+    fwd_edges: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for u, elist in out_edges.items():
+        for idx, e in enumerate(elist):
+            v = e["dst_node"]
+            if v not in nodes or (u, idx) in back_edges:
+                continue
+            fwd_adj[u].append(v)
+            fwd_edges[u].append(e)
+
+    reach_cache: dict[str, set[str]] = {}
+
+    def _reach(start: str) -> set[str]:
+        if start in reach_cache:
+            return reach_cache[start]
+        seen = {start}
+        dq = deque([start])
+        while dq:
+            x = dq.popleft()
+            for y in fwd_adj.get(x, []):
+                if y not in seen:
+                    seen.add(y)
+                    dq.append(y)
+        reach_cache[start] = seen
+        return seen
+
+    main_nodes = _reach(entry_node)
+
+    # 3. Collect all defs and uses on edges reachable from entry_node
+    defs: dict[str, list[tuple[str, str, str]]] = defaultdict(list)
+    uses: dict[str, list[tuple[str, str, dict[str, Any]]]] = defaultdict(list)
+    for u in main_nodes:
+        for e in out_edges.get(u, []):
+            v = e["dst_node"]
+            if v not in nodes:
+                continue
+            for k, val in (e.get("effects") or {}).items():
+                if not str(k).startswith("%clear_"):
+                    defs[str(k)].append((u, v, str(val)))
+            for cl in _extract_condition_vars(e.get("condition") or ""):
+                uses[cl["var"]].append((u, v, cl))
+                if cl["rhs_var"]:
+                    uses[cl["rhs_var"]].append((u, v, cl))
+
+    # 4. Topological order for single-path max accumulation check
+    in_deg: dict[str, int] = {u: 0 for u in main_nodes}
+    for u in main_nodes:
+        for v in fwd_adj.get(u, []):
+            if v in in_deg:
+                in_deg[v] += 1
+    topo: list[str] = []
+    dq_topo = deque([u for u, d in in_deg.items() if d == 0])
+    while dq_topo:
+        u = dq_topo.popleft()
+        topo.append(u)
+        for v in fwd_adj.get(u, []):
+            if v in in_deg:
+                in_deg[v] -= 1
+                if in_deg[v] == 0:
+                    dq_topo.append(v)
+
+    def _max_single_path_gain(var: str, target_u: str) -> int:
+        best: dict[str, int] = {entry_node: 0}
+        for u in topo:
+            if u not in best or u == target_u:
+                continue
+            bu = best[u]
+            for e in fwd_edges.get(u, []):
+                v = e["dst_node"]
+                delta = 0
+                raw_val = (e.get("effects") or {}).get(var)
+                if raw_val is not None:
+                    vs = str(raw_val).strip()
+                    try:
+                        if vs.startswith("+"):
+                            delta = int(vs[1:])
+                        elif vs.startswith("="):
+                            delta = int(vs[1:]) - bu
+                    except ValueError:
+                        delta = 0
+                if bu + delta > best.get(v, -10**9):
+                    best[v] = bu + delta
+        return best.get(target_u, 0)
+
+    # 5. Classify cross-loop persistent variables
+    v_persist: set[str] = set()
+    for var, def_list in defs.items():
+        if var not in uses:
+            continue
+        use_list = uses[var]
+        for _u1, v1, _val in def_list:
+            r_v1 = _reach(v1)
+            for u2, _v2, cl in use_list:
+                if u2 not in r_v1:
+                    v_persist.add(var)
+                    break
+                if cl["var"] == var and cl["threshold"] is not None and cl["op"] in (">=", ">"):
+                    tgt = cl["threshold"] + (1 if cl["op"] == ">" else 0)
+                    if tgt > 1 and _max_single_path_gain(var, u2) < tgt:
+                        v_persist.add(var)
+                        break
+            if var in v_persist:
+                break
+
+    return v_persist, dict(defs), dict(uses)
+
+
+def _discover_persistent_vars(
+    nodes: dict[str, dict[str, Any]],
+    out_edges: dict[str, list[dict[str, Any]]],
+    entry_node: str,
+) -> set[str]:
+    """Return the set of cross-loop persistent variable names discovered by Def-Use analysis."""
+    v_persist, _, _ = _analyze_def_use(nodes, out_edges, entry_node)
+    return v_persist
+
+
 def _available_walkthrough_edges(
     u: str,
     out_edges: dict[str, list[dict[str, Any]]],
@@ -345,11 +601,16 @@ def _available_walkthrough_edges(
     state: dict[str, int],
     *,
     ignore_conditions: bool = False,
+    unwritable_vars: set[str] | None = None,
+    allow_bad_end: bool = False,
+    nodes: dict[str, dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Return outgoing surviving edges available from `u` under `state`."""
     elist = [
         e for e in out_edges.get(u, [])
-        if not e.get("is_dead_end") and e["dst_node"] in surviving_nodes
+        if not e.get("is_dead_end")
+        and e["dst_node"] in surviving_nodes
+        and (allow_bad_end or nodes is None or nodes[e["dst_node"]].get("node_type") != "end_bad")
     ]
     if ignore_conditions:
         return elist
@@ -357,7 +618,7 @@ def _available_walkthrough_edges(
     pre_conds = [
         e for e in elist
         if not (e.get("choice_text") or "").strip()
-        and (e.get("condition") or "").strip() not in ("", "否则")
+        and not _is_fallback_condition(e.get("condition") or "")
     ]
     for e in pre_conds:
         if _eval_condition(e.get("condition") or "", state):
@@ -365,14 +626,24 @@ def _available_walkthrough_edges(
 
     choices = [e for e in elist if (e.get("choice_text") or "").strip()]
     if choices:
-        return [e for e in choices if _eval_condition(e.get("condition") or "", state)]
+        return [
+            e for e in choices
+            if _eval_condition(e.get("condition") or "", state, unwritable_vars=unwritable_vars)
+        ]
 
     fallbacks = [
         e for e in elist
         if not (e.get("choice_text") or "").strip()
-        and (e.get("condition") or "").strip() in ("", "否则")
+        and _is_fallback_condition(e.get("condition") or "")
     ]
-    return fallbacks[:1]
+    if fallbacks:
+        return fallbacks[:1]
+
+    if unwritable_vars:
+        for e in pre_conds:
+            if _eval_condition(e.get("condition") or "", state, unwritable_vars=unwritable_vars):
+                return [e]
+    return []
 
 
 def _can_reach_target_end(
@@ -521,6 +792,22 @@ def _resolve_walkthrough_routes(
             if not raw_div:
                 clean_t = re.sub(r"^第[一二三四五六七八九十\d]+部[\s　]*", "", p_title).strip()
                 raw_div = f"■ {clean_t}" if clean_t else f"■ {p_title}"
+            raw_extras = []
+            for se in r.get("extra_entries") or []:
+                if isinstance(se, str):
+                    se = {"entry": se}
+                se_entry = se.get("entry") or ""
+                if not se_entry or se_entry not in nodes:
+                    continue
+                se_div = se.get("divider_title") or se.get("title") or nodes[se_entry].get("title") or f"■ {se_entry}"
+                if not se_div.startswith("■"):
+                    se_div = f"■ {se_div}"
+                raw_extras.append({
+                    "entry": se_entry,
+                    "divider_title": se_div,
+                    "target_ends": set(se.get("target_ends") or []),
+                    "clear_effects": dict(se.get("clear_effects") or {}),
+                })
             routes.append({
                 "id": str(r.get("id") or f"route_{idx}"),
                 "part_title": p_title,
@@ -528,6 +815,10 @@ def _resolve_walkthrough_routes(
                 "entry": r_entry,
                 "target_ends": set(r.get("target_ends") or []),
                 "clear_effects": dict(r.get("clear_effects") or {}),
+                "standalone": bool(r.get("standalone")),
+                "loop_mode": bool(r.get("loop_mode")),
+                "loop_hub": str(r.get("loop_hub") or ""),
+                "extra_entries": raw_extras,
             })
     else:
         raw_parts = config.get("parts") or []
@@ -538,7 +829,22 @@ def _resolve_walkthrough_routes(
         if len(leaf_parts) > 1:
             leaf_parts = [p for p in leaf_parts if p["entry"] != entry_node] or leaf_parts
         if not leaf_parts and entry_node and entry_node in nodes:
-            leaf_parts = [{"id": "main", "title": title, "entry": entry_node}]
+            v_p, _, uses_p = _analyze_def_use(nodes, out_edges, entry_node)
+            has_multi_wave = len(v_p) >= 2 and any(
+                sum(
+                    1 for e in el
+                    if not e.get("is_dead_end")
+                    and e.get("edge_type") == "cond"
+                    and any(cl["var"] in v_p for cl in _extract_condition_vars(e.get("condition") or ""))
+                ) >= 2
+                for el in out_edges.values()
+            )
+            leaf_parts = [{
+                "id": "main",
+                "title": title,
+                "entry": entry_node,
+                "loop_mode": has_multi_wave,
+            }]
         for idx, p in enumerate(leaf_parts, 1):
             raw_t = (p.get("title") or p.get("id") or f"路线 {idx}").strip()
             clean_t = re.sub(r"^(?:第[一二三四五六七八九十\d]+部[\s　]*|[^：:]+[：:])", "", raw_t).strip() or raw_t
@@ -550,25 +856,32 @@ def _resolve_walkthrough_routes(
                 "entry": p["entry"],
                 "target_ends": set(p.get("target_ends") or []),
                 "clear_effects": dict(p.get("clear_effects") or {}),
+                "standalone": bool(p.get("standalone")),
+                "loop_mode": bool(p.get("loop_mode")),
+                "loop_hub": str(p.get("loop_hub") or ""),
+                "extra_entries": [],
             })
 
-    all_entries = {r["entry"] for r in routes}
-    for r in routes:
-        other_entries = all_entries - {r["entry"]}
-        if not r["target_ends"] or not r["clear_effects"]:
+    all_entries = {r["entry"] for r in routes} | {
+        se["entry"] for r in routes for se in r.get("extra_entries") or []
+    }
+
+    def _infer_entry_meta(entry_nid: str, target_ends: set[str], clear_effects: dict[str, str]) -> tuple[set[str], dict[str, str]]:
+        other_entries = all_entries - {entry_nid}
+        if not target_ends or not clear_effects:
             sub_nodes: set[str] = set()
-            q = deque([r["entry"]])
+            q = deque([entry_nid])
             while q:
                 u = q.popleft()
                 if u in sub_nodes or u not in surviving_nodes:
                     continue
-                if u != r["entry"] and u in other_entries:
+                if u != entry_nid and u in other_entries:
                     continue
                 sub_nodes.add(u)
                 for e in out_edges.get(u, []):
                     if not e.get("is_dead_end") and e["dst_node"] in surviving_nodes:
                         q.append(e["dst_node"])
-            if not r["target_ends"]:
+            if not target_ends:
                 true_ends = {u for u in sub_nodes if nodes[u]["node_type"] == "end_true"}
                 if not true_ends:
                     true_ends = {u for u in sub_nodes if nodes[u]["node_type"] == "end_good"}
@@ -580,17 +893,27 @@ def _resolve_walkthrough_routes(
                             for e in out_edges.get(u, [])
                         )
                     }
-                r["target_ends"] = true_ends
-            if not r["clear_effects"]:
+                target_ends = true_ends
+            if not clear_effects:
                 inferred_eff: dict[str, str] = {}
-                for te in sorted(r["target_ends"]):
+                for te in sorted(target_ends):
                     for e in out_edges.get(te, []):
                         for k, v in (e.get("effects") or {}).items():
                             if "通关" in str(k) or "clear" in str(k).lower():
                                 inferred_eff[k] = str(v)
                     if inferred_eff:
                         break
-                r["clear_effects"] = inferred_eff
+                clear_effects = inferred_eff
+        return target_ends, clear_effects
+
+    for r in routes:
+        r["target_ends"], r["clear_effects"] = _infer_entry_meta(
+            r["entry"], r["target_ends"], r["clear_effects"]
+        )
+        for se in r.get("extra_entries") or []:
+            se["target_ends"], se["clear_effects"] = _infer_entry_meta(
+                se["entry"], se["target_ends"], se["clear_effects"]
+            )
     return routes
 
 
@@ -849,6 +1172,40 @@ def _node_has_substantive_body(node: dict[str, Any]) -> bool:
         if kind in _TEXT_KINDS and (r.get("text") or "").strip():
             return True
     return False
+
+
+def _clean_node_raw_records(raw_recs: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Drop legacy untitled hard pagebreaks at node boundaries; soften mid-body ones.
+
+    Inter-node chapter breaks are managed by `_prepare_node_boundary` and `make_epub.group()`.
+    Legacy untitled `{"kind": "pagebreak"}` records at the start (including right after opening
+    `section` headings) or end of a node would otherwise orphan headings/jump links or shatter
+    multi-node routes into tiny chapters. Titled (`chapter_title`) and `soft=True` pagebreaks
+    are preserved verbatim.
+    """
+    substantive_idxs = [
+        idx
+        for idx, r in enumerate(raw_recs)
+        if (r.get("kind") == "image" and (r.get("src") or "").strip())
+        or (r.get("kind", "text") in _TEXT_KINDS and (r.get("text") or "").strip())
+    ]
+    first_sub = substantive_idxs[0] if substantive_idxs else len(raw_recs)
+    last_sub = substantive_idxs[-1] if substantive_idxs else -1
+
+    cleaned: list[dict[str, Any]] = []
+    for idx, r in enumerate(raw_recs):
+        if (
+            r.get("kind") == "pagebreak"
+            and not r.get("soft")
+            and not (r.get("chapter_title") or "").strip()
+        ):
+            if first_sub < idx < last_sub:
+                soft_pb = dict(r)
+                soft_pb["soft"] = True
+                cleaned.append(soft_pb)
+            continue
+        cleaned.append(dict(r))
+    return cleaned
 
 
 def _extract_variant_diff_hunks(
@@ -1251,8 +1608,18 @@ def compile_book(
         out_edges[e["src_node"]].append(e)
         in_edges[e["dst_node"]].append(e)
 
+    extra_seed_entries: list[str] = []
+    for item in (config.get("walkthrough_routes") or []) + (config.get("parts") or []):
+        if item.get("standalone"):
+            if item.get("entry"):
+                extra_seed_entries.append(item["entry"])
+            for se in item.get("extra_entries") or []:
+                se_e = se.get("entry") if isinstance(se, dict) else se
+                if se_e:
+                    extra_seed_entries.append(se_e)
+
     reachable, surviving_nodes, dead_end_nodes = _compute_reachability(
-        entry_node, nodes, out_edges, in_edges
+        entry_node, nodes, out_edges, in_edges, extra_entries=extra_seed_entries
     )
 
     long_fork_chars = int(config.get("long_fork_chars", 3000))
@@ -1267,6 +1634,7 @@ def compile_book(
                 "id": r["id"],
                 "title": r["part_title"],
                 "entry": r["entry"],
+                "extra_entries": [se["entry"] for se in r.get("extra_entries") or []],
             }
             for r in walkthrough_routes
         ]
@@ -1287,6 +1655,9 @@ def compile_book(
         part_by_id[pid] = p_norm
         if p.get("entry"):
             part_by_entry[p["entry"]] = p_norm
+        for ex_e in p.get("extra_entries") or []:
+            if ex_e:
+                part_by_entry[ex_e] = p_norm
 
     divergences_cfg: dict[str, dict[str, Any]] = {}
     long_forks_cfg: dict[str, dict[str, Any]] = {}
@@ -1410,9 +1781,43 @@ def compile_book(
         "superset_collapsed": 0,
     }
     superset_unlock_hints: dict[tuple[str, str], str] = {}
+    save_nodes_routes: dict[str, list[str]] = defaultdict(list)
+    sp_num_by_node: dict[str, int] = {}
+    sp_counter = 0
+    save_points_report: list[dict[str, Any]] = []
     active_event_key: str | None = None
     chapter_has_body = False
+    chapter_body_chars = 0
     pending_pre_title = ""
+
+    def _register_save_marker(sp_nid: str, choice_note: str = "") -> str:
+        nonlocal sp_counter
+        if sp_nid in sp_num_by_node:
+            return f"save-{sp_num_by_node[sp_nid]:02d}"
+        sp_counter += 1
+        sp_num = sp_counter
+        sp_num_by_node[sp_nid] = sp_num
+        sp_anchor = f"save-{sp_num:02d}"
+        target_desc = "、".join(save_nodes_routes.get(sp_nid, []))
+        marker_txt = (
+            f"◆存档 {sp_num:02d}（后续分歧：{target_desc}）"
+            if target_desc
+            else f"◆存档 {sp_num:02d}"
+        )
+        records.append({
+            "kind": "section",
+            "role": "branch_item",
+            "anchor": sp_anchor,
+            "text": marker_txt,
+        })
+        save_points_report.append({
+            "save_no": f"{sp_num:02d}",
+            "anchor": sp_anchor,
+            "node_id": sp_nid,
+            "node_title": display_title(sp_nid),
+            "routes": list(save_nodes_routes.get(sp_nid, [])),
+        })
+        return sp_anchor
 
     def _emit_soft_pagebreak() -> None:
         if not chapter_has_body or not records:
@@ -1435,8 +1840,9 @@ def compile_book(
         allow_soft: bool = True,
         part_key: str = "",
         search_pre_global: bool = False,
+        min_l1_split_chars: int = 0,
     ) -> None:
-        nonlocal active_event_key, chapter_has_body, pending_pre_title
+        nonlocal active_event_key, chapter_has_body, chapter_body_chars, pending_pre_title
         node = nodes[nid]
         if not _node_has_substantive_body(node):
             return
@@ -1460,19 +1866,26 @@ def compile_book(
                         "kind": "pagebreak",
                         "chapter_title": evt_title,
                     })
+                    chapter_body_chars = 0
                     return
                 if chapter_has_body:
+                    if min_l1_split_chars > 0 and chapter_body_chars < min_l1_split_chars:
+                        if allow_soft:
+                            _emit_soft_pagebreak()
+                        return
                     records.append({
                         "kind": "pagebreak",
                         "chapter_title": evt_title,
                     })
                     chapter_has_body = False
+                    chapter_body_chars = 0
                     return
                 if records and records[-1].get("kind") == "part":
                     records.append({
                         "kind": "pagebreak",
                         "chapter_title": evt_title,
                     })
+                    chapter_body_chars = 0
                     return
                 return
 
@@ -1483,6 +1896,7 @@ def compile_book(
             })
             pending_pre_title = ""
             chapter_has_body = False
+            chapter_body_chars = 0
             return
 
         if allow_soft:
@@ -1664,8 +2078,8 @@ def compile_book(
         )
         if base_nid is not None:
             merged_nodes_count += 1
-            base_recs = [dict(r) for r in (nodes[base_nid].get("records") or [])]
-            var_recs = [dict(r) for r in (node.get("records") or [])]
+            base_recs = _clean_node_raw_records(nodes[base_nid].get("records") or [])
+            var_recs = _clean_node_raw_records(node.get("records") or [])
             diff_hunks, skipped_cnt = _extract_variant_diff_hunks(
                 base_recs,
                 var_recs,
@@ -1716,7 +2130,7 @@ def compile_book(
             emission_counts[nid] += 1
             return anchor
 
-        raw_recs = [dict(r) for r in (node.get("records") or [])]
+        raw_recs = _clean_node_raw_records(node.get("records") or [])
         node_recs = _process_node_images(
             raw_recs, part_title, display_title(nid), bubble_id=current_bubble_id
         )
@@ -1848,6 +2262,7 @@ def compile_book(
                 or gate_nid in emitted_main
                 or gate_nid in stop_nodes
                 or gate_nid == merge_stop
+                or gate_nid in save_nodes_routes
             ):
                 return None
             if _node_has_substantive_body(nodes[gate_nid]):
@@ -1917,6 +2332,7 @@ def compile_book(
                 or c in emitted_main
                 or c in stop_nodes
                 or c == merge_stop
+                or c in save_nodes_routes
                 for c in leaf_children
             ):
                 return None
@@ -2053,6 +2469,10 @@ def compile_book(
             )
             if _node_has_substantive_body(nodes[cur]):
                 chapter_has_body = True
+            if mode == "walkthrough" and cur in save_nodes_routes and cur not in sp_num_by_node:
+                sp_a = _register_save_marker(cur)
+                if cur not in node_anchor_map:
+                    node_anchor_map[cur] = sp_a
 
             dead_edges, div_edges, surv_edges = _classify_surv_edges(cur)
 
@@ -2441,245 +2861,908 @@ def compile_book(
             break
 
     if mode == "walkthrough":
-        # 1. Solve pre-route paths P_1..P_K sequentially, propagating clear flags
-        all_route_entries = {r["entry"] for r in walkthrough_routes}
-        persistent_state: dict[str, int] = {}
-        prior_paths: list[list[tuple[str, dict[str, Any], str]]] = []
-        solved_routes: list[tuple[dict[str, Any], list[tuple[str, dict[str, Any], str]]]] = []
-
-        for r in walkthrough_routes:
-            path, _ = _solve_pre_route_path(
-                entry_node,
-                r["entry"],
-                r["target_ends"],
-                persistent_state,
-                all_route_entries - {r["entry"]},
-                prior_paths,
-                nodes,
-                out_edges,
-                surviving_nodes,
-            )
-            solved_routes.append((r, path))
-            prior_paths.append(path)
-            persistent_state = _apply_effects(r["clear_effects"], persistent_state)
-
-        # 2. Compute save points for routes k >= 2
-        earlier_edges: dict[str, set[str]] = defaultdict(set)
-        earlier_nodes: set[str] = set()
-        route_save_step: dict[int, int] = {}
-        save_nodes_routes: dict[str, list[str]] = defaultdict(list)
-
-        for r_idx, (r, path) in enumerate(solved_routes):
-            if r_idx > 0:
-                sp_idx: int | None = None
-                for step_i, (u, _e, v) in enumerate(path):
-                    if u in earlier_edges and v not in earlier_edges[u]:
-                        sp_idx = step_i
-                        break
-                if sp_idx is None:
-                    for step_i in range(len(path) - 1, -1, -1):
-                        if path[step_i][0] in earlier_nodes:
-                            sp_idx = step_i
-                            break
-                if sp_idx is not None:
-                    route_save_step[r_idx] = sp_idx
-                    sp_nid = path[sp_idx][0]
-                    r_short = re.sub(r"^■\s*", "", r["divider_title"]).strip()
-                    if r_short not in save_nodes_routes[sp_nid]:
-                        save_nodes_routes[sp_nid].append(r_short)
-            for u, _e, v in path:
-                earlier_edges[u].add(v)
-                earlier_nodes.add(u)
-                earlier_nodes.add(v)
-
-        sp_counter = 0
-        sp_num_by_node: dict[str, int] = {}
-        save_points_report: list[dict[str, Any]] = []
+        has_loop_route = any(
+            r.get("loop_mode") and not r.get("standalone")
+            for r in walkthrough_routes
+        )
         fallback_anchor_map: dict[str, str] = {}
         last_valid_anchor = ""
         ff_blocks_by_route: dict[str, int] = defaultdict(int)
 
-        def _register_save_marker(sp_nid: str, choice_note: str = "") -> str:
-            nonlocal sp_counter
-            if sp_nid in sp_num_by_node:
-                return f"save-{sp_num_by_node[sp_nid]:02d}"
-            sp_counter += 1
-            sp_num = sp_counter
-            sp_num_by_node[sp_nid] = sp_num
-            sp_anchor = f"save-{sp_num:02d}"
-            target_desc = "、".join(save_nodes_routes.get(sp_nid, []))
-            marker_txt = (
-                f"◆存档 {sp_num:02d}（后续分歧：{target_desc}）"
-                if target_desc
-                else f"◆存档 {sp_num:02d}"
-            )
-            records.append({
-                "kind": "section",
-                "role": "branch_item",
-                "anchor": sp_anchor,
-                "text": marker_txt,
-            })
-            save_points_report.append({
-                "save_no": f"{sp_num:02d}",
-                "anchor": sp_anchor,
-                "node_id": sp_nid,
-                "node_title": display_title(sp_nid),
-                "routes": list(save_nodes_routes.get(sp_nid, [])),
-            })
-            return sp_anchor
-
-        # 3. Compile each walkthrough route in order
-        for r_idx, (r, path) in enumerate(solved_routes):
-            rid = r["id"]
-            p_norm = part_by_id[rid]
-            r_entry = r["entry"]
-            records.append({
-                "kind": "part",
-                "text": r["part_title"],
-                "anchor": p_norm["_anchor"],
-            })
-            active_event_key = None
-            chapter_has_body = False
-            pending_pre_title = ""
-
-            skipped_run: list[str] = []
-
-            def _flush_skipped_run() -> None:
-                if not skipped_run:
-                    return
-                sub_nids = [
-                    x for x in skipped_run if _node_has_substantive_body(nodes[x])
-                ]
-                first_anchor = ""
-                for x in sub_nids:
-                    if node_anchor_map.get(x):
-                        first_anchor = node_anchor_map[x]
-                        break
-                if not first_anchor:
-                    for x in skipped_run:
-                        first_anchor = node_anchor_map.get(x) or fallback_anchor_map.get(x) or ""
-                        if first_anchor:
-                            break
-                if sub_nids and first_anchor:
-                    if len(sub_nids) == 1:
-                        ff_lbl = f"▸ [快进略过已读：「{display_title(sub_nids[0])}」 ↩]"
-                    else:
-                        ff_lbl = (
-                            f"▸ [快进略过已读：「{display_title(sub_nids[0])}」～"
-                            f"「{display_title(sub_nids[-1])}」（共 {len(sub_nids)} 节） ↩]"
+        if has_loop_route:
+            def _find_best_loop_run(
+                run_start: str,
+                pstate: dict[str, int],
+                fired_persist_edges: set[tuple[str, str]],
+                planned_emitted: set[str],
+                hub_milestones: set[str],
+                blocked_needs: dict[str, int],
+                v_persist: set[str],
+                unwritable_vars: set[str],
+            ) -> tuple[list[tuple[str, dict[str, Any], str]], dict[str, int]]:
+                all_non_end_hub_done = all(
+                    (m in planned_emitted)
+                    or any(
+                        nodes[m].get("node_type") == "end_true"
+                        or (
+                            not e.get("is_dead_end")
+                            and nodes.get(e["dst_node"], {}).get("node_type") == "end_true"
                         )
-                    records.append({
-                        "kind": "section",
-                        "role": "jump_only",
-                        "text": ff_lbl,
-                        "links": [{"label": ff_lbl, "target": first_anchor}],
-                    })
-                    ff_blocks_by_route[rid] += 1
-                skipped_run.clear()
+                        for e in out_edges.get(m, [])
+                    )
+                    for m in hub_milestones
+                )
 
-            if r_idx > 0 and r_idx in route_save_step:
-                sp_idx = route_save_step[r_idx]
-                sp_nid, sp_edge, _ = path[sp_idx]
-                sp_num = sp_num_by_node[sp_nid]
-                sp_anchor = f"save-{sp_num:02d}"
-                sp_title = display_title(sp_nid)
+                def _apply_run_eff(
+                    effs: Any,
+                    st: dict[str, int],
+                    edge_key: tuple[str, str],
+                ) -> dict[str, int]:
+                    if not isinstance(effs, dict) or not effs:
+                        return st
+                    ns = dict(st)
+                    for k, val in effs.items():
+                        if str(k).startswith("%clear_"):
+                            continue
+                        if k in v_persist and edge_key in fired_persist_edges:
+                            continue
+                        vs = str(val).strip()
+                        try:
+                            if vs.startswith("+"):
+                                ns[k] = ns.get(k, 0) + int(vs[1:])
+                            elif vs.startswith("-"):
+                                ns[k] = ns.get(k, 0) - int(vs[1:])
+                            elif vs.startswith("="):
+                                ns[k] = int(vs[1:])
+                            else:
+                                ns[k] = int(vs)
+                        except ValueError:
+                            continue
+                    return ns
+
+                best_seen: dict[tuple[str, tuple[tuple[str, int], ...], tuple[str, ...]], tuple[int, int]] = {}
+                terminals: list[tuple[list[tuple[str, dict[str, Any], str]], dict[str, int], frozenset[str], int, int]] = []
+                dq_run: deque[
+                    tuple[
+                        str,
+                        dict[str, int],
+                        list[tuple[str, dict[str, Any], str]],
+                        set[str],
+                        frozenset[str],
+                        int,
+                        int,
+                    ]
+                ] = deque()
+
+                init_hub = frozenset({run_start} & hub_milestones)
+                init_ur = 1 if (run_start not in planned_emitted and _node_has_substantive_body(nodes[run_start])) else 0
+                init_rp = 1 if (run_start in planned_emitted and _node_has_substantive_body(nodes[run_start])) else 0
+                dq_run.append((run_start, dict(pstate), [], {run_start}, init_hub, init_ur, init_rp))
+
+                while dq_run:
+                    u, st, path, seen_in_run, hh, ur, rp = dq_run.popleft()
+                    st_key = (
+                        u,
+                        tuple(sorted((k, v) for k, v in st.items() if v != 0)),
+                        tuple(sorted(hh - planned_emitted)),
+                    )
+                    prev_score = best_seen.get(st_key)
+                    if prev_score is not None and prev_score >= (ur, -rp):
+                        continue
+                    best_seen[st_key] = (ur, -rp)
+
+                    av = _available_walkthrough_edges(
+                        u,
+                        out_edges,
+                        surviving_nodes,
+                        st,
+                        unwritable_vars=unwritable_vars,
+                        nodes=nodes,
+                    )
+                    if not av:
+                        terminals.append((path, st, hh, ur, rp))
+                        continue
+                    expanded = False
+                    for e in av:
+                        v = e["dst_node"]
+                        if v in seen_in_run:
+                            continue
+                        expanded = True
+                        nst = _apply_run_eff(e.get("effects"), st, (u, v))
+                        nhh = hh | ({v} if v in hub_milestones else set())
+                        is_sub = _node_has_substantive_body(nodes[v])
+                        nur = ur + (1 if (v not in planned_emitted and is_sub) else 0)
+                        nrp = rp + (1 if (v in planned_emitted and is_sub) else 0)
+                        dq_run.append((v, nst, path + [(u, e, v)], seen_in_run | {v}, nhh, nur, nrp))
+                    if not expanded:
+                        terminals.append((path, st, hh, ur, rp))
+
+                def _score_terminal(
+                    item: tuple[list[tuple[str, dict[str, Any], str]], dict[str, int], frozenset[str], int, int],
+                ) -> tuple[int, int, int, int, int, int, int]:
+                    path, end_st, hh, ur, rp = item
+                    end_nid = path[-1][2] if path else run_start
+                    hits_end_true = (
+                        1
+                        if (nodes[end_nid].get("node_type") == "end_true" and end_nid not in planned_emitted)
+                        else 0
+                    )
+                    new_hub = len(hh - planned_emitted)
+                    new_flags = 0
+                    point_gain = 0
+                    for k, tgt in blocked_needs.items():
+                        old_v = pstate.get(k, 0)
+                        new_v = min(end_st.get(k, 0), tgt)
+                        if new_v > old_v:
+                            if tgt == 1:
+                                new_flags += 1
+                            else:
+                                point_gain += new_v - old_v
+                    return (
+                        1 if (hits_end_true and all_non_end_hub_done) else 0,
+                        new_hub,
+                        1 if new_flags > 0 else 0,
+                        new_flags,
+                        point_gain,
+                        ur,
+                        -rp,
+                    )
+
+                if not terminals:
+                    return [], dict(pstate)
+                best_path, best_st, _, _, _ = max(terminals, key=_score_terminal)
+                return best_path, best_st
+
+            part_counter = 0
+            loop_reports: list[dict[str, Any]] = []
+
+            for r in walkthrough_routes:
+                rid = r["id"]
+                r_entry = r["entry"]
+                if r.get("standalone"):
+                    part_counter += 1
+                    p_title = r["part_title"]
+                    if not re.match(r"^第[一二三四五六七八九十\d]+部", p_title):
+                        p_title = f"第{_cn_part_num(part_counter)}部　{p_title}"
+                    p_norm = dict(part_by_id[rid])
+                    p_norm["title"] = p_title
+                    records.append({
+                        "kind": "part",
+                        "text": p_title,
+                        "anchor": p_norm["_anchor"],
+                    })
+                    active_event_key = None
+                    chapter_has_body = False
+                    chapter_body_chars = 0
+                    pending_pre_title = ""
+                    sub_list = [r_entry] + [se["entry"] for se in r.get("extra_entries") or []]
+                    for s_i, s_entry in enumerate(sub_list):
+                        if s_i > 0:
+                            if _extract_event_heading(nodes[s_entry]) is None:
+                                s_div = next(
+                                    (se["divider_title"] for se in r.get("extra_entries") or [] if se["entry"] == s_entry),
+                                    display_title(s_entry),
+                                )
+                                records.append({
+                                    "kind": "pagebreak",
+                                    "chapter_title": s_div,
+                                    "anchor": f"route-entry-{s_entry}",
+                                })
+                                chapter_has_body = False
+                                chapter_body_chars = 0
+                            elif chapter_has_body:
+                                _emit_soft_pagebreak()
+                        compile_segment(s_entry, p_norm, set())
+                    continue
+
+                if not r.get("loop_mode"):
+                    part_counter += 1
+                    p_norm = dict(part_by_id[rid])
+                    records.append({
+                        "kind": "part",
+                        "text": r["part_title"],
+                        "anchor": p_norm["_anchor"],
+                    })
+                    active_event_key = None
+                    chapter_has_body = False
+                    chapter_body_chars = 0
+                    pending_pre_title = ""
+                    compile_segment(r_entry, p_norm, set())
+                    continue
+
+                # Loop-root automatic fixed-point unrolling
+                v_persist, defs_map, uses_map = _analyze_def_use(nodes, out_edges, r_entry)
+                unwritable_vars = {v for v in uses_map if v not in defs_map}
+                main_reach, _ = _reachable_within(r_entry, out_edges, surviving_nodes, set())
+
+                loop_hub = r.get("loop_hub") or ""
+                if not loop_hub or loop_hub not in nodes:
+                    # Auto-detect the first node reachable from r_entry with >=2 V_persist cond edges
+                    dq_hub = deque([r_entry])
+                    seen_hub: set[str] = set()
+                    loop_hub = r_entry
+                    while dq_hub:
+                        cand = dq_hub.popleft()
+                        if cand in seen_hub:
+                            continue
+                        seen_hub.add(cand)
+                        cond_persist_cnt = sum(
+                            1 for e in out_edges.get(cand, [])
+                            if not e.get("is_dead_end")
+                            and e.get("edge_type") == "cond"
+                            and any(cl["var"] in v_persist for cl in _extract_condition_vars(e.get("condition") or ""))
+                        )
+                        if cond_persist_cnt >= 2:
+                            loop_hub = cand
+                            break
+                        for e in out_edges.get(cand, []):
+                            if not e.get("is_dead_end") and e["dst_node"] in surviving_nodes:
+                                dq_hub.append(e["dst_node"])
+
+                hub_milestones = {
+                    e["dst_node"]
+                    for e in out_edges.get(loop_hub, [])
+                    if not e.get("is_dead_end")
+                    and e.get("edge_type") == "cond"
+                    and e["dst_node"] in surviving_nodes
+                    and nodes[e["dst_node"]].get("node_type") != "end_bad"
+                } | {
+                    e["dst_node"]
+                    for e in out_edges.get(r_entry, [])
+                    if not e.get("is_dead_end")
+                    and not _is_fallback_condition(e.get("condition") or "")
+                    and e["dst_node"] in surviving_nodes
+                    and nodes[e["dst_node"]].get("node_type") != "end_bad"
+                }
+
+                # Phase-starting milestones: hub milestones that continue back into the loop OR reach end_true
+                phase_milestones: set[str] = set()
+                for m in hub_milestones:
+                    has_surv_out = any(
+                        not e.get("is_dead_end") and e["dst_node"] in surviving_nodes
+                        for e in out_edges.get(m, [])
+                    )
+                    if has_surv_out or nodes[m].get("node_type") == "end_true":
+                        phase_milestones.add(m)
+
+                pstate: dict[str, int] = {}
+                fired_persist_edges: set[tuple[str, str]] = set()
+                planned_emitted: set[str] = set()
+                planned_runs: list[dict[str, Any]] = []
+                max_runs = 60
+
+                for run_idx in range(1, max_runs + 1):
+                    entry_av = _available_walkthrough_edges(
+                        r_entry,
+                        out_edges,
+                        surviving_nodes,
+                        pstate,
+                        unwritable_vars=unwritable_vars,
+                        nodes=nodes,
+                    )
+                    entry_has_new = any(
+                        e["dst_node"] not in planned_emitted
+                        and not _is_fallback_condition(e.get("condition") or "")
+                        for e in entry_av
+                    )
+                    run_start = r_entry if (run_idx == 1 or entry_has_new or not loop_hub) else loop_hub
+
+                    blocked_needs: dict[str, int] = defaultdict(int)
+                    for u in main_reach:
+                        for e in out_edges.get(u, []):
+                            v_dst = e["dst_node"]
+                            if (
+                                e.get("is_dead_end")
+                                or v_dst not in surviving_nodes
+                                or nodes[v_dst].get("node_type") == "end_bad"
+                            ):
+                                continue
+                            cond_s = e.get("condition") or ""
+                            if not _eval_condition(cond_s, pstate, unwritable_vars=unwritable_vars):
+                                for cl in _extract_condition_vars(cond_s):
+                                    cv = cl["var"]
+                                    if cv in v_persist and cl["threshold"] is not None and cl["op"] in (">=", ">"):
+                                        tgt = cl["threshold"] + (1 if cl["op"] == ">" else 0)
+                                        if pstate.get(cv, 0) < tgt:
+                                            blocked_needs[cv] = max(blocked_needs[cv], tgt)
+
+                    best_path, best_end_st = _find_best_loop_run(
+                        run_start,
+                        pstate,
+                        fired_persist_edges,
+                        planned_emitted,
+                        hub_milestones,
+                        blocked_needs,
+                        v_persist,
+                        unwritable_vars,
+                    )
+                    run_nodes = [run_start] + [v for _, _, v in best_path] if best_path else [run_start]
+                    new_nodes = [x for x in run_nodes if x not in planned_emitted]
+                    new_persist_delta = {
+                        k: best_end_st[k]
+                        for k in v_persist
+                        if best_end_st.get(k, 0) != pstate.get(k, 0)
+                    }
+                    new_phase_hits = [
+                        x for x in run_nodes
+                        if (x in phase_milestones or nodes[x].get("node_type") == "end_true")
+                        and x not in planned_emitted
+                    ]
+                    new_hub_hits = [
+                        x for x in run_nodes
+                        if x in hub_milestones and x not in planned_emitted
+                    ]
+
+                    for u, e, v in best_path:
+                        if any(k in v_persist for k in (e.get("effects") or {})):
+                            fired_persist_edges.add((u, v))
+                    for k in v_persist:
+                        if k in best_end_st:
+                            pstate[k] = best_end_st[k]
+                    planned_emitted.update(run_nodes)
+
+                    end_nid = run_nodes[-1]
+                    hit_end_true = any(nodes[x].get("node_type") == "end_true" for x in run_nodes)
+                    planned_runs.append({
+                        "run_no": run_idx,
+                        "start": run_start,
+                        "end": end_nid,
+                        "path": best_path,
+                        "run_nodes": run_nodes,
+                        "new_persist": new_persist_delta,
+                        "new_phase_hits": new_phase_hits,
+                        "new_hub_hits": new_hub_hits,
+                        "hit_end_true": hit_end_true,
+                    })
+
+                    end_true_visited = any(
+                        nodes[x].get("node_type") == "end_true" for x in planned_emitted
+                    )
+                    if end_true_visited and all(m in planned_emitted for m in hub_milestones):
+                        break
+                    if not new_persist_delta and not new_nodes:
+                        break
+
+                # Group runs into Phases
+                clean_base = re.sub(r"^第[一二三四五六七八九十\d]+部[\s　]*", "", r["part_title"]).strip() or "本篇"
+                phases: list[list[dict[str, Any]]] = []
+                for pr in planned_runs:
+                    if not phases:
+                        phases.append([pr])
+                    elif pr["new_phase_hits"] or pr["hit_end_true"]:
+                        phases.append([pr])
+                    else:
+                        phases[-1].append(pr)
+
+                # Compute divergence save points across all runs (ensuring no unemitted prefix node is skipped)
+                earlier_nodes_loop: set[str] = set()
+                earlier_edges_loop: dict[str, set[str]] = defaultdict(set)
+                run_save_step: dict[int, int] = {}
+
+                for p_idx_l, phase_runs in enumerate(phases, 1):
+                    phase_label = f"第{_cn_part_num(p_idx_l)}阶段"
+                    for pr in phase_runs:
+                        rno = pr["run_no"]
+                        path = pr["path"]
+                        if rno > 1 and path:
+                            # Valid save indices cannot skip any unemitted node at i <= sp_idx
+                            max_safe_i = -1
+                            for idx_i, (u_i, _e_i, _v_i) in enumerate(path):
+                                if u_i in earlier_nodes_loop:
+                                    max_safe_i = idx_i
+                                else:
+                                    break
+                            sp_idx: int | None = None
+                            for idx_i in range(max_safe_i, -1, -1):
+                                u_i, _e_i, v_i = path[idx_i]
+                                if v_i not in earlier_edges_loop[u_i]:
+                                    sp_idx = idx_i
+                                    break
+                            if sp_idx is None and max_safe_i >= 0:
+                                sp_idx = max_safe_i
+                            if sp_idx is not None:
+                                run_save_step[rno] = sp_idx
+                                sp_nid = path[sp_idx][0]
+                                target_nid = next(
+                                    (x for x in pr["run_nodes"][sp_idx + 1 :] if x not in earlier_nodes_loop and _node_has_substantive_body(nodes[x])),
+                                    path[sp_idx][2],
+                                )
+                                tag = f"{phase_label}·{display_title(target_nid)}"
+                                if tag not in save_nodes_routes[sp_nid]:
+                                    save_nodes_routes[sp_nid].append(tag)
+                        for u_i, _e_i, v_i in path:
+                            earlier_nodes_loop.add(u_i)
+                            earlier_nodes_loop.add(v_i)
+                            earlier_edges_loop[u_i].add(v_i)
+                        if not path:
+                            earlier_nodes_loop.add(pr["start"])
+
+                # Emit Phases and runs linearly
+                for p_idx_l, phase_runs in enumerate(phases, 1):
+                    part_counter += 1
+                    phase_title = f"第{_cn_part_num(part_counter)}部　{clean_base}・第{_cn_part_num(p_idx_l)}阶段"
+                    phase_anchor = f"part-phase-{part_counter}"
+                    records.append({
+                        "kind": "part",
+                        "text": phase_title,
+                        "anchor": phase_anchor,
+                    })
+                    active_event_key = None
+                    chapter_has_body = False
+                    chapter_body_chars = 0
+                    pending_pre_title = ""
+
+                    # Pick initial chapter title if Phase opens with a non-event milestone or end_true
+                    first_pr = phase_runs[0]
+                    if first_pr["hit_end_true"]:
+                        et_nid = next(
+                            (x for x in first_pr["run_nodes"] if nodes[x].get("node_type") == "end_true"),
+                            first_pr["end"],
+                        )
+                        et_evt = _extract_event_heading(nodes[et_nid])
+                        et_title = et_evt[1] if et_evt else display_title(et_nid)
+                        active_event_key = et_evt[0] if et_evt else f"end:{et_title}"
+                        records.append({"kind": "pagebreak", "chapter_title": et_title})
+                    elif first_pr["new_phase_hits"]:
+                        m_nid = first_pr["new_phase_hits"][0]
+                        if _extract_event_heading(nodes[m_nid]) is None:
+                            records.append({
+                                "kind": "pagebreak",
+                                "chapter_title": display_title(m_nid),
+                            })
+
+                    for pr_idx, pr in enumerate(phase_runs):
+                        rno = pr["run_no"]
+                        path = pr["path"]
+                        run_nodes = pr["run_nodes"]
+
+                        if pr_idx > 0 and chapter_has_body:
+                            records.append({
+                                "kind": "section",
+                                "role": "scene_sep",
+                                "text": "— ✦ —",
+                            })
+                            _emit_soft_pagebreak()
+
+                        start_step = 0
+                        if rno in run_save_step:
+                            sp_idx = run_save_step[rno]
+                            sp_nid, sp_edge, _ = path[sp_idx]
+                            sp_num = sp_num_by_node.get(sp_nid)
+                            if sp_num is not None:
+                                sp_anchor = f"save-{sp_num:02d}"
+                                sp_title = display_title(sp_nid)
+                                cont_lbl = f"◆从「存档 {sp_num:02d}」继续（{sp_title}） ↩"
+                                records.append({
+                                    "kind": "section",
+                                    "role": "jump_only",
+                                    "text": cont_lbl,
+                                    "links": [{"label": cont_lbl, "target": sp_anchor}],
+                                })
+                                sp_choice = (sp_edge.get("choice_text") or "").strip()
+                                if sp_choice:
+                                    records.append({"kind": "choice", "text": sp_choice})
+                            start_step = sp_idx + 1
+
+                        skipped_run: list[str] = []
+
+                        def _flush_loop_skipped() -> None:
+                            if not skipped_run:
+                                return
+                            sub_nids = [
+                                x for x in skipped_run if _node_has_substantive_body(nodes[x])
+                            ]
+                            first_anchor = ""
+                            for x in sub_nids:
+                                if node_anchor_map.get(x):
+                                    first_anchor = node_anchor_map[x]
+                                    break
+                            if not first_anchor:
+                                for x in skipped_run:
+                                    first_anchor = node_anchor_map.get(x) or fallback_anchor_map.get(x) or ""
+                                    if first_anchor:
+                                        break
+                            if sub_nids and first_anchor:
+                                if len(sub_nids) == 1:
+                                    ff_lbl = f"▸ [快进略过已读：「{display_title(sub_nids[0])}」 ↩]"
+                                else:
+                                    ff_lbl = (
+                                        f"▸ [快进略过已读：「{display_title(sub_nids[0])}」～"
+                                        f"「{display_title(sub_nids[-1])}」（共 {len(sub_nids)} 节） ↩]"
+                                    )
+                                records.append({
+                                    "kind": "section",
+                                    "role": "jump_only",
+                                    "text": ff_lbl,
+                                    "links": [{"label": ff_lbl, "target": first_anchor}],
+                                })
+                                ff_blocks_by_route[rid] += 1
+                            skipped_run.clear()
+
+                        for step_i in range(start_step, len(run_nodes)):
+                            u = run_nodes[step_i]
+                            e_out = path[step_i][1] if step_i < len(path) else None
+                            choice_txt = (e_out.get("choice_text") or "").strip() if e_out else ""
+
+                            if u in emitted_main:
+                                skipped_run.append(u)
+                                if choice_txt:
+                                    _flush_loop_skipped()
+                                    records.append({"kind": "choice", "text": choice_txt})
+                                continue
+
+                            _prepare_node_boundary(
+                                u,
+                                allow_l1_events=True,
+                                allow_soft=True,
+                                part_key=f"loop_{rid}_p{p_idx_l}",
+                                search_pre_global=True,
+                                min_l1_split_chars=500,
+                            )
+                            _flush_loop_skipped()
+                            emitted_main.add(u)
+
+                            if not _node_has_substantive_body(nodes[u]):
+                                emission_counts[u] += 1
+                                if u in save_nodes_routes and u not in sp_num_by_node:
+                                    sp_a = _register_save_marker(u)
+                                    node_anchor_map[u] = sp_a
+                                    last_valid_anchor = sp_a
+                                if choice_txt:
+                                    ch_rec: dict[str, Any] = {"kind": "choice", "text": choice_txt}
+                                    if u not in node_anchor_map:
+                                        u_a = f"node-{u}"
+                                        ch_rec["anchor"] = u_a
+                                        node_anchor_map[u] = u_a
+                                        last_valid_anchor = u_a
+                                    records.append(ch_rec)
+                                elif u not in node_anchor_map and last_valid_anchor:
+                                    fallback_anchor_map[u] = last_valid_anchor
+                                continue
+
+                            u_anchor = emit_node_body(
+                                u,
+                                part_title=phase_title,
+                                part_key=f"loop_{rid}_p{p_idx_l}",
+                                force_anchor=True,
+                                search_pre_global=True,
+                            )
+                            chapter_has_body = True
+                            chapter_body_chars += int(nodes[u].get("char_count") or 0)
+                            emitted_pre_order.append(u)
+                            if u_anchor:
+                                last_valid_anchor = u_anchor
+
+                            for de in out_edges.get(u, []):
+                                d_dst = de["dst_node"]
+                                if (de.get("is_dead_end") or d_dst in dead_end_nodes) and d_dst in nodes:
+                                    pending_node_anchors.setdefault(d_dst, f"badend-{d_dst}")
+                                    if u_anchor:
+                                        dead_backlinks[d_dst].append((display_title(u), u_anchor))
+                                    if d_dst not in dead_end_queue:
+                                        dead_end_queue.append(d_dst)
+
+                            if u in save_nodes_routes and u not in sp_num_by_node:
+                                _register_save_marker(u)
+                            if choice_txt:
+                                records.append({"kind": "choice", "text": choice_txt})
+
+                        _flush_loop_skipped()
+
+                loop_reports.append({
+                    "route_id": rid,
+                    "entry_node": r_entry,
+                    "loop_hub": loop_hub,
+                    "discovered_persistent_vars": sorted(v_persist),
+                    "total_runs": len(planned_runs),
+                    "phases_count": len(phases),
+                    "runs": [
+                        {
+                            "run_no": pr["run_no"],
+                            "start": pr["start"],
+                            "end": pr["end"],
+                            "nodes_count": len(pr["run_nodes"]),
+                            "new_persistent_vars": pr["new_persist"],
+                            "new_hub_hits": pr["new_hub_hits"],
+                            "hit_end_true": pr["hit_end_true"],
+                        }
+                        for pr in planned_runs
+                    ],
+                })
+            report["loop_unrolling"] = loop_reports
+        else:
+            # 1. Solve pre-route paths sequentially, propagating clear flags
+            all_route_entries = {r["entry"] for r in walkthrough_routes} | {
+                se["entry"] for r in walkthrough_routes for se in r.get("extra_entries") or []
+            }
+            persistent_state: dict[str, int] = {}
+            prior_paths: list[list[tuple[str, dict[str, Any], str]]] = []
+            solved_subroutes: list[tuple[int, int, dict[str, Any], dict[str, Any], list[tuple[str, dict[str, Any], str]]]] = []
+
+            flat_subs: list[tuple[int, int, dict[str, Any], dict[str, Any]]] = []
+            for r_idx, r in enumerate(walkthrough_routes):
+                sub_list = [
+                    {
+                        "entry": r["entry"],
+                        "divider_title": r["divider_title"],
+                        "target_ends": r["target_ends"],
+                        "clear_effects": r["clear_effects"],
+                    }
+                ] + list(r.get("extra_entries") or [])
+                for sub_idx, sub in enumerate(sub_list):
+                    flat_subs.append((r_idx, sub_idx, r, sub))
+
+            for seq_idx, (r_idx, sub_idx, r, sub) in enumerate(flat_subs):
+                if r.get("standalone"):
+                    path: list[tuple[str, dict[str, Any], str]] = []
+                else:
+                    later_entries = {
+                        s_sub["entry"]
+                        for s_i, (_, _, s_r, s_sub) in enumerate(flat_subs)
+                        if s_i > seq_idx and not s_r.get("standalone")
+                    } - {sub["entry"]}
+                    path, _ = _solve_pre_route_path(
+                        entry_node,
+                        sub["entry"],
+                        sub["target_ends"],
+                        persistent_state,
+                        later_entries,
+                        prior_paths,
+                        nodes,
+                        out_edges,
+                        surviving_nodes,
+                    )
+                    prior_paths.append(path)
+                    persistent_state = _apply_effects(sub["clear_effects"], persistent_state)
+                solved_subroutes.append((r_idx, sub_idx, r, sub, path))
+
+            # 2. Compute save points across earlier pre-route paths and route interiors
+            earlier_edges: dict[str, set[str]] = defaultdict(set)
+            earlier_nodes: set[str] = set()
+            route_save_step: dict[tuple[int, int], int] = {}
+
+            def _collect_route_interior(sub_entry: str) -> tuple[set[str], list[tuple[str, str]]]:
+                other_entries = all_route_entries - {sub_entry}
+                seen_sub: set[str] = set()
+                edges_sub: list[tuple[str, str]] = []
+                dq_sub = deque([sub_entry])
+                while dq_sub:
+                    u = dq_sub.popleft()
+                    if u in seen_sub or u not in surviving_nodes:
+                        continue
+                    if u != sub_entry and u in other_entries:
+                        continue
+                    seen_sub.add(u)
+                    for e in out_edges.get(u, []):
+                        if e.get("is_dead_end"):
+                            continue
+                        v = e["dst_node"]
+                        if v not in surviving_nodes:
+                            continue
+                        if v in other_entries:
+                            continue
+                        edges_sub.append((u, v))
+                        if v not in seen_sub:
+                            dq_sub.append(v)
+                return seen_sub, edges_sub
+
+            for seq_idx, (r_idx, sub_idx, r, sub, path) in enumerate(solved_subroutes):
+                if r.get("standalone"):
+                    continue
+                if seq_idx > 0 and path:
+                    sp_idx: int | None = None
+                    for step_i in range(len(path) - 1, -1, -1):
+                        u, _e, v = path[step_i]
+                        if u in earlier_nodes and v not in earlier_edges[u]:
+                            sp_idx = step_i
+                            break
+                    if sp_idx is None:
+                        for step_i in range(len(path) - 1, -1, -1):
+                            if path[step_i][0] in earlier_nodes:
+                                sp_idx = step_i
+                                break
+                    if sp_idx is not None:
+                        route_save_step[(r_idx, sub_idx)] = sp_idx
+                        sp_nid = path[sp_idx][0]
+                        r_short = re.sub(r"^■\s*", "", sub["divider_title"]).strip()
+                        if r_short not in save_nodes_routes[sp_nid]:
+                            save_nodes_routes[sp_nid].append(r_short)
+                for u, _e, v in path:
+                    earlier_edges[u].add(v)
+                    earlier_nodes.add(u)
+                    earlier_nodes.add(v)
+                int_nodes, int_edges = _collect_route_interior(sub["entry"])
+                earlier_nodes.update(int_nodes)
+                for u, v in int_edges:
+                    earlier_edges[u].add(v)
+
+            # 3. Compile each walkthrough route in order
+            cur_emitted_r_idx: int | None = None
+            for r_idx, sub_idx, r, sub, path in solved_subroutes:
+                rid = r["id"]
+                p_norm = part_by_id[rid]
+                r_entry = sub["entry"]
+                if cur_emitted_r_idx != r_idx:
+                    cur_emitted_r_idx = r_idx
+                    records.append({
+                        "kind": "part",
+                        "text": r["part_title"],
+                        "anchor": p_norm["_anchor"],
+                    })
+                    active_event_key = None
+                    chapter_has_body = False
+                    chapter_body_chars = 0
+                    pending_pre_title = ""
+
+                if r.get("standalone"):
+                    if sub_idx > 0:
+                        if _extract_event_heading(nodes[r_entry]) is None:
+                            records.append({
+                                "kind": "pagebreak",
+                                "chapter_title": sub["divider_title"],
+                                "anchor": f"route-entry-{r_entry}",
+                            })
+                            chapter_has_body = False
+                            chapter_body_chars = 0
+                        elif chapter_has_body:
+                            _emit_soft_pagebreak()
+                    compile_segment(r_entry, p_norm, set())
+                    continue
+
+                skipped_run_nonloop: list[str] = []
+
+                def _flush_skipped_run() -> None:
+                    if not skipped_run_nonloop:
+                        return
+                    sub_nids = [
+                        x for x in skipped_run_nonloop if _node_has_substantive_body(nodes[x])
+                    ]
+                    first_anchor = ""
+                    for x in sub_nids:
+                        if node_anchor_map.get(x):
+                            first_anchor = node_anchor_map[x]
+                            break
+                    if not first_anchor:
+                        for x in skipped_run_nonloop:
+                            first_anchor = node_anchor_map.get(x) or fallback_anchor_map.get(x) or ""
+                            if first_anchor:
+                                break
+                    if sub_nids and first_anchor:
+                        if len(sub_nids) == 1:
+                            ff_lbl = f"▸ [快进略过已读：「{display_title(sub_nids[0])}」 ↩]"
+                        else:
+                            ff_lbl = (
+                                f"▸ [快进略过已读：「{display_title(sub_nids[0])}」～"
+                                f"「{display_title(sub_nids[-1])}」（共 {len(sub_nids)} 节） ↩]"
+                            )
+                        records.append({
+                            "kind": "section",
+                            "role": "jump_only",
+                            "text": ff_lbl,
+                            "links": [{"label": ff_lbl, "target": first_anchor}],
+                        })
+                        ff_blocks_by_route[rid] += 1
+                    skipped_run_nonloop.clear()
+
+                save_banner_rec: tuple[dict[str, Any], dict[str, Any] | None] | None = None
+                if (r_idx, sub_idx) in route_save_step:
+                    sp_idx = route_save_step[(r_idx, sub_idx)]
+                    sp_nid, sp_edge, _ = path[sp_idx]
+                    sp_num = sp_num_by_node.get(sp_nid)
+                    if sp_num is not None:
+                        sp_anchor = f"save-{sp_num:02d}"
+                        sp_title = display_title(sp_nid)
+                        cont_lbl = f"◆从「存档 {sp_num:02d}」继续（{sp_title}） ↩"
+                        jump_rec = {
+                            "kind": "section",
+                            "role": "jump_only",
+                            "text": cont_lbl,
+                            "links": [{"label": cont_lbl, "target": sp_anchor}],
+                        }
+                        sp_choice = (sp_edge.get("choice_text") or "").strip()
+                        ch_rec_sp = {"kind": "choice", "text": sp_choice} if sp_choice else None
+                        has_unemitted_tail = any(
+                            path[i][0] not in emitted_main for i in range(sp_idx + 1, len(path))
+                        )
+                        if sub_idx == 0 or has_unemitted_tail:
+                            records.append({
+                                "kind": "pagebreak",
+                                "chapter_title": f"前导剧情（从存档 {sp_num:02d} 继续）",
+                            })
+                            records.append(jump_rec)
+                            if ch_rec_sp is not None:
+                                records.append(ch_rec_sp)
+                        else:
+                            save_banner_rec = (jump_rec, ch_rec_sp)
+                    start_step = sp_idx + 1
+                else:
+                    if path and sub_idx == 0:
+                        pending_pre_title = "前导剧情（序章～共通线）"
+                    start_step = 0
+
+                for step_i in range(start_step, len(path)):
+                    u, e, _v = path[step_i]
+                    choice_txt = (e.get("choice_text") or "").strip()
+
+                    if u in emitted_main:
+                        skipped_run_nonloop.append(u)
+                        if choice_txt:
+                            _flush_skipped_run()
+                            records.append({"kind": "choice", "text": choice_txt})
+                        continue
+
+                    _prepare_node_boundary(
+                        u,
+                        allow_l1_events=True,
+                        allow_soft=True,
+                        part_key=f"pre_{rid}",
+                        search_pre_global=True,
+                    )
+                    _flush_skipped_run()
+                    emitted_main.add(u)
+
+                    if not _node_has_substantive_body(nodes[u]):
+                        emission_counts[u] += 1
+                        if u in save_nodes_routes and u not in sp_num_by_node:
+                            sp_a = _register_save_marker(u)
+                            node_anchor_map[u] = sp_a
+                            last_valid_anchor = sp_a
+                        if choice_txt:
+                            ch_rec_nl: dict[str, Any] = {"kind": "choice", "text": choice_txt}
+                            if u not in node_anchor_map:
+                                u_a = f"node-{u}"
+                                ch_rec_nl["anchor"] = u_a
+                                node_anchor_map[u] = u_a
+                                last_valid_anchor = u_a
+                            records.append(ch_rec_nl)
+                        elif u not in node_anchor_map and last_valid_anchor:
+                            fallback_anchor_map[u] = last_valid_anchor
+                        continue
+
+                    u_anchor = emit_node_body(
+                        u,
+                        part_title=r["part_title"],
+                        part_key=f"pre_{rid}",
+                        force_anchor=True,
+                        search_pre_global=True,
+                    )
+                    chapter_has_body = True
+                    chapter_body_chars += int(nodes[u].get("char_count") or 0)
+                    emitted_pre_order.append(u)
+                    if u_anchor:
+                        last_valid_anchor = u_anchor
+
+                    # Silently queue dead ends branching off pre-route nodes with backlinks
+                    for de in out_edges.get(u, []):
+                        d_dst = de["dst_node"]
+                        if (de.get("is_dead_end") or d_dst in dead_end_nodes) and d_dst in nodes:
+                            pending_node_anchors.setdefault(d_dst, f"badend-{d_dst}")
+                            if u_anchor:
+                                dead_backlinks[d_dst].append((display_title(u), u_anchor))
+                            if d_dst not in dead_end_queue:
+                                dead_end_queue.append(d_dst)
+
+                    if u in save_nodes_routes and u not in sp_num_by_node:
+                        _register_save_marker(u)
+                    if choice_txt:
+                        records.append({"kind": "choice", "text": choice_txt})
+
+                _flush_skipped_run()
+
+                # Enter personal route divider & expand multi-choice / diff branches
+                pending_pre_title = ""
                 records.append({
                     "kind": "pagebreak",
-                    "chapter_title": f"前导剧情（从存档 {sp_num:02d} 继续）",
+                    "chapter_title": sub["divider_title"],
+                    "anchor": f"route-entry-{r_entry}",
                 })
-                cont_lbl = f"◆从「存档 {sp_num:02d}」继续（{sp_title}） ↩"
-                records.append({
-                    "kind": "section",
-                    "role": "jump_only",
-                    "text": cont_lbl,
-                    "links": [{"label": cont_lbl, "target": sp_anchor}],
-                })
-                sp_choice = (sp_edge.get("choice_text") or "").strip()
-                if sp_choice:
-                    records.append({"kind": "choice", "text": sp_choice})
-                start_step = sp_idx + 1
-            else:
-                if path:
-                    pending_pre_title = "前导剧情（序章～共通线）"
-                start_step = 0
-
-            for step_i in range(start_step, len(path)):
-                u, e, _v = path[step_i]
-                choice_txt = (e.get("choice_text") or "").strip()
-
-                if u in emitted_main:
-                    skipped_run.append(u)
-                    if choice_txt:
-                        _flush_skipped_run()
-                        records.append({"kind": "choice", "text": choice_txt})
-                    continue
-
-                _prepare_node_boundary(
-                    u,
-                    allow_l1_events=True,
-                    allow_soft=True,
-                    part_key=f"pre_{rid}",
-                    search_pre_global=True,
-                )
-                _flush_skipped_run()
-                emitted_main.add(u)
-
-                if not _node_has_substantive_body(nodes[u]):
-                    emission_counts[u] += 1
-                    if u in save_nodes_routes and u not in sp_num_by_node:
-                        sp_a = _register_save_marker(u)
-                        node_anchor_map[u] = sp_a
-                        last_valid_anchor = sp_a
-                    if choice_txt:
-                        ch_rec: dict[str, Any] = {"kind": "choice", "text": choice_txt}
-                        if u not in node_anchor_map:
-                            u_a = f"node-{u}"
-                            ch_rec["anchor"] = u_a
-                            node_anchor_map[u] = u_a
-                            last_valid_anchor = u_a
-                        records.append(ch_rec)
-                    elif u not in node_anchor_map and last_valid_anchor:
-                        fallback_anchor_map[u] = last_valid_anchor
-                    continue
-
-                u_anchor = emit_node_body(
-                    u,
-                    part_title=r["part_title"],
-                    part_key=f"pre_{rid}",
-                    force_anchor=True,
-                    search_pre_global=True,
-                )
-                chapter_has_body = True
-                emitted_pre_order.append(u)
-                if u_anchor:
-                    last_valid_anchor = u_anchor
-
-                # Silently queue dead ends branching off pre-route nodes with backlinks
-                for de in out_edges.get(u, []):
-                    d_dst = de["dst_node"]
-                    if (de.get("is_dead_end") or d_dst in dead_end_nodes) and d_dst in nodes:
-                        pending_node_anchors.setdefault(d_dst, f"badend-{d_dst}")
-                        if u_anchor:
-                            dead_backlinks[d_dst].append((display_title(u), u_anchor))
-                        if d_dst not in dead_end_queue:
-                            dead_end_queue.append(d_dst)
-
-                if u in save_nodes_routes and u not in sp_num_by_node:
-                    _register_save_marker(u)
-                if choice_txt:
-                    records.append({"kind": "choice", "text": choice_txt})
-
-            _flush_skipped_run()
-
-            # Enter personal route divider & expand multi-choice / diff branches
-            pending_pre_title = ""
-            records.append({
-                "kind": "pagebreak",
-                "chapter_title": r["divider_title"],
-                "anchor": f"route-entry-{r_entry}",
-            })
-            chapter_has_body = False
-            compile_segment(r_entry, p_norm, set())
+                if save_banner_rec is not None:
+                    records.append(save_banner_rec[0])
+                    if save_banner_rec[1] is not None:
+                        records.append(save_banner_rec[1])
+                chapter_has_body = False
+                chapter_body_chars = 0
+                compile_segment(r_entry, p_norm, set())
 
         # 4. Appendix 1: Unread choices & unvisited pre-route variants (sorted ascending by unread chars)
         unread_nodes = surviving_nodes - emitted_main
@@ -3056,6 +4139,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("book_id", help="Book ID in StoryGraphDB")
     parser.add_argument("--db", type=Path, default=DEFAULT_DB_PATH, help="SQLite DB path")
     parser.add_argument("--emit", action="store_true", help="Write compiled records via emit.write_book")
+    parser.add_argument("--out-root", help="Override output root name for --emit")
     parser.add_argument("--epub", type=Path, help="Build EPUB directly to this path")
     parser.add_argument("--no-llm", action="store_true", help="Disable live magpie LLM calls (use cache + heuristic)")
     parser.add_argument(
@@ -3074,7 +4158,9 @@ def main(argv: list[str] | None = None) -> int:
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
     if args.emit:
-        out_root = f"{book['book_id']}-walkthrough" if args.mode == "walkthrough" else book["book_id"]
+        out_root = args.out_root or (
+            f"{book['book_id']}-walkthrough" if args.mode == "walkthrough" else book["book_id"]
+        )
         emit.write_book(
             root=out_root,
             records=records,
