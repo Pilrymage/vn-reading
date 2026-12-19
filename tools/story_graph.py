@@ -10,13 +10,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import sqlite3
 import sys
+import time
 import zlib
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Iterator
+from typing import Any, Callable, Iterator, TypeVar
 
 DEFAULT_DB_PATH = Path(__file__).resolve().parent.parent / "data" / "story_graphs.sqlite"
 VALID_NODE_TYPES = ("scene", "hub", "end_true", "end_good", "end_bad")
@@ -134,6 +136,32 @@ def _compute_counts(records: list[dict[str, Any]]) -> tuple[int, int]:
     return chars, len(records)
 
 
+_T = TypeVar("_T")
+
+
+def _is_lock_error(exc: sqlite3.OperationalError) -> bool:
+    msg = str(exc).lower()
+    return "locked" in msg or "busy" in msg
+
+
+def _run_with_lock_retry(
+    fn: Callable[[], _T],
+    max_retries: int = 12,
+    base_delay: float = 0.1,
+    max_delay: float = 30.0,
+) -> _T:
+    """Retry database operations on transient SQLite locked/busy errors."""
+    for attempt in range(max_retries + 1):
+        try:
+            return fn()
+        except sqlite3.OperationalError as exc:
+            if attempt >= max_retries or not _is_lock_error(exc):
+                raise
+            delay = min(max_delay, base_delay * (2 ** attempt)) * random.uniform(0.5, 1.5)
+            time.sleep(min(max_delay, delay))
+    raise RuntimeError("Unreachable retry loop exit")
+
+
 class StoryGraphDB:
     """SQLite-backed directed multigraph store for story scripts."""
 
@@ -143,9 +171,17 @@ class StoryGraphDB:
     @contextmanager
     def _connect(self) -> Iterator[sqlite3.Connection]:
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
-        conn = sqlite3.connect(str(self.db_path))
+        conn = sqlite3.connect(str(self.db_path), timeout=60.0)
         try:
             conn.row_factory = sqlite3.Row
+            conn.execute("PRAGMA busy_timeout = 60000;")
+            try:
+                cur_mode = conn.execute("PRAGMA journal_mode;").fetchone()
+                if not cur_mode or str(cur_mode[0]).lower() != "wal":
+                    conn.execute("PRAGMA journal_mode = WAL;")
+            except sqlite3.OperationalError:
+                # Safe fallback on read-only DBs or transient WAL-switch contention
+                pass
             conn.execute("PRAGMA foreign_keys = ON;")
             with conn:
                 yield conn
@@ -154,8 +190,11 @@ class StoryGraphDB:
 
     def init_schema(self) -> None:
         """Create tables and indexes if they do not exist."""
-        with self._connect() as conn:
-            conn.executescript(SCHEMA_SQL)
+        def _do() -> None:
+            with self._connect() as conn:
+                conn.executescript(SCHEMA_SQL)
+
+        _run_with_lock_retry(_do)
 
     def replace_book(
         self,
@@ -247,109 +286,115 @@ class StoryGraphDB:
         valid_node_ids = {r[1] for r in node_rows}
 
         now = _utc_now()
-        with self._connect() as conn:
-            # Preserve cached branch_judgments whose endpoints still exist in the new graph
-            preserved_judgments = [
-                (
-                    r["book_id"],
-                    r["node_a"],
-                    r["node_b"],
-                    r["line_sim"],
-                    r["char_sim"],
-                    r["same_source"],
-                    r["merge_mode"],
-                    r["model"],
-                    r["reason"],
-                    r["updated_at"],
-                )
-                for r in conn.execute(
-                    """
-                    SELECT book_id, node_a, node_b, line_sim, char_sim,
-                           same_source, merge_mode, model, reason, updated_at
-                    FROM branch_judgments
-                    WHERE book_id = ?
-                    """,
-                    (book_id,),
-                ).fetchall()
-                if r["node_a"] in valid_node_ids and r["node_b"] in valid_node_ids
-            ]
-            preserved_hunk_judgments = [
-                (
-                    r["book_id"],
-                    r["base_node"],
-                    r["var_node"],
-                    r["hunk_hash"],
-                    r["same_meaning"],
-                    r["model"],
-                    r["updated_at"],
-                )
-                for r in conn.execute(
-                    """
-                    SELECT book_id, base_node, var_node, hunk_hash,
-                           same_meaning, model, updated_at
-                    FROM diff_hunk_judgments
-                    WHERE book_id = ?
-                    """,
-                    (book_id,),
-                ).fetchall()
-                if r["base_node"] in valid_node_ids and r["var_node"] in valid_node_ids
-            ]
 
-            conn.execute("DELETE FROM books WHERE book_id = ?", (book_id,))
-            conn.execute(
-                """
-                INSERT INTO books (book_id, title, engine, entry_node, config_json, updated_at)
-                VALUES (?, ?, ?, ?, ?, ?)
-                """,
-                (book_id, title, engine, entry_node, config_json, now),
-            )
-            conn.executemany(
-                """
-                INSERT INTO nodes (
-                    book_id, node_id, title, node_type, char_count, record_count, payload_zlib
-                ) VALUES (?, ?, ?, ?, ?, ?, ?)
-                """,
-                node_rows,
-            )
-            conn.executemany(
-                """
-                INSERT INTO edges (
-                    book_id, src_node, dst_node, order_idx, edge_type,
-                    choice_text, condition, effects_json, is_dead_end
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
-                """,
-                edge_rows,
-            )
-            if asset_rows:
-                conn.executemany(
+        def _do_replace() -> None:
+            self.init_schema()
+            with self._connect() as conn:
+                conn.execute("BEGIN IMMEDIATE;")
+                # Preserve cached branch_judgments whose endpoints still exist in the new graph
+                preserved_judgments = [
+                    (
+                        r["book_id"],
+                        r["node_a"],
+                        r["node_b"],
+                        r["line_sim"],
+                        r["char_sim"],
+                        r["same_source"],
+                        r["merge_mode"],
+                        r["model"],
+                        r["reason"],
+                        r["updated_at"],
+                    )
+                    for r in conn.execute(
+                        """
+                        SELECT book_id, node_a, node_b, line_sim, char_sim,
+                               same_source, merge_mode, model, reason, updated_at
+                        FROM branch_judgments
+                        WHERE book_id = ?
+                        """,
+                        (book_id,),
+                    ).fetchall()
+                    if r["node_a"] in valid_node_ids and r["node_b"] in valid_node_ids
+                ]
+                preserved_hunk_judgments = [
+                    (
+                        r["book_id"],
+                        r["base_node"],
+                        r["var_node"],
+                        r["hunk_hash"],
+                        r["same_meaning"],
+                        r["model"],
+                        r["updated_at"],
+                    )
+                    for r in conn.execute(
+                        """
+                        SELECT book_id, base_node, var_node, hunk_hash,
+                               same_meaning, model, updated_at
+                        FROM diff_hunk_judgments
+                        WHERE book_id = ?
+                        """,
+                        (book_id,),
+                    ).fetchall()
+                    if r["base_node"] in valid_node_ids and r["var_node"] in valid_node_ids
+                ]
+
+                conn.execute("DELETE FROM books WHERE book_id = ?", (book_id,))
+                conn.execute(
                     """
-                    INSERT INTO assets (
-                        book_id, asset_id, group_id, variant_idx, rel_path,
-                        mime, width, height, caption, is_cover
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    INSERT INTO books (book_id, title, engine, entry_node, config_json, updated_at)
+                    VALUES (?, ?, ?, ?, ?, ?)
                     """,
-                    asset_rows,
+                    (book_id, title, engine, entry_node, config_json, now),
                 )
-            if preserved_judgments:
                 conn.executemany(
                     """
-                    INSERT INTO branch_judgments (
-                        book_id, node_a, node_b, line_sim, char_sim,
-                        same_source, merge_mode, model, reason, updated_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                    """,
-                    preserved_judgments,
-                )
-            if preserved_hunk_judgments:
-                conn.executemany(
-                    """
-                    INSERT INTO diff_hunk_judgments (
-                        book_id, base_node, var_node, hunk_hash,
-                        same_meaning, model, updated_at
+                    INSERT INTO nodes (
+                        book_id, node_id, title, node_type, char_count, record_count, payload_zlib
                     ) VALUES (?, ?, ?, ?, ?, ?, ?)
                     """,
-                    preserved_hunk_judgments,
+                    node_rows,
                 )
+                conn.executemany(
+                    """
+                    INSERT INTO edges (
+                        book_id, src_node, dst_node, order_idx, edge_type,
+                        choice_text, condition, effects_json, is_dead_end
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    """,
+                    edge_rows,
+                )
+                if asset_rows:
+                    conn.executemany(
+                        """
+                        INSERT INTO assets (
+                            book_id, asset_id, group_id, variant_idx, rel_path,
+                            mime, width, height, caption, is_cover
+                        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        """,
+                        asset_rows,
+                    )
+                if preserved_judgments:
+                    conn.executemany(
+                        """
+                        INSERT INTO branch_judgments (
+                            book_id, node_a, node_b, line_sim, char_sim,
+                            same_source, merge_mode, model, reason, updated_at
+                        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        """,
+                        preserved_judgments,
+                    )
+                if preserved_hunk_judgments:
+                    conn.executemany(
+                        """
+                        INSERT INTO diff_hunk_judgments (
+                            book_id, base_node, var_node, hunk_hash,
+                            same_meaning, model, updated_at
+                        ) VALUES (?, ?, ?, ?, ?, ?, ?)
+                        """,
+                        preserved_hunk_judgments,
+                    )
+
+        _run_with_lock_retry(_do_replace)
 
     def load_book(self, book_id: str) -> dict[str, Any]:
         """Load a complete book (metadata, decompressed nodes, and ordered edges)."""
@@ -623,24 +668,29 @@ class StoryGraphDB:
             ))
         if not rows:
             return 0
-        with self._connect() as conn:
-            conn.executemany(
-                """
-                INSERT INTO branch_judgments (
-                    book_id, node_a, node_b, line_sim, char_sim,
-                    same_source, merge_mode, model, reason, updated_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                ON CONFLICT(book_id, node_a, node_b) DO UPDATE SET
-                    line_sim = excluded.line_sim,
-                    char_sim = excluded.char_sim,
-                    same_source = excluded.same_source,
-                    merge_mode = excluded.merge_mode,
-                    model = excluded.model,
-                    reason = excluded.reason,
-                    updated_at = excluded.updated_at
-                """,
-                rows,
-            )
+
+        def _do_upsert() -> None:
+            with self._connect() as conn:
+                conn.execute("BEGIN IMMEDIATE;")
+                conn.executemany(
+                    """
+                    INSERT INTO branch_judgments (
+                        book_id, node_a, node_b, line_sim, char_sim,
+                        same_source, merge_mode, model, reason, updated_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    ON CONFLICT(book_id, node_a, node_b) DO UPDATE SET
+                        line_sim = excluded.line_sim,
+                        char_sim = excluded.char_sim,
+                        same_source = excluded.same_source,
+                        merge_mode = excluded.merge_mode,
+                        model = excluded.model,
+                        reason = excluded.reason,
+                        updated_at = excluded.updated_at
+                    """,
+                    rows,
+                )
+
+        _run_with_lock_retry(_do_upsert)
         return len(rows)
 
     def load_diff_hunk_judgments(
@@ -696,20 +746,25 @@ class StoryGraphDB:
             ))
         if not payload_rows:
             return 0
-        with self._connect() as conn:
-            conn.executemany(
-                """
-                INSERT INTO diff_hunk_judgments (
-                    book_id, base_node, var_node, hunk_hash,
-                    same_meaning, model, updated_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?)
-                ON CONFLICT(book_id, base_node, var_node, hunk_hash) DO UPDATE SET
-                    same_meaning = excluded.same_meaning,
-                    model = excluded.model,
-                    updated_at = excluded.updated_at
-                """,
-                payload_rows,
-            )
+
+        def _do_upsert_hunks() -> None:
+            with self._connect() as conn:
+                conn.execute("BEGIN IMMEDIATE;")
+                conn.executemany(
+                    """
+                    INSERT INTO diff_hunk_judgments (
+                        book_id, base_node, var_node, hunk_hash,
+                        same_meaning, model, updated_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?)
+                    ON CONFLICT(book_id, base_node, var_node, hunk_hash) DO UPDATE SET
+                        same_meaning = excluded.same_meaning,
+                        model = excluded.model,
+                        updated_at = excluded.updated_at
+                    """,
+                    payload_rows,
+                )
+
+        _run_with_lock_retry(_do_upsert_hunks)
         return len(payload_rows)
 
 
