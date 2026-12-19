@@ -5,10 +5,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 1324893,
   "structure": "平铺",
+  "stem": "YU-NO-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 09:29",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:48",
+  "graph_updated_at": "2026-12-09 09:29",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\014-YU-NO-tree\\YU-NO-tree.epub",
   "name": "YU-NO-tree.epub",
-  "bytes": 1834069,
-  "sha256": "4b8937de55dabec4d459980b23771d717ddcc4a2f5361255bdadfb4658e8c6d2"
+  "bytes": 1626178,
+  "sha256": "3d8cff1d6b8d58e2b22437977811938fa9ad630c471b5e15a507260d4f8adf4a"
  },
  {
   "row": 19,
@@ -16,10 +23,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 391510,
   "structure": "平铺",
-  "path": "F:\\Galgame\\Calibre\\剧情向-知名\\019-Ever 17-tree\\Ever 17-tree.epub",
-  "name": "Ever 17-tree.epub",
-  "bytes": 1015098,
-  "sha256": "6591003e149b11187ccaeac00a1a0c26512cb8ebe214b8466cbb9d7d615b0675"
+  "stem": "Ever17-walkthrough",
+  "variant": "walkthrough",
+  "source": "out",
+  "compiled_at": "2026-12-14 15:49",
+  "time_basis": "record",
+  "built_at": "2026-12-14 15:49",
+  "graph_updated_at": "2026-12-14 15:48",
+  "path": "D:\\github\\vn-reading\\out\\Ever17-walkthrough.epub",
+  "name": "Ever17-walkthrough.epub",
+  "bytes": 17839127,
+  "sha256": "0af44f311f6656034a72d02f09e4e8dc168a26f643ef79ad03318b34395d2335"
  },
  {
   "row": 21,
@@ -27,10 +41,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 653738,
   "structure": "平铺",
+  "stem": "Chaos;Head-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:48",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\021-Chaos;Head-tree\\Chaos;Head-tree.epub",
   "name": "Chaos;Head-tree.epub",
-  "bytes": 20429150,
-  "sha256": "354ef3fb4dfd1ebcea3f07a5d19f082b22745a9d0411a7b22064a203024a025a"
+  "bytes": 20298507,
+  "sha256": "1506dbe00e4c637f991d111a6900f5976d4b5320b331cfdca9cd9854d21ffde0"
  },
  {
   "row": 22,
@@ -38,10 +59,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 880696,
   "structure": "平铺",
+  "stem": "Chaos;Child-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\022-Chaos;Child-tree\\Chaos;Child-tree.epub",
   "name": "Chaos;Child-tree.epub",
-  "bytes": 1537661,
-  "sha256": "2b9eff0a885b3375b848aec6eb1dc8de2ec8522b344145156dfb66c7ad951102"
+  "bytes": 1446046,
+  "sha256": "5d156b3ce04bf0b59b194c53eae1cad9c77bf6e1965a5f0e1456e1dbbbe4c95a"
  },
  {
   "row": 24,
@@ -49,10 +77,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 821468,
   "structure": "平铺",
+  "stem": "Himawari-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\024-Himawari-tree\\Himawari-tree.epub",
   "name": "Himawari-tree.epub",
-  "bytes": 1313220,
-  "sha256": "bc9bd109bced3a7198df7005928cc6bc5b4bf9a2b11c8b303c84cfa0a240ca0a"
+  "bytes": 1192806,
+  "sha256": "22597f26e1d840763e6ae9cf0d67931dd7c74efd20aec966a2cf7928ee11a24f"
  },
  {
   "row": 25,
@@ -60,10 +95,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 742866,
   "structure": "平铺",
+  "stem": "Island-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\025-Island-tree\\Island-tree.epub",
   "name": "Island-tree.epub",
-  "bytes": 1231538,
-  "sha256": "ab9974bfa5431b35beef99b7e3f7edb8dd6b1a51e6a0c77a84682859e85f765f"
+  "bytes": 1158575,
+  "sha256": "98b635667fa4cca96c55636b418b5a117df434b8eb09d65a1d81d83b9b23e6e8"
  },
  {
   "row": 29,
@@ -71,10 +113,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 241346,
   "structure": "平铺",
+  "stem": "Totono-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 08:59",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-09 08:59",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\029-Totono-tree\\Totono-tree.epub",
   "name": "Totono-tree.epub",
-  "bytes": 16866953,
-  "sha256": "a4e0eb7d9d95c728ae518f367b9048f42903a843da1a9ef7f89cfcf94b4a6751"
+  "bytes": 16828184,
+  "sha256": "2ad89ab4bf358eca3360e71e41c3b3743e38af408c90dc99b502b3e790e2b53d"
  },
  {
   "row": 33,
@@ -82,10 +131,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 327340,
   "structure": "平铺",
+  "stem": "Ciconia-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\033-Ciconia-tree\\Ciconia-tree.epub",
   "name": "Ciconia-tree.epub",
-  "bytes": 602698,
-  "sha256": "e3c2ba1fb9a4444118bdb70e61fbbfd3725092b1b42b4295ce73954d148cd7ba"
+  "bytes": 592510,
+  "sha256": "6f3a20a88b1681a8a621b394ceaf36d4f03b75ec71a6489bb6c2e1421e5bd39b"
  },
  {
   "row": 35,
@@ -93,10 +149,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 836947,
   "structure": "平铺",
+  "stem": "Meteor World Actor-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\035-Meteor World Actor-tree\\Meteor World Actor-tree.epub",
   "name": "Meteor World Actor-tree.epub",
-  "bytes": 25286572,
-  "sha256": "7451323d34ee4c5401643669283203af94aa2d966ae5659a5a19f7cb456f1398"
+  "bytes": 25149888,
+  "sha256": "9a5f20c7c432902b514d33d884796040c9e3d2045b3db83b93799dd4b47ec511"
  },
  {
   "row": 36,
@@ -104,10 +167,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 909902,
   "structure": "平铺",
+  "stem": "Robotics;Notes-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\036-Robotics;Notes-tree\\Robotics;Notes-tree.epub",
   "name": "Robotics;Notes-tree.epub",
-  "bytes": 1485939,
-  "sha256": "72548307272aafcc1749ad36bc789d6b3e87432175f2c036086fb1d77b14e018"
+  "bytes": 1393089,
+  "sha256": "2e964fd9d81037fe79a98b8ee8f321c30f5f46d1e766e96d1144cce21534e7f8"
  },
  {
   "row": 37,
@@ -115,10 +185,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 436389,
   "structure": "平铺",
+  "stem": "Iwaihime-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\037-Iwaihime-tree\\Iwaihime-tree.epub",
   "name": "Iwaihime-tree.epub",
-  "bytes": 706662,
-  "sha256": "9c5b025c1f34336e089c5d5824c9450a09dea95d0cb465f8425c434f213672ed"
+  "bytes": 668573,
+  "sha256": "af80b247bb3fe56088ce9d346e80c19290b763785588c203f099c317c8853d54"
  },
  {
   "row": 38,
@@ -126,10 +203,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 164859,
   "structure": "平铺",
+  "stem": "Adabana Odd Tales-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\038-Adabana Odd Tales-tree\\Adabana Odd Tales-tree.epub",
   "name": "Adabana Odd Tales-tree.epub",
-  "bytes": 466408,
-  "sha256": "cbc951f1cd62c3d758aeb0dfc375ab6b1e30c80c5a9523389d4f32426308ff18"
+  "bytes": 459689,
+  "sha256": "ca6d2f105634b6c4de98b22902018c1fce048a42c22c0a1c156cc5f2d657cf64"
  },
  {
   "row": 39,
@@ -137,10 +221,17 @@
   "category": "剧情向-知名",
   "dialogue_chars": 375604,
   "structure": "平铺",
+  "stem": "Sekien no Inganock-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 10:36",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:49",
+  "graph_updated_at": "2026-12-09 10:36",
   "path": "F:\\Galgame\\Calibre\\剧情向-知名\\039-Sekien no Inganock-tree\\Sekien no Inganock-tree.epub",
   "name": "Sekien no Inganock-tree.epub",
-  "bytes": 11124188,
-  "sha256": "93941c00832dd375e52acefba418b42a1bde032e106620ef1c48de5dcce3e91b"
+  "bytes": 11088202,
+  "sha256": "e0dd411db3359390eb7b48447485f8a4a303bc91cdb68b873ccd5f0b97cd29b5"
  },
  {
   "row": 41,
@@ -148,10 +239,17 @@
   "category": "剧情向-小众",
   "dialogue_chars": 450341,
   "structure": "平铺",
+  "stem": "Shikkoku no Sharnoth-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 10:36",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:50",
+  "graph_updated_at": "2026-12-09 10:36",
   "path": "F:\\Galgame\\Calibre\\剧情向-小众\\041-Shikkoku no Sharnoth-tree\\Shikkoku no Sharnoth-tree.epub",
   "name": "Shikkoku no Sharnoth-tree.epub",
-  "bytes": 21923128,
-  "sha256": "bdb77aef696a97c17d756f8de79f1a64f65ba49e9ec6e07a41c211c5d5d436de"
+  "bytes": 21889852,
+  "sha256": "c8aa53ad2cc35159be0381f27e3c8eb5d0d43977bf9797a8f36e1c1991771170"
  },
  {
   "row": 42,
@@ -159,10 +257,17 @@
   "category": "剧情向-小众",
   "dialogue_chars": 616441,
   "structure": "平铺",
+  "stem": "Cannonball-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:50",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-小众\\042-Cannonball-tree\\Cannonball-tree.epub",
   "name": "Cannonball-tree.epub",
-  "bytes": 1788459,
-  "sha256": "ad6f73412336f5b5ab30233ba1823318d433fc10e36ef56328997c1ac886f9d5"
+  "bytes": 1715809,
+  "sha256": "94860e421613bec790ba790ad097c1b76109d566cf394d0754b8cd6ba0367286"
  },
  {
   "row": 44,
@@ -170,10 +275,17 @@
   "category": "剧情向-小众",
   "dialogue_chars": 644038,
   "structure": "平铺",
+  "stem": "IO-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:50",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-小众\\044-IO-tree\\IO-tree.epub",
   "name": "IO-tree.epub",
-  "bytes": 1120560,
-  "sha256": "f8cbd1314998c695eefb11fe2bcf2d26d4ad127b6aa3a34e2569d8563a3184d0"
+  "bytes": 1045842,
+  "sha256": "62145b8c4093290d133ce81257fe2c09c1880e98a96a8193f854a20df955ef0c"
  },
  {
   "row": 46,
@@ -181,10 +293,17 @@
   "category": "剧情向-小众",
   "dialogue_chars": 644428,
   "structure": "平铺",
+  "stem": "Suika-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 10:33",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:50",
+  "graph_updated_at": "2026-12-09 10:33",
   "path": "F:\\Galgame\\Calibre\\剧情向-小众\\046-Suika-tree\\Suika-tree.epub",
   "name": "Suika-tree.epub",
-  "bytes": 1062641,
-  "sha256": "e25ddd50473c2fc35c87222108136438d82061058b595ef3c39d426ad98c9bee"
+  "bytes": 987038,
+  "sha256": "04e9b669fb119c8f018da5c0e2bd72b8a9928feb9b7804697c295c74a32daadc"
  },
  {
   "row": 48,
@@ -192,10 +311,17 @@
   "category": "剧情向-小众",
   "dialogue_chars": 422783,
   "structure": "平铺",
+  "stem": "Myth-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:50",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\剧情向-小众\\048-Myth-tree\\Myth-tree.epub",
   "name": "Myth-tree.epub",
-  "bytes": 3736726,
-  "sha256": "47190d409ef2bb6d13292742c21154d1bc05ee057f1fccd06a9b9b7834abf612"
+  "bytes": 3702000,
+  "sha256": "868467f3e64e555a174527501ddf439821e82f91459c9ef6d500a8bb4fc6f049"
  },
  {
   "row": 54,
@@ -203,10 +329,17 @@
   "category": "剧情向-小众",
   "dialogue_chars": 738817,
   "structure": "平铺",
+  "stem": "Killer Queen-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:50",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\剧情向-小众\\054-Killer Queen-tree\\Killer Queen-tree.epub",
   "name": "Killer Queen-tree.epub",
-  "bytes": 14984000,
-  "sha256": "e2ae13c101355a2d7a62f47a2f90a411d58663b43da6cf4643dd1b687814d4b2"
+  "bytes": 14880906,
+  "sha256": "d621570f2d83dac4e273c8e9e86573632a3d208f261baa230b64e693492a8cf0"
  },
  {
   "row": 58,
@@ -214,10 +347,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 1179000,
   "structure": "平铺",
+  "stem": "Demonbane-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:51",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\中二向-知名\\058-Demonbane-tree\\Demonbane-tree.epub",
   "name": "Demonbane-tree.epub",
-  "bytes": 17063576,
-  "sha256": "1a98957375859c7f5457da2a7aaabdbc64adee7970532f0fa4f5574c15b7712b"
+  "bytes": 16889260,
+  "sha256": "eb6547d00b651c3b28348f82382aae73739a9834ff0b2daf0faa35229c354f80"
  },
  {
   "row": 59,
@@ -225,10 +365,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 1200672,
   "structure": "平铺",
-  "path": "F:\\Galgame\\Calibre\\中二向-知名\\059-Tsukihime-tree\\Tsukihime-tree.epub",
-  "name": "Tsukihime-tree.epub",
-  "bytes": 9897258,
-  "sha256": "5a49209b30f46fd87abba5ea06773d82fcedd91053eb396d4da2d3e0db2d49ab"
+  "stem": "Tsukihime-walkthrough",
+  "variant": "walkthrough",
+  "source": "out",
+  "compiled_at": "2026-12-11 19:15",
+  "time_basis": "record",
+  "built_at": "2026-12-11 19:15",
+  "graph_updated_at": "2026-12-11 19:14",
+  "path": "D:\\github\\vn-reading\\out\\Tsukihime-walkthrough.epub",
+  "name": "Tsukihime-walkthrough.epub",
+  "bytes": 9859651,
+  "sha256": "88b8e77f01a9d2ad0c037a8ce5df81230d082ba8871c31b82641c45c24fc0f4e"
  },
  {
   "row": 60,
@@ -236,10 +383,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 437277,
   "structure": "平铺",
-  "path": "F:\\Galgame\\Calibre\\中二向-知名\\060-Kagetsu Tohya-tree\\Kagetsu Tohya-tree.epub",
-  "name": "Kagetsu Tohya-tree.epub",
-  "bytes": 5273627,
-  "sha256": "2ba61866c932c463408d2cbf334fa0efbb22b4a87dbc0024c08b9f1f82c2c345"
+  "stem": "KagetsuTohya-walkthrough",
+  "variant": "walkthrough",
+  "source": "out",
+  "compiled_at": "2026-12-12 17:06",
+  "time_basis": "record",
+  "built_at": "2026-12-12 17:06",
+  "graph_updated_at": "2026-12-12 17:06",
+  "path": "D:\\github\\vn-reading\\out\\KagetsuTohya-walkthrough.epub",
+  "name": "KagetsuTohya-walkthrough.epub",
+  "bytes": 5268332,
+  "sha256": "e7ffb4f91274172c0465dbc536e37550acafca81e0135c96078941cc9d00145b"
  },
  {
   "row": 62,
@@ -247,10 +401,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 549414,
   "structure": "平铺",
+  "stem": "Chou Dengeki Stryker-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 09:09",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:51",
+  "graph_updated_at": "2026-12-09 09:09",
   "path": "F:\\Galgame\\Calibre\\中二向-知名\\062-Chou Dengeki Stryker-tree\\Chou Dengeki Stryker-tree.epub",
   "name": "Chou Dengeki Stryker-tree.epub",
-  "bytes": 1086701,
-  "sha256": "de8315cbd1ff238857479ab6fef6f3b888c259afd12408ccab056a14e4d48c63"
+  "bytes": 1066609,
+  "sha256": "d07933e9d1d68a646cb8d52efb2f742917deb36609f9baca74287b76b8f4975c"
  },
  {
   "row": 63,
@@ -258,10 +419,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 133326,
   "structure": "平铺",
+  "stem": "Kikokugai-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:51",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\中二向-知名\\063-Kikokugai-tree\\Kikokugai-tree.epub",
   "name": "Kikokugai-tree.epub",
-  "bytes": 9577467,
-  "sha256": "1a200ef3fa139e1dd3f33828e8cb7a1ca47b1e87e60f31153da90b3a1725b828"
+  "bytes": 9561006,
+  "sha256": "a493afe6b1e55b370f26fa28e2370afd4fdd491af7a0fddc943731a50a880c33"
  },
  {
   "row": 64,
@@ -269,10 +437,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 146139,
   "structure": "平铺",
+  "stem": "Hanachirasu-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:51",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\中二向-知名\\064-Hanachirasu-tree\\Hanachirasu-tree.epub",
   "name": "Hanachirasu-tree.epub",
-  "bytes": 7961369,
-  "sha256": "00a01db6cbbe70296657526e269b5b3dc0eaf1781777bd4b6b56745469831c3d"
+  "bytes": 7941327,
+  "sha256": "edf259accb6e8168e879125e0784acc49f6e8bd859c94f0ac58a2de806041b86"
  },
  {
   "row": 66,
@@ -280,10 +455,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 169830,
   "structure": "平铺",
+  "stem": "Ikabey-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:51",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\中二向-知名\\066-Ikabey-tree\\Ikabey-tree.epub",
   "name": "Ikabey-tree.epub",
-  "bytes": 486280,
-  "sha256": "8238488b1a0d55fc0351c3d3a44bb19a1292393e44e0f1afb1bbb1b446675f99"
+  "bytes": 478731,
+  "sha256": "1bb56515115a1e875414772e7a954c9e0464b886d45248f426bd71722853104c"
  },
  {
   "row": 68,
@@ -291,10 +473,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 925490,
   "structure": "平铺",
+  "stem": "11 Eyes-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:51",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\中二向-知名\\068-11 Eyes-tree\\11 Eyes-tree.epub",
   "name": "11 Eyes-tree.epub",
-  "bytes": 1681399,
-  "sha256": "03fec2741fb0a08f82289e079bf6e544f16ddeac3fb0d852cc116331b2983015"
+  "bytes": 1583502,
+  "sha256": "b075e4425615d07b636f7be962b2e261b8e9f5e50f3defc826fba6c6e2e5d942"
  },
  {
   "row": 71,
@@ -302,10 +491,17 @@
   "category": "中二向-知名",
   "dialogue_chars": 66092,
   "structure": "平铺",
+  "stem": "Dra+Koi-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 10:19",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:51",
+  "graph_updated_at": "2026-12-09 10:19",
   "path": "F:\\Galgame\\Calibre\\中二向-知名\\071-Dra+Koi-tree\\Dra+Koi-tree.epub",
   "name": "Dra+Koi-tree.epub",
-  "bytes": 2816668,
-  "sha256": "92cf385117f74b98935cd5d16522d8c133032a4a56cb7c17d5b3c3e5cc368aa7"
+  "bytes": 2812235,
+  "sha256": "643222f47872602ebfb91bc4ad0e4070a57cc548a37a697b3b1d01ee96e529b9"
  },
  {
   "row": 73,
@@ -313,10 +509,17 @@
   "category": "中二向-小众",
   "dialogue_chars": 170629,
   "structure": "平铺",
+  "stem": "Ne no Kami-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:51",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\中二向-小众\\073-Ne no Kami-tree\\Ne no Kami-tree.epub",
   "name": "Ne no Kami-tree.epub",
-  "bytes": 13380796,
-  "sha256": "1224daaaf5531fc9e8dc1d093c65f43b3e9e33bd80e35e61d61aa7496b5e6e39"
+  "bytes": 13362423,
+  "sha256": "4242d584b4d602336de2a8fb07c51e71f77b30c4ba3896fcd8fa5c1091e9dc2a"
  },
  {
   "row": 77,
@@ -324,10 +527,17 @@
   "category": "中二向-小众",
   "dialogue_chars": 580464,
   "structure": "平铺",
+  "stem": "Aoishiro-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:52",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\中二向-小众\\077-Aoishiro-tree\\Aoishiro-tree.epub",
   "name": "Aoishiro-tree.epub",
-  "bytes": 37457310,
-  "sha256": "c2d9fd772f94dfe7f3a53e8c55f9f533b45b28ba24ddb7c701a5bb4805823f63"
+  "bytes": 37388638,
+  "sha256": "695b570dd6c86e16ea5c599e92a878e2a1848782afe28b860e127f044ff86872"
  },
  {
   "row": 78,
@@ -335,10 +545,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 1511142,
   "structure": "平铺",
+  "stem": "Little Busters-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 09:33",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:52",
+  "graph_updated_at": "2026-12-09 09:32",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\078-Little Busters-tree\\Little Busters-tree.epub",
   "name": "Little Busters-tree.epub",
-  "bytes": 19854930,
-  "sha256": "2f57fd8347687d4bd5eafd9f32cce243b357c1efc53de12be3df138650148839"
+  "bytes": 19613060,
+  "sha256": "7ddcb90c13700029c12f40b35d9b1da3124607276e8a4c05e426a1fb2811c9a6"
  },
  {
   "row": 83,
@@ -346,10 +563,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 524419,
   "structure": "平铺",
+  "stem": "Kanon",
+  "variant": "flat",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:15",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:52",
+  "graph_updated_at": "2026-12-08 16:15",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\083-Kanon\\Kanon.epub",
   "name": "Kanon.epub",
-  "bytes": 12240318,
-  "sha256": "83890ef4b826428a7754ed9c84b5c60db47f660480820b8cd6107f36a94f38b0"
+  "bytes": 12155983,
+  "sha256": "1682d29b2a47e3190cd52cb1232615b94d9a90484f3d8b5dfa73dded0ed8186e"
  },
  {
   "row": 86,
@@ -357,10 +581,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 154973,
   "structure": "平铺",
+  "stem": "Eden-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:52",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\086-Eden-tree\\Eden-tree.epub",
   "name": "Eden-tree.epub",
-  "bytes": 324894,
-  "sha256": "36c8a20126d89c9b565f2dc57b5f07f3f96ab42c4423d0df45e6d1fc5cfa14ff"
+  "bytes": 309827,
+  "sha256": "f4c1d4a6ffd27cef478db60a0946f1e02d60a78b2a47b6bd82320bc65b23a9c1"
  },
  {
   "row": 87,
@@ -368,10 +599,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 540463,
   "structure": "平铺",
+  "stem": "Angel Beats! First Beat-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:52",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\087-Angel Beats! First Beat-tree\\Angel Beats! First Beat-tree.epub",
   "name": "Angel Beats! First Beat-tree.epub",
-  "bytes": 26201659,
-  "sha256": "ea63526b629e488c87417c4b73605e0f82bc21e4c9463951e17bc04ad374f5bb"
+  "bytes": 26120147,
+  "sha256": "1638e1422ec4156d0f3b8ff5301b7342089426fe79588d91df168c07f034bf1e"
  },
  {
   "row": 88,
@@ -379,10 +617,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 459232,
   "structure": "平铺",
+  "stem": "Trinoline-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 09:55",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:52",
+  "graph_updated_at": "2026-12-09 09:55",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\088-Trinoline-tree\\Trinoline-tree.epub",
   "name": "Trinoline-tree.epub",
-  "bytes": 936220,
-  "sha256": "d883f3c2e9886e93dade66ab430d937dfa2dbe0cfb3d1d0932987611592084f2"
+  "bytes": 883228,
+  "sha256": "765eb2ab06b54970b4eeb18ded2d8320f133628c21c17af90a841c9ec9fe17a7"
  },
  {
   "row": 90,
@@ -390,10 +635,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 567598,
   "structure": "平铺",
+  "stem": "Nanairo Reincarnation-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:52",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\090-Nanairo Reincarnation-tree\\Nanairo Reincarnation-tree.epub",
   "name": "Nanairo Reincarnation-tree.epub",
-  "bytes": 1012902,
-  "sha256": "9b7306cc37950ae7d7d132d6b0321b5a676e05ba9dd8f3a09c50908d62630c8f"
+  "bytes": 931948,
+  "sha256": "2e4e723c22aba89a1b5d2f3d9f7c2d4fc025f96e71847b83d154d8fc758f205e"
  },
  {
   "row": 91,
@@ -401,10 +653,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 772025,
   "structure": "平铺",
+  "stem": "Summer Pockets-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:52",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\091-Summer Pockets-tree\\Summer Pockets-tree.epub",
   "name": "Summer Pockets-tree.epub",
-  "bytes": 29194827,
-  "sha256": "b982c4bf838e7ae6dc77083aafbe19c6eae839b4dc1ddf983d66084dee8fc969"
+  "bytes": 29038337,
+  "sha256": "d071779631fb2fcd51827c8214159b4c94a2c1e2c88f452a38c8f4cd2e19b6c5"
  },
  {
   "row": 92,
@@ -412,10 +671,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 433869,
   "structure": "平铺",
+  "stem": "Swan Song-story",
+  "variant": "story",
+  "source": "library",
+  "compiled_at": "2026-12-09 09:08",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-09 09:08",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\092-Swan Song-story\\Swan Song-story.epub",
   "name": "Swan Song-story.epub",
-  "bytes": 729544,
-  "sha256": "5b910ae8b9685118f2397e96a4be4fa1b2f4d7b004cdd453f9098c9330f8a800"
+  "bytes": 710345,
+  "sha256": "46943dbb40a292c854f58ad74855f7b0a07b199e122a7ad4f57712487791b97c"
  },
  {
   "row": 93,
@@ -423,10 +689,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 493485,
   "structure": "平铺",
+  "stem": "Symphonic Rain-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\093-Symphonic Rain-tree\\Symphonic Rain-tree.epub",
   "name": "Symphonic Rain-tree.epub",
-  "bytes": 5273916,
-  "sha256": "0f8099e5fb6f86b5b64862a09d394b5c156a4887faee1db23d31fc0dbdc17faa"
+  "bytes": 5209594,
+  "sha256": "dd48792e1451a21e220a0de12efdd07ee20e52acceaeeea0d40875dbb600737a"
  },
  {
   "row": 94,
@@ -434,10 +707,17 @@
   "category": "泪向-知名",
   "dialogue_chars": 127815,
   "structure": "平铺",
+  "stem": "Atri My Dear Moments-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\泪向-知名\\094-Atri My Dear Moments-tree\\Atri My Dear Moments-tree.epub",
   "name": "Atri My Dear Moments-tree.epub",
-  "bytes": 371063,
-  "sha256": "a0ed5efd3ae235ba5d92da965d24ec3aa4d74246eca78724eae4c82889cbcfe0"
+  "bytes": 353588,
+  "sha256": "24c8646599ff456f19994ee2ac1f6905c9e679f370e74e3b012fa1687904e3c4"
  },
  {
   "row": 96,
@@ -445,10 +725,17 @@
   "category": "泪向-小众",
   "dialogue_chars": 441341,
   "structure": "平铺",
+  "stem": "One To the Radiant Season-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 09:08",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-09 09:08",
   "path": "F:\\Galgame\\Calibre\\泪向-小众\\096-One To the Radiant Season-tree\\One To the Radiant Season-tree.epub",
   "name": "One To the Radiant Season-tree.epub",
-  "bytes": 8914012,
-  "sha256": "c4abd7d52182895e6d2767a8200aecff256055850254237bd6a7c366fd72b858"
+  "bytes": 8856311,
+  "sha256": "313e6e1cbbcfb81c1990d4557d9c6ac29f1607eb6780e5ccb71e68f98616f909"
  },
  {
   "row": 97,
@@ -456,10 +743,17 @@
   "category": "泪向-小众",
   "dialogue_chars": 150013,
   "structure": "平铺",
+  "stem": "Winter Polaris-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 09:25",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-09 09:25",
   "path": "F:\\Galgame\\Calibre\\泪向-小众\\097-Winter Polaris-tree\\Winter Polaris-tree.epub",
   "name": "Winter Polaris-tree.epub",
-  "bytes": 2135182,
-  "sha256": "b2b8c01eb6749c88c1324d2a556dc9e7c97d5a481183d2407d1f39bc178e4bf8"
+  "bytes": 2124013,
+  "sha256": "b29136a6ebd306add8f48fa5fd197045155614db8af9b8897c6fecbab8d27410"
  },
  {
   "row": 98,
@@ -467,10 +761,17 @@
   "category": "泪向-小众",
   "dialogue_chars": 531492,
   "structure": "平铺",
+  "stem": "Narcissu-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\泪向-小众\\098-Narcissu-tree\\Narcissu-tree.epub",
   "name": "Narcissu-tree.epub",
-  "bytes": 884768,
-  "sha256": "8ccde3d5a0cb8af3f7fb749480d47e20199d57b94a8429a2df184321912007d1"
+  "bytes": 835001,
+  "sha256": "c613183004ede7cb92a597034bc7fac0b902a7c20db4fe1d43597ecfaee688a0"
  },
  {
   "row": 99,
@@ -478,10 +779,17 @@
   "category": "泪向-小众",
   "dialogue_chars": 578378,
   "structure": "平铺",
+  "stem": "Majo Koi Nikki-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\泪向-小众\\099-Majo Koi Nikki-tree\\Majo Koi Nikki-tree.epub",
   "name": "Majo Koi Nikki-tree.epub",
-  "bytes": 1058146,
-  "sha256": "b82f9d5a3a6b6c8f615c081c595a97c539be9337005558031355404046ede25e"
+  "bytes": 967317,
+  "sha256": "086c132dee3e0467ec8c0db161ee5f199aab6e568eaaa155c0751e694eb0a07e"
  },
  {
   "row": 103,
@@ -489,10 +797,17 @@
   "category": "其他",
   "dialogue_chars": 441628,
   "structure": "平铺",
+  "stem": "Newton And the Apple Tree-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\其他\\103-Newton And the Apple Tree-tree\\Newton And the Apple Tree-tree.epub",
   "name": "Newton And the Apple Tree-tree.epub",
-  "bytes": 5789021,
-  "sha256": "07ef808607889b134d40dd441290a9807a8dca2a6c4f2ac40772b6af30f85e9b"
+  "bytes": 5766005,
+  "sha256": "446186b080dbbe5f42e48a355e0e0d607782f2f91abeba50c78f4c5b9f34b100"
  },
  {
   "row": 105,
@@ -500,10 +815,17 @@
   "category": "其他",
   "dialogue_chars": 230375,
   "structure": "平铺",
+  "stem": "Kana Imouto-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\其他\\105-Kana Imouto-tree\\Kana Imouto-tree.epub",
   "name": "Kana Imouto-tree.epub",
-  "bytes": 499841,
-  "sha256": "bc76d7381b0e3fba5365068c18ad499963af0b0cd264c417115559d7395bfd99"
+  "bytes": 474470,
+  "sha256": "1a89a5c60cb746288b2e9e4b560b19c6e0daf9ec6c699a6eb87aa5d3cd8a0265"
  },
  {
   "row": 106,
@@ -511,10 +833,17 @@
   "category": "其他",
   "dialogue_chars": 430555,
   "structure": "平铺",
+  "stem": "Yume Miru Kusuri-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 16:22",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 16:22",
   "path": "F:\\Galgame\\Calibre\\其他\\106-Yume Miru Kusuri-tree\\Yume Miru Kusuri-tree.epub",
   "name": "Yume Miru Kusuri-tree.epub",
-  "bytes": 795860,
-  "sha256": "673b45c22dd3b2fe067a63caee4362cfd9594bb5b2e9ddae1a5ea7aac714dad5"
+  "bytes": 762564,
+  "sha256": "c0474e3e40e209c5c2db633f2c520f7832ec9a648790315c976673243bc516b6"
  },
  {
   "row": 107,
@@ -522,10 +851,17 @@
   "category": "其他",
   "dialogue_chars": 725399,
   "structure": "平铺",
+  "stem": "Kazoku Keikaku-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-09 09:56",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-09 09:56",
   "path": "F:\\Galgame\\Calibre\\其他\\107-Kazoku Keikaku-tree\\Kazoku Keikaku-tree.epub",
   "name": "Kazoku Keikaku-tree.epub",
-  "bytes": 1340238,
-  "sha256": "68062df3e0137037bb5712eb18cfc848afbd6eb82dd97ac02a963314fc39812d"
+  "bytes": 1241236,
+  "sha256": "2b3b7120db2ee0dea223fae54eb3a8d6006327a67be6ab3ced55767bb8e88aa5"
  },
  {
   "row": 45001,
@@ -533,10 +869,17 @@
   "category": "其他",
   "dialogue_chars": 331458,
   "structure": "平铺",
+  "stem": "WORLD END ECONOMiCA EP.01-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\其他\\45001-WORLD END ECONOMiCA EP.01-tree\\WORLD END ECONOMiCA EP.01-tree.epub",
   "name": "WORLD END ECONOMiCA EP.01-tree.epub",
-  "bytes": 6013859,
-  "sha256": "a4a0f67e3bed3636d37f1dbffd576f85ed9a66666f89966afafef0700519917e"
+  "bytes": 5995807,
+  "sha256": "5141d39b0496c3a75dabe177e4bd9f27ce707d8cc32cff7e0ec11d2d636ca93d"
  },
  {
   "row": 45002,
@@ -544,10 +887,17 @@
   "category": "经典",
   "dialogue_chars": 265495,
   "structure": "平铺",
+  "stem": "WORLD END ECONOMiCA EP.02-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\经典\\45002-WORLD END ECONOMiCA EP.02-tree\\WORLD END ECONOMiCA EP.02-tree.epub",
   "name": "WORLD END ECONOMiCA EP.02-tree.epub",
-  "bytes": 13097022,
-  "sha256": "2f55c54d72d18c19157614181749ba27554a9a72ae6db7fd8fff5ff7115ad9ef"
+  "bytes": 13081971,
+  "sha256": "e567fd77f263993e3ee8f5ca77e9f72804ade5d872ea5f428396aa7357ce4857"
  },
  {
   "row": 45003,
@@ -555,10 +905,17 @@
   "category": "经典",
   "dialogue_chars": 297921,
   "structure": "平铺",
+  "stem": "WORLD END ECONOMiCA EP.03-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\经典\\45003-WORLD END ECONOMiCA EP.03-tree\\WORLD END ECONOMiCA EP.03-tree.epub",
   "name": "WORLD END ECONOMiCA EP.03-tree.epub",
-  "bytes": 17009351,
-  "sha256": "948d4c18f4f8b2dea79fb74e656eecbae7d5c26f3a187808f56afb27f063f74b"
+  "bytes": 16991244,
+  "sha256": "0a7159ca9189cda6b3b34dfcceb86070061d0d8c25bfd3e5796f1ba8f283af85"
  },
  {
   "row": 98001,
@@ -566,9 +923,16 @@
   "category": "其他",
   "dialogue_chars": 85017,
   "structure": "平铺",
+  "stem": "narcissu-tree",
+  "variant": "tree",
+  "source": "library",
+  "compiled_at": "2026-12-08 13:52",
+  "time_basis": "record",
+  "built_at": "2026-12-13 20:53",
+  "graph_updated_at": "2026-12-08 13:52",
   "path": "F:\\Galgame\\Calibre\\其他\\98001-narcissu-tree\\narcissu-tree.epub",
   "name": "narcissu-tree.epub",
-  "bytes": 2300663,
-  "sha256": "4467cd2fb9a3b3e865c07df69ceda5850bff5bbe538a5631b2831f02b9eb89a6"
+  "bytes": 2289746,
+  "sha256": "869e53234b465417981cd2b4b5b2b14da6c6880f6d0f87a5dd62e148da4f0767"
  }
 ]

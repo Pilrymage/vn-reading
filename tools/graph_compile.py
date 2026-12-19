@@ -819,6 +819,7 @@ def _resolve_walkthrough_routes(
                 "loop_mode": bool(r.get("loop_mode")),
                 "loop_hub": str(r.get("loop_hub") or ""),
                 "extra_entries": raw_extras,
+                "avoid_nodes": set(r.get("avoid_nodes") or []),
             })
     else:
         raw_parts = config.get("parts") or []
@@ -1583,16 +1584,38 @@ def compile_book(
     use_llm: bool = True,
     judgments: dict[tuple[str, str], dict[str, Any]] | None = None,
     mode: str = "tree",
+    strict_contract: bool | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """Compile a StoryGraphDB book dict into standard `emit` records + report.
 
     `mode` may be `"tree"` (default tree-merged edition) or `"walkthrough"`
     (route-by-route walkthrough edition with save points, fast-forward compression,
     and unread-choice appendix).
+
+    Pre-compile readiness gate:
+      - `tier == 0` (Blocked) always raises `ValueError` in every mode.
+      - `mode == "walkthrough"` defaults `strict_contract=True`, raising `ValueError`
+        when `tier < 2` unless `strict_contract=False` is passed explicitly.
     """
     if mode not in ("tree", "walkthrough"):
         raise ValueError(f"Unsupported compilation mode: {mode!r}")
     book_id = book["book_id"]
+
+    import lint_graph  # local import avoids circular dependency with graph_compile helpers
+
+    enforce_tier2 = (mode == "walkthrough") if strict_contract is None else bool(strict_contract)
+    contract_report = lint_graph.lint_book(book, db_path=db_path)
+    if contract_report["tier"] == 0:
+        raise ValueError(
+            f"[{book_id}] Blocked by StoryGraph Input Contract (Tier 0): "
+            + "; ".join(contract_report["tier0_errors"] or contract_report["errors"])
+        )
+    if enforce_tier2 and contract_report["tier"] < 2:
+        raise ValueError(
+            f"[{book_id}] Blocked by StoryGraph Input Contract "
+            f"(Tier {contract_report['tier']}, requires Tier 2 for walkthrough): "
+            + "; ".join(contract_report["tier2_errors"] or contract_report["errors"])
+        )
     title = book.get("title") or book_id
     entry_node = book.get("entry_node") or ""
     config = book.get("config") or {}
@@ -1623,6 +1646,11 @@ def compile_book(
     )
 
     long_fork_chars = int(config.get("long_fork_chars", 3000))
+    optional_walkthrough_nodes: set[str] = (
+        set(config.get("walkthrough_optional_nodes") or [])
+        if mode == "walkthrough"
+        else set()
+    )
 
     walkthrough_routes: list[dict[str, Any]] = []
     if mode == "walkthrough":
@@ -2250,6 +2278,12 @@ def compile_book(
                     div_edges.append((e, target_p))
                     continue
                 if dst in other_part_entries:
+                    continue
+                if (
+                    optional_walkthrough_nodes
+                    and cur_part.get("_id") != "appendix_unread"
+                    and dst in optional_walkthrough_nodes
+                ):
                     continue
                 surv_edges.append(e)
             return dead_edges, div_edges, surv_edges
@@ -3496,11 +3530,11 @@ def compile_book(
                 if r.get("standalone"):
                     path: list[tuple[str, dict[str, Any], str]] = []
                 else:
-                    later_entries = {
+                    later_entries = ({
                         s_sub["entry"]
                         for s_i, (_, _, s_r, s_sub) in enumerate(flat_subs)
                         if s_i > seq_idx and not s_r.get("standalone")
-                    } - {sub["entry"]}
+                    } | set(r.get("avoid_nodes") or ()) | optional_walkthrough_nodes) - {sub["entry"]}
                     path, _ = _solve_pre_route_path(
                         entry_node,
                         sub["entry"],
@@ -3539,7 +3573,7 @@ def compile_book(
                         v = e["dst_node"]
                         if v not in surviving_nodes:
                             continue
-                        if v in other_entries:
+                        if v in other_entries or v in optional_walkthrough_nodes:
                             continue
                         edges_sub.append((u, v))
                         if v not in seen_sub:
@@ -3550,14 +3584,22 @@ def compile_book(
                 if r.get("standalone"):
                     continue
                 if seq_idx > 0 and path:
+                    first_novel = next(
+                        (
+                            i for i, (_u, _e, v) in enumerate(path)
+                            if v not in earlier_nodes and _node_has_substantive_body(nodes[v])
+                        ),
+                        None,
+                    )
+                    max_sp = first_novel if first_novel is not None else (len(path) - 1)
                     sp_idx: int | None = None
-                    for step_i in range(len(path) - 1, -1, -1):
+                    for step_i in range(max_sp, -1, -1):
                         u, _e, v = path[step_i]
                         if u in earlier_nodes and v not in earlier_edges[u]:
                             sp_idx = step_i
                             break
                     if sp_idx is None:
-                        for step_i in range(len(path) - 1, -1, -1):
+                        for step_i in range(max_sp, -1, -1):
                             if path[step_i][0] in earlier_nodes:
                                 sp_idx = step_i
                                 break
@@ -4148,12 +4190,21 @@ def main(argv: list[str] | None = None) -> int:
         default="tree",
         help="Compilation mode: tree (default) or walkthrough",
     )
+    parser.add_argument(
+        "--allow-incomplete",
+        action="store_true",
+        help="Bypass the Tier 2 contract gate in walkthrough mode (Tier 0 is still blocked)",
+    )
     args = parser.parse_args(argv)
 
     db = StoryGraphDB(args.db)
     book = db.load_book(args.book_id)
     records, report = compile_book(
-        book, db_path=args.db, use_llm=not args.no_llm, mode=args.mode
+        book,
+        db_path=args.db,
+        use_llm=not args.no_llm,
+        mode=args.mode,
+        strict_contract=False if args.allow_incomplete else None,
     )
     print(json.dumps(report, ensure_ascii=False, indent=2))
 

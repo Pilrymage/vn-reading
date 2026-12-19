@@ -17,3 +17,7 @@ __pycache__/
 *.sqlite-wal
 *.sqlite-shm
 *.sqlite-journal
+
+# Scratch probe dumps & transfer logs
+data/probe/
+data/kindle_push_*.log

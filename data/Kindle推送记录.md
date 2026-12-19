@@ -74,6 +74,186 @@
 > `push_kindle.ps1` 全量重推会把设备上的月姬换回 tree 版。要长期保留新版，二选一：
 > 把 `out\Tsukihime-walkthrough.epub` 收进 `F:\Galgame\Calibre\059-Tsukihime-walkthrough\`，
 > 或改 `tools/make_kindle_manifest.py` 的选择规则。
+>
+> ✅ **2026-12-12 已修复**：选择规则改为「最新构建优先」，`out/` 也纳入候选，059/060 稳定指向
+> walkthrough 版，详见下一节〇·四。
+
+## 〇·三、单本更新：歌月十夜换成「完全攻略版」（2026-12-12）
+
+同 059 的处理口径（用户明确要求「只留新版」，且当前是测试期，不追求全量重推）。
+
+| 项 | 旧（已下架） | 新（设备上现在是这本） |
+|---|---|---|
+| 文件 | `Kagetsu Tohya-tree.epub` | `Kagetsu Tohya-walkthrough.epub` |
+| dc:title | 歌月十夜（tree） | 歌月十夜（完全攻略版） |
+| 大小 | 5,273,627 | **5,268,332** |
+| spine 项 / 图片 | — | 72 / 102（含封面） |
+| 构建时间 | 12/09 | **12/12 17:06** |
+| sha256 | 旧 `2ba61866…` | `e7ffb4f91274172c0465dbc536e37550acafca81e0135c96078941cc9d00145b` |
+| 数据源 | — | `data/nitro_records/KagetsuTohya-walkthrough.json`（20,946 条 / 43.0 万字 / 239 个选择支） |
+
+实测记录：
+
+1. 推送前 zip 校验通过（mimetype 首项、`application/epub+zip`、`testzip()`、含封面）。
+2. 传输 3.9 s（1.28 MB/s），设备端 `sha256sum` 与 `stat -c %s` 双项一致（5,268,332 字节）。
+3. 先传后删：新文件校验通过后才 `rm "Kagetsu Tohya-tree.epub"`；原件仍在
+   `F:\Galgame\Calibre\中二向-知名\060-Kagetsu Tohya-tree\Kagetsu Tohya-tree.epub`。
+4. 这台设备上没有这本书的 KOReader 缓存（`cr3cache/*.cr3` 与 `docsettings/*.sdr` 均不存在），无需清理。
+5. 设备现状：52 个 epub / 373.3M / 剩 3.0 GiB（替换而非新增，总量不变）。
+
+> ⚠️ 清单漂移提醒同样适用：`kindle_manifest.json` 里 060 仍指向 tree 版。现在设备上有
+> **059 月姬** 与 **060 歌月十夜** 两本都是 walkthrough 版，下次全量重推会把两本都换回 tree 版。
+
+## 〇·四、清单选择规则改造（2026-12-12）
+
+目标：别再让 `-tree` 后缀偏好压过新编的书，改成按「最新构建」挑；059/060 要稳定落在 walkthrough 版。
+改动只动 `tools/make_kindle_manifest.py`，推送脚本与清单字段保持向后兼容。
+
+**新规则**
+
+1. **候选池扩到两处**：`F:\Galgame\Calibre` 里 `NNN-*` 目录下的 epub，加上 `out/*.epub`。
+   `out/` 的文件要靠 `data/nitro_records/<stem>.json` 反查归属（`file: story_graph:059-Tsukihime`，
+   老记录退化为文件名数字前缀），没有记录认领的一律不候选。
+2. **版本时间取 EPUB 自己的 `dcterms:modified`**（读 OPF，缺失才退回文件 mtime）。
+   这样拷贝不改变年龄，重建会前移，比文件 mtime 可靠。
+3. **同一批次内才用结构本兜底**：相差 ≤ `BATCH_WINDOW`（600 s）视为同批，
+   批内优先 `-tree` / `-story`，其次更大的文件。单线切片（`-al`、`-arcueid-true` …）永远不选。
+4. `story_graphs.sqlite` 的 `books.updated_at` 逐行写进清单的 `graph_updated_at` 供核对——
+   这张表**一部作品只有一行**（图导入时间），没有「每版本编译时间」，所以它只能做旁证，不能排序版本。
+
+**为什么需要第 3 条（实测教训）**：第一版实现直接「mtime 最新者胜」，结果 47 行退成平铺本
+（总量 373 MiB → 69 MiB）——Calibre 里平铺本与 tree 本是同一批发布，写入时间只差 1 秒。
+加批次窗口后，52 本里只有 059、060 变，其余 50 行与旧清单逐行相同。
+
+**验收**
+
+| 检查 | 结果 |
+|---|---|
+| 清单行数 / 体积 | 52 行，373.0 MiB（旧 373.05 MiB，替换而非增减） |
+| 与改造前清单逐行 diff | 只有 **059**（`Tsukihime-tree` → `Tsukihime-walkthrough`）与 **060**（`Kagetsu Tohya-tree` → `KagetsuTohya-walkthrough`）两行变化 |
+| 语义检查 | 两行 `source=out`、`built_at` 分别为 2026-12-11 19:15 / 2026-12-12 17:06 |
+| 52 条路径 / 字节 / sha256 / mimetype | 全检 0 问题 |
+| 幂等 | 连跑两次，「与上一版清单相同（无行变化）」 |
+| `push_kindle.ps1 -DryRun` | 52 条路径正常解析，无报错 |
+| 静态检查 | `ruff check` 通过 |
+
+**顺带修掉的一个真问题**：`out\Tsukihime-walkthrough.epub` 在 12/11 19:15 被重建过
+（9,859,651 字节 / sha `88b8e77f…`），而设备上还是 12/10 推的旧构建（9,853,245 / `78434bbe…`）。
+已重推，双端 sha256 与字节数一致。060 的本地与设备本来同步（`e7ffb4f9…`）。
+
+**遗留**：`graph_updated_at` 与 `built_at` 都按本地时间写；`books.updated_at` 语义是「图导入时间」，
+若以后要真正的「每版本编译时间」，得让 `graph_compile.py --emit` 在记录里落一个 `compiled_at` 字段。
+
+## 〇·五、单本更新：Ever17 换成「完全攻略版」＋ 选择规则二次修正（2026-12-14）
+
+### 一、推送（用户当轮要求）
+
+| 项 | 旧（已下架） | 新（设备上现在是这本） |
+|---|---|---|
+| 文件 | `Ever 17-tree.epub` | `Ever17-walkthrough.epub` |
+| dc:title | Ever 17（树状重排） | Ever 17 -the out of infinity-（完全攻略版） |
+| 大小 | 1,015,098 | **17,839,127** |
+| spine / 图片 | — | 112 / 224（含封面） |
+| 编译 | 12/08 16:22 | **12/14 15:49**（记录 `Ever17-walkthrough.json`） |
+| sha256 | `6591003e…` | `0af44f311f6656034a72d02f09e4e8dc168a26f643ef79ad03318b34395d2335` |
+
+实测：本机 zip 校验（mimetype 首项 / `application/epub+zip` / `testzip()`）通过；传输 10.9 s（1.56 MB/s），
+设备端 `sha256sum` + `stat -c %s` 双项一致；随后删旧 tree 版（原件仍在
+`F:\Galgame\Calibre\剧情向-知名\019-Ever 17-tree\`），设备上该书无 cr3 缓存、无 `.sdr`，无需清理。
+设备现状 52 个 epub / 389.3M / 剩 3.0 GiB。
+
+### 二、发现并修掉的回归：12/13 全库重发把「旧内容」洗成了「最新」
+
+12/13 20:48 跑过一轮 `publish.py` 全库重发，**给每个 library EPUB 都盖了 12/13 的新时间戳**，
+但内容是老记录编的。实测：
+
+| 文件 | EPUB 内 `dcterms:modified` | 源记录 mtime | 差 |
+|---|---|---|---|
+| `059-Tsukihime-tree.epub` | 12-13 12:51 | 12-11 19:16 | +2 天 |
+| `060-Kagetsu Tohya-tree.epub` | 12-13 12:51 | **12-08 13:52** | +5 天 |
+| `019-Ever 17-tree.epub` | 12-13 12:48 | 12-08 16:22 | +5 天 |
+
+而上一版规则是「EPUB 构建时间最新者胜」，于是 059/060 被判定为 tree 版最新——
+一旦跑全量重推，会把设备上 12/10、12/12 两轮特意换成 walkthrough 的月姬与歌月十夜**悄悄换回 tree 版**。
+这与 12/12 的验收要求（059/060 必须指向 walkthrough）直接冲突。
+
+**修法**：版本时间改用**源记录 mtime**（真正的编译时间），EPUB 构建戳只在没有记录可对应时兜底；
+同一批次（≤600 s）内按 `walkthrough > tree/story > flat` 排。清单新增 `variant` / `compiled_at` /
+`time_basis` 三个字段，`name` 等旧字段不变，`push_kindle.ps1` 无需改动。
+
+为什么批次内让 walkthrough 优先：同一张图两种排法，walkthrough 是「全路线按阅读顺序合订」
+（059：112.3 万字 vs tree 110.5 万字），tree 只把同一批节点挂到章纲上。二者编译时间只差 90 秒，
+用秒级排序决定读者拿哪一版是噪声，不是信号。
+
+**验收**
+
+| 检查 | 结果 |
+|---|---|
+| 019 | `Ever17-walkthrough.epub`（compiled 12-14 15:49，`source=out`） |
+| 059 | `Tsukihime-walkthrough.epub`（compiled 12-11 19:15） |
+| 060 | `KagetsuTohya-walkthrough.epub`（compiled 12-12 17:06） |
+| 与「按构建戳」那一版清单 diff | **只有 059、060 两行被纠正回来**，其余 50 行不变 |
+| 52 条路径 / 字节 / sha256 / mimetype | 全检 0 问题，合计 386.1 MiB |
+| 静态检查 | `ruff check` 通过 |
+
+### 三、顺手对齐的一处文件名
+
+12/12 推送时设备上的文件叫 `Kagetsu Tohya-walkthrough.epub`（带空格），而记录 stem 是
+`KagetsuTohya-walkthrough`，清单算出的是不带空格的名字——不清掉会让下次全量重推**多出一本重复文件**。
+已在设备上把带空格的那份 `mv` 成 `KagetsuTohya-walkthrough.epub`，sha256 不变（`e7ffb4f9…`）。
+
+### 四、还没做、但你应该知道的
+
+现在清单里的 49 行指向 12/13 重发的 library 文件，设备上仍是 12/9 的旧构建，
+所以「同名不同哈希」。抽查 `Eden-tree`：12/13 版正文 166,378 字，12/9 版 166,492 字，
+相似度 0.9997 —— **不是纯元数据差异，正文有微调**（重发管道做了去重/排版整理）。
+要不要把这 49 本也刷成 12/13 版，等你定；`push_kindle.ps1` 跑一遍即可，约 386 MiB。
+
+> 提醒：清单里 `built_at` 仍是 EPUB 自身的时间戳，`compiled_at` 才是排序依据；
+> 两者不一致恰恰是「重发过」的信号，排查时先看这一列。
+## 〇·六、把「传一本书」变成一条命令：`tools/kindle-put.ps1`（2026-12-14）
+
+「每次都得让 Agent 去传」这件事的根因不是 ssh，而是**设备上没有文件传输子系统**。实测：
+
+| 远程二进制 | 结果 |
+|---|---|
+| `scp` | MISSING |
+| `sftp` | MISSING |
+| `rsync` | MISSING |
+| `dd` / `base64` / `tar` | 有 |
+
+设备跑的是 **dropbear**（`ps` 里只有 dropbear，没有 openssh 的 `/usr/libexec/sftp-server`），
+只提供 shell。所以 `scp`、`sftp`、`rsync` 三条路全部不可用，唯一可靠的传输是 **ssh + cat 字节流**。
+
+### 手动一条命令（不需要任何脚本）
+
+```powershell
+$f = 'D:\github\vn-reading\out\Ever17-walkthrough.epub'
+Get-Content -LiteralPath $f -AsByteStream -Raw |
+  ssh kindle "cat > '/mnt/us/documents/VisualNovel/JuQingXiang-ZhiMing/$([IO.Path]::GetFileName($f))'"
+```
+
+`Get-Content -AsByteStream -Raw` 是关键：用 `type`/`Get-Content` 默认会按文本解码，EPUB 会被破坏。
+
+### 推荐：`tools\kindle-put.ps1`（薄封装，只有好处）
+
+```powershell
+cd D:\github\vn-reading
+.\tools\kindle-put.ps1 out\Ever17-walkthrough.epub                      # 推断分类、推送、双端校验
+.\tools\kindle-put.ps1 out\*walkthrough.epub                            # 多本
+.\tools\kindle-put.ps1 out\X.epub -Category 泪向-知名 -Remove 'Ever 17-tree.epub'   # 换版时删旧
+.\tools\kindle-put.ps1 out\X.epub -DryRun                               # 只看计划
+```
+
+比手写命令多做的四件事：
+
+1. **分类自动推断**：先在文件路径里找 Calibre 分类目录名，再按文件名查 `data/kindle_manifest.json`，都没有才落 `QiTa`。
+2. **双端校验**：写完在设备上 `sha256sum` + `stat -c %s`，两个都相等才算 ok，不符自动重试一次。
+3. **拦非 ASCII 文件名**：`/mnt/us` 是 `fuse.fsp`（底层 vfat，`iocharset=iso8859-1`），中文名实测被写成 `????-??.epub`（`0x3f`），脚本在推送前就报错，不让坏名字落盘。
+4. **`-Remove` 一并清 KOReader 残留**：`cr3cache/<name>.*.cr3` 与 `docsettings/.../<name>.sdr` 一起删，避免删了书还占空间、留着旧阅读进度。
+
+实测：`Ever17-walkthrough.epub` 17.01 MB / 10.9 s / 1.56 MB/s；`test-hana.epub` 0.23 MB 端到端 ok；
+多文件 dry-run、`-Remove` 删旧版、非 ASCII 拒绝三条路径均按预期工作。
 
 ## 一、推了什么
 
