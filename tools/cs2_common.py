@@ -135,22 +135,34 @@ def split_cst(data: bytes) -> bytes | None:
 
 
 def scan_cst_records(body: bytes) -> list[tuple[int, bytes]]:
-    """Scan all `0x01 <type> <payload> NUL` records from a CatScene body.
+    """Parse `0x01 <type> <payload> NUL` records via the CatScene offset table.
 
-    Works on both full scenes and tiny `fselect`-only stubs whose offset tables
-    differ slightly from standard scenes.
+    Using `off_tab` (when valid, with `0 <= off_tab <= str_tab <= len(body)`)
+    yields records in exact script execution order and avoids unreferenced
+    original Japanese strings left in patched string pools. Falls back to
+    linear scanning only when the offset table is absent or malformed.
     """
     valid_types = (T_INPUT, T_PAGE, T_MSG, T_NAME, T_CMD, T_SCRIPT, T_LINE)
-    out: list[tuple[int, bytes]] = []
-    i = 0
     n = len(body)
-    # Locate string table start if header is valid, else scan from 16
-    start = 16
     if n >= 16:
         _slen, _inp, off_tab, str_tab = struct.unpack_from("<IIII", body, 0)
-        if 16 <= off_tab <= str_tab < n and 16 + str_tab < n:
-            start = 16 + str_tab
-    i = start
+        if 0 <= off_tab <= str_tab <= n and 16 + str_tab <= n:
+            count = (str_tab - off_tab) // 4
+            if count > 0 and 16 + off_tab + count * 4 <= n:
+                offsets = struct.unpack_from(f"<{count}I", body, 16 + off_tab)
+                base = 16 + str_tab
+                out_tab: list[tuple[int, bytes]] = []
+                for o in offsets:
+                    pos = base + o
+                    if pos + 2 > n or body[pos] != 0x01:
+                        continue
+                    z = body.find(b"\x00", pos + 2)
+                    out_tab.append((body[pos + 1], body[pos + 2 : z if z >= 0 else n]))
+                if out_tab:
+                    return out_tab
+
+    out: list[tuple[int, bytes]] = []
+    i = 16 if n >= 16 else 0
     while i + 2 < n:
         if body[i] == 1 and body[i + 1] in valid_types:
             z = body.find(b"\x00", i + 2)
