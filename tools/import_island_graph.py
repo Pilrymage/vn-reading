@@ -171,10 +171,11 @@ def _parse_script(
             uncond_next = m_nx.group(1).strip().lower()
             continue
 
-        # Choice option: `<idx> <target> <label>`
-        m_ch = re.match(r"^(\d+)\s+([A-Za-z0-9_]+)\s+(.+)$", s)
+        # Choice option: `<idx> <target> [label]`
+        m_ch = re.match(r"^(\d+)\s+([A-Za-z0-9_]+)(?:\s+(.*))?$", s)
         if m_ch:
-            idx, tgt, lbl = m_ch.group(1), m_ch.group(2).lower(), m_ch.group(3).strip()
+            idx, tgt = m_ch.group(1), m_ch.group(2).lower()
+            lbl = (m_ch.group(3) or "").strip("\u3000 ").strip() or "（保持沉默）"
             if idx not in choices_by_idx:
                 choice_order.append(idx)
                 choices_by_idx[idx] = (tgt, lbl)
@@ -433,6 +434,25 @@ def build_graph(
                 })
             continue
 
+        if nm == "sar05_seld":
+            # Ensure both choices (`和纱罗一起死` -> sar05_seld_1, `让纱罗保持清醒` -> bad_13) are present
+            has_s1 = any(t == "sar05_seld_1" for t, _ in info["choices"])
+            choices = list(info["choices"])
+            if not has_s1 and "sar05_seld_1" in parsed:
+                choices.insert(0, ("sar05_seld_1", "和纱罗一起死"))
+            for ch_tgt, ch_lbl in choices:
+                if ch_tgt in parsed:
+                    is_bad = ch_tgt.startswith("bad_")
+                    adj[nm].append({
+                        "dst_node": ch_tgt,
+                        "edge_type": "choice",
+                        "choice_text": ch_lbl,
+                        "condition": "",
+                        "effects": {},
+                        "is_dead_end": 1 if is_bad else 0,
+                    })
+            continue
+
         # Standard handling: choices, conditional jumps, or unconditional next
         if info["choices"]:
             for ch_tgt, ch_lbl in info["choices"]:
@@ -568,22 +588,25 @@ def build_graph(
                 "id": "route_karen",
                 "part_title": "第一部　夏编共通 → 夏莲线",
                 "divider_title": "■ 枢都夏莲路线（END『夏莲』）",
-                "entry": "com01",
+                "entry": "kar01",
                 "target_ends": ["edmovie2_endkar"],
+                "clear_effects": {"夏莲END": 1},
             },
             {
                 "id": "route_sara",
                 "part_title": "第二部　纱罗线",
                 "divider_title": "■ 伽蓝堂纱罗路线（END『纱罗』）",
-                "entry": "com01",
+                "entry": "sar01",
                 "target_ends": ["sar06_sela_1"],
+                "clear_effects": {"纱罗END": 1},
             },
             {
                 "id": "route_rinne",
                 "part_title": "第三部　凛音线",
                 "divider_title": "■ 御原凛音路线（END『凛音』）",
-                "entry": "com01",
+                "entry": "lin01",
                 "target_ends": ["opmovie_endwin"],
+                "clear_effects": {"凛音END": 1},
             },
             {
                 "id": "route_midsummer",
