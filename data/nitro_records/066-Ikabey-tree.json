@@ -4,7 +4,7 @@
  "codec": "utf-16le",
  "engine": "malie (light, plaintext EXEC v2)",
  "tag": "熟肉",
- "note": "结构重排（tree 版，原记录 066-Ikabey.json 未改动）：data/system/exec.dat（Malie 明文 EXEC，version 2）用公开 FreeMalie 宽度表解码 code，本作需把 LOADSTRING3 宽度改为 0、CALL_CB 改为 2——如此字节流正好解到 EOF，且 172 个 label 地址全部落在指令起点（自检见 build_ikabey_probe.py）。每一行正文都是一次 CALL _ms_message，调用数 4776 与消息表长度完全相等，故按『调用位置落在哪个 label 的地址区间』归属消息：51 个场景 label 各自拿到连续、无缺口、互不重叠的消息区间（脚本里 assert）。label 自带场景号：r_0_a 为序章，r_1_a…r_1_m、r_2_a…r_2_q、r_3_a…r_3_n 为第一～三章，因此章界来自 label 表而非推测；游戏正文没有章节字幕，场名按 label 号 + 首句标注。本作无分支：攻略明确写着『選択肢がなく1本道』，脚本里也没有选项；原记录末尾 14 条 choice 实为 seg3 字符串池里的引擎 UI 文案（■シナリオ開始 等），仍全量保留，但移到『附录 · 系统界面字符串』并注明非剧情。正文逐条沿用原记录（同一套 clean/说话人映射），顺序完全一致：段数 6158、字数 169830，字数差 0。",
+ "note": "结构重排 + Tier 2（tree 版，原记录 066-Ikabey.json 未改动）：data/system/exec.dat（Malie 明文 EXEC v2）用公开 FreeMalie 宽度表解码 seg4，本作需把 LOADSTRING3 宽度改为 0、CALL_CB 改为 2——如此字节流正好解到 EOF，且 172 个 label 地址全部落在指令起点。每行正文都是一次 CALL _ms_message，调用数 4776 与消息表长度相等，故按 label 地址区间归属消息，51 个场景 label 拿到连续、无缺口、互不重叠的区间。章界取自 label 表（r_0 / r_1 / r_2 / r_3），游戏正文无章节字幕，故章名为结构块名，场名按 label 号 + 首句标注。本作无分支：剧本范围的 3 条跳转全是跳过一条死 CALL MALIE_END，无一条条件跳转，函数表中的选择族一个也没被调用，故 is_kinetic=True 并附计数；原记录末尾 14 条 choice 实为 seg3 引擎 UI 文案，单独列为附录并注明。scene_sep 只出现在脚本真的切换背景层（<layer parent='back' id='bg'> 换成非 CG、非纯黑白幕布的 src）之处；内嵌 CG 只挂脚本真的整屏显示的画廊帧，画廊帧由 extract_ikabey_cg.py 从 CFI/Camellia 加密的 data.dat 解出。正文逐条沿用原记录（同一套 clean/说话人映射、同一顺序）：段数 6158、字数 169830，字数差 0。",
  "stats": {
   "records": 6158,
   "chars": 169830,
@@ -19,17 +19,10 @@
  },
  "records": [
   {
-   "kind": "part",
+   "kind": "pagebreak",
    "speaker": "",
-   "text": "序章",
-   "anchor": "part-part_001"
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第1场（r_0_a）　酒吧里的采访开始】",
-   "anchor": "node-n_00001",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "序章　第1场　酒吧里的采访开始"
   },
   {
    "kind": "speech",
@@ -75,6 +68,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "黑暗的赏赐……和今晚要谈的话题很配」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -280,6 +279,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "威廉就坐在对面的沙发上，对催促着他的女子娓娓道来。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_a.jpg",
+   "asset_id": "001_a",
+   "group_id": "cg_001",
+   "caption": "序章 第1场 · 事件 CG 001_a"
   },
   {
    "kind": "speech",
@@ -567,6 +575,15 @@
    "text": "「吸血鬼……？」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_a.jpg",
+   "asset_id": "001_a",
+   "group_id": "cg_001",
+   "caption": "序章 第1场 · 事件 CG 001_a"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「是啊。我说，你不觉得这是个小小的奇迹、真理吗？ 因为啊，你想想。当时我是不可能知道这种概念的吧。"
@@ -580,6 +597,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "所以我不可能是什么眷属。我是真祖，是凭借自己的力量达到这境界的，真正的吸血鬼」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/06_d.jpg",
+   "asset_id": "06_d",
+   "group_id": "cg_006",
+   "caption": "序章 第1场 · 事件 CG 06_d"
   },
   {
    "kind": "narration",
@@ -600,6 +626,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「不过，我后来的确查了资料，所以现在才能说出这些话来。重要的是，最初的瞬间，我没有借助外力，自己抵达了真理」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_a.jpg",
+   "asset_id": "001_a",
+   "group_id": "cg_001",
+   "caption": "序章 第1场 · 事件 CG 001_a"
   },
   {
    "kind": "speech",
@@ -677,6 +712,15 @@
    "text": "「然后，我突然就想。为什么我会有这种父母」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_b.jpg",
+   "asset_id": "001_b",
+   "group_id": "cg_001",
+   "caption": "序章 第1场 · 事件 CG 001_b"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「什么近亲相奸，什么社会伦理，那种价值观我当时不知道，现在也没有在意到拿出来说事的地步。但是我认识到自己和他们不同，觉得他们很恶心。"
@@ -710,6 +754,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「对，就是这样。大概就是这逻辑」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_a.jpg",
+   "asset_id": "001_a",
+   "group_id": "cg_001",
+   "caption": "序章 第1场 · 事件 CG 001_a"
   },
   {
    "kind": "narration",
@@ -837,6 +890,15 @@
    "text": "对于迪娜的问题，威廉耸耸肩，叹了口气。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_a.jpg",
+   "asset_id": "001_a",
+   "group_id": "cg_001",
+   "caption": "序章 第1场 · 事件 CG 001_a"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「真心急啊。接下来就要说这个呢」"
@@ -904,32 +966,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "→ 进入「第一章」",
-   "role": "jump_only",
-   "links": [
-    {
-     "label": "→ 进入「第一章」",
-     "target": "part-part_002"
-    }
-   ]
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第一章",
-   "anchor": "part-part_002"
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第1场（r_1_a）　海德里希卿与黄金】",
-   "anchor": "node-n_00003",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第1场　海德里希卿与黄金"
   },
   {
    "kind": "narration",
@@ -1022,6 +1060,15 @@
    "text": "虽然出言不逊，我也不想被人误解为有同性恋倾向，但是说白了就是对他有好感，所以才臣服于他的。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_a.jpg",
+   "asset_id": "001_a",
+   "group_id": "cg_001",
+   "caption": "第一章 第1场 · 事件 CG 001_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "什么骑士的名誉，如今也变得俗气了，不过我觉得这很重要。面对昏君束手无策所以屈服，那才是最最难看的。拥戴之人由我自己选择，也应该如此。"
@@ -1102,6 +1149,15 @@
    "text": "说真的，他究竟是什么东西……搞不好比恐龙还大吗？ 这我至今都没弄明白。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_b.jpg",
+   "asset_id": "001_b",
+   "group_id": "cg_001",
+   "caption": "第一章 第1场 · 事件 CG 001_b"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "只是，那家伙很弱。衰老，临死。力量肯定不及他全盛时期的一成。"
@@ -1115,6 +1171,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "脸上写着我是微不足道的魔术师，一个力量贫弱一事无成的小丑而已。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_c.jpg",
+   "asset_id": "001_c",
+   "group_id": "cg_001",
+   "caption": "第一章 第1场 · 事件 CG 001_c"
   },
   {
    "kind": "narration",
@@ -1135,6 +1200,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "起舞吧起舞吧。在我手心里不停转圈吧。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_b.jpg",
+   "asset_id": "001_b",
+   "group_id": "cg_001",
+   "caption": "第一章 第1场 · 事件 CG 001_b"
   },
   {
    "kind": "narration",
@@ -1179,13 +1253,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第2场（r_1_b）　――哦哦哦哦欧啦啊啊啊！】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第2场　――哦哦哦哦欧啦啊啊啊！"
   },
   {
    "kind": "speech",
@@ -1236,6 +1305,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "只有自己最擅长的方法才会觉得喜欢，觉得有趣。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/22_d.jpg",
+   "asset_id": "22_d",
+   "group_id": "cg_022",
+   "caption": "第一章 第2场 · 事件 CG 22_d"
   },
   {
    "kind": "speech",
@@ -1353,6 +1431,15 @@
    "text": "我当然明白客观上我是人类生下的凡人。但我是真正的真祖，这份自豪永远不会动摇，而创造则能在物理世界实现我的自负啊。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/032_a.jpg",
+   "asset_id": "032_a",
+   "group_id": "cg_032",
+   "caption": "第一章 第2场 · 事件 CG 032_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "这就是求道。把自身转化为一个异世界的本领。黑圆桌里恐怕没有第二个把求道霸道混在一起的家伙吧。"
@@ -1381,6 +1468,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "是赫尔加。我总感觉她就在我身边。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -1531,6 +1624,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "第二。那时我第一次发现这点……"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -1738,6 +1837,12 @@
    "text": "「啊啊啊啥啊啊――你们很碍事啊啊！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "这时，身旁的建筑突然倒塌。我没有理由地发怒，向落下的瓦砾用力砸去。"
@@ -1746,6 +1851,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "虽然是公交车那么大的一块，但对我来说当然不算什么。我把它打得粉碎，扔出几十米远。这下废墟也干净了，而那家伙就出现在那里。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/002_a.jpg",
+   "asset_id": "002_a",
+   "group_id": "cg_002",
+   "caption": "第一章 第2场 · 事件 CG 002_a"
   },
   {
    "kind": "speech",
@@ -1793,6 +1907,15 @@
    "text": "可是。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/002_b.jpg",
+   "asset_id": "002_b",
+   "group_id": "cg_002",
+   "caption": "第一章 第2场 · 事件 CG 002_b"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「你救了我呢。谢谢你」"
@@ -1836,6 +1959,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「你不怕我吗」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/002_a.jpg",
+   "asset_id": "002_a",
+   "group_id": "cg_002",
+   "caption": "第一章 第2场 · 事件 CG 002_a"
   },
   {
    "kind": "speech",
@@ -1973,6 +2105,12 @@
    "text": "这下我终于明白了。是啊，的确如此。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "白皮肤。白发。没有色素的眼睛。"
@@ -1991,6 +2129,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「一样，一样吗……」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/002_b.jpg",
+   "asset_id": "002_b",
+   "group_id": "cg_002",
+   "caption": "第一章 第2场 · 事件 CG 002_b"
   },
   {
    "kind": "speech",
@@ -2023,6 +2170,12 @@
    "text": "「跟我来。走了，离开这里」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "在华沙的火海中，这笨蛋毫不迟疑地握住了我伸出去的手。"
@@ -2035,13 +2188,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第3场（r_1_c）　克劳迪娅·耶路撒冷――这家伙是个修女，概括一】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第3场　克劳迪娅·耶路撒冷――这家伙是个修女，概括一"
   },
   {
    "kind": "narration",
@@ -2207,6 +2355,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "这有些复杂，我就慢慢说下去吧。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -2504,6 +2658,12 @@
    "text": "「吸～、呼～」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "露莎尔卡",
    "text": "「早啊～Bey。我们来玩啦」"
@@ -2532,6 +2692,12 @@
    "kind": "speech",
    "speaker": "bat",
    "text": "「什么!?」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -2594,6 +2760,12 @@
    "text": "「啊啊啊啊、正合我意啊来干架啊！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "总之，有时候别的家伙也会在那屋子露脸。"
@@ -2606,13 +2778,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第4场（r_1_d）　然后。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第4场　然后。"
   },
   {
    "kind": "narration",
@@ -2790,14 +2957,41 @@
    "text": "顺带一提，所谓的极限容量，现阶段明显在我之上的，除去看不明白的Mercurius，有三个人。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/16_e.jpg",
+   "asset_id": "16_e",
+   "group_id": "cg_016",
+   "caption": "第一章 第4场 · 事件 CG 16_e"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "首先，当然是海德里希卿。我和他完全无法相提并论，要在这比较也太可笑了，你明白他和我完全不是一个级别的就好。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/38_a.jpg",
+   "asset_id": "38_a",
+   "group_id": "cg_038",
+   "caption": "第一章 第4场 · 事件 CG 38_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "还有就是Machina和施莱伯。后者特别让我火大，但这也没办法。我只能以质量取胜了。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_c.jpg",
+   "asset_id": "32_c",
+   "group_id": "cg_032",
+   "caption": "第一章 第4场 · 事件 CG 32_c"
   },
   {
    "kind": "narration",
@@ -2960,6 +3154,12 @@
    "text": "也就是说，她只有普通人一半的世界"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「在我看来，你们都好耀眼。炽热，强大，闪耀」"
@@ -3080,6 +3280,12 @@
    "text": "「如果我这一生有什么地方能变得像普通人一样，那么即使是在最后的瞬间也无所谓」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "bat",
    "text": "「……无法理解。太奇怪了，大家都好奇怪」"
@@ -3122,13 +3328,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第5场（r_1_e）　那时我们就像这样度日。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第5场　那时我们就像这样度日。"
   },
   {
    "kind": "narration",
@@ -3184,6 +3385,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "那样的某一天。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -3269,6 +3476,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "然而，现在这状况也一样蠢得要命。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -3496,6 +3709,12 @@
    "text": "「当然。既然已经完成任务，我就是个电灯泡了。我会把必需品都买好的，你们两个就随意吧」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "syp",
    "text": "「毕竟是个好天气啊」"
@@ -3636,6 +3855,12 @@
    "text": "「笨、等――别拉我啊喂！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "就这样了。"
@@ -3648,13 +3873,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第6场（r_1_f）　呵呵呵，怎么样。放心了吧？ 太阳照不到这里的】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第6场　呵呵呵，怎么样。放心了吧？ 太阳照不到这里的"
   },
   {
    "kind": "speech",
@@ -4022,6 +4242,12 @@
    "text": "一瞬间，我跳起身来回头。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "水银的影子飘摇，就站在那里。"
@@ -4202,6 +4428,12 @@
    "text": "命名时他对我说的话，现在在我脑子里乱搅。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「不对。我什么都，没被夺走」"
@@ -4229,13 +4461,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第7场（r_1_g）　城堡名叫威维尔斯堡。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第7场　城堡名叫威维尔斯堡。"
   },
   {
    "kind": "narration",
@@ -4448,6 +4675,12 @@
    "text": "气味。就是这么一回事吧。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "Christof曾经在海德里希卿表面上遇刺身亡之时，有过和他的肉体协调过的经历。所以不管有没有自觉，他都会散发出和海德里希卿一样的气味。"
@@ -4476,6 +4709,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "这么一想，我猜事情应该会结束得很无聊吧……"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/16_e.jpg",
+   "asset_id": "16_e",
+   "group_id": "cg_016",
+   "caption": "第一章 第7场 · 事件 CG 16_e"
   },
   {
    "kind": "speech",
@@ -4546,6 +4788,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "可是――"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -4646,6 +4894,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "我们用无言的肯定回答他的问题。这不是我们第一次接到这种命令了。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/006_a.jpg",
+   "asset_id": "006_a",
+   "group_id": "cg_006",
+   "caption": "第一章 第7场 · 事件 CG 006_a"
   },
   {
    "kind": "speech",
@@ -4770,18 +5027,19 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第8场（r_1_g2）　话说，你不去卡廷啊？】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第8场　话说，你不去卡廷啊？"
   },
   {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「话说，你不去卡廷啊？」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -5089,6 +5347,12 @@
    "text": "「哈嗯？ 什么啊突然间」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "这时Samiel递给我一个信封，里面好像放了什么文件。"
@@ -5176,13 +5440,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第9场（r_1_h）　可是啊，就算没想那么多，事情也已经够麻烦了。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第9场　可是啊，就算没想那么多，事情也已经够麻烦了。"
   },
   {
    "kind": "narration",
@@ -5225,6 +5484,15 @@
    "text": "一个罕见的笨蛋说着她的高见，克劳迪娅则好像很有感触般地点头。而我呢，一直被烦到现在。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_c.jpg",
+   "asset_id": "003_c",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_c"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「喂我说，死矮子蠢女人」"
@@ -5243,6 +5511,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "火大，不爽，所以也没办法。牢骚就是会不停地冒出来啊。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_a.jpg",
+   "asset_id": "003_a",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_a"
   },
   {
    "kind": "speech",
@@ -5273,6 +5550,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "克劳迪娅哼哼着摆起架子。那时我真想过杀了她算了。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_e.jpg",
+   "asset_id": "003_e",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_e"
   },
   {
    "kind": "speech",
@@ -5310,6 +5596,15 @@
    "text": "可是与之相反，为什么我这边净是笨蛋啊。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_d.jpg",
+   "asset_id": "003_d",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_d"
+  },
+  {
    "kind": "speech",
    "speaker": "bat",
    "text": "「Bey，像个小孩一样闹别扭可真难看啊。所以事情才会变成这样吧」"
@@ -5325,6 +5620,15 @@
    "text": "「再说，本来就是把这女孩带来的你自己不好。自作自受而已」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_e.jpg",
+   "asset_id": "003_e",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_e"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「吵死了啊。你要提这个，还不是因为你这家伙厚着脸皮非要跟来才让我这么不爽啊」"
@@ -5333,6 +5637,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「这么说来你刚才也扯了一大堆吧。什么时代的疯狂？ 什么每个人的思想和选择？ 那就别在我决定的关系里插一脚进来啊。你道理都不懂吗」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_a.jpg",
+   "asset_id": "003_a",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_a"
   },
   {
    "kind": "speech",
@@ -5345,6 +5658,15 @@
    "text": "「我绝对、一定要阻止你。嗯，赌上我骑士的尊严」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_d.jpg",
+   "asset_id": "003_d",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_d"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「喂克劳迪娅，你要是指挥官的话赶紧把这蠢货给开除了。跟她说，现在马上消失」"
@@ -5353,6 +5675,15 @@
    "kind": "speech",
    "speaker": "bat",
    "text": "「你说我蠢？你才给我消失吧。还有克劳迪娅，你差不多也应该清醒过来了。你已经知道他是个人渣了吧」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_e.jpg",
+   "asset_id": "003_e",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_e"
   },
   {
    "kind": "speech",
@@ -5390,6 +5721,15 @@
    "text": "总之，这怎么都不可能变成一次舒畅宽松的旅行。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_d.jpg",
+   "asset_id": "003_d",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_d"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「哎呀，两个人都冷静一点。你们光吵架的话也许会给之后的任务造成障碍的」"
@@ -5398,6 +5738,15 @@
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「火车差不多也开到头了，我听说要换乘下一辆火车哦？ 这也意味着我们离激战地区越来越近了」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_c.jpg",
+   "asset_id": "003_c",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_c"
   },
   {
    "kind": "speech",
@@ -5430,6 +5779,15 @@
    "text": "克劳迪娅可能是想要让消沉的这家伙打起精神，语调明快地开始说话。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_g.jpg",
+   "asset_id": "003_g",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_g"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「丽莎小姐吗。怎么说呢，她真是个能干的女性啊。简直像玛塔哈丽一样，好帅啊」"
@@ -5438,6 +5796,15 @@
    "kind": "speech",
    "speaker": "bat",
    "text": "「玛塔哈丽？ 啊啊，好像是一战时候活跃的女间谍吧。你知道的真多啊」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_c.jpg",
+   "asset_id": "003_c",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_c"
   },
   {
    "kind": "speech",
@@ -5450,9 +5817,27 @@
    "text": "「一路到这里也有几个场面像间谍片里一样，虽然有点不慎重，但我真的很激动呢」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_f.jpg",
+   "asset_id": "003_f",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_f"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「和从华沙回来相比，简直是天差地别」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_a.jpg",
+   "asset_id": "003_a",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_a"
   },
   {
    "kind": "speech",
@@ -5530,14 +5915,41 @@
    "text": "贝雅托莉丝也许是吵累了吧，只叹了口气。我只不过是把心里想的说出来而已，可不想被她抱怨个不停。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_b.jpg",
+   "asset_id": "003_b",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_b"
+  },
+  {
    "kind": "speech",
    "speaker": "bat",
    "text": "「抱歉啊克劳迪娅。让你扫兴了吧？」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_f.jpg",
+   "asset_id": "003_f",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_f"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「不，我已经习惯了。他说的我也懂」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_c.jpg",
+   "asset_id": "003_c",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_c"
   },
   {
    "kind": "speech",
@@ -5603,6 +6015,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「据我所知就只有Malleus和Mercurius活了下来……虽然他们两个没法相提并论，不过就是这样了」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_b.jpg",
+   "asset_id": "003_b",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_b"
   },
   {
    "kind": "speech",
@@ -5685,9 +6106,27 @@
    "text": "「所以在我看来――」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_a.jpg",
+   "asset_id": "003_a",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_a"
+  },
+  {
    "kind": "speech",
    "speaker": "bat",
    "text": "「Bey，话题从刚才就偏了啊。克劳迪娅可不是想听这种事」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_b.jpg",
+   "asset_id": "003_b",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_b"
   },
   {
    "kind": "speech",
@@ -5750,6 +6189,15 @@
    "text": "「这我正想说明呢，就被你这家伙打断了。真是个净捣乱的傻子」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_a.jpg",
+   "asset_id": "003_a",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_a"
+  },
+  {
    "kind": "speech",
    "speaker": "bat",
    "text": "「我可不想让你把那种扭曲的想法灌输给克劳迪娅」"
@@ -5793,6 +6241,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "竟然被两个女人一起施加压力了。我可不是就此屈服，只不过再抵抗事情就会变得更麻烦吧。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_c.jpg",
+   "asset_id": "003_c",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_c"
   },
   {
    "kind": "speech",
@@ -5888,6 +6345,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "我不是在赞扬Mercurius，但也没蠢到会去否认他是个真正的魔术师。现在的我们就是最好的证明。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -5995,6 +6458,15 @@
    "text": "「――才不是！」「――才不是！」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/003_d.jpg",
+   "asset_id": "003_d",
+   "group_id": "cg_003",
+   "caption": "第一章 第9场 · 事件 CG 003_d"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "与其说讨厌魔术师，不如说是讨厌Mercurius。除了海德里希卿，我们全员都是这样。"
@@ -6027,13 +6499,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第10场（r_1_i）　之后我们下了火车，换乘了好几辆车驶向卡廷。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第10场　之后我们下了火车，换乘了好几辆车驶向卡廷。"
   },
   {
    "kind": "narration",
@@ -6076,6 +6543,12 @@
    "text": "相信那对她来说意味着祝福的什么。自负自己会为了抵达祝福而前进。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "不管其选择和下场有多么愚蠢，我也不想去嘲笑她的想法了。虽然这都是后来的事。"
@@ -6104,6 +6577,12 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「你要找代理指挥官，至少给我想清楚这人合不合适再任命」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -6541,6 +7020,12 @@
    "text": "「我，我想去厕所」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "「…………」"
@@ -6576,6 +7061,12 @@
    "text": "「够了你赶紧给我去啊！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "我还是挤出了怒吼，而Babylon像是要制止我一般，把手放在我肩上说到。"
@@ -6593,13 +7084,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第11场（r_1_j）　是这样啊。所以丽莎小姐这是第三次来解决灵异现】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第11场　是这样啊。所以丽莎小姐这是第三次来解决灵异现"
   },
   {
    "kind": "speech",
@@ -6620,6 +7106,12 @@
    "kind": "speech",
    "speaker": "莉莎",
    "text": "「不是什么经历都是越多越好的」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -6817,6 +7309,12 @@
    "text": "Babylon点头，视线和手指一起指向天空。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "莉莎",
    "text": "「根据我的调查，大概是因为那个」"
@@ -6850,6 +7348,12 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「什么啊，真是优柔寡断。你要是还知道什么就赶紧说」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -7020,6 +7524,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "感觉这一带充斥了粘稠的悲愤。遗恨的恸哭。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -7352,6 +7862,12 @@
    "text": "说着克劳迪娅突然停顿，仰望天空。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「什么啊，怎么了？」"
@@ -7512,6 +8028,15 @@
    "text": "「Yetzirah――」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/008_d.jpg",
+   "asset_id": "008_d",
+   "group_id": "cg_008",
+   "caption": "第一章 第11场 · 事件 CG 008_d"
+  },
+  {
    "kind": "speech",
    "speaker": "赫尔加",
    "text": "「嗯哼哼、嘻嘻嘻嘻……哈啊哈哈哈哈哈哈哈哈哈哈哈―――！」"
@@ -7547,9 +8072,24 @@
    "text": "以及当然的，这花可不是长出来就好了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "手臂，肩膀，然后是头部，胴体――像沸水冒出的气泡般不停涌现。一半已化为白骨的尸首一个个站了起来，泥泞和蛆虫从全身的洞中漏出。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/008_d.jpg",
+   "asset_id": "008_d",
+   "group_id": "cg_008",
+   "caption": "第一章 第11场 · 事件 CG 008_d"
   },
   {
    "kind": "speech",
@@ -7605,6 +8145,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "所以这时，正确权衡了事态的人当然不是我。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -7695,6 +8241,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "而我可没办法把魔术控制得恰到好处。论我的脾气也好，论招数的特性也好，一点火就爆炸才是我威廉·爱伦堡的风格。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/007_a.jpg",
+   "asset_id": "007_a",
+   "group_id": "cg_007",
+   "caption": "第一章 第11场 · 事件 CG 007_a"
   },
   {
    "kind": "speech",
@@ -7947,6 +8502,15 @@
    "text": "「Pallida mors」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/008_b.jpg",
+   "asset_id": "008_b",
+   "group_id": "cg_008",
+   "caption": "第一章 第11场 · 事件 CG 008_b"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "好戏全让指挥官大人抢走了。"
@@ -7985,6 +8549,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "简直就像是奇怪的树木一般。换个角度看，这光景反而让我这自己人看得毛骨悚然。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/008_c.jpg",
+   "asset_id": "008_c",
+   "group_id": "cg_008",
+   "caption": "第一章 第11场 · 事件 CG 008_c"
   },
   {
    "kind": "speech",
@@ -8035,6 +8608,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "当然是优先选择距离近的，所以已经形成了整顿好的战线。也就是说，我方阵营和敌方阵营分得很清楚。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -8132,6 +8711,15 @@
    "text": "她抚摸他们的头，拥抱他们――真是好孩子呀好孩子，听我的话吧。她如此命令。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/008_c.jpg",
+   "asset_id": "008_c",
+   "group_id": "cg_008",
+   "caption": "第一章 第11场 · 事件 CG 008_c"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「真可怕啊，你这男人杀手」"
@@ -8194,13 +8782,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第12场（r_1_k）　看来，这样就算是解决了吧】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第12场　看来，这样就算是解决了吧"
   },
   {
    "kind": "speech",
@@ -8388,6 +8971,15 @@
    "text": "「只要卡廷还有成堆的尸体，就没完没了呢」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/007_a.jpg",
+   "asset_id": "007_a",
+   "group_id": "cg_007",
+   "caption": "第一章 第12场 · 事件 CG 007_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "寄宿在尸体中，让他们活动的魔术已经被我们破坏，所以无效了。但是只要提供新的动力，他们又会复活。"
@@ -8493,6 +9085,12 @@
    "text": "然后很容易就找到了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "莉莎",
    "text": "「好像……是这里呢」"
@@ -8531,6 +9129,12 @@
    "kind": "speech",
    "speaker": "莉莎",
    "text": "「究竟如何呢……」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -8611,6 +9215,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "平缓的斜坡不停往下……过了两分钟，里面的空间就容得下十人一起通过。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -8826,6 +9436,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "一瞬间，视野开阔了。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -9138,6 +9754,15 @@
    "text": "算是意料之中的声音响起的瞬间，视野被噪音的风暴击碎。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/216_a.jpg",
+   "asset_id": "216_a",
+   "group_id": "cg_216",
+   "caption": "第一章 第12场 · 事件 CG 216_a"
+  },
+  {
    "kind": "speech",
    "speaker": "莉莎",
    "text": "「你、什么时候……」"
@@ -9281,6 +9906,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "一切都化作影像从我眼前流过。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -9508,6 +10139,12 @@
    "text": "虽然就算贝雅托莉丝一直在Samiel身边，结果也不会有任何改变。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "bat",
    "text": "「我的确失败了」"
@@ -9521,6 +10158,15 @@
    "kind": "speech",
    "speaker": "bat",
    "text": "「悔恨，我心中只有悔恨。真想夺回来」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/216_a.jpg",
+   "asset_id": "216_a",
+   "group_id": "cg_216",
+   "caption": "第一章 第12场 · 事件 CG 216_a"
   },
   {
    "kind": "speech",
@@ -9993,6 +10639,12 @@
    "text": "「以后就在玫瑰园里，摆上无数勋章给你看吧。走着瞧」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "我像要宣布给她听一样吼道，同时视野终于完全明朗了。"
@@ -10036,6 +10688,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "我用脚尖轻轻戳了戳她，可是她只是哼哼了几声根本没有要醒来的样子。于是我正准备更粗暴地踢她。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -10263,6 +10921,12 @@
    "text": "这样的发展足以摧毁我的自尊，而且还没有洗雪耻辱的机会……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「啊……威廉。你来救我了吗？」"
@@ -10320,13 +10984,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第13场（r_1_l）　原来如此。你也是来调查卡廷灵异的么？】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第13场　原来如此。你也是来调查卡廷灵异的么？"
   },
   {
    "kind": "speech",
@@ -10694,6 +11353,12 @@
    "text": "「切，你就嚎吧。不可理喻」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "这意义不明的起哄真让人火大，我赶紧回头就走。反正事情已经解决了，没必要再留在这个小破地儿了。"
@@ -10726,18 +11391,19 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第14场（r_1_l2）　一瞬间。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第14场　一瞬间。"
   },
   {
    "kind": "narration",
    "speaker": "",
    "text": "一瞬间。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -10773,6 +11439,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "所以在此还有一战。有必要和只有血肉之躯的普通人做对手了。排解下烦闷是刚刚正好，我正打算让高昂的斗志爆发……"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/22_a.jpg",
+   "asset_id": "22_a",
+   "group_id": "cg_022",
+   "caption": "第一章 第14场 · 事件 CG 22_a"
   },
   {
    "kind": "speech",
@@ -10813,6 +11488,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "没错，失败了。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/017_c.jpg",
+   "asset_id": "017_c",
+   "group_id": "cg_017",
+   "caption": "第一章 第14场 · 事件 CG 017_c"
   },
   {
    "kind": "speech",
@@ -10858,6 +11542,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "耍什么帅啊。我莫名地火大，啐了一声打算马上继续行动，但被人从背后抓住了肩膀。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -10945,6 +11635,12 @@
    "text": "没有拔群的控制力，肩部力量，没有足够的勇气的话是不可能做到的。不提艰难地投出一次偶然打中的情况，如果是看准了再击中，那就是难得一见的绝技了。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "之后的打斗就如同行云流水毫无多余的动作。他在树木的掩护之下疾行缩短距离，徒手逼近敌群。"
@@ -11008,6 +11704,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "结果，和我不爽的心情相反，事实的发展很是平淡……"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -11085,6 +11787,12 @@
    "text": "「路易真绅士啊。我有点感动了――」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「等下啊」"
@@ -11128,6 +11836,12 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「看到了我们的长相，听到了我们的谈话。让这些人活着，只会引来更多的追兵啊」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -11208,6 +11922,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "这些人至少比眼前的每一个人都可爱。啊，我真是这么想的。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/22_a.jpg",
+   "asset_id": "22_a",
+   "group_id": "cg_022",
+   "caption": "第一章 第14场 · 事件 CG 22_a"
   },
   {
    "kind": "speech",
@@ -11345,6 +12068,12 @@
    "text": "「切……」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "我低声说着，让贝雅托莉丝放开。等我夺回了自由，看了看所有人，又咋舌转身走去。"
@@ -11392,18 +12121,19 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第15场（r_1_m）　然后――】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第一章　第15场　然后――"
   },
   {
    "kind": "narration",
    "speaker": "",
    "text": "然后――"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -11701,6 +12431,15 @@
    "text": "看着那样的我，克劳迪娅也不知是做了什么解释，又说出我想不到的话来。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_c.jpg",
+   "asset_id": "009_c",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_c"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「那么，就让我来给予你知晓爱恋的心吧」"
@@ -11731,6 +12470,15 @@
    "text": "她就像玫瑰一般，那时我是这样想的。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_a.jpg",
+   "asset_id": "009_a",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_a"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「我们都是诺亚之子，都只是半个人……那么就互相给予，由此升华吧」"
@@ -11739,6 +12487,15 @@
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「你告诉我什么是光，我告诉你什么是爱。将崇高与美好变得十全十美」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_b.jpg",
+   "asset_id": "009_b",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_b"
   },
   {
    "kind": "speech",
@@ -11756,6 +12513,15 @@
    "text": "这家伙是不是？ 喜欢我？ 真是让人笑掉大牙，实际上我也就当作是那么回事了。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_a.jpg",
+   "asset_id": "009_a",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_a"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「很奇怪吗？ 我不够格？」"
@@ -11764,6 +12530,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「我说啊……你刚才说什么罪孽深重来着吧」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_c.jpg",
+   "asset_id": "009_c",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_c"
   },
   {
    "kind": "speech",
@@ -11794,6 +12569,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「…………」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_a.jpg",
+   "asset_id": "009_a",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_a"
   },
   {
    "kind": "speech",
@@ -11991,6 +12775,12 @@
    "text": "「就是说」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "克劳迪娅停顿了一会儿，仰望满月。她像在瞻仰什么高贵的存在，那里有她所追求的世界一般。"
@@ -12016,6 +12806,15 @@
    "text": "「会有留恋，会留下欲望。总觉得我就会变成不再是我……」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/235_a.jpg",
+   "asset_id": "235_a",
+   "group_id": "cg_235",
+   "caption": "第一章 第15场 · 事件 CG 235_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "就像赫尔加一样。"
@@ -12026,6 +12825,15 @@
    "text": "她不可能知道这件事，但此时却说不想成为在我心中满身是血地说着爱我爱我还到处敲打的存在。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_a.jpg",
+   "asset_id": "009_a",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_a"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「会变成折磨你的诅咒」"
@@ -12034,6 +12842,15 @@
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「那是罪孽深重的」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_b.jpg",
+   "asset_id": "009_b",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_b"
   },
   {
    "kind": "speech",
@@ -12049,6 +12866,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "她想通过拯救我借此获得幸福。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_a.jpg",
+   "asset_id": "009_a",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_a"
   },
   {
    "kind": "speech",
@@ -12086,6 +12912,15 @@
    "text": "在海德里希卿的瓦尔哈拉，我将成为不死不灭的真祖。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/009_c.jpg",
+   "asset_id": "009_c",
+   "group_id": "cg_009",
+   "caption": "第一章 第15场 · 事件 CG 009_c"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「不过怎么说呢，真是一点情趣都没有的对话呢。虽然我也是，但这样是要扣分的哦，威廉」"
@@ -12118,32 +12953,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "→ 进入「第二章」",
-   "role": "jump_only",
-   "links": [
-    {
-     "label": "→ 进入「第二章」",
-     "target": "part-part_003"
-    }
-   ]
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第二章",
-   "anchor": "part-part_003"
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第1场（r_2_a）　迪娜问起「癌」】",
-   "anchor": "node-n_00019",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第1场　迪娜问起「癌」"
   },
   {
    "kind": "speech",
@@ -12426,6 +13237,15 @@
    "text": "滋润了喉咙之后，她继续道。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/002_a.jpg",
+   "asset_id": "002_a",
+   "group_id": "cg_002",
+   "caption": "第二章 第1场 · 事件 CG 002_a"
+  },
+  {
    "kind": "speech",
    "speaker": "迪娜",
    "text": "「大概，在遇到你之前，克劳迪娅有些消极。"
@@ -12446,6 +13266,15 @@
    "text": "如果这一生中有什么能变得和普通人一样，就算是在死的瞬间也无妨――是这么说的？ 如果是这个阶段的她，对你来说也正好吧」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/005_c.jpg",
+   "asset_id": "005_c",
+   "group_id": "cg_005",
+   "caption": "第二章 第1场 · 事件 CG 005_c"
+  },
+  {
    "kind": "speech",
    "speaker": "迪娜",
    "text": "「但那并非她的真意。这个名叫克劳迪娅·耶路撒冷的女孩，追求着光」"
@@ -12464,6 +13293,15 @@
    "kind": "speech",
    "speaker": "迪娜",
    "text": "「告诉同为半个人、诺亚之子的你何为爱情。真是很棒的选择，突然觉得这才是她呢」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/008_d.jpg",
+   "asset_id": "008_d",
+   "group_id": "cg_008",
+   "caption": "第二章 第1场 · 事件 CG 008_d"
   },
   {
    "kind": "speech",
@@ -12626,6 +13464,12 @@
    "text": "「嘛，总之先继续吧。话说，看来一杯酒果然还是不够啊，迪娜」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "迪娜",
    "text": "「是呢，可以的话就再来一杯。不，这次我来做吧」"
@@ -12643,13 +13487,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第2场（r_2_b）　不满一瞬的刹那间，我在小睡中做了个模糊的梦。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第2场　不满一瞬的刹那间，我在小睡中做了个模糊的梦。"
   },
   {
    "kind": "narration",
@@ -12999,13 +13838,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第3场（r_2_c）　白日梦。明晰梦。有声有色有味。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第3场　白日梦。明晰梦。有声有色有味。"
   },
   {
    "kind": "narration",
@@ -13026,6 +13860,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "所以，这也归类在其中吧。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/235_a.jpg",
+   "asset_id": "235_a",
+   "group_id": "cg_235",
+   "caption": "第二章 第3场 · 事件 CG 235_a"
   },
   {
    "kind": "speech",
@@ -13061,6 +13904,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「反正，你在不在我眼里――」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/235_b.jpg",
+   "asset_id": "235_b",
+   "group_id": "cg_235",
+   "caption": "第二章 第3场 · 事件 CG 235_b"
   },
   {
    "kind": "speech",
@@ -13111,6 +13963,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "这家伙拒绝接受克劳迪娅，就说明这点很可能成为对我的不利因素。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/235_a.jpg",
+   "asset_id": "235_a",
+   "group_id": "cg_235",
+   "caption": "第二章 第3场 · 事件 CG 235_a"
   },
   {
    "kind": "speech",
@@ -13288,6 +14149,12 @@
    "text": "神在各人心中，在所求之光的尽头。那家伙无师自通了能够解释我们的哲学啊。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "赫尔加",
    "text": "「我说，威尔，你在笑什么呢？」"
@@ -13340,13 +14207,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第4场（r_2_d）　Bey，Bey……】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第4场　Bey，Bey……"
   },
   {
    "kind": "speech",
@@ -13362,6 +14224,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "于是我的意识从玫瑰花园里被拉起。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -13542,6 +14410,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "所以我们正想着，这个被搭话的男人也会惊慌失措或者失魂落魄吧……"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -14014,6 +14888,12 @@
    "text": "「你根本就是光的反义词吧。啊，所以才渴望永不天明的夜晚么……真是个肤浅的男人」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「――你这家伙！」"
@@ -14067,6 +14947,15 @@
    "kind": "speech",
    "speaker": "梅尔克利乌斯",
    "text": "「哈哈哈哈、哈哈哈哈哈哈哈哈哈哈―――！」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/241_b.jpg",
+   "asset_id": "241_b",
+   "group_id": "cg_241",
+   "caption": "第二章 第4场 · 事件 CG 241_b"
   },
   {
    "kind": "speech",
@@ -14164,6 +15053,12 @@
    "text": "当时我自己也不清楚，但总有种无法释怀的感觉难以抹去……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "rut",
    "text": "「你可真是一点都没变，水银」"
@@ -14191,13 +15086,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第5场（r_2_e）　哈啊，真是一次让人胃痛的集会呢。你呀，别带这】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第5场　哈啊，真是一次让人胃痛的集会呢。你呀，别带这"
   },
   {
    "kind": "speech",
@@ -14295,6 +15185,12 @@
    "text": "说着，Spinne摸着下巴娓娓道来。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "syp",
    "text": "「说实话，他是个极其优秀的人啊。要是走正道的话，今后也许会当上红衣主教吧，不过现在这个时代嘛」"
@@ -14373,6 +15269,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "那么，还是想得简单点吧。我换了种看法。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -14752,18 +15654,19 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第6场（r_2_f）　什么天使啊，你就扯吧】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第6场　什么天使啊，你就扯吧"
   },
   {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「什么天使啊，你就扯吧」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -14819,6 +15722,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "笨蛋一个，还敢惹我生气，我要让她负起责任。这么想着，我来到克劳迪娅的卧室踹开了门，正想用我能想到的所有话劈头盖脸地骂她一顿……"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_c.jpg",
+   "asset_id": "011_c",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_c"
   },
   {
    "kind": "speech",
@@ -14911,6 +15823,15 @@
    "text": "「……你原来是在装睡啊」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_b.jpg",
+   "asset_id": "011_b",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_b"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「这个嘛，毕竟你那么吵，就算不是我，也会被吵醒的」"
@@ -14926,6 +15847,15 @@
    "text": "「因为我觉得你会说什么有趣的话呢」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_f.jpg",
+   "asset_id": "011_f",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_f"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「比如说，我爱你，之类的」"
@@ -14936,6 +15866,15 @@
    "text": "「你去死」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_d.jpg",
+   "asset_id": "011_d",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_d"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「哈呜」"
@@ -14944,6 +15883,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "我还是狠狠地敲了她的脑袋。别给我说这种听着就发毛的话。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_c.jpg",
+   "asset_id": "011_c",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_c"
   },
   {
    "kind": "speech",
@@ -14991,6 +15939,15 @@
    "text": "「嘛，如果你一定要硬来，想必我抵抗也没有用」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_e.jpg",
+   "asset_id": "011_e",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_e"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "不知为什么克劳迪娅眼中满是得意，还哼了一声。"
@@ -15011,9 +15968,27 @@
    "text": "「能承认吗？ 能承认的话，这也就能解释为你的真心――唔哇、」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_d.jpg",
+   "asset_id": "011_d",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_d"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "我又毫不留情地敲了她一下。这家伙好像有个很大的误解。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_c.jpg",
+   "asset_id": "011_c",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_c"
   },
   {
    "kind": "narration",
@@ -15031,9 +16006,27 @@
    "text": "「你也真是，一个修女还这么庸俗。还扯什么动心，说出来不觉得悲哀么」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_e.jpg",
+   "asset_id": "011_e",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_e"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「不觉得呢。虽然之后会有点害羞」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_f.jpg",
+   "asset_id": "011_f",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_f"
   },
   {
    "kind": "speech",
@@ -15196,6 +16189,15 @@
    "text": "「那是内心已死之人的生存之道」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/006_a.jpg",
+   "asset_id": "006_a",
+   "group_id": "cg_006",
+   "caption": "第二章 第6场 · 事件 CG 006_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "我脑海中最先浮现的，是海德里希卿和Mercurius。"
@@ -15219,6 +16221,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "要说我怠慢了心，倒是完全没错。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_f.jpg",
+   "asset_id": "011_f",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_f"
   },
   {
    "kind": "speech",
@@ -15306,6 +16317,15 @@
    "text": "「你这次说教倒难得有点用。表扬你一下，赶紧睡吧」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_c.jpg",
+   "asset_id": "011_c",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_c"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「真是的，我明明是被你吵醒的，你这是什么口气啊」"
@@ -15326,6 +16346,15 @@
    "text": "「有怨言的话，就赶紧恢复到能走路为止」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_e.jpg",
+   "asset_id": "011_e",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_e"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「好～」"
@@ -15341,6 +16370,15 @@
    "text": "虽然被发现也只是时间的问题吧。可以想象贝雅托莉丝肯定会大吵大闹，所以我也想尽可能保密。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_b.jpg",
+   "asset_id": "011_b",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_b"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「那个，威廉？」"
@@ -15349,6 +16387,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「啥啊，我可不会给你唱摇篮曲啊」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_f.jpg",
+   "asset_id": "011_f",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_f"
   },
   {
    "kind": "speech",
@@ -15416,6 +16463,15 @@
    "text": "所以我一脸我怎么知道的态度摇摇头，这家伙居然――"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/011_e.jpg",
+   "asset_id": "011_e",
+   "group_id": "cg_011",
+   "caption": "第二章 第6场 · 事件 CG 011_e"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「竟然是路易！ 很有趣吧？」"
@@ -15438,13 +16494,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第7场（r_2_g）　听到那个词的瞬间，启示如闪电一般在我脑海中驰】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第7场　听到那个词的瞬间，启示如闪电一般在我脑海中驰"
   },
   {
    "kind": "narration",
@@ -15924,13 +16975,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第8场（r_2_h）　威廉、威廉……】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第8场　威廉、威廉……"
   },
   {
    "kind": "speech",
@@ -15981,6 +17027,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "我察觉到情况明显不对，几乎跳了起来。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -16183,6 +17235,12 @@
    "text": "我吼了她，可是克劳迪娅坚决不退让。我烦躁到了极点，用起身打人的气势转过身去。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「知道了，我去买。你就给我乖乖在这儿做饭」"
@@ -16215,13 +17273,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第9场（r_2_h2）　而这多灾多难的一天中，无聊的事情接踵而至。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第9场　而这多灾多难的一天中，无聊的事情接踵而至。"
   },
   {
    "kind": "narration",
@@ -16372,6 +17425,12 @@
    "kind": "speech",
    "speaker": "艾莲诺尔",
    "text": "「原来你也是个可靠的男人，真意外」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -16619,6 +17678,12 @@
    "text": "「也就是说，他留在这里是为了什么？」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "艾莲诺尔",
    "text": "「不错，他是否是梵蒂冈的人，这点无所谓。调查之后倒没发现什么可疑之处，不过其真伪已经没有意义了」"
@@ -16722,6 +17787,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "我摇了摇头，结果贝雅托莉丝说出了一番蠢话。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -16914,6 +17985,12 @@
    "text": "Samiel说着转过身，抛下呆然伫立的我们几个，消失在繁杂的人群中。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "bat",
    "text": "「……这是什么意思」"
@@ -16954,6 +18031,12 @@
    "text": "「还有，我绝对会阻止你对她下毒手的」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "真是个啰嗦的家伙，但我已经懒得跟她斗嘴了。我随便挥挥手，和她们分别后就往回走。"
@@ -16971,13 +18054,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第10场（r_2_i）　然后，灾难之日也不止这么一天。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第10场　然后，灾难之日也不止这么一天。"
   },
   {
    "kind": "narration",
@@ -17165,6 +18243,12 @@
    "text": "前些天也一样，但这时不同。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「你回来啦，威廉。今天有客人来哦」"
@@ -17202,13 +18286,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第11场（r_2_j）　于是呢，怎么了吗。你这样干站在我面前，很不舒】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第11场　于是呢，怎么了吗。你这样干站在我面前，很不舒"
   },
   {
    "kind": "speech",
@@ -17419,6 +18498,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "于是……"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -17746,6 +18831,12 @@
    "text": "声音倒是没了，但我的内心沸腾到了极限。一脸惊愕的克劳迪娅，还有眼神像在嫌恶秽物一样的路德维希。我瞪着他们两个狠狠地说道。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「大自然很美好？ 与自然相比自己是多么渺小啊，所以烦恼也就烟消云散了？ 瞎扯什么的玩意儿啊，怎么可能有这种事」"
@@ -17856,6 +18947,12 @@
    "text": "路德维希说着站起来，无视了我，向克劳迪娅行了一礼。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "rut",
    "text": "「今天非常感谢。日后还能与我相见吧？」"
@@ -17884,6 +18981,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "我并不理睬背后吵闹的克劳迪娅，赶到正门处时追上了路德维希。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -17918,13 +19021,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第12场（r_2_k）　我倒是明白你想对我做什么……】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第12场　我倒是明白你想对我做什么……"
   },
   {
    "kind": "speech",
@@ -18397,6 +19495,12 @@
    "text": "我很困惑，紧接着就要涌起愤怒时。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「你们在干什么！」"
@@ -18430,6 +19534,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "她把手搭在他肩上，撑着他起身，满脸关切地说道。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -18482,6 +19592,12 @@
    "text": "这是什么闹剧啊。没法奉陪了。我想着转身要走。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「等等，威廉，给路易道歉！」"
@@ -18519,13 +19635,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第13场（r_2_l）　我是这么想的。现在想起来还真是幼稚啊，不过那】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第13场　我是这么想的。现在想起来还真是幼稚啊，不过那"
   },
   {
    "kind": "narration",
@@ -18593,6 +19704,12 @@
    "text": "没错，正因如此……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "syr",
    "text": "「心情不好吗，Bey。有什么不开心的事吗？」"
@@ -18633,6 +19750,15 @@
    "text": "理由很明显。施莱伯的确算是犬类，但一看就知道他肯定不是只小狗。打个比方的话，他是头有剧毒的疯狼。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/38_a.jpg",
+   "asset_id": "38_a",
+   "group_id": "cg_038",
+   "caption": "第二章 第13场 · 事件 CG 38_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "狂暴、风暴、猛兽、还有杀人魔――这家伙头上有许多恶名，黑圆桌里也没有谁杀的人比施莱伯还多。不，搞不好历史上都没有。"
@@ -18666,6 +19792,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "这点他和我水火不容，不过我也说了，这家伙总是无忧无虑，悠闲自在。所以我选他作为解压的对象。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -18726,6 +19858,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "如此明快的施莱伯，毫无疑虑地和我一起去了“那里”。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -19121,6 +20259,12 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「算我一个啊―――这样我很寂寞吧！」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -19530,13 +20674,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第14场（r_2_m2）　天气真好。今天也是晴空万里】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第14场　天气真好。今天也是晴空万里"
   },
   {
    "kind": "speech",
@@ -19946,13 +21085,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第15场（r_2_m3）　……呃】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第15场　……呃"
   },
   {
    "kind": "speech",
@@ -20003,6 +21137,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "舒畅昂扬的余韵被男人的声音泼了冷水，我一下子就被拉回了现实，反射性地支起上身，连疼痛都忘了。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -20155,6 +21295,12 @@
    "text": "意中女性云云的胡诌暂且不管，我的确不能三天都不管那笨蛋啊。得赶紧回去。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "梅尔克利乌斯",
    "text": "「不错，不错。对女性可要诚实。也不知道什么时候就会有变数」"
@@ -20202,13 +21348,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第16场（r_2_m）　然而，越接近目的地，我的脚步越是沉重。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第16场　然而，越接近目的地，我的脚步越是沉重。"
   },
   {
    "kind": "narration",
@@ -20274,6 +21415,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "我想着，到了家门口踹开了门――"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -20351,6 +21498,12 @@
    "text": "「呃、喂、别拉我啊你这家伙！ 很痛啊！」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "放着不管也会好。你再怎么治疗也没有意义。总之我说了很多，克劳迪娅也都没听进去。"
@@ -20369,6 +21522,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "所以我虽然仍旧在抱怨，但还是老实地由着她了……"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/013_c.jpg",
+   "asset_id": "013_c",
+   "group_id": "cg_013",
+   "caption": "第二章 第16场 · 事件 CG 013_c"
   },
   {
    "kind": "speech",
@@ -20436,6 +21598,15 @@
    "text": "我才不想被你说没用。也不知道她是不是读懂了我的心思，克劳迪娅露出了自嘲似的苦笑。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/013_a.jpg",
+   "asset_id": "013_a",
+   "group_id": "cg_013",
+   "caption": "第二章 第16场 · 事件 CG 013_a"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「我本来想等你回来就道歉的」"
@@ -20454,6 +21625,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「哈、什么啊。你想道歉？」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/013_b.jpg",
+   "asset_id": "013_b",
+   "group_id": "cg_013",
+   "caption": "第二章 第16场 · 事件 CG 013_b"
   },
   {
    "kind": "speech",
@@ -20481,6 +21661,15 @@
    "text": "克劳迪娅像是要制止对那名字做出反应的我，慌张地继续道。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/013_d.jpg",
+   "asset_id": "013_d",
+   "group_id": "cg_013",
+   "caption": "第二章 第16场 · 事件 CG 013_d"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「啊，当然了，不是那种意义上的。我只是说出于一种正常的心理，你肯定会觉得受到了不公平对待吧，而我没有考虑到这点……」"
@@ -20489,6 +21678,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「不够公正吗」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/013_b.jpg",
+   "asset_id": "013_b",
+   "group_id": "cg_013",
+   "caption": "第二章 第16场 · 事件 CG 013_b"
   },
   {
    "kind": "speech",
@@ -20504,6 +21702,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「那家伙呢，之后怎么了？」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/013_a.jpg",
+   "asset_id": "013_a",
+   "group_id": "cg_013",
+   "caption": "第二章 第16场 · 事件 CG 013_a"
   },
   {
    "kind": "speech",
@@ -20529,6 +21736,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「没问你那种事」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/013_c.jpg",
+   "asset_id": "013_c",
+   "group_id": "cg_013",
+   "caption": "第二章 第16场 · 事件 CG 013_c"
   },
   {
    "kind": "speech",
@@ -20726,6 +21942,12 @@
    "text": "这家伙、干什么――"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「――――啊」"
@@ -20759,6 +21981,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "像要悔过自己的罪恶一样，克劳迪娅抹掉嘴角的血，转身就跑，和我的手擦过，跑出家门，奔向夜色中的城镇。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -20813,13 +22041,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第17场（r_2_n）　欢迎，玛士撒拉。果然又见面了】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第17场　欢迎，玛士撒拉。果然又见面了"
   },
   {
    "kind": "speech",
@@ -21172,6 +22395,15 @@
    "text": "「我、为什么……！」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/014_a.jpg",
+   "asset_id": "014_a",
+   "group_id": "cg_014",
+   "caption": "第二章 第17场 · 事件 CG 014_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "为什么不早点告诉他我的异样呢。"
@@ -21354,13 +22586,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第18场（r_2_o）　切……那笨蛋到底跑哪儿去了】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第18场　切……那笨蛋到底跑哪儿去了"
   },
   {
    "kind": "speech",
@@ -21483,6 +22710,12 @@
    "text": "随后我看见的是……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「―――――――」"
@@ -21561,6 +22794,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "一瞬间，我本来就没有多少的自控力都灰飞烟灭了。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -21755,13 +22994,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第19场（r_2_p）　……那么，一起走吧，克劳迪娅。前往只属于我们】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第19场　……那么，一起走吧，克劳迪娅。前往只属于我们"
   },
   {
    "kind": "speech",
@@ -22037,6 +23271,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "卡尔·克拉夫特谐谑地弯起嘴角，身形如水银一般摇荡。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -22336,13 +23576,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第20场（r_2_q）　一滴液体落至我彻底冰冷的身体上。】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第二章　第20场　一滴液体落至我彻底冰冷的身体上。"
   },
   {
    "kind": "narration",
@@ -22363,6 +23598,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "重生的感觉炸开。我猛然蜷起上身。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -22675,6 +23916,12 @@
    "text": "那是什么。我等她说出来，可她久久沉默……"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "艾莲诺尔",
    "text": "「说完了吗。抱歉打搅你们，但时间非常紧张」"
@@ -22747,37 +23994,22 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "→ 进入「第三章」",
-   "role": "jump_only",
-   "links": [
-    {
-     "label": "→ 进入「第三章」",
-     "target": "part-part_004"
-    }
-   ]
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "第三章",
-   "anchor": "part-part_004"
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第1场（r_3_a）　克劳迪娅从梦中醒来】",
-   "anchor": "node-n_00040",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第三章　第1场　克劳迪娅从梦中醒来"
   },
   {
    "kind": "narration",
    "speaker": "",
    "text": "我的意识从一段冗长，但又似乎只有一瞬的梦中浮起。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/017_a.jpg",
+   "asset_id": "017_a",
+   "group_id": "cg_017",
+   "caption": "第三章 第1场 · 事件 CG 017_a"
   },
   {
    "kind": "speech",
@@ -23367,13 +24599,17 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
+   "text": "",
+   "chapter_title": "第三章　第2场　北纬七十五度，东经九度――沿着挪威海向斯瓦尔"
   },
   {
-   "kind": "section",
+   "kind": "image",
    "speaker": "",
-   "text": "【▸ 第2场（r_3_b）　北纬七十五度，东经九度――沿着挪威海向斯瓦尔】",
-   "role": "branch_item"
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/017_b.jpg",
+   "asset_id": "017_b",
+   "group_id": "cg_017",
+   "caption": "第三章 第2场 · 事件 CG 017_b"
   },
   {
    "kind": "narration",
@@ -23404,6 +24640,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "这是当然的。它只是在奔跑而已。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/016_d.jpg",
+   "asset_id": "016_d",
+   "group_id": "cg_016",
+   "caption": "第三章 第2场 · 事件 CG 016_d"
   },
   {
    "kind": "narration",
@@ -23484,6 +24729,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "瓦尔哈拉之王，那黄金之男正站在魔城的顶端。华丽的美貌与典雅的微笑眺望着前方的黑暗。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/019_a.jpg",
+   "asset_id": "019_a",
+   "group_id": "cg_019",
+   "caption": "第三章 第2场 · 事件 CG 019_a"
   },
   {
    "kind": "speech",
@@ -23639,6 +24893,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "此时此地，又一场大战拉开序幕。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/018_a.jpg",
+   "asset_id": "018_a",
+   "group_id": "cg_018",
+   "caption": "第三章 第2场 · 事件 CG 018_a"
   },
   {
    "kind": "narration",
@@ -23921,6 +25184,42 @@
    "text": "「Donner Totentanz Walküre！」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_e.jpg",
+   "asset_id": "32_e",
+   "group_id": "cg_032",
+   "caption": "第三章 第2场 · 事件 CG 32_e"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_f.jpg",
+   "asset_id": "32_f",
+   "group_id": "cg_032",
+   "caption": "第三章 第2场 · 事件 CG 32_f"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_h.jpg",
+   "asset_id": "32_h",
+   "group_id": "cg_032",
+   "caption": "第三章 第2场 · 事件 CG 32_h"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_g.jpg",
+   "asset_id": "32_g",
+   "group_id": "cg_032",
+   "caption": "第三章 第2场 · 事件 CG 32_g"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "没错，不是击碎黑暗，而是祛除黑暗。只要创造出爆裂的光芒，黑暗的领土就会被消减。"
@@ -23964,6 +25263,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "也就在他们咬牙的间隙，安然无恙的路德维希出现在眼前。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/010_a.jpg",
+   "asset_id": "010_a",
+   "group_id": "cg_010",
+   "caption": "第三章 第2场 · 事件 CG 010_a"
   },
   {
    "kind": "narration",
@@ -24176,6 +25484,42 @@
    "text": "艾莱奥诺雷再次发射大炮以掩护，但依旧无法阻止攻击。玛士撒拉的夜晚就要吞噬贝雅托莉丝。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_e.jpg",
+   "asset_id": "32_e",
+   "group_id": "cg_032",
+   "caption": "第三章 第2场 · 事件 CG 32_e"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_f.jpg",
+   "asset_id": "32_f",
+   "group_id": "cg_032",
+   "caption": "第三章 第2场 · 事件 CG 32_f"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_h.jpg",
+   "asset_id": "32_h",
+   "group_id": "cg_032",
+   "caption": "第三章 第2场 · 事件 CG 32_h"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/32_g.jpg",
+   "asset_id": "32_g",
+   "group_id": "cg_032",
+   "caption": "第三章 第2场 · 事件 CG 32_g"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "就在这一刹那。"
@@ -24194,6 +25538,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "终于有了最初的战果。至此连螳臂当车都算不上的战况，在这个瞬间终于被男人打破。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/33_c.jpg",
+   "asset_id": "33_c",
+   "group_id": "cg_033",
+   "caption": "第三章 第2场 · 事件 CG 33_c"
   },
   {
    "kind": "speech",
@@ -24284,6 +25637,15 @@
    "kind": "speech",
    "speaker": "mkn",
    "text": "「黑夜消失，那又如何。能被我粉碎的概念，总有一天都会消失的吧」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/33_f.jpg",
+   "asset_id": "33_f",
+   "group_id": "cg_033",
+   "caption": "第三章 第2场 · 事件 CG 33_f"
   },
   {
    "kind": "speech",
@@ -24551,6 +25913,15 @@
    "text": "露萨露卡的双腿开始像盐一样碎裂。然后是手指、手臂、肩膀、一点点风化、崩溃。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/224_a.jpg",
+   "asset_id": "224_a",
+   "group_id": "cg_224",
+   "caption": "第三章 第2场 · 事件 CG 224_a"
+  },
+  {
    "kind": "speech",
    "speaker": "露莎尔卡",
    "text": "「什么、什么……这是怎么回事啊啊啊！」"
@@ -24569,6 +25940,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "一切都开始崩塌。离全灭的将来不远了。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/019_b.jpg",
+   "asset_id": "019_b",
+   "group_id": "cg_019",
+   "caption": "第三章 第2场 · 事件 CG 019_b"
   },
   {
    "kind": "speech",
@@ -24624,6 +26004,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "是啊，也不能让除我以外的人破坏我的部下」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/019_a.jpg",
+   "asset_id": "019_a",
+   "group_id": "cg_019",
+   "caption": "第三章 第2场 · 事件 CG 019_a"
   },
   {
    "kind": "narration",
@@ -24738,13 +26127,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第3场（r_3_c）　――哦哦哦哦哦啦啊啊啊！】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第三章　第3场　――哦哦哦哦哦啦啊啊啊！"
   },
   {
    "kind": "speech",
@@ -24790,6 +26174,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "只有自己最擅长的方法才会觉得喜欢，觉得有趣。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/020_a.jpg",
+   "asset_id": "020_a",
+   "group_id": "cg_020",
+   "caption": "第三章 第3场 · 事件 CG 020_a"
   },
   {
    "kind": "speech",
@@ -25302,6 +26695,15 @@
    "text": "「Qliphoth Bacikal」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/012_a.jpg",
+   "asset_id": "012_a",
+   "group_id": "cg_012",
+   "caption": "第三章 第3场 · 事件 CG 012_a"
+  },
+  {
    "kind": "speech",
    "speaker": "rut",
    "text": "「―――――――」"
@@ -25477,6 +26879,15 @@
    "text": "然后――"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/34_a.jpg",
+   "asset_id": "34_a",
+   "group_id": "cg_034",
+   "caption": "第三章 第3场 · 事件 CG 34_a"
+  },
+  {
    "kind": "speech",
    "speaker": "莱因哈德",
    "text": "「干得好，中尉――那么接下来就轮到我了」"
@@ -25612,6 +27023,12 @@
    "text": "掉下去了，掉下去了。我们三人纠缠着，又无计可施，成为重力的俘虏一路坠落。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "而后冲破云层，映入眼帘的是冰雪覆盖的酷寒之地。"
@@ -25649,13 +27066,17 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
+   "text": "",
+   "chapter_title": "第三章　第4场　这走向还真是看不厌呢。不，应该说这就是所谓王"
   },
   {
-   "kind": "section",
+   "kind": "image",
    "speaker": "",
-   "text": "【▸ 第4场（r_3_c2）　这走向还真是看不厌呢。不，应该说这就是所谓王】",
-   "role": "branch_item"
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/019_a.jpg",
+   "asset_id": "019_a",
+   "group_id": "cg_019",
+   "caption": "第三章 第4场 · 事件 CG 019_a"
   },
   {
    "kind": "speech",
@@ -25795,13 +27216,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第5场（r_3_d）　咕呜呜呜呜呜呜――】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第三章　第5场　咕呜呜呜呜呜呜――"
   },
   {
    "kind": "speech",
@@ -25837,6 +27253,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "最后，终于停下的三人眼前，是一望无际的白银世界。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "speech",
@@ -26181,13 +27603,17 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
+   "text": "",
+   "chapter_title": "第三章　第6场　铁拳交错。下颚上扬。然后，飞起的血沫将北极的"
   },
   {
-   "kind": "section",
+   "kind": "image",
    "speaker": "",
-   "text": "【▸ 第6场（r_3_e）　铁拳交错。下颚上扬。然后，飞起的血沫将北极的】",
-   "role": "branch_item"
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/022_a.jpg",
+   "asset_id": "022_a",
+   "group_id": "cg_022",
+   "caption": "第三章 第6场 · 事件 CG 022_a"
   },
   {
    "kind": "narration",
@@ -26218,6 +27644,12 @@
    "kind": "narration",
    "speaker": "",
    "text": "――我不会把克劳迪娅交给你。"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -26290,6 +27722,15 @@
    "text": "像在说要把我昏瞎扭曲的眼珠给打烂似的。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/022_b.jpg",
+   "asset_id": "022_b",
+   "group_id": "cg_022",
+   "caption": "第三章 第6场 · 事件 CG 022_b"
+  },
+  {
    "kind": "speech",
    "speaker": "rut",
    "text": "「反正你只会这么想吧。你这只知道杀人的家伙啊！」"
@@ -26323,6 +27764,12 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「俗有什么不好啊你这混蛋！」"
+  },
+  {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
   },
   {
    "kind": "narration",
@@ -26450,6 +27897,15 @@
    "text": "「吞噬一切不停膨胀的就是霸道！」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/022_a.jpg",
+   "asset_id": "022_a",
+   "group_id": "cg_022",
+   "caption": "第三章 第6场 · 事件 CG 022_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "气势越加高涨，出拳也变得激烈，毕竟这和感情直接挂钩。"
@@ -26553,6 +28009,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "像身披一层赤色的冰晶，路德维希燃烧着他就要消失的身体。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/022_b.jpg",
+   "asset_id": "022_b",
+   "group_id": "cg_022",
+   "caption": "第三章 第6场 · 事件 CG 022_b"
   },
   {
    "kind": "speech",
@@ -26708,6 +28173,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "恍惚几秒后，又顺从爆发的意识咆哮，吼声和打斗声回响起来。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/022_a.jpg",
+   "asset_id": "022_a",
+   "group_id": "cg_022",
+   "caption": "第三章 第6场 · 事件 CG 022_a"
   },
   {
    "kind": "narration",
@@ -26915,6 +28389,15 @@
    "text": "不过，要是用这家伙的风格说……"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/022_b.jpg",
+   "asset_id": "022_b",
+   "group_id": "cg_022",
+   "caption": "第三章 第6场 · 事件 CG 022_b"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「你啊，还不是自说自话嘛」"
@@ -27072,13 +28555,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第7场（r_3_f）　等叫声的回声消失，留下的只有一个人。他粗重地】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第三章　第7场　等叫声的回声消失，留下的只有一个人。他粗重地"
   },
   {
    "kind": "narration",
@@ -27159,6 +28637,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "像是把墨汁滴到新雪上一般的行为。他是这样想的。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/021_a.jpg",
+   "asset_id": "021_a",
+   "group_id": "cg_021",
+   "caption": "第三章 第7场 · 事件 CG 021_a"
   },
   {
    "kind": "speech",
@@ -27393,13 +28880,17 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
+   "text": "",
+   "chapter_title": "第三章　第8场　那时我感到了难以置信的温暖。"
   },
   {
-   "kind": "section",
+   "kind": "image",
    "speaker": "",
-   "text": "【▸ 第8场（r_3_g）　那时我感到了难以置信的温暖。】",
-   "role": "branch_item"
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/021_b.jpg",
+   "asset_id": "021_b",
+   "group_id": "cg_021",
+   "caption": "第三章 第8场 · 事件 CG 021_b"
   },
   {
    "kind": "narration",
@@ -27420,6 +28911,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "虽然惊讶，但也有点明白。啊原来如此。这才是我追求的。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/023_a.jpg",
+   "asset_id": "023_a",
+   "group_id": "cg_023",
+   "caption": "第三章 第8场 · 事件 CG 023_a"
   },
   {
    "kind": "speech",
@@ -27752,6 +29252,15 @@
    "text": "但满面的笑容，同时又像是投降一般。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/023_b.jpg",
+   "asset_id": "023_b",
+   "group_id": "cg_023",
+   "caption": "第三章 第8场 · 事件 CG 023_b"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「我喜欢你，威廉」"
@@ -27805,6 +29314,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "她满脸自信地说道，不管未来如何，我们的关系都会平衡。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/023_a.jpg",
+   "asset_id": "023_a",
+   "group_id": "cg_023",
+   "caption": "第三章 第8场 · 事件 CG 023_a"
   },
   {
    "kind": "speech",
@@ -28079,13 +29597,17 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
+   "text": "",
+   "chapter_title": "第三章　第9场　听到他的话，我心中涌出的情感。"
   },
   {
-   "kind": "section",
+   "kind": "image",
    "speaker": "",
-   "text": "【▸ 第9场（r_3_h）　听到他的话，我心中涌出的情感。】",
-   "role": "branch_item"
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/024_a.jpg",
+   "asset_id": "024_a",
+   "group_id": "cg_024",
+   "caption": "第三章 第9场 · 事件 CG 024_a"
   },
   {
    "kind": "narration",
@@ -28238,6 +29760,12 @@
    "text": "我的灵魂与十字架念珠相连，所以在黑暗中也能看见它。同时我想起了他的话。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "若真的想要发光，若对成就这个愿望没有一丝迷茫，那么就注意配上使徒应有的装饰吧。"
@@ -28345,13 +29873,17 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
+   "text": "",
+   "chapter_title": "第三章　第10场　随后在我的眼前展开的是，淹没了极圈景色的无垠"
   },
   {
-   "kind": "section",
+   "kind": "image",
    "speaker": "",
-   "text": "【▸ 第10场（r_3_i）　随后在我的眼前展开的是，淹没了极圈景色的无垠】",
-   "role": "branch_item"
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/025_a.jpg",
+   "asset_id": "025_a",
+   "group_id": "cg_025",
+   "caption": "第三章 第10场 · 事件 CG 025_a"
   },
   {
    "kind": "narration",
@@ -28517,6 +30049,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "为什么会变成这样。根本不知道什么原因。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/026_b.jpg",
+   "asset_id": "026_b",
+   "group_id": "cg_026",
+   "caption": "第三章 第10场 · 事件 CG 026_b"
   },
   {
    "kind": "narration",
@@ -28906,13 +30447,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第11场（r_3_j）　威廉……】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第三章　第11场　威廉……"
   },
   {
    "kind": "speech",
@@ -28998,6 +30534,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "谁都去不了美好的地方。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/027_a.jpg",
+   "asset_id": "027_a",
+   "group_id": "cg_027",
+   "caption": "第三章 第11场 · 事件 CG 027_a"
   },
   {
    "kind": "speech",
@@ -29392,13 +30937,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第12场（r_3_k）　呜、啊……啊啊啊啊啊啊啊！】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第三章　第12场　呜、啊……啊啊啊啊啊啊啊！"
   },
   {
    "kind": "speech",
@@ -29454,6 +30994,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「咕、咯、噶啊啊……！」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/027_a.jpg",
+   "asset_id": "027_a",
+   "group_id": "cg_027",
+   "caption": "第三章 第12场 · 事件 CG 027_a"
   },
   {
    "kind": "narration",
@@ -29646,6 +31195,15 @@
    "text": "黑暗的赏赐极为激动地哄笑，正要粉碎威廉·爱伦堡的一切，就在这时。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/028_a.jpg",
+   "asset_id": "028_a",
+   "group_id": "cg_028",
+   "caption": "第三章 第12场 · 事件 CG 028_a"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「我不会让你死的。你要活下去、我的天使……"
@@ -29686,6 +31244,15 @@
    "text": "轻轻相触的唇。光芒的奔流溢出，化为浪涛，将实体化的黑暗的赏赐冲向远处。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/028_b.jpg",
+   "asset_id": "028_b",
+   "group_id": "cg_028",
+   "caption": "第三章 第12场 · 事件 CG 028_b"
+  },
+  {
    "kind": "speech",
    "speaker": "赫尔加",
    "text": "「咿、咯啊……啊啊啊啊啊啊啊啊啊啊啊啊啊啊！」"
@@ -29704,6 +31271,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "但自始至终看着一切的克劳迪娅却有些困扰地苦笑道。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/028_c.jpg",
+   "asset_id": "028_c",
+   "group_id": "cg_028",
+   "caption": "第三章 第12场 · 事件 CG 028_c"
   },
   {
    "kind": "speech",
@@ -29923,13 +31499,17 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
+   "text": "",
+   "chapter_title": "第三章　第13场　………"
   },
   {
-   "kind": "section",
+   "kind": "image",
    "speaker": "",
-   "text": "【▸ 第13场（r_3_l）　………】",
-   "role": "branch_item"
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/029_a.jpg",
+   "asset_id": "029_a",
+   "group_id": "cg_029",
+   "caption": "第三章 第13场 · 事件 CG 029_a"
   },
   {
    "kind": "speech",
@@ -30267,6 +31847,15 @@
    "text": "然后……"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/004_a.jpg",
+   "asset_id": "004_a",
+   "group_id": "cg_004",
+   "caption": "第三章 第13场 · 事件 CG 004_a"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「哟Christof，好久不见啊。你的事我都听说了」"
@@ -30397,6 +31986,12 @@
    "text": "「就是这样，那么开始吧」"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "敞开的城门外，无视距离与空间出现的是柏林的街道。"
@@ -30424,13 +32019,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第14场（r_3_m）　于是，这样故事就讲完了】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第三章　第14场　于是，这样故事就讲完了"
   },
   {
    "kind": "speech",
@@ -30518,6 +32108,15 @@
    "text": "她是让你察觉到诅咒、在你心里刻下诅咒的第一个人，真的吗？」"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/023_a.jpg",
+   "asset_id": "023_a",
+   "group_id": "cg_023",
+   "caption": "第三章 第14场 · 事件 CG 023_a"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "如果说赫尔加是他侵夺的第一个女人，那么克劳迪娅就是他错过的第一个女人。这是客观事实，所以后者体现了卡尔·克拉夫特指摘的诅咒。"
@@ -30541,6 +32140,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "自己无法接受。所以才有一切的结果。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_b.jpg",
+   "asset_id": "001_b",
+   "group_id": "cg_001",
+   "caption": "第三章 第14场 · 事件 CG 001_b"
   },
   {
    "kind": "speech",
@@ -30568,6 +32176,15 @@
    "text": "迪娜这么一说，少间威廉的表情像被戳到了软肋，但马上就浮起自嘲的微笑。像在夸迪娜有胆量触及这个问题一般。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_a.jpg",
+   "asset_id": "001_a",
+   "group_id": "cg_001",
+   "caption": "第三章 第14场 · 事件 CG 001_a"
+  },
+  {
    "kind": "speech",
    "speaker": "威廉",
    "text": "「你是想说现在的我是灵魂残缺的半个人，所以只是不太明白吧」"
@@ -30591,6 +32208,15 @@
    "kind": "speech",
    "speaker": "威廉",
    "text": "「也许克劳迪娅带走的那部分碎片你已经满足了吧。那么仅限这部分，的确是两情相悦」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/028_b.jpg",
+   "asset_id": "028_b",
+   "group_id": "cg_028",
+   "caption": "第三章 第14场 · 事件 CG 028_b"
   },
   {
    "kind": "speech",
@@ -30636,6 +32262,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "但是，如果那并不是活着也能做到的……」"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/001_a.jpg",
+   "asset_id": "001_a",
+   "group_id": "cg_001",
+   "caption": "第三章 第14场 · 事件 CG 001_a"
   },
   {
    "kind": "speech",
@@ -30798,6 +32433,12 @@
    "text": "看着他倒下，起身的迪娜完全变了脸色。和刚才说的一样，她的确不是外行人。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "迪娜",
    "text": "「女人给你端来的酒，你还是稍微小心点为好，爱伦堡先生。"
@@ -30893,6 +32534,15 @@
    "text": "虽然暴露了自己的身份日后会引起警戒，但他应该不是个会去宣扬自己的过失再来雪耻的男人。从采访中可以知道，就算危及生命他也很在乎这点。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/030_a.jpg",
+   "asset_id": "030_a",
+   "group_id": "cg_030",
+   "caption": "第三章 第14场 · 事件 CG 030_a"
+  },
+  {
    "kind": "speech",
    "speaker": "迪娜",
    "text": "「他很有干劲，自己也承认。因此，大概已经“很近了”。"
@@ -30911,6 +32561,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "说着，她不禁背脊一凉。迪娜以及其他同一立场的人类来说，黄金炼成是必须要阻止的。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/49_b.jpg",
+   "asset_id": "49_b",
+   "group_id": "cg_049",
+   "caption": "第三章 第14场 · 事件 CG 49_b"
   },
   {
    "kind": "narration",
@@ -30961,6 +32620,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "说起来像宗教一样，但迪娜无法一笑而过。她知道，至少威廉相信那个未来。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/030_a.jpg",
+   "asset_id": "030_a",
+   "group_id": "cg_030",
+   "caption": "第三章 第14场 · 事件 CG 030_a"
   },
   {
    "kind": "speech",
@@ -31048,6 +32716,15 @@
    "text": "他的理想必须被摧毁。就算这会亵渎克劳迪娅的死。"
   },
   {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/030_b.jpg",
+   "asset_id": "030_b",
+   "group_id": "cg_030",
+   "caption": "第三章 第14场 · 事件 CG 030_b"
+  },
+  {
    "kind": "narration",
    "speaker": "",
    "text": "如果只为她考虑，那就是对威廉所杀的众人的亵渎。"
@@ -31091,6 +32768,15 @@
    "kind": "narration",
    "speaker": "",
    "text": "上司的声音将她拉回现实。迪娜慌慌张张地坐正。"
+  },
+  {
+   "kind": "image",
+   "speaker": "",
+   "text": "",
+   "src": "data/cg_assets/066-Ikabey/cg/030_a.jpg",
+   "asset_id": "030_a",
+   "group_id": "cg_030",
+   "caption": "第三章 第14场 · 事件 CG 030_a"
   },
   {
    "kind": "speech",
@@ -31280,13 +32966,8 @@
   {
    "kind": "pagebreak",
    "speaker": "",
-   "text": ""
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ 第15场（r_3_n）　那是不满一瞬、只有刹那的小睡……他缓缓睁眼，】",
-   "role": "branch_item"
+   "text": "",
+   "chapter_title": "第三章　第15场　那是不满一瞬、只有刹那的小睡……他缓缓睁眼，"
   },
   {
    "kind": "narration",
@@ -31349,6 +33030,12 @@
    "text": "它只歌唱着一束、仅仅一束的光芒。"
   },
   {
+   "kind": "section",
+   "speaker": "",
+   "text": "— ✦ —",
+   "role": "scene_sep"
+  },
+  {
    "kind": "speech",
    "speaker": "卡兹克利·贝",
    "text": "「就算立场再怎么不同，我们追求的目标肯定是一样的。"
@@ -31359,33 +33046,9 @@
    "text": "想去美好的地方。对吧？」"
   },
   {
-   "kind": "pagebreak",
-   "speaker": "",
-   "text": ""
-  },
-  {
    "kind": "section",
    "speaker": "",
-   "text": "→ 进入「附录 · 系统界面字符串（非剧情，游戏本身无选项）」",
-   "role": "jump_only",
-   "links": [
-    {
-     "label": "→ 进入「附录 · 系统界面字符串（非剧情，游戏本身无选项）」",
-     "target": "part-part_005"
-    }
-   ]
-  },
-  {
-   "kind": "part",
-   "speaker": "",
-   "text": "附录 · 系统界面字符串（非剧情，游戏本身无选项）",
-   "anchor": "part-part_005"
-  },
-  {
-   "kind": "section",
-   "speaker": "",
-   "text": "【▸ seg3 字符串池里的 UI 文案】",
-   "anchor": "node-n_00056",
+   "text": "【本附录不是剧情分支：下列 14 条是 seg3 字符串池里的引擎 UI 文案（■シナリオ開始 / 角色名 / シナリオ処理が開始しました。 等），原平铺记录把它们放在正文末尾，容易被误读成选项。剧本里没有任何选项指令。】",
    "role": "branch_item"
   },
   {
@@ -31457,13 +33120,8 @@
    "kind": "choice",
    "speaker": "",
    "text": "■シナリオ終了"
-  },
-  {
-   "kind": "pagebreak",
-   "speaker": "",
-   "text": ""
   }
  ],
  "status": [],
- "cover": "data/cg_assets/066-Ikabey/cover.jpg"
+ "title": "Dies irae ～Interview with Kaziklu Bey～（卡兹利库·贝访谈）"
 }
