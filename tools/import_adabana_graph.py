@@ -35,6 +35,7 @@ DEFAULT_GAME = Path(r"F:\Galgame\_extract\038-Adabana Odd Tales\Adabana Odd Tale
 DEFAULT_MANIFEST = REPO_ROOT / "data" / "cg_assets" / BOOK_ID / "manifest.json"
 
 _CTRL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f\ufffd]")
+_BG_RE = re.compile(r"^bg(\d{2}_\d{2})")
 
 SCENE_ORDER = [
     "S00_01", "S01_01", "S01_02",
@@ -46,7 +47,6 @@ SCENE_ORDER = [
 ]
 
 CHAPTER_TITLES: dict[str, str] = {
-    "front": "序章 · 素材与登场人物",
     "S00_01": "序章 · 夜行列车",
     "S01_01": "序章 · 深秋的森林与旧仓库",
     "S02_01": "第 1 章 · 开花爷爷",
@@ -83,6 +83,22 @@ def _strip_outer_quotes(text: str) -> str:
     return t
 
 
+def _strip_spoken_quotes(text: str) -> str:
+    """Strip outer quotes (including quote-typo lines like leading/trailing ” or mismatched “...」)."""
+    t = _strip_outer_quotes(text)
+    if t.startswith("“") and t.endswith(("”", "」")) and "”" not in t[1:-1]:
+        return t[1:-1].strip()
+    if t.startswith("“") and t.endswith("）") and "（" not in t and "”" not in t:
+        return t[1:-1].strip()
+    if t.startswith("“") and "”" not in t:
+        return t[1:].strip()
+    if t.endswith("”") and "“" not in t:
+        t = t[:-1].strip()
+    if t.startswith("”") and "“" not in t:
+        t = t[1:].strip()
+    return t
+
+
 def _parse_scene(
     sc: str,
     sm: list[str],
@@ -93,52 +109,48 @@ def _parse_scene(
     """Align MES bytecode tokens with `S*_CS.MAP` to extract speakers, CGs, and scene_seps."""
     _, _, _, toks = gsi.mes_tokens(mes_data)
 
-    # First collect ordered global keys to determine base_gk & gap-free mapping
-    seen_gk: set[int] = set()
-    ordered_gks: list[int] = []
-    for j in range(2, len(toks)):
-        if toks[j][1] == 0x17 and toks[j - 1][1] == 0x32 and toks[j - 1][3] == 3 and toks[j - 2][1] == 0x32:
-            gk = toks[j - 2][3]
-            if gk < 20000 and gk not in seen_gk:
-                seen_gk.add(gk)
-                ordered_gks.append(gk)
-
-    sorted_gks = sorted(ordered_gks)
-    use_enum = (len(sorted_gks) == len(sm))
-    enum_map = {gk: idx for idx, gk in enumerate(sorted_gks)} if use_enum else {}
-    base_gk = 0 if sc == "S00_01" else (sorted_gks[0] if sorted_gks else 0)
-
     raw_recs: list[dict[str, Any]] = []
     cur_spk = ""
+    cur_li: int | None = None
     emitted_li: set[int] = set()
     prev_ev: str | None = None
     prev_bg: str | None = None
     lines_since_sep = 0
+    saw_content = False
 
     for j in range(len(toks)):
         op = toks[j][1]
         val = toks[j][3]
 
-        # Speaker call: 0x32 <spk_id>, 0x32 1, 0x32 10, 0x32 13, [0x34], 0x32 29, 0x18
+        # CALL 29 (0x18) setup calls before 0x32 <gk>, 0x32 3, 0x17:
+        #   arg2 == 1 -> speaker ID into NAME_CS.MAP
+        #   arg2 == 0 -> exact 0-based index into S*_CS.MAP
         if (
             j + 5 < len(toks)
             and op == 0x32
             and toks[j + 1][1] == 0x32
-            and toks[j + 1][3] == 1
             and toks[j + 2][1] == 0x32
             and toks[j + 2][3] == 10
             and toks[j + 3][1] == 0x32
             and toks[j + 3][3] == 13
         ):
-            if (toks[j + 4][1] == 0x32 and toks[j + 4][3] == 29 and toks[j + 5][1] == 0x18) or (
+            is_call29 = (
+                toks[j + 4][1] == 0x32 and toks[j + 4][3] == 29 and toks[j + 5][1] == 0x18
+            ) or (
                 j + 6 < len(toks)
                 and toks[j + 4][1] == 0x34
                 and toks[j + 5][1] == 0x32
                 and toks[j + 5][3] == 29
                 and toks[j + 6][1] == 0x18
-            ):
-                cur_spk = _clean_text(c7d.get(val, ""))
-                continue
+            )
+            if is_call29:
+                arg2 = toks[j + 1][3]
+                if arg2 == 1:
+                    cur_spk = _clean_text(c7d.get(val, ""))
+                    continue
+                if arg2 == 0:
+                    cur_li = val
+                    continue
 
         # Image / Background PUSHSTR
         if op == 0x33 and isinstance(val, (bytes, bytearray)) and val.lower().endswith(b".akb"):
@@ -154,10 +166,27 @@ def _parse_scene(
                     "text": "",
                 })
                 prev_ev = stem
-                lines_since_sep = 0
-            elif stem.startswith("bg") and stem not in ("black", "white"):
-                bgk = stem[:4]
-                if prev_bg is not None and bgk != prev_bg and lines_since_sep >= 5:
+                saw_content = True
+            else:
+                m_bg = _BG_RE.match(stem)
+                if m_bg:
+                    bgk = m_bg.group(1)
+                    if (
+                        bgk != "00_00"
+                        and prev_bg is not None
+                        and bgk != prev_bg
+                        and lines_since_sep >= 12
+                    ):
+                        raw_recs.append({
+                            "kind": "section",
+                            "role": "scene_sep",
+                            "speaker": "",
+                            "text": "— ✦ —",
+                        })
+                        lines_since_sep = 0
+                    prev_bg = bgk
+                    prev_ev = None
+                elif stem in ("black", "white") and saw_content and lines_since_sep >= 18:
                     raw_recs.append({
                         "kind": "section",
                         "role": "scene_sep",
@@ -165,74 +194,45 @@ def _parse_scene(
                         "text": "— ✦ —",
                     })
                     lines_since_sep = 0
-                prev_bg = bgk
-                prev_ev = None
             continue
 
         # StringMap display call: 0x32 <gk>, 0x32 3, 0x17
         if j >= 2 and op == 0x17 and toks[j - 1][1] == 0x32 and toks[j - 1][3] == 3 and toks[j - 2][1] == 0x32:
-            gk = toks[j - 2][3]
-            if gk >= 20000:
-                continue
-            li = enum_map[gk] if use_enum else (gk - base_gk)
-            if 0 <= li < len(sm) and li not in emitted_li:
+            li = cur_li
+            if li is not None and 0 <= li < len(sm) and li not in emitted_li:
                 emitted_li.add(li)
-                # Flush any skipped lines immediately before li (e.g. loop lines in S04_07)
-                # only if they haven't been emitted yet
-                if li > 0 and all(p not in emitted_li for p in range(max(0, li - 15), li)):
-                    # check if there's an unemitted contiguous gap right before li
-                    gap_start = li - 1
-                    while gap_start >= 0 and gap_start not in emitted_li:
-                        gap_start -= 1
-                    gap_start += 1
-                    if 0 < (li - gap_start) <= 25:
-                        for gl in range(gap_start, li):
-                            emitted_li.add(gl)
-                            gt = _clean_text(sm[gl])
-                            if gt:
-                                is_q = gt.startswith(("“", "「"))
-                                raw_recs.append({
-                                    "kind": "speech" if is_q else ("text" if gt.startswith("【") else "narration"),
-                                    "speaker": "",
-                                    "text": _strip_outer_quotes(gt) if is_q else gt,
-                                })
-                                lines_since_sep += 1
-
                 body = _clean_text(sm[li])
-                if body:
-                    is_q = body.startswith(("“", "「"))
-                    if is_q:
-                        spk = cur_spk
-                        raw_recs.append({
-                            "kind": "speech",
-                            "speaker": spk,
-                            "text": _strip_outer_quotes(body) if spk else body,
-                        })
-                    elif body.startswith("【") and body.endswith("】"):
+                # Filter out S00_01_CS.MAP[57] leftover font-test string
+                if body and not (sc == "S00_01" and li == 57) and body != "０１２３４５６７８９—":
+                    if body.startswith("【") and body.endswith("】"):
                         raw_recs.append({"kind": "text", "speaker": "", "text": body})
+                    elif cur_spk:
+                        # Keep voiced inner monologues wrapped in （…） as clean narration
+                        if body.startswith("（") and body.endswith("）"):
+                            raw_recs.append({"kind": "narration", "speaker": "", "text": body})
+                        else:
+                            raw_recs.append({
+                                "kind": "speech",
+                                "speaker": cur_spk,
+                                "text": _strip_spoken_quotes(body),
+                            })
+                    elif body.startswith(("“", "「")) and body.endswith(("”", "」")) and len(body) > 2:
+                        raw_recs.append({"kind": "speech", "speaker": "", "text": body})
                     else:
                         raw_recs.append({"kind": "narration", "speaker": "", "text": body})
                     lines_since_sep += 1
-                cur_spk = ""
+                    saw_content = True
+            cur_spk = ""
+            cur_li = None
 
-    # Append any trailing StringMap lines (e.g. S05_06 choice prompt or S04_07 tail)
-    for li in range(len(sm)):
-        if li not in emitted_li:
-            emitted_li.add(li)
-            body = _clean_text(sm[li])
-            if not body:
-                continue
-            # Exclude raw menu prompt tokens at end of S05_06 since they are choice edges
-            if sc == "S05_06" and li >= len(sm) - 2 and body in ("夢（梦境）", "現（现实）"):
-                continue
-            is_q = body.startswith(("“", "「"))
-            raw_recs.append({
-                "kind": "speech" if is_q else ("text" if body.startswith("【") else "narration"),
-                "speaker": "",
-                "text": _strip_outer_quotes(body) if is_q else body,
-            })
+    # Include the final prompt line at the end of S05_06 right before the 夢/現 choice
+    if sc == "S05_06" and len(sm) >= 3 and (len(sm) - 3) not in emitted_li:
+        prompt_body = _clean_text(sm[-3])
+        if prompt_body == "应该要写下的文字是──":
+            raw_recs.append({"kind": "narration", "speaker": "", "text": prompt_body})
 
-    # Sanitize scene_seps
+    # Sanitize scene_seps: never leading/trailing, never consecutive, never adjacent to image,
+    # and never within 3 prose lines of a node boundary.
     cleaned: list[dict[str, Any]] = []
     for rec in raw_recs:
         is_sep = rec.get("kind") == "section" and rec.get("role") == "scene_sep"
@@ -248,7 +248,17 @@ def _parse_scene(
         cleaned.append(rec)
     while cleaned and cleaned[-1].get("kind") == "section" and cleaned[-1].get("role") == "scene_sep":
         cleaned.pop()
-    return cleaned
+
+    # Drop intra-scene seps too close (< 4 lines) to the start or end of a node
+    final_recs: list[dict[str, Any]] = []
+    for idx, rec in enumerate(cleaned):
+        if rec.get("kind") == "section" and rec.get("role") == "scene_sep":
+            before_cnt = sum(1 for r in final_recs if r.get("kind") in ("speech", "narration", "text"))
+            after_cnt = sum(1 for r in cleaned[idx + 1 :] if r.get("kind") in ("speech", "narration", "text"))
+            if before_cnt < 4 or after_cnt < 4:
+                continue
+        final_recs.append(rec)
+    return final_recs
 
 
 def build_graph(game_dir: Path, manifest_path: Path) -> dict[str, Any]:
@@ -284,18 +294,6 @@ def build_graph(game_dir: Path, manifest_path: Path) -> dict[str, Any]:
             mes_map[dn[:-4].upper()] = gsi.lzss_decompress(s_blob[off : off + sz], capacity=dsz)
 
     nodes: dict[str, dict[str, Any]] = {}
-    # Front-matter node with character roster
-    roster = [_clean_text(c7d[k]) for k in sorted(c7d) if _clean_text(c7d[k])]
-    front_recs: list[dict[str, Any]] = [
-        {"kind": "text", "speaker": "", "text": "官方简体中文剧本，源自 data.arc（StringMap）与 script.arc（MES 字节码）。"},
-    ]
-    for i in range(0, len(roster), 8):
-        front_recs.append({"kind": "text", "speaker": "", "text": "、".join(roster[i : i + 8])})
-    nodes["front"] = {
-        "title": CHAPTER_TITLES["front"],
-        "node_type": "scene",
-        "records": front_recs,
-    }
 
     for sc in SCENE_ORDER:
         recs = _parse_scene(sc, sms[sc], mes_map[sc], c7d, asset_map)
@@ -340,7 +338,6 @@ def build_graph(game_dir: Path, manifest_path: Path) -> dict[str, Any]:
 
     # Spine + volume branches + S05_06 夢/現 choice
     linear_pairs = [
-        ("front", "S00_01"),
         ("S00_01", "S01_01"),
         ("S01_01", "S01_02"),
         ("S01_02", "S02_01"),
@@ -375,29 +372,69 @@ def build_graph(game_dir: Path, manifest_path: Path) -> dict[str, Any]:
     for s, d in linear_pairs:
         add_edge(s, d)
 
-    # Fairy tale branches (first playthrough vs truth-unlocked variants)
-    add_edge("S02_06", "S02_07", edge_type="choice", choice_text="第一卷·原篇展开（开花爷爷）")
-    add_edge("S02_06", "S02_08", edge_type="choice", choice_text="第一卷·真相重读（开花爷爷）", effects={"真相进度": "+1"})
+    # Fairy tale branches (reality/truth variants vs dream variants, verified from script.arc):
+    #   Ch.1: var[112]==1 (「……」) && var[123]==1 (「想看看原本的故事发展」) -> S02_07 (var[191]=1), else -> S02_08 (var[199]=1)
+    #   Ch.2: var[212]==1 (「我为公主担心」) && var[221]==1 (「感觉到了死心」) -> S03_07 (var[291]=1), else -> S03_08 (var[299]=1)
+    #   Ch.3: var[312]==1 (「强行介入」) && var[322]==1 (「侧耳聆听」) -> S04_07 (var[391]=1), else -> S04_08 (var[399]=1)
+    add_edge(
+        "S02_06",
+        "S02_07",
+        edge_type="choice",
+        choice_text="第一卷·现实分支（选「……」＋「想看看原本的故事发展」）",
+        effects={"真相进度": "+1"},
+    )
+    add_edge(
+        "S02_06",
+        "S02_08",
+        edge_type="choice",
+        choice_text="第一卷·梦境分支（其余选项组合）",
+        effects={"梦境进度": "+1"},
+    )
 
-    add_edge("S03_06", "S03_07", edge_type="choice", choice_text="第二卷·原篇展开（龙宫）")
-    add_edge("S03_06", "S03_08", edge_type="choice", choice_text="第二卷·真相重读（龙宫）", effects={"真相进度": "+1"})
+    add_edge(
+        "S03_06",
+        "S03_07",
+        edge_type="choice",
+        choice_text="第二卷·现实分支（选「我为公主担心」＋「感觉到了死心」）",
+        effects={"真相进度": "+1"},
+    )
+    add_edge(
+        "S03_06",
+        "S03_08",
+        edge_type="choice",
+        choice_text="第二卷·梦境分支（其余选项组合）",
+        effects={"梦境进度": "+1"},
+    )
 
-    add_edge("S04_06", "S04_07", edge_type="choice", choice_text="第三卷·原篇展开（瓜子姬）")
-    add_edge("S04_06", "S04_08", edge_type="choice", choice_text="第三卷·真相重读（瓜子姬）", effects={"真相进度": "+1"})
+    add_edge(
+        "S04_06",
+        "S04_07",
+        edge_type="choice",
+        choice_text="第三卷·现实分支（选「强行介入」＋「侧耳聆听」）",
+        effects={"真相进度": "+1"},
+    )
+    add_edge(
+        "S04_06",
+        "S04_08",
+        edge_type="choice",
+        choice_text="第三卷·梦境分支（其余选项组合）",
+        effects={"梦境进度": "+1"},
+    )
 
     # S05_06 genuine choice: 夢 / 現
     add_edge("S05_06", "S05_07", edge_type="choice", choice_text="夢（梦境）")
     add_edge("S05_06", "S05_08", edge_type="choice", choice_text="現（现实）")
 
     # S05_07 / S05_08 conditional ending gates
-    add_edge("S05_07", "S05_10", edge_type="cond", condition="若真相进度 ≥ 3")
-    add_edge("S05_07", "S05_09", edge_type="cond", condition="否则（未集齐全部真相）", is_dead_end=1)
+    add_edge("S05_07", "S05_10", edge_type="cond", condition="若梦境进度 ≥ 3")
+    add_edge("S05_07", "S05_09", edge_type="cond", condition="否则（未集齐全部梦境分支）", is_dead_end=1)
 
     add_edge("S05_08", "S05_11", edge_type="cond", condition="若真相进度 ≥ 3")
-    add_edge("S05_08", "S05_09", edge_type="cond", condition="否则（未集齐全部真相）", is_dead_end=1)
+    add_edge("S05_08", "S05_09", edge_type="cond", condition="否则（未集齐全部现实分支）", is_dead_end=1)
 
     config: dict[str, Any] = {
         "long_fork_chars": 100000,
+        "soft_pagebreak_scene_sep": True,
         "import_meta": {
             "source": str(game_dir),
             "parsed_scripts": len(SCENE_ORDER),
@@ -406,7 +443,6 @@ def build_graph(game_dir: Path, manifest_path: Path) -> dict[str, Any]:
             "label_mismatches": 0,
         },
         "parts": [
-            {"id": "part_front", "title": "卷首 · 素材与登场人物", "entry": "front", "stop_nodes": ["S00_01"]},
             {"id": "part_pro", "title": "序章 · 夜行列车与前史", "entry": "S00_01", "stop_nodes": ["S02_01"]},
             {"id": "part_v1", "title": "第一卷 · 开花爷爷", "entry": "S02_01", "stop_nodes": ["S03_01"]},
             {"id": "part_v2", "title": "第二卷 · 龙宫", "entry": "S03_01", "stop_nodes": ["S04_01"]},
@@ -419,17 +455,17 @@ def build_graph(game_dir: Path, manifest_path: Path) -> dict[str, Any]:
                 "id": "route_dream",
                 "part_title": "第一部　梦境结局路线（Dream End）",
                 "divider_title": "■ 梦境结局路线（Dream End）",
-                "entry": "front",
+                "entry": "S05_07",
                 "target_ends": ["S05_10"],
-                "avoid_nodes": ["S02_07", "S03_07", "S04_07"],
+                "avoid_nodes": ["S02_07", "S03_07", "S04_07", "S05_08", "S05_11", "S05_12", "S05_09"],
             },
             {
                 "id": "route_true",
                 "part_title": "第二部　现实结局路线（True End）",
                 "divider_title": "■ 现实结局路线（True End）",
-                "entry": "front",
+                "entry": "S05_08",
                 "target_ends": ["S05_12"],
-                "avoid_nodes": ["S02_07", "S03_07", "S04_07"],
+                "avoid_nodes": ["S02_08", "S03_08", "S04_08", "S05_07", "S05_10", "S05_09"],
             },
         ],
     }
@@ -438,7 +474,7 @@ def build_graph(game_dir: Path, manifest_path: Path) -> dict[str, Any]:
         "book_id": BOOK_ID,
         "title": BOOK_TITLE,
         "engine": "gsiwin-silkys-plus (arc + lzss + stringmap + mes)",
-        "entry_node": "front",
+        "entry_node": "S00_01",
         "config": config,
         "nodes": nodes,
         "edges": edges,

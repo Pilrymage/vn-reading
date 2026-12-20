@@ -1646,6 +1646,7 @@ def compile_book(
     )
 
     long_fork_chars = int(config.get("long_fork_chars", 3000))
+    soft_pagebreak_scene_sep = bool(config.get("soft_pagebreak_scene_sep"))
     optional_walkthrough_nodes: set[str] = (
         set(config.get("walkthrough_optional_nodes") or [])
         if mode == "walkthrough"
@@ -1928,6 +1929,26 @@ def compile_book(
             return
 
         if allow_soft:
+            if (
+                soft_pagebreak_scene_sep
+                and chapter_has_body
+                and records
+                and records[-1].get("kind") not in ("part", "pagebreak")
+                and not (
+                    records[-1].get("kind") == "section"
+                    and records[-1].get("role") in (
+                        "scene_sep",
+                        "branch_start",
+                        "branch_item",
+                        "badend_head",
+                    )
+                )
+            ):
+                records.append({
+                    "kind": "section",
+                    "role": "scene_sep",
+                    "text": "— ✦ —",
+                })
             _emit_soft_pagebreak()
 
     title_counts = Counter(
