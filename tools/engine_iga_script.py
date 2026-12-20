@@ -93,6 +93,140 @@ def scan_script(data: bytes) -> list[str]:
     return out
 
 
+# ---------------------------------------------------------------------------
+# Full instruction walk
+# ---------------------------------------------------------------------------
+# scan_script above is a *text* scanner: it finds "00 <len>" patterns and skips
+# anything that does not decode to kana/CJK.  The functions below walk the
+# stream as the engine does, so the caller learns where every text block, image
+# switch, background change, choice and jump sits.  Argument sizes are taken
+# from the igscript v2.3 reference (data/engine_trials/refs/IG_igscript.cpp),
+# with three corrections measured on FLOWERS 秋篇:
+#
+#   * every opcode in the 0x08xx family carries a 4-byte temp
+#   * 0x0435 is NOT a string op (its opnum is a flag mask) -- treating it as
+#     one desynchronises the whole file at the first flag switch
+#   * 0x0C25/0x0C2B/0x0C2D carry two 4-byte temps and take the payload length
+#     from the second temp s first u16
+#
+# All 71 entries of script.iga parse to exactly EOF with this table.
+
+TEXT_OPS = (0x0400, 0x043F, 0x0A37, 0x0A3E)
+# opcodes that carry a NUL-padded Shift-JIS / ASCII resource name
+NAME_OPS = (0x0400, 0x043F, 0x0402, 0x040D, 0x040F, 0x0410, 0x0412,
+            0x0418, 0x0425, 0x0430, 0x043C, 0x047B, 0x0499, 0x049C,
+            0x04AD, 0x04B4)
+CHOICE_OPS = (0x0817, 0x081D)
+JUMP_OP = 0x080D
+BRANCH_OPS = (0x1006, 0x1008)       # conditional: 3 temps, target in the 3rd
+OGG_08_OPS = (0x081E, 0x081F, 0x0820, 0x0822, 0x0827, 0x0828, 0x082E, 0x0830)
+OGG_0C_OPS = (0x0C25, 0x0C2B, 0x0C2D)
+ONE_TEMP_OPS = (0x0C49, 0x0C50)
+TWO_TEMP_OPS = (0x203D, 0x2042)
+FOUR_TEMP_OPS = (0x1472, 0x1473)
+ONE_BYTE_OPS = (0x054A, 0x0551)
+END_SCRIPT_OP = 0x0401
+ENDING_OP = 0x041E                  # opnum = ending id << 8
+CHOICE_BEGIN_OP = 0x041C
+CHOICE_END_OP = 0x041B
+
+
+def _decode_cstr(raw: bytes) -> str:
+    """Decode a NUL-padded cp932 resource name / text block; empty on failure."""
+    s = raw.split(b"\x00")[0]
+    try:
+        return s.decode("cp932")
+    except UnicodeDecodeError:
+        return s.decode("cp932", "replace")
+
+
+def walk_script(data: bytes) -> list[dict]:
+    """Walk one decrypted .s file into instructions.
+
+    Each instruction is a dict with keys off / op / opnum / name / temps.
+    name is filled for the string-carrying opcodes only; temps holds the u16
+    fields that follow (the jump target is temps[0] for 0x0817/0x081D/0x080D
+    and temps[4] for 0x1006/0x1008).
+    """
+    out: list[dict] = []
+    n = len(data)
+    i = 0
+    while i + 4 <= n:
+        op = data[i] | (data[i + 1] << 8)
+        opnum = data[i + 2] | (data[i + 3] << 8)
+        off = i
+        i += 4
+        rec = {"off": off, "op": op, "opnum": opnum, "name": "", "temps": ()}
+        if op in CHOICE_OPS:
+            if i + 4 > n:
+                break
+            rec["temps"] = (data[i] | (data[i + 1] << 8),
+                            data[i + 2] | (data[i + 3] << 8))
+            i += 4
+            ln = opnum & 0xFF
+            if ln:
+                rec["name"] = _decode_cstr(data[i:i + ln])
+                i += ln
+        elif op in NAME_OPS:
+            ln = opnum >> 8
+            if op == 0x0402 and ln < 4:
+                ln = 0
+            if ln:
+                rec["name"] = _decode_cstr(data[i:i + ln])
+                i += ln
+        elif op in OGG_08_OPS:
+            if i + 4 > n:
+                break
+            t1 = data[i] | (data[i + 1] << 8)
+            t2 = data[i + 2] | (data[i + 3] << 8)
+            rec["temps"] = (t1, t2)
+            i += 4
+            ln = t2 >> 8
+            if ln:
+                rec["name"] = _decode_cstr(data[i:i + ln])
+                i += ln
+        elif op in BRANCH_OPS:
+            if i + 12 > n:
+                break
+            rec["temps"] = tuple(
+                data[i + k] | (data[i + k + 1] << 8) for k in range(0, 12, 2))
+            i += 12
+        elif op in OGG_0C_OPS:
+            if i + 8 > n:
+                break
+            t = tuple(data[i + k] | (data[i + k + 1] << 8) for k in range(0, 8, 2))
+            rec["temps"] = t
+            i += 8
+            ln = t[2]
+            if ln:
+                rec["name"] = _decode_cstr(data[i:i + ln])
+                i += ln
+        elif op in ONE_TEMP_OPS:
+            i += 4
+        elif op in TWO_TEMP_OPS:
+            i += 8
+        elif op in FOUR_TEMP_OPS:
+            i += 16
+        elif op in ONE_BYTE_OPS:
+            i += 1
+        elif (op >> 8) == 0x08:
+            if i + 4 > n:
+                break
+            rec["temps"] = (data[i] | (data[i + 1] << 8),
+                            data[i + 2] | (data[i + 3] << 8))
+            i += 4
+        if i > n:
+            i = n
+        out.append(rec)
+    return out
+
+
+def script_walks(iga_path, blob=None):
+    """Return [(entry_name, instructions)] for every .s in the archive."""
+    arc = IgaArchive(blob if blob is not None else iga_path)
+    return [(e["name"], walk_script(bytes(c ^ 0xFF for c in arc.read(e))))
+            for e in arc.entries]
+
 def script_texts(iga_path: str | Path, blob: bytes | None = None):
     """Return [(entry_name, [text fragments])] for every `.s` in the archive."""
     arc = IgaArchive(blob if blob is not None else iga_path)
