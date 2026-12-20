@@ -84,9 +84,8 @@ python status.py
 
 ## 作品状态
 
-逐部状态（四类题材 × 中/日/英标题 × Tier × EPUB 链接）见 [STATUS.md](STATUS.md)，由 `python tools/make_status_table.py` 生成。
+逐部状态（四类题材 × 中/日/英标题 × Tier × EPUB 链接）见 [STATUS.md](STATUS.md)，由 `python tools/make_status_table.py` 生成（Tier 报告来自 `python tools/report_tiers.py`）。
 
+## 已知问题 / 待办
 
-## 作品状态
-
-逐部状态（四类题材 × 中/日/英标题 × Tier × EPUB 链接）见 [STATUS.md](STATUS.md)，由 `python tools/make_status_table.py` 生成。
+跨作品的技术卡点与数据债务记在 [Issues](https://github.com/Pilrymage/vn-reading/issues)。每部作品的具体缺陷请用 “Work fix” 模板开单：行号/中英日标题、当前 Tier、问题、受影响文件、完成判据。

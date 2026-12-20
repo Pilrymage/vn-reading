@@ -22,7 +22,7 @@
   "en_lines": 0,
   "dup_sentences": 17245,
   "verdict": "ok",
-  "rare_ratio": 0.0066
+  "rare_ratio": 0.0065
  },
  {
   "root": "014-YU-NO",
@@ -47,7 +47,7 @@
   "en_lines": 0,
   "dup_sentences": 20419,
   "verdict": "ok",
-  "rare_ratio": 0.1437
+  "rare_ratio": 0.1439
  },
  {
   "root": "019-Ever 17-tree",
@@ -272,7 +272,7 @@
   "en_lines": 168,
   "dup_sentences": 120,
   "verdict": "ok",
-  "rare_ratio": 0.007
+  "rare_ratio": 0.0071
  },
  {
   "root": "025-Island",
@@ -297,7 +297,7 @@
   "en_lines": 168,
   "dup_sentences": 120,
   "verdict": "ok",
-  "rare_ratio": 0.007
+  "rare_ratio": 0.0071
  },
  {
   "root": "026-Hapymaher-tree",
@@ -322,7 +322,7 @@
   "en_lines": 3,
   "dup_sentences": 465,
   "verdict": "ok",
-  "rare_ratio": 0.1409
+  "rare_ratio": 0.141
  },
  {
   "root": "026-Hapymaher",
@@ -347,7 +347,7 @@
   "en_lines": 3,
   "dup_sentences": 465,
   "verdict": "ok",
-  "rare_ratio": 0.1409
+  "rare_ratio": 0.141
  },
  {
   "root": "029-Totono-tree",
@@ -372,7 +372,7 @@
   "en_lines": 19,
   "dup_sentences": 352,
   "verdict": "ok",
-  "rare_ratio": 0.0053
+  "rare_ratio": 0.0054
  },
  {
   "root": "029-Totono",
@@ -397,7 +397,7 @@
   "en_lines": 19,
   "dup_sentences": 352,
   "verdict": "ok",
-  "rare_ratio": 0.0053
+  "rare_ratio": 0.0054
  },
  {
   "root": "030-Raging Loop-story",
@@ -422,7 +422,7 @@
   "en_lines": 0,
   "dup_sentences": 319,
   "verdict": "ok",
-  "rare_ratio": 0.1682
+  "rare_ratio": 0.1685
  },
  {
   "root": "030-Raging Loop",
@@ -447,7 +447,7 @@
   "en_lines": 0,
   "dup_sentences": 319,
   "verdict": "ok",
-  "rare_ratio": 0.1682
+  "rare_ratio": 0.1685
  },
  {
   "root": "031-Leyline-tree",
@@ -472,7 +472,7 @@
   "en_lines": 0,
   "dup_sentences": 92,
   "verdict": "ok",
-  "rare_ratio": 0.1713
+  "rare_ratio": 0.1715
  },
  {
   "root": "031-Leyline",
@@ -497,7 +497,7 @@
   "en_lines": 0,
   "dup_sentences": 92,
   "verdict": "ok",
-  "rare_ratio": 0.1713
+  "rare_ratio": 0.1715
  },
  {
   "root": "033-Ciconia-tree",
@@ -522,7 +522,7 @@
   "en_lines": 5,
   "dup_sentences": 35,
   "verdict": "ok",
-  "rare_ratio": 0.0343
+  "rare_ratio": 0.035
  },
  {
   "root": "033-Ciconia",
@@ -547,7 +547,7 @@
   "en_lines": 5,
   "dup_sentences": 35,
   "verdict": "ok",
-  "rare_ratio": 0.0343
+  "rare_ratio": 0.035
  },
  {
   "root": "034-Flowers-tree",
@@ -572,7 +572,7 @@
   "en_lines": 0,
   "dup_sentences": 31,
   "verdict": "ok",
-  "rare_ratio": 0.1851
+  "rare_ratio": 0.1853
  },
  {
   "root": "034-Flowers",
@@ -597,7 +597,7 @@
   "en_lines": 0,
   "dup_sentences": 31,
   "verdict": "ok",
-  "rare_ratio": 0.1851
+  "rare_ratio": 0.1853
  },
  {
   "root": "035-Meteor World Actor-tree",
@@ -622,7 +622,7 @@
   "en_lines": 19,
   "dup_sentences": 91,
   "verdict": "ok",
-  "rare_ratio": 0.0049
+  "rare_ratio": 0.005
  },
  {
   "root": "035-Meteor World Actor",
@@ -647,7 +647,7 @@
   "en_lines": 19,
   "dup_sentences": 91,
   "verdict": "ok",
-  "rare_ratio": 0.0049
+  "rare_ratio": 0.005
  },
  {
   "root": "036-Robotics;Notes-tree",
@@ -672,7 +672,7 @@
   "en_lines": 2273,
   "dup_sentences": 470,
   "verdict": "ok",
-  "rare_ratio": 0.0276
+  "rare_ratio": 0.0283
  },
  {
   "root": "036-Robotics;Notes",
@@ -697,7 +697,7 @@
   "en_lines": 2273,
   "dup_sentences": 470,
   "verdict": "ok",
-  "rare_ratio": 0.0276
+  "rare_ratio": 0.0283
  },
  {
   "root": "037-Iwaihime-tree",
@@ -722,7 +722,7 @@
   "en_lines": 16,
   "dup_sentences": 154,
   "verdict": "ok",
-  "rare_ratio": 0.0119
+  "rare_ratio": 0.012
  },
  {
   "root": "037-Iwaihime",
@@ -747,7 +747,7 @@
   "en_lines": 16,
   "dup_sentences": 154,
   "verdict": "ok",
-  "rare_ratio": 0.0119
+  "rare_ratio": 0.012
  },
  {
   "root": "038-Adabana Odd Tales-tree",
@@ -772,7 +772,7 @@
   "en_lines": 0,
   "dup_sentences": 203,
   "verdict": "ok",
-  "rare_ratio": 0.0104
+  "rare_ratio": 0.0106
  },
  {
   "root": "038-Adabana Odd Tales",
@@ -797,7 +797,7 @@
   "en_lines": 0,
   "dup_sentences": 203,
   "verdict": "ok",
-  "rare_ratio": 0.0104
+  "rare_ratio": 0.0106
  },
  {
   "root": "039-Sekien no Inganock-named-tree",
@@ -822,7 +822,7 @@
   "en_lines": 33,
   "dup_sentences": 834,
   "verdict": "ok",
-  "rare_ratio": 0.0104
+  "rare_ratio": 0.0105
  },
  {
   "root": "039-Sekien no Inganock-named",
@@ -847,7 +847,7 @@
   "en_lines": 33,
   "dup_sentences": 834,
   "verdict": "ok",
-  "rare_ratio": 0.0104
+  "rare_ratio": 0.0105
  },
  {
   "root": "039-Sekien no Inganock",
@@ -872,7 +872,7 @@
   "en_lines": 33,
   "dup_sentences": 834,
   "verdict": "ok",
-  "rare_ratio": 0.0104
+  "rare_ratio": 0.0105
  },
  {
   "root": "040-Ourai no Gahkthun-tree",
@@ -897,7 +897,7 @@
   "en_lines": 0,
   "dup_sentences": 5679,
   "verdict": "ok",
-  "rare_ratio": 0.1645
+  "rare_ratio": 0.1665
  },
  {
   "root": "040-Ourai no Gahkthun",
@@ -922,7 +922,7 @@
   "en_lines": 0,
   "dup_sentences": 5679,
   "verdict": "ok",
-  "rare_ratio": 0.1645
+  "rare_ratio": 0.1665
  },
  {
   "root": "041-Shikkoku no Sharnoth-tree",
@@ -947,7 +947,7 @@
   "en_lines": 1,
   "dup_sentences": 928,
   "verdict": "ok",
-  "rare_ratio": 0.0072
+  "rare_ratio": 0.0074
  },
  {
   "root": "041-Shikkoku no Sharnoth",
@@ -972,32 +972,32 @@
   "en_lines": 1,
   "dup_sentences": 928,
   "verdict": "ok",
-  "rare_ratio": 0.0072
+  "rare_ratio": 0.0074
  },
  {
   "root": "042-Cannonball-tree",
   "file": "042-Cannonball-tree.json",
   "tag": "熟肉",
   "engine": "liarsoft",
-  "records": 33690,
-  "chars": 616441,
-  "han": 0.836,
+  "records": 32210,
+  "chars": 595034,
+  "han": 0.832,
   "kana": 0.0,
-  "half_kana": 1,
+  "half_kana": 0,
   "latin": 0.001,
   "bad": 0,
-  "chapters": 8,
+  "chapters": 406,
   "leak_chapters": 0,
-  "zh_chapters": 8,
-  "speech": 22662,
+  "zh_chapters": 406,
+  "speech": 21773,
   "named_ratio": 1.0,
   "slot_names": 0,
   "script": "简",
   "jp_lines": 0,
-  "en_lines": 7,
-  "dup_sentences": 3001,
+  "en_lines": 4,
+  "dup_sentences": 2118,
   "verdict": "ok",
-  "rare_ratio": 0.0144
+  "rare_ratio": 0.0092
  },
  {
   "root": "042-Cannonball",
@@ -1022,7 +1022,7 @@
   "en_lines": 7,
   "dup_sentences": 3001,
   "verdict": "ok",
-  "rare_ratio": 0.0144
+  "rare_ratio": 0.0156
  },
  {
   "root": "043-Forest-named-tree",
@@ -1047,7 +1047,7 @@
   "en_lines": 5,
   "dup_sentences": 669,
   "verdict": "ok",
-  "rare_ratio": 0.1712
+  "rare_ratio": 0.1722
  },
  {
   "root": "043-Forest-named",
@@ -1072,7 +1072,7 @@
   "en_lines": 5,
   "dup_sentences": 669,
   "verdict": "ok",
-  "rare_ratio": 0.1712
+  "rare_ratio": 0.1722
  },
  {
   "root": "043-Forest",
@@ -1097,7 +1097,7 @@
   "en_lines": 5,
   "dup_sentences": 669,
   "verdict": "ok",
-  "rare_ratio": 0.1712
+  "rare_ratio": 0.1722
  },
  {
   "root": "044-IO-tree",
@@ -1122,7 +1122,7 @@
   "en_lines": 160,
   "dup_sentences": 318,
   "verdict": "ok",
-  "rare_ratio": 0.0077
+  "rare_ratio": 0.0078
  },
  {
   "root": "044-IO",
@@ -1147,7 +1147,7 @@
   "en_lines": 160,
   "dup_sentences": 318,
   "verdict": "ok",
-  "rare_ratio": 0.0077
+  "rare_ratio": 0.0078
  },
  {
   "root": "046-Suika-tree",
@@ -1197,7 +1197,7 @@
   "en_lines": 1,
   "dup_sentences": 5551,
   "verdict": "ok",
-  "rare_ratio": 0.1355
+  "rare_ratio": 0.1359
  },
  {
   "root": "047-Moon.",
@@ -1222,7 +1222,7 @@
   "en_lines": 1,
   "dup_sentences": 5551,
   "verdict": "ok",
-  "rare_ratio": 0.1355
+  "rare_ratio": 0.1359
  },
  {
   "root": "048-Myth-tree",
@@ -1247,7 +1247,7 @@
   "en_lines": 1,
   "dup_sentences": 358,
   "verdict": "ok",
-  "rare_ratio": 0.0068
+  "rare_ratio": 0.0064
  },
  {
   "root": "048-Myth",
@@ -1272,7 +1272,7 @@
   "en_lines": 19414,
   "dup_sentences": 3779,
   "verdict": "ok",
-  "rare_ratio": 0.0501
+  "rare_ratio": 0.0496
  },
  {
   "root": "050-428 Shibuya Scramble-story",
@@ -1297,7 +1297,7 @@
   "en_lines": 0,
   "dup_sentences": 0,
   "verdict": "ok",
-  "rare_ratio": 0.1712
+  "rare_ratio": 0.1717
  },
  {
   "root": "050-428 Shibuya Scramble",
@@ -1322,7 +1322,7 @@
   "en_lines": 0,
   "dup_sentences": 0,
   "verdict": "ok",
-  "rare_ratio": 0.1712
+  "rare_ratio": 0.1717
  },
  {
   "root": "051-Rose Guns Days-story",
@@ -1347,7 +1347,7 @@
   "en_lines": 38,
   "dup_sentences": 456,
   "verdict": "ok",
-  "rare_ratio": 0.1666
+  "rare_ratio": 0.1674
  },
  {
   "root": "051-Rose Guns Days",
@@ -1372,7 +1372,7 @@
   "en_lines": 38,
   "dup_sentences": 456,
   "verdict": "ok",
-  "rare_ratio": 0.1666
+  "rare_ratio": 0.1674
  },
  {
   "root": "052-Higanbana no Saku Yoru ni-tree",
@@ -1397,7 +1397,7 @@
   "en_lines": 6,
   "dup_sentences": 48,
   "verdict": "ok",
-  "rare_ratio": 0.1499
+  "rare_ratio": 0.1503
  },
  {
   "root": "052-Higanbana no Saku Yoru ni",
@@ -1422,7 +1422,7 @@
   "en_lines": 6,
   "dup_sentences": 48,
   "verdict": "ok",
-  "rare_ratio": 0.1499
+  "rare_ratio": 0.1503
  },
  {
   "root": "054-Killer Queen-tree",
@@ -1447,7 +1447,7 @@
   "en_lines": 11,
   "dup_sentences": 73,
   "verdict": "ok",
-  "rare_ratio": 0.0037
+  "rare_ratio": 0.0038
  },
  {
   "root": "054-Killer Queen",
@@ -1472,7 +1472,7 @@
   "en_lines": 11,
   "dup_sentences": 73,
   "verdict": "ok",
-  "rare_ratio": 0.0037
+  "rare_ratio": 0.0038
  },
  {
   "root": "057-Dies Irae-tree",
@@ -1497,7 +1497,7 @@
   "en_lines": 549,
   "dup_sentences": 1527,
   "verdict": "ok",
-  "rare_ratio": 0.164
+  "rare_ratio": 0.1643
  },
  {
   "root": "057-Dies Irae",
@@ -1522,7 +1522,7 @@
   "en_lines": 549,
   "dup_sentences": 1527,
   "verdict": "ok",
-  "rare_ratio": 0.164
+  "rare_ratio": 0.1643
  },
  {
   "root": "058-Demonbane-al",
@@ -1547,7 +1547,7 @@
   "en_lines": 311,
   "dup_sentences": 304,
   "verdict": "ok",
-  "rare_ratio": 0.0125
+  "rare_ratio": 0.0132
  },
  {
   "root": "058-Demonbane-le",
@@ -1572,7 +1572,7 @@
   "en_lines": 248,
   "dup_sentences": 294,
   "verdict": "ok",
-  "rare_ratio": 0.0117
+  "rare_ratio": 0.0123
  },
  {
   "root": "058-Demonbane-ru",
@@ -1597,7 +1597,7 @@
   "en_lines": 303,
   "dup_sentences": 299,
   "verdict": "ok",
-  "rare_ratio": 0.0125
+  "rare_ratio": 0.0131
  },
  {
   "root": "058-Demonbane-tree",
@@ -1622,7 +1622,7 @@
   "en_lines": 599,
   "dup_sentences": 4311,
   "verdict": "ok",
-  "rare_ratio": 0.0126
+  "rare_ratio": 0.0133
  },
  {
   "root": "058-Demonbane",
@@ -1647,7 +1647,7 @@
   "en_lines": 599,
   "dup_sentences": 4311,
   "verdict": "ok",
-  "rare_ratio": 0.0126
+  "rare_ratio": 0.0133
  },
  {
   "root": "059-Tsukihime-akiha-true",
@@ -1672,7 +1672,7 @@
   "en_lines": 0,
   "dup_sentences": 4,
   "verdict": "ok",
-  "rare_ratio": 0.0036
+  "rare_ratio": 0.0037
  },
  {
   "root": "059-Tsukihime-arcueid-true",
@@ -1697,7 +1697,7 @@
   "en_lines": 1,
   "dup_sentences": 7,
   "verdict": "ok",
-  "rare_ratio": 0.0054
+  "rare_ratio": 0.0055
  },
  {
   "root": "059-Tsukihime-ciel-true",
@@ -1722,7 +1722,7 @@
   "en_lines": 0,
   "dup_sentences": 3,
   "verdict": "ok",
-  "rare_ratio": 0.0059
+  "rare_ratio": 0.006
  },
  {
   "root": "059-Tsukihime-hisui-true",
@@ -1779,25 +1779,25 @@
   "file": "059-Tsukihime-tree.json",
   "tag": "熟肉",
   "engine": "nscripter",
-  "records": 58813,
-  "chars": 1104981,
+  "records": 58786,
+  "chars": 1104516,
   "han": 0.793,
   "kana": 0.0,
   "half_kana": 8,
   "latin": 0.002,
   "bad": 0,
-  "chapters": 11,
+  "chapters": 224,
   "leak_chapters": 0,
-  "zh_chapters": 11,
+  "zh_chapters": 224,
   "speech": 0,
   "named_ratio": 0.0,
   "slot_names": 0,
   "script": "简",
   "jp_lines": 18,
   "en_lines": 19,
-  "dup_sentences": 2540,
+  "dup_sentences": 2523,
   "verdict": "ok",
-  "rare_ratio": 0.0049
+  "rare_ratio": 0.005
  },
  {
   "root": "059-Tsukihime",
@@ -1822,7 +1822,7 @@
   "en_lines": 19,
   "dup_sentences": 5138,
   "verdict": "ok",
-  "rare_ratio": 0.0049
+  "rare_ratio": 0.005
  },
  {
   "root": "060-Kagetsu Tohya-tree",
@@ -1847,7 +1847,7 @@
   "en_lines": 10,
   "dup_sentences": 578,
   "verdict": "ok",
-  "rare_ratio": 0.0065
+  "rare_ratio": 0.0066
  },
  {
   "root": "060-Kagetsu Tohya",
@@ -1872,7 +1872,7 @@
   "en_lines": 10,
   "dup_sentences": 578,
   "verdict": "ok",
-  "rare_ratio": 0.0065
+  "rare_ratio": 0.0066
  },
  {
   "root": "062-Chou Dengeki Stryker-tree",
@@ -1897,7 +1897,7 @@
   "en_lines": 2,
   "dup_sentences": 263,
   "verdict": "ok",
-  "rare_ratio": 0.006
+  "rare_ratio": 0.0061
  },
  {
   "root": "063-Kikokugai-tree",
@@ -1922,7 +1922,7 @@
   "en_lines": 1,
   "dup_sentences": 1,
   "verdict": "ok",
-  "rare_ratio": 0.0206
+  "rare_ratio": 0.0205
  },
  {
   "root": "063-Kikokugai",
@@ -1947,7 +1947,7 @@
   "en_lines": 1,
   "dup_sentences": 1,
   "verdict": "ok",
-  "rare_ratio": 0.0206
+  "rare_ratio": 0.0205
  },
  {
   "root": "064-Hanachirasu-tree",
@@ -1972,7 +1972,7 @@
   "en_lines": 4,
   "dup_sentences": 142,
   "verdict": "ok",
-  "rare_ratio": 0.0149
+  "rare_ratio": 0.0152
  },
  {
   "root": "064-Hanachirasu",
@@ -1997,7 +1997,7 @@
   "en_lines": 4,
   "dup_sentences": 142,
   "verdict": "ok",
-  "rare_ratio": 0.0149
+  "rare_ratio": 0.0152
  },
  {
   "root": "066-Ikabey-tree",
@@ -2012,7 +2012,7 @@
   "latin": 0.024,
   "bad": 0,
   "chapters": 51,
-  "leak_chapters": 0,
+  "leak_chapters": 1,
   "zh_chapters": 51,
   "speech": 2917,
   "named_ratio": 1.0,
@@ -2022,7 +2022,7 @@
   "en_lines": 59,
   "dup_sentences": 8,
   "verdict": "ok",
-  "rare_ratio": 0.0103
+  "rare_ratio": 0.0105
  },
  {
   "root": "066-Ikabey",
@@ -2047,7 +2047,7 @@
   "en_lines": 59,
   "dup_sentences": 8,
   "verdict": "ok",
-  "rare_ratio": 0.0103
+  "rare_ratio": 0.0105
  },
  {
   "root": "068-11 Eyes-tree",
@@ -2072,7 +2072,7 @@
   "en_lines": 52,
   "dup_sentences": 465,
   "verdict": "ok",
-  "rare_ratio": 0.0071
+  "rare_ratio": 0.0072
  },
  {
   "root": "068-11 Eyes",
@@ -2097,7 +2097,7 @@
   "en_lines": 52,
   "dup_sentences": 465,
   "verdict": "ok",
-  "rare_ratio": 0.0071
+  "rare_ratio": 0.0072
  },
  {
   "root": "069-9 Nine-tree",
@@ -2122,7 +2122,7 @@
   "en_lines": 0,
   "dup_sentences": 28,
   "verdict": "ok",
-  "rare_ratio": 0.1619
+  "rare_ratio": 0.1622
  },
  {
   "root": "069-9 Nine",
@@ -2147,7 +2147,7 @@
   "en_lines": 0,
   "dup_sentences": 28,
   "verdict": "ok",
-  "rare_ratio": 0.1619
+  "rare_ratio": 0.1622
  },
  {
   "root": "071-Dra+Koi-tree",
@@ -2172,7 +2172,7 @@
   "en_lines": 10,
   "dup_sentences": 697,
   "verdict": "ok",
-  "rare_ratio": 0.0104
+  "rare_ratio": 0.0107
  },
  {
   "root": "071-Dra+Koi",
@@ -2197,7 +2197,7 @@
   "en_lines": 4,
   "dup_sentences": 3847,
   "verdict": "ok",
-  "rare_ratio": 0.2132
+  "rare_ratio": 0.2134
  },
  {
   "root": "071-DraKoi",
@@ -2222,7 +2222,7 @@
   "en_lines": 4,
   "dup_sentences": 3847,
   "verdict": "ok",
-  "rare_ratio": 0.2132
+  "rare_ratio": 0.2134
  },
  {
   "root": "073-Ne no Kami-tree",
@@ -2297,7 +2297,7 @@
   "en_lines": 0,
   "dup_sentences": 364,
   "verdict": "ok",
-  "rare_ratio": 0.1262
+  "rare_ratio": 0.1265
  },
  {
   "root": "075-Fatal Twelve",
@@ -2322,7 +2322,7 @@
   "en_lines": 0,
   "dup_sentences": 364,
   "verdict": "ok",
-  "rare_ratio": 0.1262
+  "rare_ratio": 0.1265
  },
  {
   "root": "076-Pygmalion of Overlapping Shadows-tree",
@@ -2347,7 +2347,7 @@
   "en_lines": 8,
   "dup_sentences": 326,
   "verdict": "ok",
-  "rare_ratio": 0.1588
+  "rare_ratio": 0.1591
  },
  {
   "root": "076-Pygmalion of Overlapping Shadows",
@@ -2372,7 +2372,7 @@
   "en_lines": 8,
   "dup_sentences": 326,
   "verdict": "ok",
-  "rare_ratio": 0.1588
+  "rare_ratio": 0.1591
  },
  {
   "root": "077-Aoishiro-tree",
@@ -2397,7 +2397,7 @@
   "en_lines": 5,
   "dup_sentences": 971,
   "verdict": "ok",
-  "rare_ratio": 0.0088
+  "rare_ratio": 0.0094
  },
  {
   "root": "077-Aoishiro",
@@ -2422,7 +2422,7 @@
   "en_lines": 5,
   "dup_sentences": 971,
   "verdict": "ok",
-  "rare_ratio": 0.0088
+  "rare_ratio": 0.0094
  },
  {
   "root": "078-Little Busters-tree",
@@ -2447,7 +2447,7 @@
   "en_lines": 329,
   "dup_sentences": 2036,
   "verdict": "ok",
-  "rare_ratio": 0.0064
+  "rare_ratio": 0.0065
  },
  {
   "root": "078-Little Busters",
@@ -2472,7 +2472,7 @@
   "en_lines": 7,
   "dup_sentences": 4037,
   "verdict": "ok",
-  "rare_ratio": 0.1787
+  "rare_ratio": 0.1791
  },
  {
   "root": "080-Kira Kira-tree",
@@ -2497,7 +2497,7 @@
   "en_lines": 1,
   "dup_sentences": 215,
   "verdict": "ok",
-  "rare_ratio": 0.1867
+  "rare_ratio": 0.1871
  },
  {
   "root": "080-Kira Kira",
@@ -2522,7 +2522,7 @@
   "en_lines": 1,
   "dup_sentences": 215,
   "verdict": "ok",
-  "rare_ratio": 0.1867
+  "rare_ratio": 0.1871
  },
  {
   "root": "083-Kanon",
@@ -2547,7 +2547,7 @@
   "en_lines": 29,
   "dup_sentences": 562,
   "verdict": "ok",
-  "rare_ratio": 0.022
+  "rare_ratio": 0.0221
  },
  {
   "root": "086-Eden-tree",
@@ -2672,7 +2672,7 @@
   "en_lines": 114,
   "dup_sentences": 48,
   "verdict": "ok",
-  "rare_ratio": 0.0039
+  "rare_ratio": 0.004
  },
  {
   "root": "088-Trinoline",
@@ -2722,7 +2722,7 @@
   "en_lines": 0,
   "dup_sentences": 8275,
   "verdict": "ok",
-  "rare_ratio": 0.005
+  "rare_ratio": 0.0051
  },
  {
   "root": "090-Nanairo Reincarnation",
@@ -2747,7 +2747,7 @@
   "en_lines": 0,
   "dup_sentences": 8275,
   "verdict": "ok",
-  "rare_ratio": 0.005
+  "rare_ratio": 0.0051
  },
  {
   "root": "091-Summer Pockets-tree",
@@ -2772,7 +2772,7 @@
   "en_lines": 32,
   "dup_sentences": 1189,
   "verdict": "ok",
-  "rare_ratio": 0.0083
+  "rare_ratio": 0.0085
  },
  {
   "root": "091-Summer Pockets",
@@ -2797,7 +2797,7 @@
   "en_lines": 32,
   "dup_sentences": 1189,
   "verdict": "ok",
-  "rare_ratio": 0.0083
+  "rare_ratio": 0.0085
  },
  {
   "root": "092-Swan Song-story",
@@ -2822,7 +2822,7 @@
   "en_lines": 16,
   "dup_sentences": 115,
   "verdict": "ok",
-  "rare_ratio": 0.0078
+  "rare_ratio": 0.0079
  },
  {
   "root": "092-Swan Song",
@@ -2847,7 +2847,7 @@
   "en_lines": 16,
   "dup_sentences": 115,
   "verdict": "ok",
-  "rare_ratio": 0.0078
+  "rare_ratio": 0.0079
  },
  {
   "root": "093-Symphonic Rain-tree",
@@ -2922,7 +2922,7 @@
   "en_lines": 0,
   "dup_sentences": 6,
   "verdict": "ok",
-  "rare_ratio": 0.0103
+  "rare_ratio": 0.0104
  },
  {
   "root": "094-Atri My Dear Moments",
@@ -2947,7 +2947,7 @@
   "en_lines": 0,
   "dup_sentences": 6,
   "verdict": "ok",
-  "rare_ratio": 0.0103
+  "rare_ratio": 0.0104
  },
  {
   "root": "095-Seven Days-tree",
@@ -2972,7 +2972,7 @@
   "en_lines": 7061,
   "dup_sentences": 750,
   "verdict": "ok",
-  "rare_ratio": 0.1417
+  "rare_ratio": 0.1422
  },
  {
   "root": "095-Seven Days",
@@ -2997,7 +2997,7 @@
   "en_lines": 7061,
   "dup_sentences": 750,
   "verdict": "ok",
-  "rare_ratio": 0.1417
+  "rare_ratio": 0.1422
  },
  {
   "root": "096-One To the Radiant Season-tree",
@@ -3022,7 +3022,7 @@
   "en_lines": 0,
   "dup_sentences": 1068,
   "verdict": "ok",
-  "rare_ratio": 0.0059
+  "rare_ratio": 0.0058
  },
  {
   "root": "096-One To the Radiant Season",
@@ -3047,7 +3047,7 @@
   "en_lines": 0,
   "dup_sentences": 1099,
   "verdict": "ok",
-  "rare_ratio": 0.153
+  "rare_ratio": 0.1533
  },
  {
   "root": "097-Winter Polaris-tree",
@@ -3197,7 +3197,7 @@
   "en_lines": 0,
   "dup_sentences": 14,
   "verdict": "ok",
-  "rare_ratio": 0.1786
+  "rare_ratio": 0.1792
  },
  {
   "root": "101-Maggot Baits",
@@ -3222,7 +3222,7 @@
   "en_lines": 0,
   "dup_sentences": 14,
   "verdict": "ok",
-  "rare_ratio": 0.1786
+  "rare_ratio": 0.1792
  },
  {
   "root": "103-Newton And the Apple Tree-tree",
@@ -3297,7 +3297,7 @@
   "en_lines": 0,
   "dup_sentences": 67,
   "verdict": "ok",
-  "rare_ratio": 0.0077
+  "rare_ratio": 0.0078
  },
  {
   "root": "105-Kana Imouto",
@@ -3322,7 +3322,7 @@
   "en_lines": 0,
   "dup_sentences": 67,
   "verdict": "ok",
-  "rare_ratio": 0.0077
+  "rare_ratio": 0.0078
  },
  {
   "root": "106-Yume Miru Kusuri-tree",
@@ -3347,7 +3347,7 @@
   "en_lines": 2,
   "dup_sentences": 49,
   "verdict": "ok",
-  "rare_ratio": 0.0268
+  "rare_ratio": 0.0269
  },
  {
   "root": "106-Yume Miru Kusuri",
@@ -3372,7 +3372,7 @@
   "en_lines": 2,
   "dup_sentences": 49,
   "verdict": "ok",
-  "rare_ratio": 0.0268
+  "rare_ratio": 0.0269
  },
  {
   "root": "107-Kazoku Keikaku-tree",
@@ -3398,6 +3398,56 @@
   "dup_sentences": 1467,
   "verdict": "ok",
   "rare_ratio": 0.0095
+ },
+ {
+  "root": "11Eyes-walkthrough",
+  "file": "11Eyes-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "kirikiri",
+  "records": 48749,
+  "chars": 923424,
+  "han": 0.832,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.004,
+  "bad": 0,
+  "chapters": 356,
+  "leak_chapters": 0,
+  "zh_chapters": 356,
+  "speech": 20476,
+  "named_ratio": 0.999,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 38,
+  "dup_sentences": 455,
+  "verdict": "ok",
+  "rare_ratio": 0.0071
+ },
+ {
+  "root": "428Shibuya-walkthrough",
+  "file": "428Shibuya-walkthrough.json",
+  "tag": "生肉",
+  "engine": "chunsoft-agar+sns",
+  "records": 38325,
+  "chars": 1847642,
+  "han": 0.0,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.785,
+  "bad": 0,
+  "chapters": 94,
+  "leak_chapters": 94,
+  "zh_chapters": 0,
+  "speech": 10156,
+  "named_ratio": 0.0,
+  "slot_names": 0,
+  "script": "?",
+  "jp_lines": 0,
+  "en_lines": 37538,
+  "dup_sentences": 2207,
+  "verdict": "ok",
+  "rare_ratio": 0.0
  },
  {
   "root": "45001-WEE1-tree",
@@ -3447,7 +3497,7 @@
   "en_lines": 0,
   "dup_sentences": 25,
   "verdict": "ok",
-  "rare_ratio": 0.0272
+  "rare_ratio": 0.0273
  },
  {
   "root": "45002-WORLD END ECONOMiCA EP.02-tree",
@@ -3472,7 +3522,7 @@
   "en_lines": 0,
   "dup_sentences": 2,
   "verdict": "ok",
-  "rare_ratio": 0.0285
+  "rare_ratio": 0.0286
  },
  {
   "root": "45002-WORLD END ECONOMiCA EP.02",
@@ -3497,7 +3547,7 @@
   "en_lines": 0,
   "dup_sentences": 12,
   "verdict": "ok",
-  "rare_ratio": 0.0278
+  "rare_ratio": 0.0279
  },
  {
   "root": "45003-WORLD END ECONOMiCA EP.03-tree",
@@ -3522,7 +3572,7 @@
   "en_lines": 0,
   "dup_sentences": 2,
   "verdict": "ok",
-  "rare_ratio": 0.0304
+  "rare_ratio": 0.0306
  },
  {
   "root": "45003-WORLD END ECONOMiCA EP.03",
@@ -3547,7 +3597,7 @@
   "en_lines": 0,
   "dup_sentences": 6,
   "verdict": "ok",
-  "rare_ratio": 0.0298
+  "rare_ratio": 0.0299
  },
  {
   "root": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya-tree",
@@ -3572,7 +3622,7 @@
   "en_lines": 4,
   "dup_sentences": 91,
   "verdict": "ok",
-  "rare_ratio": 0.1477
+  "rare_ratio": 0.1481
  },
  {
   "root": "52001-Higanbana no Saku Yoru ni - Dai Ni Ya",
@@ -3597,7 +3647,7 @@
   "en_lines": 4,
   "dup_sentences": 91,
   "verdict": "ok",
-  "rare_ratio": 0.1477
+  "rare_ratio": 0.1481
  },
  {
   "root": "98001-narcissu-tree",
@@ -3648,5 +3698,1705 @@
   "dup_sentences": 1777,
   "verdict": "ok",
   "rare_ratio": 0.0064
+ },
+ {
+  "root": "9Nine-walkthrough",
+  "file": "9Nine-walkthrough.json",
+  "tag": "生肉",
+  "engine": "kirikiri",
+  "records": 11931,
+  "chars": 244989,
+  "han": 0.181,
+  "kana": 0.633,
+  "half_kana": 1,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 47,
+  "leak_chapters": 47,
+  "zh_chapters": 0,
+  "speech": 8075,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 10811,
+  "en_lines": 0,
+  "dup_sentences": 29,
+  "verdict": "ok",
+  "rare_ratio": 0.1618
+ },
+ {
+  "root": "Adabana-walkthrough",
+  "file": "Adabana-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "gsiwin-silkys-plus (arc + lzss + stringmap + mes)",
+  "records": 6854,
+  "chars": 158523,
+  "han": 0.873,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 36,
+  "leak_chapters": 0,
+  "zh_chapters": 36,
+  "speech": 2653,
+  "named_ratio": 0.913,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 1,
+  "dup_sentences": 156,
+  "verdict": "ok",
+  "rare_ratio": 0.0107
+ },
+ {
+  "root": "AngelBeats-walkthrough",
+  "file": "AngelBeats-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "siglus",
+  "records": 12002,
+  "chars": 189565,
+  "han": 0.782,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.012,
+  "bad": 0,
+  "chapters": 115,
+  "leak_chapters": 0,
+  "zh_chapters": 115,
+  "speech": 2452,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 3,
+  "en_lines": 97,
+  "dup_sentences": 334,
+  "verdict": "ok",
+  "rare_ratio": 0.0071
+ },
+ {
+  "root": "Aoishiro-walkthrough",
+  "file": "Aoishiro-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "unity-as",
+  "records": 28268,
+  "chars": 574173,
+  "han": 0.811,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.003,
+  "bad": 0,
+  "chapters": 332,
+  "leak_chapters": 0,
+  "zh_chapters": 332,
+  "speech": 13128,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 47,
+  "en_lines": 7,
+  "dup_sentences": 646,
+  "verdict": "ok",
+  "rare_ratio": 0.0094
+ },
+ {
+  "root": "Atri-walkthrough",
+  "file": "Atri-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "kirikiri",
+  "records": 12169,
+  "chars": 198176,
+  "han": 0.858,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.002,
+  "bad": 0,
+  "chapters": 39,
+  "leak_chapters": 0,
+  "zh_chapters": 39,
+  "speech": 7421,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 2,
+  "en_lines": 11,
+  "dup_sentences": 18,
+  "verdict": "ok",
+  "rare_ratio": 0.0095
+ },
+ {
+  "root": "Cannonball-walkthrough",
+  "file": "Cannonball-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "liarsoft",
+  "records": 32210,
+  "chars": 595034,
+  "han": 0.832,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 406,
+  "leak_chapters": 0,
+  "zh_chapters": 406,
+  "speech": 21773,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 4,
+  "dup_sentences": 2118,
+  "verdict": "ok",
+  "rare_ratio": 0.0092
+ },
+ {
+  "root": "ChaosChild-walkthrough",
+  "file": "ChaosChild-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "MAGES/5pb SC3 (MPK v2 + .scx bytecode + BG/CG inline)",
+  "records": 44756,
+  "chars": 861793,
+  "han": 0.792,
+  "kana": 0.002,
+  "half_kana": 0,
+  "latin": 0.013,
+  "bad": 0,
+  "chapters": 283,
+  "leak_chapters": 0,
+  "zh_chapters": 283,
+  "speech": 20738,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 36,
+  "en_lines": 125,
+  "dup_sentences": 325,
+  "verdict": "ok",
+  "rare_ratio": 0.0057
+ },
+ {
+  "root": "ChaosHead-walkthrough",
+  "file": "ChaosHead-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "renpy",
+  "records": 39812,
+  "chars": 653861,
+  "han": 0.807,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.008,
+  "bad": 0,
+  "chapters": 51,
+  "leak_chapters": 0,
+  "zh_chapters": 51,
+  "speech": 12266,
+  "named_ratio": 0.91,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 6,
+  "en_lines": 49,
+  "dup_sentences": 1349,
+  "verdict": "ok",
+  "rare_ratio": 0.0087
+ },
+ {
+  "root": "Ciconia-walkthrough",
+  "file": "Ciconia-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "PONScripter (07th Expansion)",
+  "records": 9681,
+  "chars": 327317,
+  "han": 0.835,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.014,
+  "bad": 0,
+  "chapters": 29,
+  "leak_chapters": 0,
+  "zh_chapters": 29,
+  "speech": 6393,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 0,
+  "en_lines": 5,
+  "dup_sentences": 35,
+  "verdict": "ok",
+  "rare_ratio": 0.035
+ },
+ {
+  "root": "Demonbane-walkthrough",
+  "file": "Demonbane-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "n2system",
+  "records": 61345,
+  "chars": 1095496,
+  "han": 0.79,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.024,
+  "bad": 0,
+  "chapters": 375,
+  "leak_chapters": 1,
+  "zh_chapters": 375,
+  "speech": 6502,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 546,
+  "dup_sentences": 1379,
+  "verdict": "ok",
+  "rare_ratio": 0.0132
+ },
+ {
+  "root": "DiesIrae-walkthrough",
+  "file": "DiesIrae-walkthrough.json",
+  "tag": "生肉",
+  "engine": "malie (light, EXEC in PE resource, zlib)",
+  "records": 56916,
+  "chars": 1694328,
+  "han": 0.249,
+  "kana": 0.612,
+  "half_kana": 8,
+  "latin": 0.01,
+  "bad": 0,
+  "chapters": 408,
+  "leak_chapters": 403,
+  "zh_chapters": 5,
+  "speech": 25160,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 51424,
+  "en_lines": 549,
+  "dup_sentences": 1337,
+  "verdict": "ok",
+  "rare_ratio": 0.1644
+ },
+ {
+  "root": "DraKoi-walkthrough",
+  "file": "DraKoi-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "nitroplus",
+  "records": 3319,
+  "chars": 49846,
+  "han": 0.741,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.006,
+  "bad": 0,
+  "chapters": 39,
+  "leak_chapters": 0,
+  "zh_chapters": 39,
+  "speech": 1474,
+  "named_ratio": 0.949,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 10,
+  "dup_sentences": 13,
+  "verdict": "ok",
+  "rare_ratio": 0.0116
+ },
+ {
+  "root": "Eden-walkthrough",
+  "file": "Eden-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "minori-paz",
+  "records": 8858,
+  "chars": 154973,
+  "han": 0.831,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 21,
+  "leak_chapters": 0,
+  "zh_chapters": 21,
+  "speech": 5020,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 1,
+  "en_lines": 0,
+  "dup_sentences": 3,
+  "verdict": "ok",
+  "rare_ratio": 0.0062
+ },
+ {
+  "root": "Ever17-walkthrough",
+  "file": "Ever17-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "kid-lnk-sc3",
+  "records": 43745,
+  "chars": 642345,
+  "han": 0.725,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 313,
+  "leak_chapters": 0,
+  "zh_chapters": 313,
+  "speech": 24454,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 0,
+  "dup_sentences": 821,
+  "verdict": "ok",
+  "rare_ratio": 0.0069
+ },
+ {
+  "root": "FatalTwelve-walkthrough",
+  "file": "FatalTwelve-walkthrough.json",
+  "tag": "生肉",
+  "engine": "renpy",
+  "records": 20413,
+  "chars": 599481,
+  "han": 0.236,
+  "kana": 0.647,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 48,
+  "leak_chapters": 48,
+  "zh_chapters": 0,
+  "speech": 8193,
+  "named_ratio": 0.999,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 19746,
+  "en_lines": 0,
+  "dup_sentences": 2069,
+  "verdict": "ok",
+  "rare_ratio": 0.1279
+ },
+ {
+  "root": "Flowers-walkthrough",
+  "file": "Flowers-walkthrough.json",
+  "tag": "生肉",
+  "engine": "iga",
+  "records": 11483,
+  "chars": 316298,
+  "han": 0.271,
+  "kana": 0.608,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 132,
+  "leak_chapters": 132,
+  "zh_chapters": 0,
+  "speech": 5794,
+  "named_ratio": 0.981,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 10851,
+  "en_lines": 0,
+  "dup_sentences": 33,
+  "verdict": "ok",
+  "rare_ratio": 0.1853
+ },
+ {
+  "root": "Forest-walkthrough",
+  "file": "Forest-walkthrough.json",
+  "tag": "生肉",
+  "engine": "liarsoft",
+  "records": 11394,
+  "chars": 380252,
+  "han": 0.177,
+  "kana": 0.649,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 187,
+  "leak_chapters": 187,
+  "zh_chapters": 0,
+  "speech": 6903,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 11073,
+  "en_lines": 3,
+  "dup_sentences": 394,
+  "verdict": "ok",
+  "rare_ratio": 0.1686
+ },
+ {
+  "root": "Gahkthun-walkthrough",
+  "file": "Gahkthun-walkthrough.json",
+  "tag": "生肉",
+  "engine": "liarsoft",
+  "records": 24324,
+  "chars": 557596,
+  "han": 0.252,
+  "kana": 0.582,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 110,
+  "leak_chapters": 110,
+  "zh_chapters": 0,
+  "speech": 8763,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 22159,
+  "en_lines": 0,
+  "dup_sentences": 648,
+  "verdict": "ok",
+  "rare_ratio": 0.158
+ },
+ {
+  "root": "Hanachirasu-walkthrough",
+  "file": "Hanachirasu-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "nitroplus",
+  "records": 6009,
+  "chars": 129995,
+  "han": 0.854,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 18,
+  "leak_chapters": 0,
+  "zh_chapters": 17,
+  "speech": 1663,
+  "named_ratio": 0.947,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 0,
+  "dup_sentences": 2,
+  "verdict": "ok",
+  "rare_ratio": 0.0134
+ },
+ {
+  "root": "Hapymaher-walkthrough",
+  "file": "Hapymaher-walkthrough.json",
+  "tag": "生肉",
+  "engine": "cmvs-cpz5",
+  "records": 42043,
+  "chars": 1191645,
+  "han": 0.219,
+  "kana": 0.644,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 116,
+  "leak_chapters": 114,
+  "zh_chapters": 1,
+  "speech": 22392,
+  "named_ratio": 0.998,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 39747,
+  "en_lines": 3,
+  "dup_sentences": 190,
+  "verdict": "ok",
+  "rare_ratio": 0.1408
+ },
+ {
+  "root": "Higanbana1-walkthrough",
+  "file": "Higanbana1-walkthrough.json",
+  "tag": "生肉",
+  "engine": "nscripter",
+  "records": 7627,
+  "chars": 278760,
+  "han": 0.229,
+  "kana": 0.615,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 7,
+  "leak_chapters": 7,
+  "zh_chapters": 0,
+  "speech": 2212,
+  "named_ratio": 0.0,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 7239,
+  "en_lines": 2,
+  "dup_sentences": 48,
+  "verdict": "ok",
+  "rare_ratio": 0.1503
+ },
+ {
+  "root": "Higanbana2-walkthrough",
+  "file": "Higanbana2-walkthrough.json",
+  "tag": "生肉",
+  "engine": "nscripter",
+  "records": 5980,
+  "chars": 200322,
+  "han": 0.228,
+  "kana": 0.6,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 8,
+  "leak_chapters": 8,
+  "zh_chapters": 0,
+  "speech": 2061,
+  "named_ratio": 0.0,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 5613,
+  "en_lines": 0,
+  "dup_sentences": 91,
+  "verdict": "ok",
+  "rare_ratio": 0.1481
+ },
+ {
+  "root": "Himawari-walkthrough",
+  "file": "Himawari-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "catsystem2",
+  "records": 53788,
+  "chars": 819788,
+  "han": 0.749,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 213,
+  "leak_chapters": 0,
+  "zh_chapters": 212,
+  "speech": 25735,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 26,
+  "dup_sentences": 101,
+  "verdict": "ok",
+  "rare_ratio": 0.0062
+ },
+ {
+  "root": "Ikabey-walkthrough",
+  "file": "Ikabey-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "malie (light, plaintext EXEC v2)",
+  "records": 6158,
+  "chars": 169830,
+  "han": 0.832,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.024,
+  "bad": 0,
+  "chapters": 51,
+  "leak_chapters": 0,
+  "zh_chapters": 51,
+  "speech": 2917,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 14,
+  "en_lines": 59,
+  "dup_sentences": 8,
+  "verdict": "ok",
+  "rare_ratio": 0.0105
+ },
+ {
+  "root": "Inganock-walkthrough",
+  "file": "Inganock-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "liarsoft",
+  "records": 17581,
+  "chars": 376177,
+  "han": 0.79,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.009,
+  "bad": 0,
+  "chapters": 272,
+  "leak_chapters": 0,
+  "zh_chapters": 272,
+  "speech": 7330,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 1,
+  "en_lines": 51,
+  "dup_sentences": 802,
+  "verdict": "ok",
+  "rare_ratio": 0.0105
+ },
+ {
+  "root": "IO-walkthrough",
+  "file": "IO-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "advhd/wsc (rot-2 protected)",
+  "records": 34592,
+  "chars": 643831,
+  "han": 0.829,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.022,
+  "bad": 0,
+  "chapters": 288,
+  "leak_chapters": 0,
+  "zh_chapters": 288,
+  "speech": 16437,
+  "named_ratio": 0.999,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 16,
+  "en_lines": 162,
+  "dup_sentences": 295,
+  "verdict": "ok",
+  "rare_ratio": 0.0078
+ },
+ {
+  "root": "Island-walkthrough",
+  "file": "Island-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "catsystem2",
+  "records": 43465,
+  "chars": 743081,
+  "han": 0.754,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.02,
+  "bad": 0,
+  "chapters": 145,
+  "leak_chapters": 0,
+  "zh_chapters": 145,
+  "speech": 21944,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 168,
+  "dup_sentences": 119,
+  "verdict": "ok",
+  "rare_ratio": 0.0068
+ },
+ {
+  "root": "Iwaihime-walkthrough",
+  "file": "Iwaihime-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "iw2-lzss",
+  "records": 20650,
+  "chars": 436421,
+  "han": 0.773,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.005,
+  "bad": 0,
+  "chapters": 51,
+  "leak_chapters": 0,
+  "zh_chapters": 51,
+  "speech": 2637,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 16,
+  "dup_sentences": 154,
+  "verdict": "ok",
+  "rare_ratio": 0.012
+ },
+ {
+  "root": "KagetsuTohya-walkthrough",
+  "file": "KagetsuTohya-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "nscripter",
+  "records": 20946,
+  "chars": 430113,
+  "han": 0.804,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 185,
+  "leak_chapters": 0,
+  "zh_chapters": 185,
+  "speech": 0,
+  "named_ratio": 0.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 26,
+  "en_lines": 1,
+  "dup_sentences": 401,
+  "verdict": "ok",
+  "rare_ratio": 0.0066
+ },
+ {
+  "root": "KanaImouto-walkthrough",
+  "file": "KanaImouto-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "ikura-gdl",
+  "records": 16304,
+  "chars": 249668,
+  "han": 0.784,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 148,
+  "leak_chapters": 0,
+  "zh_chapters": 147,
+  "speech": 7252,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 1,
+  "en_lines": 0,
+  "dup_sentences": 41,
+  "verdict": "ok",
+  "rare_ratio": 0.0079
+ },
+ {
+  "root": "Kanon-walkthrough",
+  "file": "Kanon-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "AVG32 (VisualArt's/Key, galstars 汉化)",
+  "records": 37575,
+  "chars": 519984,
+  "han": 0.796,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 451,
+  "leak_chapters": 0,
+  "zh_chapters": 451,
+  "speech": 21078,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 0,
+  "en_lines": 23,
+  "dup_sentences": 443,
+  "verdict": "ok",
+  "rare_ratio": 0.022
+ },
+ {
+  "root": "KazokuKeikaku-walkthrough",
+  "file": "KazokuKeikaku-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "ikura-gdl+dwing",
+  "records": 62585,
+  "chars": 725731,
+  "han": 0.753,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 266,
+  "leak_chapters": 0,
+  "zh_chapters": 266,
+  "speech": 38073,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 4,
+  "en_lines": 1,
+  "dup_sentences": 1467,
+  "verdict": "ok",
+  "rare_ratio": 0.0095
+ },
+ {
+  "root": "Kikokugai-walkthrough",
+  "file": "Kikokugai-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "nitroplus",
+  "records": 5473,
+  "chars": 133922,
+  "han": 0.872,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.003,
+  "bad": 0,
+  "chapters": 9,
+  "leak_chapters": 0,
+  "zh_chapters": 9,
+  "speech": 1540,
+  "named_ratio": 0.807,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 1,
+  "dup_sentences": 1,
+  "verdict": "ok",
+  "rare_ratio": 0.0205
+ },
+ {
+  "root": "KillerQueen-walkthrough",
+  "file": "KillerQueen-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "nscripter",
+  "records": 37338,
+  "chars": 734084,
+  "han": 0.841,
+  "kana": 0.0,
+  "half_kana": 20,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 140,
+  "leak_chapters": 0,
+  "zh_chapters": 140,
+  "speech": 14443,
+  "named_ratio": 0.979,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 20,
+  "en_lines": 12,
+  "dup_sentences": 75,
+  "verdict": "ok",
+  "rare_ratio": 0.0038
+ },
+ {
+  "root": "KiraKira-walkthrough",
+  "file": "KiraKira-walkthrough.json",
+  "tag": "生肉",
+  "engine": "bgi-ethornell",
+  "records": 35722,
+  "chars": 1200604,
+  "han": 0.215,
+  "kana": 0.673,
+  "half_kana": 1,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 175,
+  "leak_chapters": 175,
+  "zh_chapters": 0,
+  "speech": 14980,
+  "named_ratio": 0.998,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 35077,
+  "en_lines": 5,
+  "dup_sentences": 88,
+  "verdict": "ok",
+  "rare_ratio": 0.1872
+ },
+ {
+  "root": "Leyline-walkthrough",
+  "file": "Leyline-walkthrough.json",
+  "tag": "生肉",
+  "engine": "softpal",
+  "records": 19563,
+  "chars": 424781,
+  "han": 0.194,
+  "kana": 0.62,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 68,
+  "leak_chapters": 68,
+  "zh_chapters": 0,
+  "speech": 13459,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 17922,
+  "en_lines": 0,
+  "dup_sentences": 92,
+  "verdict": "ok",
+  "rare_ratio": 0.1714
+ },
+ {
+  "root": "LittleBusters-walkthrough",
+  "file": "LittleBusters-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "reallive+dwing",
+  "records": 109461,
+  "chars": 1507828,
+  "han": 0.784,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.007,
+  "bad": 0,
+  "chapters": 321,
+  "leak_chapters": 0,
+  "zh_chapters": 321,
+  "speech": 62327,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 112,
+  "en_lines": 329,
+  "dup_sentences": 2001,
+  "verdict": "ok",
+  "rare_ratio": 0.0065
+ },
+ {
+  "root": "MaggotBaits-walkthrough",
+  "file": "MaggotBaits-walkthrough.json",
+  "tag": "生肉",
+  "engine": "yuris",
+  "records": 18960,
+  "chars": 750936,
+  "han": 0.261,
+  "kana": 0.623,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 184,
+  "leak_chapters": 184,
+  "zh_chapters": 0,
+  "speech": 5956,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 18635,
+  "en_lines": 0,
+  "dup_sentences": 19,
+  "verdict": "ok",
+  "rare_ratio": 0.1792
+ },
+ {
+  "root": "MajoKoiNikki-walkthrough",
+  "file": "MajoKoiNikki-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "softpal",
+  "records": 40201,
+  "chars": 578267,
+  "han": 0.762,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.002,
+  "bad": 0,
+  "chapters": 17,
+  "leak_chapters": 0,
+  "zh_chapters": 17,
+  "speech": 30927,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 52,
+  "dup_sentences": 612,
+  "verdict": "ok",
+  "rare_ratio": 0.006
+ },
+ {
+  "root": "MeteorWorldActor-walkthrough",
+  "file": "MeteorWorldActor-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "artemis",
+  "records": 52876,
+  "chars": 837056,
+  "han": 0.818,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 44,
+  "leak_chapters": 0,
+  "zh_chapters": 44,
+  "speech": 35977,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 12,
+  "en_lines": 19,
+  "dup_sentences": 91,
+  "verdict": "ok",
+  "rare_ratio": 0.005
+ },
+ {
+  "root": "Moon-walkthrough",
+  "file": "Moon-walkthrough.json",
+  "tag": "生肉",
+  "engine": "avg32/snx",
+  "records": 25763,
+  "chars": 384732,
+  "han": 0.212,
+  "kana": 0.627,
+  "half_kana": 151,
+  "latin": 0.003,
+  "bad": 0,
+  "chapters": 226,
+  "leak_chapters": 224,
+  "zh_chapters": 0,
+  "speech": 9022,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 22660,
+  "en_lines": 3,
+  "dup_sentences": 3507,
+  "verdict": "ok",
+  "rare_ratio": 0.1353
+ },
+ {
+  "root": "Myth-walkthrough",
+  "file": "Myth-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "renpy",
+  "records": 24285,
+  "chars": 422446,
+  "han": 0.709,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 129,
+  "leak_chapters": 0,
+  "zh_chapters": 128,
+  "speech": 12315,
+  "named_ratio": 0.902,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 1,
+  "en_lines": 1,
+  "dup_sentences": 344,
+  "verdict": "ok",
+  "rare_ratio": 0.0064
+ },
+ {
+  "root": "Nanairo-walkthrough",
+  "file": "Nanairo-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "gsiwin-silkys-plus (EVB patch container)",
+  "records": 45322,
+  "chars": 686341,
+  "han": 0.734,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.002,
+  "bad": 0,
+  "chapters": 137,
+  "leak_chapters": 0,
+  "zh_chapters": 137,
+  "speech": 28781,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 18,
+  "en_lines": 31,
+  "dup_sentences": 9373,
+  "verdict": "ok",
+  "rare_ratio": 0.0047
+ },
+ {
+  "root": "Narcissu1-walkthrough",
+  "file": "Narcissu1-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "nscripter",
+  "records": 4504,
+  "chars": 84891,
+  "han": 0.817,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 30,
+  "leak_chapters": 0,
+  "zh_chapters": 30,
+  "speech": 1749,
+  "named_ratio": 0.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 0,
+  "dup_sentences": 1537,
+  "verdict": "ok",
+  "rare_ratio": 0.0064
+ },
+ {
+  "root": "Narcissu3-walkthrough",
+  "file": "Narcissu3-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "majiro",
+  "records": 27078,
+  "chars": 532403,
+  "han": 0.823,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.002,
+  "bad": 0,
+  "chapters": 82,
+  "leak_chapters": 0,
+  "zh_chapters": 82,
+  "speech": 9912,
+  "named_ratio": 0.716,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 10,
+  "en_lines": 11,
+  "dup_sentences": 31,
+  "verdict": "ok",
+  "rare_ratio": 0.0098
+ },
+ {
+  "root": "NeNoKami-walkthrough",
+  "file": "NeNoKami-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "artemis",
+  "records": 7987,
+  "chars": 169938,
+  "han": 0.798,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.003,
+  "bad": 0,
+  "chapters": 12,
+  "leak_chapters": 0,
+  "zh_chapters": 12,
+  "speech": 5213,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 1,
+  "en_lines": 4,
+  "dup_sentences": 149,
+  "verdict": "ok",
+  "rare_ratio": 0.0083
+ },
+ {
+  "root": "Newton-walkthrough",
+  "file": "Newton-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "catsystem2",
+  "records": 22905,
+  "chars": 381391,
+  "han": 0.681,
+  "kana": 0.078,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 259,
+  "leak_chapters": 38,
+  "zh_chapters": 221,
+  "speech": 16234,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 1954,
+  "en_lines": 10,
+  "dup_sentences": 1046,
+  "verdict": "jp-residue",
+  "rare_ratio": 0.011
+ },
+ {
+  "root": "ONE-walkthrough",
+  "file": "ONE-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "avg32-one_cn",
+  "records": 30841,
+  "chars": 442761,
+  "han": 0.778,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 334,
+  "leak_chapters": 0,
+  "zh_chapters": 334,
+  "speech": 16011,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 47,
+  "en_lines": 0,
+  "dup_sentences": 1242,
+  "verdict": "ok",
+  "rare_ratio": 0.0058
+ },
+ {
+  "root": "Pygmalion-walkthrough",
+  "file": "Pygmalion-walkthrough.json",
+  "tag": "生肉",
+  "engine": "propeller / ShiinaRio-MPK",
+  "records": 17631,
+  "chars": 526603,
+  "han": 0.246,
+  "kana": 0.642,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 89,
+  "leak_chapters": 89,
+  "zh_chapters": 0,
+  "speech": 9522,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 16765,
+  "en_lines": 8,
+  "dup_sentences": 306,
+  "verdict": "ok",
+  "rare_ratio": 0.1591
+ },
+ {
+  "root": "RagingLoop-walkthrough",
+  "file": "RagingLoop-walkthrough.json",
+  "tag": "生肉",
+  "engine": "unity-textasset",
+  "records": 36942,
+  "chars": 970940,
+  "han": 0.23,
+  "kana": 0.635,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 229,
+  "leak_chapters": 229,
+  "zh_chapters": 0,
+  "speech": 19679,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 35717,
+  "en_lines": 0,
+  "dup_sentences": 319,
+  "verdict": "ok",
+  "rare_ratio": 0.1684
+ },
+ {
+  "root": "RoboticsNotes-walkthrough",
+  "file": "RoboticsNotes-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "MAGES/5pb SC3 (CPK + MSB + bg.cpk inline Event CGs)",
+  "records": 44257,
+  "chars": 908574,
+  "han": 0.76,
+  "kana": 0.001,
+  "half_kana": 2,
+  "latin": 0.045,
+  "bad": 0,
+  "chapters": 294,
+  "leak_chapters": 1,
+  "zh_chapters": 294,
+  "speech": 19124,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 26,
+  "en_lines": 2264,
+  "dup_sentences": 469,
+  "verdict": "ok",
+  "rare_ratio": 0.0284
+ },
+ {
+  "root": "RoseGunsDays-walkthrough",
+  "file": "RoseGunsDays-walkthrough.json",
+  "tag": "生肉",
+  "engine": "nscripter",
+  "records": 40967,
+  "chars": 1187855,
+  "han": 0.222,
+  "kana": 0.589,
+  "half_kana": 0,
+  "latin": 0.004,
+  "bad": 0,
+  "chapters": 25,
+  "leak_chapters": 25,
+  "zh_chapters": 0,
+  "speech": 26597,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 37874,
+  "en_lines": 33,
+  "dup_sentences": 439,
+  "verdict": "ok",
+  "rare_ratio": 0.1674
+ },
+ {
+  "root": "SevenDays-walkthrough",
+  "file": "SevenDays-walkthrough.json",
+  "tag": "生肉",
+  "engine": "kirikiri",
+  "records": 62199,
+  "chars": 1442899,
+  "han": 0.051,
+  "kana": 0.205,
+  "half_kana": 10,
+  "latin": 0.522,
+  "bad": 0,
+  "chapters": 151,
+  "leak_chapters": 151,
+  "zh_chapters": 0,
+  "speech": 46936,
+  "named_ratio": 0.998,
+  "slot_names": 0,
+  "script": "混",
+  "jp_lines": 27535,
+  "en_lines": 26390,
+  "dup_sentences": 1890,
+  "verdict": "ok",
+  "rare_ratio": 0.1429
+ },
+ {
+  "root": "Sharnoth-walkthrough",
+  "file": "Sharnoth-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "liarsoft",
+  "records": 20474,
+  "chars": 441580,
+  "han": 0.808,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 126,
+  "leak_chapters": 0,
+  "zh_chapters": 126,
+  "speech": 6438,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 5,
+  "dup_sentences": 763,
+  "verdict": "ok",
+  "rare_ratio": 0.0075
+ },
+ {
+  "root": "Stryker-walkthrough",
+  "file": "Stryker-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "bgi-ethornell",
+  "records": 27018,
+  "chars": 549472,
+  "han": 0.798,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 167,
+  "leak_chapters": 0,
+  "zh_chapters": 167,
+  "speech": 19349,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 2,
+  "dup_sentences": 263,
+  "verdict": "ok",
+  "rare_ratio": 0.0061
+ },
+ {
+  "root": "Suika-walkthrough",
+  "file": "Suika-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "Circus AdvPlayer (.mes bytecode / MoleBox 4)",
+  "records": 27549,
+  "chars": 565831,
+  "han": 0.787,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 360,
+  "leak_chapters": 0,
+  "zh_chapters": 360,
+  "speech": 16610,
+  "named_ratio": 0.711,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 13,
+  "en_lines": 0,
+  "dup_sentences": 186,
+  "verdict": "ok",
+  "rare_ratio": 0.0076
+ },
+ {
+  "root": "SummerPockets-walkthrough",
+  "file": "SummerPockets-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "siglus",
+  "records": 61521,
+  "chars": 735193,
+  "han": 0.72,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.002,
+  "bad": 0,
+  "chapters": 212,
+  "leak_chapters": 0,
+  "zh_chapters": 212,
+  "speech": 42715,
+  "named_ratio": 0.994,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 7,
+  "en_lines": 48,
+  "dup_sentences": 959,
+  "verdict": "ok",
+  "rare_ratio": 0.0082
+ },
+ {
+  "root": "SwanSong-walkthrough",
+  "file": "SwanSong-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "kirikiri",
+  "records": 12489,
+  "chars": 412492,
+  "han": 0.883,
+  "kana": 0.004,
+  "half_kana": 0,
+  "latin": 0.001,
+  "bad": 0,
+  "chapters": 121,
+  "leak_chapters": 0,
+  "zh_chapters": 121,
+  "speech": 6762,
+  "named_ratio": 0.994,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 39,
+  "en_lines": 4,
+  "dup_sentences": 12,
+  "verdict": "ok",
+  "rare_ratio": 0.0079
+ },
+ {
+  "root": "SymphonicRain-walkthrough",
+  "file": "SymphonicRain-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "kogado-hypatia/hypack+cocotte+sr10vm",
+  "records": 29008,
+  "chars": 491327,
+  "han": 0.857,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 68,
+  "leak_chapters": 0,
+  "zh_chapters": 68,
+  "speech": 15415,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 1,
+  "dup_sentences": 416,
+  "verdict": "ok",
+  "rare_ratio": 0.0029
+ },
+ {
+  "root": "Totono-walkthrough",
+  "file": "Totono-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "n2system",
+  "records": 18619,
+  "chars": 241005,
+  "han": 0.727,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.002,
+  "bad": 0,
+  "chapters": 199,
+  "leak_chapters": 0,
+  "zh_chapters": 198,
+  "speech": 10778,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 12,
+  "en_lines": 19,
+  "dup_sentences": 363,
+  "verdict": "ok",
+  "rare_ratio": 0.0054
+ },
+ {
+  "root": "Trinoline-walkthrough",
+  "file": "Trinoline-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "minori-paz",
+  "records": 27926,
+  "chars": 458148,
+  "han": 0.745,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.032,
+  "bad": 0,
+  "chapters": 97,
+  "leak_chapters": 0,
+  "zh_chapters": 97,
+  "speech": 19530,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 114,
+  "dup_sentences": 19,
+  "verdict": "ok",
+  "rare_ratio": 0.004
+ },
+ {
+  "root": "Tsukihime-walkthrough",
+  "file": "Tsukihime-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "nscripter",
+  "records": 59648,
+  "chars": 1123135,
+  "han": 0.794,
+  "kana": 0.0,
+  "half_kana": 8,
+  "latin": 0.002,
+  "bad": 0,
+  "chapters": 304,
+  "leak_chapters": 0,
+  "zh_chapters": 304,
+  "speech": 0,
+  "named_ratio": 0.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 18,
+  "en_lines": 19,
+  "dup_sentences": 3008,
+  "verdict": "ok",
+  "rare_ratio": 0.0049
+ },
+ {
+  "root": "WEE1-walkthrough",
+  "file": "WEE1-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "kirikiri",
+  "records": 11293,
+  "chars": 315423,
+  "han": 0.879,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 80,
+  "leak_chapters": 0,
+  "zh_chapters": 80,
+  "speech": 3713,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 0,
+  "en_lines": 0,
+  "dup_sentences": 1,
+  "verdict": "ok",
+  "rare_ratio": 0.0281
+ },
+ {
+  "root": "WEE2-walkthrough",
+  "file": "WEE2-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "kirikiri",
+  "records": 8481,
+  "chars": 250528,
+  "han": 0.883,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 50,
+  "leak_chapters": 0,
+  "zh_chapters": 50,
+  "speech": 3258,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 0,
+  "en_lines": 0,
+  "dup_sentences": 2,
+  "verdict": "ok",
+  "rare_ratio": 0.0286
+ },
+ {
+  "root": "WEE3-walkthrough",
+  "file": "WEE3-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "kirikiri",
+  "records": 9508,
+  "chars": 279881,
+  "han": 0.881,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 65,
+  "leak_chapters": 0,
+  "zh_chapters": 65,
+  "speech": 4110,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 1,
+  "en_lines": 0,
+  "dup_sentences": 2,
+  "verdict": "ok",
+  "rare_ratio": 0.0306
+ },
+ {
+  "root": "WinterPolaris-walkthrough",
+  "file": "WinterPolaris-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "majiro",
+  "records": 6984,
+  "chars": 150013,
+  "han": 0.847,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.003,
+  "bad": 0,
+  "chapters": 27,
+  "leak_chapters": 0,
+  "zh_chapters": 27,
+  "speech": 2838,
+  "named_ratio": 0.999,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 0,
+  "en_lines": 8,
+  "dup_sentences": 8,
+  "verdict": "ok",
+  "rare_ratio": 0.0079
+ },
+ {
+  "root": "YumeMiruKusuri-walkthrough",
+  "file": "YumeMiruKusuri-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "ruf / Will-AdvHD WSC (ROTR2)",
+  "records": 22107,
+  "chars": 430794,
+  "han": 0.843,
+  "kana": 0.0,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 101,
+  "leak_chapters": 0,
+  "zh_chapters": 101,
+  "speech": 9554,
+  "named_ratio": 0.992,
+  "slot_names": 0,
+  "script": "繁",
+  "jp_lines": 0,
+  "en_lines": 2,
+  "dup_sentences": 49,
+  "verdict": "ok",
+  "rare_ratio": 0.0269
+ },
+ {
+  "root": "YUNO-walkthrough",
+  "file": "YUNO-walkthrough.json",
+  "tag": "熟肉",
+  "engine": "AI5WIN + dwing (樱花飞舞的季节 Ver0.97 简中)",
+  "records": 87128,
+  "chars": 1247749,
+  "han": 0.742,
+  "kana": 0.001,
+  "half_kana": 0,
+  "latin": 0.0,
+  "bad": 0,
+  "chapters": 768,
+  "leak_chapters": 0,
+  "zh_chapters": 768,
+  "speech": 43391,
+  "named_ratio": 1.0,
+  "slot_names": 0,
+  "script": "简",
+  "jp_lines": 125,
+  "en_lines": 0,
+  "dup_sentences": 13504,
+  "verdict": "ok",
+  "rare_ratio": 0.0063
  }
 ]

@@ -26,10 +26,11 @@
   "record_source": "YU-NO/vMES.ARC",
   "structure": "7 部 236 节 885 幕",
   "structure_builder": "build_yuno_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "YU-NO.epub",
-   "YU-NO-tree.epub"
+   "YU-NO-tree.epub",
+   "YU-NO-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -60,10 +61,11 @@
   "record_source": "Ever17/script.dat",
   "structure": "视角 × 路线 6 部 365 节",
   "structure_builder": "build_ever17_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Ever 17.epub",
-   "Ever 17-tree.epub"
+   "Ever 17-tree.epub",
+   "Ever 17-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -122,10 +124,11 @@
   "record_source": "renpy:game\\script\\sce_000.rpyc",
   "structure": "10 章 + 支线 18 部 318 节",
   "structure_builder": "build_chaoshead_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Chaos;Head.epub",
-   "Chaos;Head-tree.epub"
+   "Chaos;Head-tree.epub",
+   "Chaos;Head-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -156,10 +159,11 @@
   "record_source": "USRDIR/script.mpk (216 .scx message banks)",
   "structure": "序章+11 章+支线",
   "structure_builder": "build_chaoschild_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Chaos;Child.epub",
-   "Chaos;Child-tree.epub"
+   "Chaos;Child-tree.epub",
+   "Chaos;Child-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -190,10 +194,11 @@
   "record_source": "update02.int",
   "structure": "7 部（攻略序）",
   "structure_builder": "build_himawari_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Himawari.epub",
-   "Himawari-tree.epub"
+   "Himawari-tree.epub",
+   "Himawari-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -224,10 +229,11 @@
   "record_source": "ISLAND\\cnscene.int (KIF -> CatScene zlib, Frontwing Blowfish)",
   "structure": "8 部 + 附录",
   "structure_builder": "build_island_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Island.epub",
-   "Island-tree.epub"
+   "Island-tree.epub",
+   "Island-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -258,10 +264,11 @@
   "record_source": "mai/sc/*.ps3 (151 files)",
   "structure": "7 部 + 幕間",
   "structure_builder": "build_hapymaher_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Hapymaher.epub",
-   "Hapymaher-tree.epub"
+   "Hapymaher-tree.epub",
+   "Hapymaher-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -320,10 +327,11 @@
   "record_source": "nss-1.npa",
   "structure": "6 部 34 节（多周目）",
   "structure_builder": "build_totono.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Totono.epub",
-   "Totono-tree.epub"
+   "Totono-tree.epub",
+   "Totono-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -354,10 +362,11 @@
   "record_source": "ragingloop_Data/resources.assets",
   "structure": "8 輪廻 × 51 日 264 场景",
   "structure_builder": "build_raging_story.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Raging Loop.epub",
-   "Raging Loop-story.epub"
+   "Raging Loop-story.epub",
+   "Raging Loop-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -388,10 +397,11 @@
   "record_source": "data.pac!SCRIPT.SRC+TEXT.DAT",
   "structure": "5 話 + 末段",
   "structure_builder": "build_leyline_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Leyline.epub",
-   "Leyline-tree.epub"
+   "Leyline-tree.epub",
+   "Leyline-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -450,10 +460,11 @@
   "record_source": "pscript.dat",
   "structure": "章形 30 部",
   "structure_builder": "build_ciconia.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Ciconia.epub",
-   "Ciconia-tree.epub"
+   "Ciconia-tree.epub",
+   "Ciconia-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -484,10 +495,11 @@
   "record_source": "FLOWERS 秋篇/script.iga",
   "structure": "8 部 70 场",
   "structure_builder": "build_flowers_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Flowers.epub",
-   "Flowers-tree.epub"
+   "Flowers-tree.epub",
+   "Flowers-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -518,10 +530,11 @@
   "record_source": "流星·世界演绎者V1.01.exe!ast",
   "structure": "树状 6 部",
   "structure_builder": "build_meteor.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Meteor World Actor.epub",
-   "Meteor World Actor-tree.epub"
+   "Meteor World Actor-tree.epub",
+   "Meteor World Actor-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -552,10 +565,11 @@
   "record_source": "s00.cpk (308 *.msb message banks)",
   "structure": "16 部 299 节",
   "structure_builder": "build_rn_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Robotics;Notes.epub",
-   "Robotics;Notes-tree.epub"
+   "Robotics;Notes-tree.epub",
+   "Robotics;Notes-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -586,10 +600,11 @@
   "record_source": "data/l/2.m",
   "structure": "15 章 51 話",
   "structure_builder": "build_iwaihime_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Iwaihime.epub",
-   "Iwaihime-tree.epub"
+   "Iwaihime-tree.epub",
+   "Iwaihime-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -620,10 +635,11 @@
   "record_source": "data.arc",
   "structure": "39 幕（StringMap 序）",
   "structure_builder": "build_adabana_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Adabana Odd Tales.epub",
-   "Adabana Odd Tales-tree.epub"
+   "Adabana Odd Tales-tree.epub",
+   "Adabana Odd Tales-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -655,11 +671,12 @@
   "record_source": "inganock_FVR_cn.xfl (MoleBox 2.6 / IDEA, 399 .gsc) + grpo.xfl (12 章卡)",
   "structure": "13 部 421 节",
   "structure_builder": "build_inganock.py",
-  "epub_count": 3,
+  "epub_count": 4,
   "epubs": [
    "Sekien no Inganock.epub",
    "Sekien no Inganock-named.epub",
-   "Sekien no Inganock-tree.epub"
+   "Sekien no Inganock-tree.epub",
+   "Sekien no Inganock-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -690,10 +707,11 @@
   "record_source": "scr.xfl + 29 个散装 .gsc",
   "structure": "15 部 137 幕",
   "structure_builder": "build_gahkthun_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Ourai no Gahkthun.epub",
-   "Ourai no Gahkthun-tree.epub"
+   "Ourai no Gahkthun-tree.epub",
+   "Ourai no Gahkthun-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -724,10 +742,11 @@
   "record_source": "sharnoth_FVR_cn.xfl (MoleBox Pro / S-box, 159 .gsc) + grpe.xfl (WCG)",
   "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Shikkoku no Sharnoth.epub",
-   "Shikkoku no Sharnoth-tree.epub"
+   "Shikkoku no Sharnoth-tree.epub",
+   "Shikkoku no Sharnoth-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -748,8 +767,8 @@
   "trial_obstacle": "",
   "extracted": true,
   "record_files": [
-   "042-Cannonball-tree.json",
-   "042-Cannonball.json"
+   "042-Cannonball.json",
+   "042-Cannonball-tree.json"
   ],
   "records": 33690,
   "chars": 616441,
@@ -758,10 +777,11 @@
   "record_source": "cannonball.r514783 (EVB, [r514783]CannonBall_chs_1.0)",
   "structure": "7 部（.gsc 序号族）",
   "structure_builder": "build_cannonball_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Cannonball.epub",
-   "Cannonball-tree.epub"
+   "Cannonball-tree.epub",
+   "Cannonball-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -793,11 +813,12 @@
   "record_source": "scr.xfl",
   "structure": "23 部（8 話+副章節）",
   "structure_builder": "build_forest_tree.py",
-  "epub_count": 3,
+  "epub_count": 4,
   "epubs": [
    "Forest.epub",
    "Forest-named.epub",
-   "Forest-tree.epub"
+   "Forest-tree.epub",
+   "Forest-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -828,10 +849,11 @@
   "record_source": "Rio.arc",
   "structure": "12 部 251 节",
   "structure_builder": "build_io_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "IO.epub",
-   "IO-tree.epub"
+   "IO-tree.epub",
+   "IO-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -889,9 +911,10 @@
   "record_source": "Suika ASPLUS CN.exe",
   "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 1,
+  "epub_count": 2,
   "epubs": [
-   "Suika-tree.epub"
+   "Suika-tree.epub",
+   "Suika-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -922,10 +945,11 @@
   "record_source": "MOON..cdi (ISO9660 / MOON/SNX, 163 .SNX)",
   "structure": "28 部 175 节",
   "structure_builder": "build_moon_struct.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Moon.epub",
-   "Moon-tree.epub"
+   "Moon-tree.epub",
+   "Moon-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -956,10 +980,11 @@
   "record_source": "renpy:scenario.rpa",
   "structure": "中文单版本 5 部 145 节",
   "structure_builder": "build_myth_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Myth.epub",
-   "Myth-tree.epub"
+   "Myth-tree.epub",
+   "Myth-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -990,10 +1015,11 @@
   "record_source": "shibuya_desktop_data_core.wad!script/to.sns64",
   "structure": "五主角 × 章节",
   "structure_builder": "build_428_story.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "428 Shibuya Scramble.epub",
-   "428 Shibuya Scramble-story.epub"
+   "428 Shibuya Scramble-story.epub",
+   "428 Shibuya Scramble-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1024,10 +1050,11 @@
   "record_source": "nscript.dat",
   "structure": "四季 × 篇章",
   "structure_builder": "build_rgd_story.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Rose Guns Days.epub",
-   "Rose Guns Days-story.epub"
+   "Rose Guns Days-story.epub",
+   "Rose Guns Days-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1058,10 +1085,11 @@
   "record_source": "nscripter",
   "structure": "第一夜 7 話",
   "structure_builder": "build_higanbana.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Higanbana no Saku Yoru ni.epub",
-   "Higanbana no Saku Yoru ni-tree.epub"
+   "Higanbana no Saku Yoru ni-tree.epub",
+   "Higanbana no Saku Yoru ni-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1120,10 +1148,11 @@
   "record_source": "nscript.dat",
   "structure": "6 编 20 日目",
   "structure_builder": "build_killerqueen_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Killer Queen.epub",
-   "Killer Queen-tree.epub"
+   "Killer Queen-tree.epub",
+   "Killer Queen-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1154,10 +1183,11 @@
   "record_source": "Dies irae ～Acta est Fabula～/malie_chs.exe#EXEC",
   "structure": "8 部 35 块 443 幕",
   "structure_builder": "build_dies_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Dies Irae.epub",
-   "Dies Irae-tree.epub"
+   "Dies Irae-tree.epub",
+   "Dies Irae-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1191,13 +1221,14 @@
   "record_source": "nss.npa",
   "structure": "树状 5 部 79 节",
   "structure_builder": "build_demonbane_tree.py",
-  "epub_count": 5,
+  "epub_count": 6,
   "epubs": [
    "Demonbane.epub",
    "Demonbane-al.epub",
    "Demonbane-le.epub",
    "Demonbane-ru.epub",
-   "Demonbane-tree.epub"
+   "Demonbane-tree.epub",
+   "Demonbane-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1233,7 +1264,7 @@
   "record_source": "nscripter",
   "structure": "树状 + 五线",
   "structure_builder": "build_tree.py / build_routes.py",
-  "epub_count": 7,
+  "epub_count": 8,
   "epubs": [
    "Tsukihime.epub",
    "Tsukihime-akiha-true.epub",
@@ -1241,7 +1272,8 @@
    "Tsukihime-ciel-true.epub",
    "Tsukihime-hisui-true.epub",
    "Tsukihime-kohaku-true.epub",
-   "Tsukihime-tree.epub"
+   "Tsukihime-tree.epub",
+   "Tsukihime-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1272,10 +1304,11 @@
   "record_source": "nscript.dat",
   "structure": "12 部 305 幕",
   "structure_builder": "build_kagetsu_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Kagetsu Tohya.epub",
-   "Kagetsu Tohya-tree.epub"
+   "Kagetsu Tohya-tree.epub",
+   "Kagetsu Tohya-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1333,9 +1366,10 @@
   "record_source": "BGI_CHS.EXE!EVB/CHS/*",
   "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 1,
+  "epub_count": 2,
   "epubs": [
-   "Chou Dengeki Stryker-tree.epub"
+   "Chou Dengeki Stryker-tree.epub",
+   "Chou Dengeki Stryker-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1366,10 +1400,11 @@
   "record_source": "script.chs",
   "structure": "2 部 5 节（9 块）",
   "structure_builder": "build_kikokugai_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Kikokugai.epub",
-   "Kikokugai-tree.epub"
+   "Kikokugai-tree.epub",
+   "Kikokugai-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1400,10 +1435,11 @@
   "record_source": "cn_*.nps",
   "structure": "5 部 25 节",
   "structure_builder": "build_hanachirasu.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Hanachirasu.epub",
-   "Hanachirasu-tree.epub"
+   "Hanachirasu-tree.epub",
+   "Hanachirasu-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1462,10 +1498,11 @@
   "record_source": "Dies Irae～Interview with Kaziklu Bey～\\data\\system\\exec.dat",
   "structure": "3 章 51 场",
   "structure_builder": "build_ikabey_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Ikabey.epub",
-   "Ikabey-tree.epub"
+   "Ikabey-tree.epub",
+   "Ikabey-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1524,10 +1561,11 @@
   "record_source": "补丁/解密补丁/11eyes_chs.xp3",
   "structure": "27 部 410 幕",
   "structure_builder": "build_11eyes_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "11 Eyes.epub",
-   "11 Eyes-tree.epub"
+   "11 Eyes-tree.epub",
+   "11 Eyes-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1558,10 +1596,11 @@
   "record_source": "data.xp3 (46 *.scn PSB scenario banks)",
   "structure": "15 章 46 场景",
   "structure_builder": "build_9nine_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "9 Nine.epub",
-   "9 Nine-tree.epub"
+   "9 Nine-tree.epub",
+   "9 Nine-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1621,10 +1660,11 @@
   "record_source": "script.pak",
   "structure": "4 部 46 节",
   "structure_builder": "build_drakoi.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Dra+Koi.epub",
-   "Dra+Koi-tree.epub"
+   "Dra+Koi-tree.epub",
+   "Dra+Koi-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1683,10 +1723,11 @@
   "record_source": "root.pfs!scenario_chs/*.txt",
   "structure": "5 章",
   "structure_builder": "build_nenokami_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Ne no Kami.epub",
-   "Ne no Kami-tree.epub"
+   "Ne no Kami-tree.epub",
+   "Ne no Kami-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1745,10 +1786,11 @@
   "record_source": "renpy:scenario.rpa",
   "structure": "12 章",
   "structure_builder": "build_fatal_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Fatal Twelve.epub",
-   "Fatal Twelve-tree.epub"
+   "Fatal Twelve-tree.epub",
+   "Fatal Twelve-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1779,10 +1821,11 @@
   "record_source": "Scenario.mpk → _mpk/*.msc (115)",
   "structure": "6 部 102 节",
   "structure_builder": "build_pygmalion_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Pygmalion of Overlapping Shadows.epub",
-   "Pygmalion of Overlapping Shadows-tree.epub"
+   "Pygmalion of Overlapping Shadows-tree.epub",
+   "Pygmalion of Overlapping Shadows-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1813,10 +1856,11 @@
   "record_source": "StreamingAssets/SCRIPT/AS_zh_cn/AS/**/*.as",
   "structure": "11 部 120 分歧点",
   "structure_builder": "build_aoishiro_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Aoishiro.epub",
-   "Aoishiro-tree.epub"
+   "Aoishiro-tree.epub",
+   "Aoishiro-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1847,10 +1891,11 @@
   "record_source": "SEEN.TXT",
   "structure": "12 部 127 幕（6+3 线）",
   "structure_builder": "build_lb_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Little Busters.epub",
-   "Little Busters-tree.epub"
+   "Little Busters-tree.epub",
+   "Little Busters-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1881,10 +1926,11 @@
   "record_source": "data01000.arc",
   "structure": "5 部（3 线 + 结局）",
   "structure_builder": "build_kirakira_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Kira Kira.epub",
-   "Kira Kira-tree.epub"
+   "Kira Kira-tree.epub",
+   "Kira Kira-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -1942,9 +1988,10 @@
   "record_source": "KANON（汉化）/DAT/SEEN.TXT",
   "structure": "9 部",
   "structure_builder": "extract_kanon.py",
-  "epub_count": 1,
+  "epub_count": 2,
   "epubs": [
-   "Kanon.epub"
+   "Kanon.epub",
+   "Kanon-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2003,10 +2050,11 @@
   "record_source": "scr_cn.paz",
   "structure": "4 部 21 幕",
   "structure_builder": "build_eden.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Eden.epub",
-   "Eden-tree.epub"
+   "Eden-tree.epub",
+   "Eden-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2037,10 +2085,11 @@
   "record_source": "Angel Beats! -1st beat- v1.03/Scene.chs",
   "structure": "17 部 139 节",
   "structure_builder": "build_ab_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Angel Beats! First Beat.epub",
-   "Angel Beats! First Beat-tree.epub"
+   "Angel Beats! First Beat-tree.epub",
+   "Angel Beats! First Beat-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2071,10 +2120,11 @@
   "record_source": "scr.paz",
   "structure": "4 部（共通+三线）",
   "structure_builder": "build_trinoline_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Trinoline.epub",
-   "Trinoline-tree.epub"
+   "Trinoline-tree.epub",
+   "Trinoline-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2133,10 +2183,11 @@
   "record_source": "chs.pck",
   "structure": "6 部",
   "structure_builder": "build_nanairo_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Nanairo Reincarnation.epub",
-   "Nanairo Reincarnation-tree.epub"
+   "Nanairo Reincarnation-tree.epub",
+   "Nanairo Reincarnation-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2167,10 +2218,11 @@
   "record_source": "Summer Pockets/dat/{10_Prologue,20_shiroha,30_ao,40_kamome,50_tsumugi,60_umi,70_Epilogue,80_etc}.dbs",
   "structure": "8 部 + 4 附录",
   "structure_builder": "build_sp_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Summer Pockets.epub",
-   "Summer Pockets-tree.epub"
+   "Summer Pockets-tree.epub",
+   "Summer Pockets-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2201,10 +2253,11 @@
   "record_source": "patch3.xp3 (151 scenario .ks)",
   "structure": "8 幕 51 场 150 脚本",
   "structure_builder": "build_swan_story.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Swan Song.epub",
-   "Swan Song-story.epub"
+   "Swan Song-story.epub",
+   "Swan Song-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2235,10 +2288,11 @@
   "record_source": "Script_Cn.pak!*.kgo",
   "structure": "6 部 180 幕",
   "structure_builder": "build_symphonic_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Symphonic Rain.epub",
-   "Symphonic Rain-tree.epub"
+   "Symphonic Rain-tree.epub",
+   "Symphonic Rain-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2269,10 +2323,11 @@
   "record_source": "vol1.xp3 (34 *.scn PSB scenario banks)",
   "structure": "序章+4 章+结末+终章",
   "structure_builder": "build_atri_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Atri My Dear Moments.epub",
-   "Atri My Dear Moments-tree.epub"
+   "Atri My Dear Moments-tree.epub",
+   "Atri My Dear Moments-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2303,10 +2358,11 @@
   "record_source": "kirikiri:merged",
   "structure": "9 路线 72 章",
   "structure_builder": "build_sevendays_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Seven Days.epub",
-   "Seven Days-tree.epub"
+   "Seven Days-tree.epub",
+   "Seven Days-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2337,10 +2393,11 @@
   "record_source": "g00/SEEN####.TXT (142 scenes)",
   "structure": "9 部 113 节",
   "structure_builder": "build_one_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "One To the Radiant Season.epub",
-   "One To the Radiant Season-tree.epub"
+   "One To the Radiant Season-tree.epub",
+   "One To the Radiant Season-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2370,9 +2427,10 @@
   "record_source": "scenario.arc",
   "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 1,
+  "epub_count": 2,
   "epubs": [
-   "Winter Polaris-tree.epub"
+   "Winter Polaris-tree.epub",
+   "Winter Polaris-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2403,10 +2461,11 @@
   "record_source": "update.arc",
   "structure": "8 部 82 幕",
   "structure_builder": "build_narcissu.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Narcissu.epub",
-   "Narcissu-tree.epub"
+   "Narcissu-tree.epub",
+   "Narcissu-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2437,10 +2496,11 @@
   "record_source": "MAJOKOI_CHS/SCRIPT.SRC+TEXT.DAT",
   "structure": "11 部 14 节",
   "structure_builder": "build_majokoi_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Majo Koi Nikki.epub",
-   "Majo Koi Nikki-tree.epub"
+   "Majo Koi Nikki-tree.epub",
+   "Majo Koi Nikki-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2471,10 +2531,11 @@
   "record_source": "pac/bn.ypf",
   "structure": "9 章 178 节",
   "structure_builder": "build_maggot_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Maggot Baits.epub",
-   "Maggot Baits-tree.epub"
+   "Maggot Baits-tree.epub",
+   "Maggot Baits-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2533,10 +2594,11 @@
   "record_source": "scene.int",
   "structure": "7 段 74 幕",
   "structure_builder": "build_newton_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Newton And the Apple Tree.epub",
-   "Newton And the Apple Tree-tree.epub"
+   "Newton And the Apple Tree-tree.epub",
+   "Newton And the Apple Tree-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2595,10 +2657,11 @@
   "record_source": "ISC (SM2MPX10) -> ED*.ISF / EV*.ISF (Ikura GDL, SECRETFILTER100a)",
   "structure": "6 部 51 节",
   "structure_builder": "build_kana_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Kana Imouto.epub",
-   "Kana Imouto-tree.epub"
+   "Kana Imouto-tree.epub",
+   "Kana Imouto-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2629,10 +2692,11 @@
   "record_source": "rio.arc",
   "structure": "4 部 62 节点",
   "structure_builder": "build_yumemiru_tree.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Yume Miru Kusuri.epub",
-   "Yume Miru Kusuri-tree.epub"
+   "Yume Miru Kusuri-tree.epub",
+   "Yume Miru Kusuri-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2662,9 +2726,10 @@
   "record_source": "ISF (SM2MPX10) + isf_sc.bin (dwing)",
   "structure": "平铺",
   "structure_builder": "",
-  "epub_count": 1,
+  "epub_count": 2,
   "epubs": [
-   "Kazoku Keikaku-tree.epub"
+   "Kazoku Keikaku-tree.epub",
+   "Kazoku Keikaku-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2723,10 +2788,11 @@
   "record_source": "nscripter",
   "structure": "第二夜 7 話",
   "structure_builder": "build_higanbana.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "Higanbana no Saku Yoru ni - Dai Ni Ya.epub",
-   "Higanbana no Saku Yoru ni - Dai Ni Ya-tree.epub"
+   "Higanbana no Saku Yoru ni - Dai Ni Ya-tree.epub",
+   "Higanbana no Saku Yoru ni - Dai Ni Ya-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2757,10 +2823,11 @@
   "record_source": "kirikiri:merged",
   "structure": "三幕 → 8 章 80 場",
   "structure_builder": "build_wee.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "WORLD END ECONOMiCA EP.01.epub",
-   "WORLD END ECONOMiCA EP.01-tree.epub"
+   "WORLD END ECONOMiCA EP.01-tree.epub",
+   "WORLD END ECONOMiCA EP.01-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2791,10 +2858,11 @@
   "record_source": "kirikiri:merged",
   "structure": "三幕 → 11 章 50 場",
   "structure_builder": "build_wee.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "WORLD END ECONOMiCA EP.02.epub",
-   "WORLD END ECONOMiCA EP.02-tree.epub"
+   "WORLD END ECONOMiCA EP.02-tree.epub",
+   "WORLD END ECONOMiCA EP.02-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2825,10 +2893,11 @@
   "record_source": "kirikiri:merged",
   "structure": "三幕 → 11 章 65 場",
   "structure_builder": "build_wee.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "WORLD END ECONOMiCA EP.03.epub",
-   "WORLD END ECONOMiCA EP.03-tree.epub"
+   "WORLD END ECONOMiCA EP.03-tree.epub",
+   "WORLD END ECONOMiCA EP.03-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
@@ -2859,10 +2928,11 @@
   "record_source": "nscript.dat",
   "structure": "4 部 34 节",
   "structure_builder": "build_narcissu1.py",
-  "epub_count": 2,
+  "epub_count": 3,
   "epubs": [
    "narcissu.epub",
-   "narcissu-tree.epub"
+   "narcissu-tree.epub",
+   "narcissu-walkthrough.epub"
   ],
   "proofread": "未校对"
  },
