@@ -22,3 +22,6 @@ __pycache__/
 scratch/
 data/probe/
 data/kindle_push_*.log
+
+# credentials
+data/_token_cache.json

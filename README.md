@@ -81,3 +81,12 @@ python classify.py            # 七类文件夹映射
 python publish.py             # 输出到 Calibre 库
 python status.py
 ```
+
+## 作品状态
+
+逐部状态（四类题材 × 中/日/英标题 × Tier × EPUB 链接）见 [STATUS.md](STATUS.md)，由 `python tools/make_status_table.py` 生成。
+
+
+## 作品状态
+
+逐部状态（四类题材 × 中/日/英标题 × Tier × EPUB 链接）见 [STATUS.md](STATUS.md)，由 `python tools/make_status_table.py` 生成。
